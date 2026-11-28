@@ -63,7 +63,7 @@ jobs:
           BUILD_SHA: ${{ github.sha }}
         run: |
           DEPLOYED_AT="$(date -u +'%Y-%m-%d %H:%M UTC')"
-          printf 'globalThis.CALENDAR_BUILD_INFO = { sha: "%s", deployedAt: "%s" };\\n' "$BUILD_SHA" "$DEPLOYED_AT" > js/build-meta.js
+          printf 'globalThis.CALENDAR_BUILD_INFO = { sha: "%s", deployedAt: "%s" };\n' "$BUILD_SHA" "$DEPLOYED_AT" > js/build-meta.js
           sed -i "s/__BUILD_SHA__/${BUILD_SHA}/g" index.html
 
       - name: Upload GitHub Pages artifact
