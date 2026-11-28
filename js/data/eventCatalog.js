@@ -104,6 +104,33 @@ export const eventCatalog = {
     class: "makers",
     link: "https://www.youractonbid.co.uk/your-acton-makers-market/"
   },
+  actonChristmasMakersMarket: {
+    name: "Your Acton Maker's Christmas Market",
+    location: "St Mary's Church Hall, The Mount, Acton, W3 9NW",
+    time: "10:00–17:00",
+    area: "acton",
+    category: "makers-artisan",
+    class: "makers",
+    link: "https://www.youractonbid.co.uk/events/your-acton-makers-christmas-market-and-lights-switch-on-for-an-event/"
+  },
+  littleClubChristmasFair: {
+    name: "Christmas Making Fair",
+    location: "Oak Tree Anglican Fellowship, 216 High Street, Acton, W3 9NX",
+    time: "13:00–16:00",
+    area: "acton",
+    category: "fairs",
+    class: "fair",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLSfEfnPmtVy2jrrq3Aox4g1Z2fcun3__wDp-mHpjU40URFd2zw/viewform"
+  },
+  artificationXmasMarket: {
+    name: "ARTification Xmas Market",
+    location: "North Acton Pavilion, Eastfields Road, Acton, W3 0JF",
+    time: "13:00–16:00",
+    area: "acton",
+    category: "fairs",
+    class: "fair",
+    link: "https://artification.org.uk/events/"
+  },
   openArtMarket: {
     name: "Art",
     location: "Chiswick High Road",

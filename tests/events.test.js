@@ -370,6 +370,40 @@ describe("getEventsForDate", () => {
     });
   });
 
+  test("includes the verified remaining 2026 Acton community events", () => {
+    const market = eventEngine.getEventsForDate(new Date(2026, 10, 29), calendar2026)
+      .find(event => event.name === "Your Acton Maker's Christmas Market");
+    expect(market).toMatchObject({
+      location: "St Mary's Church Hall, The Mount, Acton, W3 9NW",
+      time: "10:00–17:00",
+      area: "acton",
+      category: "makers-artisan",
+      class: "makers",
+      link: "https://www.youractonbid.co.uk/events/your-acton-makers-christmas-market-and-lights-switch-on-for-an-event/"
+    });
+
+    const decemberFifth = eventEngine.getEventsForDate(new Date(2026, 11, 5), calendar2026);
+    expect(decemberFifth.find(event => event.name === "Christmas Making Fair")).toMatchObject({
+      location: "Oak Tree Anglican Fellowship, 216 High Street, Acton, W3 9NX",
+      time: "13:00–16:00",
+      area: "acton",
+      category: "fairs",
+      class: "fair",
+      link: "https://docs.google.com/forms/d/e/1FAIpQLSfEfnPmtVy2jrrq3Aox4g1Z2fcun3__wDp-mHpjU40URFd2zw/viewform"
+    });
+    expect(decemberFifth.find(event => event.name === "ARTification Xmas Market")).toMatchObject({
+      location: "North Acton Pavilion, Eastfields Road, Acton, W3 0JF",
+      time: "13:00–16:00",
+      area: "acton",
+      category: "fairs",
+      class: "fair",
+      link: "https://artification.org.uk/events/"
+    });
+    expect(decemberFifth.filter(event =>
+      ["Christmas Making Fair", "ARTification Xmas Market"].includes(event.name)
+    )).toHaveLength(2);
+  });
+
   test("includes individual events on their exact dates", async () => {
     const result = eventEngine.getEventsForDate(new Date(2026, 3, 18), calendar2026);
     expect(result.some(event => event.name === "Makers Market")).toBe(true);
@@ -409,7 +443,7 @@ describe("getEventsForDate", () => {
         ).length;
       }
     }
-    expect(count).toBe(138);
+    expect(count).toBe(141);
   });
 
   test("includes the organiser-announced Open Art Show on all six published dates", () => {
