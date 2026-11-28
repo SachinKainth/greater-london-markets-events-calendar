@@ -1,1 +1,1 @@
-globalThis.CALENDAR_BUILD_INFO = { sha: "f9a506671d31a083a27bcd4bf4344d9ca79060e5", deployedAt: "2026-11-28 12:25 UTC" };\n
+globalThis.CALENDAR_BUILD_INFO = { sha: "bd4082ddfc394b2b919861c22c6d6a656e85933f", deployedAt: "2026-11-28 13:14 UTC" };\n
