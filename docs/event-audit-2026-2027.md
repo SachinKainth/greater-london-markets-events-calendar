@@ -265,3 +265,37 @@ The available published material does **not** establish whether the one-hour dif
 No direct clarification from Duck Pond or Chiswick House was available during this recheck. The calendar therefore retains **10:00–15:00** for all eight Christmas Market dates: this matches the four date-specific organiser listings and the organiser's booking note, and avoids changing visitor-facing data on the strength of an unresolved interpretation. This is a documented best-available-evidence decision, not confirmation that the weekend public visitor hours end at 15:00.
 
 If the organiser or venue later clarifies the public visitor hours, update the four weekend dates and this audit together. Do not change the 1 November regular Duck Pond Market entry.
+
+## 12. Acton 2026 event recheck — 28 November 2026
+
+A fresh review of the remaining 2026 Acton listings was carried out for 29 November–31 December. Sources included the current Your Acton BID event feed and individual event pages, linked event-registration information, ARTification's own events page, and ActOne Cinema's venue listings.
+
+### Confirmed additions
+
+| Event | Date and public hours | Venue | Calendar treatment |
+|---|---|---|---|
+| Your Acton Maker's Christmas Market and lights switch-on | 29 November, 10:00–17:00; performances from 13:00 | St Mary's Church Hall, The Mount, Acton, W3 9NW | Added as a makers & artisan market. The BID's individual event page confirms the date, hours, venue and market/performance programme. |
+| Christmas Making Fair | 5 December, 13:00–16:00 | Oak Tree Anglican Fellowship, 216 High Street, Acton, W3 9NX | Added as a fair. The BID listing identifies Little Club Acton at this address; its linked registration form confirms 13:00–16:00, free entry and advance registration. |
+| ARTification Xmas Market | 5 December, 13:00–16:00 | North Acton Pavilion, Eastfields Road, Acton, W3 0JF | Added as a fair. ARTification's current events page confirms the date, hours, free entry, venue and market programme. |
+
+The 12 December Acton BID Makers Market was already present in the 2026 schedule and was not duplicated. Its individual BID listing confirms 10:00–16:30 at Churchfield Road, Acton, W3 6BD, with more than 50 makers, food stalls and artists.
+
+### Research leads not added
+
+- **Station House:** the remaining listing found was a fabric-wreath workshop on 30 November. It is a workshop rather than a market, fair, exhibition or pop-up, so it was not added.
+- **ActOne Cinema:** the remaining special listing found was The Muppet Christmas Carol Drink-Along on 12–13 December, 20:30–23:00. Ordinary film screenings were excluded, and this special screening does not fit any of the calendar's six existing categories; no new category was introduced for this one event.
+- **Winter Arts Exhibition (ARTification):** the organiser says the exhibition runs from 5 November 2026 to 16 February 2027 and is free to visit. No public visiting days or hours were published in the checked listing, so no daily dates or opening times were inferred.
+- **W3 Community Day (ARTification):** the BID listing describes a 12 December community event with stalls, live music, refreshments and activities. ARTification's current events page instead lists its Xmas Market on 5 December and does not list a separate 12 December event. The relationship between these listings could not be established; the 12 December entry was not added pending organiser clarification.
+- **Christmas Fair at St Vincent's Primary School:** listed for 28 November, 13:00–16:00. It was no longer upcoming at the time of this recheck and was not added.
+- **Acton Big Weekender:** the 27–29 November listing is a live-music fundraiser at The White Hart, not an event in the current market/fair/exhibition/pop-up taxonomy.
+- **Other BID listings:** workshops, routine library sessions, concerts, pub entertainment, tastings and church services were not added because they do not fit the current event categories. The Acton Makers Market's 12 December occurrence was already scheduled.
+
+### Sources checked
+
+- Your Acton Maker's Christmas Market and lights switch-on: https://www.youractonbid.co.uk/events/your-acton-makers-christmas-market-and-lights-switch-on-for-an-event/
+- Christmas Making Fair listing: https://www.youractonbid.co.uk/events/15791/
+- Christmas Making Fair registration and visitor details: https://docs.google.com/forms/d/e/1FAIpQLSfEfnPmtVy2jrrq3Aox4g1Z2fcun3__wDp-mHpjU40URFd2zw/viewform
+- ARTification events and exhibitions: https://artification.org.uk/events/
+- Acton BID Makers Market — 12 December: https://www.youractonbid.co.uk/events/acton-bid-makers-market-19th-september/
+- W3 Community Day listing: https://www.youractonbid.co.uk/events/w3-community-day-artification-6/
+- ActOne Cinema venue listings: https://ealingculture.org/venue/actone-cinema/
