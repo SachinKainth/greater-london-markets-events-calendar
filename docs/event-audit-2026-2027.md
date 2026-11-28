@@ -240,3 +240,28 @@ A focused discovery pass identified further public-facing Greater London markets
 - Opening hours are omitted when the organiser has not published 2027 hours. No 2026 hours have been copied forward.
 
 These additions increase the 2027 rendered event total from 126 to 214. The 2026 historical schedule remains unchanged, and `ACTIVE_YEAR` remains 2026.
+
+## 11. Duck Pond Christmas Market hours recheck — 28 November 2026
+
+Issue #41 prompted a fresh check of the four December weekend dates (5, 6, 19 and 20 December) against the currently published organiser and venue information.
+
+### Evidence checked
+
+- Duck Pond's four individual Chiswick event listings each publish **10:00–15:00**:
+  - [5 December](https://duckpondmarket.com/events/2026/12/05-duck-pond-market-chiswick-house)
+  - [6 December](https://duckpondmarket.com/events/2026/12/06-duck-pond-market-chiswick-house)
+  - [19 December](https://duckpondmarket.com/events/2026/12/19-duck-pond-market-chiswick-house)
+  - [20 December](https://duckpondmarket.com/events/2026/12/20-duck-pond-market-chiswick-house)
+- Duck Pond's [Chiswick page](https://duckpondmarket.com/chiswick), checked on 28 November, links to all four individual listings and its Christmas booking note says: “Christmas bookings are 10-3pm.” The note does not explicitly say whether this is the public visitor window, trader booking window or trading hours.
+- Chiswick House & Gardens' [official Duck Pond Festive Market listing](https://chiswickhouseandgardens.org.uk/event/duck-pond-festive-market/) publishes 10:00–16:00 for the listed festive dates. It does not distinguish weekend dates from 21–24 December.
+- Chiswick Today’s [24 November report](https://chiswicktoday.co.uk/duck-pond-christmas-market-chiswick-house/) reproduces a Duck Pond poster supplied by the organiser. The poster specifies 10:00–16:00 on the four December weekend dates and 10:00–15:00 on 21–24 December. The report also says Duck Pond's separate winter dates sheet lists all Chiswick dates as “10 till 4”, which conflicts with both the individual event listings and the Christmas booking note.
+
+### Assessment and decision
+
+The recheck confirms that the conflicting information is still live and is not explained by a simple stale-page error. The individual date listings and booking note support 10:00–15:00, while the venue's event listing and organiser-supplied poster support 10:00–16:00 on the weekend dates.
+
+The available published material does **not** establish whether the one-hour difference represents public visitor access, trader operating/booking hours, or inconsistent event information. In particular, the booking note does not define what “Christmas bookings” means in relation to public opening.
+
+No direct clarification from Duck Pond or Chiswick House was available during this recheck. The calendar therefore retains **10:00–15:00** for all eight Christmas Market dates: this matches the four date-specific organiser listings and the organiser's booking note, and avoids changing visitor-facing data on the strength of an unresolved interpretation. This is a documented best-available-evidence decision, not confirmation that the weekend public visitor hours end at 15:00.
+
+If the organiser or venue later clarifies the public visitor hours, update the four weekend dates and this audit together. Do not change the 1 November regular Duck Pond Market entry.
