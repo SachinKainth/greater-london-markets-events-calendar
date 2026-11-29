@@ -442,3 +442,35 @@ The first university/graduate-show pass identified useful primary sources, but m
 - **Westminster:** Royal Academy Summer Exhibition (18 May–15 August) added as a public exhibition candidate.
 - **London-wide:** London Gallery Weekend (4–6 June) added as a free multi-gallery programme.
 - **Southwark / Lewisham / Camden / Hackney / Westminster / Islington / Kensington and Chelsea and other gallery districts:** London Gallery Weekend's participating-gallery list will provide a neighbourhood-level source for a further venue pass once the 2027 list is complete.
+
+
+## 13. Targeted eighth-pass findings — local festivals, heritage shows and Chiswick
+
+### 13.1 Additional date-published primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| Capel Manor Heavy Horse and Country Show | 6 June, 10:00–17:00; Capel Manor Gardens, Bullsmoor Lane, Enfield, EN1 4RQ | Capel Manor publishes the date, hours and programme of heavy-horse competitions, demonstrations, countryside entertainment, family activities, stalls and food. [Venue / organiser](https://www.capelmanorgardens.co.uk/event/heavy-horse-and-country-show-2027/) | Strong country-show/fair candidate for Enfield. |
+| Capel Manor Classic and Vintage Car Show | 5 September, 10:00–17:00; Capel Manor Gardens, Enfield, EN1 4RQ | Capel Manor's official events calendar lists the 2027 visitor event. [Venue calendar](https://www.capelmanorgardens.co.uk/whats-on/) | Strong specialist transport/heritage-show candidate. Verify full programme and public admission details on the dedicated event page when published. |
+| Chiswick Book Festival | 8–13 September; St Michael & All Angels and associated Chiswick venues | Organiser's own website explicitly says “Save next year's dates” and lists 8–13 September 2027. The programme is not yet published. [Organiser](https://www.chiswickbookfestival.net/) | Date-confirmed literary festival candidate for Hounslow. Review category fit: this is a programme of talks and literary events, not a market or exhibition. |
+| East Barnet Festival 2027 | 3–4 July; East Barnet | Organiser's own site states that the festival will not run in 2026 and asks visitors to save 3–4 July 2027. It describes stalls/food, music, dance, entertainment, cars and funfair. [Organiser](https://www.eastbarnetfestival.co.uk/) | Confirmed organiser-published dates. This supersedes any third-party date discrepancy. |
+
+### 13.2 Barnet Medieval Festival — conflicting date evidence
+
+Love Barnet's event listing publishes **12–13 June 2027** at Lewis of London Ice Cream Farm, Fold Farm, Galley Lane, EN5 4RA. However, the Barnet Society's upcoming-events page lists **11 June 2027**. The festival's own site did not yet expose a clear 2027 date in the page checked.
+
+This is not safe to treat as date-confirmed. Keep it as a high-priority lead and seek direct organiser confirmation before calendar entry. Sources: [Love Barnet listing](https://lovebarnet.co.uk/event/barnet-medieval-festival-2027/) · [Barnet Society upcoming events](https://www.barnetsociety.org.uk/news/) · [Organiser](https://barnetmedievalfestival.org/).
+
+### 13.3 Further local organiser networks and unconfirmed 2027 events
+
+- **Bedford Park Festival (Chiswick):** organiser confirms it is a two-week arts and community festival each June, with opening Green Days, music, theatre, art, photography, film, walks, talks and children's events. No exact 2027 dates were published in this pass. [Organiser](https://www.bedfordparkfestival.org/).
+- **Brentford Canal Festival:** the official site still promotes the 2026 edition. A third-party trader directory expects June 2027, but the organiser has not published a 2027 date. The 2026 event included a floating market, street food and makers' market; this makes it a strong follow-up, not a confirmed candidate. [Organiser](https://brentfordcanalfestival.co.uk/).
+- **East Finchley Festival:** organiser's official page still describes the 2026 date. The 2027 date was not published in this pass; local reports mention funding/support challenges. Do not copy the 2026 solstice-weekend date into 2027. [Organiser](https://www.eastfinchleyfestival.org/).
+- **Penge Festival, Kew Fete, Somali Diaspora Festival, Forest Gayte Pride and other neighbourhood festivals:** surfaced in cross-London discovery listings, but exact 2027 dates and/or primary-source confirmation are still missing. Follow the organisers directly.
+- **Capel Manor Gardens:** the venue's 2027 calendar is a strong Enfield source. The Easter trail and May half-term activities are seasonal family experiences rather than obvious markets/fairs; assess separately against the inclusion policy.
+
+### 13.4 Coverage updates
+
+- **Enfield:** add Capel Manor Heavy Horse and Country Show (6 June) and Classic and Vintage Car Show (5 September) as date-published venue events.
+- **Hounslow:** add Chiswick Book Festival (8–13 September) as a date-confirmed local cultural-festival lead; Bedford Park Festival and Brentford Canal Festival remain unconfirmed for 2027.
+- **Barnet:** East Barnet Festival is confirmed for 3–4 July. Barnet Medieval Festival is a high-priority lead with conflicting dates (11 June versus 12–13 June) and needs direct organiser confirmation.
