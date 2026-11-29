@@ -363,3 +363,29 @@ These are useful discoveries, but they expose the same taxonomy decision identif
 - **Greenwich:** Eltham Producers' Market recurrence and CC Events' multi-venue market portfolio added to the source register; individual 2027 dates remain unconfirmed.
 - **Bexley:** CC Events' Danson House and Lesnes Abbey market network added for follow-up; current dated calendar remains 2026.
 - **Newham:** Royal Docks Originals added as a confirmed autumn 2027 festival programme with exact dates pending.
+
+
+## 11. Targeted sixth-pass findings — major horticulture, architecture and design programmes
+
+### 11.1 Additional date-published primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| RHS Chelsea Flower Show 2027 | 18–22 May; Royal Hospital Chelsea, London SW3 4SR | RHS publishes the dates, member days (18–19 May), public days (20–22 May), opening hours and ticket details. [RHS organiser](https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show) | Strong horticultural show/fair candidate for Kensington and Chelsea. The public days and member-only days must be distinguished; decide whether the calendar includes member days or public days only. |
+| London Festival of Architecture 2027 | 1–30 June; activities across London | The organiser publishes the full month and says the 2027 programme will launch on 4 May 2027. [Festival organiser](https://www.londonfestivalofarchitecture.org/2027-festival/) · [Key dates](https://www.londonfestivalofarchitecture.org/2027-key-dates/) | Confirmed city-wide festival dates; individual public events and venues pending. Review whether the umbrella festival should be listed, or whether to add only qualifying public exhibitions/open buildings when the programme appears. |
+| London Design Festival 2027 | 18–26 September; multiple design districts and venues across London | The official festival website publishes the 25th-anniversary dates. [Festival organiser](https://londondesignfestival.com/) | Confirmed city-wide festival dates; programme and public installations pending. Review category fit and whether to represent the umbrella festival or individual public exhibitions/fairs. |
+
+### 11.2 Relevant programmes not yet date-confirmed or outside the geographic boundary
+
+- **London Craft Week:** 2027 dates were not confirmed on an official organiser page in this pass. Secondary guides explicitly say the 2027 dates have not yet been announced. Monitor the organiser rather than infer the usual mid-May week.
+- **RHS Hampton Court Palace Garden Festival:** a third-party page suggests 6–11 July 2027 but labels the dates typical and unconfirmed; no official RHS 2027 date was established in this pass. Do not add it yet.
+- **Hampton Court Palace Festival:** Historic Royal Palaces publishes selected concert dates from 15–27 June 2027, but Hampton Court Palace is in East Molesey, Surrey, outside Greater London. Exclude it from the Greater London calendar.
+- **RHS Malvern Spring Festival** and **RHS Flower Show Tatton Park** are also outside Greater London and should not be included merely because they are major RHS events.
+- **London Design Festival and London Festival of Architecture** are city-wide umbrella programmes. Their dates are confirmed, but their full programmes will be published later. Keep programme-level venue entries separate from the umbrella festival to avoid duplication.
+- **RHS Chelsea Flower Show** has both members-only and public days. The calendar's public-access policy should determine whether the first two days are excluded, labelled, or represented separately.
+
+### 11.3 Coverage updates
+
+- **Kensington and Chelsea:** add RHS Chelsea Flower Show (18–22 May) as a primary-source date-confirmed horticultural show.
+- **London-wide / all boroughs:** add London Festival of Architecture (1–30 June) and London Design Festival (18–26 September) to the confirmed umbrella-festival register; programme locations remain pending.
+- **Geographic exclusions:** explicitly exclude Hampton Court Palace events and other RHS shows outside Greater London even when they are within the wider London travel area.
