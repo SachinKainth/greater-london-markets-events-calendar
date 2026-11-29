@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 1  
+**Research status:** In progress — discovery pass 11  
 **Last updated:** 29 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-The first discovery pass has identified a meaningful set of 2027 public events and source networks outside the calendar's existing concentration of established markets and art fairs. The strongest early findings include:
+Eleven discovery passes have identified a growing set of 2027 public events and source networks outside the calendar's existing concentration of established markets and art fairs. The latest pass materially strengthens Southwark market coverage and identifies an omitted autumn Affordable Art Fair date. The strongest early findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -57,7 +57,7 @@ The initial searches also exposed an important taxonomy question. Several strong
 | West Ham Park Spring Family Funfair | West Ham Park, Newham; 14–23 May 2027 | [Irvin Leisure](https://irvinleisure.co.uk/upcoming-funfairs/west-ham-park-spring-funfair-2027/) publishes dates and day-specific hours. Its general schedule describes dates as proposed and subject to change. | Confirm park/authority permission and current visitor schedule before treating as confirmed. |
 | Other Irvin Leisure 2027 fairs | Turnham Green (13–17 May); Byron Park, Harrow (15–16 May); Barham Park, Wembley (21 May–6 June); Primrose Hill (23 May); Burgess Park (28 May–6 June); Clapham Common (11–20 June); Kingston (11–27 June); Kilburn Grange Park (25 June–4 July) | [Operator's forthcoming funfair list](https://irvinleisure.co.uk/upcoming-funfairs/page/2/?entry=162). The operator says dates may change and more 2027 dates are to be added. | Treat as portfolio leads. Verify each park's permission, exact borough, public access and current schedule. |
 | East London Bazaar | Redbridge Town Hall, IG1 3DD; 16–17 January 2027, 11:00–18:00 | [Event/exhibitor page](https://eastlondonbazaar.co.uk/our-exhibitors/) publishes dates, location and exhibitor types. Public visitor admission and full event details were not clear on the page inspected. | Find the public visitor/ticket page and verify event status and access. |
-| Go East at Maltby Street Market | Bermondsey; council listing includes 16–17 and 23–24 October 2027, 11:00–16:00 | [Southwark Presents](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market) describes a free weekly vintage/makers market, but the listing is publicly contributed rather than a council-organised event. | Verify 2027 dates with the market organiser; compare recurrence and dates with the calendar. |
+| Go East at Maltby Street Market | Bermondsey; Southwark Presents lists weekend dates from 2 January through 13 November 2027, 11:00–16:00 | [Southwark Presents](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market) describes a free weekly vintage/makers market; the listing is publicly contributed rather than a council-organised event. The linked event website currently promotes the 2026 seasonal run, not the full 2027 calendar. | Strong dated candidate through the last published 2027 occurrence; verify with organiser and do not extrapolate beyond 13 November. |
 | Local Makers Market — wider London portfolio | Abney Public Hall (Stoke Newington), Corner Corner (Canada Water), Christchurch Hall (Wanstead); multiple dates listed during 2027 | [Organiser's trade application page](https://www.localmakers.uk/apply) lists 2027 market dates, but it is an application-to-trade page, not sufficient evidence that every event is confirmed for public visitors. | Compare all listed venues/dates against the existing Local Makers Market series; confirm each public event with organiser before proposing additions. |
 | Ealing Book Festival | Ealing borough; reported 27 April–2 May 2027 | [Ealing Spotlight report](https://ealingspotlight.com/news) describes dates, venues and a Southall Children's Day, but this is local press rather than the festival's primary programme. | Find the official festival programme and decide whether its talks/workshops/family activity fit the calendar. |
 | Rotary Fair and BCA Barnes Fair | Twickenham Green, 31 May 2027; Barnes Green, 10 July 2027 | [VisitRichmond listings](https://www.visitrichmond.co.uk/events/fairs-and-festivals) show dates, hours and descriptions. | Verify dates and details with the Rotary/Barnes organisers before promoting to confirmed candidates. |
@@ -102,7 +102,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Newham | Stratford, West Ham, East Ham, Forest Gate, Canning Town, Royal Docks | Newham Council market pages; West Ham Park funfair operator listing. | Partial. Inspect Queen Elizabeth Olympic Park, Royal Docks, Stratford, East Ham and local BID/venue programmes. |
 | Redbridge | Ilford, Wanstead, South Woodford, Woodford, Barkingside | Redbridge Council market guidance; East London Bazaar; Local Makers Market application schedule. | Partial. Verify event access/dates; inspect Ilford BID, Wanstead Festival, Valentines Mansion and local organisers. |
 | Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton | Richmond May Fair organiser; VisitRichmond lists Rotary Fair and Barnes Fair. | Partial. Verify latter two with organisers; investigate Hampton, Teddington, Kew and Richmond Park/Historic Royal Palaces programmes. |
-| Southwark | Bermondsey, Peckham, Camberwell, Rotherhithe, Canada Water, Dulwich | Southwark Presents; Go East at Maltby Street; Local Makers Market Canada Water schedule. | Partial. Confirm user-submitted dates; inspect Dulwich Festival, Peckham, Borough, Bankside and Canada Water. |
+| Southwark | Bermondsey, Peckham, Camberwell, Rotherhithe, Canada Water, Dulwich | Southwark Presents listings for Bermondsey Antique Market and Go East at Maltby Street; Local Makers Market Canada Water schedule. | Improved / partial. Both markets have extensive date-specific 2027 listings, but are publicly contributed; verify directly with operators. Continue with Dulwich Festival, Peckham, Borough, Bankside and Canada Water. |
 | Sutton | Sutton, Cheam, Carshalton, Wallington | Sutton Libraries event portal; Carshalton Frost Fair currently surfaced for 2026 only. | Low. Investigate Honeywood Museum, Carshalton, Cheam, Sutton BID and local community organisers. |
 | Tower Hamlets | Whitechapel, Brick Lane, Spitalfields, Bethnal Green, Canary Wharf, Poplar | Broad discovery search; no specific 2027 primary event page established in this pass. | Low. Inspect Tower Hamlets Council, Canary Wharf, Spitalfields, Brick Lane and local markets/venues. |
 | Waltham Forest | Walthamstow, Leyton, Leytonstone, Chingford, Blackhorse Lane | Artillery's Reuse and Repair Fair programme; no specific future 2027 occurrence verified. | Partial. Obtain full schedule; inspect Walthamstow, Leyton, Chingford and local creative networks. |
@@ -562,3 +562,59 @@ These are date-specific council-published occurrences and strengthen the borough
 - **Barking and Dagenham:** the Ramadan Bazaar remains the strongest confirmed candidate from the previous pass; broader neighbourhood and organiser coverage is still thin.
 
 This tenth pass improves evidence quality in Brent and Waltham Forest and documents the official source networks in Sutton and Hammersmith & Fulham. It does not complete the borough audit.
+
+
+## 16. Targeted eleventh-pass findings — Southwark, Richmond, Twickenham and the Affordable Art Fair portfolio
+
+### 16.1 Southwark — two substantial 2027 market schedules
+
+| Event / series | Published 2027 dates and hours | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| Bermondsey Antique Market | Southwark Presents lists Fridays from 1 January through 9 July 2027, 07:00–14:00; the page says the market runs every Friday. | The listing describes a free antiques and vintage market with collectables, jewellery and art. It explicitly identifies itself as a publicly contributed event, not a council event. [Southwark Presents](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market) | Strong date-specific market evidence for the published period. The event page's enumerated 2027 dates stop at 9 July despite its weekly recurrence label; do not generate entries for the rest of 2027 without a refreshed schedule or direct operator confirmation. |
+| Go East at Maltby Street Market | Southwark Presents lists Saturday/Sunday occurrences from 2 January through 13 November 2027, 11:00–16:00. The page describes a free weekly vintage and makers market along Maltby Street / Ropewalk, SE1 3PA. | [Southwark Presents](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market) describes vintage fashion, jewellery, art, ceramics, homeware, vinyl and cameras. The listing is publicly contributed, not a council-organised event. The linked [Go East operator website](https://www.goeast.uk/) currently promotes the late-2026 seasonal schedule and a separate January 2027 Hackney Wick event; it does not yet independently corroborate the full Maltby Street 2027 run. | Strong candidate for the dates actually enumerated by Southwark. Seek operator confirmation before treating the entire schedule as confirmed; do not extrapolate beyond 13 November or assume holiday-weekend exceptions. |
+
+The Southwark listings are useful discovery evidence, but the council's role is as a host for public-submitted listings. They should not be described as council-operated markets. The dates are substantially more useful than a generic weekly recurrence statement, but their status still warrants direct organiser verification.
+
+### 16.2 Richmond and Twickenham — additional fair listings
+
+VisitRichmond's fairs-and-festivals page currently publishes two additional 2027 community fairs:
+
+- **The Rotary Fair:** 31 May 2027, 10:00–16:00, Twickenham Green, TW2 5AG. The listing describes a community/charity fair with voluntary groups, live music and food.
+- **BCA Barnes Fair 2027:** 10 July 2027, 09:30–17:30, Barnes Green, SW13 0LF. The listing describes it as a major community event.
+
+Source: [VisitRichmond fairs and festivals](https://www.visitrichmond.co.uk/events/fairs-and-festivals).
+
+These are date- and hour-specific tourism-portal listings, but they are not the organisers' own pages. Retain as promising leads and confirm with the Rotary/Barnes organisers before calendar inclusion. Richmond May Fair (8 May) is already recorded in the earlier candidate register and is not a new discovery.
+
+### 16.3 Strawberry Hill — new ticketed festival with a retail-fair component
+
+**Festival of the Gothic Imagination** runs 21–23 May 2027 at Strawberry Hill House & Garden and the neighbouring Waldegrave Rooms at St Mary's University, Twickenham. The venue's own announcement confirms the dates and says the programme will include literary talks, panels and discussions about Gothic music, film, fashion and art. Tickets and the detailed schedule were announced for release on 4 December 2026. The venue's ticket pages describe access to the house and garden, talks, pop-up activities/workshops and a **Gothic Emporium retail faire**.
+
+Sources: [Venue announcement](https://www.strawberryhillhouse.org.uk/gothic-fest/) · [two-day ticket details](https://tickets.strawberryhillhouse.org.uk/event-tickets/84333?catID=13844) · [three-day ticket details](https://tickets.strawberryhillhouse.org.uk/event-tickets/84334?catID=13844).
+
+This is a date-confirmed, ticketed cultural festival with a specific retail-fair element. Review whether the Gothic Emporium is sufficiently substantial to qualify under Fairs or Pop-ups / curated temporary shopping; do not automatically include the wider talks programme as a market event.
+
+### 16.4 Affordable Art Fair — full 2027 London portfolio and a likely calendar gap
+
+The organiser's official London pages now publish all three 2027 London editions:
+
+| Fair | Dates | Venue / area | Current schedule comparison |
+|---|---|---|---|
+| Battersea Spring | 3–7 March 2027 | Evolution London, Battersea Park | Already represented in the 2027 schedule. |
+| Hampstead | 5–9 May 2027 | Lower Fairground Site, Hampstead Heath | Already represented in the 2027 schedule. |
+| Battersea Autumn | 13–17 October 2027 | Evolution London, Battersea Park | The current 2027 calendar data inspected contains Battersea Spring and Hampstead entries, but no Battersea Autumn entry. This is a likely omission to validate during the candidate-to-calendar reconciliation. |
+
+Sources: [organiser's London portfolio](https://affordableartfair.com/london/) · [Battersea Spring](https://affordableartfair.com/fairs/london-battersea-spring/) · [Hampstead](https://affordableartfair.com/fairs/london-hampstead/) · [Battersea Autumn](https://affordableartfair.com/fairs/london-battersea-autumn/).
+
+The organiser has confirmed all three date ranges. 2027 visitor opening hours are not yet published on the individual pages; do not copy 2026 hours. This is a concrete data-reconciliation item, not a proposal to duplicate the existing Affordable Art Fair series.
+
+### 16.5 Coverage updates and remaining gaps
+
+- **Southwark:** upgraded materially through date-specific 2027 schedules for Bermondsey Antique Market and Go East at Maltby Street. Both sources are publicly contributed council listings, so direct operator verification remains necessary. Continue neighbourhood coverage beyond Bermondsey.
+- **Richmond upon Thames:** additional leads for The Rotary Fair and BCA Barnes Fair have exact 2027 dates and hours on the tourism portal; primary organiser confirmation remains outstanding.
+- **Twickenham / Strawberry Hill:** the inaugural Festival of the Gothic Imagination is confirmed for 21–23 May and includes a named retail-fair component; category fit requires review.
+- **Wandsworth / Battersea:** Affordable Art Fair's Battersea Autumn edition is officially dated 13–17 October 2027 and appears absent from the current calendar data. This should be checked in the final candidate-to-calendar reconciliation.
+- **Redbridge:** the council's Hainault Forest monthly market launch is evidenced for November 2026 only. No 2027 dates were published on the page checked; do not infer a 2027 monthly schedule.
+- **Cross-London operator monitoring:** the Go East operator's current website has a separate 23 January 2027 Go East Vintage & Creatives Market at Eastway Baths, Hackney Wick, free entry, 14:00–19:00. This is a new date-specific organiser lead for Hackney, distinct from the Maltby Street weekly market. [Operator event page](https://www.goeast.uk/). Verify whether it meets the calendar's market/fair scope and compare it with existing Hackney Wick entries before proposing it.
+
+This eleventh pass adds strong new Southwark market evidence, two Richmond-area fair leads, a ticketed Twickenham festival with a retail-fair element, and an identifiable Affordable Art Fair schedule gap. Borough and neighbourhood coverage remains incomplete.
