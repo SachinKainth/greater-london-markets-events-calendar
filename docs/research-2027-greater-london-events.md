@@ -324,3 +324,42 @@ These are useful discoveries, but they expose the same taxonomy decision identif
 - **Barking and Dagenham:** add Clockstock (29 May) as a date-published, licence-conditional lead.
 - **Lambeth:** do not add Lambeth Country Show; 2027 remains TBA and the 2026 cancellation makes organiser confirmation essential.
 - **Hammersmith and Fulham:** Parsons Green Fair remains a recurrence-only lead; no year-specific 2027 date has been confirmed.
+
+
+## 10. Targeted fifth-pass findings — local market operators and borough venues
+
+### 10.1 Additional date-specific market and exhibition candidates
+
+| Event / series | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| The Brentford Project Market | 27 February; 13 and 27 March; 10 and 24 April; 8 and 22 May; 12 and 26 June; 10 and 24 July 2027. Bradshaw Yard, The Brentford Project, Brentford | Market operator Good Apples lists each 2027 date and 09:30–15:00 hours, describing farmers, artisan goods, arts/crafts and local businesses. [Operator schedule](https://www.goodapples.london/markets) | Strong Hounslow market-series candidate. Recheck exact site address/postcode and whether later 2027 dates are published. |
+| Boston Manor Farmers Market | 6 March, 3 April, 1 May, 5 June and 3 July 2027; Walled Garden, Boston Manor Park | Good Apples lists each date and 09:30–14:30 hours. [Operator schedule](https://www.goodapples.london/markets) | Strong Hounslow farmers-market candidate. More dates may be added; do not infer August onwards. |
+| Folk & Bespoke Artisan Craft Market — Upminster | 28 February, 9 May, 18 July, 12 September, 10 October, 14 November and 12 December 2027; New Windmill Hall, Upminster, RM14 2QH | The organiser's 2027 trader-application page lists these dates and 10:00–15:00; it says this is a definite request to book for stallholders, but also reserves the right to cancel. A market directory independently lists the same dates and free entry. [Organiser 2027 schedule](https://www.folkandbespoke.com/2027-apply-now/) · [Venue-specific organiser form](https://www.folkandbespoke.com/the-new-windmill-hall-upminster-application-form-2027/) · [Independent visitor listing](https://pedddle.com/market/folk-bespoke-artisan-craft-market-at-the-new-windmill-hall/) | Promising Havering market-series candidate. The organiser page is trader-facing rather than a complete visitor announcement; confirm each event is publicly advertised and still proceeding before adding. |
+| Hillingdon at 60 | 4 September 2026–30 September 2027; Hillingdon Council venue / local heritage programme | Hillingdon Council lists a free exhibition with the full date range. [Council event listing](https://pre.hillingdon.gov.uk/events?filterList=Apply+filter&location=55&period=full) | Date-specific ongoing exhibition that includes 2027. Verify the exact public venue, visiting days and opening hours before deciding whether the calendar should list it as a multi-day exhibition. |
+
+### 10.2 Recurring market networks requiring date-specific 2027 confirmation
+
+| Operator / market | Locations and published recurrence | Evidence status |
+|---|---|---|
+| Eltham Producers' Market | Passey Place, Eltham High Street, SE9 5DA; second and fourth Saturday monthly except December, 10:00–15:00. First market of each month also has community stalls and free arts/crafts. | Royal Borough of Greenwich publishes the operator, address, recurrence and hours. It does not publish individual 2027 dates. [Council directory](https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market) |
+| The Producers Markets / CC Events | Severndroog Castle (Shooters Hill), Lesnes Abbey (Belvedere), Danson House (Bexleyheath) and Royal Arsenal (Woolwich). The operator gives monthly recurrence rules, market contents and its 2026 dated calendar. | Operator's official page and 2026 leaflet provide a strong source network, but the page checked still carries 2026 dates. Do not generate 2027 dates from the recurrence rules. [Operator market portfolio](https://www.theproducersmarkets.co.uk/events) |
+| Greenwich Peninsula Winter Market | Greenwich Peninsula; 7 November 2026–3 January 2027 according to Visit Greenwich's event calendar. | Cross-year market lead. Verify the organiser's own listing, public visitor dates and exact 2027 opening days before deciding whether to add a 2027 portion. [Visit Greenwich calendar](https://www.visitgreenwich.org.uk/whats-on/events-calendar) |
+| Folk & Bespoke wider portfolio | Upminster is in Havering; other listed 2027 locations include places outside Greater London. | Do not treat every organiser location as London. Filter by exact borough/postcode and verify public event status. |
+
+### 10.3 Borough-level cultural programme leads
+
+- **Royal Docks Originals (Newham):** Royal Docks' official 13 October 2026 announcement confirms a free, month-long biennial festival returning in autumn 2027 across the Royal Docks, with arts, installations, performances and a major outdoor dance commission. Exact month dates and the full public programme are not yet published. [Royal Docks announcement](https://www.royaldocks.london/articles/royal-docks-originals-returns-for-2027).
+- **Hillingdon heritage:** the council's events portal is a useful venue and exhibition source, and the Hillingdon at 60 exhibition demonstrably crosses into 2027. The page currently has few other 2027 entries, so investigate Manor Farm, Battle of Britain Bunker, Ruislip Lido and local town-centre sources separately.
+- **Havering:** the official Havering London what's-on portal surfaces fairs, craft markets, heritage venues and community events, but the page checked mainly showed 2026 items. Combine it with organiser calendars such as Folk & Bespoke and New Windmill Hall rather than relying on the portal alone.
+- **Hounslow:** Good Apples is a valuable independent operator with several dated 2027 market events at Brentford Project and Boston Manor Park. The council's inHounslow portal and Gunnersbury/Chiswick House calendars remain separate source routes.
+- **Greenwich:** Visit Greenwich provides a useful venue and neighbourhood event calendar covering Greenwich, Woolwich, Eltham, Charlton, Blackheath and the Peninsula. Its 2026–27 listings include year-boundary events; individual organiser pages should be followed before adding.
+- **Bexley and Greenwich:** CC Events / The Producers Markets is a cross-borough operator with multiple park, heritage-site and high-street markets. Its recurrence network could reveal a significant number of market dates once the 2027 calendar is published.
+
+### 10.4 Coverage updates
+
+- **Hounslow:** upgraded with multiple date-specific 2027 market events at Brentford and Boston Manor.
+- **Havering:** upgraded with an organiser-published Upminster artisan-market schedule, still requiring visitor-facing confirmation.
+- **Hillingdon:** upgraded with the free Hillingdon at 60 exhibition running through September 2027.
+- **Greenwich:** Eltham Producers' Market recurrence and CC Events' multi-venue market portfolio added to the source register; individual 2027 dates remain unconfirmed.
+- **Bexley:** CC Events' Danson House and Lesnes Abbey market network added for follow-up; current dated calendar remains 2026.
+- **Newham:** Royal Docks Originals added as a confirmed autumn 2027 festival programme with exact dates pending.
