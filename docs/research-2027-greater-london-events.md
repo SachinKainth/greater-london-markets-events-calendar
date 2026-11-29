@@ -514,3 +514,51 @@ Alexandra Palace's official 2027 what's-on calendar is a substantial primary sou
 - **Sutton:** the council's event portal surfaced a Carshalton exhibition running 4 December 2026–6 March 2027 at Honeywood Museum. It is a useful year-boundary venue lead, but not a newly announced 2027 event and requires checking against the calendar's inclusion rules for exhibitions. [Sutton Libraries event listing](https://events.sutton.gov.uk/event?id=392449)
 
 This pass improves several weak areas but does not complete borough coverage. In particular, Barking and Dagenham, Brent, Hammersmith and Fulham, Sutton and multiple neighbourhoods within Haringey and Waltham Forest still need deeper organiser-level research.
+
+
+## 15. Targeted tenth-pass findings — Brent, Sutton, Hammersmith & Fulham and Waltham Forest
+
+### 15.1 Brent — additional date-published council events
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| Carnival de Livros | 13 February 2027, 12:00–16:00; Harlesden Library, Craven Park Road, NW10 8SE | Brent Council publishes a free, all-ages carnival-themed programme celebrating Brazilian culture, with textile craft activity, STEM activities and capoeira. [Brent Council event page](https://www.brent.gov.uk/libraries-arts-and-heritage/libraries/library-events/carnival-de-livros-har) | Date, time, venue, free access and public drop-in status confirmed. It is a library cultural event rather than a market/fair; retain as a scope-review candidate, not an automatic calendar addition. |
+| Wembley Park Antiques & Vintage Market | 4 April 2027; Canada Lane, off First Way, Wembley, HA9 0QA | Wembley Park's official venue page and the organiser's own site both publish the next event date, venue and market format. The organiser lists trade entry from 08:00 and public entry from 10:00; the venue page gives public hours 10:00–15:00 and online free-ticket / £5 door-entry details. [Wembley Park venue listing](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/) · [Organiser](https://wembleyantiquesmarket.com/) | Strong, date-specific antiques/vintage fair candidate. Check against existing calendar entries and confirm whether the market series already has a 2027 event record before proposing an addition. |
+
+### 15.2 Brent — year-boundary heritage exhibition
+
+The Kilburn High Road Project Exhibition is listed by Brent Council at Brent Museum, Willesden Green Library Centre, from 2 December 2026 to 30 May 2027. The exhibition presents community heritage work and the culmination of a multi-year local project. [Brent Council exhibition page](https://brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/the-kilburn-high-road-project-exhibition)
+
+This is a council-published exhibition whose run includes 2027, but it is not a newly announced 2027 event. Confirm regular public opening days/hours and decide whether a long-running local-history exhibition meets the calendar's event-selection policy before adding it.
+
+### 15.3 Hammersmith & Fulham — source-network findings, no new 2027 fair date confirmed
+
+- **Fulham Palace:** its official events calendar currently exposes upcoming 2026 events, including the Christmas Fair, but no 2027 public fair date was visible in this pass. The Palace's annual Go Green Fest is a relevant garden/biodiversity/community-festival source to monitor; the page checked describes the event but does not establish a 2027 date. [Palace events calendar](https://www.fulhampalace.org/whats-on/events/) · [Go Green Fest](https://www.fulhampalace.org/whats-on/events/go-green-fest/)
+- **Council-operated markets:** a council policy report lists North End Road (Monday–Saturday), Lyric Square (Wednesday–Friday) and Wood Lane (Monday–Friday) as regular markets. These are standing markets, not discrete dated 2027 events. The report also notes that the council licenses street trading at events and festivals, which is a useful route for identifying future seasonal markets. [LBHF council report](https://democracy.lbhf.gov.uk/documents/g7928/Public%20reports%20pack%2021st-Jul-2025%2019.00%20The%20Economy%20Arts%20Sports%20and%20Public%20Realm%20Policy%20and%20Acc.pdf?T=10)
+- **Community Christmas Festival:** a council decision record describes a borough-wide 2026 programme of public art, festive lighting, markets and community switch-ons. It is evidence of a recurring source/programme, not evidence of a 2027 date. [Council decision record](https://democracy.lbhf.gov.uk/mgIssueHistoryHome.aspx?IId=83238&Opt=0)
+
+**Coverage assessment:** Hammersmith & Fulham remains a low-coverage borough for date-specific 2027 qualifying events. Do not extrapolate the 2026 Christmas programme or annual Go Green Fest into 2027.
+
+### 15.4 Sutton — source-network findings and year-boundary exhibition
+
+- **Honeywood Museum / Sutton Libraries:** the official listing for *The Pubs of Carshalton — A Crawl Through Their Histories* gives a public exhibition run of 4 December 2026–6 March 2027, with no booking required. It is a year-boundary local-history exhibition, not a new 2027 programme. [Sutton Libraries listing](https://events.sutton.gov.uk/event?id=392449)
+- **Carshalton Water Tower:** the volunteer-run attraction says it will reopen after Easter 2027, but its full 2027 season will be announced in the New Year. Its events page describes the usual seasonal openings and occasional ticketed events, but no exact 2027 public event dates are yet confirmed. [Visitor information](https://carshaltonwatertower.co.uk/visit.html) · [Official events page](https://carshaltonwatertower.co.uk/events.html)
+- **Carshalton Frost Fair:** the official Sutton Libraries listing confirms the 2026 fair's market, craft stalls, farmers' market, food and music. It is a useful organiser/venue lead for a 2027 recheck, but no 2027 date was published in this pass. [2026 event listing](https://events.sutton.gov.uk/event?id=392273)
+
+**Coverage assessment:** Sutton remains low for date-specific 2027 markets and fairs. Prioritise Carshalton, Wallington, Cheam and the town-centre/BID network when the 2027 seasonal programme is published.
+
+### 15.5 Waltham Forest — council calendar gives date-specific market evidence
+
+The borough council's own events listings include **Walthamstow Sunday Market** and **Walthamstow Farmers' Market** on Sunday 24 January 2027, and a later listing includes **Lloyd Park Saturday Market** and **Wood Street weekly Indoor Market** on Saturday 13 February 2027. The council also lists Walthamstow weekly market dates during January and February 2027. [Council events listing, 24 January](https://www.walthamforest.gov.uk/events?dates=choose&end=&events_category=All&events_location=All&page=809&start=2022-06-06) · [Council events listing, 13 February](https://www.walthamforest.gov.uk/events?dates=choose&end=&events_category=All&events_location=All&page=899&start=2022-05-31)
+
+These are date-specific council-published occurrences and strengthen the borough's 2027 market evidence. They are regular local markets rather than necessarily special one-off events. Compare them against the calendar's recurring-market inclusion policy; do not create a full-year series from only these individual listings.
+
+### 15.6 Coverage updates and unresolved gaps
+
+- **Brent:** upgraded with one confirmed free public cultural event in Harlesden and a strong date-published antiques/vintage market at Wembley Park. The Kilburn heritage exhibition is a year-boundary lead. Continue investigating Harlesden, Kilburn, Willesden, Kingsbury and Wembley Park.
+- **Hammersmith & Fulham:** source mapping improved through Fulham Palace and council markets/licensing, but no 2027 fair date was confirmed. Keep this borough explicitly low-coverage.
+- **Sutton:** source mapping improved through Honeywood Museum, Sutton Libraries, Carshalton Water Tower and the 2026 Frost Fair. No new standalone 2027 fair date was confirmed; await the 2027 season and organiser announcements.
+- **Waltham Forest:** upgraded with council-published 2027 occurrences for Walthamstow, Lloyd Park and Wood Street markets. The event-selection policy must decide whether these standing markets warrant individual calendar entries.
+- **Barking and Dagenham:** the Ramadan Bazaar remains the strongest confirmed candidate from the previous pass; broader neighbourhood and organiser coverage is still thin.
+
+This tenth pass improves evidence quality in Brent and Waltham Forest and documents the official source networks in Sutton and Hammersmith & Fulham. It does not complete the borough audit.
