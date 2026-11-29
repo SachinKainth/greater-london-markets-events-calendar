@@ -474,3 +474,43 @@ This is not safe to treat as date-confirmed. Keep it as a high-priority lead and
 - **Enfield:** add Capel Manor Heavy Horse and Country Show (6 June) and Classic and Vintage Car Show (5 September) as date-published venue events.
 - **Hounslow:** add Chiswick Book Festival (8–13 September) as a date-confirmed local cultural-festival lead; Bedford Park Festival and Brentford Canal Festival remain unconfirmed for 2027.
 - **Barnet:** East Barnet Festival is confirmed for 3–4 July. Barnet Medieval Festival is a high-priority lead with conflicting dates (11 June versus 12–13 June) and needs direct organiser confirmation.
+
+
+## 14. Targeted ninth-pass findings — Haringey, Westminster and Waltham Forest source networks
+
+### 14.1 Additional date-published primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| St Patrick's Festival 2027 | 14 March, 12:00–18:00; Trafalgar Square, Westminster | The Greater London Authority's official events calendar publishes the date, time, venue and free admission. [City Hall events calendar](https://www.london.gov.uk/events) | Date and public access confirmed. Review taxonomy fit: city-wide cultural festival, not a market-led event. |
+| Vaisakhi on the Square 2027 | 17 April, 12:00–18:00; Trafalgar Square, Westminster | The GLA publishes the date, time, venue and free admission. [City Hall events calendar](https://www.london.gov.uk/events) | Date and public access confirmed. Check whether the final programme includes public stalls/market activity; otherwise retain as a cultural-festival lead pending scope decision. |
+| Eid on the Square 2027 | 22 May, 12:00–18:00; Trafalgar Square, Westminster | The Mayor's official event page describes a free celebration with live performances, arts and culture, family activities, community stalls and food. [Official event page](https://www.london.gov.uk/events/eid) | Strong public-festival candidate; date, hours, venue and free access confirmed. |
+| Black On The Square 2027 | 4 September, 12:00–18:00; Trafalgar Square, Westminster | The GLA's official events calendar publishes date, time, venue and free entry. A GLA event page describes food, craft traders, workshops and family activities; a GLA procurement brief independently specifies the 2027 date. [City Hall events calendar](https://www.london.gov.uk/events) · [2026 event page and 2027 procurement evidence](https://www.london.gov.uk/events/black-square-2026) · [GLA disclosure](https://www.london.gov.uk/who-we-are/governance-and-spending/sharing-our-information/foi-disclosure-log/foi-black-square-aug-2026) | Strong public market/festival candidate. The 2027 date is supported by the GLA calendar and procurement record; verify the 2027 public programme when published. |
+| Kaleidoscope Festival | 10 July; Alexandra Palace Park, Haringey | Alexandra Palace publishes the date, 13:00 gate opening and 22:30 finish, describing a public music, comedy, culture and family festival. [Venue / organiser](https://www.alexandrapalace.com/whats-on/kaleidoscope-festival-2/) | Date, venue and visitor hours confirmed. Review category fit; it is a broad public festival rather than a market or exhibition. |
+| Fresh: Art Fair — visitor detail cross-check | 28–31 January; Alexandra Palace, Haringey | The venue's dedicated visitor page publishes day-by-day doors/opening and closing times, ticket information and public admission. [Venue visitor information](https://www.alexandrapalace.com/whats-on/fresh-art-fair/) | Already recorded in the candidate register; this strengthens the visitor-hours evidence. Do not duplicate it. |
+
+### 14.2 Local market source network — Waltham Forest
+
+Waltham Forest Council's market directory provides a useful official source map for future event-specific checks:
+
+- **Walthamstow Farmers' Market:** Town Square / upper Walthamstow High Street, E17 7JN; Sundays, 10:00–14:00, with 20+ stalls. The council page describes the standing weekly pattern but does not publish a specific 2027 event date. [Council market page](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market)
+- **Walthamstow Market:** established street market on Walthamstow High Street, operating Tuesday–Saturday. It is a permanent market rather than a discrete dated event and should not be added as an annual event entry. [Council market page](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market)
+- **Walthamstow Flea Market:** the council says Truman's Social Club hosts it twice a year and links to the Hackney Flea organiser. No specific 2027 dates were confirmed in the council listing. [Council other-markets page](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/other-markets)
+
+These are valuable recurring-market and organiser leads, not date-confirmed 2027 additions. Follow the operator's own event calendar and verify the venue-specific dates before proposing entries.
+
+### 14.3 Haringey venue-portfolio coverage
+
+Alexandra Palace's official 2027 what's-on calendar is a substantial primary source for Wood Green and the wider Haringey area. In addition to Fresh: Art Fair and Kaleidoscope Festival, it lists a wide programme of performances, sporting fixtures and seasonal attractions. Most of those listings are outside the current calendar's market/fair/exhibition remit and should not be included merely because they have dates. The venue calendar should remain a standing source for future public exhibitions, fairs, craft events and family festivals. [Alexandra Palace 2027 calendar](https://www.alexandrapalace.com/whats-on/)
+
+### 14.4 Coverage updates and remaining gaps
+
+- **Westminster:** materially upgraded through a primary-source GLA programme, with St Patrick's Festival, Vaisakhi on the Square, Eid on the Square and Black On The Square now date-published. The Royal Academy Summer Exhibition and other Westminster candidates remain in earlier sections.
+- **Haringey:** upgraded through Alexandra Palace's 2027 venue calendar and the confirmed Kaleidoscope Festival; Fresh: Art Fair visitor hours were cross-checked. Further work is still needed across Tottenham, Wood Green, Muswell Hill, Crouch End and local market/community organisers.
+- **Waltham Forest:** upgraded from a low-confidence general lead to an official council market-source network covering Walthamstow Farmers' Market, Walthamstow Market and the twice-yearly flea market. No new specific 2027 market date was confirmed in this pass.
+- **Hammersmith and Fulham:** still requires direct 2027 checks with Fulham Palace, Hammersmith BID, North End Road, Parsons Green and local market organisers. General area guides and trader-application calendars are discovery leads, not date confirmation.
+- **Barking and Dagenham:** the East London Bazaar public event page confirms a free Ramadan Bazaar on 16 January 2027 at Barking Sporthouse and Gym, Dagenham, 11:00–18:00. This cross-checks the earlier exhibitor-page lead and upgrades it to a date/time/access-confirmed candidate. [Public event page](https://eastlondonbazaar.co.uk/events/)
+- **Brent:** no additional qualifying date-confirmed 2027 public market/fair was established in this pass. Continue with Wembley Park, Harlesden, Kingsbury, Kilburn and Brent Council/BID sources rather than treating stadium event days as community fairs.
+- **Sutton:** the council's event portal surfaced a Carshalton exhibition running 4 December 2026–6 March 2027 at Honeywood Museum. It is a useful year-boundary venue lead, but not a newly announced 2027 event and requires checking against the calendar's inclusion rules for exhibitions. [Sutton Libraries event listing](https://events.sutton.gov.uk/event?id=392449)
+
+This pass improves several weak areas but does not complete borough coverage. In particular, Barking and Dagenham, Brent, Hammersmith and Fulham, Sutton and multiple neighbourhoods within Haringey and Waltham Forest still need deeper organiser-level research.
