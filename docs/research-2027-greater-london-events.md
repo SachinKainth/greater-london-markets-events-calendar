@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 13  
+**Research status:** In progress — discovery pass 14  
 **Last updated:** 29 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -602,7 +602,7 @@ The organiser's official London pages now publish all three 2027 London editions
 |---|---|---|---|
 | Battersea Spring | 3–7 March 2027 | Evolution London, Battersea Park | Already represented in the 2027 schedule. |
 | Hampstead | 5–9 May 2027 | Lower Fairground Site, Hampstead Heath | Already represented in the 2027 schedule. |
-| Battersea Autumn | 13–17 October 2027 | Evolution London, Battersea Park | The current 2027 calendar data inspected contains Battersea Spring and Hampstead entries, but no Battersea Autumn entry. This is a likely omission to validate during the candidate-to-calendar reconciliation. |
+| Battersea Autumn | 13–17 October 2027 | Evolution London, Battersea Park | Already represented in the current 2027 calendar as `affordableArtFair` entries from 13–17 October, with the correct event name and location. No addition is required. |
 
 Sources: [organiser's London portfolio](https://affordableartfair.com/london/) · [Battersea Spring](https://affordableartfair.com/fairs/london-battersea-spring/) · [Hampstead](https://affordableartfair.com/fairs/london-hampstead/) · [Battersea Autumn](https://affordableartfair.com/fairs/london-battersea-autumn/).
 
@@ -613,7 +613,7 @@ The organiser has confirmed all three date ranges. 2027 visitor opening hours ar
 - **Southwark:** upgraded materially through date-specific 2027 schedules for Bermondsey Antique Market and Go East at Maltby Street. Both sources are publicly contributed council listings, so direct operator verification remains necessary. Continue neighbourhood coverage beyond Bermondsey.
 - **Richmond upon Thames:** additional leads for The Rotary Fair and BCA Barnes Fair have exact 2027 dates and hours on the tourism portal; primary organiser confirmation remains outstanding.
 - **Twickenham / Strawberry Hill:** the inaugural Festival of the Gothic Imagination is confirmed for 21–23 May and includes a named retail-fair component; category fit requires review.
-- **Wandsworth / Battersea:** Affordable Art Fair's Battersea Autumn edition is officially dated 13–17 October 2027 and appears absent from the current calendar data. This should be checked in the final candidate-to-calendar reconciliation.
+- **Wandsworth / Battersea:** Affordable Art Fair Battersea Autumn (13–17 October) is already present in the current 2027 calendar. The initial suspected gap was a false positive and has been corrected.
 - **Redbridge:** the council's Hainault Forest monthly market launch is evidenced for November 2026 only. No 2027 dates were published on the page checked; do not infer a 2027 monthly schedule.
 - **Cross-London operator monitoring:** the Go East operator's current website has a separate 23 January 2027 Go East Vintage & Creatives Market at Eastway Baths, Hackney Wick, free entry, 14:00–19:00. This is a new date-specific organiser lead for Hackney, distinct from the Maltby Street weekly market. [Operator event page](https://www.goeast.uk/). Verify whether it meets the calendar's market/fair scope and compare it with existing Hackney Wick entries before proposing it.
 
@@ -745,3 +745,46 @@ The daytime markets are described as curated vintage, furniture, homeware, art a
 - **Scope:** these specialist fairs fit the current Fairs, Markets or Pop-ups categories more directly than many general cultural festivals. Preserve the distinction between public ticketed markets and trade-only previews.
 
 This thirteenth pass identifies a confirmed City Christmas market, multiple specialist vintage fairs and a specialist collectors' fair. The current calendar has not yet been modified; all additions remain in the research/reconciliation phase.
+
+
+## 19. Candidate-to-calendar reconciliation and fourteenth-pass specialist-fair findings
+
+### 19.1 Corrections from direct comparison with the current 2027 data
+
+A fresh line-by-line comparison against `js/data/2027/calendar.js` corrects two apparent gaps from earlier discovery notes:
+
+- **Affordable Art Fair — Battersea Autumn:** already present for 13–17 October 2027 under `affordableArtFair`, with the event name “Affordable Art Fair – Battersea Autumn” and Evolution London / Battersea Park location. It is not missing.
+- **Kensington Antiques Fair:** already present on 30 May 2027 under `kensingtonAntiques`. The organiser's own site independently confirms that date, Kensington Town Hall, general visitor entry from 10:30 and closing at 15:30. [Organiser](https://kensingtonantiquesfair.co.uk/). No duplicate should be created.
+
+Other useful checks:
+- **Treasure House Fair:** the 23–29 June 2027 run is already represented in the calendar.
+- **Adams Antiques Fairs:** the 2027 calendar already contains the organiser's published 11 dates (24 January, 28 February, 21 March, 18 April, 16 May, 13 June, 4 July, 12 September, 3 October, 7 November and 12 December). [Organiser's 2027 dates](https://www.adamsantiquesfairs.com/fair-dates). This is a positive validation, not a new series.
+- **The Decorative Fair / LARTA:** LARTA runs 19–24 January 2027 at The Decorative Fair. The Decorative Fair's own page says LARTA is hosted on the Winter Fair's mezzanine, as a specialist section of the same fair. [Decorative Fair Winter page](https://decorativefair.com/winter-fair/) · [LARTA organiser](https://larta.net/). Treat it as a component/feature of the existing Decorative Fair event, not a separate calendar entry, unless the product deliberately models co-located sub-fairs.
+
+This correction matters: candidate discovery and candidate-to-calendar reconciliation are separate activities. A date found in a fresh search result is not a calendar gap until the full date and event record have been checked.
+
+### 19.2 London Antique & Vintage Textile Fair — new Chelsea candidate
+
+The Textile Society's official event page lists its **London Antique & Vintage Textile Fair** for **17 October 2027, 10:00–16:30**, at **Chelsea Old Town Hall, King's Road, SW3 5EE**. Priority / trade / Textile Society member entry starts at 10:00; general visitor and student entry starts at 11:30. Tickets are listed at £5–£15. The fair covers vintage fashion, antique textiles and costume, rugs, furnishings, accessories, books and ephemera. [Textile Society event page](https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2).
+
+This is a strong date-specific specialist-fair candidate in Kensington and Chelsea. It is distinct from Frock Me! Chelsea, despite sharing Chelsea Old Town Hall as a venue, and distinct from Affordable Art Fair Battersea Autumn, which runs on the same date at a different venue. The source page was protected from direct page extraction during this check, but its indexed event record exposed the date, hours, ticket range, venue and organiser; recheck the organiser page before calendar implementation.
+
+### 19.3 Further source-level checks and exclusions
+
+- **Kensington Antiques Fair:** organiser date and public hours corroborate the existing 30 May entry. Do not duplicate.
+- **Adams Antiques Fairs:** the full organiser date list matches the calendar's 11 entries. No missing dates were found in this comparison.
+- **Treasure House Fair:** official 23–29 June dates match the existing seven-day series.
+- **LARTA:** distinct specialist content, but physically and operationally part of the Decorative Fair Winter event. Keep one calendar listing unless a deliberate sub-event presentation is introduced.
+- **Guildhall Christmas Market:** remains a genuinely new City of London candidate for 13–14 December 2027.
+- **London Antique & Vintage Textile Fair:** remains a new candidate for 17 October 2027, pending final source recheck and comparison against the event catalogue.
+
+### 19.4 Reconciliation quality improvement
+
+The final audit should explicitly distinguish:
+1. A newly discovered event that is absent from the calendar.
+2. A newly discovered date or source that confirms an existing calendar entry.
+3. A sub-event or specialist section already contained within a larger calendar entry.
+4. A possible duplicate or co-located event whose relationship is not yet clear.
+5. A false positive created by incomplete searching or a partial read of the calendar file.
+
+This prevents both missed events and unnecessary duplicate entries. The report remains research-only; no calendar data has been changed.
