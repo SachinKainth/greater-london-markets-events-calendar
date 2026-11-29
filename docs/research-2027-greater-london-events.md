@@ -284,3 +284,43 @@ The pass-1 matrix should now be read with these updates:
 - **Tower Hamlets:** remains partial, with the Cemetery Park Summer Fair and borough-wide market directory.
 
 These are improvements in discovery and source coverage, not proof that each borough has been comprehensively audited.
+
+
+## 9. Targeted fourth-pass findings — London-wide and seasonal programmes
+
+### 9.1 Date-published primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| London Lunar New Year Fair 2027 | 16–17 January; Woolwich Works, The Fireworks Factory, 11 No. 1 Street, SE18 6HD | Urban Garden Fair publishes the dates, venue, 100+ East Asian-themed stalls, food, crafts, cultural activities and live performances. It lists advance and door admission prices. [Organiser](https://urbangardenfair.com/) | Strong curated market/fair candidate for Greenwich. Confirm the venue's own 2027 event listing and public ticket terms when available. |
+| Canary Wharf Winter Lights 2027 | 19–30 January; Canary Wharf, Tower Hamlets | Canary Wharf Group's press release publishes the dates and theme RE(IMAGINE), describing a free open-air light-art festival across the district. The artist line-up is due in January 2027. [Organiser / Canary Wharf Group](https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/) | Strong temporary-public-art candidate. Dates and free public access confirmed; installation list and precise visitor information pending. |
+| Southbank Centre Winter Light | 25 November 2026–10 January 2027; Southbank Centre Riverside Terrace, SE1 8XX | Southbank Centre's official page lists a free outdoor exhibition of light artworks through 10 January 2027. [Venue / organiser](https://www.southbankcentre.co.uk/whats-on/winter-light/) | Candidate spanning the year boundary. Review whether to represent only the 2027 portion (1–10 January) and how to handle a programme that begins in 2026. |
+| Clockstock 2027 | 29 May, 12:00–22:30; Barking Park, IG11 8TA | The event's official site publishes the date, location, ticket sales and programme. It explicitly says the event is subject to licence and the bill may change. [Organiser](https://clockstockfestival.co.uk/) | Date-published but conditional. Do not treat as fully secured until licensing/park approval is confirmed. Also review taxonomy: this is a large music festival rather than a market or conventional fair. |
+
+### 9.2 Seasonal programmes that remain unconfirmed or require careful treatment
+
+- **Lambeth Country Show:** third-party listings describe a possible June 2027 return but still show the date as TBA. The official site does not currently publish a confirmed 2027 date. The show did not take place in 2026 after Lambeth Council cited funding and event-management constraints. Do not add a 2027 occurrence unless the organiser/council publishes a clear confirmation. [Official show site](https://www.lambethcountryshow.co.uk/) · [Council explanation of 2026 cancellation](https://love.lambeth.gov.uk/lambeth-new-approach-to-brockwell-park-events-programme-proposed/).
+- **Parsons Green Fair:** the organiser's page describes the annual family fair and currently displays “Saturday 4th of July” without a year. Event Traders says the 2027 date is expected in July and describes the traditional first-Saturday pattern, but does not confirm the exact date. Keep as recurrence-only until the organiser publishes a year-specific date. [Organiser](https://www.parsonsgreenfair.org/).
+- **Streatham Common Kite Day:** the official page still publishes the 2026 date only. The 2027 month shown by event-trader discovery sites is not a confirmed date.
+- **London's central Chinese New Year celebration:** VisitLondon says the 2027 programme and exact date are still to be confirmed. The calendar should not infer the event date from Lunar New Year itself. This is separate from the confirmed London Lunar New Year Fair at Woolwich Works and the confirmed National Maritime Museum event in Greenwich.
+- **Wanstead Market:** a local guide has calculated 2027 first-Sunday dates from the recurrence rule and explicitly warns that Ace Events has not confirmed those dates. Keep the dates as expected only; the organiser's standing monthly pattern is not date-specific evidence.
+- **Lambeth Country Show and other major park festivals:** check council licensing, park approvals and organiser funding status before treating an announced or expected date as secure.
+
+### 9.3 Additional source and taxonomy implications
+
+The fourth pass reinforces that the research scope includes more than market stalls:
+- Temporary public art and light trails: Canary Wharf Winter Lights and Southbank Centre Winter Light.
+- Seasonal cross-cultural markets: London Lunar New Year Fair at Woolwich Works.
+- Large music/public festivals: Clockstock, subject to licensing.
+- Historic or recurring public festivals whose 2027 status is uncertain: Lambeth Country Show.
+
+These are useful discoveries, but they expose the same taxonomy decision identified in pass 1. They should remain in the candidate register until the project decides which public festivals and temporary exhibitions belong in the calendar's visitor-facing scope.
+
+### 9.4 Coverage-matrix updates
+
+- **Greenwich:** add the London Lunar New Year Fair at Woolwich Works (16–17 January) to the confirmed-date candidate register.
+- **Tower Hamlets:** add Canary Wharf Winter Lights (19–30 January) as a confirmed public-art programme.
+- **Southwark:** add Southbank Centre Winter Light as a 2026–27 exhibition with a 1–10 January 2027 portion; decide year-boundary representation.
+- **Barking and Dagenham:** add Clockstock (29 May) as a date-published, licence-conditional lead.
+- **Lambeth:** do not add Lambeth Country Show; 2027 remains TBA and the 2026 cancellation makes organiser confirmation essential.
+- **Hammersmith and Fulham:** Parsons Green Fair remains a recurrence-only lead; no year-specific 2027 date has been confirmed.
