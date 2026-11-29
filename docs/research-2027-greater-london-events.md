@@ -233,3 +233,54 @@ Do not silently repair these errors or treat the malformed entry as confirmed. A
 3. Verify all Irvin Leisure proposed funfair listings with the relevant parks/authorities.
 4. Continue borough-level discovery in Bromley, Sutton, Lambeth, Brent and Haringey using the newly identified official portals and venue portfolios.
 5. Revisit annual programmes that have not yet announced 2027 dates, including Go Green Fest, Carshalton Festival, Cheam Charter Fair, Emerge East, London Open Gardens and Open House Festival.
+
+
+## 8. Targeted third-pass findings — 29 November 2026
+
+### 8.1 Additional primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| New Addington Carnival | 12–13 June; Milne Park, New Addington, CR0 0BE | The carnival's own website publishes both 2027 dates and venue, and describes a yearly event with funfair, performances, procession and talent competition. [Organiser](https://newaddingtoncarnival.co.uk/) | Confirmed dates. The site still has much of the 2026 programme content, so obtain the 2027 programme and public access details when available. |
+| Wembley Park Antiques & Vintage Market | 4 April; Canada Lane, off First Way, Wembley, HA9 0QA | The organiser publishes the 2027 date and public entry from 10:00; Wembley Park's own event page confirms that 4 April 2027 is the next date after the November 2026 launch. [Organiser](https://wembleyantiquesmarket.com/) · [Wembley Park venue](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/) | Strong specialist antiques/vintage fair candidate for Brent. The 2027 public closing time and admission terms are not yet stated; do not copy the November 2026 hours/pricing. |
+| West Norwood Feast | First Sunday, April–December; West Norwood High Street, Lambeth | The organiser describes a volunteer-run street-market festival with about 100 stalls across three hubs, food, craft, independent designers, live entertainment and family activities. [Organiser](https://westnorwoodfeast.com/) | Strong recurring market/festival source, but the 2027 individual dates have not been published. Treat the recurrence as a pattern, not date confirmation. |
+
+### 8.2 New and strengthened source networks
+
+| Borough | Source / discovery | Findings and treatment |
+|---|---|---|
+| Croydon | [New Addington Carnival](https://newaddingtoncarnival.co.uk/) | Organiser has published 12–13 June 2027 at Milne Park. A recent local report describes funding pressure and a crowdfunding appeal, so continue to monitor whether the event proceeds; do not treat the published date as a guarantee against cancellation. |
+| Brent | [Wembley Park Antiques & Vintage Market](https://wembleyantiquesmarket.com/) and [Wembley Park What's On](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/) | A new 2027 antiques/vintage fair is announced for 4 April. The venue page explicitly distinguishes it from the discontinued midweek Wembley Park Antiques Market, for which stale listings remain online. |
+| Lambeth | [West Norwood Feast](https://westnorwoodfeast.com/) and [Streatham Common Kite Day](https://www.streathamkiteday.org.uk/) | Feast's organiser confirms a first-Sunday April–December recurrence and rich market/festival content, but not 2027 individual dates. Kite Day's official page still announces 2026 only; 2027 is a follow-up lead, not a confirmed event. |
+| Sutton | [FeastyFest](https://feastyfest.co.uk/getting-here/) and [Cheam Charter Fair](https://cheamcharterfair.org.uk/) | FeastyFest's organiser confirms 11–12 September 2027 at Cheam Park. Cheam Charter Fair's official site still shows the 2026 date; its historic charter date must not be used to infer the 2027 event date. |
+| Bromley | [Bromley Parks events](https://bromleyparks.co.uk/events/) and [MyBromley events](https://mybromley.co.uk/events) | Both are useful borough-wide source directories. Crystal Palace Park Trust has a 2027 event/experiences tender, but this is an invitation for future event proposals, not evidence of a specific new public event. Monitor the awarded programme. |
+| Haringey | [Alexandra Palace 2027 calendar](https://www.alexandrapalace.com/whats-on/?y=2027-1) | Fresh: Art Fair is a strong public art-fair candidate. Other events at the Palace are primarily concerts, sport and performances; do not automatically include all venue programming. |
+| Enfield | [Whitewebbs Museum of Transport](https://www.whitewebbsmuseum.co.uk/enfield-pageant-of-motoring/enfield-pageant-of-motoring), [Forty Hall](https://www.fortyhallestate.co.uk/whats-on/) and the Hackney Flea organiser's Drumsheds listings | Enfield Pageant is confirmed. Forty Hall is a valuable recurring source for craft markets and seasonal fairs, but the page checked showed 2026 events only. Drumsheds flea dates need location/borough and individual event confirmation. |
+| Bexley | [Hall Place & Gardens](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/) and [Haddon Events](https://www.haddonevents.co.uk/20262027-dates.html) | Both publish 2027 dates for relevant markets/fairs. The Council's Broadway Stage is a pipeline for curated community performances rather than a single event. |
+
+### 8.3 Additional discovery leads not yet ready for calendar consideration
+
+- **Brockley Max**, **Dulwich Festival**, **Park Rock Richmond**, **Streatham Kite Day** and other local festivals appear in cross-London discovery listings with expected or date-specific 2027 references. Their primary organiser pages/programmes must be checked before treating them as confirmed candidates.
+- **Crystal Palace Park** is actively seeking 2027 event partners. This may produce new public events, but the tender itself is not an event announcement.
+- **West Norwood Feast** has a well-evidenced standing recurrence. The 2027 calendar should wait for date-specific organiser confirmation rather than calculate each first Sunday from the rule.
+- **Bromley Charter Market** is an established weekly market; its council page is useful for understanding local market coverage, but routine trading days are not automatically new one-off calendar events.
+- **Cheam Charter Fair** and **Streatham Common Kite Day** remain on the follow-up list because their official pages still show 2026 details.
+- **New Addington Carnival** is date-published by the organiser, but local reporting has raised concerns about funding. Monitor the organiser's status updates and do not infer cancellation or certainty from third-party commentary.
+
+### 8.4 Coverage-matrix corrections
+
+The pass-1 matrix should now be read with these updates:
+
+- **Barking and Dagenham:** upgraded from low coverage to partial — Ramadan Bazaar is date-published at Barking Sporthouse and Gym, Dagenham.
+- **Bexley:** upgraded to partial with Hall Place Farmers Market and Crook Log Antique & Collectors Fair 2027 dates.
+- **Brent:** upgraded to partial with Wembley Park Antiques & Vintage Market on 4 April 2027 and the Council's Culture Splash source.
+- **Croydon:** upgraded to partial with New Addington Carnival on 12–13 June 2027.
+- **Enfield:** upgraded to partial with Enfield Pageant of Motoring on 29–30 May and additional Forty Hall/Drumsheds source networks.
+- **Hammersmith and Fulham:** upgraded to partial with Under The Flyover Flea dates in the cross-London organiser calendar.
+- **Hackney:** upgraded to partial with a date-specific Hackney Flea Market series.
+- **Haringey:** upgraded to partial with Fresh: Art Fair at Alexandra Palace.
+- **Lambeth:** upgraded to partial with West Norwood Feast recurrence and the council's market/event directories; individual 2027 dates remain unconfirmed.
+- **Sutton:** upgraded to partial with FeastyFest on 11–12 September 2027.
+- **Tower Hamlets:** remains partial, with the Cemetery Park Summer Fair and borough-wide market directory.
+
+These are improvements in discovery and source coverage, not proof that each borough has been comprehensively audited.
