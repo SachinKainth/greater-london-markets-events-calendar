@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 11  
+**Research status:** In progress — discovery pass 12  
 **Last updated:** 29 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -618,3 +618,65 @@ The organiser has confirmed all three date ranges. 2027 visitor opening hours ar
 - **Cross-London operator monitoring:** the Go East operator's current website has a separate 23 January 2027 Go East Vintage & Creatives Market at Eastway Baths, Hackney Wick, free entry, 14:00–19:00. This is a new date-specific organiser lead for Hackney, distinct from the Maltby Street weekly market. [Operator event page](https://www.goeast.uk/). Verify whether it meets the calendar's market/fair scope and compare it with existing Hackney Wick entries before proposing it.
 
 This eleventh pass adds strong new Southwark market evidence, two Richmond-area fair leads, a ticketed Twickenham festival with a retail-fair element, and an identifiable Affordable Art Fair schedule gap. Borough and neighbourhood coverage remains incomplete.
+
+
+## 17. Targeted twelfth-pass findings — Kingston, Redbridge, Lewisham, Bromley and South London vintage markets
+
+### 17.1 Kingston upon Thames — Surbiton Festival and detailed funfair schedule
+
+**Surbiton Festival** is confirmed by its own organiser for **25 September 2027, 10:00–16:00**. The official page describes a community festival with a marketplace area and street-food area, and links to a 2027 stall-booking page. [Organiser](https://www.surbitonfestival.com/) · [2027 stall information](https://www.surbitonfestival.com/book-a-stall-2027).
+
+This is a strong market/fair candidate with an exact date, hours and public-facing marketplace. Check the event's precise footprint and avoid duplicating the separately listed Surbiton Farmers' Market series.
+
+Irvin Leisure's dedicated page for **Kingston Upon Thames Family Funfair at Fairfield Recreation Ground** publishes **11–27 June 2027**, with a full day-by-day schedule: Fridays 16:00–22:00, Saturdays/Sundays 13:00–22:00, and Monday–Thursday closed. It also publishes Fairfield Park, KT1 2PY, and ride-token information. [Operator page](https://irvinleisure.co.uk/upcoming-funfairs/kingston-upon-thames-funfair-at-fairfield-rec-ground-2027/).
+
+This upgrades the earlier generic Irvin portfolio lead with specific visitor hours and location. It remains operator-published evidence; confirm park permission/licensing before treating the dates as fully secure. Do not add closed days as event occurrences.
+
+### 17.2 Redbridge — Wanstead Vintage Fair has conflicting organiser dates
+
+Wanstead Vintage's own website currently exposes two inconsistent 2027 schedules:
+
+- Its **About** page lists 20 February, 5 June and 30 October 2027 (alongside 19 December 2026).
+- Its **News** page lists 20 February, 5 June, 28 August and 18 December 2027.
+
+Both pages give the venue as Wanstead United Reformed Church, Nightingale Lane, E11 2HD. The organiser describes a curated vintage and antiques fair held four times a year. [About page](https://wansteadvintage.com/about/) · [News page](https://wansteadvintage.com/news/).
+
+Because the organiser's own pages conflict on the final two dates, do not choose one schedule by inference. Seek direct confirmation from the organiser before calendar inclusion. The discrepancy itself should remain visible in the audit until resolved.
+
+### 17.3 South London — So Last Century operator portfolio
+
+So Last Century's own trader page publishes a broad 2027 vintage-fair / market schedule:
+
+| Date | Event and venue | Borough | Evidence status |
+|---|---|---|---|
+| 7 March | Vintage Fair, Goldsmiths, University of London, New Cross, SE14 6NW | Lewisham | Operator-published date; trader bookings not yet open. |
+| 29 March | Vintage Market at the Mansion, Beckenham Place Park, BR3 1SY | Lewisham / Bromley boundary area | Operator-published date; confirm exact event footprint and borough. |
+| 3 May | Vintage Market at the Mansion, Beckenham Place Park | Lewisham / Bromley boundary area | Operator-published date; confirm exact event footprint and borough. |
+| 31 May | Vintage Market at the Mansion, Beckenham Place Park | Lewisham / Bromley boundary area | Operator-published date; confirm exact event footprint and borough. |
+| 20 June | Summer Vintage Market, Dulwich Picture Gallery, SE21 7AD | Southwark | Operator-published date; trader bookings not yet open. |
+| 18 July | Vintage Market at the Mansion, Beckenham Place Park | Lewisham / Bromley boundary area | Operator-published date; confirm exact event footprint and borough. |
+| 30 August | Vintage Market at the Mansion, Beckenham Place Park | Lewisham / Bromley boundary area | Operator-published date; confirm exact event footprint and borough. |
+| 16–17 October | Vintage Fair, St Dunstan's College, Catford, SE6 4TY | Lewisham | Operator-published dates; trader bookings not yet open. |
+
+Source: [So Last Century — trader and upcoming events page](https://www.solastcenturyfair.co.uk/traders).
+
+The operator specialises in curated vintage/antique goods and states that products should generally be original vintage or at least 25 years old. The listed dates are useful primary operator leads, but the page is aimed at traders and says bookings are not yet open for the 2027 dates. Verify public visitor admission, opening hours and any venue changes before treating each occurrence as calendar-ready. Check against the existing Hackney Flea / Peckham Salvage Yard entries and other South London vintage events to avoid false duplicates.
+
+### 17.4 Redbridge — proposed Christmas in Redbridge attraction at Goodmayes
+
+A local report dated 20 November 2026 describes a licensing application by Stradivarius Group Ltd for a seasonal winter attraction at Orchard Playing Fields, Goodmayes Park Extension, Goodmayes Lane. The application summary includes a covered ice rink, circus big top, festive crazy golf, Christmas market, family funfair rides and food traders. The proposed operating season is 1 November to 10 January each winter from 2027, with requested public hours of 09:00–23:00.
+
+Source: [Ilford Today report](https://ilfordtoday.co.uk/christmas-in-redbridge-goodmayes-ice-rink-licence/), which links to the Redbridge Council licensing bulletin and public notice.
+
+This is a potentially significant Redbridge seasonal-market/funfair lead, but it is only a licence application. The exact 2027 opening dates, ticketing, final programme and licence outcome are not established. Keep it as a high-priority monitoring item, not a confirmed calendar candidate.
+
+### 17.5 Coverage updates and remaining gaps
+
+- **Kingston:** Surbiton Festival is a strong date-confirmed community fair/market candidate; the Fairfield Recreation Ground funfair now has detailed operator-published hours but still needs permission/operational confirmation.
+- **Redbridge:** Wanstead Vintage Fair is a strong category fit but its own pages conflict on 2027 dates. The proposed Goodmayes winter attraction could be substantial but remains subject to licensing and lacks exact opening dates.
+- **Lewisham / Southwark / Bromley boundary:** So Last Century publishes a useful 2027 operator portfolio at New Cross, Beckenham Place Park, Dulwich and Catford. Public admission and exact borough assignment still need checking.
+- **Havering:** no date-confirmed qualifying 2027 market/fair was identified in this pass. Havering Show remains without a confirmed next date; Thames Chase and Havering Museum should be revisited when their 2027 calendars publish.
+- **Hillingdon:** Hillingdon Business Expo is promoted for 2027 but explicitly has no date or venue confirmed. It is a business exhibition rather than an obvious public market/fair; retain only as a low-priority lead unless the scope expands.
+- **Bromley:** the search surfaced a 2027 wedding fair at Venue 28, Beckenham, but the evidence available was an event aggregator, not the organiser. Do not add until primary evidence and public visitor details are found.
+
+This twelfth pass identifies one strong new community market/festival, a useful funfair schedule, a curated vintage-market portfolio and two material evidence-quality issues (Wanstead's conflicting dates and Goodmayes' pending licence). It does not complete borough or neighbourhood coverage.
