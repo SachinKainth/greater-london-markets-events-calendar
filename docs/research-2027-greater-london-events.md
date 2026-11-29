@@ -166,3 +166,70 @@ Even boroughs with promising candidates are not complete. A single organiser pag
 - The initial search results are not an exhaustive source register. Coverage metrics must be updated only as individual sources and neighbourhoods are actually checked.
 
 **Next update:** continue borough-by-borough primary-source research, beginning with the eight lowest-coverage authorities above. Record each organisation and neighbourhood checked, including negative results and inaccessible sources. Keep this report incremental and do not change calendar data until the research findings are reviewed.
+
+
+## 7. Targeted second-pass findings — 29 November 2026
+
+This pass deliberately revisited low-coverage boroughs and followed cross-London organisers into their venue portfolios. It materially improved coverage in Barking and Dagenham, Bexley, Brent, Enfield, Hammersmith and Fulham, Hackney, Haringey, Lambeth, Sutton and Tower Hamlets. It is still not a completed borough audit.
+
+### 7.1 Additional candidates with primary-source date evidence
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| Ramadan Bazaar | 16 January, 11:00–18:00; Barking Sporthouse and Gym, Lodge Avenue, Dagenham RM8 2JR | East London Bazaar's own event calendar lists the date, venue, free ticket and fundraising nature. [Organiser event page](https://eastlondonbazaar.co.uk/events/) | Strong candidate for Barking and Dagenham. Check the visitor details link and whether the event has any access restrictions beyond free ticketing. |
+| Enfield Pageant of Motoring | 29–30 May; Enfield Playing Fields, Great Cambridge Road, EN1 3PL | Whitewebbs Museum of Transport publishes the 50th-anniversary dates, public admission, hours and programme including classic vehicles, autojumble, trade stands, fairground rides, food and craft stalls. [Organiser / museum](https://www.whitewebbsmuseum.co.uk/enfield-pageant-of-motoring/enfield-pageant-of-motoring) | Strong specialist fair/transport-heritage candidate. |
+| Tower Hamlets Cemetery Park Summer Fair | 7 August, 12:00–17:00; Tower Hamlets Cemetery Park, E3 4PX | Friends of Tower Hamlets Cemetery Park publishes the date, free entry and programme including food traders, local makers, guided heritage/nature walks, activities and entertainment. [Organiser](https://fothcp.org/summer-fair-2027/) | Strong community/heritage fair candidate. |
+| Fresh: Art Fair | Public fair 29–31 January; private view 28 January; West Hall, Alexandra Palace, N22 7AY | The organiser lists 75+ galleries, original art, public opening times and family workshops; Alexandra Palace also lists the event as 28–31 January. [Organiser](https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/) · [Venue](https://www.alexandrapalace.com/whats-on/fresh-art-fair/) | Strong art-fair candidate for Haringey. Use the organiser's distinction between private view and public dates. Not found among the current 2027 event IDs. |
+| Hall Place Farmers Market | 7 February, 10:00–14:00; Hall Place & Gardens, Bexley, DA5 1PQ | Venue page lists a specific free 2027 market date and says the market normally takes place on the first Sunday of each month. [Venue / organiser](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/) | Strong market candidate for the published date. Do not infer the rest of the year's occurrences without date-specific pages or organiser confirmation. |
+| Crook Log Antique & Collectors Fair | 10 January, 7 March, 9 May and 3 October; Crook Log Leisure Centre, Bexleyheath, DA7 4HH | Haddon Events lists these 2027 dates, the venue and up to 140 antiques, collectables, vintage and memorabilia stalls. It gives 10:00–16:00 for 10 January; do not assume that time for the other dates without checking. [Organiser](https://www.haddonevents.co.uk/20262027-dates.html) | Strong specialist fair candidate. The organiser says more 2027 dates are still to be announced. |
+| FeastyFest | 11–12 September; Cheam Park, Sutton, SM3 8BP | The organiser's travel page publishes the 2027 dates and location; the ticketing listing describes a food, drink, music and family festival with market traders. [Organiser](https://feastyfest.co.uk/getting-here/) · [Ticketing/listing detail](https://www.skiddle.com/festivals/feastyfest/) | Strong food-festival candidate. Confirm programme and visitor hours with the organiser when published. |
+| Hackney Flea Market | Multiple 2027 weekends; Abney Hall / Stoke Newington Church Street, N16 0AS | The organiser lists 9–10 Jan, 13–14 Feb, 13–14 Mar, 3–4 Apr, 8–9 May, 12–13 Jun, 10–11 Jul, 28–29 Aug, 11–12 Sep, 16–17 Oct and 27–28 Nov, generally 10:00–17:00. The January Eventbrite listing describes a free market with 40 vintage traders. [Organiser's full London calendar](https://hackneyfleamarket.com/) · [January visitor listing](https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899376845) | Strong recurring flea/vintage-market candidate. Check every individual listing and venue before proposing the series as a single recurring event. |
+| Big South London Flea | 16 January, 10 April and 23 October; Unit 8, Copeland Park, Peckham, SE15 3SN | The same organiser lists three 2027 dates, 10:00–17:00. [Organiser calendar](https://hackneyfleamarket.com/) | Strong Southwark market candidate; compare against other Copeland Park events to avoid confusing it with Peckham Salvage Yard. |
+| Peckham Salvage Yard | 16–17 January, 11 April and 24 October; Unit 8, Copeland Park, SE15 3SN | The organiser lists the dates, 10:00–17:00, and a distinct event name from Big South London Flea. [Organiser calendar](https://hackneyfleamarket.com/) | Strong Southwark vintage/salvage-market candidate. Confirm whether these are separate visitor events or different branding for overlapping market formats. |
+| Under The Flyover Flea | 1 May, 19 June, 7 August and 18 September; Hammersmith, W6 9PJ | The organiser lists four 2027 dates, 10:00–17:00. [Organiser calendar](https://hackneyfleamarket.com/) | Strong Hammersmith and Fulham flea-market candidate; obtain exact site address and confirm borough/location details. |
+| Drumsheds Spring Flea / Summer Flea | 6 June and 26 September; 6 Glover Drive, N18 3HF | The organiser lists both dates and times (10:00–16:00). [Organiser calendar](https://hackneyfleamarket.com/) | Strong Enfield flea-market candidates. Confirm the venue's borough/address and whether each is a distinct event or a recurring series. |
+| Walthamstow Flea Market | 18 July and 3 October; Big Penny Social, 1 Priestley Way, E17 6AL | The organiser lists both dates, 11:00–17:00. [Organiser calendar](https://hackneyfleamarket.com/) | Strong Waltham Forest flea-market candidates. |
+
+### 7.2 Cross-London organiser portfolio: data-quality warning
+
+Hackney Flea Market Ltd is a particularly valuable cross-London organiser. Its own site explicitly describes a portfolio spanning Hackney Flea Market, Peckham Salvage Yard, Big South London Flea, Walthamstow Flea Market, The Giant London Flea, Drumsheds Flea and other pop-up formats.
+
+However, the same page contains apparent data errors:
+- The 3 January 2027 Giant London Flea is shown as 10:00–05:00, which is not a credible closing time.
+- A purported 7 March 2027 Giant London Flea entry shows an end date of 7 February 2027, so its date range is malformed.
+- The Queen Elizabeth Olympic Park location is labelled “Hackney” with postcode E15 2GZ. The borough assignment must be checked against the actual event site rather than copied from the organiser's location label.
+
+Do not silently repair these errors or treat the malformed entry as confirmed. Ask the organiser to clarify the affected listing and verify each venue's borough. Other dates on the page are useful primary-source leads but should still be checked against their individual ticket/event pages before calendar implementation.
+
+### 7.3 New borough source networks and follow-up leads
+
+| Borough | Source / neighbourhood findings | Treatment |
+|---|---|---|
+| Barking and Dagenham | East London Bazaar's event calendar lists the Dagenham Ramadan Bazaar for 16 January 2027. Emerge East at Barking Riverside is a useful organiser/source network, but the page checked described the 2026 event only. | Ramadan Bazaar is a candidate; Emerge East 2027 date not yet published. |
+| Bexley | Hall Place & Gardens publishes a 7 February farmers market; Haddon Events lists Crook Log fairs; Bexley Council's Broadway Stage initiative invites curated arts/performance activations across Bexleyheath Broadway throughout 2027. [Broadway Stage](https://www.bexley.gov.uk/towncentres/broadwaystage) | Two market/fair candidates; Broadway Stage is a source-monitoring lead, not a single dated event. |
+| Brent | Brent Council's Culture Splash programme is an official high-street source for town-centre festivals, fairs and events, with a Wembley Art Trail and local activity across the borough. [Culture Splash](https://www.brent.gov.uk/neighbourhoods-and-communities/culture-splash) | No new specific 2027 date established in this pass. Follow Wembley, Harlesden, Kilburn, Willesden and Kingsbury programme updates. |
+| Enfield | Whitewebbs Museum / Enfield and District Veteran Vehicle Trust publishes the Enfield Pageant; Enfield Council identifies park events and Forty Hall as recurring sources. [Enfield parks events guidance](https://www.enfield.gov.uk/services/leisure-and-culture/hosting-events-in-enfield-parks) · [Forty Hall](https://www.fortyhallestate.co.uk/whats-on/) | Pageant is a strong candidate. Continue with Forty Hall, Myddelton House Gardens, Capel Manor and Enfield Town/Edmonton sources. |
+| Hammersmith and Fulham | Under The Flyover Flea has four dates in the organiser's portfolio. Fulham Palace's Go Green Fest is a relevant annual gardening/community-festival source, but the page checked did not establish a 2027 date. | Flea dates are candidates; Go Green Fest is a late-announcement follow-up. |
+| Hackney | Hackney Flea Market Ltd's official calendar and its January Eventbrite listing provide date-specific market evidence for Stoke Newington. | Strong market-series lead; validate all 2027 dates and data errors. |
+| Haringey | Alexandra Palace's official 2027 programme includes Fresh: Art Fair (28–31 January), a relevant public art fair. [Alexandra Palace](https://www.alexandrapalace.com/whats-on/fresh-art-fair/) | Strong candidate. Continue with Alexandra Palace's full 2027 programme and Tottenham/Wood Green sources. |
+| Lambeth | Lambeth Council's events portal and markets directory are useful source registers; West Norwood Feast is a recurring first-Sunday community market in season, but the pages checked did not establish individual 2027 dates. [Lambeth events](https://event.lambeth.gov.uk/events/) · [Markets](https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading) | Recurrence-only lead; obtain the 2027 calendar from organisers. |
+| Sutton | FeastyFest organiser page confirms 11–12 September at Cheam Park. Carshalton Festival and Cheam Charter Fair are important local organiser networks, but the pages checked still showed 2026 programme details rather than a confirmed 2027 date. [Carshalton Festival](https://www.carshaltonfestival.com/events) · [Cheam Charter Fair](https://cheamcharterfair.org.uk/) | FeastyFest is a candidate; other annual events need follow-up. |
+| Tower Hamlets | Friends of Tower Hamlets Cemetery Park publishes the 7 August Summer Fair. The council's markets directory documents Brick Lane, Columbia Road, Whitechapel, Chrisp Street, Roman Road, Watney Market and Bethnal Green; Love Tower Hamlets is a broader cultural events portal. [Council markets](https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx) · [Love Tower Hamlets](https://www.lovetowerhamlets.com/whats-on) | Summer Fair is a strong candidate. The market directory is a neighbourhood source map; permanent markets are not themselves new annual 2027 event additions. |
+
+### 7.4 Exclusions and cautions from this pass
+
+- Great Bromley Village Hall is in Essex, outside Greater London, despite the word “Bromley” in its name. Its 2027 fairs are excluded.
+- Cheam Charter Fair's official page still describes its 2026 date. The traditional charter date is not enough to promote a 2027 occurrence to confirmed without a new organiser announcement.
+- Carshalton Festival's page checked still contains the 2026 programme. Do not carry those dates forward.
+- The Alexandra Palace Fresh: Art Fair has a private view on 28 January and public fair dates 29–31 January according to the organiser. Preserve that distinction; the venue's broad listing shows 28–31 January.
+- Hall Place Farmers Market's 7 February listing supports that specific occurrence and the standing first-Sunday rule. It does not prove every 2027 monthly date.
+- The Hackney Flea Market portfolio has malformed date/time fields; do not calculate corrections.
+- Event Traders, Skiddle and other aggregators remain discovery sources. Where an organiser/venue page is available, use it instead.
+
+### 7.5 Updated second-pass priorities
+
+1. Ask Hackney Flea Market Ltd to clarify the malformed Giant London Flea dates/times and confirm venue boroughs, then compare its complete portfolio against the calendar.
+2. Obtain date-specific 2027 schedules from Hall Place Farmers Market and Ace Events for Bexley/Redbridge market series.
+3. Verify all Irvin Leisure proposed funfair listings with the relevant parks/authorities.
+4. Continue borough-level discovery in Bromley, Sutton, Lambeth, Brent and Haringey using the newly identified official portals and venue portfolios.
+5. Revisit annual programmes that have not yet announced 2027 dates, including Go Green Fest, Carshalton Festival, Cheam Charter Fair, Emerge East, London Open Gardens and Open House Festival.
