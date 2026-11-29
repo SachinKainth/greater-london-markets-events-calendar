@@ -389,3 +389,56 @@ These are useful discoveries, but they expose the same taxonomy decision identif
 - **Kensington and Chelsea:** add RHS Chelsea Flower Show (18–22 May) as a primary-source date-confirmed horticultural show.
 - **London-wide / all boroughs:** add London Festival of Architecture (1–30 June) and London Design Festival (18–26 September) to the confirmed umbrella-festival register; programme locations remain pending.
 - **Geographic exclusions:** explicitly exclude Hampton Court Palace events and other RHS shows outside Greater London even when they are within the wider London travel area.
+
+
+## 12. Targeted seventh-pass findings — art fairs, design weeks and graduate exhibitions
+
+### 12.1 Additional date-published primary-source candidates
+
+| Event | Date and location | Evidence and relevance | Status / next action |
+|---|---|---|---|
+| Photo London 2027 | 13–16 May; National Hall, Olympia, Hammersmith Road, W14 8UX | Organiser publishes dates, VIP preview on 12 May, venue, ticket sales and photography/image-based art fair format. [Organiser](https://photolondon.org/) | Strong photography/art-fair candidate for Hammersmith and Fulham. Public days and preview should be distinguished. |
+| Clerkenwell Design Week | 25–27 May; Clerkenwell, EC1 | Organiser publishes dates and free visitor-badge registration, with exhibition venues and showroom events across the district. [Organiser visiting information](https://www.clerkenwelldesignweek.com/visiting-information) | Strong design-festival/exhibition candidate for Islington. Venue list and opening hours vary; follow individual venue pages. |
+| London Gallery Weekend | 4–6 June; participating galleries across London | Organiser publishes dates and public opening hours (Friday/Saturday 11:00–18:00; Sunday 12:00–17:00), with 120+ galleries and free public entry. [Organiser](https://londongalleryweekend.art/) · [About and visitor information](https://londongalleryweekend.art/about/) | Strong city-wide gallery/exhibition candidate. Decide whether to list the umbrella weekend, selected public exhibitions, or both without duplication. |
+| New Designers 2027 | 30 June–3 July; Business Design Centre, Islington, N1 0QH | Event organiser Immediate Live publishes the dates, venue and graduate design showcase, with trade and public visitor access. [Organiser](https://www.immediatelive.com/live-events/new-designers/) | Strong design/graduate exhibition candidate for Islington. Obtain public opening times and ticket details from the visitor page. |
+| Royal Academy Summer Exhibition 2027 | 18 May–15 August; Royal Academy of Arts, Burlington House, Piccadilly, W1J 0BD | Royal Academy publishes the exhibition dates in its official 2027 schedule. [Royal Academy exhibition schedule](https://cdn.royalacademy.org.uk/files/mvqudd371ucw10x630/SE27_Schedule.pdf) | Strong public exhibition candidate for Westminster. Confirm public opening hours and ticket release details from the RA visitor page; do not confuse artist-submission dates with visitor dates. |
+
+### 12.2 Existing entries confirmed; do not duplicate
+
+- **London Art Fair:** 20–24 January 2027, Business Design Centre, Islington. Already represented in the current 2027 schedule.
+- **Affordable Art Fair — Battersea Spring:** 3–7 March 2027; already represented.
+- **Affordable Art Fair — Hampstead:** 5–9 May 2027; already represented.
+- **Affordable Art Fair — Battersea Autumn:** 13–17 October 2027; already represented.
+
+The organiser's 2027 page is useful as a source recheck, but these are not missing events. This is an example of why every discovery must be compared against the actual calendar entries, not just the catalogue event IDs.
+
+### 12.3 University and art-school source networks
+
+The first university/graduate-show pass identified useful primary sources, but most have not yet published their 2027 public-show dates:
+
+| Institution / source | Evidence checked | Next action |
+|---|---|---|
+| University of the Arts London — UAL Shows | The central UAL page currently lists 2026 shows across Camberwell, Central Saint Martins, Chelsea, London College of Communication, London College of Fashion and Wimbledon. | Recheck when the 2027 shows page/programme is published; investigate each college's own show page. |
+| Goldsmiths, University of London | Official art degree-show page confirms annual undergraduate and postgraduate exhibitions on the New Cross campus; only 2026 dates were visible. | Recheck for 2027 dates and public visiting hours. |
+| Middlesex University | Official North London Degree Show page describes an annual public festival of exhibitions, performances and screenings; 2027 dates are not yet published. | Recheck the annual event page in spring 2027. |
+| Kingston School of Art | University published a public 2026 degree-show week at Knights Park; no 2027 public-show date found. | Recheck the School of Art event calendar in spring 2027. |
+| University of Greenwich Galleries | Official gallery listings include a 2026–27 exhibition, “From Code to Clay: Re-imagining Materiality”, but the date text is malformed/inconsistent (the list and detailed post disagree about the start date). | Contact the gallery or wait for a corrected exhibition page; do not infer the start date. |
+| Royal Academy Schools / Slade / RCA graduate shows | Discovery sources identify the annual shows, but no official 2027 public dates were found in this pass. | Add each institution to the spring/summer 2027 follow-up list. |
+
+### 12.4 Art-market and exhibition follow-up register
+
+- **Frieze London / Frieze Masters:** no official 2027 public dates were established in this pass; monitor the organiser.
+- **1-54 Contemporary African Art Fair:** no official 2027 London dates found; monitor the organiser.
+- **RA Schools Show, Goldsmiths Degree Show, Slade Degree Show and RCA Graduate Show:** annual events with 2027 dates still unpublished.
+- **London Craft Week:** date-specific 2027 announcement not found on the organiser's site; do not copy the usual mid-May pattern.
+- **Deptford X:** annual autumn visual-arts festival; 2027 date not announced.
+- **Photo London:** now confirmed at Olympia, not its previous venue; use the 2027 location and check the borough as Hammersmith and Fulham.
+- **Royal Academy Summer Exhibition:** artist submission opens in January 2027, but submission deadlines are not visitor event dates. Use the public exhibition run only.
+
+### 12.5 Coverage updates
+
+- **Hammersmith and Fulham:** Photo London at Olympia (13–16 May) added as a primary-source art-fair candidate.
+- **Islington:** Clerkenwell Design Week (25–27 May) and New Designers (30 June–3 July) added as public design/exhibition candidates.
+- **Westminster:** Royal Academy Summer Exhibition (18 May–15 August) added as a public exhibition candidate.
+- **London-wide:** London Gallery Weekend (4–6 June) added as a free multi-gallery programme.
+- **Southwark / Lewisham / Camden / Hackney / Westminster / Islington / Kensington and Chelsea and other gallery districts:** London Gallery Weekend's participating-gallery list will provide a neighbourhood-level source for a further venue pass once the 2027 list is complete.
