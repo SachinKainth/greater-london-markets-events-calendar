@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 12  
+**Research status:** In progress — discovery pass 13  
 **Last updated:** 29 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -88,27 +88,27 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Greenwich | Greenwich, Woolwich, Greenwich Peninsula | National Maritime Museum Lunar New Year; Visit Greenwich venue/event calendar; Woolwich market leads. | Partial. Investigate Woolwich Works, Royal Arsenal, Greenwich Peninsula, Charlton and Eltham. |
 | Hackney | Hackney Central, Stoke Newington, Dalston, Shoreditch | Local Makers Market application schedule includes Abney Public Hall; general event discovery only. | Low. Verify organiser dates; inspect Hackney Council, Broadway Market, Columbia Road, Dalston and local arts networks. |
 | Hammersmith and Fulham | Hammersmith, Fulham, Shepherds Bush, White City | No date-specific 2027 candidate verified in this pass; Fulham Palace Apple Day surfaced for 2026 only. | Low. Investigate Fulham Palace, Lyric Square, Shepherds Bush, Hammersmith BID and local markets. |
-| Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Proudly Haringey cultural portal; no 2027 event date verified in this pass. | Low. Inspect Alexandra Palace, Tottenham, Wood Green, local BIDs and Haringey Culture Collective. |
+| Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Alexandra Palace programme; Judy's Crouch End Market at Hornsey Town Hall (31 January 2027). | Partial. Continue with Tottenham, Wood Green, Muswell Hill, local BIDs and Haringey Culture Collective. |
 | Harrow | Harrow, Byron Park, Pinner, Stanmore | Hey Gorgeous at Byron Hall; Irvin Leisure Eid at Byron Park lead. | Partial. Verify park permission and investigate Harrow Council, Pinner and Harrow Arts Centre. |
 | Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal with local venue and community listings; no specific 2027 fair confirmed in this pass. | Partial. Inspect Romford BID/market, Queen's Theatre, Thames Chase and town-centre organisers. |
 | Hillingdon | Uxbridge, Hayes, Ruislip, Harefield | Radio Hillingdon local events guide; surfaced 2026 fairs only. | Low. Investigate council events, Battle of Britain Bunker, Manor Farm, Uxbridge BID and Ruislip organisers. |
 | Hounslow | Chiswick, Brentford, Isleworth, Hounslow, Feltham | Gunnersbury events page; Rock N Roll Circus 2027 lead; Irvin Leisure Turnham Green funfair listing. | Partial. Clarify borough/venue ownership and inspect Chiswick, Brentford, Osterley, Hounslow and Feltham sources. |
 | Islington | Angel, Archway, Chapel Market, Whitecross Street, Finsbury Park | Islington Council's market directory. | Partial. Permanent markets identified; investigate special fairs, Business Design Centre, local galleries and festivals. |
-| Kensington and Chelsea | Chelsea, South Kensington, Kensington, Notting Hill | Cadogan 2027 events calendar/Chelsea in Bloom; CADA and Treasure House Fair (already scheduled); Great Exhibition Road Festival nearby. | Partial. Avoid duplicates; inspect Kensington Palace, Portobello, Saatchi Gallery and local BID programmes. |
+| Kensington and Chelsea | Chelsea, South Kensington, Kensington, Notting Hill | Cadogan 2027 events calendar/Chelsea in Bloom; CADA and Treasure House Fair (already scheduled); Frock Me! Chelsea and Kensington dates; Hugglets Winter BearFest at Kensington Town Hall. | Improved / partial. Avoid duplicates; inspect Kensington Palace, Portobello, Saatchi Gallery and local BID programmes. |
 | Kingston upon Thames | Kingston, Surbiton, New Malden, Chessington | Surbiton Farmers' Market 16 January listing and organiser recurrence; Irvin Leisure Kingston funfair lead. | Partial. Inspect Kingston First, Rose Theatre, market square, New Malden and local festivals. |
 | Lambeth | Brixton, Clapham, Streatham, Waterloo, Vauxhall | Irvin Leisure Clapham Common funfair lead; no other date-specific candidate verified. | Low. Investigate Lambeth Council, Brixton BID, Brockwell Park, Southbank and local market operators. |
 | Lewisham | Lewisham, Catford, Deptford, Brockley, Forest Hill | Lewisham People's Day organiser page. | Partial. Inspect Deptford X, markets, Hilly Fields, Catford and local creative networks. |
 | Merton | Wimbledon, Morden, Mitcham, Colliers Wood | Wimbledon Art Fair is a strong candidate, but venue postcode/borough assignment needs checking. | Partial. Confirm venue boundary; investigate Merton Council, Wimbledon town centre, Morden and Mitcham. |
 | Newham | Stratford, West Ham, East Ham, Forest Gate, Canning Town, Royal Docks | Newham Council market pages; West Ham Park funfair operator listing. | Partial. Inspect Queen Elizabeth Olympic Park, Royal Docks, Stratford, East Ham and local BID/venue programmes. |
 | Redbridge | Ilford, Wanstead, South Woodford, Woodford, Barkingside | Redbridge Council market guidance; East London Bazaar; Local Makers Market application schedule. | Partial. Verify event access/dates; inspect Ilford BID, Wanstead Festival, Valentines Mansion and local organisers. |
-| Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton | Richmond May Fair organiser; VisitRichmond lists Rotary Fair and Barnes Fair. | Partial. Verify latter two with organisers; investigate Hampton, Teddington, Kew and Richmond Park/Historic Royal Palaces programmes. |
+| Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton | Richmond May Fair organiser; Richmond Craft Fair at Richmond Green; VisitRichmond lists Rotary Fair and Barnes Fair. | Improved / partial. Confirm whether Richmond Craft Fair is a distinct event or part of Richmond May Fair; verify Rotary/Barnes with organisers; investigate Hampton, Teddington, Kew and Richmond Park/Historic Royal Palaces programmes. |
 | Southwark | Bermondsey, Peckham, Camberwell, Rotherhithe, Canada Water, Dulwich | Southwark Presents listings for Bermondsey Antique Market and Go East at Maltby Street; Local Makers Market Canada Water schedule. | Improved / partial. Both markets have extensive date-specific 2027 listings, but are publicly contributed; verify directly with operators. Continue with Dulwich Festival, Peckham, Borough, Bankside and Canada Water. |
 | Sutton | Sutton, Cheam, Carshalton, Wallington | Sutton Libraries event portal; Carshalton Frost Fair currently surfaced for 2026 only. | Low. Investigate Honeywood Museum, Carshalton, Cheam, Sutton BID and local community organisers. |
 | Tower Hamlets | Whitechapel, Brick Lane, Spitalfields, Bethnal Green, Canary Wharf, Poplar | Broad discovery search; no specific 2027 primary event page established in this pass. | Low. Inspect Tower Hamlets Council, Canary Wharf, Spitalfields, Brick Lane and local markets/venues. |
 | Waltham Forest | Walthamstow, Leyton, Leytonstone, Chingford, Blackhorse Lane | Artillery's Reuse and Repair Fair programme; no specific future 2027 occurrence verified. | Partial. Obtain full schedule; inspect Walthamstow, Leyton, Chingford and local creative networks. |
 | Wandsworth | Battersea, Wandsworth, Tooting, Putney, Earlsfield | Wandsworth Arts Fringe 2027; Wimbledon Art Fair venue is SW17 and needs borough-boundary confirmation; Irvin Leisure funfair leads. | Partial. Verify exact venue geography; inspect Battersea Park, Tooting, Putney and Wandsworth Council/BID sources. |
 | Westminster | Westminster, Soho, Mayfair, Covent Garden, Paddington | Greater London Authority 2027 Trafalgar Square festival listings; London-wide events surfaced. | Partial. Inspect Westminster Council, Soho, Mayfair, Covent Garden and major venue programmes; distinguish central-London events from borough-specific coverage. |
-| City of London | Square Mile, Barbican, Smithfield, Leadenhall | City of London Live events calendar; broad central-London discovery. | Partial. Inspect City of London Corporation, Guildhall, Barbican, Leadenhall, Smithfield and City BIDs. |
+| City of London | Square Mile, Barbican, Smithfield, Leadenhall | City of London Live events calendar; British Red Cross Guildhall Christmas Market confirmed for 13–14 December 2027. | Improved / partial. Inspect City of London Corporation, Barbican, Leadenhall, Smithfield and City BIDs. |
 
 ## 4. Cross-London organiser and source register
 
@@ -680,3 +680,68 @@ This is a potentially significant Redbridge seasonal-market/funfair lead, but it
 - **Bromley:** the search surfaced a 2027 wedding fair at Venue 28, Beckenham, but the evidence available was an event aggregator, not the organiser. Do not add until primary evidence and public visitor details are found.
 
 This twelfth pass identifies one strong new community market/festival, a useful funfair schedule, a curated vintage-market portfolio and two material evidence-quality issues (Wanstead's conflicting dates and Goodmayes' pending licence). It does not complete borough or neighbourhood coverage.
+
+
+## 18. Targeted thirteenth-pass findings — specialist fairs and Christmas markets across central London
+
+### 18.1 City of London — Guildhall Christmas Market returns in 2027
+
+The British Red Cross's official page confirms that the **Guildhall Christmas Market** will return on **13–14 December 2027** at Guildhall Art Gallery, Guildhall Yard, EC2V 7HH. The event is a ticketed Christmas shopping market with handmade, unique and exclusive gifts; proceeds support the British Red Cross. The organiser says early-bird tickets are expected in July 2027 and further stallholder information will follow in early 2027. [British Red Cross event page](https://www.redcross.org.uk/get-involved/fundraising-and-events/guildhall-christmas-market).
+
+This is a strong City of London Christmas-market candidate. Visitor opening hours and ticket prices for the 2027 edition are not yet published. Do not copy hours or ticket prices from previous editions.
+
+### 18.2 Kensington and Chelsea — Frock Me! vintage fashion fairs
+
+The organiser's own date calendar publishes these 2027 events, all 11:00–17:30:
+
+| Date | Event | Venue | Public details |
+|---|---|---|---|
+| 7 February | Frock Me! Chelsea | Chelsea Old Town Hall | 60+ vintage and antique fashion, textile and accessories dealers; ticket booking linked. |
+| 14 March | Frock Me! Kensington | Kensington Town Hall | 100+ dealers; ticket booking linked. |
+| 11 April | Frock Me! Chelsea | Chelsea Old Town Hall | 60+ dealers; ticket details to follow. |
+| 9 May | Frock Me! Chelsea | Chelsea Old Town Hall | 60+ dealers; ticket details to follow. |
+| 6 June | Frock Me! Victoria | Lindley Hall, Royal Horticultural Halls, SW1 | 80 vintage fashion, antique textile and jewellery dealers. |
+
+Source: [Frock Me! official fair dates](https://www.frockmevintagefashion.com/fair-dates).
+
+These are strong specialist-fair candidates with exact dates, hours, venues and a defined vintage/fashion offer. Confirm ticket/public-entry arrangements for the later dates when the organiser publishes them. The Victoria event is in Westminster rather than Kensington and Chelsea; assign borough by venue, not by series name.
+
+### 18.3 Kensington — Hugglets Winter BearFest and BLYTHE & Friends
+
+Hugglets confirms **Winter BearFest 2027** for **Sunday 28 February** at Kensington Town Hall, Hornton Street, W8 7NX. General-public entry is 11:00–16:00. The event brings together teddy-bear artists, antique teddies, clothing, accessories and bear-making supplies, with around 80 stands and thousands of bears for sale. In 2027, the event expands to a second floor with **BLYTHE & Friends**, a related collectors' fair featuring dolls, outfits, accessories and artistic creations. [Hugglets event page](https://hugglets.com/festivals/wbf27-2/) · [Hugglets future dates](https://hugglets.com/future-dates/) · [BLYTHE & Friends details](https://hugglets.com/bf27/).
+
+This is a strong specialist collectors' fair, likely fitting the existing Fairs category. The two floors are sold under one ticket and should be represented as one event unless the organiser later identifies separate visitor sessions. Do not create a duplicate entry for BLYTHE & Friends.
+
+### 18.4 Richmond — Richmond Craft Fair, same date as Richmond May Fair
+
+The Richmond Craft Fair's own website confirms **Saturday 8 May 2027** in the Grand Marquee on Richmond Green. It describes a curated collection of arts, crafts, food and design from independent makers and has opened trader applications. [Richmond Craft Fair organiser](https://www.richmondcraftfair.co.uk/).
+
+This is a strong craft-market candidate, but its date and venue exactly coincide with Richmond May Fair, which is already in the candidate register. The available pages do not establish whether the Craft Fair is an independent event within the wider May Fair, a co-located partner, or part of the same overall programme. Confirm the relationship before creating a separate calendar entry; avoid double-counting the same visitor experience.
+
+### 18.5 Judy's — London vintage-market dates in January 2027
+
+Judy's official London-filtered market calendar currently lists these public events:
+
+| Date | Market | Venue | Published hours |
+|---|---|---|---|
+| 16 January | Judy's Marylebone Market | St Cyprian's Church, Clarence Gate, Glentworth Street, NW1 6AX | 10:30–15:30 |
+| 17 January | Judy's East London | The Art Pavilion, Mile End Park, Clinton Road, E3 4QY | 11:00–15:30 |
+| 29 January | Judy's Hyde Park Twilight Market | St John's Hyde Park, Hyde Park Crescent, W2 2QD | 18:00–21:30 |
+| 30 January | Judy's Hyde Park Market | St John's Church, Hyde Park Crescent, W2 2QD | 10:30–15:30 |
+| 31 January | Judy's Crouch End Market | Hornsey Town Hall, The Broadway, N8 9JJ | 10:30–15:30 |
+
+Source: [Judy's official market calendar](https://judysvintagefair.com/calendar?filter_location=London).
+
+The daytime markets are described as curated vintage, furniture, homeware, art and retro-fashion markets. The 29 January twilight event is positioned towards industry insiders, designers and stylists, so verify general public eligibility before considering it. All listed markets require tickets. The 2027 calendar currently shows only a limited upcoming set; revisit it for later-year announcements rather than inferring a recurring schedule.
+
+### 18.6 Coverage updates and candidate-to-calendar checks
+
+- **City of London:** Guildhall Christmas Market now has a confirmed 2027 date and venue; opening hours and ticket prices remain outstanding.
+- **Kensington and Chelsea:** Frock Me! adds five exact-date vintage-fashion fairs, and Hugglets Winter BearFest adds a specialist collectors' fair. These are significant discoveries not present in the current 2027 data file inspected.
+- **Westminster:** Frock Me! Victoria at Lindley Hall and Judy's Marylebone/Hyde Park markets add date-specific specialist fairs.
+- **Tower Hamlets:** Judy's East London at Mile End Park is a new date-specific vintage market candidate.
+- **Haringey:** Judy's Crouch End Market at Hornsey Town Hall is a new date-specific market candidate.
+- **Richmond upon Thames:** Richmond Craft Fair is confirmed for 8 May, but its relationship with Richmond May Fair must be resolved before separate entry.
+- **Scope:** these specialist fairs fit the current Fairs, Markets or Pop-ups categories more directly than many general cultural festivals. Preserve the distinction between public ticketed markets and trade-only previews.
+
+This thirteenth pass identifies a confirmed City Christmas market, multiple specialist vintage fairs and a specialist collectors' fair. The current calendar has not yet been modified; all additions remain in the research/reconciliation phase.
