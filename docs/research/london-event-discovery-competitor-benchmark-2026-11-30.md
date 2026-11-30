@@ -959,3 +959,65 @@ Sources: [London Farmers' Markets — Twickenham](https://www.lfm.org.uk/markets
 5. **Council market location counts are not the same as visitor-facing market counts.** A council may manage coffee trailers, isolated pitches and licensed sites as well as public markets. Distinguish operational trading locations from destination markets.
 6. **Richmond demonstrates the need for temporary-event licensing discovery.** Monthly Kew/Ham markets and pop-up markets may be discoverable through licensing policy, organiser listings and local destination sites rather than a council permanent-markets directory.
 
+
+
+## 16. North-west and north London borough sweep: Harrow, Barnet, Brent and Haringey (30 November 2026)
+
+This pass adds four boroughs to the research inventory. It deliberately separates current operator evidence, dated seasonal listings, historical strategy documents and unresolved leads. A listed market is not automatically evidence of a complete borough inventory.
+
+### Harrow
+
+| Market / lead | Schedule / evidence | Assessment and data treatment |
+|---|---|---|
+| Greenhill Place Market | Tudor Markets lists Thursday, Friday and Saturday, 09:00–17:00, at Greenhill Place, HA1 2EB. Its page also describes five enclosed kiosks operating seven days. A project architect's case study, quoting Harrow Council, independently describes a market three days a week and food kiosks. | Strong operator evidence for the three market days. The operator page also contains a second hours statement of 08:30–17:30, conflicting with its 09:00–17:00 market-information field. Preserve the discrepancy; do not choose a single canonical time without confirmation. Model the permanent kiosks separately from market-day stalls. |
+| Headstone Manor / Duck Pond Market | Duck Pond's Harrow page lists an artisan food and craft market at the Great Barn, Headstone Manor, HA2 6PX, on 25 October and 13 December 2026; the 13 December session is listed 10:00–15:00. | Dated organiser evidence. These are separate event instances, not evidence of a weekly or monthly recurrence. |
+| Harrow Gateway Saturday Market | Harrow Gateway says it normally holds a market on the first Saturday of each month, 09:00–12:30, with books, plants, cakes, cards and crafts. The page directs visitors to its event calendar for actual dates. | Venue/charity page is direct evidence of a stated recurrence, but the next actual date should be checked before publishing an instance. |
+| Market Place Harrow | Stallday currently lists a second Harrow market at 80–84 St Ann's Road and shows traders on 26 November 2026. | Useful discovery lead only: obtain operator or council confirmation of the market's legal identity, schedule and current status before treating it as a verified recurring market. |
+
+Sources: [Tudor Markets — Greenhill Place](https://tudormarkets.com/markets/harrow/); [CarverHaggard — Greenhill Place project](https://carverhaggard.com/greenhill-place/); [Duck Pond Market — Harrow](https://duckpondmarket.squarespace.com/harrow); [Harrow Gateway — Saturday Market](https://harrowgateway.co.uk/saturday-market); [Stallday — Harrow listings](https://stallday.co.uk/street-food/harrow).
+
+### Barnet
+
+| Market / lead | Schedule / evidence | Assessment and data treatment |
+|---|---|---|
+| Barnet Market at The Spires | The Spires' own market page says Wednesday and Saturday, 08:00–15:00, with a changing food-led trader line-up. Love Barnet independently describes the traditional Barnet Market on the same days and hours, by the bandstand area on Stapylton Road, EN5 4LN. | Strong operator/venue evidence for a recurring market. The two pages appear to describe the same market; verify the precise footprint and whether the market is wholly within The Spires or extends to the bandstand before fixing its map geometry. |
+| Barnet Christmas Fayre | Love Barnet lists a Barnet Christmas Fayre for 6 December 2026, 12:00–17:00. | Dated local BID/town-centre listing. Obtain event organiser or venue confirmation and trader/entry details before publication. |
+| All Saints Church Hall Christmas Fair | What's Going On lists a Christmas Fair on Saturday 5 December at All Saints Church Hall, Barnet. | Aggregator-only lead in this pass; not yet independently confirmed. |
+| Farmers' market coverage | A March 2026 North London farmers' market guide says it could not find a currently running farmers' market in Barnet and notes that the East Finchley market had closed. | This is not proof that no farmers' market exists anywhere in the borough. Record as a research gap and continue checking local venues, school markets and smaller independent operators. |
+
+Sources: [The Spires — Barnet Market](https://thespiresbarnet.com/barnet-market/); [Love Barnet — town events](https://lovebarnet.co.uk/whats-on/town-events/); [What's Going On — Barnet market listings](https://whatsgoingon.london/browse/events/markets/barnet); [My North London — North London Farmers Market Guide](https://www.mynorthlondon.com/p/the-north-london-farmers-market-guide).
+
+### Brent
+
+| Market / lead | Schedule / evidence | Assessment and data treatment |
+|---|---|---|
+| Queen's Park Farmers' Market | London Farmers' Markets lists the market every Sunday, 10:00–14:00, at Salusbury Primary School, Salusbury Road, NW6 6RG. | Strong recurring organiser evidence. Include the exact school/venue location and weekly recurrence. |
+| Wembley Park Market | Wembley Park's official page describes a year-round, free artisan and food market and publishes 2026 dates. Its 2026 schedule includes selected Sundays in June and July, selected weekends in August and September, and directs visitors to the separate festive programme. | Strong venue/operator evidence, but dates and hours vary by event period. Do not model as an every-week market merely because the page uses year-round language. Store each published dated session and its hours. |
+| Wembley Park Festive Market | The official 2026 event page lists selected weekends from 21 November to 13 December, then daily 19–23 December, 10:00–19:00, Market Square, free entry. It advertises more than 40 traders. | Strong dated seasonal evidence. This is a distinct seasonal programme at the same site as the general Wembley Park Market; avoid merging the two schedules. |
+| Wembley Park Antiques & Vintage Market | Official event page confirms Sunday 29 November 2026, public entry 10:00–15:00, with a further announced date on 4 April 2027. | Specialist indoor/undercover market; separate entity and event series from the food/artisan market. Confirm the April date again nearer publication. |
+| Council street-trading framework | Brent Council requires consent and a licence for street trading; temporary licences can be issued for a single day. | Useful for discovering and validating temporary street-trading events, but the licensing page is not a public market directory and does not establish a recurring market schedule. |
+
+Sources: [London Farmers' Markets — market list](https://www.lfm.org.uk/markets-home/); [Wembley Park Market](https://wembleypark.com/wembley-park-market/); [Wembley Park Festive Market 2026](https://wembleypark.com/whats-on/wembley-park-festive-market-2026/); [Wembley Park Antiques & Vintage Market](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/); [Brent Council — street trading](https://brent.gov.uk/business/licences-and-permits/street-trading-licences/street-trading).
+
+### Haringey
+
+| Market / lead | Schedule / evidence | Assessment and data treatment |
+|---|---|---|
+| Seven Sisters Market | Haringey Council's 2025/26 scrutiny update says a new market with 38 indoor and outdoor stalls for food and retail opened in October 2025 through a community-led partnership involving the Council, Places for London and the Community Benefit Society. December 2025 scrutiny minutes later refer to its reopening and clarify that Places for London owns the site; the Council does not own or manage the market. | Important permanent/ongoing market entity. The ownership/operator distinction is essential. The sources retrieved in this pass do not establish current public opening days and hours; do not infer them. |
+| Tottenham Green Market | Haringey's markets strategy and 2026 procurement notice identify Tottenham Green as one of the borough's operator-managed market locations. The March 2026 procurement sought operators for Tottenham Green, Myddleton Road and Muswell Hill for an estimated September 2026–August 2028 contract period. | Strong evidence of a continuing council market programme and operator transition, but the procurement notice is not proof of the final award or current schedule. Confirm the awarded operator and public session dates. |
+| Myddleton Road Market | Named in the council's operator procurement notice alongside Tottenham Green and Muswell Hill. | Current programme/contract lead; recurrence and hours require operator-level confirmation. |
+| Muswell Hill Market / Muswell Hill Creatives Market | The council procurement notice identifies Muswell Hill as a market location. The 2025 strategy report describes a quarterly Muswell Hill Creatives Market operated by local artisans. | Distinguish the broader market location from the specific quarterly creatives-market format; check whether the new operator has continued or changed the schedule. |
+| Wood Green Craft and Street Food Market | Wood Green BID's events page describes its event programme, and Haringey's Shaping Wood Green update says the BID launched the Craft and Street Food Market at Lymington Avenue after a successful December 2024 pilot. | Evidence of a market launch and BID involvement, but current recurrence/dates are not established by the retrieved pages. Treat as a live lead pending current organiser schedule. |
+| Seasonal and specialist markets | The council strategy records seasonal markets including Collage Arts Market, North London Makers Market, Tottenham Green Winter Festival and Blue House Yard; it also records car-boot fairs at Tottenham Sports Centre and White Hart Lane Ground. | Strategy inventory is valuable for discovery, not current-date verification. Keep seasonal editions and car-boot events as distinct types. |
+
+Sources: [Haringey scrutiny update — market at Seven Sisters](https://www.minutes.haringey.gov.uk/documents/g11277/Public%20reports%20pack%2011th-Mar-2026%2019.00%20Overview%20and%20Scrutiny%20Committee.pdf); [Haringey scrutiny minutes, December 2025](https://www.minutes.haringey.gov.uk/ieListDocuments.aspx?CId=754&MId=11290); [Haringey Markets Strategy and Action Plan 2024–2026](https://www.minutes.haringey.gov.uk/documents/s151240/Haringey%20Markets%20Strategy%20and%20Action%20Plan%202024%202026%20OS%20circ%20copy.pdf); [Haringey market operator procurement notice, 25 March 2026](https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=MAR602108&catID=); [Wood Green BID events](https://woodgreenbid.com/events-in-wood-green/); [Shaping Wood Green updates](https://engage.zencity.io/london-borough-of-haringey/en-GB/projects/library-site/updates/shaping-wood-green-updates-mah).
+
+### Findings and implementation implications
+
+1. **The market catalogue must separate a venue's multiple market programmes.** Wembley Park has general artisan/food market sessions, a festive market and an antiques/vintage event. These share a place but not necessarily an operator schedule, audience, category or recurrence.
+2. **A venue's market may have a changing footprint.** Barnet Market is described both at The Spires and by the bandstand on Stapylton Road. Confirm its actual boundary before pinning it as a single point or polygon.
+3. **A market can be open on market days while permanent kiosks trade every day.** Greenhill Place requires separate schedule records for the three-day market and seven-day kiosks.
+4. **Operator transition is a first-class freshness event.** Haringey's 2026 procurement for Tottenham Green, Myddleton Road and Muswell Hill means old operator details and schedules must not be carried forward without checking the award and new operator.
+5. **A council licensing framework is not a market inventory.** Brent's street-trading rules can help identify legal requirements and temporary events, but the absence of named markets on that page cannot be interpreted as an absence of markets.
+6. **Research gaps remain material.** Barnet's independent/farmers' market coverage, Harrow's Market Place schedule, Haringey's current public schedules and operator awards, and Brent's smaller community, church, school and seasonal fairs need further investigation.
+
