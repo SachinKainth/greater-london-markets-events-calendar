@@ -72,7 +72,7 @@ Sources:
 **Product model:** borough-led weekly index with a neighbourhood/community emphasis.
 
 **Observed/documented capabilities**
-- The inspected homepage snapshot (dated Sunday 22 November 2026) displayed 61 live events, 47 free events this month and 33 boroughs (counts are volatile, not quality measures).
+- The cached search snapshot dated Sunday 22 November 2026 reported 61 live events and 47 free events this month; a direct page fetch during this review showed 74 live events and 33 boroughs. Treat the discrepancy as evidence that counts/snapshots are volatile or cached, not as a reliable quality metric.
 - Public page states 33 boroughs and exposes an Inner/Outer London split, borough map, borough selection, and All/Today/Week/Month/Free shortcuts.
 - A category selector and event count are visible.
 - The page describes bookmarks and reminders and exposes Saved/Reading List interface labels. Persistence and reminder delivery were not tested.
@@ -400,6 +400,7 @@ Sources:
 
 **Observed/documented capabilities**
 - The Christmas markets pages present a large curated list of date-specific markets and fairs, with individual event pages, exact date/time, full venue address, price/free entry, short visitor description and a direct “More info” organiser link.
+- A direct fetch of the seasonal page displayed Sunday 22 November 2026 as its current date, while search-indexed results surfaced 5 December events. The page-level snapshot therefore appeared at least eight days behind the 30 November review; verify freshness directly before relying on it.
 - The collection includes events across outer and inner London, including Wembley Park, Orleans House Gallery (Twickenham), Eltham Palace, Chiswick House, Ladywell, Rainham Hall, Highgate, Lewisham and Carshalton.
 - Individual pages include map/location links and structured tags; the collection provides a useful browseable discovery layer for seasonal markets.
 
