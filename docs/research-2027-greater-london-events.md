@@ -3178,3 +3178,49 @@ Sources: [Hackney Flea Market — organiser calendar](https://hackneyfleamarket.
 | Stratford — Queen Elizabeth Olympic Park | Giant London Flea, 7 March 2027 | Still blocked by impossible end date; do not infer or add |
 
 This pass adds nine date-specific Mum2Mum market occurrences across Bromley, Bexley and Newham, identifies a further Bexley vintage-fair portfolio lead that needs primary verification, and partially resolves a previously documented Giant London Flea data defect using venue evidence. No calendar data or application code has been changed.
+
+
+### 58.15 Sixtieth discovery pass — independent South London pop-up markets and car-boot source revalidation
+
+This pass examines the independent Salad Days Market programme, checks the Hounslow car-boot organiser's live 2027 schedule, and reviews whether other curated North London maker-market organisers have published their 2027 public dates.
+
+#### Southwark — Salad Days Market Sample Sale, Corner Corner, Canada Water
+
+Salad Days Market's own event listings confirm a two-day **Sample Sale at Corner Corner, Canada Water, on Saturday 30 and Sunday 31 January 2027, 11:00–16:00**. The organiser advertises **50 different independent brands each day**, discounts of **20–70% off recommended retail prices**, handmade and vintage goods, and free entry. The organiser describes it as its largest sample sale and warns that queues may form. The venue is Corner Corner, Maritime Street, Canada Water, London SE16 7LL.
+
+This is a new date-specific curated retail-market candidate, distinct from Local Makers Market's separately programmed Corner Corner dates beginning 3 April 2027. Do not merge the two organisers or event series simply because they use the same venue.
+
+Sources: [Salad Days Market — official event listings](https://saladdaysmarket.co.uk/events-salad-days-market-south-london); [Corner Corner — official venue and address](https://canadawater.co.uk/eatdrinkshop/corner-corner/); [Stallday — dated listing, 30 January](https://stallday.co.uk/markets/salad-days-market-at-corner-corner/on/2027-01-30); [Stallday — dated listing, 31 January](https://stallday.co.uk/markets/salad-days-market-at-corner-corner/on/2027-01-31).
+
+#### Hounslow — Chiswick School PTA Car Boot Sale, official date revalidation
+
+The organiser's live website explicitly lists **7 February, 7 March and 4 April 2027** as upcoming sales at **Chiswick School, Staveley Road, London W4 3UN**. Public opening hours are **06:30–12:30**. The organiser states that there is no January sale and that it normally operates on the first Sunday of each month except January. It also describes the sale as an outdoor, PTA-run event with vintage clothing, antiques, plants, vinyl, books, furniture and toys; buyer admission is £2 from 07:30, with earlier buyer rates published separately.
+
+These three dates were already captured in pass 30. This is a live primary-source revalidation, not a new discovery or additional occurrence. The organiser warns that dates can change in exceptional circumstances and outdoor sales should be checked before travel; do not calculate further dates beyond those individually listed.
+
+Sources: [Chiswick Car Boot Sale — official home page and 2027 dates](https://chiswickcarbootsale.com/); [organiser FAQ — schedule and exceptional changes](https://chiswickcarbootsale.com/faq).
+
+#### Hackney / North London — N4 Makers' Market, 2027 programme not yet published
+
+N4 Makers' Market's official events page currently advertises its December 2026 programme at Abney Hall, Stoke Newington, including a two-day Christmas Art & Design Market on 12–13 December and a two-day Indie Jewellers' Market on 21–22 November. It describes a curated programme of art/design markets, ceramicists, illustration/print, independent jewellery and slow fashion, with 70+ designer-makers at the December Art & Design event. However, the page checked publishes no 2027 event dates. Record this as a high-value organiser source to revisit, not as evidence of a 2027 event or a recurrence.
+
+Source: [N4 Makers' Market — official events calendar](https://n4makersmarket.co.uk/events).
+
+#### Cross-London — Local Makers Market application deadline and schedule checkpoint
+
+Local Makers Market's official 2027 programme continues to list the same London dates recorded in pass 47: Abney Public Hall (6–7 February and 20–21 November), Corner Corner (3 April, 1 May, 5 June, 3 July, 7 August and 4 September), and Christchurch Hall, Wanstead (27 November). The public hours remain 11:00–16:00, free entry. No additional London event dates were found in the live organiser schedule checked for this pass.
+
+The organiser's trader-application page states that the deadline is **Tuesday 1 December 2026**, with decisions due by **Monday 11 January 2027**. This is a time-sensitive monitoring checkpoint for future programme changes, not a visitor event. After the deadline and again after decisions are issued, recheck for cancellations, waiting-list places, new dates and venue changes.
+
+Sources: [Local Makers Market — official 2027 market calendar](https://localmakers.uk/markets); [2027 trader applications and deadline](https://localmakers.uk/apply).
+
+#### Pass 60 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Southwark — Canada Water | Salad Days Market Sample Sale, 30–31 January 2027, 11:00–16:00, Corner Corner | New organiser-confirmed two-day market; 50 brands per day; 20–70% discounts; free entry |
+| Hounslow — Chiswick | Chiswick School PTA Car Boot Sale, 7 February, 7 March and 4 April 2027, 06:30–12:30 | Existing pass-30 dates revalidated against organiser's live upcoming-sales list; no duplicates |
+| Hackney — Stoke Newington / North London source network | N4 Makers' Market | Valuable independent organiser source; 2027 programme not yet published; monitor only |
+| Cross-London — Local Makers Market | Existing 2027 London programme and 1 December 2026 trader-application deadline | Schedule revalidated; no new dates; add deadline/11 January decision date to research monitoring |
+
+This pass adds one new two-day Southwark market, revalidates three existing Chiswick dates against the organiser's current page, and records N4 Makers' Market as a high-value future source without inferring 2027 dates. No calendar data or application code has been changed.
