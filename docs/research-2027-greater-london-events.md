@@ -2548,3 +2548,47 @@ Sources: [The London Coffee Festival — official event page](https://www.london
 | Tower Hamlets — Brick Lane / Truman Brewery | London Coffee Festival, 13–16 May 2027 | New food/coffee festival candidate; organiser confirms 275 artisan coffee/food brands; public consumer sessions 15–16 May, trade days 13–14 May; 2027 session times and tickets pending |
 
 This forty-sixth pass adds three distinct public-facing fair/festival candidates across Camden, Haringey and Tower Hamlets, with explicit handling of venue geography, trade-only versus public days, and co-located show duplication. No calendar data or application code has been changed.
+
+
+## 52. Targeted forty-seventh-pass findings — Southwark/Hackney market verification and Deptford open studios
+
+### 52.1 Southwark and Hackney — Local Makers Market's full London 2027 schedule rechecked against the calendar
+
+The organiser's live 2027 schedule now provides a direct primary-source confirmation of its London markets, including visitor hours and free entry. Its Canada Water venue page separately repeats the six dates at **Corner Corner, Maritime Street, Canada Water, London SE16 7LL**:
+
+| Date | Venue | Published hours | Calendar reconciliation |
+|---|---|---:|---|
+| 6–7 February 2027 | Abney Public Hall, Stoke Newington, London N16 0AS | 11:00–16:00 | Both dates already represented |
+| 3 April 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 1 May 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 5 June 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 3 July 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 7 August 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 4 September 2027 | Corner Corner, Canada Water, London SE16 7LL | 11:00–16:00 | Already represented |
+| 20–21 November 2027 | Abney Public Hall, Stoke Newington, London N16 0AS | 11:00–16:00 | Both dates already represented |
+| 27 November 2027 | Christchurch Hall, Wanstead, London | 11:00–16:00 | Already represented |
+
+The organiser states that all markets are free for visitors. Corner Corner's own venue page confirms the Maritime Street / SE16 7LL address. Abney Public Hall is at 73A Stoke Newington Church Street, N16 0AS; Hackney Council's polling-station records identify it as a Hackney venue, so attribute these dates to Hackney rather than relying on the broad “London” label. Corner Corner is in Canada Water/Rotherhithe, Southwark. The Wanstead date was already independently recorded and is not duplicated.
+
+The key result is a confidence upgrade: section 26 previously identified the wider Local Makers portfolio but left the non-Wanstead London dates for reconciliation. The live organiser schedule and location page now explicitly publish all of them, and a direct comparison against `js/data/2027/calendar.js` shows that all listed London dates are already represented. No new calendar occurrences are proposed from this recheck.
+
+Sources: [Local Makers Market — complete 2027 date schedule](https://localmakers.uk/markets), [Local Makers Market — Corner Corner dates and visitor hours](https://localmakers.uk/market-locations/corner-corner), [Corner Corner — official address](https://cornercorner.com/info), [Hackney Council — Abney Public Hall polling-station record](https://hackney.moderngov.co.uk/documents/s63299/Appendix2PollingstationsforPDreview%20FINAL.pdf).
+
+### 52.2 Lewisham — Second Floor Studios & Arts Open Studios, Deptford
+
+The London Affordable Artists Studio Network (LAASN) lists **Open Studios – Deptford** at **Second Floor Studios & Arts, Alloy House, Moulding Lane, Deptford, SE14 6BN**, for the weekend of **15–16 May 2027**. The date-specific event page publishes **Saturday 15 May, 11:00–18:00** and describes the open studios as a public opportunity to meet artists and makers and buy work directly. The page calls this an Open Studios Weekend on 15 and 16 May, but only gives explicit hours for Saturday; do not assume Sunday hours.
+
+This is a new, date-specific open-studios / makers event candidate in Lewisham, distinct from the existing Wimbledon Art Fair and Cockpit Open Studios. It fits the project's arts/makers/open-studios scope, though it is not a conventional market. The source is the London Affordable Artists Studio Network's calendar, with the named studio operator and exact site address. Follow up for Sunday visitor hours, any admission requirement and whether all studio spaces will be open.
+
+Sources: [LAASN — Open Studios Deptford event page](https://www.laasn.co.uk/open-studios/2027/5/15/open-studios-deptford), [LAASN — London open studios calendar](https://www.laasn.co.uk/open-studios/), [Second Floor Studios & Arts — studio network](https://www.secondfloor.co.uk/studios/).
+
+### 52.3 Forty-seventh-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Hackney — Stoke Newington | Local Makers Market at Abney Public Hall, 6–7 February and 20–21 November 2027, 11:00–16:00, free | Organiser's current 2027 schedule confirms dates/hours; all four date occurrences already exist in the calendar |
+| Southwark — Canada Water | Local Makers Market at Corner Corner, 3 April, 1 May, 5 June, 3 July, 7 August and 4 September 2027, 11:00–16:00, free | Organiser's schedule and venue-specific page confirm all six dates; all already exist in the calendar |
+| Redbridge — Wanstead | Local Makers Market at Christchurch Hall, 27 November 2027, 11:00–16:00, free | Existing candidate revalidated; no duplicate |
+| Lewisham — Deptford | Second Floor Studios & Arts Open Studios, 15–16 May 2027; Saturday 11:00–18:00 | New public open-studios candidate; Sunday hours and admission still to verify |
+
+This forty-seventh pass upgrades a nine-occurrence London maker-market series to direct organiser evidence without creating duplicates, and adds a distinct Deptford open-studios weekend. No calendar data or application code has been changed.
