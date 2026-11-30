@@ -42,7 +42,7 @@ The counts shown by competitors are volatile snapshots. They are not directly co
 - Browse navigation includes month links, category/subcategory taxonomies, venue-type groupings and seasonal quick links.
 - About page documents a map, category/subcategory, date-range, price, borough, ward and venue-type filters.
 - About page documents bookmarks and saved searches; privacy/terms pages describe signed-in saved events, venues, artists and search preferences.
-- Markets page visibly offers date filters (all dates, today, tomorrow, this weekend, this week, next week), market subcategories and borough filters, with event cards showing date/time, venue/borough, category and price/free status.
+- Markets page visibly offers date filters (all dates, today, tomorrow, this weekend, this week, next week), market subcategories and borough filters, with event cards showing date/time, venue/borough, category and price/free status. The inspected page displayed 193 market-category events: 81 craft markets, 73 Christmas markets, 20 sample-sale/shopping events, 11 flea markets, 5 vintage markets, 2 car boot sales and 1 farmers' market. Borough counts were shown across inner and outer London.
 - Direct source/ticket links are documented. Venue owners and organisers are directed to contact the operator for corrections/removal; a venue-claim workflow is mentioned in the FAQ.
 
 **Claims not independently verified**
@@ -72,7 +72,7 @@ Sources:
 **Product model:** borough-led weekly index with a neighbourhood/community emphasis.
 
 **Observed/documented capabilities**
-- The inspected homepage snapshot displayed 74 live events and 33 boroughs (counts are volatile, not quality measures).
+- The inspected homepage snapshot (dated Sunday 22 November 2026) displayed 61 live events, 47 free events this month and 33 boroughs (counts are volatile, not quality measures).
 - Public page states 33 boroughs and exposes an Inner/Outer London split, borough map, borough selection, and All/Today/Week/Month/Free shortcuts.
 - A category selector and event count are visible.
 - The page describes bookmarks and reminders and exposes Saved/Reading List interface labels. Persistence and reminder delivery were not tested.
@@ -134,7 +134,7 @@ Sources:
 - Homepage provides editorial picks, this-week/this-month highlights, nearby event cards, Today/This Weekend/Free shortcuts and borough discovery links.
 - Borough directory lists all 33 boroughs with event counts and today/this-week counts.
 - Venue directory groups selected venues by borough and shows upcoming-event counts.
-- Category directory provides category counts, including a Markets category.
+- Category directory provides category counts, including a Markets category. The dedicated Markets page showed 19 upcoming market events at the inspection point, including nine Saturday 5 December listings (Twickenham, West Hampstead, Wimbledon, Ealing, Balham, Parliament Hill, Notting Hill, Pimlico Road and South Kensington farmers' markets).
 - A public submission page collects title, link, date, time, venue/address, borough, category, price, description and submitter details. It says a person checks every submission and the form opens the user's email app rather than automatically publishing.
 - Published editorial/sourcing policy says listings are collected from public venue, ticketing, council, library, museum/gallery and event-platform sources; each event page names and links its source; withdrawn events are removed; sparse listings are not embellished and are excluded from search indexing; corrections and removal requests are accepted.
 - Policy distinguishes automated listing collection and summaries based on organiser descriptions from human-written, dated guides and borough writing.
@@ -639,7 +639,7 @@ This initial review is strong enough to set product direction, but it is not yet
 - Review each competitor on a narrow mobile viewport and perform a basic keyboard/screen-reader accessibility pass.
 - Expand the Bexley/Bromley/Ealing, Chiswick/Walthamstow and 5 December sample checks into a repeatable same-date audit across more inner and outer boroughs and event subcategories. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
 - Revisit the Time Out and In London Today editorial/seasonal models for the value of curated market highlights, not exhaustive inventory parity.
-- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.
+- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors. Secondary editorial/discovery references surfaced during the same-date audit include IanVisits' date calendar, minne.london's weekend guide, Londonaire's independent-market guides and EventsList's broad event index; use these as additional source-discovery checks rather than expanding the core feature matrix indefinitely.
 - Continue checking adjacent Greater London aggregators discovered during the sample audit, including AskGreaterLondon, OnToday and In London Today, but keep broader all-events/all-attractions scope separate from our specialist feature-parity requirements.
 
 ## 9. Sources and review date
@@ -649,9 +649,9 @@ All pages below were inspected or referenced on **30 November 2026**. Competitor
 - What's Going On: https://whatsgoingon.london/about ; https://whatsgoingon.london/browse ; https://whatsgoingon.london/browse/events/markets ; https://whatsgoingon.london/privacy ; https://whatsgoingon.london/terms
 - The LDN Directory: https://theldndirectory.com/ ; https://theldndirectory.com/about
 - London Travel Geek: https://www.londontravelgeek.co.uk/whats-on/ ; https://www.londontravelgeek.co.uk/
-- On In London: https://www.oninlondon.com/ ; https://www.oninlondon.com/about ; https://www.oninlondon.com/boroughs ; https://www.oninlondon.com/venues ; https://www.oninlondon.com/events ; https://www.oninlondon.com/submit ; https://www.oninlondon.com/editorial-policy
+- On In London: https://www.oninlondon.com/ ; https://www.oninlondon.com/about ; https://www.oninlondon.com/boroughs ; https://www.oninlondon.com/venues ; https://www.oninlondon.com/events ; https://www.oninlondon.com/events/markets ; https://www.oninlondon.com/events/seasonal ; https://www.oninlondon.com/submit ; https://www.oninlondon.com/editorial-policy
 - Time Out: https://www.timeout.com/london ; https://www.timeout.com/london/things-to-do/things-to-do-in-london-today ; https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london
-- AskGreaterLondon: https://www.askgreaterlondon.co.uk/ ; https://www.askgreaterlondon.co.uk/events ; https://www.askgreaterlondon.co.uk/events/713838 ; https://www.askgreaterlondon.co.uk/events/717360 ; https://www.askgreaterlondon.co.uk/events/717503\n- In London Today: https://www.inlondontoday.com/christmas ; https://www.inlondontoday.com/christmas/markets ; https://www.inlondontoday.com/christmas/markets?event=4463C6
+- AskGreaterLondon: https://www.askgreaterlondon.co.uk/ ; https://www.askgreaterlondon.co.uk/events ; https://www.askgreaterlondon.co.uk/events/713838 ; https://www.askgreaterlondon.co.uk/events/717360 ; https://www.askgreaterlondon.co.uk/events/717503\n- In London Today: https://www.inlondontoday.com/christmas ; https://www.inlondontoday.com/christmas/markets ; https://www.inlondontoday.com/christmas/markets?event=4463C6\n- Secondary discovery/editorial references: https://www.ianvisits.co.uk/calendar/ ; https://minne.london/events/this-weekend ; https://londonaire.co.uk/best-independent-christmas-markets-london/ ; https://eventslist.co.uk/london
 - OnToday: https://greater-london.ontoday.uk/ ; https://greater-london.ontoday.uk/?category=Shopping+%26+Markets ; https://greater-london.ontoday.uk/help.php
 - London Farmers' Markets: https://www.lfm.org.uk/markets-home/ ; https://www.lfm.org.uk/markets/show_nearest/ ; https://www.lfm.org.uk/markets/ealing/ ; https://www.lfm.org.uk/faq/
 - Visit London: https://www.visitlondon.com/things-to-do/shopping/market/londons-top-markets
