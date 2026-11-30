@@ -788,3 +788,83 @@ The final audit should explicitly distinguish:
 5. A false positive created by incomplete searching or a partial read of the calendar file.
 
 This prevents both missed events and unnecessary duplicate entries. The report remains research-only; no calendar data has been changed.
+
+
+## 20. Targeted fifteenth-pass findings — Hounslow, Croydon, Bromley, Havering and borough source quality
+
+### 20.1 Hounslow — Irvin Leisure publishes two fully specified Turnham Green fairs
+
+A direct check of Irvin Leisure's location page and individual event pages upgrades the earlier portfolio-level lead to two detailed operator listings at **Turnham Green, Chiswick W4 5TA**:
+
+| Event | Dates | Published public hours | Evidence |
+|---|---|---|---|
+| Turnham Green Chiswick Quieter Funfair | 13–17 May 2027 | Thu/Fri/Mon 15:00–22:00; Sat/Sun 12:00–22:00 | [Operator event page](https://irvinleisure.co.uk/upcoming-funfairs/turnham-green-chiswick-quieter-funfair-2027/) |
+| Turnham Green Chiswick Classic Family Funfair | 16–20 September 2027 | Thu/Fri/Mon 15:00–22:00; Sat/Sun 12:00–22:00 | [Operator event page](https://irvinleisure.co.uk/upcoming-funfairs/turnham-green-chiswick-classic-family-funfair-2027/) |
+
+The operator's [Turnham Green location page](https://irvinleisure.co.uk/locations/turnham-green/) independently lists both date ranges. The May event is explicitly a quieter fair with no music or amplified sound; both listings describe rides and food/refreshment concessions. These are separate seasonal visits, not one continuous fair.
+
+**Evidence status:** strong date-specific operator evidence, but Irvin Leisure labels its overall schedule as proposed and subject to change. Seek confirmation of park/landowner permission and retain the operator's caveat. The current 2027 calendar file was checked and contains no explicit Turnham Green funfair occurrences. These are therefore genuine candidate additions for later review, not calendar changes in this research PR.
+
+### 20.2 Croydon — New Addington Carnival date remains published, but delivery risk has increased
+
+The organiser continues to publish **12–13 June 2027** at Milne Park, New Addington. However, two local reports published 24 and 27 November 2026 describe an emergency fundraising appeal after a major grant application was declined, with the organisers seeking around £20,000 to stage the weekend:
+
+- [Inside Croydon, 24 November 2026](https://insidecroydon.com/2026/11/24/new-addington-launches-crowdfunder-to-save-their-carnival/)
+- [Croydon Today, 27 November 2026](https://www.croydontoday.co.uk/new-addington-carnival-crowdfunder/)
+
+Do not mark the event cancelled: the organisers are actively trying to secure the funding and the published dates remain. Equally, do not treat the date as operationally secure. Keep it as an announced candidate with a **high-priority viability follow-up**. Recheck the organiser/crowdfunding outcome after 1 January 2027 and again before adding it to the calendar.
+
+A separate and more definitive development: the **South Norwood Community Festival will not take place in 2027**. Its own website explicitly announces that it cannot go ahead, citing funding and rising compliance/licensing costs. [Festival organiser cancellation notice](https://www.sncfest.org/). Record this as an explicit exclusion for 2027 and do not carry forward its historic annual recurrence.
+
+### 20.3 Croydon — official market directory reveals both coverage and a source inconsistency
+
+Croydon Council's [Find a market directory](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market) identifies five distinct local market offers:
+
+- Clocktower Market, South Norwood.
+- Crystal Palace Food Market, Upper Norwood.
+- New Addington Market.
+- Visiting markets on North End, organised by Croydon BID.
+- Surrey Street Market in Croydon town centre.
+
+The council's [dedicated Clocktower Market page](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/clocktower-market) says it takes place on the **second Saturday** of each month, 10:00–16:00, at 18 Station Street, South Norwood, SE25 5AJ. The broader directory currently says **first Saturday**, which conflicts with the dedicated page. Do not derive 2027 dates until the council or market organiser resolves this inconsistency and confirms which dates operate in 2027.
+
+This is useful source-network evidence, but permanent weekly/monthly trading is not automatically a new calendar event. The North End visiting markets are more promising as one-off calendar candidates; contact Croydon BID or monitor its event programme for actual 2027 dates.
+
+### 20.4 Bromley — Hayes Street Farm Boot Fairs are not yet approved for 2027
+
+The [Hayes Street Farm Boot Fairs organiser](https://hayesstreetfarmbootfairs.co.uk/) says its 2026 events have finished and **no further dates have been approved by licensing**. It invites visitors to check back for proposed 2027 dates and currently shows only a generic “April 2027” next-event indication, while the detailed published schedule remains 2026.
+
+Do not treat April as a confirmed date or infer a fortnightly 2027 series from the 2026 pattern. Revisit after licensing approval and publication of a date-specific schedule. This is a useful Bromley source and a clear example of why recurrence assumptions must not become calendar dates.
+
+### 20.5 Havering — Upminster remains the strongest local market lead; Havering Show is still undated
+
+The earlier Folk & Bespoke Artisan Craft Market schedule at New Windmill Hall, Upminster remains a useful organiser-published 2027 series lead, but its trader-facing booking information still needs visitor-facing confirmation. The [Havering Show organiser/trader listing](https://eventtraders.co.uk/events/) currently says the next dates are not confirmed. Do not infer a 2027 Havering Show date from previous years.
+
+Continue to investigate Romford, Hornchurch, Upminster, Rainham, Harold Hill and Gidea Park separately. The current evidence does not justify marking Havering's research complete.
+
+### 20.6 Hillingdon — distinguish a date-free business expo from public visitor events
+
+The [Hillingdon Business Expo organiser page](https://hillingdonchamber.co.uk/hillingdon-business-expo/) says it is looking forward to 2027 but that the date and venue are still to be confirmed. It is a business networking/exhibition event, not clearly a public visitor fair in the calendar's current scope; retain as a low-priority lead rather than a recommended addition.
+
+A recent [Hillingdon Council committee record, 24 November 2026](https://www.hillingdondocs.uk/meetings/m-sc-cri-2026-11-24.html) notes that the first Uxbridge trial market had taken place, that officers were engaging with traders and the BID, and that the council was considering the future role and appropriate frequency of markets in the town centre. This is useful evidence of a developing market pipeline, not evidence of a confirmed 2027 event. Monitor Uxbridge Council/BID announcements and do not invent a recurring schedule.
+
+### 20.7 Cross-borough Irvin Leisure portfolio — source-network coverage is stronger than the earlier summary
+
+Irvin Leisure's current [2027 forthcoming-funfairs pages](https://irvinleisure.co.uk/upcoming-funfairs/) expose a wider multi-borough pipeline than the initial portfolio summary. Date-specific listings now include, among others, Shepherd's Bush Green (Hammersmith & Fulham), Crystal Palace Park (Croydon), Roundwood Park and Barham Park (Brent), Mile End Park (Tower Hamlets), West Ham Park (Newham), Burgess Park (Southwark), Clapham Common (Lambeth), Roe Green Park (Brent), Highbury Fields (Islington), Hackney Downs and North Millfields (Hackney), plus the two Turnham Green fairs above.
+
+The operator explicitly says its schedule is proposed, may change and will be updated. Use its individual event pages for day-by-day public hours where available, but do not interpret a portfolio listing as proof that all park permissions are final. This is a valuable cross-London source to revisit regularly; it should not be counted as a set of fully confirmed calendar-ready events without venue/authority checks.
+
+### 20.8 Fifteenth-pass reconciliation and follow-up priorities
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hounslow | Two date-specific Turnham Green funfairs, with day-by-day hours | New candidate additions; check park permission and compare again at implementation |
+| Croydon | South Norwood Community Festival explicitly cancelled for 2027 | Exclude; do not carry forward recurrence |
+| Croydon | New Addington Carnival dates remain published, but funding appeal creates delivery risk | Keep candidate; high-priority viability follow-up after 1 January 2027 |
+| Croydon | Clocktower Market dedicated page says second Saturday; council directory says first Saturday | Source conflict; no generated 2027 dates |
+| Bromley | Hayes Street Farm 2027 dates not approved | Lead only; revisit after licensing |
+| Havering | Folk & Bespoke Upminster series remains trader-facing; Havering Show undated | Follow-up required; no inferred dates |
+| Hillingdon | Business Expo has no date/venue; Uxbridge market policy still developing | Monitoring leads, not calendar additions |
+| Greater London | Irvin Leisure exposes a growing multi-borough 2027 portfolio | Maintain as a high-value organiser source; verify each venue and permission |
+
+The current calendar data and application code remain unchanged. This pass improves source coverage and identifies one explicit 2027 cancellation, two Hounslow date-specific funfair candidates, and several important date/permission uncertainties. Borough coverage remains incomplete.
