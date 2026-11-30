@@ -1727,3 +1727,67 @@ Sources: [Frock Me! 2027 dates](https://www.frockmevintagefashion.com/fair-dates
 | Kensington & Chelsea | Portobello/Golborne, Chelsea Riverside, Notting Hill Gate, Bute Street, Acklam Village and High Street Kensington markets | Permanent/recurring market map |
 
 This pass adds seven organiser-published Upminster artisan-fair dates, four Frock Me! dates across Chelsea and Kensington, a four-day CADA antiques fair and two themed Duke of York Square food-market dates. It also strengthens the Chelsea in Bloom evidence and expands Hillingdon/Haringey/Havering neighbourhood source coverage. No recurring weekly/monthly dates were calculated, no 2026-only event was promoted into 2027, and no calendar data or application code changed. Issue #42 remains incomplete.
+
+
+## 37. Neighbourhood-level follow-up — pass 32: City of London, Southwark, Bromley and Croydon
+
+This pass examines the Square Mile's livery/civic event network, Southwark's council-submitted local events, Bromley's charter-market development and Croydon's distributed market network. It also records a significant source-data defect in Croydon's Clocktower Market schedule.
+
+### 37.1 City of London — livery events and civic heritage displays
+
+The Worshipful Company of Marketors' City events listing gives three date-specific 2027 public events of potential relevance:
+- **Inter-Livery Pancake Races**, Guildhall Yard, **9 February 2027, 10:00–17:00**. Organised by the Worshipful Company of Poulters, with livery-company teams in fancy dress. Public spectator suitability and admission details should be checked with the organiser.
+- **Cart Marking**, Guildhall, **10 July 2027, 10:30–12:00**. A free public ceremony with historic, vintage and specialist vehicles including carts, steam engines, military vehicles and motorcycles. This is a strong heritage/transport event candidate.
+- **Woolmen Sheep Drive and Livery Fair**, Southwark Bridge, **26 September 2027**. The listing describes a historic sheep drive across the bridge and an associated livery fair. This is a cross-boundary event: the bridge connects the City and Southwark, so catalogue venue/borough attribution needs checking against the organiser's current event page. The listing is a livery-company calendar rather than the event organiser's own page, so obtain primary confirmation before treating the date as final.
+
+The City of London's official event calendar also confirms two public exhibitions continuing into 2027: **Beyond Bayeux: Tapestry Now** at Guildhall Art Gallery (23 October 2026–21 March 2027, daily 10:00–17:00, pay what you can) and **1327 and the City of London: Edward III's charter on show** at the City of London Heritage Gallery (30 October 2026–30 April 2027, free, 10:00–17:00). These are long-running exhibitions, not fairs; they should only be included if the calendar explicitly admits exhibitions with multi-month runs.
+
+Sources: [Worshipful Company of Marketors — City events](https://www.wcomc.org/node/839), [City of London Live — calendar](https://cityoflondon.live/calendar/), [City of London — Beyond Bayeux](https://www.cityoflondon.gov.uk/events/beyond-bayeux-tapestry-now).
+
+### 37.2 Southwark — Bermondsey Antique Market has a published 2027 series
+
+Southwark Council's Southwark Presents event page for **Bermondsey Antique Market** lists the market as free to attend, with antiques, vintage, collectables, jewellery and art. It describes the event as taking place every Friday, 07:00–14:00, at Bermondsey Square. The council page explicitly enumerates Friday dates in 2027, including 1, 8, 15, 22 and 29 January; 5, 12, 19 and 26 February; 5, 12, 19 and 26 March; 2, 9, 16, 23 and 30 April; 7, 14, 21 and 28 May; 4, 11, 18 and 25 June; and 2 and 9 July. The page is a publicly contributed listing rather than a Council-run event and its "next up" field and repeated date blocks are inconsistent in different crawled versions. Treat it as a strong recurring market series with an organiser confirmation/recheck requirement, not as a guarantee that every Friday will trade without holiday or operational exceptions. Do not extrapolate beyond the dates actually displayed.
+
+The council's Southwark Presents platform is an unusually rich neighbourhood discovery source: it accepts submissions from cultural organisations and community groups, filters by neighbourhood, and tags events including markets and fairs. It should be used for future searches across Bermondsey, Peckham, Camberwell, Dulwich, Nunhead, Rotherhithe, Borough, Walworth and Elephant & Castle. A separate council portal search surfaced craft and community activities in Peckham, Walworth and Bermondsey, but these were workshops/regular sessions rather than markets/fairs and are not added to the event candidate register.
+
+Sources: [Southwark Council — Bermondsey Antique Market](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market), [Southwark Presents — event portal](https://www.southwark.gov.uk/southwark-presents).
+
+### 37.3 Bromley — Bromley Charter Market expands test trading from February 2027; boot fair remains unlicensed
+
+Bromley Council's official **Test Trading Market Stall Scheme** says test trading periods recommence on **Thursday 4 February 2027**. This is a market-development/trader programme at the northern section of Bromley High Street, not a standalone public fair date. The scheme offers two-to-four-week trading periods and operates within the Bromley Charter Market's normal Thursday–Saturday pattern. The Council's market page confirms the permanent Charter Market operates **every Thursday, Friday and Saturday, 09:00–17:00**. Record the February restart as a source/market-development milestone, not an independent event entry.
+
+The Hayes Street Farm Boot Fairs operator page still says its 2026 season has finished and that no further dates have been approved by Licensing; it only says "April 2027" as a tentative next event. This is not a confirmed date. The page explicitly directs visitors to keep checking for proposed 2027 dates. Do not add it to the calendar until a licensed, date-specific schedule appears.
+
+The Bromley Council events portal currently displays routine civic and family events as well as market information; this pass did not establish a new, confirmed 2027 public fair beyond the ongoing market scheme.
+
+Sources: [Bromley Council — Test Trading Market Stall Scheme](https://www.bromley.gov.uk/markets/test-trading-market-stall-scheme), [Bromley Charter Market](https://www.bromley.gov.uk/markets/bromley-charter-market), [Hayes Street Farm Boot Fairs](https://hayesstreetfarmbootfairs.co.uk/), [Bromley Council events](https://www.bromley.gov.uk/events).
+
+### 37.4 Croydon — market network and Clocktower Market schedule conflict
+
+Croydon Council's market directory maps five distinct market locations:
+- **Surrey Street Market**, Croydon town centre: daily market, with a revived Sunday market and a weekly programme of street theatre, entrepreneurs' markets, outdoor music and seasonal events. The Council page does not yet provide a 2027 dated programme.
+- **Clocktower Market**, Station Road, South Norwood: monthly market, 10:00–16:00. Critically, the Council's general market directory says the market takes place on the **first Saturday** of each month, while the dedicated Clocktower Market page says the **second Saturday**. This is a direct official-source conflict. Do not calculate or insert 2027 dates until Croydon Council/market organiser clarifies which schedule is current.
+- **Crystal Palace Food Market**, Haynes Lane, Upper Norwood: every Saturday, 10:00–15:00, with food, produce, crafts and street food.
+- **New Addington Market**, Central Parade: permanent neighbourhood market; Council's trader page says Tuesdays and Fridays, 09:00–16:00.
+- **North End**, Croydon town centre: visiting markets up to four times a year, organised by Croydon BID; no 2027 schedule found.
+
+Croydon Council's Culture Croydon events calendar is another neighbourhood source, and the 2026 A Very Croydon Christmas programme included a town-centre night market at the Clocktower/Braithwaite Hall on 4–6 December 2026. This is a 2026-only activation; no 2027 repeat should be inferred. Croydon's civic mayor event calendar has 2027 flag-raising ceremonies, but these are civic observances rather than markets/fairs and are excluded from the core register.
+
+Sources: [Croydon Council — Find a market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market), [Clocktower Market council listing](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/clocktower-market), [Crystal Palace Food Market council listing](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market), [New Addington Market council listing](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/new-addington-market), [Croydon Council — Surrey Street Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market), [Culture Croydon events](https://www.culturecroydon.com/events/), [Croydon civic mayor events](https://www.croydon.gov.uk/council-and-elections/mayors-croydon/civic-mayor-croydon/events).
+
+### 37.5 Thirty-second-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| City of London | Inter-Livery Pancake Races, Guildhall Yard, 9 February 2027, 10:00–17:00 | Livery-company calendar lead; confirm public access/admission with organiser |
+| City of London | Cart Marking, Guildhall, 10 July 2027, 10:30–12:00, free | Strong public heritage/transport event candidate; confirm against organiser page |
+| City/Southwark boundary | Woolmen Sheep Drive and Livery Fair, Southwark Bridge, 26 September 2027 | Cross-boundary fair candidate; confirm organiser date and venue attribution |
+| City of London | Beyond Bayeux and 1327 exhibitions continue into March/April 2027 | Exhibition scope review; no one-off fair |
+| Southwark | Bermondsey Antique Market every Friday, 07:00–14:00; Council-submitted event page enumerates dates through 9 July 2027 | Strong recurring market series; reconcile inconsistent page metadata and verify operator/holiday exceptions |
+| Bromley | Charter Market operates Thu–Sat 09:00–17:00; test trading restarts 4 February 2027 | Permanent market and trader-development lead, not separate fair |
+| Bromley | Hayes Street Farm says no 2027 dates approved by Licensing; "April 2027" only tentative | Exclude until licensed dates published |
+| Croydon | Surrey Street, Clocktower, Crystal Palace Food, New Addington and North End market network | Permanent/source map; no unannounced event dates inferred |
+| Croydon | Clocktower Market official pages conflict: first Saturday vs second Saturday monthly | Data-quality blocker; no 2027 dates generated |
+| Croydon | A Very Croydon Christmas night market, 4–6 December 2026 | Historic 2026 activation only; monitor, do not roll forward |
+
+This pass adds a strong Southwark recurring antiques-market source, two City civic/heritage event leads and a possible cross-boundary sheep-drive fair, while improving the Bromley and Croydon market maps. It also records the Clocktower Market date conflict as a blocker rather than silently choosing one source. No calendar data or application code changed; issue #42 remains incomplete.
