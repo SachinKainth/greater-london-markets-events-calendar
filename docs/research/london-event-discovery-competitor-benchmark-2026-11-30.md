@@ -1884,3 +1884,60 @@ Research checked 30 November 2026. This pass deliberately targets events that ar
 - Recheck annual festive fairs in Camden, Haringey, Ealing and Redbridge when their 2027 announcements appear.
 - Follow the 2027 announcement pages for Labbaik Events and London Metropolitan University's Makers Market.
 - Keep Go East's weekend recurrence and its published dated instances distinct; audit the organiser's own channels for any gaps in Southwark Council's contributed-event listing.
+
+
+### Specialist book fairs and community fairs: additional dated 2027 pass
+
+Research checked 30 November 2026. This pass broadens the small-venue layer into specialist book fairs and larger volunteer/community fairs. These are relevant to the site's wider events remit, but should retain distinct categories rather than being normalised as recurring street markets.
+
+#### Curated maker markets
+
+- **Local Makers Market — Abney Public Hall, Stoke Newington (Hackney):** organiser publishes 6–7 February 2027, 11:00–16:00, as a Samples, Seconds and Sale market; and 20–21 November 2027, 11:00–16:00, as a Festive Market.
+- **Local Makers Market — Corner Corner, Canada Water (Southwark):** organiser publishes 3 April, 1 May, 5 June, 3 July, 7 August and 4 September 2027, each 11:00–16:00. Some are explicitly Spring/Summer editions; the others are not given a separate title.
+- **Local Makers Market — Christchurch Hall, Wanstead (Redbridge):** organiser publishes a Festive Market on 27 November 2027, 11:00–16:00.
+- Visitor entry is free. The organiser describes the programme as curated independent makers. Its trader application page says applications are not confirmed pitches; keep exhibitor applications and pitch availability out of visitor-facing event facts.
+- The organiser's 2027 application deadline is 1 December 2026, with decisions by 11 January 2027. This is trader-facing metadata, not a visitor event date.
+
+#### Specialist book and paper fairs
+
+- **Bloomsbury Book Fair, Holiday Inn, Coram Street WC1N 1HT (Camden):** organiser publishes 17 January, 14 February, 14 March, 11 April, 9 May (Summer Fair), 13 June, 11 July, 19 September and 10 October 2027, all 09:30–15:00. No August date is listed. Regular book-fair admission is stated as £4 cash only. The page also refers to separate Ephemera Fairs; do not merge those into the book-fair series without dated instances.
+- **Firsts: London's Rare Book Fair, Saatchi Gallery, Chelsea (Kensington and Chelsea):** organiser publishes 20–23 May 2027. Preview evening 20 May, 17:00–21:00; Friday 21 May, 11:00–20:00; Saturday 22 May, 11:00–18:00; Sunday 23 May, 11:00–17:00 (free entry Sunday). This is a four-day annual specialist fair with 100+ dealers, not a recurring monthly market.
+- **London Rare & Antiquarian Book Fair, Mercure London Earls Court, 47 Lillie Road SW6 1UD (Hammersmith & Fulham):** PBFA publishes 22 May 2027, 13:00–19:00, and 23 May, 10:00–16:00. It is a separate event from Firsts at Saatchi Gallery, despite overlapping dates and the similar name. Admission is listed as £2.
+- **ABA Chelsea Rare Book Fair, Chelsea Old Town Hall, King's Road SW3 5EE (Kensington and Chelsea):** organiser homepage announces 29–30 October 2027, with Friday 29 October 14:00–19:00 and Saturday 30 October 11:00–17:00. The separate plan-your-visit page currently gives conflicting weekday/date labels (Friday 30 and Saturday 31 October) while retaining those times. Treat the homepage dates as the announced schedule but flag the page inconsistency for recheck before publishing visitor times or tickets.
+
+#### Larger volunteer and neighbourhood fairs
+
+- **Richmond May Fair, Richmond Green TW9 1LX (Richmond upon Thames):** VisitRichmond lists Saturday 8 May 2027, 10:00–17:00, describing a village fair with around 200 stalls, including charities, small businesses and schools.
+- **Twickenham Rotary Fair, Twickenham Green TW2 5AG (Richmond upon Thames):** VisitRichmond lists Monday 31 May 2027, 10:00–16:00. Its description emphasises local charities, voluntary groups, music and food.
+- **Barnes Fair, Barnes Green SW13 0LF (Richmond upon Thames):** VisitRichmond lists Saturday 10 July 2027, 09:30–17:30, and describes it as a major community event.
+- These are dated annual/community events rather than proven market recurrence. The listings support event identity, venue and date; stall counts and descriptions should be attributed to the event listing rather than treated as audited counts.
+
+#### Wanstead recurrence caution
+
+- Wanstead High Street Market is described by a local guide as first Sunday monthly, 10:00–16:00, operated by Ace Events for Redbridge Council. The guide explicitly says its 2027 first-Sunday dates are calculated expectations, not organiser-confirmed dates; September may move to the Wanstead Festival weekend. Do not generate confirmed 2027 instances from that rule alone.
+- Keep Wanstead High Street Market distinct from Local Makers Market at Christchurch Hall. They are different organisers, formats, venues and schedules.
+
+#### Data-quality and product implications
+
+1. Keep specialist book fairs as their own category/subcategory (rare books, antiquarian books, ephemera/paper) so users can include or exclude them independently of craft markets and general fairs.
+2. Preserve individual daily opening hours for multi-day fairs; a single event-level time range would be wrong for Firsts and the PBFA Earls Court fair.
+3. Use exact venue identity and borough attribution. Similar event names do not imply the same series: Firsts at Saatchi and the PBFA fair at Earls Court are distinct.
+4. Store organiser-published dates separately from inferred recurrence. Wanstead's calculated first-Sunday dates are not confirmed event instances.
+5. Track conflicting organiser pages as explicit source conflicts. The Chelsea Rare Book Fair homepage and visit page disagree on the 2027 Friday/Saturday date labels; retain the discrepancy for revalidation rather than silently choosing one.
+6. Treat charity/community fairs as dated events with organiser/charity metadata, not as weekly markets unless recurrence is independently evidenced.
+
+#### Sources
+
+- [Local Makers Market — 2027 dates](https://localmakers.uk/markets)
+- [Local Makers Market — Corner Corner dates](https://localmakers.uk/market-locations/corner-corner)
+- [Local Makers Market — Christchurch Hall dates](https://localmakers.uk/market-locations/wanstead)
+- [Local Makers Market — trader applications and deadline](https://localmakers.uk/apply)
+- [Bloomsbury Book Fair — organiser calendar](https://etcfairs.com/book-fairs/)
+- [Firsts: London's Rare Book Fair — official visitor information](https://www.firstslondon.com/about/general-information)
+- [PBFA — London Rare & Antiquarian Book Fair, May 2027](https://www.pbfa.org/fairs/london-rare-and-antiquarian-book-fair-may-2027)
+- [ABA Chelsea Rare Book Fair — 2027 announcement](https://www.chelseabookfair.com/)
+- [ABA Chelsea Rare Book Fair — plan your visit (date-label discrepancy)](https://www.chelseabookfair.com/about/plan-your-visit)
+- [VisitRichmond — fairs and festivals](https://www.visitrichmond.co.uk/events/fairs-and-festivals)
+- [Made in Wanstead — Wanstead Market guide and 2027 date caveat](https://madeinwanstead.com/posts/wanstead-market)
+
+Research only: no application code or live calendar event data changed.
