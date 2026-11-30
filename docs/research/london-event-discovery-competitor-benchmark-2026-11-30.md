@@ -2793,3 +2793,47 @@ Sources: [Redbridge Council-hosted Barking Market listing](https://www.redbridge
 6. **Market scale claims need scope:** Islington's "20+ pitches" for Exmouth Market and around 20 traders at Tufnell Park belong to those individual markets; Barking's approximate 80 stalls is a current market-level claim, not guaranteed attendance on every trading day.
 
 Research only: no application code or live calendar event data changed.
+
+
+## Tower Hamlets official market inventory cross-check — 30 November 2026
+
+The borough's visitor-facing markets page provides detailed public schedules for its major markets. A separate council FAQ says the borough supports **10 street markets** and names Sclater Street, while the visitor-facing page says Columbia Road is a flower market and refers to "the other 8" general markets. The two official pages do not present a fully reconciled inventory: Sclater Street appears in the 10-market FAQ but not in the detailed visitor page; the visitor page includes Petticoat Lane Street Food as a weekday format in addition to the Sunday Petticoat Lane market.
+
+### Current visitor schedule from Tower Hamlets Council
+
+| Market / format | Council-published days and public hours | Product / location notes |
+|---|---|---|
+| Brick Lane Market | Sunday, 10:00–15:00 | Brick Lane, E1; fashion, food, art, flea-market stalls, jewellery and retro clothing. |
+| Columbia Road Flower Market | Sunday, 08:00–14:00 | Columbia Road, E2; flowers and plants. |
+| Petticoat Lane Market | Sunday, 09:00–15:00 | Main area Middlesex Street plus Cobb, Leyden, New Goulston, Old Castle, Strype, Toynbee and Goulston Streets, E1; textiles, fashion and leather goods. |
+| Petticoat Lane Street Food / weekday trading | Monday–Friday, 08:00–16:00 | Wentworth Street / Goulston Street / Bell Lane area; weekday street-food sellers and some general goods. Keep separate from the Sunday multi-street Petticoat Lane market. |
+| Whitechapel Market | Monday–Saturday, 08:00–18:00 | Whitechapel Road, E1; produce, spices, fashion, cultural wear and jewellery. |
+| Chrisp Street Market | Monday–Saturday, 08:00–18:00 | Chrisp Street, E14; produce, clothing, linens, household goods and food businesses. |
+| Roman Road Market | Tuesday, Thursday and Saturday, 08:00–18:00 | Roman Road, E3; clothing, household goods, toys, cosmetics and jewellery. Council notes a retro-style extension on the third Saturday of the month. |
+| Roman Road Square / Globe Town Market | Monday–Saturday, 08:00–18:00 | Roman Road Square, E2 0RN; produce, fish and food sellers. Separate from the linear Roman Road Market. |
+| Watney Market | Monday–Saturday, 08:30–18:00 | Watney Street, E1; fruit, vegetables, fashion, cultural wear, household goods and gadgets. |
+| Bethnal Green Market | Monday–Saturday, 08:00–18:00 | Bethnal Green Road, E2; clothes, fruit and vegetables. |
+
+**Official sources:**
+- [Tower Hamlets Council — Markets in Tower Hamlets (visitor locations, commodities and public hours)](https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx)
+- [Tower Hamlets Council — Markets FAQ (10-market inventory including Sclater Street)](https://www.towerhamlets.gov.uk/FAQs/THBusinessOpen/Markets.aspx)
+- [Tower Hamlets Council — Market trader information (operator and trader-management context)](https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_information/markets_trader_information.aspx)
+
+### Inventory discrepancy and dataset treatment
+
+- The visitor page lists nine principal market places: Brick Lane, Columbia Road, Petticoat Lane, Whitechapel, Chrisp Street, Roman Road, Roman Road Square, Watney and Bethnal Green. It separately describes weekday Petticoat Lane Street Food.
+- The FAQ lists ten street markets: Brick Lane, Bethnal Green Road, Chrisp Street, Columbia Road, Petticoat Lane, Roman Road, Roman Road Square (Globe Town), Sclater Street, Watney and Whitechapel.
+- **Sclater Street** is therefore a current council-inventory lead requiring its own location, public hours and commodity verification; do not invent these from the borough-level list.
+- The visitor page's "other 8" wording does not reconcile neatly with its detailed list when the separate weekday Petticoat Lane Street Food format is counted. Preserve the actual named pages and source-level inventory counts rather than hard-coding a single borough total.
+- Tower Hamlets describes 10 street markets in the FAQ, but its trader-information page also states that it manages, promotes, licences and supports independent commercial street trading with more than 2,500 pitches. The pitch count is borough-wide and must not be allocated to any one market.
+- Tower Hamlets' Roman Road Market and Roman Road Square / Globe Town Market are distinct series despite their shared naming and proximity. Columbia Road's 60 independent shops are nearby retail businesses, not 60 market stalls; do not misattribute the shop count to the flower market.
+
+### Product implications
+
+1. **Borough inventory completeness needs a reconciliation state.** Store a borough's official market count as a sourced assertion, and track which named series are individually described, missing, historic or awaiting verification.
+2. **One brand can include geographically distributed components.** Petticoat Lane Sunday market spans multiple streets, while weekday food sellers cluster in a smaller Wentworth/Goulston/Bell Lane area; represent the footprint and schedule per format.
+3. **Adjacent market names are not duplicates.** Roman Road Market and Roman Road Square must remain separate entities with separate opening schedules.
+4. **Monthly extensions are schedule exceptions.** Roman Road's third-Saturday retro extension should be a tagged special edition or component, not an assumption that the whole market has a different weekly recurrence.
+5. **Borough pitch totals are not market stall counts.** Keep aggregate trader capacity and actual market-level trader counts as separate metrics.
+
+Research only: no application code or live calendar event data changed.
