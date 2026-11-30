@@ -2592,3 +2592,43 @@ Sources: [LAASN — Open Studios Deptford event page](https://www.laasn.co.uk/op
 | Lewisham — Deptford | Second Floor Studios & Arts Open Studios, 15–16 May 2027; Saturday 11:00–18:00 | New public open-studios candidate; Sunday hours and admission still to verify |
 
 This forty-seventh pass upgrades a nine-occurrence London maker-market series to direct organiser evidence without creating duplicates, and adds a distinct Deptford open-studios weekend. No calendar data or application code has been changed.
+
+
+## 53. Targeted forty-eighth-pass findings — Old Deer Park's expanding 2027 festival programme
+
+### 53.1 Richmond upon Thames — Park Rock Richmond confirmed for a new two-day 2027 format
+
+Park Live's dedicated Richmond event site confirms **Park Rock Richmond on Saturday 12 and Sunday 13 June 2027** at **Old Deer Park, Richmond**. The organiser explicitly describes the two-day format as new for 2027, publishes a Phase 1 line-up of tribute acts and has opened ticket sales through its ticketing partner. The event page says Saturday/Sunday opening, last-entry and closing times are still to be confirmed. Do not copy the 12:00–22:30 schedule shown on third-party ticket listings into the calendar as an organiser-confirmed time while the official page says times are pending.
+
+The organiser describes live tribute music, a festival atmosphere, food, bars and family activities. It is a public music/family festival candidate rather than a conventional market; its food offer and public event format make it relevant to the broad festival/event scope. This is a distinct Richmond edition of the same operator's Park Rock brand as the separately researched Bexleyheath event on 14–15 August. They occur at different venues on different weekends and must not be merged.
+
+Sources: [Park Live — Park Rock Richmond 2027 (organiser)](https://richmond.parkliveuk.com/), [Park Live — event portfolio](https://parkliveuk.com/), [Skiddle — ticketing and event listing](https://www.skiddle.com/whats-on/Twickenham/Old-Deer-Park%2C-Richmond/Park-Rock-Richmond-2027/43019780/).
+
+### 53.2 Richmond upon Thames — Happy Place Festival publishes 2027 dates and visitor hours
+
+Fearne Cotton's Happy Place organiser confirms **Happy Place Festival at Old Deer Park, Richmond, on Saturday 3 and Sunday 4 July 2027**. The London-specific visitor guide says the gates open at **08:30** and the festival closes at **18:00**. Tickets for 2027 are on sale. The event is all-ages, with under-18s accompanied by an adult and free admission for children aged 0–4 when added to a booking.
+
+The organiser describes a broad wellbeing and lifestyle festival. Activities and areas included with general admission include a Talk Stage, Centre Stage, Expressive Arts, Children's Corner, a **Shopping Village**, a book stall and the Happy Hub; the wider offer includes food, talks, creativity, performances, yoga and other activities. Optional paid workshops/classes are additional. This is a strong public festival candidate with a material shopping/market component, not simply a wellness conference. Keep the London edition separate from the organiser's Tatton Park festival in Cheshire.
+
+Sources: [Happy Place Festival — London visitor guide and FAQ](https://www.happyplaceofficial.co.uk/pages/festival-london-plan-your-visit), [Happy Place Festival — London event page](https://www.happyplaceofficial.co.uk/pages/festival-london-home), [Happy Place Festival — organiser's general festival information](https://www.happyplaceofficial.co.uk/pages/festival-home-page).
+
+### 53.3 Old Deer Park — two separate festivals now confirmed for June and July
+
+The two Old Deer Park festivals are separate events with distinct organisers and content:
+
+| Event | Dates | Visitor hours | Evidence status |
+|---|---|---|---|
+| Park Rock Richmond | 12–13 June 2027 | Not yet confirmed by organiser | Organiser confirms dates, venue, first acts and ticket sales |
+| Happy Place Festival | 3–4 July 2027 | 08:30–18:00 | Organiser confirms dates, venue, ticket sales and gate/closing times |
+
+This materially improves the earlier Park Rock Richmond discovery lead recorded in section 8.3. Neither festival was found in the current `js/data/2027/calendar.js` during this pass. Both should be considered for candidate-to-calendar review, with Park Rock's hours left unset until the organiser publishes them.
+
+### 53.4 Forty-eighth-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Richmond upon Thames — Old Deer Park | Park Rock Richmond, 12–13 June 2027 | Previously a lead; now organiser-confirmed two-day festival candidate with first acts and ticket sales; opening hours pending |
+| Richmond upon Thames — Old Deer Park | Happy Place Festival, 3–4 July 2027, 08:30–18:00 | New organiser-confirmed public festival candidate with tickets on sale, food, arts, family activities and a named Shopping Village |
+| Bexley — Danson Park | Park Rock Bexleyheath, 14–15 August 2027 | Keep distinct from Park Rock Richmond; separate borough/venue and date |
+
+This forty-eighth pass upgrades Park Rock Richmond from an unverified lead to an organiser-confirmed 2027 event and adds a second, distinct Old Deer Park festival with published visitor hours and a shopping component. No calendar data or application code has been changed.
