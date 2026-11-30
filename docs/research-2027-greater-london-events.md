@@ -2505,3 +2505,46 @@ The new Danson Park listings materially improve the Bexley neighbourhood sweep b
 | Bexley — borough source network | Council events portal and Broadway Stage initiative | Continue neighbourhood monitoring; no additional individual market dates inferred |
 
 This forty-fifth pass adds two previously unrecorded Danson Park festival candidates and clarifies the limits and monitoring value of the Broadway Stage programme. No calendar data or application code has been changed.
+
+
+## 51. Targeted forty-sixth-pass findings — Highgate makers, Alexandra Palace and Brick Lane food events
+
+### 51.1 Camden — Handmade in Highgate publishes three 2027 designer-maker fairs
+
+The organiser's future-fairs page publishes three **Handmade in Highgate** dates for 2027 at the historic **Highgate Literary and Scientific Institution, 11 South Grove, Highgate, London N6 6BS**:
+
+| Fair dates | Public opening times |
+|---|---|
+| 23–25 April 2027 | Friday 17:00–20:00; Saturday 10:00–18:00; Sunday 11:00–17:00 |
+| 19–21 November 2027 | Friday 17:00–20:00; Saturday 10:00–18:00; Sunday 11:00–17:00 |
+| 26–28 November 2027 | Friday 17:00–20:00; Saturday 10:00–18:00; Sunday 11:00–17:00 |
+
+The organiser describes a small curated fair accepting applications from designers, artists and makers, with a book sale in the institution's historic membership library. The institution's own site confirms the venue address; Camden's Cindex directory also lists the institution at this address, supporting attribution to the London Borough of Camden rather than assuming that all of Highgate belongs to one borough. These are three distinct date-specific public fair weekends and fit the craft/makers-fair scope.
+
+Sources: [Handmade in Highgate — future fairs and daily hours](https://hand-made-in-highgate.com/future-fairs-and-application-details/), [Handmade in Highgate — venue description](https://hand-made-in-highgate.com/), [Highgate Literary and Scientific Institution — address](https://hlsi.org.uk/), [Camden Cindex — institution listing](https://cindex.camden.gov.uk/kb5/camden/cd/a_to_z.page?sr=60&titleletter=h).
+
+### 51.2 Haringey — Vegan Life Live returns to Alexandra Palace, with a three-show ticket
+
+The official Vegan Life Live site confirms **Friday 22 to Sunday 24 October 2027** at **Alexandra Palace, London N22 7AY**. Tickets are on sale at the time of checking: £20 for one day, £30 for two days and £40 for three days. The show describes itself as 100% vegan and combines food, talks, ethical shopping, clothing, footwear, jewellery, cosmetics and lifestyle exhibitors. Its 2027 exhibitor list and daily opening times are not yet published.
+
+One ticket also includes entry to the adjoining **OM Yoga Show** and **Mind Body Soul Experience**. Treat this as one co-located three-show visitor weekend for calendar purposes unless the project deliberately models co-located sub-events separately; do not create three duplicate date entries simply because the brands have separate websites. The organiser's pages establish the consumer-facing food and ethical-shopping content, making this more than a trade-only exhibition.
+
+Sources: [Vegan Life Live — official event page](https://london.veganlifelive.com/), [2027 tickets and prices](https://london.veganlifelive.com/tickets), [2027 visitor FAQs and opening-time status](https://london.veganlifelive.com/faq), [2027 exhibitor information](https://london.veganlifelive.com/exhibitors), [OM Yoga Show — shared-ticket explanation](https://london.omyogashow.com/).
+
+### 51.3 Tower Hamlets — London Coffee Festival confirms 13–16 May at Truman Brewery
+
+The organiser confirms **The London Coffee Festival from Thursday 13 to Sunday 16 May 2027** at **The Truman Brewery, F Block G1, Ely's Yard, London E1 6QR**. Its current event page describes 275 artisan coffee and gourmet-food brands, tastings, demonstrations, workshops, street food, Coffee Masters and other public experiences. The organiser explicitly separates **two industry days (Thursday and Friday)** from the **public consumer festival on Saturday 15 and Sunday 16 May**. Tickets are not yet on sale and the 2027 programme/session schedule is still to come.
+
+For calendar treatment, preserve the full four-day event span but clearly identify the public-access dates as 15–16 May; the first two days are industry-only. Do not copy 2026 public session hours into the 2027 entry. A new 2027 feature, The Green Room, will focus on coffee origin, sourcing, roasting and quality, but detailed programme information remains forthcoming.
+
+Sources: [The London Coffee Festival — official event page](https://www.londoncoffeefestival.com/), [What's On — 2027 programme highlights](https://www.londoncoffeefestival.com/whats-on), [Visitor information and venue address](https://www.londoncoffeefestival.com/visiting), [The Green Room — new 2027 feature](https://www.londoncoffeefestival.com/whats-on/green-room).
+
+### 51.4 Forty-sixth-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Camden — Highgate | Handmade in Highgate, 23–25 April, 19–21 November and 26–28 November 2027; HLSI, 11 South Grove, N6 6BS | Three organiser-published designer-maker fair weekends with exact daily hours; new in-scope candidates |
+| Haringey — Alexandra Palace | Vegan Life Live, 22–24 October 2027 | New public food/ethical-shopping exhibition candidate; official dates, venue and ticket prices published; opening times/exhibitors pending; one ticket covers three co-located shows |
+| Tower Hamlets — Brick Lane / Truman Brewery | London Coffee Festival, 13–16 May 2027 | New food/coffee festival candidate; organiser confirms 275 artisan coffee/food brands; public consumer sessions 15–16 May, trade days 13–14 May; 2027 session times and tickets pending |
+
+This forty-sixth pass adds three distinct public-facing fair/festival candidates across Camden, Haringey and Tower Hamlets, with explicit handling of venue geography, trade-only versus public days, and co-located show duplication. No calendar data or application code has been changed.
