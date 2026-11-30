@@ -1103,3 +1103,79 @@ Sources: [Camden Council markets directory](https://www.camden.gov.uk/markets-in
 5. **Sunday trading can be highly date-specific.** Portobello Road's 11 Sundays per year require explicit dated exceptions, not a weekly recurrence. Golborne Road has a different Sunday status.
 6. **Names and locations need entity-level modelling.** Chelsea Riverside/World's End naming, the multiple Chiswick markets, Camden Market/Hawley Wharf and Westminster's several food/farmers' markets demonstrate why one venue must support several independently scheduled market entities.
 7. **Coverage status should be evidence-based.** Hounslow's Chiswick discovery list is useful but partly secondary; current recurrence for Brentford and several Chiswick events remains to be confirmed. Do not mark Hounslow complete yet.
+
+
+## 17. Borough research pass: Greenwich, Bexley, Croydon and Sutton; Bromley follow-up
+
+Research checked 30 November 2026. This pass prioritises council and organiser schedules. Where a council directory gives a market name but not current operating hours, that is recorded as a coverage gap rather than inferred.
+
+### Greenwich
+
+Royal Greenwich's directory is unusually useful because it explicitly includes both council-run and privately run markets. It identifies nine distinct records, several with detailed schedules.
+
+| Market / activity | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Beresford Square Market, Woolwich SE18 6AY | Council-run open-air general market, Monday–Sunday 08:00–16:00. | Primary council source. |
+| Greenwich Market, SE10 9HZ | Greenwich Hospital-operated covered market, seven days, 10:00–17:30; closed Christmas Day and first six Mondays of the year. | Primary council directory; distinguish from adjacent Greenwich Vintage Market and Cutty Sark street-food market. |
+| Cutty Sark Street Food Market, Cutty Sark Gardens | Greenwich Hospital-operated seasonal outdoor market: Friday 10:00–17:30, Saturday/Sunday 10:00–18:30, 14 March–29 November 2026. | Council directory gives explicit season dates; do not extrapolate beyond 29 November without a new 2027 announcement. |
+| Eltham Producers' Market, Passey Place SE9 5DA | CC Events-operated, second and fourth Saturday monthly except December, 10:00–15:00. First market of each month also features community stalls and free arts/crafts according to the council directory. | Primary council source; operator should confirm exact 2027 date exceptions. |
+| Kidbrooke Village Street Food Pop-ups, Pegler Square SE3 9FW | Two street-food traders daily, 12:00–19:30, CC Events. | Council directory describes daily traders, not a conventional periodic market; model as a daily pop-up food offer. |
+| Kidbrooke Village Sunday Market, Elford Close SE3 9FA | Fourth Sunday monthly except December, 10:00–15:00; food, gifts, small businesses, community stalls and free entertainment. | Primary council source. Separate entity from daily food pop-ups. |
+| Royal Arsenal Producers Market, Artillery Square SE18 | CC Events-operated, second and fourth Saturday monthly except December, 10:00–15:00, 40+ stalls. | Council and operator evidence; the operator's published 2026 date list should be used for explicit instances, not an unqualified weekly recurrence. |
+| Severndroog Castle Producers Market, Shooters Hill SE18 3RT | CC Events-operated, first Sunday monthly except April, 10:00–15:00. | Council and operator evidence; organiser's 2026 date list includes a December date. |
+| Dial Arch Street Food Pop-ups, Royal Arsenal | Council directory lists two CC Events street-food traders daily. | Daily pop-up format; exact public hours and whether all seven days remain active should be rechecked. |
+| Greenwich Vintage Market, 2 Greenwich Church Street SE10 9BQ | Visit Greenwich lists a specialist antiques/collectables market with around 40 stalls. | Strong local destination-directory lead, but current opening days/hours need direct operator verification. |
+
+Sources: [Royal Greenwich market directory](https://www.royalgreenwich.gov.uk/directory/37/markets); [Beresford Square Market](https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market); [Greenwich Market](https://www.royalgreenwich.gov.uk/directory_record/2681/greenwich_market); [Cutty Sark Street Food Market](https://www.royalgreenwich.gov.uk/directory_record/8305049/cutty_sark_street_food_market); [Eltham Producers' Market](https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market); [Kidbrooke pop-ups](https://www.royalgreenwich.gov.uk/directory_record/8305051/kidbrooke_village_street_food_pop_ups); [Kidbrooke Sunday Market](https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_sunday_market); [Royal Arsenal Producers Market](https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market); [Severndroog Castle Producers Market](https://www.royalgreenwich.gov.uk/directory_record/8305052/severndroog_castle_producers_market); [The Producers Markets — organiser schedules](https://www.theproducersmarkets.co.uk/events); [Visit Greenwich markets](https://www.visitgreenwich.org.uk/shopping/markets).
+
+### Bexley
+
+| Market / activity | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Hall Place Farmers Market, Bourne Road DA5 1PQ | My Farmers Market confirms first Sunday monthly, 10:00–14:00; running since 2012. | Primary organiser schedule. The 6 December 2026 edition moves to East Lawn; preserve this as a one-date venue exception. |
+| Hall Place Saturday Farmers Market | Third Saturday monthly, 10:00–14:00, on the hard-standing courtyard in front of the visitor centre/shops. Organiser says this has different stallholders from the Sunday market. | Primary organiser schedule. Must be a separate market entity, not a second recurrence for the Sunday market. |
+| Lesnes Abbey Producers Market, Belvedere Road SE2 0AX | CC Events lists second Sunday monthly, 10:00–15:00, with 50+ local producers, makers and street-food vendors. | Primary organiser schedule; the published 2026 list ends in November. Obtain 2027 dates before creating future instances. |
+| Danson House market, Danson Park DA6 8HL | My Farmers Market's organiser event page lists fourth-Sunday dates in 2026, 10:00–15:00, 25+ stalls. However, its current market overview no longer lists Danson among the markets currently operating. | Historical/current-status ambiguity. Retain as a lead with 2026 evidence; do not mark as an active 2027 recurrence until reconfirmed. |
+| Hall Place Crafts for Christmas | Hall Place venue and My Farmers Market describe a separate annual two-day Christmas craft event, 14–15 November 2026, with some farmers-market traders joining the event. | Special event, not an ordinary monthly market session. Keep venue event and market participation relationship distinct. |
+
+Sources: [My Farmers Market — current market overview and Hall Place schedules](https://www.myfarmersmarket.co.uk/); [The Producers Markets — Lesnes Abbey](https://www.theproducersmarkets.co.uk/events); [Hall Place](https://www.bexleyheritagetrust.org.uk/).
+
+### Croydon
+
+Croydon Council's market directory lists five named markets and gives a separate trader-information page. The following distinctions are material:
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Surrey Street Market, Croydon CR0 1RG | Council says daily; venue hours Monday–Saturday 06:00–18:00 and Sunday 10:30–17:00. Sunday has a distinct programme of weekly events and a refreshed offer following refurbishment. | Primary council evidence. Preserve Sunday as a different programme/category mix, not simply a copy of weekday stalls. |
+| New Addington Market, 61 Central Parade CR0 0JD | Council trader page says Tuesdays and Fridays, 09:00–16:00. | Primary council trader guidance; the general market directory does not show hours. |
+| Crystal Palace Food Market, Haynes Lane SE19 3AP | Every Saturday, 10:00–15:00; food, crafts and street food. | Primary council directory with hours and operator contact. |
+| Clocktower Market, 18 Station Street, South Norwood SE25 5AJ | Council overview says first Saturday monthly, but the individual market page says second Saturday monthly; both give 10:00–16:00. | Explicit primary-source conflict. Do not generate recurring dated instances until the council/organiser resolves which Saturday is correct. |
+| North End, Croydon town centre | Visiting markets up to four times a year, organised by Croydon BID. | Council confirms occasional events but does not publish a fixed recurrence. Each event needs its own dated organiser announcement. |
+| Upper Norwood Library Hub pop-up markets | Croydon town-centre study records occasional markets at the library hub. | Secondary council research document; discovery lead only pending current venue/organiser dates. |
+
+Sources: [Croydon Council — find a market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market); [Surrey Street Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market); [New Addington Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/new-addington-market); [Crystal Palace Food Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market); [Clocktower Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/clocktower-market); [Croydon trader information](https://www.croydon.gov.uk/business-licences-and-tenders/markets/apply-market-stall-pitch); [Croydon Town Centre Study, November 2023](https://www.croydon.gov.uk/sites/default/files/2024-03/new-croydon-town-centre-and-retail-study-final-report-november-2023-part-1.pdf#page=55).
+
+### Sutton
+
+| Market / activity | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Sutton Market, Sutton town centre | Council FAQ says the market operates every day throughout the year, including bank holidays. Trader set-up and exit windows vary by weekday/weekend and December. | Primary council evidence confirms daily operation, but the FAQ is trader-facing and does not establish public visitor hours. Do not reuse trader access windows as visitor hours. |
+| Wallington Farmers' Market, Old Town Hall and Library Gardens, Woodcote Road | EcoLocal confirms second Saturday monthly, 09:00–13:00, around 28 local producer stalls; established 1999. | Primary organiser evidence. |
+| Carshalton Frost Fair | EcoLocal's 2026 event material confirms a multi-site seasonal community event; retain as a dated annual/seasonal event rather than a recurring market unless the next edition is announced. | Organiser material is strong for the specific announced edition; do not assume the same footprint or date in 2027. |
+| Carshalton EcoFair | EcoLocal lists the August Bank Holiday Monday event at Carshalton Park, 10:30–20:00, with 120+ stalls, live music, food and community activities. | One-off annual event format; store as a fair/festival, not as a farmers' market. Confirm each year's date and programme. |
+
+Sources: [Sutton Council — markets FAQ](https://www.sutton.gov.uk/); [EcoLocal Farmers' Markets](https://www.ecolocal.org.uk/ecolocal-markets/); [Carshalton EcoFair](https://www.ecofair.uk/).
+
+### Bromley follow-up
+
+Bromley Council confirms its Charter Market every Thursday, Friday and Saturday, 09:00–17:00, with additional daily festive trading from 10–24 December 2026, also 09:00–17:00. This is a dated seasonal extension to the normal three-day schedule, not a permanent change to the base recurrence. The report's existing coverage of Orpington, Penge Maple Road, Chislehurst and Keston remains separate from the council's Bromley Charter Market. Source: [Bromley Charter Market](https://www.bromley.gov.uk/markets/bromley-charter-market).
+
+### Findings and implementation implications
+
+1. **One operator can run several distinct markets in the same borough.** CC Events runs Eltham, Kidbrooke, Royal Arsenal and Severndroog formats; each has its own venue, recurrence, exception rules and market identity.
+2. **Two markets at one venue can be genuinely different.** Hall Place's first-Sunday and third-Saturday markets have different stallholder groups; they must not be deduplicated just because the venue is shared.
+3. **Council directories can reveal the private-market ecosystem.** Greenwich's directory includes nine council/private entries and detailed schedules, making it a strong model for a borough market index.
+4. **Source conflicts should block automated recurrence generation.** Croydon's Clocktower Market has a first-vs-second-Saturday disagreement between two council pages. Keep the record provisional until resolved.
+5. **A council's daily-market statement does not always provide visitor hours.** Sutton's daily operation is verified, but trader setup/exit windows are not visitor opening hours.
+6. **Annual fairs and monthly markets need different event types.** Carshalton EcoFair, Hall Place Crafts for Christmas and Surrey Street's themed Sunday programme should not be collapsed into a generic weekly market.
+7. **Bexley still has a 2027 schedule gap.** The organiser's 2026 calendar confirms several markets, but fresh 2027 dates are needed; Danson House also needs a current-status check.
