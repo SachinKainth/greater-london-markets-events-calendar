@@ -1941,3 +1941,13 @@ Research checked 30 November 2026. This pass broadens the small-venue layer into
 - [Made in Wanstead — Wanstead Market guide and 2027 date caveat](https://madeinwanstead.com/posts/wanstead-market)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Church-run charity fair: Danish Fair 2027
+
+- **Danish Fair, St Katharine's / Den Danske Kirke i London, 4 St Katharine's Precinct NW1 4HH (Camden):** the church's official page announces the next Danish Fair for 22 May 2027. The event supports the church's charitable work and is run with more than 100 volunteers. The page describes family activities, stalls, food/community elements and a raffle; it does not yet publish visitor opening hours.
+- Treat this as a confirmed dated event with time still unknown. Do not infer hours from previous editions or add an invented time range.
+- **Teddington Village Fair, Udney Hall Gardens TW11 9HQ (Richmond upon Thames):** a local event-date page describes its annual early-July Sunday format and 2026 edition, but explicitly says the 2027 date has not yet been published. Keep as a monitored annual-event lead, not a 2027 instance.
+- Source: [Den Danske Kirke i London — Danish Fair](https://www.danskekirke.org/en/cultural-house/danish-fair); [Teddington and Richmond local event dates](https://jaflongcatering.com/local-event-dates).
+
+Research only: no application code or live calendar event data changed.
