@@ -1951,3 +1951,48 @@ Research only: no application code or live calendar event data changed.
 - Source: [Den Danske Kirke i London — Danish Fair](https://www.danskekirke.org/en/cultural-house/danish-fair); [Teddington and Richmond local event dates](https://jaflongcatering.com/local-event-dates).
 
 Research only: no application code or live calendar event data changed.
+
+
+### Specialist collectors' markets and major charity/art fairs: further verification (30 November 2026)
+
+This pass checks for specialist formats that general event directories often flatten into generic markets: weekly collectors' markets, major vetted antiques fairs and charity Christmas markets. These are distinct event types and should be discoverable through category filters without being confused with farmers' or craft markets.
+
+#### Weekly specialist collectors' market
+
+- **Charing Cross Collectors' Market, arches beneath Charing Cross Station, accessed from Northumberland Avenue and Villiers Street (City of Westminster):** the operator's FAQ confirms it operates every Saturday except Easter weekend, Christmas Day, Boxing Day and New Year's Day, 07:00–15:00. The operator describes a typical 25–35 traders, with coins, banknotes, stamps, postcards, militaria and ephemera. Entry is free.
+- The market has two stair-access entrances. The operator says wheelchair access is not available without prior arrangement, although special arrangements may be possible with advance notice. This is a material accessibility field, not a minor venue note.
+- Model as a recurring specialist collectors' market with explicit holiday exceptions; do not confuse it with the separate Charing Cross antique/second-hand retail area or nearby Covent Garden markets.
+
+#### Major annual art and antiques fair
+
+- **The Treasure House Fair, Royal Hospital Chelsea, South Grounds SW3 4SR (Kensington and Chelsea):** organiser confirms 23–29 June 2027. Preview day Wednesday 23 June is 11:00–21:00; public days 24–29 June have varying daily hours: 11:00–20:00 on 24, 25, 28 and 29 June; 11:00–19:00 on 26 and 27 June. Organiser describes a vetted, curated international art, antiques and design fair.
+- Keep this separate from the Decorative Antiques & Textiles Fair at Evolution London and the ABA Chelsea Rare Book Fair. The event's annual nature is stated by the organiser, but only the 2027 instance should be created from this announcement.
+
+#### Charity Christmas market: newly announced 2027 dates
+
+- **Guildhall Christmas Market, Guildhall Art Gallery / Guildhall Yard EC2V 7HH (City of London):** the British Red Cross's official event page now announces 13–14 December 2027 and confirms the market will return. The event is run on behalf of the British Red Cross. Visitor hours, ticket prices and stallholder details are not yet published; do not infer them from earlier years.
+- This upgrades the former date-pending Guildhall Christmas Market lead to a confirmed dated 2027 event. Keep it distinct from Leadenhall Market's SoLo Craft Fair and other City of London pop-ups.
+
+#### Annual community fair still awaiting an exact date
+
+- **Parsons Green Fair, Parsons Green (Hammersmith & Fulham):** a trader information page describes the annual first-Saturday-in-July pattern and says the 2027 edition is expected in July, but explicitly states the exact date is not confirmed. Retain as a monitored lead only; do not calculate a date and present it as organiser-confirmed.
+- This is an example of why recurrence rules and published event instances need separate confidence states.
+
+#### Data-quality and product implications
+
+1. Add a specialist collectors' market subcategory (coins, stamps, postcards, militaria, ephemera) distinct from antiques fairs, flea markets and book fairs.
+2. Capture venue access constraints and the need for advance arrangements as structured accessibility data where supplied by the operator.
+3. Store per-day hours for multi-day fairs rather than a single flattened time range.
+4. Distinguish announced dates from missing visitor details: Guildhall has confirmed 2027 dates but not hours or ticketing yet.
+5. Do not create dated event instances from a recurrence heuristic alone; Parsons Green's 2027 date remains unconfirmed.
+
+#### Sources
+
+- [Charing Cross Collectors' Market — FAQ and weekly schedule](https://charingcrossmarket.com/faq/)
+- [Charing Cross Collectors' Market — official homepage](https://charingcrossmarket.com/)
+- [The Treasure House Fair — 2027 visitor information and daily hours](https://www.treasurehousefair.com/visitors)
+- [The Treasure House Fair — 2027 FAQ](https://www.treasurehousefair.com/faq)
+- [British Red Cross — Guildhall Christmas Market, 13–14 December 2027](https://www.redcross.org.uk/get-involved/fundraising-and-events/guildhall-christmas-market)
+- [Parsons Green Fair — trader information and date caveat](https://eventtraders.co.uk/events/parsons-green-fair/)
+
+Research only: no application code or live calendar event data changed.
