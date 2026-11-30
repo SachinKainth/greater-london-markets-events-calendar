@@ -3725,3 +3725,54 @@ The Hackney Flea Market organiser's own event calendar publishes a series of 202
 - A fee schedule can prove that a market operator relationship or fee category exists, but not the current public calendar, active trader count or a 2027 dated instance.
 - A market venue may have a public schedule that differs from an individual food vendor's own hours. Model market-level hours and vendor-level opening separately.
 
+
+
+## Further Wandsworth and specialist-market verification — 30 November 2026
+
+### Wandsworth: Tooting's two indoor markets are separate series
+
+- **Tooting Market**, 21–23 Tooting High Street, SW17 0SN: the current operator page describes a seven-day indoor market with food, retail and service traders. Published public access hours are Monday–Thursday 08:00–23:00, Friday–Saturday 08:00–12:00, Sunday 08:00–23:00; the Friday/Saturday “12:00” closing time is ambiguous and may be a source formatting error. Preserve the literal claim and flag it for direct confirmation rather than silently interpreting it as midnight.
+- **Broadway Market**, 29 Tooting High Street, SW17 0RJ: a separate indoor market, not an extension of Tooting Market. Wandsworth Council's specialist-shops directory describes 100+ stalls and publishes Monday 09:00–18:30, Tuesday–Saturday 09:00–23:00 (shops generally close around 18:30; bars/restaurants later), Sunday 08:00–17:00. This is an older Council directory snapshot; recheck with the operator before presenting as current.
+- Wandsworth's Local Plan confirms the two indoor markets occupy distinct parts of the Tooting Market Area and explicitly refers to Broadway Market and Tooting Market separately.
+- **Sources:** Tooting Market current operator contact/opening page; Wandsworth Council specialist independent shops directory; Wandsworth Local Plan 2023–38.
+
+### Wandsworth: Ram Quarter farmers' market
+
+- **Ram Quarter Farmers' Market**, Wandsworth High Street, SW18: venue operator publishes a weekly Saturday market, 09:30–14:30, featuring local producers and artisan food/products. Treat the venue's own page as primary evidence for recurrence and hours; no 2027 dated calendar is enumerated.
+- Keep separate from the Wandsworth Town Saturday market listing at Ram Quarter on local event directories: the venue's current named programme is specifically a farmers' market, and a generic event listing is not a second market series.
+- **Sources:** Ram Quarter official Farmers' Market page; Wandsworth Town market events calendar (discovery cross-check only).
+
+### Wandsworth: Northcote Road and Battersea local market areas
+
+- Wandsworth Council's town-centre page identifies Northcote Road as home to a popular antiques market. Council independent-shop directories describe Northcote Road as a wider outdoor market area, mostly Friday and Saturday, with produce, fish, bread, pizza, olives, flowers/plants, clothing and jewellery. These descriptions should not be collapsed into a single fixed full-street stall roster; retain schedule wording as source-specific and dated.
+- The same Council directory identifies **Battersea High Street Market** as a Saturday market, with a small surviving group of local traders. Its description is historical/older and requires current operational verification before promotion.
+- **Hildreth Street Market**, Balham, is described by the Council directory as a small daily market with more stalls on Saturday. Treat this as a recurring market-area lead; exact current hours and stall counts were not established.
+- **Northcote Antiques Market** is a separate indoor antiques venue, not synonymous with the outdoor Northcote Road street-market area. The Council directory describes it as a long-running indoor market; current public hours were not verified in this pass.
+- **Sources:** Wandsworth Council Clapham Junction/Battersea town-centre page; Wandsworth Council specialist independent shops directories (older snapshots).
+
+### Wandsworth: Capital Carboot and Balham Carboot
+
+- **Capital Carboot Sale Pimlico**, Pimlico Academy, Lupus Street, SW1V 3AT: organiser says every Sunday year-round except Christmas, Easter and the final August bank holiday, plus two Saturdays per month. There is a source conflict in the Saturday rule: the current homepage says the first two Saturdays; its About page says the first and third Saturdays. Preserve both claims and do not generate Saturday dated instances until the organiser clarifies. Buyer entry begins at 10:00 by advance early-bird booking; later door-entry bands continue to 14:30. This is a genuine car-boot sale focused on personal second-hand goods, not a professional-trader antiques market.
+- **Balham Carboot**, Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA: organiser says every other Sunday from February to December, 10:00–14:00. The page says “Next Balham Carboot February 2027” but does not enumerate the full 2027 dates. Keep recurrence as organiser-stated and the first dated instance as month-only/unconfirmed until an exact date is published. Do not infer every fortnight from an assumed anchor date.
+- **Sources:** Capital Carboot current homepage and About page; Balham Carboot official event page.
+
+### 2027 specialist vintage and antiques fair dates
+
+- **Frock Me! Vintage Fashion Fair** has a directly published 2027 programme:
+  - 7 February — Chelsea Old Town Hall, 11:00–17:30; 60+ dealers.
+  - 14 March — Kensington Town Hall, 11:00–17:30; 100+ dealers.
+  - 11 April — Chelsea Old Town Hall, 11:00–17:30; 60+ dealers.
+  - 9 May — Chelsea Old Town Hall, 11:00–17:30; 60+ dealers.
+  - 6 June — Lindley Hall, Royal Horticultural Halls, 11:00–17:30; 80 dealers.
+- These are individual dated editions across multiple venues, not one monthly market with a single fixed venue. Each event should retain its own venue, physical borough, dealer-count claim and date-source provenance.
+- **Wembley Park Antiques & Vintage Market**, Canada Lane, Wembley, HA9 0QA: organiser publishes Sunday 4 April 2027. Trade/early entry 08:00; public entry 10:00. Organiser advertises hundreds of indoor/undercover stalls and 300+ long-standing professional dealers as a capacity/marketing claim, not a guaranteed dated trader count.
+- **Sources:** Frock Me! official fair-dates pages for February, March, April, May and June 2027; Wembley Park Antiques & Vintage Market official site.
+
+### Data-quality and modelling implications
+
+- Market-area, indoor market, street-market, farmers' market, car-boot and specialist-fair records must remain distinct even when they share a neighbourhood, venue or organiser.
+- Preserve source wording where a published time is ambiguous (Tooting Market Friday/Saturday close) or contradictory (Capital Carboot Saturday recurrence); never normalise an apparent typo into a confident visitor schedule.
+- A recurring “every other Sunday” rule without an explicit anchor date is insufficient to generate reliable dated instances. Keep recurrence and dated-instance confidence separate.
+- A dealer-count or stall-capacity statement is an organiser claim, not a guaranteed attendance or trader roster for each edition.
+- Historical Council directories remain useful discovery evidence, but current operator pages should take precedence for live opening hours where available; retain the older Council schedule as provenance rather than silently overwriting it.
+
