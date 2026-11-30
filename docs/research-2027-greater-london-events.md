@@ -3224,3 +3224,46 @@ Sources: [Local Makers Market — official 2027 market calendar](https://localma
 | Cross-London — Local Makers Market | Existing 2027 London programme and 1 December 2026 trader-application deadline | Schedule revalidated; no new dates; add deadline/11 January decision date to research monitoring |
 
 This pass adds one new two-day Southwark market, revalidates three existing Chiswick dates against the organiser's current page, and records N4 Makers' Market as a high-value future source without inferring 2027 dates. No calendar data or application code has been changed.
+
+
+### 58.16 Sixty-first discovery pass — Ealing's artist-led open-studio network and Hanwell Carnival trader programme
+
+This pass returns to two West London community-led programmes where 2027 event listings are emerging, but some pages still contain previous-year information. The priority is to distinguish published 2027 commitments from stale artist pages and incomplete legal templates.
+
+#### Ealing — Borough of Ealing Art Trail (BEAT): organiser programme and date-quality audit
+
+BEAT's current official homepage confirms that the 2027 trail is returning in **September 2027**, over **two consecutive weekends**, and is open to the general public to visit and buy work from local artists. The organiser says artist applications will open in **February 2027** and eligibility requires artists to live, work or study in the Borough of Ealing. Its current 2026 retrospective describes over 230 artists across 68 venues; this is useful evidence of the event's scale, not a forecast or guaranteed 2027 participation count.
+
+A date-quality warning is important: some individual artist pages surfaced in search results carry a page banner saying “Returning September 2027” but their detailed opening schedules are explicitly still the **2026** dates (5–6, 9 and 12–13 September 2026). For example, the Tiggy's Patch artist page has the 2026 trail label and lists Hanwell Community Centre opening times for 5, 6, 9, 12 and 13 September 2026. These must not be copied into 2027 calendar entries. The 2027 dates and venue-level trail map are not yet published on the main organiser page checked.
+
+The event is an art trail with artists opening homes, studios and shared venues, where visitors can view and buy original work. It is a strong arts/craft public-access candidate and is already present in the report as a September 2027 return; this pass upgrades the organiser evidence and explicitly blocks false date extraction from old artist-page schedules.
+
+Sources: [BEAT — official 2027 homepage](https://ealingbeat.org.uk/); [BEAT — about the trail and 2026 scale](https://ealingbeat.org.uk/about-beat/); [BEAT — 2027 artist application information](https://ealingbeat.org.uk/application); [example artist page showing 2026 dates despite 2027 return banner](https://ealingbeat.org.uk/artists/tiggys-patch).
+
+#### Ealing — Hanwell Carnival: craft tent and local trader programme
+
+Hanwell Carnival's official site describes a free, volunteer-run community event at **Elthorne Park Road, Hanwell, W7 2AD**, with live music, community shows, arts and crafts, a craft tent, local trader and charity stalls, family attractions and a funfair. The official homepage currently displays **19 June 2027** as the 2027 carnival date. However, the stallholder terms still contain the incomplete wording “Saturday 19 Date to be confirmed - 2027”; retain a date-quality note until the organiser updates its formal terms and the detailed programme. The official old-programme page says the 2027 programme details are expected in May; the typical schedule is 12:00 public opening to 18:00 close, but these are historical/indicative timings and must not be presented as confirmed 2027 hours.
+
+The organiser has a dedicated **Craft Tent** for jewellery and arts/crafts, says most crafters are local to Hanwell and Ealing, and advertises products including handmade jewellery, illustrations, natural fragrances and crocheted goods. It also runs separate general stalls for local traders and non-profit community organisations. Both craft-tent and general-stall booking pages say 2027 bookings will open early in the new year. Caterer applications are not open for the 2027 edition according to the organiser's current stall information. These are useful indicators of the public market/craft content, but the trader application window is not itself a visitor event.
+
+This strengthens the existing Hanwell Carnival candidate with primary evidence of its market/craft content and documents the trader recruitment timeline. It does not create a separate market entry or duplicate the carnival.
+
+Sources: [Hanwell Carnival — official homepage and 2027 date](https://www.hanwellcarnival.co.uk/); [craft tent — trader categories and 2027 bookings](https://www.hanwellcarnival.co.uk/bookedcrafttent); [general stalls — local traders and charities](https://www.hanwellcarnival.co.uk/bookedstalls); [stallholder terms — date placeholder and conditions](https://www.hanwellcarnival.co.uk/stallterms); [old programme — indicative hours and May 2027 programme update](https://www.hanwellcarnival.co.uk/oldprog).
+
+#### Southwark — Go East at Maltby Street Market: council listing and recurrence evidence rechecked
+
+Southwark Council's Southwark Presents page continues to describe **Go East at Maltby Street Market** as a free weekend vintage and makers market beside the Ropewalk in Bermondsey, with vintage fashion, jewellery, art, ceramics, homeware, vinyl, cameras and handmade products. The council page explicitly says the event is publicly contributed and is **not a council-organised event**. It lists multiple 2027 weekend occurrences and gives the standard Sunday hours as 11:00–16:00; the organiser's own general description gives Saturday 10:00–17:00 and Sunday 11:00–16:00.
+
+This event was already captured in the report's source register with 2027 dates through 13 November. The current check is a provenance/recurrence source upgrade, not a new event series. Keep the existing date boundary: do not generate further dates beyond those individually published by the council listing, and recheck the organiser's own site before treating the whole year's weekly pattern as confirmed.
+
+Sources: [Southwark Council — Go East at Maltby Street Market](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market); [Southwark Presents event index](https://www.southwark.gov.uk/southwark-presents).
+
+#### Pass 61 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Ealing — borough-wide | Borough of Ealing Art Trail (BEAT), September 2027, two consecutive weekends | Existing return strengthened with official programme details; exact 2027 dates/map not yet published; explicitly exclude stale 2026 dates on artist pages |
+| Ealing — Hanwell | Hanwell Carnival, Elthorne Park Road, 19 June 2027 shown on homepage; craft tent and general local trader/charity stalls | Existing candidate strengthened; formal terms still have date placeholder; detailed 2027 programme/hours pending; trader bookings expected early 2027 |
+| Southwark — Bermondsey | Go East at Maltby Street Market | Existing weekend series revalidated against council event listing; public-contributed, not council-run; no new dates inferred |
+
+This pass does not add a new standalone date-specific event. Its value is improving primary-source confidence for two important Ealing community programmes, exposing stale-year date contamination on BEAT artist pages, and preserving the correct organiser attribution for the Bermondsey weekend market. No calendar data or application code has been changed.
