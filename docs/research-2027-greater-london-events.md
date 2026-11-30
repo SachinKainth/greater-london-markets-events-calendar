@@ -2684,3 +2684,36 @@ Keep both Giant London Flea entries flagged for organiser correction. Do not use
 | Stratford / Queen Elizabeth Olympic Park | Giant London Flea 3 January and 7 March | Existing leads remain blocked by malformed time/date fields; request organiser correction |
 
 This forty-ninth pass adds three new autumn Hackney Flea weekends and improves confidence in the wider cross-London organiser portfolio without duplicating previously recorded dates. It also preserves the two Giant London Flea data-quality blockers. No calendar data or application code has been changed.
+
+
+## 55. Targeted fiftieth-pass findings — Serendipity Arts Festival London 2027
+
+### 55.1 Kensington and Chelsea — new South Kensington festival confirmed for 19–27 June
+
+Serendipity Arts' official festival announcement confirms the launch of **Serendipity Arts Festival London from 19 to 27 June 2027**. The festival will be presented in partnership with the Great Exhibition Road Festival, led by Imperial College London, and a group of leading cultural institutions across South Kensington. The organiser describes a nine-day multidisciplinary programme spanning **visual arts, new media, dance, music and culinary arts**, with artists from India and its diaspora working across Exhibition Road and the surrounding South Kensington Culture Quarter.
+
+The organiser identifies a substantial partner network including the Science Museum, V&A South Kensington, Natural History Museum, Royal Albert Hall, Royal Geographical Society, Royal College of Music and Royal College of Art. The specific programme and venue-by-venue schedule are not yet announced. Kensington and Chelsea's official event listing independently gives 19–27 June 2027, South Kensington, and the Science Museum / Exhibition Road as the programme anchor; it also confirms that ticketing details are still to come.
+
+This is a new date-specific public cultural festival candidate and is distinct from the **Great Exhibition Road Festival**, which takes place 19–20 June 2027. The festivals are presented in partnership and overlap for two days, but Serendipity Arts runs for nine days and has its own curatorial programme and organiser. Keep both umbrella events distinct; do not copy Great Exhibition Road's 12:00–18:00 hours onto the wider Serendipity programme or assume that every partner institution hosts an event every day.
+
+Sources: [Serendipity Arts — official London 2027 announcement](https://serendipityarts.org/serendipity-arts-festival-london-2027), [Kensington and Chelsea — official event listing](https://kensingtonandchelsea.london/events/serendipity-arts-festival-london-2027), [Serendipity Arts — official organisation homepage](https://serendipityarts.org/).
+
+### 55.2 Related programme checks — no new dates inferred
+
+- **London Design Festival:** the organiser confirms 18–26 September 2027, its 25th-anniversary edition. The 2027 partner programme and public installations remain pending. This is already recorded in sections 11–12; no duplicate entry is proposed. [Official festival site](https://londondesignfestival.com/) · [Partner information](https://londondesignfestival.com/partner-information/).
+- **London Festival of Architecture:** the organiser confirms 1–30 June 2027, with the detailed programme due later. This is already recorded in section 11; no duplicate entry is proposed. [Official festival site](https://www.londonfestivalofarchitecture.org/2027-festival/).
+- **Royal Docks Originals:** the Royal Docks announcement says the free biennial festival returns in autumn 2027, but exact dates and programme remain unpublished. This is already recorded as a Newham source/programme lead; do not infer dates. [Royal Docks announcement](https://www.royaldocks.london/articles/royal-docks-originals-returns-for-2027).
+- **Chelsea Arts Festival:** the organiser's site confirms a September 2027 return, but the main festival's exact dates and complete programme were not established in this check. Its Art Play and neighbourhood-activity pages contain 16–20 September strands, but these are not sufficient to settle the umbrella festival dates or all event locations. Retain as a September monitoring lead only. [Festival homepage](https://chelseaartsfestival.com/) · [Neighbourhood activities](https://chelseaartsfestival.com/neighbourhood-activities/).
+
+### 55.3 Fiftieth-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Kensington and Chelsea — South Kensington | Serendipity Arts Festival London, 19–27 June 2027 | New organiser-confirmed nine-day public arts festival; culinary arts included; programme/venue detail and ticketing pending |
+| Kensington and Chelsea — South Kensington | Great Exhibition Road Festival, 19–20 June 2027 | Existing separate festival; partnership/overlap clarified; no duplicate |
+| City-wide | London Design Festival, 18–26 September 2027 | Existing umbrella-festival candidate rechecked; programme pending |
+| City-wide | London Festival of Architecture, 1–30 June 2027 | Existing umbrella-festival candidate rechecked; programme pending |
+| Newham — Royal Docks | Royal Docks Originals, autumn 2027 | Existing date-free seasonal programme lead; exact dates pending |
+| Kensington and Chelsea — Chelsea | Chelsea Arts Festival, September 2027 | Seasonal return confirmed by organiser; exact dates and full programme not yet established |
+
+This fiftieth pass adds Serendipity Arts Festival London as a new confirmed-date candidate, while explicitly separating it from the overlapping Great Exhibition Road Festival and refreshing several existing city-wide programme leads. No calendar data or application code has been changed.
