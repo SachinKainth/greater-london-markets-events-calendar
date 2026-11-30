@@ -243,7 +243,7 @@ Do not silently repair these errors or treat the malformed entry as confirmed. A
 
 | Event | Date and location | Evidence and relevance | Status / next action |
 |---|---|---|---|
-| New Addington Carnival | 12–13 June; Milne Park, New Addington, CR0 0BE | The carnival's own website publishes both 2027 dates and venue, and describes a yearly event with funfair, performances, procession and talent competition. [Organiser](https://newaddingtoncarnival.co.uk/) | Confirmed dates. The site still has much of the 2026 programme content, so obtain the 2027 programme and public access details when available. |
+| New Addington Carnival | 12–13 June; Milne Park, New Addington, CR0 0BE | The carnival's own website publishes both 2027 dates and venue, and describes a yearly event with funfair, performances, procession and talent competition. [Organiser](https://newaddingtoncarnival.co.uk/) | **Date announced, but delivery at risk:** on 24–27 November 2026 the volunteer committee publicly sought emergency funding after losing its main grant, estimating about £20,000–£22,000 needed to stage the weekend. The committee says it cannot book stalls until viability is clearer. Monitor the appeal and obtain a direct go-ahead before treating the event as secure. [Croydon Today report](https://www.croydontoday.co.uk/new-addington-carnival-crowdfunder/) · [Committee crowdfunder](https://www.crowdfunder.co.uk/p/new-addington-carnival) |
 | Wembley Park Antiques & Vintage Market | 4 April; Canada Lane, off First Way, Wembley, HA9 0QA | The organiser publishes the 2027 date and public entry from 10:00; Wembley Park's own event page confirms that 4 April 2027 is the next date after the November 2026 launch. [Organiser](https://wembleyantiquesmarket.com/) · [Wembley Park venue](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/) | Strong specialist antiques/vintage fair candidate for Brent. The 2027 public closing time and admission terms are not yet stated; do not copy the November 2026 hours/pricing. |
 | West Norwood Feast | First Sunday, April–December; West Norwood High Street, Lambeth | The organiser describes a volunteer-run street-market festival with about 100 stalls across three hubs, food, craft, independent designers, live entertainment and family activities. [Organiser](https://westnorwoodfeast.com/) | Strong recurring market/festival source, but the 2027 individual dates have not been published. Treat the recurrence as a pattern, not date confirmation. |
 
@@ -3316,3 +3316,45 @@ Sources: [Croydon Council — market directory](https://www.croydon.gov.uk/busin
 | Croydon — borough-wide | 2027 civic flag-raising ceremonies | Excluded as outside the calendar's event scope; 2026 Harvest and Walnut Fair not extrapolated to 2027 |
 
 This pass improves borough attribution and date provenance, adds a useful Sutton organiser-monitoring lead, and records a still-unresolved Barnet date conflict. It does not add a new date-specific event beyond the already recorded Wimbledon Art Fair. No calendar data or application code has been changed.
+
+
+### 58.18 Sixty-third discovery pass — Woolwich's large open-studio weekend, New Addington Carnival viability warning and emerging City art fair
+
+#### Greenwich — Woolwich Open Studios at Thames-Side Studios: confirmed 2027 programme
+
+Thames-Side Studios' own annual open-studios page now publishes **Saturday 5 and Sunday 6 June 2027, 11:00–17:00** at its Woolwich site, Harrington Way / Warspite Road, SE18 5NR, in the Royal Borough of Greenwich. The site describes a community of more than 550 studios and a wide range of artist and maker practices. The weekend programme is expected to include exhibitions, street food, free workshops and children's activities; the Studio Holder Show returns for its sixth year, with participating open-studio holders invited to submit one work for the group exhibition.
+
+This is a strong public-facing arts/makers event and a new distinct entry for the candidate register. The venue's separate general exhibitions calendar currently lists 2027 exhibitions, but the open-studios page is the direct source for the June weekend. Note the adjacent Art Hub Studios site also ran a 2026 open-studios event on the same weekend, but no 2027 Art Hub date was found; do not assume it will co-run in 2027.
+
+Sources: [Thames-Side Studios — Woolwich Open Studios 2027](https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios); [Thames-Side Studios — Woolwich site and borough/address](https://thames-sidestudios.co.uk/buildings/woolwich); [Thames-Side Studios — exhibitions calendar](https://thames-sidestudios.co.uk/exhibitions); [Art Hub Studios — 2026 adjacent open studios, historical only](https://www.arthub.org.uk/events/-open-studios-2026).
+
+#### Croydon — New Addington Carnival: new funding and delivery risk discovered
+
+The carnival's official homepage continues to publish **12–13 June 2027** at Milne Park, New Addington, CR0 0BE, and its official stall page invites 2027 trader enquiries. However, a report published by Croydon Today on **27 November 2026**, based on an interview with the volunteer committee, reveals a material viability risk: after its main grant application was declined, the committee launched an emergency crowdfunder. It estimates that approximately **£20,000–£22,000** is needed to stage the 2027 weekend and says it cannot confidently book stalls until the funding gap is addressed. The appeal page says pledges made by **12:00 on 1 January 2027** will go to the project under a keep-what-you-raise model.
+
+The official event dates remain announced; they should not be silently withdrawn or labelled cancelled. But the calendar/research record must distinguish a published date from a financially secured event. Add a prominent delivery-risk note, monitor the appeal after its deadline and seek a direct committee confirmation before the 2027 programme is treated as firm. The appeal amount shown on the live Crowdfunder page and the amount reported by the local news article differ; this report records the committee's estimated event cost, not a claimed amount raised.
+
+Sources: [New Addington Carnival — official 2027 dates and venue](https://newaddingtoncarnival.co.uk/); [New Addington Carnival — 2027 stall enquiries](https://newaddingtoncarnival.co.uk/stalls); [Croydon Today, 27 November 2026 — committee funding appeal and delivery risk](https://www.croydontoday.co.uk/new-addington-carnival-crowdfunder/); [New Addington Carnival — official Crowdfunder](https://www.crowdfunder.co.uk/p/new-addington-carnival).
+
+#### City of London — ARCADE Art Fair at Devonshire Square: new October 2027 concept, date still TBC
+
+Parallel LDN's official ARCADE page announces a new open-air art fair launching in **October 2027** at Devonshire Square Estate in the City of London. The concept brings together artist exhibitions, curatorial projects, installation and performance, with applications open to artists and curators. The page does not yet give exact public dates, opening hours, admission terms or a visitor programme. This is a credible organiser-originated lead, but artist/curator applications do not by themselves confirm the public event's final operating details. Add as a month-only, lower-confidence candidate and revisit when the organiser publishes dates and visitor information.
+
+Source: [Parallel LDN — ARCADE Art Fair / Devonshire Square](https://parallelldn.com/arcade/).
+
+#### Chiswick — Chiswick Regatta: recorded as an adjacent-scope exclusion
+
+Chiswick Regatta's official site publishes **Saturday 1 May 2027** at Quintin Boathouse / the Chiswick stretch of the Thames, with a 1,000-metre rowing course and open, women's, junior and masters racing. This is a genuine local public sporting event, but no market, fair, exhibition or wider festival programme is evidenced on the event page. It is therefore not added to the markets-and-events candidate register under the current scope. If the calendar's scope later expands to standalone sporting fixtures, this is a primary-source lead worth revisiting.
+
+Source: [Chiswick Regatta — official 2027 event page](https://www.chiswickregatta.uk/).
+
+#### Pass 63 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Greenwich — Woolwich / Harrington Way | Thames-Side Studios Woolwich Open Studios, 5–6 June 2027, 11:00–17:00; 550+ studios; exhibitions, food, workshops and children's activities | New confirmed public open-studios candidate |
+| Croydon — New Addington | New Addington Carnival remains scheduled for 12–13 June 2027, but committee reports a £20k–£22k funding gap after grant rejection | Existing date retained with material delivery-risk flag; check funding appeal after 1 January 2027 and obtain committee confirmation |
+| City of London — Devonshire Square | ARCADE Art Fair planned for October 2027 | New month-only lead; exact dates, visitor access and programme pending |
+| Hounslow — Chiswick | Chiswick Regatta, 1 May 2027 | Excluded as standalone sporting competition outside current market/fair/exhibition/festival scope |
+
+This pass adds one date-specific public open-studios event and one month-only art-fair lead, while materially improving the reliability of the New Addington Carnival record by exposing its funding risk. No calendar data or application code has been changed.
