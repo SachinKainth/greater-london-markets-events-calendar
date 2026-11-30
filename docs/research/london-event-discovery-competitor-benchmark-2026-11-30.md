@@ -1021,3 +1021,85 @@ Sources: [Haringey scrutiny update — market at Seven Sisters](https://www.minu
 5. **A council licensing framework is not a market inventory.** Brent's street-trading rules can help identify legal requirements and temporary events, but the absence of named markets on that page cannot be interpreted as an absence of markets.
 6. **Research gaps remain material.** Barnet's independent/farmers' market coverage, Harrow's Market Place schedule, Haringey's current public schedules and operator awards, and Brent's smaller community, church, school and seasonal fairs need further investigation.
 
+
+
+## 16. Borough research pass: Hounslow, Hammersmith & Fulham, Kensington & Chelsea, Westminster and Camden
+
+Research checked 30 November 2026. This pass prioritises council/operator evidence and records licensing documents separately from proof that a market is currently operating. A licence application or pending application is a discovery lead, not confirmation of a live recurring event.
+
+### Hounslow
+
+| Market / lead | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Chiswick monthly market network | Local Chiswick directory identifies Chiswick Cheese Market (third Sunday), Chiswick Flower Market (first Sunday), Chiswick High Road Antique & Vintage Market (second Sunday), Duck Pond Market at Chiswick House Gardens (first Sunday), Food St. Market (fourth Sunday), The Food Market at Dukes Meadows Pavilion (Sunday 10:00–14:00), plus The Lazy Flea and Chiswick Car Boot Sale. | Useful discovery index, but not all entries are primary organiser sources. Verify each event's own schedule and current dates before publishing calendar instances. |
+| Duck Pond at Chiswick House & Gardens | Organiser page states first Sunday monthly, 10:00–16:00, free entry, at the front of the house/driveway. | Organiser-confirmed recurrence; check date-specific exceptions and venue layout. |
+| Brentford Market, Market Place TW8 8EN | Hounslow Licensing Panel granted Brentford Voice CIC a temporary licence for 20 stalls, 10:00–17:00 on the first Sunday per fortnight. The council's pending applications page also lists a later Brentford Market application. | Historical formal permission is strong evidence of a licensed market format, but the 2023 temporary licence is not proof of current operation or current recurrence. Obtain current operator confirmation. |
+| Chiswick Antiques & Vintage Market; Chiswick Cheese Market; Chiswick Flower Market; Food St Market | Hounslow's pending street-trading applications register includes applications under these names. | Applications alone do not establish approval, operation, dates or recurrence. Retain as leads only until current operator/venue schedules are verified. |
+
+Sources: [Discover Chiswick markets directory](https://www.discoverchiswick.co.uk/markets/); [Duck Pond Chiswick organiser page](https://duckpondmarket.squarespace.com/chiswick); [Hounslow Licensing Panel decision: Brentford Market](https://democraticservices.hounslow.gov.uk/mgAi.aspx?ID=130793); [Hounslow pending street-trading applications](https://www.hounslow.gov.uk/street-market-trading-licensing/pending-street-trading-applications).
+
+### Hammersmith & Fulham
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| North End Road Market, Fulham SW6 | Council-operated mixed market, Monday–Saturday, 08:00–18:00. | Strong council evidence; distinguish public market trading hours from trader setup/loading windows. |
+| Lyric Square Food Market, Hammersmith W6 | Council-operated food market, Wednesday–Friday, 08:00–17:00. | Strong council evidence. |
+| Wood Lane Food Market, W12 | Council-operated food market, Monday–Friday, 08:00–15:00. | Strong council evidence. |
+| Fulham Farmers' Market, New Kings Road School, SW6 4LY | Organiser confirms every Saturday, 09:30–15:00. | Primary organiser schedule; school-site market should be a separate entity from North End Road. |
+| Parsons Green Farmers' Market | London Farmers' Markets directory lists it as a Sunday market, but the retrieved official LFM market index does not currently include it. | Treat as a stale/uncertain lead pending direct operator confirmation; do not create a live recurring instance from the secondary directory alone. |
+
+Sources: [H&F 2025 council committee report: regular council-operated markets](https://democracy.lbhf.gov.uk/documents/g7928/Public%20reports%20pack%2021st-Jul-2025%2019.00%20The%20Economy%20Arts%20Sports%20and%20Public%20Realm%20Policy%20and%20Acc.pdf?T=10); [H&F market-site trading conditions](https://democracy.lbhf.gov.uk/documents/g7932/Public%20reports%20pack%2003rd-Jun-2025%2019.00%20Licensing%20Committee.pdf?T=10); [Fulham Farmers' Market organiser](https://www.fulhamfarmersmarket.com/); [London Farmers' Markets current market index](https://www.lfm.org.uk/markets-home/).
+
+### Kensington & Chelsea
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Portobello Road Market | RBKC's 2022–27 markets plan records 240 pitches, Monday–Saturday with occasional Sundays; Saturday is busiest. A current council consultation states the market currently opens on 11 Sundays a year: eight between June and August and three in December. | High-value primary evidence. Sunday activity is date-limited; do not infer a weekly Sunday recurrence. |
+| Golborne Road Market | RBKC plan records around 50 pitches, Monday–Saturday, with Saturday busiest. Council's current Sunday consultation says Golborne Road does not open on Sundays. | Keep distinct from Portobello Road, even where their market geography is contiguous. |
+| Chelsea Riverside / World's End Community Market | Council describes a weekly market outside Chelsea Theatre, every Friday from 12:00, with rotating stalls and a staple fruit-and-vegetable offer. | Council-confirmed weekly community market; source uses both Chelsea Riverside and World's End Community naming, so retain alias/name provenance. |
+| Farmers' markets and independent sites | RBKC lists Notting Hill Gate, Bute Street (South Kensington), Portobello Fashion Market, Acklam Village, Partridges Food Market and High Street Kensington Farmers' Market as other independent markets. Its plan also identifies London Farmers' Markets at High Street Kensington (Sunday), Bute Street (Saturday), Imperial College (Tuesday), Notting Hill (Saturday), and Partridges at Duke of York Square (Saturday). | Council confirms the ecosystem and licensing distinction, but schedules should be rechecked on each operator's current page. |
+| Tavistock Square special-event markets | RBKC plan records ad hoc youth, charity and artisan-maker events. | Event-space lead, not a recurring market. |
+
+Sources: [RBKC markets and street trading](https://www.rbkc.gov.uk/business-and-enterprise/business-advice/markets-and-street-trading); [RBKC Markets Plan 2022–2027](https://www.rbkc.gov.uk/sites/default/files/media/documents/Markets%20Plan%202022-27.pdf#page=34); [RBKC Portobello/Golborne Sunday trading consultation](https://consult.rbkc.gov.uk/communities/sunday-trading-26/consult_view/); [RBKC Portobello road-access and market-day arrangements](https://www.rbkc.gov.uk/planning-and-building-control/amazing-spaces/strengthening-portobello-road).
+
+### Westminster
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Church Street NW8 | Council lists Monday–Saturday, 08:00–18:00; largest Westminster market, with fresh food, flowers, household goods, clothing and an antiques quarter. | Current council page updated 26 October 2026. |
+| Berwick Street W1 | Council lists Monday–Saturday, 08:00–18:00; temporary stall repositioning from 23 November 2026 due to nearby scaffolding, market remains open. | Current operational change should be represented as a temporary location/layout note, not a closure. |
+| Rupert Street W1 | Council lists Monday–Saturday, 15:00–22:00, with themed days: general market Mon/Tue, artisan food/drink/gifts Wed, street food Thu, vintage fashion Fri, arts/crafts/jewellery Sat. | Themed programme is explicitly subject to trader interest and change; store day-level categories as provisional. |
+| Tachbrook Street SW1 | Council lists Monday–Saturday, 08:00–18:00, traditional food and general goods. | Council source last updated October 2025; recheck before date-level use. |
+| Maida Hill W9 | Council lists Friday and Saturday, 08:00–18:00; redevelopment works have recently been completed, with a flexible public space for markets/events. | Current council page; distinguish market restart/renewal from a new recurring event. |
+| Marylebone Farmers' Market | London Farmers' Markets confirms Sunday, 10:00–14:00, on St Vincent Street, Aybrook Street and the top of Moxon Street. | Primary organiser source. |
+| Pimlico Road Farmers' Market | London Farmers' Markets confirms Saturday, 09:00–14:00, Orange Square. | Primary organiser source; council's older page rounds the close to 13:00, so prefer current operator schedule and retain discrepancy in provenance. |
+| Westminster Bridge Lunch Farmers' Market | London Farmers' Markets confirms Thursday, 10:00–15:00, St Thomas' Hospital Gardens. | Primary organiser source. |
+| Cardinal Place Food Market | Westminster market strategy records a Thursday market operated by Shepherds Markets. | Strategy is older; current schedule and operator confirmation still needed. |
+
+Sources: [Westminster market directory](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster); [Church Street market](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/church-street-nw8); [Berwick Street market](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1); [Rupert Street market](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1); [Tachbrook Street market](https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1); [Maida Hill market](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/maida-hill-w9); [Marylebone Farmers' Market](https://www.lfm.org.uk/markets/marylebone/); [Pimlico Road Farmers' Market](https://www.lfm.org.uk/markets/pimlico-road/); [Westminster Bridge Lunch Farmers' Market](https://www.lfm.org.uk/markets/westminster/); [Westminster market strategy](https://www.westminster.gov.uk/media/document/market-strategy#page=5).
+
+### Camden
+
+Camden Council states that the borough has at least 19 regular markets, eight of them public street markets managed by the council; the others are privately managed, including markets on private land and in school car parks.
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Chalton Street NW1 | Normally Wednesday–Friday; Monday–Friday trial began 19 October 2026. Traders may operate 07:00–19:00; market mostly active 10:00–16:00. | Important trial-status and date-bounded schedule. |
+| Leather Lane EC1N | Monday–Friday; trader licence window 07:00–19:00, mostly active 10:00–16:00. | Council-confirmed. |
+| Plender Street NW1 | Monday–Saturday; trader licence window 07:00–19:00, mostly active 10:00–16:00. | Council-confirmed. |
+| Swiss Cottage Eton Avenue NW3 | Tuesday–Saturday; mostly active 10:00–17:00. Wednesday farmers' market 10:00–15:00. | Council confirms street market and separate LFM farmers' market session. |
+| Queen's Crescent NW5 | Thursday and Saturday; mostly active 10:00–16:30, later in summer. | Council-confirmed. |
+| Camden Market / Hawley Wharf | Camden Market lists Monday–Sunday 10:00–19:00; Hawley Wharf food halls 11:30–23:00 daily, with separate retail hours. | Operator distinguishes the wider market from Hawley Wharf's food hall and retail zones; individual trader hours vary. |
+| Private market discovery set | Council lists Bloomsbury Farmers' Market, Buck Street, Camden Lock and Stables Market, Canopy Market, King's Cross Real Food Market, Parliament Hill Farmers' Market, Primrose Hill Food Market and West Hampstead Farmers' Market. | Strong discovery index, but verify individual operators, schedules and precise locations before creating instances. |
+
+Sources: [Camden Council markets directory](https://www.camden.gov.uk/markets-in-camden); [Camden Market opening times and map](https://camdenmarket.com/visit-us); [London Farmers' Markets current market index](https://www.lfm.org.uk/markets-home/).
+
+### Findings and implementation implications
+
+1. **A council's market inventory can be materially larger than its own managed estate.** Camden explicitly separates eight council-managed public markets from privately managed markets; RBKC and Westminster similarly distinguish council oversight/licensing from private operation.
+2. **Licence records are not event records.** Hounslow's pending applications expose market names and proposed locations, but the application itself must not create a published recurring event.
+3. **Schedule windows have different meanings.** Camden's 07:00–19:00 trader licence windows coexist with narrower periods when markets are mostly active. Store visitor-facing active hours separately from legal trading windows where the evidence supports both.
+4. **Temporary layout changes matter.** Berwick Street's November 2026 stall repositioning is an operational note; it should not be misrepresented as a cancellation or closure.
+5. **Sunday trading can be highly date-specific.** Portobello Road's 11 Sundays per year require explicit dated exceptions, not a weekly recurrence. Golborne Road has a different Sunday status.
+6. **Names and locations need entity-level modelling.** Chelsea Riverside/World's End naming, the multiple Chiswick markets, Camden Market/Hawley Wharf and Westminster's several food/farmers' markets demonstrate why one venue must support several independently scheduled market entities.
+7. **Coverage status should be evidence-based.** Hounslow's Chiswick discovery list is useful but partly secondary; current recurrence for Brentford and several Chiswick events remains to be confirmed. Do not mark Hounslow complete yet.
