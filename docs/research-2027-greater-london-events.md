@@ -1533,3 +1533,59 @@ Sources: [Palmers Green Community — Great Enfield Vintage & Collectibles Fair]
 | Enfield | Great Enfield Vintage & Collectibles Fair and other small Palmers Green/Bush Hill Park markets | 2026-only evidence; direct 2027 organiser follow-up required |
 
 This pass adds one strong Lambeth funfair candidate, one Lambeth short-window market lead, a Barking continuing market record, and a provisional Brent funfair lead. It also identifies a confirmed Harlesden community event outside the current market/fair core and strengthens Enfield's neighbourhood source map without inventing 2027 dates. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 34. Neighbourhood-level follow-up — pass 29: Harrow, Hounslow, Merton and Sutton
+
+This pass checks local high streets, community directories, council market pages and specialist organisers. It also tests whether secondary event calendars are publishing dates that the primary organisers have not yet confirmed. Such entries remain leads rather than confirmed catalogue records.
+
+### 34.1 Hounslow — Chiswick Flower Market has an active organiser and 2027 trader planning, but no published 2027 calendar yet
+
+The official **Chiswick Flower Market** site confirms a monthly market at Old Market Place, Chiswick High Road, W4 2DR, on the first Sunday of each month except January. Its current calendar only lists October, November and December 2026. The organiser's trader FAQ already publishes 2027 pitch fees, demonstrating forward planning, but this is not a date announcement. A specialist third-party horticultural calendar lists several 2027 first-Sunday dates, but those are not corroborated by the organiser's own calendar. Do not copy those dates into the event catalogue until the market publishes its 2027 calendar. The organiser states seasonal hours of 09:00–16:00 in summer (May–September) and 09:30–15:30 in winter (October–April); confirm any special-market variation.
+
+The market is a valuable recurring local event/source network and should be monitored. It is distinct from one-off Chiswick House Christmas markets and other high-street events.
+
+Sources: [Chiswick Flower Market — official calendar](https://chiswickflowermarket.com/calendar/), [official market home page](https://chiswickflowermarket.com/), [trader information and 2027 pitch fees](https://chiswickflowermarket.com/frequently-asked-questions-traders/), [Hounslow licensing panel report pack](https://democraticservices.hounslow.gov.uk/documents/g13704/Public%20reports%20pack%20Monday%2008-Dec-2025%2019.30%20Licensing%20Panel.pdf?T=10), [third-party 2027 specialist calendar](https://www.pumpkinbeth.com/2021/03/specialist-plant-fairs?location=london).
+
+### 34.2 Sutton — Wallington Farmers' Market and Cheam Charter Fair: secondary 2027 dates need organiser confirmation
+
+**Wallington Farmers' Market** is operated by EcoLocal at the Old Town Hall and Library Gardens, Woodcote Road, Wallington, SM6 0NB. EcoLocal's own pages confirm the second-Saturday monthly pattern and 09:00–13:00 hours, but the official market date list currently shown is for 2026. A third-party market directory publishes individual 2027 dates from 9 January through 9 October. These are useful date-specific leads, but because the operator's own date page has not yet corroborated them, mark them provisional pending a 2027 organiser schedule. Do not generate further dates from the recurrence rule.
+
+**Cheam Charter Fair** is another strong neighbourhood source. Its official site currently confirms the 2026 fair only (Saturday 16 May 2026, 09:00–14:00). A third-party event directory lists 16 May 2027 but explicitly labels it a typical/unconfirmed date. Keep it as an announcement watch item, not a confirmed 2027 date.
+
+EcoLocal's Carshalton Frost Fair and EcoFair pages currently show 2026 editions only. They provide a source network for future seasonal announcements, not 2027 dates.
+
+Sources: [EcoLocal — Wallington Farmers' Market](https://www.ecolocal.org.uk/our-activities/wallington-farmers-market/), [EcoLocal — market dates and map](https://www.ecolocal.org.uk/markets/market-highlight/market-dates/), [third-party Wallington 2027 date list](https://artisanfoodtrail.co.uk/events/locations/ecolocal-farmers-market-wallington/), [Cheam Charter Fair — official site](https://cheamcharterfair.org.uk/), [third-party Cheam 2027 listing](https://www.justtumble.co.uk/events/cheam-charter-fair), [EcoLocal activities](https://www.ecolocal.org.uk/our-activities/).
+
+### 34.3 Merton — council market network and the Morden pop-up should be treated separately
+
+Merton Council's current market-trading page identifies two council-operated market locations: **Mitcham Market**, trading Monday–Saturday, and **Abbotsbury Road Market in Morden**, trading Wednesday, Friday and Saturday. The council also points visitors to privately operated Merton Abbey Mills, The Piazza/Wimbledon and Wimbledon Park Farmers Market. These are ongoing market/source networks rather than dated special events; the calendar should not create individual 2027 entries from their weekly trading patterns.
+
+The council's **Morden Market** listing is a specific 2026 community market at Abbotsbury Road on 19 September 2026, 10:30–16:30. The council's current market-trading page separately describes the permanent Morden market operation. Do not assume the one-off 2026 pop-up is a repeat event in 2027; clarify whether it was an opening/activation or a distinct special market before treating it as a future event.
+
+A third-party Merton Pride page suggests 4 September 2027 but labels the date typical and unconfirmed. The official organiser's date should be obtained before recording it. Sustainable Merton's 20th anniversary activity in 2027 is a potential source network, but no specific public fair dates were found in this pass.
+
+Sources: [Merton Council — market trading and licences](https://www.merton.gov.uk/business-and-consumers/street-trading/markets), [Merton Council — Morden Market 2026 listing](https://www.merton.gov.uk/communities-and-neighbourhoods/events/events-calendar/morden-market), [Sustainable Merton](https://www.sustainablemerton.org/latest), [third-party Merton Pride listing](https://www.justtumble.co.uk/events/merton-pride).
+
+### 34.4 Harrow — local event sources mapped; 2027 fair evidence remains thin
+
+Harrow Council's public What's On portal and Pinner Local/Pinner Village Hall listings are useful neighbourhood-level discovery channels for Harrow, Pinner, Wealdstone and nearby communities. Pinner Village Hall's own current listing has a Christmas Fair on 5 December 2026, while the Pinner Local directory surfaces further local seasonal fairs and community events. These are 2026-only listings; no 2027 Pinner fair date was found.
+
+The borough does have stronger 2027 event candidates already recorded in earlier passes: **Hey Gorgeous** at Byron Hall on 20–21 March 2027 (11:00–18:00) and **National Card Shows: Harrow** on 6 March 2027 (10:00–16:00). This pass did not uncover an additional confirmed neighbourhood-level 2027 market/fair. The next useful follow-up is to monitor Pinner Village Hall, Pinner Local, Harrow Council's portal and organisers of the 2026 Homemakers Bazaar and Little Lionhearts Winter Fair for explicit 2027 announcements.
+
+Sources: [Harrow Council — What's On](https://www.harrow.gov.uk/whatson), [Pinner Local — events](https://www.pinnerlocal.co.uk/Events.aspx), [Pinner Village Hall — What's On](https://www.pinnervillagehall.org.uk/what-s-on/), [Hey Gorgeous](https://heygorgeous.events/), [National Card Shows — Harrow](https://www.ukcardshows.co.uk/event-details-registration/national-card-shows-harrow).
+
+### 34.5 Twenty-ninth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hounslow | Chiswick Flower Market operates first Sundays except January; 2027 trader fees published but official 2027 calendar not yet visible | Confirm recurring market/source; await individual 2027 dates, do not infer |
+| Sutton | Wallington Farmers' Market official second-Saturday pattern, 09:00–13:00; third-party directory publishes Jan–Oct 2027 dates | Provisional date leads; seek EcoLocal confirmation before catalogue insertion |
+| Sutton | Cheam Charter Fair official site still shows 16 May 2026; third-party directory labels 16 May 2027 as typical/unconfirmed | Announcement watch only |
+| Sutton | EcoLocal Carshalton Frost Fair and EcoFair pages currently show 2026 editions | Seasonal source network; no 2027 dates |
+| Merton | Council-operated Mitcham and Morden market trading days plus private market locations documented | Permanent market/source map; no special-event dates inferred |
+| Merton | Morden Market 19 September 2026 listing | 2026-only; do not assume a 2027 repeat |
+| Merton | Merton Pride 4 September 2027 listed by a third party as typical/unconfirmed | Provisional; obtain organiser confirmation |
+| Harrow | Pinner Village Hall Christmas Fair and local neighbourhood listings are currently 2026-only | Source network; no 2027 fair date confirmed in this pass |
+
+This pass strengthens local market source coverage in Hounslow, Sutton and Merton and maps Pinner's neighbourhood event channels in Harrow. It found no new fully confirmed 2027 fair date; it does identify a set of explicit third-party date leads that must remain provisional until the organisers confirm them. No calendar data or application code changed; issue #42 remains incomplete.
