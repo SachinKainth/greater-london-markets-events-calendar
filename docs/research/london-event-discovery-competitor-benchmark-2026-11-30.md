@@ -2837,3 +2837,111 @@ The borough's visitor-facing markets page provides detailed public schedules for
 5. **Borough pitch totals are not market stall counts.** Keep aggregate trader capacity and actual market-level trader counts as separate metrics.
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+## Additional borough market-inventory audit — 30 November 2026
+
+### Tower Hamlets: Sclater Street resolved as a component of the Brick Lane footprint
+
+The previous inventory gap is now partially resolved. Tower Hamlets' Brick Lane and Sclater Street Market Action Plan distinguishes the two operational areas and reports:
+
+| Trading area | Days and public hours in action-plan snapshot | Product / operational detail | Evidence qualification |
+|---|---|---|---|
+| Brick Lane | Sunday, 10:00–15:00 | Household goods, fashion, vintage, jewellery, furniture and street food; 60 pitches in the action-plan snapshot | The action plan's snapshot reports 79% pitch occupancy; this is a dated operational measure, not a current guarantee. |
+| Sclater Street | Monday–Saturday, 08:00–16:00 | Street food; 13 pitches in the action-plan snapshot | Snapshot reports 37% occupancy; not a live trader count. |
+
+The council's street-trading licence conditions explicitly state that Brick Lane Market includes Bacon, Cygnet, Cheshire and Sclater Streets and Hare Marsh. This establishes a useful distinction between the **operational sub-area** and the **borough's counted market series**: Sclater Street should be individually searchable and schedulable as a weekday street-food component, while its relationship to the wider Brick Lane market should be explicit. Do not count it automatically as an additional independent market series in borough totals.
+
+Sources:
+- [Tower Hamlets Council — Brick Lane and Sclater Street Market Action Plan](https://democracy.towerhamlets.gov.uk/documents/s199254/Brick%20Lane%20and%20Sclater%20Street%20Market%20Action%20Plan.pdf)
+- [Tower Hamlets Council — Street Trading Licence Conditions, market times appendix](https://www.towerhamlets.gov.uk/Documents/Consumer-affairs/Registration%2C-certification-and-licensing/Licensing/Street_Trading_Licence_Conditions.pdf)
+- [Tower Hamlets Council — Markets FAQ, 10 named street markets](https://www.towerhamlets.gov.uk/FAQs/THBusinessOpen/Markets.aspx)
+
+### Havering: Romford Market
+
+The official Romford Market operator site confirms a substantial, all-weather outdoor market operating every Wednesday, Friday and Saturday. It describes more than 150 regular traders and a broad general-retail offer including fresh meat and fish, fruit and vegetables, clothing, household goods, plants, flowers, toys, jewellery, repairs and hot food.
+
+| Field | Verified information |
+|---|---|
+| Market | Romford Market |
+| Borough | Havering |
+| Location | Market Place, Romford, RM1 3ER |
+| Days | Wednesday, Friday and Saturday |
+| Hours | Operator: 09:00–16:30 on Wednesday and Friday; until 17:00 Saturday |
+| Trader scale | Operator says 150+ regular traders / stalls |
+| Seasonality | Extra trading days in the run-up to Christmas; exact seasonal dates need a dated announcement |
+
+**Source conflict:** a Redbridge Council-hosted directory entry gives 270 stalls and 08:30–16:30, while the official market operator gives 150+ and later Saturday closing. Havering Council's town-centre page independently confirms Wednesday, Friday and Saturday but does not publish hours or stall count. Prefer the operator for the live visitor schedule, retain the council confirmation for recurrence, and flag the 150+ versus 270 count and hours as unresolved source discrepancies. Do not treat Redbridge's hosting of the directory entry as evidence that Romford is in Redbridge.
+
+Sources:
+- [Romford Market — official operator site and opening times](https://www.romford-market.co.uk/)
+- [Havering Council — Romford town-centre page](https://www.havering.gov.uk/romford)
+- [Redbridge Council — Romford Market directory entry (conflicting count/hours)](https://www.redbridge.gov.uk/discover/directory/romford-market)
+
+### Enfield: Enfield Charter Market
+
+The market's current operator website confirms Enfield Charter Market in The Market Place / Church Street, Enfield Town, EN2 6LN, with public trading Thursday, Friday and Saturday, 09:00–16:00. It describes the market as holding a charter dating to 1303 and separately identifies an open-air food court trading daily. The daily food court should not be conflated with the three-day charter market: represent it as a distinct food-court component or linked series with its own recurrence and hours only where the operator publishes them.
+
+Sources:
+- [Enfield Market — official operator site](https://enfieldmarket.co.uk/)
+- [Enfield Market — visitor information](https://enfieldmarket.co.uk/visit/)
+
+### Barnet: Barnet Market at The Spires
+
+The current market-host venue, The Spires, confirms Barnet Market runs every Wednesday and Saturday, 08:00–15:00. Its current description highlights fresh fruit and vegetables, bread, pastries, cakes, sushi and street food, with a changing weekly trader line-up. A local High Barnet directory independently gives the same recurrence and hours.
+
+| Field | Verified information |
+|---|---|
+| Market | Barnet Market |
+| Borough | Barnet |
+| Location | The Spires, High Street / Church Passage area, High Barnet |
+| Days and hours | Wednesday and Saturday, 08:00–15:00 |
+| Format | General food and produce market with rotating food traders |
+| Trader roster | Changes weekly; do not treat the venue's example trader profiles as guaranteed attendance |
+
+Sources:
+- [The Spires — Barnet Market](https://thespiresbarnet.com/barnet-market/)
+- [Love Barnet — Barnet Market](https://lovebarnet.co.uk/)
+
+### Hammersmith & Fulham: reconcile the council's three regular markets and older operational schedules
+
+A July 2025 council committee report lists three council-operated regular weekly markets:
+
+| Market | Council report schedule | Public hours | Format |
+|---|---|---|---|
+| North End Road, SW6 1NW | Monday–Saturday | 08:00–18:00 | Mixed market |
+| Lyric Square, W6 0QL | Wednesday–Friday | 08:00–17:00 | Food market |
+| Wood Lane, W12 7EG | Monday–Friday | 08:00–15:00 | Food market |
+
+The North End Road recurrence is also supported by the current Visit London listing and NMTF operator record. The Wood Lane market is located at Wood Lane / South Africa Road and is described by a local report as a council-launched weekday international food market; the July 2025 council report is the stronger current borough-wide schedule source.
+
+**Important schedule conflict:** an older council street-market cleansing specification lists Lyric Square on Thursdays and Saturdays, with occasional Fridays, 08:00–18:00, and lists Vanston Place on alternate Sundays, 10:00–16:00. The July 2025 council-operated-market report instead lists Lyric Square Wednesday–Friday, 08:00–17:00, and does not list Vanston Place among the three regular council-operated markets. Do not merge these schedules or assume Vanston Place is still a regular market. Record the older schedule as historical/verification-needed and use the July 2025 report as the latest dated council schedule located in this pass.
+
+Sources:
+- [Hammersmith & Fulham Council — July 2025 Economy, Arts, Sports and Public Realm report pack](https://democracy.lbhf.gov.uk/documents/g7928/Public%20reports%20pack%2021st-Jul-2025%2019.00%20The%20Economy%20Arts%20Sports%20and%20Public%20Realm%20Policy%20and%20Acc.pdf)
+- [Hammersmith & Fulham Council — street-market cleansing specification (older conflicting schedule)](https://www.lbhf.gov.uk/sites/default/files/section_attachments/h_f_waste_collection_and_street_collection_specification_v2.pdf)
+- [Visit London — North End Road Market](https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market)
+- [NMTF — North End Road Outdoor Market](https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market)
+
+### Dagenham Heathway: do not mistake a shopping centre for a street market
+
+This pass did not find reliable evidence that Dagenham Heathway currently operates a separately scheduled street market. Search results surfaced the Heathway Shopping Centre, whose published opening hours are centre retail hours, not market trading hours. Those must not be imported as a market schedule. Barking Outdoor Market remains a separately evidenced LBBD market; the Dagenham Heathway name stays on the borough research watchlist pending primary evidence of an actual market, trading days and location.
+
+The NMTF Barking Outdoor Market record identifies Monday, Tuesday, Thursday, Friday and Saturday trading, around 60 stalls on each trading day, and LBBD as operator. This conflicts with the Redbridge-hosted directory result previously captured, which described around 80 stalls and Monday–Saturday. Retain the discrepancy rather than silently selecting one count or adding a Monday/Sunday schedule without confirmation.
+
+Sources:
+- [NMTF — Barking Outdoor Market](https://www.nmtf.co.uk/market-near-me/barking-outdoor-market)
+- [Heathway Shopping Centre — opening information (shopping centre, not market evidence)](https://www.heathwayshoppingcentre.co.uk/)
+
+### Data-model and quality implications
+
+1. **Nested trading areas:** Sclater Street demonstrates that a named sub-area can have its own hours, commodities and pitch count while remaining part of a larger licensed market footprint. Support parent market plus independently schedulable component.
+2. **Conflicting live facts:** Romford demonstrates why trader counts and opening hours need source-specific values, timestamps and confidence rather than one overwritten canonical number.
+3. **Distinct co-located operations:** Enfield's daily food court must not extend the Charter Market's Thursday–Saturday recurrence.
+4. **Venue-hosted markets:** Barnet's market is described by its current venue host; the host's weekly trader profiles are examples, not guaranteed future attendance.
+5. **Schedule validity:** Hammersmith & Fulham demonstrates that council market schedules can change; preserve effective dates and historical schedules, and do not treat old cleansing contracts as current visitor guidance.
+6. **Negative evidence discipline:** no evidence found for a Dagenham Heathway street market is not proof that none exists. Keep the lead unresolved and avoid converting shopping-centre opening hours into market hours.
+
+Research only: no application code or live calendar event data changed.
