@@ -2993,3 +2993,49 @@ Sources: [Brick Lane Jazz Festival — official 2027 site](https://www.bricklane
 | Kensington & Chelsea — Duke of York Square | Strawberries & Screen, 9–11 July | Estate-listed public activation; not a market/fair on current evidence |
 
 The pass demonstrates the value of estate-level calendars and venue portfolios: they reveal small specialist markets and neighbourhood activations that are easily missed by borough-wide event listings. No calendar data or application code has been changed.
+
+
+### 58.11 Fifty-sixth discovery pass — Richmond craft fair, Spitalfields artist market and studio-network recheck
+
+This pass tests specialist craft-market directories against organiser and venue sources, and revisits London studio networks for newly announced 2027 public dates.
+
+#### Richmond — Richmond Craft Fair, Richmond Green
+
+The organiser's own website confirms the **Richmond Craft Fair** returns on **Saturday 8 May 2027**, in the Grand Marquee on **Richmond Green**. The organiser is accepting applications for a curated collection of arts, crafts, food and design stalls, with an emphasis on handmade and carefully sourced work. This is a new, date-specific market/fair candidate. The public visitor opening hours, admission arrangements and stall count are not stated on the page checked; do not infer them from the previous edition.
+
+Source: [Richmond Craft Fair — official organiser website](https://www.richmondcraftfair.co.uk/).
+
+#### Tower Hamlets — Spitalfields Arts Market, Market Street
+
+A specialist market directory lists **33 announced opening dates** for Spitalfields Arts Market from **4 December 2026 to 5 December 2027**. Its 2027 schedule begins with **5–7 March**, followed by monthly weekends including **2–4 April**, **7–9 May** and **4–6 June**. The directory describes artist-run stalls on Market Street, adjacent to Old Spitalfields Market, selling paintings, prints, photography, ceramics and sculpture; entry is free. The schedule is useful for discovery and cross-checking, but this pass did not retrieve a matching 2027 date list from Spitalfields' own site. Therefore treat these dates as **secondary-source leads pending primary confirmation**, not as fully organiser-verified additions. The existing standing/seasonal Spitalfields market records should be reconciled carefully to avoid creating 33 duplicates or assuming the full 2027 run is independently confirmed.
+
+Sources: [Stallday — Spitalfields Arts Market schedule](https://stallday.co.uk/markets/spitalfields-arts-market); [find.london — March 2027 edition](https://find.london/craft/spitalfields-arts-market-march/); [find.london — June 2027 edition](https://find.london/craft/spitalfields-arts-market-june/).
+
+#### Lewisham / Camden — Cockpit Open Studios source-network recheck
+
+Cockpit confirms its recurring public Open Studios programme takes place at **Cockpit Bloomsbury** (Cockpit Yard, Northington Street, WC1N 2NP) and **Cockpit Deptford** (18–22 Creekside, SE8 3DZ), with more than **175 artist-makers** working across more than 20 craft disciplines. The public event is a genuine shopping and studio-access opportunity, not merely a private trade event. However, the official Open Studios page and FAQ currently show only the Winter 2026 editions and 2026 summer dates; no 2027 public dates were published on the pages checked. Retain both sites as high-priority 2027 seasonal monitoring targets, but do not extrapolate the usual June and November/December pattern into 2027.
+
+Sources: [Cockpit — Open Studios](https://www.cockpitstudios.org/open-studios/); [Cockpit — Open Studios FAQs](https://cockpitstudios.org/open-studios-faq/); [Cockpit — Winter 2026 Bloomsbury](https://www.cockpitstudios.org/whats-on/winter-2026-bloomsbury/); [Cockpit — Winter 2026 Deptford](https://cockpitstudios.org/whats-on/winter-2026-deptford/).
+
+The separate **Second Floor Studios & Arts Open Studios** weekend in Deptford on **15–16 May 2027** remains supported by the LAASN calendar and now has a direct venue-side confirmation. Saturday 15 May is listed as 11:00–18:00 by LAASN; the venue's page confirms the two-day weekend but does not state Sunday visitor hours. This is a source upgrade to the candidate already recorded in pass 47, not a new duplicate.
+
+Sources: [LAASN — Open Studios Deptford](https://www.laasn.co.uk/open-studios/2027/5/15/open-studios-deptford); [Second Floor Studios & Arts — 2027 Open Studios diary](https://www.secondfloor.co.uk/open-studios).
+
+#### Market-directory quality and discovery leads
+
+Two broad directories were sampled as discovery aids: Stall & Craft Collective's Greater London craft-fair listings and CraftPitch's London show browser. Their results include a mixture of recurring standing markets, trade shows, wedding fairs, large exhibitions and events outside the target calendar's core scope. They are not treated as primary evidence. For example, CraftPitch lists Ideal Home Show (2–11 April 2027), Grand Designs Live (30 April–3 May) and RHS Chelsea Flower Show (18–22 May); these are broad commercial exhibitions or horticultural shows and require separate scope review rather than automatic inclusion. Jubilee Market's weekly market schedule is already documented in this report; directory repetitions are not new events.
+
+Sources: [Stall & Craft Collective — Greater London craft fairs](https://www.stallandcraftcollective.co.uk/craft-fairs-in-greater-london-lnd); [CraftPitch — London shows](https://craftpitch.co.uk/regions/london); [Jubilee Market — official site](https://jubileemarket.co.uk/).
+
+#### Pass 56 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Richmond upon Thames — Richmond Green | Richmond Craft Fair, 8 May 2027 | New organiser-confirmed date and venue; public hours/admission TBC |
+| Tower Hamlets — Spitalfields / Market Street | Spitalfields Arts Market, monthly weekend schedule March–December 2027 | Secondary-source schedule lead; verify dates against market operator before calendar inclusion |
+| Lewisham — Deptford / Creekside | Cockpit Open Studios at Deptford | Strong recurring organiser/venue network; 2027 dates not yet published; monitor, do not infer |
+| Camden — Bloomsbury | Cockpit Open Studios at Bloomsbury | Strong recurring organiser/venue network; 2027 dates not yet published; monitor, do not infer |
+| Lewisham — Deptford | Second Floor Studios & Arts Open Studios, 15–16 May 2027 | Existing candidate strengthened by venue-side confirmation; Sunday hours still unknown |
+| Greater London — specialist directories | Craft-fair and show listings | Discovery-only sources; verify against organisers and apply event-scope rules |
+
+This pass adds one new organiser-confirmed craft fair, improves the provenance of an existing Deptford open-studios lead, and identifies a promising but not yet primary-source-verified Spitalfields schedule. It also strengthens the seasonal source register for Cockpit's two major maker communities. No calendar data or application code has been changed.
