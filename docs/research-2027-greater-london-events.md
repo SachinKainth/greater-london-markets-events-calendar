@@ -2469,3 +2469,39 @@ Sources: [Ealing Summer Festivals overview](https://ealingpost.co.uk/things-to-d
 | Ealing | Summer Festivals and W3 Harvest Fair have no date-specific 2027 organiser confirmation in sources checked | Monitoring leads only; no dates inferred |
 
 This pass adds a promising Chiswick community food-and-nature festival lead with an explicit source-quality warning, strengthens official Hall Place date evidence, and revalidates the unresolved Hillingdon Expo conflict. No calendar data or application code has been changed.
+
+
+## 50. Targeted forty-fifth-pass findings — Bexleyheath and Danson Park event pipeline
+
+### 50.1 Bexley — Park Rock Bexleyheath expands to a two-day 2027 festival
+
+Park Live's dedicated Bexleyheath event site confirms **Park Rock Bexleyheath on Saturday 14 and Sunday 15 August 2027**, at **Danson Park, Bexleyheath**. The organiser explicitly labels the two-day format as new for 2027, publishes the first tribute-act names and has opened ticket sales. Its own page says opening, last-entry and closing times are still to be confirmed; do not use times from third-party event aggregators as settled official hours. Skiddle's ticketing page independently lists the same two dates and gives a broad 12:00–22:30 schedule, but the organiser's current page explicitly says times are pending, so preserve that distinction and recheck nearer the event. The event includes live tribute music, food, bars and family activities; it is a major public festival candidate with a substantial food-and-drink offer, although it is not a market/fair in the narrow sense.
+
+Sources: [Park Live — Park Rock Bexleyheath 2027 (organiser)](https://bexleyheath.parkliveuk.com/), [Park Live — event portfolio](https://parkliveuk.com/), [Skiddle — ticketing and event listing](https://www.skiddle.com/whats-on/Dartford/Danson-Park%2C-Bexleyheath/Park-Rock-Bexleyheath-2027/43019809/).
+
+### 50.2 Bexley — Raver Tots Outdoor Festival at Danson Park
+
+A ticketed Fever event page lists **Raver Tots Outdoor Festival Bexley** for **Sunday 22 August 2027, 13:00–18:00**, at **Danson Park, Danson Road, Bexleyheath, DA6 8HL**. The listing describes a family-oriented dance-music festival with DJs, funfair and children's rides, inflatables, arts-and-crafts activities, face painting and food traders. Tickets are on sale through the platform. This is a new, date-specific public festival candidate and falls one week after Park Rock at the same park.
+
+Evidence confidence is below the Park Rock organiser site: the located public listing is a ticketing-platform event page rather than a direct event page on the promoter's own domain, and this pass did not locate a Bexley Council event notice or licensing confirmation. Retain as a **ticketed-platform-confirmed candidate pending promoter/council corroboration**; do not infer a market or standalone craft-fair component from the ancillary activities. Recheck event viability, licensing and final site arrangements before calendar ingestion.
+
+Source: [Fever — Raver Tots Outdoor Festival Bexley](https://feverup.com/m/830448).
+
+### 50.3 Bexleyheath — Broadway Stage is a 2027 cultural-programming pipeline, not a market
+
+Bexley Council's current Broadway Stage page confirms a borough/council/BID partnership to turn Bexleyheath Broadway into a curated community performance space throughout 2027. Applications opened on 16 November 2026 and are accepted on a rolling basis, with priority for first-quarter 2027 activity and a recommendation to apply at least three months before the proposed date. The intended programme includes local arts, dance, music, theatre, creative workshops, family activities and visual-arts pop-ups. Crucially, the scheme **does not permit commercial trading or direct sales**. It is therefore a useful source for future public cultural activations, but not evidence of a market or craft fair and not a date-specific event to add to the calendar. Monitor approved public programme announcements and keep it separate from the BID's established events programme.
+
+Source: [London Borough of Bexley — Broadway Stage](https://www.bexley.gov.uk/towncentres/broadwaystage).
+
+### 50.4 Bexley — coverage and taxonomy update
+
+The new Danson Park listings materially improve the Bexley neighbourhood sweep beyond Hall Place, Crook Log and the borough-wide source networks. The two August festivals are separate events on separate weekends at the same venue; do not merge them. Park Rock is organiser-confirmed with hours pending. Raver Tots is supported by a live ticketing-platform listing but needs promoter/council corroboration. Broadway Stage is a cultural-programming pipeline with an explicit no-trading rule and should not be counted as a market.
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Bexley — Danson Park | Park Rock Bexleyheath, 14–15 August 2027 | New two-day public-festival candidate; organiser confirms dates, venue, first acts and ticket sales; exact public hours pending |
+| Bexley — Danson Park | Raver Tots Outdoor Festival, 22 August 2027, 13:00–18:00 | New ticketed family-festival candidate; ticketing platform lists date, time, venue and programme; obtain promoter/council corroboration |
+| Bexley — Bexleyheath Broadway | Broadway Stage rolling programme throughout 2027 | Council-backed cultural activation pipeline; commercial trading prohibited; monitor approved programme, do not classify as a market |
+| Bexley — borough source network | Council events portal and Broadway Stage initiative | Continue neighbourhood monitoring; no additional individual market dates inferred |
+
+This forty-fifth pass adds two previously unrecorded Danson Park festival candidates and clarifies the limits and monitoring value of the Broadway Stage programme. No calendar data or application code has been changed.
