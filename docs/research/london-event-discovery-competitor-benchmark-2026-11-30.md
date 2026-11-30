@@ -2625,3 +2625,37 @@ The same directory lists **Chislehurst Farmers Market** as monthly, but labels i
 - [Understead — Greater London market directory, including historic Chislehurst listing (discovery lead only)](https://understead.org/uk/greater-london/greater-london/)
 
 Research only: no application code or live calendar event data changed.
+
+
+## Further official organiser and estate-calendar findings — 30 November 2026
+
+This pass concentrated on estate-managed neighbourhood programming, recurring specialist markets and a cross-check of trade-facing fairs. It adds new dated Chelsea market editions, strengthens the Bermondsey evidence already recorded, and documents a useful audience-eligibility exclusion.
+
+### New 2027 Chelsea market programme — Kensington & Chelsea
+
+**Chelsea Art Market — Duke of York Square / Cadogan estate:** Cadogan's official 2027 estate calendar publishes two Open Art Market dates: **18 April and 13 June 2027**. The event description says visitors can browse and buy work by **30 artists**, spanning painting, ceramics, print, sculpture, embroidery and collage. These are distinct dated market editions, not merely the estate's regular weekly food market. Add as a confirmed market series with two explicit 2027 instances; retain Cadogan as the calendar publisher/estate organiser and verify the final site footprint and visitor hours with the linked event operator before displaying them. Source: [Cadogan Estates — 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/).
+
+**Duke of York Square Food Market — weekly series plus themed editions:** Cadogan describes a weekly Saturday open-air food market, **10:00–16:00**, with **45 stalls** selling food and drink. Its 2027 estate calendar separately identifies themed editions on **6 February** (Chinese New Year) and **27 March** (Easter), with family entertainment. Model this as one recurring market series with separately tagged themed instances, rather than three independent markets. The 2027 dates are estate-published; the recurring Saturday hours and stall count are published on the same page. Source: [Cadogan Estates — 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/).
+
+**Chelsea Dog Day — October 2027, date pending:** Cadogan's calendar promises a dog-themed market and related entertainment in October but does not publish a day or visitor hours. Record a month-level announced event/market lead only; do not generate a dated instance or assume that the exact market format, trader count or location footprint is final. Source: [Cadogan Estates — 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/).
+
+### Bermondsey Antique Market — stronger primary-source reconciliation
+
+The existing Bermondsey record is supported by both Southwark Council's contributed-event listing and the market's own operator site. The operator describes the market as open every Friday, **06:00–14:00**, at **11 Bermondsey Square, London SE1 3UN**; its stall-booking page confirms the operating window and distinguishes indoor and outdoor pitches. Southwark Council's page exposes an extensive set of dated 2027 Friday sessions from **1 January through 9 July**, each shown as **07:00–14:00**. This is a genuine source-level hours conflict (operator 06:00 start; council event instances 07:00 start), not a reason to silently choose one.
+
+**Data decision:** retain the operator's weekly schedule and its 06:00 opening as the primary recurring-hours claim; preserve council's 07:00–14:00 dated-session values as a separately sourced schedule assertion. Do not overwrite either source. The council page explicitly says the listing is publicly contributed and not a council event. The market's own site is [Bermondsey Antique Market](https://bermondseyantiquemarket.co.uk/); see also [operator stall information](https://bermondseyantiquemarket.co.uk/book-a-stall/) and [Southwark Council event listing](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market).
+
+### Trade-only boundary: London Book Fair
+
+The London Book Fair publishes **16–18 March 2027** at ExCeL, Newham, and describes itself as an international publishing trade event for publishing professionals, exhibitors and business networking. Although it is a large book-industry exhibition, the reviewed visitor material positions it around professional participation rather than a general public book market. Keep it in a trade-events or industry-discovery dataset if that is in scope, but **exclude it from the public visitor market calendar unless the organiser publishes a general-public access route**. Do not mistake the presence of book exhibitors or public-facing venue pages for unrestricted public access. Sources: [London Book Fair — visitor information](https://www.londonbookfair.co.uk/en-gb/visit.html); [London Book Fair — about the event](https://www.londonbookfair.co.uk/en-gb/about.html).
+
+### Data and research implications
+
+1. **Estate calendars are high-value primary sources for small neighbourhood events.** They expose market editions that can be missed by city-wide directories, including the Chelsea Art Market.
+2. **One weekly series can have themed dated instances.** Keep the Duke of York Square Food Market as one weekly series; attach Chinese New Year and Easter as tags/overlays on the explicitly published dates.
+3. **Month-only announcements must stay month-only.** Chelsea Dog Day is announced for October, but a date must not be fabricated from the month.
+4. **Preserve source-specific hours.** Bermondsey shows why a single flattened opening-time field loses provenance and hides a meaningful 60-minute discrepancy.
+5. **Audience eligibility is a first-class field.** The London Book Fair is a large exhibition with an official 2027 date, but its trade/professional orientation means it should not automatically enter a general-public markets calendar.
+6. **Do not treat estate-calendar publisher as necessarily the operational event producer.** Cadogan publishes the neighbourhood programme; final event operations, trader booking and on-the-day access may be managed by the market/event operator.
+
+Research only: no application code or live calendar event data changed.
