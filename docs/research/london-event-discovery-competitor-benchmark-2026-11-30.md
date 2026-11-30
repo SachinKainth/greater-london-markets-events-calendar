@@ -3680,3 +3680,48 @@ The Hackney Flea Market organiser's own event calendar publishes a series of 202
 - The current Council-run directory's short list is a discovery index, not proof that no other regular licensed markets exist. Historical inventory entries absent from the current page should be marked “historical / current operation unverified” rather than deleted or treated as confirmed.
 - “Every Friday” recurrence on an event page may coexist with an incomplete or stale list of upcoming dates. Keep recurrence and dated-instance publication state independent.
 
+
+
+## Southwark and Lambeth schedule verification and operator reconciliation — 30 November 2026
+
+### Southwark: current visitor schedules recovered for named Council markets
+
+- **East Street Market**, East Street/Walworth Road, SE17 1EL: Tuesday–Friday 08:00–17:00; Saturday 08:00–18:30; Sunday 08:00–16:00; closed Monday. Council describes a broad general market including produce, clothing, African fabrics, jewellery and household goods.
+- **Deal Porter Square**, 21 Surrey Quays Road, SE16 7AR: daily 10:00–20:00 according to the Council's page last updated 15 October 2024. It is a food-led street market near Canada Water station and library. Retain the page's update date so this schedule is visibly older than the 2026 snapshot.
+- **North Cross Road Market**, East Dulwich, SE22 9ET: Saturday 08:00–17:00. Council page describes specialist food, baked goods, coffee, jewellery, vintage clothing and craft.
+- **The Blue Market**, 4 Market Place, Southwark Park Road, SE16 3UQ: Monday–Saturday 09:00–17:00; closed Sunday. Council-managed pedestrianised square with regular and guest traders.
+- **Peckham trading / Rye Lane:** Council's directory describes a number of markets along Rye Lane, but the page does not resolve these into one market series or provide a single schedule. Keep as a market-area discovery group and split into separate series only when a specific operator, venue and schedule are sourced.
+- **Maltby Street Market:** Operator information states Saturday 10:00–17:00 and Sunday 11:00–16:00 at Ropewalk, SE1 3PA. It is independently operated and should not be presented as Council-run merely because the Council lists it under private/community markets.
+- **Borough Market:** current operator visitor page says free public access, Monday–Friday 10:00–17:00, Saturday 09:00–17:00, Sunday 10:00–16:00, with seasonal/holiday changes. It is a public food/produce market, not a wholesale-only market; do not reuse older Council policy wording that described it as wholesale.
+- **Sources:** Southwark Council East Street, Deal Porter Square, North Cross Road, Blue Market and current market directory pages; Maltby Street operator page; Borough Market visitor page.
+
+### Lambeth: Lower Marsh schedule and management conflict
+
+- **Lower Marsh Market**, Waterloo, SE1 7RG: current market operator page says Monday–Friday 11:00–15:00, closed Saturday/Sunday. The operator's About page says the market is managed by WeAreWaterloo BID in collaboration with Lambeth Council; day-to-day operations are run by its market team.
+- **Conflicting schedules:** Lambeth Film Office's location page gives a different historic/production-facing schedule: Monday–Friday weekday street food 08:00–18:00, Saturday produce/flea market 08:00–18:00, Sunday closed. NMTF lists Monday–Saturday market days. A food trader's own page lists Lower Marsh food hours 11:00–14:30. Use the market operator's current visitor page as the primary schedule and preserve the alternatives as source-specific claims; do not silently merge weekday operator hours with the film office's Saturday programme.
+- The operator's trader-application page says the current application form is for the weekday market and is seeking non-food craft/produce traders for Monday, Tuesday, Wednesday and Friday (not Thursday), with hot-food applications targeting Tuesday–Thursday. This is trader recruitment and pitch allocation evidence, not a guarantee of a full daily stall mix.
+- **Sources:** Lower Marsh Market Visit, About and Apply pages; Lambeth Film Office Lower Marsh location page; NMTF market details; Newdlez & Co locations.
+
+### Lambeth: Herne Hill Market schedule
+
+- **Herne Hill Market**, Station Square/Railton Road, SE24 0JN: every Sunday 10:00–16:00 according to the operator City & Country Farmers' Markets. Operator describes locally produced food, arts and crafts from within 100 miles and says the market has operated since 2012.
+- Lambeth Council lists it among markets run on its behalf, while the operator's own site is the source for public hours and market character. Store operator and Council relationship separately.
+- **Sources:** City & Country Farmers' Markets Herne Hill page; Lambeth Council Markets and Street Trading page.
+
+### Lambeth: market operator inventory is broader than the four named Council page entries
+
+- Lambeth Council's September 2024 Markets and Street Trading Guide distinguishes one-day markets from general street-trading pitches and identifies Herne Hill (Sunday) and Venn Street (Saturday) as one-day markets. It says South Bank trading is managed by partners, not the Council, and points to Southbank Centre Food Market and South Bank BID.
+- Lambeth's current operator-fees page lists annual market operator fees for Venn Street (one day/week), Herne Hill (one day/week), Streatham Market (monthly, nine market days/year), Stockwell Market and Lower Marsh. It also lists Norwood Feast (nine market days/year) and Urban Art Fair. This is evidence of an operator/fee relationship in the Council's fee schedule, but not by itself a current public event calendar or proof that all listed series are currently active.
+- **Stockwell Market** and **Norwood Feast** therefore remain additional Council-fee-schedule leads for current operator/date verification. Do not automatically add Stockwell as a currently operating public market solely from the fee line; seek current operator or Council market-page evidence.
+- **Venn Street Market**, Clapham SW4, is Saturday according to Lambeth Council; the 2024 guide links to its dedicated operator website. Current exact visitor hours were not recovered in this pass.
+- **Streatham Market** recurrence is monthly March–December according to the Council's current markets page and nine market days per year according to its fee schedule. The specific 2027 dates and current hours were not confirmed; do not instantiate a 2027 calendar by assumption.
+- **South Bank Centre Food Market** is partner-managed rather than a Council-operated market, despite being within Lambeth. The 2024 Council guide directs traders to Southbank Centre and South Bank BID.
+- **Sources:** Lambeth Council current Markets and Street Trading page; Markets and Street Trading Guide September 2024; street-trading fees page; Venn Street Market operator link.
+
+### Data quality: current schedule is not always the fullest schedule
+
+- For Lower Marsh, operator, Council, NMTF and film-location sources disagree on Saturday trading and opening hours. Record source-specific schedules and use a clear preferred visitor-hours source with a last-verified timestamp.
+- Southwark's current market directory is a high-level index; individual market pages contain the actual schedules. Peckham's “a number of markets” description must not be flattened into a single synthetic market.
+- A fee schedule can prove that a market operator relationship or fee category exists, but not the current public calendar, active trader count or a 2027 dated instance.
+- A market venue may have a public schedule that differs from an individual food vendor's own hours. Model market-level hours and vendor-level opening separately.
+
