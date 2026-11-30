@@ -3194,3 +3194,59 @@ Sources:
 6. **A new seasonal event is not automatically annual.** Hall Place's 2026 Christmas Market Weekend is expressly new for 2026; do not infer a 2027 repeat.
 
 Research only: no application code or live calendar event data changed.
+
+
+### Lewisham and Sutton market inventory clarification — 30 November 2026
+
+#### Lewisham: council-run street markets and separate operator markets
+
+The current Lewisham Council market directory (published 4 November 2026) provides a strong primary-source baseline for the principal public-facing markets:
+
+- **Lewisham Market**, in front of Lewisham Shopping Centre: Monday–Saturday 09:00–18:00; Sunday 10:00–16:00. The council describes around 64 stalls on the Monday–Saturday market and a separate Sunday general/non-perishable-goods format. Do not treat the Sunday session as an identical continuation of the weekday produce-led market.
+- **Deptford Market**, comprising Deptford High Street and Douglas Way: Wednesday, Friday and Saturday 09:00–17:30. The High Street closes to traffic on market days; Douglas Way is specifically associated with bric-a-brac and second-hand goods.
+- **Catford Broadway Market**: council's current visitor page states Monday–Saturday 09:00–17:00. NMTF's market record instead lists Monday, Wednesday, Thursday, Friday and Saturday. Retain the disagreement and avoid generating a Monday–Saturday schedule as a certainty until reconciled. A historic 2010 council paper gives a different, narrower set of operating days, so it is not a current schedule source.
+- **Catford Centre covered market**: Tuesday–Sunday, independently managed and explicitly not operated by the Council. Keep it as a separate indoor market entity, not a covered extension of Catford Broadway Market.
+
+The Council's directory also lists the following farmers' markets, all operated independently of the Council:
+- **Brockley Market**, Lewisham College car park, Lewisham Way, SE4 1UT: Saturday 10:00–14:00.
+- **Telegraph Hill Market**, Telegraph Hill (Lower) Park, SE14 5LS: Saturday 10:00–15:00.
+- **Food & Farmers Market**, Beckenham Place Park, Beckenham Hill Road, BR3 1SY: Sunday 10:00–15:00.
+- **Blackheath Station Car Park market** (London Farmers' Markets): Sunday 10:00–14:00.
+- **Horniman market**, Horniman Museum, Forest Hill, SE23 3PQ: Sunday 10:00–15:00.
+
+A January 2026 Council response says the Council directly manages eight market/trading locations: Lewisham Market, Deptford Market, Catford Market, Queens Thorpe Square Sydenham Market, Blackheath Market, Grove Park Cemetery, Catford Bridge Coffee trailer and Venner Road (Venner Square). These eight managed locations are a wider operational inventory, not eight equivalent, fully documented public market programmes. Keep the smaller/specialist trading sites in the source register with schedule and public-access verification outstanding; do not silently omit them or invent hours. The same Council response acknowledges dozens of markets across parks, car parks, streets and venues, including independent and pop-up formats.
+
+Source hierarchy and reconciliation:
+- Current Council visitor directory: https://lewisham.gov.uk/inmyarea/markets/deptford-markets
+- Council markets landing page: https://lewisham.gov.uk/inmyarea/markets
+- Council January 2026 member-question response identifying eight managed locations: https://lewisham.moderngov.co.uk/documents/g8820/Public%20reports%20pack%2028th-Jan-2026%2019.30%20Council.pdf
+- NMTF Catford market-day listing: https://www.nmtf.co.uk/market-near-me/catford-broadway-market
+- NMTF Deptford listing: https://www.nmtf.co.uk/market-near-me/deptford-high-street-market
+
+#### Sutton: all three permanent licensed trading areas
+
+Sutton Council confirms three designated streets/areas for permanent market-pitch street trading:
+1. **Sutton High Street**, with designated pitches by Marshall Road.
+2. **The Market, Wrythe Lane, Rosehill**.
+3. **Woodmansterne Lane**.
+
+The Council's away-from-High-Street page gives pitch and licensing information for Rosehill and Woodmansterne Lane, including the Rosehill restriction on hot food/hot drinks. It does not provide a dependable public visitor timetable or establish that each location has a fully occupied daily market. Therefore:
+- retain Sutton High Street as the established public-facing market series with its separately documented visitor schedule;
+- represent Rosehill and Woodmansterne Lane as designated permanent trading locations / pitch inventory with schedule and active-trader status requiring verification;
+- do not convert licence availability, trader minimum-days requirements or trader setup/exit windows into public opening hours.
+
+Sources:
+- Sutton High Street: https://www.sutton.gov.uk/businesses-and-licensing/licensing/street-trading/street-trading-sutton-high-street
+- Other permanent pitch locations: https://www.sutton.gov.uk/businesses-and-licensing/licensing/street-trading/street-trading-away-sutton-high-street
+- Council Street Trading Policy (three designated areas): https://www.sutton.gov.uk/documents/20124/215674/Street_Trading_Policy.pdf
+
+#### Data and product implications
+
+- A borough's count of council-managed trading locations is not the same as the count of public-facing market series.
+- A single market can have materially different weekday and Sunday formats; store those as session/format variants rather than assuming identical inventory.
+- Keep council-run, independently operated, council-hosted and council-licensed markets distinct.
+- Model an operator's market-day record and a council's visitor-facing schedule as separate source assertions; retain disagreement (Catford) until reconciled.
+- A designated licence street or available pitch is not proof of a currently active market, an occupied stall, or a public event on every eligible day.
+- Farmers' markets in a borough may be independent of the council even when listed on its official directory; preserve operator attribution and the visitor schedule.
+
+Research only: no application code, calendar entries or live event data changed.
