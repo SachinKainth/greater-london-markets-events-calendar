@@ -1740,3 +1740,71 @@ Sources: [Smithfield visitor information](https://www.cityoflondon.gov.uk/suppor
 - Recheck Sutton after its seasonal break and seek an official 2027 restart announcement.
 - Find a named Uxbridge organiser and venue-level market programme, rather than relying on the generic directory label.
 - Continue checking independent car boots and antiques fairs in outer boroughs against council, school, leisure-centre and organiser calendars.
+
+
+## 27. Outer-borough car-boot and charity-sale verification pass
+
+**Research checked:** 30 November 2026. This pass uses current organiser pages where available and explicitly separates confirmed recurring rules from individual 2027 dates that have not yet been published.
+
+### Strong organiser evidence
+
+| Sale | Borough and venue | Published schedule / status | Confidence and handling |
+|---|---|---|---|
+| Kingsmead School Car Boot Sale | Kingsmead School, 196 Southbury Road, Enfield EN1 1YQ | School says every Saturday throughout the year except Christmas week. Sellers enter 05:30–08:30; buyer opening time is not published. No booking; free buyer entry. | **High confidence:** direct school page. Model weekly Saturday with Christmas-week exclusion and school-event cancellations; do not invent buyer opening time. |
+| Bootyfull Car Boot | William Ellis School, Highgate Road, Gospel Oak NW5 1EJ (entrance opposite Croftdown Road), Camden | Every Sunday 11:00–14:00; £1 public entry, under-16s free. Last 2026 sale 13 Dec; first 2027 sale 7 Feb. Winter weather moves the event indoors. | **High confidence:** direct organiser page, including explicit 2027 restart date and seasonal closure. |
+| Peckham Carboot | Harris Academy Peckham, 112 Peckham Road, SE15 5DZ, Southwark | Every other Sunday from mid-February to December, 10:00–14:00; organisers publish individual dates and open seller bookings 14 days before each event. | **High confidence for series, venue and hours:** direct organiser site. Current booking page exposes the next dated event, but its page contains a separate Copeland Park collaboration; do not mistake that special edition for the normal school venue. |
+| The Friends of Queen Mary's Hospital Car Boot Sale | Queen Mary's Hospital car park, Roehampton Lane, SW15 5PN, Wandsworth | Organiser states second Sunday monthly, March–November, weather permitting; 2026 dated list is published, 09:00–13:00. No 2027 dates published in the checked page. | **High confidence for recurring rule and venue; 2027 instances not yet confirmed.** Charity sale; no booking required. Generate 2027 candidates only as expected recurrence until the organiser posts the new calendar. |
+| Hayes Street Farm Boot Fairs | Hayes Lane, Bromley BR2 | Organiser says April–September, normally every two weeks, alternating with Tripes Farm. 2026 dates have finished; the site says next event April 2027 but explicitly says no 2027 dates have yet been approved by licensing. | **High confidence for venue and seasonal pattern; 2027 dates unconfirmed.** Keep dormant until licensed dates are posted. Do not auto-generate dates from the 2026 fortnightly sequence. |
+| Tripes Farm Boot Sale | Tripes Farm, Chelsfield Lane, Orpington BR6 7RS, Bromley | Organiser says 14 licensed sales per year; sellers and buyers from 07:00, no official closing time (about six hours expected). Home page says sales return in 2027; no 2027 calendar dates were exposed in this pass. | **High confidence for venue, annual programme and general hours; 2027 dates unannounced.** It is a selected-date series, not a weekly/fortnightly event. |
+| Needful Things Antique & Collectors Fair | Oakley House, Bromley Common (A21), BR2 8HA, Bromley | Organiser's own site confirms the fair and venue, but its visible calendar remains 2026. Antiques Atlas lists 10 Jan, 21 Feb, 4 Apr, 9 May, 30–31 May, 29–30 Aug, 17 Oct and 21 Nov 2027; 09:30 early entry, public 10:00–16:00. | **Mixed confidence:** event/venue confirmed by organiser; 2027 dates currently directory-published, not independently confirmed on the organiser's visible schedule. Store as provisional date leads, not confirmed calendar instances. Bank-holiday weekend includes a two-day edition. |
+| 1st Upminster Scouts Indoor Boot Sale | Gwillcoo Hall, 25–27 Brookdale Avenue, Upminster RM14 2LT, Havering | Scout-group booking form explicitly offers seller bookings for 5 Dec 2026 and 6 Feb 2027. Independent council-linked listings describe first-Saturday monthly, buyers 10:00–13:00, with outdoor overflow in summer. | **Good but not complete primary confirmation:** direct Scout booking form verifies 6 Feb 2027; the recurrence/hours are supported by the council-linked directory and organiser details. Do not treat 2 Jan as confirmed because it is inferred from a monthly pattern. |
+| Hounslow Heath Car Boot Sale | Hounslow Heath Garden Centre, Staines Road, TW4 5DS, Hounslow | Organiser-reported schedule: Thursday, Saturday, Sunday and bank-holiday Monday, 06:00–13:00, last entry noon; outdoor, weather cancellations. | **Strong secondary confirmation of organiser-published schedule:** the direct organiser domain is linked by independent guides, but its page could not be retrieved in this pass. Retain the schedule with a source-access note; check the organiser's own morning cancellation notice before travel. |
+
+### Additional verified recurring series and useful leads
+
+| Sale | Finding | Evidence assessment |
+|---|---|---|
+| Capital Car Boot | Pimlico Academy, SW1V 3AT, Westminster; every Sunday plus first two Saturdays of each month, with seasonal/holiday closures; indoor and outdoor pitches. | Secondhand London says its October 2026 details were checked against the organiser's own site. Valuable as a central-London comparator; organiser calendar should remain the authoritative date source. |
+| Princess May Carboot | Princess May School, Stoke Newington N16 8DF, Hackney; Saturday and Sunday all year, indoor/outdoor. | Same London Car Boot operator as St Augustine's. Current schedule is reported in the October 2026 guide, but the organiser's own date page was not retrieved in this pass. |
+| St Augustine's School Car Boot | St Augustine's School, Kilburn Park Road NW6 5SN, Westminster; every Saturday, all year, indoor/outdoor. | Same operator as Princess May; schedule is organiser-checked by Secondhand London. Do not combine the two venues into one event entity. |
+| Bootyfull | Also appears in the October 2026 London car-boot guide; its direct organiser page now confirms 7 February 2027 restart. | Use the direct organiser page, not the secondary guide, for operational status. |
+| Peckham Carboot special editions | Organiser's booking page advertises a separate indoor collaboration at Unit 08, Copeland Park. | Treat the Copeland Park edition as a separate dated event/venue from the normal Harris Academy series, even though the organiser is the same. |
+| Purley Indoor Boot Sale | St Mark's Church Hall, Church Road, Purley CR8 3QQ, Croydon; specialist directory describes a monthly winter Saturday sale, but says 2026 dates were not confirmed. | **Unconfirmed lead only.** No 2027 organiser date verified. |
+| Raynes Park Car Boot Sale | Prince Georges Playing Fields, Bushy Road SW20 9EB, Merton; specialist directory says Sundays from mid-April, except antique-fair Sundays, and that the sale returns in spring 2027. | **Directory lead / season return only.** Seek organiser's 2027 dated calendar and confirmation of the exact first Sunday before generating recurrence. |
+| Collier Row Bootsale | Whalebone Lane North, Romford, Havering; directory says Sundays in spring to early October and that the 2026 season has closed. | **Directory-only seasonal lead.** No 2027 restart date verified. |
+| Willow Farm Car Boot Sale | Rainham RM13 9ED, Havering; directory lists Sunday sales and season through 31 Dec, with next event inferred from schedule. | **Directory listing only in this pass.** Need a direct organiser calendar and confirmed 2027 season dates before treating as active. |
+
+### Data-quality and implementation implications
+
+1. **A recurring rule is not the same as a published dated event.** Kingsmead's Saturday rule is clear, but the school does not publish buyer opening time. Queen Mary's second-Sunday rule is clear, but its 2027 date list is not yet published. Keep recurrence confidence and instance confidence separately.
+2. **School venues have exception calendars.** Kingsmead excludes Christmas week and cancels on specified school event days; Chiswick excludes January; Bootyfull has a winter break and indoor weather fallback. Model exceptions/cancellations without deleting the series.
+3. **Charity purpose is useful metadata.** Queen Mary's sale is run by the hospital's Friends group; Kingsmead and Upminster Scouts are school/scout fundraising activities. This can support filters and provenance.
+4. **A single organiser can operate multiple venue series.** London Car Boot operates Princess May and St Augustine's; each venue has a different physical borough and its own event series.
+5. **Temporary venue changes require separate event instances.** Peckham Carboot's Copeland Park collaboration should not silently move the Harris Academy series.
+6. **Weather status matters.** Hounslow Heath, Queen Mary's, Hayes Street Farm and Tripes Farm have outdoor/weather-dependent operations. A date may be expected by recurrence but cancelled operationally.
+7. **Do not overstate 2027 coverage.** Hayes Street Farm and Tripes Farm say “back in 2027” but do not yet expose dates; Needful Things' 2027 dates currently appear in a specialist directory rather than its own visible calendar.
+
+### Sources
+
+- [Kingsmead School — official car boot information](https://www.kingsmeadschool.org/information/car-boot-sale/)
+- [Bootyfull Car Boot — official schedule and 2027 restart](https://www.bootyfullcarboot.com/)
+- [Peckham Carboot — official schedule](https://www.peckhamcarboot.com/)
+- [Peckham Carboot — official seller booking page and venue details](https://www.peckhamcarboot.com/book-online)
+- [Friends of Queen Mary's Hospital — official car boot schedule](https://www.friendsqmh.com/car-boot-sale)
+- [Hayes Street Farm Boot Fairs — official schedule and licensing status](https://hayesstreetfarmbootfairs.co.uk/)
+- [Tripes Farm — official home and 2027 return notice](https://www.tripesfarm.co.uk/)
+- [Tripes Farm — official car boot information](https://www.tripesfarm.co.uk/car-boot-sales)
+- [Needful Things — organiser's event site](https://www.needful-things.co.uk/)
+- [Antiques Atlas — Needful Things 2027 date list](https://www.antiques-atlas.com/antique_fair/Needful_Things_Antique_Collectors_Fair_Oakley_House/af3553)
+- [1st Upminster Scouts — seller booking form with 6 February 2027 date](https://form.jotform.com/260513633059050)
+- [Secondhand London — organiser-checked London car boot guide, 25 October 2026](https://secondhandlondon.org/posts/car-boot-sales-london/)
+- [Car Boot Directory — Greater London inventory](https://carbootdirectory.co.uk/location/greater-london/)
+- [Car Boot Calendar — Hounslow Heath organiser-sourced schedule](https://carbootcalendar.co.uk/boot/hounslow-heath-car-boot-sale/)
+- [Saturday & Sunday — London car boot directory and seasonal leads](https://saturdayandsunday.co.uk/car-boot-sales-london/)
+
+### Next research targets
+
+- Verify the organiser's direct Hounslow Heath cancellation/schedule page and identify the operator behind Willow Farm and Collier Row.
+- Obtain 2027 dates for Hayes Street Farm, Tripes Farm, Queen Mary's Hospital, Raynes Park and Needful Things from their own organisers.
+- Check the Croydon/Purley, Havering, Enfield and Hounslow council event calendars for school-hall and scout-group indoor sales.
+- Continue searching for outer-borough church, school and community-centre fairs that do not appear in the mainstream market directories.
