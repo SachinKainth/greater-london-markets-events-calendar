@@ -2201,3 +2201,62 @@ This pass targets large food and cultural events that can be missed by market-on
 - [Southbank Centre — Winter Market 2026–27 dates, stalls and hours](https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925063)
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+### Borough community festivals and multicultural food/craft events (30 November 2026)
+
+This pass prioritises organiser- or venue-published 2027 dates and explicit public-facing stalls, food vendors, craft sellers or market areas. It also records high-value cultural events whose 2027 date is confirmed but whose stall programme is not yet confirmed.
+
+#### Newly verified 2027 editions
+
+| Event | Borough / venue | Published 2027 date(s) | Public-facing component evidenced | Classification and confidence |
+|---|---|---|---|---|
+| London Muslim Shopping Festival | Newham, ExCeL London, E16 1XL | 30–31 Jan; Sat 10:00–19:00, Sun 10:00–18:00 | Organiser ticket page describes 200+ shopping stalls, halal food court, bazaar, kids zone and cookery theatre. | Confirmed ticketed shopping/food festival |
+| London Lunar New Year Fair | Greenwich, Woolwich Works, SE18 6HD | 16–17 Jan | Organiser advertises 100+ East Asian-themed stalls, food, handmade crafts, cultural activities and performances; event highlights are marked TBC. | Confirmed fair dates; programme details partly TBC |
+| SicilyFEST London | Islington, Business Design Centre, N1 0QH | 29 Apr–3 May; per-day hours published | Venue event page describes a public Mediterranean marketplace with Sicilian produce, food, artisan stalls, street food and family activities. | Confirmed ticketed/public food marketplace |
+| East Barnet Festival | Barnet, East Barnet | 3–4 Jul | Organiser announces return after not running in 2026; its programme headings explicitly include stalls and food, music/dance, cars and carnival/funfair. Precise site map and 2027 stall roster not yet published. | Confirmed festival dates and trader component; exact venue/site details to verify |
+| Lewisham People's Day | Lewisham, Mountsfield Park | 10 Jul | Organiser says free festival includes community stalls, arts, crafts, food and family activities; trader expressions of interest for 2027 are open. | Confirmed free community festival with trader programme |
+| Abbeville Fete | Lambeth, Abbeville area (exact site to confirm) | 19 Jun | Organiser advertises bar, barbecue, stalls, music, dog show and community activities; stall bookings are open. | Confirmed community fete with stalls; exact pin/site address needs confirmation |
+| Surbiton Festival Market | Kingston upon Thames, Claremont Gardens / St Andrew's Square / Surbiton town centre | 25 Sep, 10:00–16:00 | Organiser stall page explicitly confirms market day, local business/craft/charity stalls, food and drink trading locations and booking conditions. | Confirmed community market/festival |
+| Notting Hill Carnival | Kensington and Chelsea / Westminster, W10–W11 street footprint | 28–30 Aug; Panorama Sat 28, public carnival Sun 29 and Mon 30 | Official organiser confirms dates and food/drink programme. Its FAQ says food trading is managed by Westminster and Kensington & Chelsea councils; no 2027 trader roster is published. | Confirmed major carnival with food-trading component; do not imply every trading pitch is an organiser-run stall |
+| Brockley Max | Lewisham, Brockley / Ladywell / Crofton Park / Honor Oak | 4–12 Jun (organiser's 2027 date announcement) | Organiser confirms 2027 dates, but explicitly says the 2027 edition will look quite different and identifies Folk in the Garden as returning. The 2026 Max in the Park had food and craft stalls; do not assume this exact market will recur in 2027. | Confirmed community arts festival dates; 2027 market component unconfirmed |
+| Dulwich Festival | Southwark, Dulwich and surrounding SE postcodes | 7–16 May | Official 2027 page confirms festival dates and Artists' Open House on 8–9 and 15–16 May, 11:00–18:00, with craft, design, ceramics, jewellery and other disciplines. The dedicated fairs page currently describes 2026 fairs only; no 2027 fair dates or trader roster found. | Confirmed arts festival/open studios; 2027 market/fair component unconfirmed |
+
+#### Additional borough-wide and cultural leads
+
+- **Know Your Place heritage festival, Richmond upon Thames:** council confirms a return in spring 2027. The current description is talks, exhibitions, walks, tours and workshops, not a market. Retain as a general cultural-event discovery lead; do not classify as a market without later evidence of stalls.
+- **Taste of London:** organiser now explicitly says it is back in 2027, but exact dates remain unpublished. Its own site describes 150 artisan producers and a five-day restaurant/food festival. Keep date-pending.
+- **London Lunar New Year:** the 2027 Woolwich Works fair is a distinct event from Chinatown's Chinese New Year celebrations. Do not conflate the two or copy an unverified Chinatown date range into a dated event.
+- **Notting Hill Carnival trading:** official FAQ directs food traders to the two borough councils, and the organiser's 2027 page has a Food & Drink section. This is a useful data-model distinction between event organiser, licensed street traders and council licensing authorities.
+- **Brockley Max:** a 2026 organiser retrospective explicitly confirms food and craft stalls at Max in the Park, but says the 2027 festival will look quite different. Treat 2027 market details as pending, even though the festival dates are published.
+- **Dulwich Festival:** Artists' Open House dates are confirmed for 2027, but the Goose Green Fair, Giant Teddy Bears' Picnic and Love West Dulwich fair pages found in this research still describe 2026. Do not carry those exact fair dates forward.
+
+#### Product and data implications
+
+1. **Festival, market and trading operator are separate entities:** Notting Hill Carnival's event organiser is not the licensing authority for food trading; borough councils manage the street-food permissions.
+2. **A confirmed festival date does not confirm every associated market:** Brockley Max and Dulwich Festival both demonstrate why the festival series and its constituent fairs/markets need separate dated instances and confidence states.
+3. **Stall applications are useful evidence:** Lewisham People's Day, Abbeville Fete and Surbiton Festival have public-facing trader application or booking information. Preserve the application status and source date, but do not present applicants as confirmed attending traders.
+4. **Venue-level evidence is valuable:** SicilyFEST's Business Design Centre event listing gives a robust venue-confirmed event record and a detailed visitor proposition.
+5. **Event subcomponents may have their own dates and locations:** Dulwich Artists' Open House spans two weekends; Brockley Max uses multiple neighbourhood venues; Notting Hill Carnival has a multi-day structure with different audience/access characteristics.
+
+#### Sources
+
+- [London Muslim Shopping Festival 2027 — dates, 200+ shopping stalls and halal food court](https://www.tickettailor.com/events/algebraconsulting/2084744)
+- [London Lunar New Year Fair 2027 — Woolwich Works, 16–17 January, 100+ stalls](https://urbangardenfair.com/)
+- [SicilyFEST London 2027 — Business Design Centre, 29 April–3 May](https://www.businessdesigncentre.co.uk/event/sicilyfest-london-2027/)
+- [East Barnet Festival — 3–4 July 2027 and stalls/food programme](https://www.eastbarnetfestival.co.uk/)
+- [Lewisham People's Day — 10 July 2027, Mountsfield Park, community stalls and trader interest](https://www.wearelewisham.com/page/lewisham-peoples-day/)
+- [Abbeville Fete — 19 June 2027, stalls and community programme](https://abbevillefete.com/)
+- [Surbiton Festival — 25 September 2027 market and stall booking](https://www.surbitonfestival.com/book-a-stall-2027)
+- [Notting Hill Carnival — official 2027 dates and programme](https://nhcarnival.org/carnival-info)
+- [Notting Hill Carnival — food trading managed by Westminster and Kensington & Chelsea councils](https://nhcarnival.org/faqs)
+- [Brockley Max — 2027 format change and confirmation of 2026 Max in the Park food/craft stalls](https://brockleymax.co.uk/2026/08/magnificent-memories-of-brockley-max/)
+- [Brockley Max — 2027 festival date announcement](https://brockleymax.co.uk/2026/10/cartoons-kids-ceilidh-and-festive-frolics-brockley-maxs-autumn-events-schedule/)
+- [Dulwich Festival — 2027 dates and Artists' Open House programme](https://dulwichfestival.co.uk/artists-open-house/)
+- [Dulwich Festival — fairs page (currently 2026 edition; 2027 fair dates not yet evidenced)](https://dulwichfestival.co.uk/fairs/)
+- [Richmond Council — Know Your Place heritage festival returns spring 2027](https://www.richmond.gov.uk/know_your_place)
+- [Taste of London — organiser confirms 2027 return, exact dates pending](https://london.tastefestivals.com/)
+
+Research only: no application code or live calendar event data changed.
