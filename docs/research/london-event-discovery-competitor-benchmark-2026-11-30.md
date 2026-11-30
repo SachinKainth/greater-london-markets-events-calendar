@@ -885,3 +885,77 @@ Southwark Council's event page describes Bermondsey Antique Market as a free-to-
 5. **A source's host domain does not necessarily identify the market operator.** The Barking directory is hosted on a Redbridge domain but provides LBBD contact details; retain source publisher and market operator as separate fields.
 6. **Barking and Dagenham is not closed out.** Direct manager confirmation is still needed for Barking's Wednesday trading status, and Dagenham Heathway needs primary confirmation of existence, recurrence and public hours.
 
+
+
+## 15. Borough coverage sweep: Lewisham, Waltham Forest, Merton and Richmond — 30 November 2026
+
+### Lewisham: a dense, multi-operator borough market network
+
+Lewisham Council's market directory, published 4 November 2026, is a high-value primary source. It documents three principal council-managed street markets, a covered market run by a separate operator, and several independently run farmers' markets. [Lewisham Council — Discover markets](https://lewisham.gov.uk/inmyarea/markets/catford-markets).
+
+| Market | Published schedule | Operator / data treatment |
+|---|---|---|
+| Catford Broadway Market | Monday–Saturday, 09:00–17:00 | Council-managed street market. The council describes food, clothing, plants, household goods and other everyday stalls. |
+| Deptford High Street / Douglas Way Market | Wednesday, Friday and Saturday, 09:00–17:30 | Council-managed market. Preserve the High Street and Douglas Way sub-areas as one market with multiple spatial zones or linked market areas; the council notes bric-a-brac and second-hand goods in Douglas Way. |
+| Lewisham Market | Monday–Saturday, 09:00–18:00; Sunday 10:00–16:00 | Council-managed market in front of Lewisham Shopping Centre. The council lists around 64 stalls on Monday–Saturday and a separate Sunday general-market offer. |
+| Catford Centre covered market | Tuesday–Sunday | Not managed by Lewisham Council; separate operator and indoor venue. Visitor hours not supplied in the council directory. |
+| Brockley Market | Saturday, 10:00–14:00, Lewisham College car park | Independent farmers' market, run by Brockley Market. |
+| Telegraph Hill Market | Saturday, 10:00–15:00, Telegraph Hill (Lower) Park | Farmers' market; the council directory gives the venue and hours. |
+| Beckenham Place Park Food & Farmers Market | Sunday, 10:00–15:00 | Independent farmers' market in the park; separate from the Beckenham Place Mansion seasonal market. |
+| Blackheath Station Car Park market | Sunday, 10:00–14:00 | London Farmers' Markets operator; distinguish from one-off Blackheath events and fairs. |
+| Horniman Market | Sunday, 10:00–15:00, Horniman Museum | Farmers'/food market; venue is the museum, but market operator should be stored separately. |
+
+The council's January 2026 response to a member question says it directly manages eight market locations across the borough, including Queens Thorpe Square Sydenham, Blackheath, Grove Park Cemetery, a Catford Bridge coffee trailer and Venner Road/Venner Square, in addition to the main street markets. This shows that the public-facing directory is not necessarily an exhaustive register of every council trading location. [Council meeting response](https://lewisham.moderngov.co.uk/documents/g8820/Public%2520reports%2520pack%252028th-Jan-2026%252019.30%2520Council.pdf). The additional locations should be researched individually before being represented as public markets with visitor schedules.
+
+### Waltham Forest: distinct traditional, farmers', park and indoor formats
+
+Waltham Forest Council's local-market directory identifies Walthamstow Market, Lloyd Park Market, Walthamstow Farmers' Market, Wood Street Indoor Market and Walthamstow Sunday Social Market, plus other flea and pop-up vintage events. [Council local markets index](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets).
+
+| Market | Published schedule and details | Confidence / caveat |
+|---|---|---|
+| Walthamstow Market | Tuesday–Friday 08:00–17:00; Saturday 08:00–17:30; closed Monday and Sunday. High Street, E17 7JX. | Council market page; long-established open-air street market. |
+| Walthamstow Farmers' Market | Sunday 10:00–14:00, Town Square, top of Walthamstow High Street, E17 7JN; 20+ stalls. | Council page last updated 23 July 2026; London Farmers' Markets is the linked operator. |
+| Lloyd Park Market | Saturday 10:00–16:00; Sunday 10:00–16:00, hot-food stalls only. Saturday has around 30 food stalls. | Council page; preserve the Sunday hot-food-only qualification rather than treating both days as equivalent. |
+| Wood Street Indoor Market | Tuesday–Saturday 10:00–17:30, 98–100 Wood Street, E17 3HX. | Council page; indoor market operating since 1955, with vintage, antiques, food and independent businesses. |
+| Walthamstow Sunday Social Market | Listed in the council's borough market index as a Sunday High Street market with fresh food, community entertainment and local brands. | Council index confirms existence and broad format, but a stable exact public schedule and operator were not established in this pass. |
+| Lloyd Park and Wood Street weekly event records | Council events pages separately publish dated instances such as Lloyd Park Saturday Market and Wood Street weekly Indoor Market. | Dated event records can corroborate a specific occurrence; avoid creating a second market entity for each occurrence. |
+
+Primary pages: [Walthamstow Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market); [Farmers' Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market); [Lloyd Park Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market); [Wood Street Indoor Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/wood-street-indoor-market).
+
+### Merton: council-run markets plus independent mills and farmers' markets
+
+Merton Council confirms two council-run street markets: Mitcham Market and Abbotsbury Road Market in Morden. The council lists 28 pitches at Mitcham, trading Monday–Saturday, and six pitches at Abbotsbury Road, trading Wednesday, Friday and Saturday. [Merton Council market trading page](https://www.merton.gov.uk/business-and-consumers/street-trading/markets).
+
+The council's 2023–2028 street-trading policy specifies public market trading hours of 08:30–17:30 Monday–Saturday for its authority-run Mitcham and Morden markets. This is stronger evidence for the general hours than the market overview page, but individual pitch attendance may vary by trader licence. [Merton Street Trading Policy](https://www.merton.gov.uk/system/files/LB%20Merton%20Street%20Trading%20Policy%202023.pdf).
+
+Other market leads on the council page are explicitly privately run and outside the council's street-trading licensing regime:
+
+- **Merton Abbey Mills** — separate independent market/retail destination; operator should be researched directly.
+- **The Piazza, Wimbledon** — independent market location; the council page does not give a recurring public schedule.
+- **Wimbledon Park Farmers Market** — independent farmers' market; date-specific and operator schedule confirmation needed.
+
+Merton Council also listed a new **Morden Market** community event at Abbotsbury Road on Saturday 19 September 2026, 10:30–16:30, free to visit, with handmade goods, jewellery, arts, crafts and food. The event page names Merton Council as organiser. [Council event page](https://www.merton.gov.uk/communities-and-neighbourhoods/events/events-calendar/morden-market). This is not enough to establish a permanent weekly market; retain it as a dated event/trial unless a continuing programme is announced.
+
+### Richmond upon Thames: recurring independent markets and pop-ups, not a council permanent market estate
+
+Richmond Council's street-trading page explicitly states that there are no permanent market sites in the borough. Its street-trading policy nevertheless describes active market and pop-up activity, including monthly Kew and Ham markets and temporary licences for local events. This distinction matters: a borough can have a substantial market calendar without operating permanent council markets. [Council street-trading page](https://www.richmond.gov.uk/services/business/services_for_business/business_and_street_trading_licences/street_trading); [Street Trading Policy 2023–2028](https://richmond.gov.uk/media/eghphgvn/street_trading_policy_2023_to_2028.pdf).
+
+| Market / event | Schedule / evidence | Treatment |
+|---|---|---|
+| Twickenham Farmers' Market | Every Saturday 09:00–13:00, Holly Road Car Park, TW1 4HF. London Farmers' Markets publishes the recurrence and a current producer list; Richmond's premises/licensing register independently lists Saturday 09:00–13:00. | Strong recurring organiser evidence with council-register corroboration. |
+| Kew Village Market | VisitRichmond lists a 6 December 2026 market, 10:00–14:00, outside Kew Gardens Station, Station Parade, TW9 3PZ, with around 48 stalls. | Local destination listing provides a dated instance and contact details; check the organiser for future recurrence and date exceptions. |
+| Richmond Duck Pond Market | VisitRichmond lists weekend market activity at Heron Square through 20 December 2026. | Seasonal/current programme; confirm exact weekend days and hours against Duck Pond organiser's dated listings before creating instances. |
+| East Sheen community garden market | Richmond Council's community-news page advertised Saturday 6 June 2026, 10:00–13:00, free entry, at The Hare & Hounds, 214–216 Upper Richmond Road West, SW14 8AH. | One-off community pop-up, not a recurring market. Retain as evidence that pub gardens and local traders' groups are useful discovery sources. |
+| Twickmas Christmas Market | VisitRichmond lists Saturday 12 December 2026, 12:00–17:00, at The Cabbage Patch, 67 London Road, TW1 3SZ. | One-off seasonal market listing; verify against the event organiser before publication. |
+
+Sources: [London Farmers' Markets — Twickenham](https://www.lfm.org.uk/markets/twickenham/); [Richmond Council premises register](https://www.richmond.gov.uk/media/licensing/full_licensing_register.pdf); [VisitRichmond market listings](https://www.visitrichmond.co.uk/food-and-drink/markets-in-richmond-upon-thames); [East Sheen community market announcement](https://www.richmond.gov.uk/news/news_april_2026/east_sheen_community_market).
+
+### Borough coverage and data-model implications
+
+1. **Lewisham requires a borough-wide market inventory, not just the three principal street markets.** Council-managed isolated pitches and independently operated farmers' markets are numerous. A market index page can be a discovery gateway but not necessarily a complete inventory.
+2. **Market operators must be modelled separately from publishers and venues.** Lewisham Council lists Brockley Market but explicitly says it is independently run; Waltham Forest links to London Farmers' Markets; Merton identifies several privately run locations; Richmond has no permanent council market sites but many temporary market licences.
+3. **A market can have different offers on different days.** Lloyd Park Sunday is hot-food stalls only, unlike its Saturday produce market. Lewisham Sunday Market differs from its weekday stalls. Store day-specific market profiles or schedule notes.
+4. **Market entity vs. dated pop-up:** Morden Market's September 2026 launch listing and East Sheen's one-off garden market should not be converted into permanent recurring markets without evidence of continuation.
+5. **Council market location counts are not the same as visitor-facing market counts.** A council may manage coffee trailers, isolated pitches and licensed sites as well as public markets. Distinguish operational trading locations from destination markets.
+6. **Richmond demonstrates the need for temporary-event licensing discovery.** Monthly Kew/Ham markets and pop-up markets may be discoverable through licensing policy, organiser listings and local destination sites rather than a council permanent-markets directory.
+
