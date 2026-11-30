@@ -1956,3 +1956,83 @@ Sources: [Hanwell Carnival — official homepage](https://www.hanwellcarnival.co
 | Ealing / Hanwell | Hanwell Carnival homepage now associates 19 June 2027 with 2027 edition call-to-action; craft tent and community stalls confirmed | Date interpretation remains ambiguous due prior quiz-night reference and non-date-specific link target; obtain explicit organiser confirmation |
 
 This pass strengthens the Ealing arts and street-food pipeline, resolves the East Barnet Festival date in favour of its organiser, and improves Enfield Pageant's visitor-facing details. It deliberately keeps Hanwell Carnival's date as an unresolved evidence issue rather than promoting a potentially misread date. No calendar data or application code changed.
+
+
+## 41. Neighbourhood-level follow-up — pass 36: Redbridge, Waltham Forest, Brent and Newham
+
+This pass reviewed Redbridge licensing evidence, council market directories, Waltham Forest's independent-market source map, Wembley Park's own market and antiques-fair pages, and the current proposed funfair portfolio of Irvin Leisure. It produced one significant winter-attraction development lead, one newly date-specific antiques fair, and several additional conditional funfair dates. It also identified where apparent market dates are actually inferred or where page context is ambiguous.
+
+### 41.1 Redbridge — proposed Christmas in Redbridge at Orchard Playing Fields, Goodmayes
+
+Redbridge Council's weekly licensing bulletin (list 42/52, applications for 12–18 October 2026) records application **089119** by **Stradivarius Group Ltd** for a new premises licence at **Orchard Playing Fields, Goodmayes Park Extension, Goodmayes Lane, Ilford**.
+
+The application describes a seasonal winter attraction called **Christmas in Redbridge**, with a covered ice rink, circus big top, festive crazy golf, Christmas market, family funfair rides, food traders and licensed bars in a heated Winter Lodge. It proposes a short season each winter between **1 November and 10 January**, with a licence start date in 2027. Proposed public opening hours are 09:00–23:00 daily; alcohol service 11:00–22:30.
+
+This is a high-value development lead for the 2027/28 winter season, but the licensing bulletin is an application notice, not proof of approval, event delivery, ticketing or a confirmed opening date. The consultation closing date shown is 11 November 2026. Follow up the licensing decision, park/site permission, operator's public announcement and actual 2027 launch schedule before creating calendar instances. Do not treat 1 November 2027 as a confirmed opening date merely because it is the beginning of the proposed seasonal window.
+
+Source: [Redbridge Council — Licensing applications bulletin 42/52 (PDF)](https://www.redbridge.gov.uk/media/ezgew1tf/licensing-members-bulletin-42.pdf).
+
+### 41.2 Redbridge — market and event discovery infrastructure
+
+Redbridge Council's official Discover Redbridge What's On portal supports filtering by event type including **Markets** and **Festivals and fairs**, and by neighbourhood including Barkingside, Chadwell Heath, Fairlop, Gants Hill, Goodmayes, Hainault, Ilford, Newbury Park, Seven Kings, South Woodford, Wanstead and Woodford. This is a useful borough-wide discovery index and should be checked by area and date window during future announcement sweeps.
+
+The Council's street-trading page confirms:
+- Ilford High Road market trial in the pedestrian area, 09:00–18:00 daily except Wednesday.
+- Wanstead High Street farmers/community market on first Sundays and South Woodford's George Lane market on third Sundays, with food, craft and plant stalls.
+- Wanstead has a seasonal September change to align with Wanstead Festival and an additional December date.
+
+These are standing source records, not 2027 dated schedules. No recurring dates have been generated. A third-party Wanstead market guide itself labels its 2027 first-Sunday calculations as expected rather than organiser-confirmed; those calculated dates are deliberately not imported. The guide does, however, independently identify the separate Local Makers Market at Christchurch Hall and its 27 November 2027 public date, already present in the report.
+
+Sources: [Redbridge Council — What's On](https://www.redbridge.gov.uk/discover/whats-on/), [Redbridge Council — Street trading licences and markets](https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences/), [Made in Wanstead — market guide (secondary; recurrence calculations explicitly unconfirmed)](https://madeinwanstead.com/posts/wanstead-market).
+
+### 41.3 Waltham Forest — council confirms two recurring independent vintage-market formats
+
+Waltham Forest Council's "Other markets" page, last updated 14 January 2026, confirms two additional independent event source networks:
+- **Walthamstow Flea Market**, held twice a year at Truman's Social Club and run under the Hackney Flea Market event portfolio.
+- **Walthamstow pop-up vintage fair**, occasionally held at Walthamstow Assembly Hall, with vintage clothing, jewellery, retro homeware, antique maps and collectibles; the Council directs visitors to Pop Up Vintage Fairs for dates.
+
+No 2027 dates are published on the Council page. Treat both as organiser/source leads only and check the Hackney Flea Market and Pop Up Vintage Fairs calendars for venue-specific 2027 dates. Do not assume that Hackney Flea's other 2027 dates apply to Walthamstow.
+
+Source: [Waltham Forest Council — Other markets](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/other-markets).
+
+### 41.4 Brent — Wembley Park Antiques & Vintage Market has an organiser-confirmed 2027 date
+
+The Wembley Park Antiques & Vintage Market's official organiser website publishes **Sunday 4 April 2027** at **Canada Lane, off First Way, Wembley, London HA9 0QA**. It describes a large indoor/undercover antiques and vintage event with hundreds of stalls and a broad range of collectables, furniture, jewellery, art, vintage clothing, books and household items. The organiser currently publishes trade/early entry from 08:00 and public entry from 10:00; the specific 2027 page should be checked nearer the date for any changes to closing time, entry charges or ticketing.
+
+Wembley Park's separate market website describes its Market Square offer as food, fresh produce, vintage/antiques, street food, artisan makers and jewellery. Its festive-market section lists 2027 dates through March under a generic "2027 market dates" heading, but the page structure is ambiguous because the heading follows a Christmas 2026 section and no clear event title or explanatory programme is attached to those dates. Do not import those January–March dates as individual 2027 market events until the operator clarifies whether they refer to a regular market, a festive activation or another programme.
+
+Sources: [Wembley Park Antiques & Vintage Market — official organiser](https://wembleyantiquesmarket.com/), [Wembley Park Market — official market site](https://wembleypark.market/).
+
+### 41.5 Multi-borough operator — Irvin Leisure's proposed 2027 funfair dates
+
+Irvin Leisure's live "Upcoming Funfairs" page currently labels its programme as **proposed** and warns that dates/times may change. The following newly surfaced 2027 entries are therefore provisional operator schedule leads, not confirmed park permissions or guaranteed events:
+
+| Proposed event | Listed dates | Borough / location | Treatment |
+|---|---|---|---|
+| West Ham Park Spring Family Funfair | 14–23 May 2027 | Newham, E15 3QN | Proposed operator schedule; verify park permission |
+| Eid at Byron Park | 15–16 May 2027 | Harrow | Proposed operator schedule; verify park permission and public programme |
+| Barham Park Wembley Family Funfair | 21 May–6 June 2027 | Brent, HA0 2LL | Proposed operator schedule; verify park permission |
+| Primrose Hill Street Fair | 23 May 2027 | Camden | Proposed operator schedule; check organiser/borough permissions and scope |
+| Burgess Park Annual Whitsun Funfair | 28 May–6 June 2027 | Southwark, SE5 7LA | Proposed operator schedule; verify park permission |
+| Kilburn Grange Park Family Funfair | 25 June–4 July 2027 | Brent, NW6 | Proposed operator schedule; verify park permission |
+
+These listings expand the multi-borough portfolio and should be reconciled with the earlier Irvin entries already recorded (Turnham Green, Roundwood Park and others) to avoid duplicate event instances. The operator's current page includes dates from multiple pages and is frequently updated, so retain the access date/source snapshot in the research log and recheck before calendar inclusion.
+
+Source: [Irvin Leisure — proposed upcoming funfairs](https://irvinleisure.co.uk/upcoming-funfairs/page/2/?entry=162).
+
+### 41.6 Thirty-sixth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Redbridge / Goodmayes | Christmas in Redbridge application 089119: proposed seasonal winter attraction at Orchard Playing Fields, with ice rink, circus, festive crazy golf, Christmas market, funfair, food and Winter Lodge; proposed winter season 1 Nov–10 Jan, licence from 2027 | High-priority development lead; licensing application only, not confirmed delivery or dates |
+| Redbridge | Council What’s On filters by Markets/Festivals and Fairs and 12 neighbourhoods; official market network includes Ilford High Road, Wanstead and South Woodford | Source map; recurring patterns only, no generated 2027 dates |
+| Waltham Forest | Walthamstow Flea Market twice yearly at Truman's Social Club; occasional pop-up vintage fair at Walthamstow Assembly Hall | Council-confirmed source networks; no 2027 dates published |
+| Brent / Wembley | Wembley Park Antiques & Vintage Market, 4 April 2027, Canada Lane | Organiser-confirmed date; existing candidate upgraded, not duplicated |
+| Wembley Park | Market website displays Jan–Mar 2027 dates but the context/title is ambiguous | Hold pending operator clarification; do not import dates |
+| Newham | West Ham Park Spring Family Funfair, 14–23 May 2027 | Irvin Leisure proposed schedule; permission and delivery unverified |
+| Harrow | Eid at Byron Park, 15–16 May 2027 | Irvin Leisure proposed schedule; permission and public programme unverified |
+| Brent | Barham Park Family Funfair, 21 May–6 June 2027; Kilburn Grange Park Family Funfair, 25 June–4 July 2027 | Irvin Leisure proposed schedule; verify permissions |
+| Camden | Primrose Hill Street Fair, 23 May 2027 | Irvin Leisure proposed schedule; verify organiser/permission and taxonomy |
+| Southwark | Burgess Park Whitsun Funfair, 28 May–6 June 2027 | Irvin Leisure proposed schedule; verify permission |
+
+This pass adds one organiser-confirmed Wembley date, several provisional operator schedule leads, a significant proposed Goodmayes winter attraction and better neighbourhood source coverage for Redbridge and Waltham Forest. It also rejects a set of apparently date-specific Wembley Park market listings because their page context is not clear enough to establish what event they refer to. No calendar data or application code changed.
