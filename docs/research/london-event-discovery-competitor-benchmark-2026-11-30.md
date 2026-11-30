@@ -16,7 +16,7 @@ The five sites occupy different positions:
 - **On In London** combines a broad event aggregator with borough and venue directories, editorial picks, guides, a natural-language search prompt and a published sourcing/editorial policy. Its policy is unusually explicit about source links, automation, removal of withdrawn listings, corrections and non-indexing sparse listings.
 - **Time Out** is principally an editorial discovery product: daily recommendations, weekly/monthly round-ups and specialist guides. It is not a like-for-like structured inventory benchmark.
 
-**Product conclusion:** We should not try to match general-purpose listing volume. We should match the useful visitor workflows that apply to markets, fairs, makers, open studios and local public events, then differentiate through better specialist coverage, recurrence accuracy, source transparency, date verification and genuinely useful outer-borough/neighbourhood discovery.
+**Product conclusion:** We should not try to match general-purpose listing volume. We must benchmark against both general London discovery products and specialist market directories. The specialist sites expose important expectations around postcode-radius search, organiser-verified dates, last-checked timestamps, indoor/outdoor classification, map and route planning, calendar subscriptions and (in Stallday's case) trader rosters. We should match the useful visitor workflows that apply to our scope, then differentiate through deeper Greater London coverage, recurrence accuracy, source transparency, date verification and genuinely useful outer-borough/neighbourhood discovery.
 
 ## 2. Method and evidence rules
 
@@ -183,11 +183,113 @@ Sources:
 - https://www.timeout.com/london/things-to-do/london-events-calendar
 - https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london
 
+### 3.6 Antiques Fair Map
+
+**Product model:** specialist directory for antiques and collectors' fairs, flea markets and selected other market types across Great Britain.
+
+**Observed/documented capabilities**
+- London page supports postcode or town search, a distance selector in miles and a distance field (default shown as 20 miles).
+- Filters include day (Today, Saturday, Sunday, any day and individual weekdays), time/open-at, inclusion of sales with unpublished times, indoor/outdoor and sale type.
+- A “Plan my day” workflow exposes chosen stops, leave time, dwell time, return-home option and route planning, including a “pick best route” action.
+- Map page describes 40 sales in 35 towns across 13 regions, with indoor/outdoor distinction; selecting a pin opens the sale's page.
+- Each sale page can show full address, regular days/hours, season, dated upcoming occurrences, buyer/seller information, organiser link and a last-checked date.
+- Crook Log Antique & Collectors Fair is listed at Crook Log Leisure Centre, Bexleyheath, with indoor status, 10:00–16:00 Sunday hours and 2027 dates (10 Jan, 7 Mar, 9 May, 3 Oct). Its page says the details were last checked against the organiser on 2 November 2026 and provides a report-change form.
+- The About page says entries are sourced from organiser, venue or council pages; fields not confirmed are left blank; unpublished dates are not guessed; listing sites are discovery leads only; organisers can add/update listings free.
+- A free Thursday email offers nearby fairs and markets by postcode, including changed dates and cancellations.
+
+**Not verified / caveats**
+- The directory describes itself as beta and warns users to confirm before travelling.
+- Its London guide lists 10 sales at the time inspected; it is a specialist, relatively narrow inventory rather than a broad Greater London market calendar.
+- The listing page labels the Crook Log dates “Not yet confirmed” in one field while also showing dates sourced from the organiser and a last-checked date. The precise semantics of that status need clarification; do not copy the label without defining our own date-status model.
+- Map route-planning interactions and email delivery were not exercised.
+
+**Useful lessons**
+- This is the strongest direct benchmark for antiques/fair search: postcode + mile radius, day/time, indoor/outdoor and sale-type filters.
+- A last-checked timestamp, organiser source and “unknown rather than guessed” policy are valuable trust features.
+- Buyer and seller details, indoor status and seasonal schedules are genuinely useful for fair visitors.
+- Multi-stop route planning could be a later enhancement, not a first release requirement.
+
+Sources:
+- https://antiquesfairmap.co.uk/area/london/
+- https://antiquesfairmap.co.uk/sale/crook-log-antique-and-collectors-fair/
+- https://antiquesfairmap.co.uk/fairs-markets-map/
+- https://antiquesfairmap.co.uk/markets/
+- https://antiquesfairmap.co.uk/about/
+
+### 3.7 Roam LDN
+
+**Product model:** broader London events calendar with a dedicated markets/flea-markets collection and map-led location discovery.
+
+**Observed/documented capabilities**
+- Dedicated “Markets and Flea Markets in London” page displays a rolling date window, event count, free filter, area selector, near-me control and a link to show all results on a map.
+- Market cards include title, date/time, venue/area, free label, short description and source/event link.
+- Its market page states 186 markets for 20 November–19 December 2026 at the inspected snapshot, with 144 free entries, busiest day and most-listed areas. These are volatile site-defined counts, not independently audited totals.
+- The wider calendar shows event cards with map link, “Add to calendar” action and original event listing link.
+- FAQ says Add to calendar supports Google Calendar, Outlook and Apple Calendar; a calendar subscription at the top adds the whole list as a self-updating feed.
+- FAQ says dated entries are checked against organiser/venue pages, expired cards disappear after the event, and annual events without announced dates are labelled “dates to be confirmed” until organisers publish dates.
+- The market page says its source data comes from organiser and venue pages, not other aggregators or resale sites, and the list updates with each daily rebuild.
+- Event submissions are accepted and checked within a day; a feedback form is available for mistakes and omissions.
+
+**Not verified**
+- Exact map/list synchronisation, clustering, postcode-radius semantics and mobile interaction.
+- The full event-detail correction workflow and calendar feed behaviour were not exercised.
+- Borough and area taxonomies are not equivalent to the 33 local authorities; the page uses neighbourhood/area groupings.
+
+**Useful lessons**
+- A market-specific collection with a rolling date horizon, free filter, area filter and map view is a strong baseline.
+- Calendar export/subscription is a meaningful visitor feature, not just a general event-platform extra.
+- Explicit date-to-source checking, automatic expiry and “dates to be confirmed” handling are important for annual and recurring markets.
+- Market descriptions should tell visitors what is sold and what makes the event worth visiting.
+
+Sources:
+- https://roamldn.com/events/markets/
+- https://roamldn.com/events/
+- https://roamldn.com/events/ (FAQ, calendar and source methodology)
+
+### 3.8 Stallday
+
+**Product model:** market and trader discovery platform, with a particularly strong street-food/trader-roster focus.
+
+**Observed/documented capabilities**
+- Public browse page supports searches for dishes, stalls, markets and areas, with Today, This weekend, Any day and Near me shortcuts.
+- Market pages are organised by day and show each market's trading hours and trader counts. The site says it records the market/trader/date/pitch/hours relationship rather than only a static market location.
+- The vintage/antiques/flea guide lists 84 markets at the inspected snapshot and shows date-specific markets, hours and trader counts where available.
+- Public market directory lists 441 London markets at the inspected snapshot; market pages link to day-specific rosters.
+- Trader pages/directory and market operator pages are visible. Traders can claim a stall and set their week; operators can provide a roster that populates the market-day page.
+- Public dataset-status page publishes counts and freshness/completeness indicators, plus a source taxonomy distinguishing user corrections, manual research, vendor submissions, official datasets, operator feeds, operator websites, social profiles and third-party discovery sources.
+- The same data page provides correction/removal routes and says business owners can claim or remove listings.
+- A developer page documents an API and MCP server for market/trader trading-session data, including source, vendor, market and pitch fields.
+- Browsing is described as free and does not require an account; accounts enable following traders.
+
+**Important data-quality caveat**
+- At the inspected dataset-status snapshot (generated 29 November 2026), Stallday displayed 441 published markets, median completeness 58, 0 full records and 0 markets checked in the preceding 21 days. The page does not fully explain the completeness scale in the visible summary. These are the site's own published metrics, not an independent audit; they demonstrate the value of exposing quality measures while also showing why headline listing counts should not be treated as proof of freshness or completeness.
+- Some day-level market pages show a market without any traders listed yet. The platform is therefore also explicit about partial roster coverage.
+
+**Not verified**
+- The authenticated trader/operator portals, follow notifications, API and MCP endpoints were not exercised.
+- The exact provenance of every market record and trader roster was not independently audited.
+- Its focus is street food and trader rosters, with a narrower vintage/flea collection; it is not a like-for-like calendar for all fairs, open studios and public events.
+
+**Useful lessons**
+- Market-day pages and trader rosters are a distinctive experience beyond a static market schedule.
+- Search by what is sold, not only by market name or location, can be valuable if the dataset supports it.
+- Public data-quality metrics and explicit provenance categories are a strong trust practice.
+- Trader/organiser portals and roster feeds could be a later partnership opportunity, but they are beyond the initial visitor MVP.
+
+Sources:
+- https://stallday.co.uk/
+- https://stallday.co.uk/browse
+- https://stallday.co.uk/vintage-markets
+- https://stallday.co.uk/data
+- https://stallday.co.uk/vendors
+- https://stallday.co.uk/for-operators
+- https://stallday.co.uk/for-developers
+
 ## 4. Feature matrix
 
 Legend: **O** = observed on public page; **D** = documented/claimed by operator; **N** = not verified in this review; **E** = editorial/different model.
 
-| Capability | What's Going On | LDN Directory | London Travel Geek | On In London | Time Out |
+| Capability | What's Going On | LDN Directory | London Travel Geek | On In London | Time Out | Antiques Fair Map | Roam LDN | Stallday |
 |---|---|---|---|---|---|
 | Broad event aggregation | D | O/D curated index | O/D | D | E |
 | Market/fair category | O | O | N (general categories) | O | O/E |
@@ -240,7 +342,7 @@ These capabilities are relevant to our narrower scope and should be treated as b
 
 ### 5.2 Specialist differentiators
 
-These are where a focused markets/events calendar can provide more value than a generic city-wide aggregator:
+These are where a focused markets/events calendar can provide more value than a generic city-wide aggregator or a narrower market directory:
 
 - Deep coverage of independent markets, craft fairs, antiques fairs, flea markets, car boots, farmers' markets, vintage markets, maker markets, open studios and neighbourhood festivals.
 - Coverage of outer boroughs and smaller town centres, not just central London, major venues or high-volume ticketing platforms.
@@ -248,7 +350,7 @@ These are where a focused markets/events calendar can provide more value than a 
 - Recurrence-aware data with explicit exceptions and date-level verification, avoiding the common mistake of assuming a weekly event runs on every holiday or throughout the year.
 - Evidence-first event records: source URL, source type, last checked date, confidence/status, and a reason when details remain provisional.
 - Borough/neighbourhood coverage reporting that exposes thinly researched areas and helps direct future source discovery.
-- A clean distinction between a permanent market location, an event edition/date and a one-off fair. This avoids duplicate or misleading entries.
+- A clean distinction between a permanent market location, an event edition/date and a one-off fair. This avoids duplicate or misleading entries.\n- Where organisers permit it, a date-specific market-day page with trader/participant information and stall/pitch details.
 - A useful “newly confirmed / changed” view for people planning future weekends and annual visits.
 
 ### 5.3 Features not to chase yet
@@ -309,4 +411,4 @@ All pages below were inspected or referenced on **30 November 2026**. Competitor
 - The LDN Directory: https://theldndirectory.com/ ; https://theldndirectory.com/about
 - London Travel Geek: https://www.londontravelgeek.co.uk/whats-on/ ; https://www.londontravelgeek.co.uk/
 - On In London: https://www.oninlondon.com/ ; https://www.oninlondon.com/about ; https://www.oninlondon.com/boroughs ; https://www.oninlondon.com/venues ; https://www.oninlondon.com/events ; https://www.oninlondon.com/submit ; https://www.oninlondon.com/editorial-policy
-- Time Out: https://www.timeout.com/london ; https://www.timeout.com/london/things-to-do/things-to-do-in-london-today ; https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london
+- Time Out: https://www.timeout.com/london ; https://www.timeout.com/london/things-to-do/things-to-do-in-london-today ; https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london\n- Antiques Fair Map: https://antiquesfairmap.co.uk/area/london/ ; https://antiquesfairmap.co.uk/sale/crook-log-antique-and-collectors-fair/ ; https://antiquesfairmap.co.uk/fairs-markets-map/ ; https://antiquesfairmap.co.uk/markets/ ; https://antiquesfairmap.co.uk/about/\n- Roam LDN: https://roamldn.com/events/markets/ ; https://roamldn.com/events/\n- Stallday: https://stallday.co.uk/ ; https://stallday.co.uk/browse ; https://stallday.co.uk/vintage-markets ; https://stallday.co.uk/data ; https://stallday.co.uk/vendors ; https://stallday.co.uk/for-operators ; https://stallday.co.uk/for-developers
