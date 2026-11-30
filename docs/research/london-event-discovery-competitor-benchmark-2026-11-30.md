@@ -1314,7 +1314,7 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 
 ### Coverage totals and interpretation
 
-- Dedicated borough-specific sweep sections/source-register passes: 27 of 32 boroughs.
+- Dedicated borough-specific sweep sections/source-register passes: 30 of 32 boroughs.
 - Boroughs with initial or cross-borough evidence but no dedicated sweep: Ealing and Southwark.
 - Boroughs not yet covered to dedicated-sweep standard: Hackney, Lambeth and Wandsworth.
 - City of London is tracked separately and remains a dedicated research gap.
