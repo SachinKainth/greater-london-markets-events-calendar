@@ -2137,3 +2137,67 @@ This pass broadens the audit beyond conventional street markets and general fair
 - [Toy Fair — public access restrictions](https://www.toyfair.co.uk/)
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+### Food festivals, cultural celebrations and seasonal trader events (30 November 2026)
+
+This pass targets large food and cultural events that can be missed by market-only directories. Inclusion requires an announced 2027 date and evidence of food vendors, artisan producers, exhibitors, stalls or a market component. Events are classified by their principal identity; a food festival is not silently converted into a street market.
+
+#### 2027 events with organiser/venue evidence
+
+| Event | Borough / venue | Published 2027 date(s) | Confirmed visitor/trader proposition | Classification and confidence |
+|---|---|---|---|---|
+| Foodies Festival — Syon Park | Hounslow, Syon Park, Brentford | 29–31 May | Organiser's 2027 page confirms the dates, daily hours (Sat/Sun 11:00–21:00; Mon 11:00–20:00), ticketing, street food, artisan producers and a dedicated Artisan Market. | Confirmed food festival with market component |
+| Free From Festival — London | Greenwich, Woolwich Works | 29–30 May | Organiser confirms the dates and venue; describes the series as a food festival with pop-up markets, tastings and workshops, focused on gluten-free, dairy-free and allergen-friendly products. | Confirmed specialist food festival; market format described, exact stall layout/programme pending |
+| London Coffee Festival | Tower Hamlets, Truman Brewery, Brick Lane | 13–16 May | Organiser confirms 275 artisan coffee and gourmet food brands, street-food vendors, Roasters Village and exhibitor programme. Two industry days (Thu/Fri); public celebration is Sat/Sun. Tickets for 2027 not yet on sale on the page checked. | Confirmed trade + public food/producer festival; do not label all four days public |
+| Vegan Life Live (co-located with OM Yoga Show and Mind Body Soul Experience) | Haringey, Alexandra Palace | 22–24 Oct | Organiser confirms 2027 dates, venue, ticketing and exhibitors in plant-based food and drink, ethical lifestyle products and charities. 2027 exhibitor list is still pending. | Confirmed ticketed consumer exhibition/festival; exhibitors rather than open-air market |
+| FeastyFest | Sutton, Cheam Park, SM3 8BP | 11–12 Sep | Organiser confirms dates and venue; dedicated trader/food page describes hand-picked independent makers, artisan producers, street-food vendors, produce, craft and shopping across five areas. | Confirmed family food festival with substantial trader/market component |
+| Eid on the Square | Westminster, Trafalgar Square, WC2N 5DN | 22 May, 12:00–18:00 | Mayor of London confirms free event and explicitly invites community groups, charities, retailers and caterers to apply for stalls; programme includes community stalls and food. | Confirmed public cultural festival with stalls |
+| Vaisakhi on the Square | Westminster, Trafalgar Square, WC2N 5DN | 17 Apr, 12:00–18:00 | Mayor of London confirms free event and explicitly invites community groups, charities, retailers and caterers to host stalls; free vegetarian food and langar tents are also described. | Confirmed public cultural festival with stalls/food |
+| Black On The Square | Westminster, Trafalgar Square, WC2N 5DN | 4 Sep, 12:00–18:00 | GLA confirms the 2027 date. The 2026 official visitor page describes stalls with new and established traders and a broad food offer; GLA's 2026/2027 bar procurement confirms a 2027 bar operation. The 2027 visitor stall roster/page is not yet published. | 2027 event date confirmed; market component is strongly evidenced historically, but confirm 2027 stalls before treating as guaranteed |
+| St Patrick's Festival | Westminster, Trafalgar Square | 14 Mar, 12:00–18:00 | GLA confirms the 2027 date and free entry. The GLA programme procurement for 2026/2027 describes market stalls and food alongside parade, performances and family activities. | Confirmed festival date; stalls supported by procurement evidence, visitor details still developing |
+
+#### Additional important leads and seasonal coverage
+
+- **Taste of London, Regent's Park:** organiser confirms it will return in 2027 and describes 150 artisan producers, restaurants, food experiences and producer showcases, but has not published exact 2027 dates. Keep as a date-pending series, not an inferred June instance.
+- **Meatopia, Tobacco Dock:** the organiser's currently surfaced London FAQ still gives 3–6 September 2026 as the next event. A 2027 date has not been confirmed by the organiser in this pass. Do not use a third-party "expected June 2027" label as a dated event.
+- **Diwali on the Square:** no 2027 date found. Previous GLA event pages explicitly describe food and market stalls, but the 2026 edition was cancelled due to severe weather after being announced. Preserve the cancellation as an operational-history record and wait for a 2027 announcement; do not copy forward the 2026 date.
+- **Chinese New Year in Chinatown:** a secondary 2027 guide gives 6–20 February as a broad celebration window, not a single verified market/festival date. Do not import this range as the date of a market event without an organiser announcement defining the programme and days.
+- **London Coffee Festival exhibitor listings:** organiser pages already expose product categories and exhibitors but the visitor/ticket page distinguishes two industry days from the weekend public programme. This is a concrete example for modelling audience eligibility by date/session, not just at series level.
+- **Southbank Centre Winter Market:** the organiser/venue page confirms the 2026–27 season from 2 November 2026 to 3 January 2027, with stalls 11:00–22:00 daily, bars 11:00–23:00, street food and independent craft traders. This overlaps calendar years; preserve one season instance spanning both years rather than splitting it into unrelated annual events.
+- **Vegan Life Live exhibitor roster:** 2027 exhibitors are explicitly marked "coming soon". Record the event now, but do not invent vendor names from the 2026 edition.
+- **FeastyFest dietary information:** organiser says many traders cater for gluten-free, dairy-free, nut-free, vegan and vegetarian diets but advises visitors to confirm ingredients with individual traders. This is not equivalent to a guarantee that every stall is allergen-safe; model trader-level dietary tags with source and caveat rather than event-wide guarantees.
+
+#### What this adds to the product model
+
+1. **Session-level public eligibility:** London Coffee Festival has industry-only days and public days. Eligibility and ticket type may vary by date, not simply per event.
+2. **Market component vs primary event type:** record a Foodies Festival as a food festival with artisan market and street food; record Eid/Vaisakhi as cultural celebrations with community stalls; record Vegan Life Live as a consumer exhibition with exhibitors.
+3. **Stall certainty has levels:** organiser invitation to apply proves a planned stall programme, not final trader attendance. A prior-year stall programme does not guarantee the same for the next edition.
+4. **Season instances can cross calendar years:** Southbank Winter Market spans November–January; avoid duplicating it as two disconnected events.
+5. **Dietary claims need careful scope:** distinguish event-level theme (e.g. gluten/dairy-free festival), vendor-specific claims and individual product allergen advice.
+6. **Cancellation history is useful but not predictive:** Diwali 2026 cancellation due to severe weather should be retained as an edition status and not used to suppress future annual editions.
+7. **Event directories should index by both event type and features:** users should be able to find a cultural festival by "market stalls" or a food festival by "artisan producers" without misclassifying the event.
+
+#### Sources
+
+- [Foodies Festival — Syon Park 29–31 May 2027, artisan market and street food](https://foodiesfestival.com/events/syon-park-london-2/)
+- [Free From Festival — London at Woolwich Works, 29–30 May 2027](https://www.freefromfestival.co.uk/)
+- [London Coffee Festival — 13–16 May 2027, public days and street food](https://www.londoncoffeefestival.com/)
+- [London Coffee Festival — exhibitor categories](https://www.londoncoffeefestival.com/exhibitors)
+- [Vegan Life Live — 22–24 October 2027 at Alexandra Palace](https://london.veganlifelive.com/)
+- [Vegan Life Live — 2027 exhibitor information](https://london.veganlifelive.com/exhibitors)
+- [FeastyFest — 11–12 September 2027 travel/venue information](https://feastyfest.co.uk/getting-here/)
+- [FeastyFest — street food, artisan producers and independent makers](https://feastyfest.co.uk/grub-hub/)
+- [Mayor of London — Eid on the Square 2027, stalls and food](https://www.london.gov.uk/events/eid)
+- [Mayor of London — Vaisakhi on the Square 2027, stall applications and food](https://www.london.gov.uk/events/vaisakhi-square-2027)
+- [Mayor of London — 2027 events listing, including Black On The Square and St Patrick's Festival](https://www.london.gov.uk/events)
+- [Mayor of London — Black On The Square 2026 stall programme and 2027 bar procurement reference](https://www.london.gov.uk/events/black-square-2026)
+- [Mayor of London — St Patrick's Festival programme partner tender (2026/2027)](https://www.london.gov.uk/media/109846/download)
+- [Taste of London — 2027 return and artisan producer programme](https://london.tastefestivals.com/)
+- [Meatopia — London organiser FAQ (latest published London date still 2026)](https://www.meatopia.co.uk/home-london)
+- [Mayor of London — Diwali 2026 cancellation notice](https://www.london.gov.uk/events/diwali-square-2026)
+- [Southbank Centre — Winter Market 2026–27 dates, stalls and hours](https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925063)
+
+Research only: no application code or live calendar event data changed.
