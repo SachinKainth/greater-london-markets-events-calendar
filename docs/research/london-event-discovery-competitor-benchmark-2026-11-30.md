@@ -1179,3 +1179,92 @@ Bromley Council confirms its Charter Market every Thursday, Friday and Saturday,
 5. **A council's daily-market statement does not always provide visitor hours.** Sutton's daily operation is verified, but trader setup/exit windows are not visitor opening hours.
 6. **Annual fairs and monthly markets need different event types.** Carshalton EcoFair, Hall Place Crafts for Christmas and Surrey Street's themed Sunday programme should not be collapsed into a generic weekly market.
 7. **Bexley still has a 2027 schedule gap.** The organiser's 2026 calendar confirms several markets, but fresh 2027 dates are needed; Danson House also needs a current-status check.
+
+
+## 18. Borough research pass: Havering, Redbridge, Barking & Dagenham, Newham and Tower Hamlets
+
+Research checked 30 November 2026. This pass focuses on current council market pages, named operator schedules and the distinction between a standing market, a trial, a licensed site and a one-off fair.
+
+### Havering
+
+| Market / event | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Romford Market, Market Place RM1 3ER | Havering identifies the historic outdoor market as trading Wednesday, Friday and Saturday, with extra days in the run-up to Christmas. The council's trader pack confirms those three regular days. A council-hosted directory gives 08:30–16:30 and 270 stalls. | Strong council evidence for recurrence; opening hours and stall count are from a directory hosted by neighbouring Redbridge Council, so retain provenance and recheck against Havering's own visitor page before relying on exact visitor hours/count. |
+| Rainham Hall Christmas Art and Craft Fair | National Trust confirms Saturday 5 and Sunday 6 December 2026, 11:00–16:00, free entry, no booking, local artists and craft makers in the Hayloft. | Primary venue/operator event listing; dated seasonal event, not recurring market. |
+| La Salette Christmas Bazaar and Food Fair, Rainham RM13 8SR | Havering Council event listing confirms 28 November 2026, 12:00–15:00, free entry, community fundraiser with donated-goods stalls, draw and auction. | Primary council event listing; one-off community fair, not a standing market. |
+
+Sources: [Havering — Romford town centre and market](https://www.havering.gov.uk/romford); [Romford Market trader application pack](https://www.havering.gov.uk/downloads/file/6251/romford-market-trader-application-pack); [Redbridge-hosted Romford Market directory entry](https://www.redbridge.gov.uk/discover/directory/romford-market); [Rainham Hall Christmas Art and Craft Fair](https://www.nationaltrust.org.uk/visit/london/rainham-hall/events/0aeeb89a-2076-4b5b-89d9-e5f5357a7365); [La Salette Christmas bazaar and food fair](https://www.havering.gov.uk/events/event/3559/la-salette-christmas-bazaar-and-food-fair).
+
+### Redbridge
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Ilford High Road Market, IG1 | Redbridge Council says it is currently trialling a market in the pedestrianised High Road, 09:00–18:00 every day except Wednesday. The council names Ilford BID as contact/market coordinator. | Primary council source, explicitly a trial. Store status and review date; do not imply permanent-market status. |
+| Wanstead Farmers' and Community Market, Wanstead High Street E11 2AE | Council confirms first Sunday monthly; Ace Events confirms 10:00–16:00. Council also identifies an additional third-Saturday December date and a September date adjustment linked to Wanstead Festival. | Council + operator corroboration. Seasonal date exceptions should be explicit, not folded into a generic monthly recurrence. |
+| South Woodford Farmers' and Community Market, George Lane E18 1AY | Council confirms third Sunday monthly; Ace Events confirms 10:00–16:00. | Council + operator corroboration. |
+| Short-term park markets/events | Redbridge Council says short-term event pitches in parks are managed by Vision RCL. | This is a route to discover temporary events, not evidence of any specific recurring park market. |
+
+Sources: [Redbridge street trading licences and market information](https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences/); [Ace Events — current markets and times](https://www.aceeventsltd.co.uk/our-markets).
+
+### Barking & Dagenham
+
+| Market / event | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Barking Market / Barking Town Centre Market, East Street IG11 8EU | A Redbridge Council-hosted directory entry describes the updated market as approximately 80 stalls, Monday–Saturday 09:00–17:00, with a food-court area. NMTF's market record says Monday, Tuesday, Thursday, Friday and Saturday, around 60 stalls per trading day. | Material source conflict. The directory is hosted by Redbridge but describes the LBBD market; NMTF names the LBBD operator and manager. Preserve both claims and seek direct confirmation from the LBBD market manager. Do not silently resolve the missing Wednesday. |
+| Dagenham Heathway Market, RM9 5XP | AskGreaterLondon lists a Saturday 09:00–17:00 council-licensed market selling produce, household goods, clothing and flowers. | Aggregator-only in this pass; no current LBBD market page or operator schedule found. Keep as a lead, not verified recurring data. |
+| Valence House Christmas Market | Previously surfaced only through an aggregator listing for 5 December 2026; no primary venue confirmation located in this pass. | Unverified; exclude from confirmed dataset pending venue confirmation. |
+| Eastbury Festive Fayre | Previously surfaced as a venue-confirmed 6 December 2026 event, 11:00–16:00, free entry, local crafters/bakers/makers. | Dated seasonal fair; do not treat as a recurring market without a new edition announcement. |
+
+Sources: [Barking Market directory entry](https://www.redbridge.gov.uk/discover/directory/barking-market/); [NMTF Barking Outdoor Market](https://www.nmtf.co.uk/market-near-me/barking-outdoor-market); [Dagenham Heathway Market listing](https://askgreaterlondon.co.uk/events/712745).
+
+### Newham
+
+Newham Council's current markets hub lists seven named market records. The council's older 2020 market risk assessment lists nine locations, including Woodgrange Road, Kelland Road and High Street North; those extra sites should be treated as historic inventory leads until current operation is confirmed.
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Pilgrim's Way Market, East Ham E6 | Council says this began as a temporary event and became a permanent fixture; 13 stalls, Monday–Sunday, 09:00–18:00. | Primary council source. Daily operation should still be monitored for temporary closures/seasonal hours. |
+| Queen's Market, Green Street E13 9BA | Council confirms Tuesday, Thursday, Friday and Saturday, 09:00–18:00. | Primary council source; covered market. |
+| Queen's Sunday Market | Separate casual-trader market at Queen's Market, Sundays 10:00–16:00. Trader mix can change week to week and differs from the weekday market. | Separate event/market programme and schedule; do not merge with Queen's weekday entity. |
+| Queen's Square Market, Upton Park E13 9BA | Council lists Tuesday–Saturday 09:00–18:00 and Sunday 10:00–16:00. | Primary council source; distinct open-air market next to Queen's Market. |
+| Stratford Indoor Market, Stratford Shopping Centre E15 1NG | Council says Monday–Saturday 09:00–18:00 and Sunday 10:00–16:00; 30 stalls, with trading history at the current market extending to 1974 and trader families since 1925. | Primary council source. Sunday session should be retained as a separate schedule rule if trader composition/programme differs. |
+| Stratford Outdoor Market, The Broadway E15 1NG | Council says Tuesday–Saturday plus casual Sunday market, 09:00–18:00; permanent stalls alongside the road. Council is not accepting new applications for this market until further notice. | Primary council source. "No new applications" is not evidence the market is closed; preserve current status and casual-Sunday qualification. |
+| The Grove Market, The Broadway E15 1NG | Council says Tuesday–Saturday, 09:00–18:00; street food, clothing, shoes, furniture and bedding. | Primary council source; separate from Stratford Outdoor and Stratford Indoor despite shared broad Stratford location. |
+| Flea London Vintage & Makers Market, Hackney Bridge E15 2SJ | Organiser says every Saturday and Sunday, 11:00–17:00, with vintage, makers, homewares, clothing, jewellery, ceramics, vinyl, books, art, gifts and produce. | Primary organiser schedule. Verify borough boundary/geocoding and exact Hackney Bridge entrance before mapping; the postcode/place naming alone should not be used to assign a borough. |
+| Woodgrange Road, Kelland Road and High Street North | Listed as market locations in Newham's older 2020 markets risk assessment, but absent from the current seven-market hub. | Historical leads only. Do not mark as active markets without a current council/operator schedule. |
+
+Sources: [Newham markets hub](https://www.newham.gov.uk/newham-markets); [Pilgrim's Way Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/2); [Queen's Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/3); [Queen's Sunday Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/4); [Queen's Square Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/5); [Stratford Indoor Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/6); [Stratford Outdoor Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/7); [The Grove Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/8); [Newham Markets and Street Trading Risk Assessment v3](https://www.newham.gov.uk/downloads/file/1945/market-risk-assessment-v3); [Flea London](https://flealondon.com/).
+
+### Tower Hamlets
+
+Tower Hamlets Council identifies ten street-market designations: Brick Lane, Bethnal Green Road, Chrisp Street, Columbia Road, Petticoat Lane, Roman Road, Roman Road Square/Globe Town, Sclater Street, Watney Market and Whitechapel Market. The detailed visitor directory provides named schedules for most, while the designation and licensing documents provide the operational framework.
+
+| Market | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Brick Lane Market, E1 | Sunday, 10:00–15:00 on council visitor page. | Primary council source. A November 2026 statutory notice proposes extending the designation's trading end from 15:00 to 16:00; it is a proposal, not proof that the visitor schedule has already changed. |
+| Columbia Road Flower Market, E2 | Sunday, 08:00–14:00 on council visitor page. | Primary council source. November 2026 notice proposes designation to 16:00; keep proposed licensing hours separate from current visitor hours until implementation is confirmed. |
+| Petticoat Lane / Middlesex Street | Council identifies weekday street-food activity Monday–Friday 08:00–16:00 around Wentworth Street, Goulston Street and Bell Lane; Sunday market is a separate specialist session. | The market footprint includes multiple streets. A November 2026 notice proposes later Sunday designation to 16:00; do not assume all sub-sites share identical schedules. |
+| Whitechapel Market, Whitechapel Road E1 | Monday–Saturday, 08:00–18:00. | Primary council source. |
+| Chrisp Street Market, E14 | Monday–Saturday, 08:00–18:00. | Primary council source. |
+| Roman Road Market, E3 | Tuesday, Thursday and Saturday, 08:00–18:00; third-Saturday retro extension also described. | Primary council source; record the monthly retro extension as a distinct programme/feature rather than changing the base recurrence. |
+| Roman Road Square / Globe Town, E2 0RN | Monday–Saturday, 08:00–18:00. | Primary council source; distinct from Roman Road Market. |
+| Watney Market, Watney Street E1 | Monday–Saturday, 08:30–18:00. | Primary council source. |
+| Bethnal Green Road Market, E2 | Monday–Saturday, 08:00–18:00. | Primary council source. |
+| Sclater Street | Included in the council's ten-market designation list and within the Brick Lane market designation footprint in licensing conditions. | Do not automatically create a separate visitor event if it is operationally part of the Brick Lane Sunday market footprint; model as a geographic sub-area/alias unless the council confirms a distinct programme. |
+| Old Spitalfields Market, 16 Horner Square E1 6EW | Operator confirms daily market: Monday–Wednesday and Friday 10:00–17:00, Saturday 10:00–18:00, Sunday 10:00–17:00; Thursday is reserved for its Antiques Market, 08:00–17:00 with 80+ stalls. | Primary operator evidence. Distinguish the daily market, Thursday antiques market, monthly/fortnightly specialist programmes and food hall/shop opening times. |
+| Stepney City Farm Farmers' Market, Stepney Way E1 3DG | Farm and market operator confirm every Saturday, 10:00–15:00. | Primary venue and organiser corroboration; market is a separate entity within a working community farm. |
+| Flea London, Truman Brewery | Brick Lane Flea Market is a distinct periodic event at the Truman Brewery, not the same as the council's Brick Lane street market or the daily Brick Lane Vintage Market. Current date-specific programme needs a fresh organiser announcement. | Discovery lead; avoid using a stale quarterly recurrence. |
+| Brick Lane Vintage Market, 85 Brick Lane E1 6QL | Operator says open daily: Monday–Friday 11:00–18:30, Saturday 11:00–18:00, Sunday 10:00–18:00. | Primary operator schedule; separate indoor/private vintage market from the Sunday street market. |
+
+Sources: [Tower Hamlets market directory](https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx); [Tower Hamlets list of ten street markets](https://www.towerhamlets.gov.uk/FAQs/THBusinessOpen/Markets.aspx); [November 2026 proposed street-market designation changes](https://publicnoticeportal.uk/notice/statutory/6b06d291288b4fcdf57655d7); [Old Spitalfields daily market](https://www.oldspitalfieldsmarket.com/events/daily-market); [Old Spitalfields antiques market](https://www.oldspitalfieldsmarket.com/events/antiques-market); [Stepney City Farm market](https://stepneycityfarm.org/at-the-farm/events/); [Stepney Farmers' Market operator page](https://www.weareccfm.com/our-markets/stepney/); [Brick Lane Vintage Market](https://www.vintage-market.co.uk/).
+
+### Findings and implementation implications
+
+1. **Market designations are not the same as visitor-facing entities.** Tower Hamlets has ten street-market designations, but Sclater Street is included within the Brick Lane operational footprint in the licensing conditions. Model boundaries and aliases before counting separate market events.
+2. **One market venue can host several distinct recurring programmes.** Old Spitalfields has its daily market, Thursday antiques market, Urban Makers Wednesdays and first/second-Friday vinyl sessions; these should not be flattened into one generic daily event.
+3. **Newham's Sunday casual markets are not equivalent to weekday permanent stalls.** Queen's Sunday Market, Queen's Square Sunday and Stratford Outdoor's casual Sunday have distinct trader eligibility and potentially variable stall mixes.
+4. **Legacy inventories must have temporal provenance.** Newham's 2020 risk assessment lists Woodgrange Road, Kelland Road and High Street North, while the current market hub lists seven named sites. Keep historic sites as research leads until current operation is confirmed.
+5. **Trial and pending designation statuses need explicit state.** Ilford High Road is a Redbridge trial; Tower Hamlets' November 2026 hour changes are proposals; neither should be silently treated as a permanent implemented schedule.
+6. **Barking Market's operating days remain unresolved.** A hosted directory says Monday–Saturday, while NMTF says Monday, Tuesday, Thursday, Friday and Saturday. Direct operator confirmation remains a priority.
+7. **Havering's market inventory appears concentrated around Romford.** The pass verified Romford Market and several seasonal/community fairs, but did not find reliable evidence for additional permanent borough markets; absence of evidence is not proof none exist.
+8. **Borough assignment requires coordinate-level verification.** Hackney Bridge's E15 postcode is not sufficient on its own to settle the borough boundary; geocode the venue entrance and check the administrative polygon before assigning Newham or Tower Hamlets.
