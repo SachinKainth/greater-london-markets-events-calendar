@@ -1314,7 +1314,7 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 
 ### Coverage totals and interpretation
 
-- Dedicated borough-specific sweep sections/source-register passes: 28 of 32 boroughs.
+- Dedicated borough-specific sweep sections/source-register passes: 27 of 32 boroughs.
 - Boroughs with initial or cross-borough evidence but no dedicated sweep: Ealing and Southwark.
 - Boroughs not yet covered to dedicated-sweep standard: Hackney, Lambeth and Wandsworth.
 - City of London is tracked separately and remains a dedicated research gap.
@@ -1331,3 +1331,77 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 ### Audit limitations
 
 The report currently has no uniform per-borough denominator for “all markets” because councils publish inventories inconsistently and independent operators are fragmented. A borough can have a strong council directory and still have many independent fairs missing. The next iteration should add per-market records with source type, last checked date, evidence grade, schedule confidence, recurrence type, status, geocoding confidence and unresolved questions; then measure borough completeness against a repeatable source-discovery checklist rather than a raw count of named markets.
+
+
+## 20. Follow-up gap research: Hackney, Lambeth, Wandsworth and City of London
+
+### Hackney
+
+Hackney Council explicitly distinguishes the markets it operates from privately operated markets. Its current operator/licensing pages list seven council-operated markets/sites: Ridley Road, Broadway Market, Chatsworth Road, Hoxton Street, Kingsland, Well Street and Clifton Street. A separate private-market register identifies Bohemia Place, Growing Communities at St Paul's Church, Westgate Street Market and Netil Market. This is a valuable model for keeping operator and market identity separate.
+
+| Market | Current primary-source evidence | Confidence / next check |
+|---|---|---|
+| Ridley Road Market, Dalston E8 2NP | Council lists Monday–Saturday 09:30–16:00 and 150+ stalls. | Strong council evidence; bank holidays generally closed except Good Friday. |
+| Broadway Market, E8 | Council lists Saturday 09:00–17:00 and Sunday 10:00–17:00. | Strong council evidence; Saturday and Sunday are distinct sessions within one named market. |
+| Chatsworth Road Market, Lower Clapton E5 0LH | Council lists Sunday 10:00–17:00 and more than 50 active traders. | Strong council evidence. |
+| Hoxton Street Market | Listed by Hackney as council-operated; a 2023–28 council strategy map gives Mon–Fri 10:30–16:00 (street food/fruit/veg only) and Sat 10:00–16:00. | Primary council inventory, but hours are from strategy document rather than current individual visitor page; recheck. |
+| Kingsland Market | Listed by council as council-operated; 2023–28 strategy map gives Saturday 09:00–17:00. | Current operation is confirmed as a council market; schedule source is older strategy, so recheck. |
+| Well Street Market | Listed by council as council-operated; strategy map describes events only. | Do not generate a weekly recurrence; record as event-led/site designation. |
+| Clifton Street / Clifton Food Market | Listed by council as a market site; strategy map describes weekday street food Mon–Fri 11:00–15:00. | Current schedule needs individual council confirmation; keep schedule provisional. |
+| Bohemia Place, E8 1DU | Council private-market register identifies the site. | Primary council confirmation of a privately operated market location; current public dates/hours need operator check. |
+| Growing Communities farmers' market, St Paul's Church, Stoke Newington Road N16 7UY | Council private-market register identifies the market and operator contact. | Primary council confirmation of market identity; confirm exact weekly schedule with operator before date generation. |
+| Westgate Street Market, London Fields Primary School, E8 3RU | Council private-market register identifies the market. | Primary council confirmation of venue/market identity; current recurrence needs operator confirmation. |
+| Netil Market, 13–23 Westgate Street E8 3RL | Council private-market register identifies the site and operator link. | Primary council confirmation of privately operated market; confirm current opening days/hours directly. |
+
+Sources: [Hackney council-operated markets and trading sites](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/market-trading-licence); [Ridley Road Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market); [Broadway Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market); [Chatsworth Road Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market); [Hackney private markets register](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/privately-operated-markets); [Hackney Markets Strategy 2023–2028](https://consultation.hackney.gov.uk/parking-markets/markets-strategy/supporting_documents/Markets%20Strategy%2020232028.pdf).
+
+### Lambeth
+
+Lambeth Council's current markets pages identify Brixton Market and several independently operated or council-contracted markets. The council distinguishes its own licensed Brixton street pitches from markets run on its behalf by operators.
+
+| Market | Current primary-source evidence | Confidence / next check |
+|---|---|---|
+| Brixton Market (Electric Avenue, Pope's Road, Brixton Station Road) | Council says 80+ licensed pitches across the three streets. | Primary council inventory; the page is trader/licensing-focused and does not provide a complete visitor-hours schedule. Keep each street as a mapped sub-area of the Brixton market rather than three assumed independent markets unless operator evidence supports separate event programmes. |
+| Lower Marsh Market, Waterloo | Council lists it among markets run on its behalf. | Market identity confirmed; obtain current operator schedule and hours. |
+| Herne Hill Market | Council lists Sunday market run on its behalf. | Primary council confirmation of Sunday recurrence; hours and exact venue footprint need operator check. |
+| Venn Street Market, Clapham | Council lists Saturday market run on its behalf. | Primary council confirmation of Saturday recurrence; obtain exact hours and seasonal exceptions. |
+| Streatham Market | Council lists a monthly market operating March–December. | Primary council confirmation of monthly seasonal pattern; exact monthly dates, hours and venue need operator check. |
+| Abbeville Road Artisan Produce Market | Council names it as a borough market/event. | Identity lead only; verify current recurrence and operator. |
+| Brixton Farmers' Market | Council names it in its markets-and-events listing. | Separate from Brixton's general street market; current schedule/venue requires operator confirmation. |
+| Oval Market | Council names it in its markets-and-events listing. | Verify venue boundary, operator, and schedule before creating events. |
+| West Norwood Feast | Council names it in its markets-and-events listing. | Community market/festival programme; do not assume monthly dates without organiser calendar. |
+| Brixton and Waterloo night markets | Council names both in its market/event inventory. | Night-market programme leads; identify current operators and dated 2027 programme. |
+
+Sources: [Lambeth markets and street trading](https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading); [Lambeth markets and events](https://www.lambeth.gov.uk/Business-rates-services-and-licensing/licensing-and-permits/Apply-change-or-pay-for-a-licence-9).
+
+### Wandsworth
+
+This is still an initial evidence pass rather than a full borough inventory. London Farmers' Markets confirms Balham Farmers' Market every Saturday, 09:00–13:00, at Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA. This is a named weekly market with a current operator schedule. A complete Wandsworth sweep remains necessary for Tooting, Battersea, Wandsworth Town, Putney, Southfields and community/seasonal markets.
+
+Source: [London Farmers' Markets — market directory](https://www.lfm.org.uk/markets-home/).
+
+### City of London (separate administrative area)
+
+The City Corporation's current wholesale-market pages are especially important because the Smithfield and Billingsgate relocation proposal remains a live status issue.
+
+| Market | Current primary-source evidence | Confidence / caveats |
+|---|---|---|
+| Smithfield Market, East Market Building EC1A 9PQ | City Corporation lists Monday–Friday 02:00–08:00, closed weekends and bank holidays; most stalls operate 03:00–09:00 and the market officially closes at midday. | Primary operator evidence. Distinguish official site hours from the majority-trader operating window. |
+| Billingsgate Market, Trafalgar Way, Poplar E14 5ST | City Corporation lists Tuesday–Saturday 04:00–08:30; closed Sunday/Monday and bank holidays, subject to specific post-bank-holiday exceptions. | Primary operator evidence. Note its physical location is in Poplar, Tower Hamlets, even though the market is operated by the City Corporation; borough assignment must follow venue coordinates, not operator identity. |
+| Leadenhall Market | Not yet researched to schedule/market-programme depth in this pass. | Priority follow-up for historic retail market, seasonal events and visitor programme. |
+| New Spitalfields Market | City Corporation identifies it as one of its wholesale markets, but the physical site is in Leyton, Waltham Forest. | Do not assign it to the City of London geographically. Record operator/ownership separately from venue borough. |
+| Smithfield and Billingsgate relocation | City Corporation says Albert Island at the Royal Docks was announced as the preferred co-location site on 3 December 2025. Move is conditional on the parliamentary Bill and Newham planning permission; traders are expected to remain at existing sites until at least 2028. | Current official status page, updated 2 January 2026. This is a material long-lived status dependency; do not move the event records to Albert Island until approvals, construction and actual trading commencement are confirmed. |
+
+Sources: [Smithfield visitor information](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/how-to-find-smithfield-market); [Billingsgate visitor information](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/billingsgate-market/find-billingsgate-market); [City Corporation — future of Smithfield and Billingsgate](https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/the-future-of-smithfield-and-billingsgate-markets).
+
+### Revised coverage audit
+
+The borough-specific pass count remains 27 of 32. This follow-up now provides substantive dedicated research for Hackney and Lambeth, and an initial market record for Wandsworth. The City of London now has an initial wholesale-market/status record but remains a separate incomplete research area. Wandsworth and City of London are not yet at dedicated-sweep standard. Ealing and Southwark still need dedicated borough inventories. Therefore the remaining full-sweep gaps are Wandsworth, City of London, Ealing and Southwark; Hackney and Lambeth should move from “not covered” to “dedicated but partial” pending a full independent-market and date audit.
+
+### Additional design implications
+
+1. **Operator ownership and physical borough are separate dimensions.** Billingsgate is City Corporation-operated but physically in Tower Hamlets; New Spitalfields is a City wholesale market operation physically in Waltham Forest.
+2. **Council market inventories can mix direct, contracted and private operators.** Lambeth explicitly lists markets run on its behalf; Hackney has separate council-operated and privately operated market registers.
+3. **A site designation does not guarantee a recurring visitor event.** Hackney's Well Street is described as events-only; do not manufacture weekly sessions.
+4. **Wholesale markets need a distinct category and operating-hours model.** Smithfield and Billingsgate trade in the early morning and have trader activity windows different from official site hours.
+5. **Relocation is a state transition, not a simple venue edit.** Preserve the existing site and historical schedule until the new site is authorised and operational; link successor market entities rather than silently moving old instances.
