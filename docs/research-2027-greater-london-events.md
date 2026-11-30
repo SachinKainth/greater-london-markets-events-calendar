@@ -1482,3 +1482,54 @@ Sources: [Lambeth Events](https://event.lambeth.gov.uk/events/), [Streatham Comm
 | Lambeth | Creative Economy Strategy identifies festival activity across Brockwell Park, West Norwood, Waterloo, Brixton and other neighbourhoods | Strategic source map; not a dated event programme |
 
 This pass adds one Enfield date-specific family/farm-event lead and strengthens the evidence and monitoring record for the four low-coverage boroughs. It does not promote the Barking & Dagenham Carnival Eventbrite listing to confirmed status, infer West Norwood Feast dates, treat Brent's cultural strategy as an event diary, or imply Livestock Festival will return in 2027. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 33. Neighbourhood-level follow-up — pass 28: Barking & Dagenham, Brent, Enfield and Lambeth
+
+This pass moves from borough-wide discovery into individual town centres, parks, neighbourhood organisations and local venue calendars. It deliberately distinguishes dated 2027 events from recurring source networks, proposed operator schedules, continuing 2026/27 activations and cultural events that may sit outside the calendar's current markets/fairs remit.
+
+### 33.1 Lambeth — Brockwell Park funfair permission and a separate Christmas tree market
+
+A Lambeth planning decision for application **26/02343/RG4** grants temporary use of part of Brockwell Park for funfairs twice per calendar year over five years, 2027–2031. The decision is recorded as granted on **23 November 2026**. Local reporting states that the 2027 spring public dates are **23–25 April and 30 April–3 May 2027**. This is a materially stronger lead than an inferred annual recurrence: the planning permission establishes the five-year event framework, while the published dates come from local reporting and should be checked against the decision documents/operator schedule before catalogue insertion. The application is in the Herne Hill/Loughborough Junction ward; venue address is Brockwell Park, Dulwich Road, SE24 0PA.
+
+A separate Brockwell Park planning application, **26/02302/RG4**, covers a temporary **Christmas Tree Market from 18 November 2026 to 5 January 2027**. This creates a short 2027 carry-over window (1–5 January), but the public opening hours and exact public-facing format still need primary-source confirmation. Do not conflate this with the funfair.
+
+Sources: [Lambeth Council — Brockwell Park](https://www.lambeth.gov.uk/parks/brockwell-park), [Lambeth Council planning applications search](https://www.lambeth.gov.uk/planning-building-control/planning-applications/search-submit-comment-applications), [application 26/02343/RG4 record](https://planindex.co.uk/planning-applications/lambeth/26-02343-rg4), [local report on approval and spring dates](https://londonlocal.news/stories/11380), [application 26/02302/RG4 record](https://planindex.co.uk/planning-applications/lambeth/26-02302-rg4).
+
+### 33.2 Barking — Short Blue Place is now a live food-court/market source, not just a future concept
+
+The Short Blue Place initiative has moved beyond the earlier broad programme announcement. The **Short Blue Food Court** launched on 24 October 2026 with six kiosk units for independent food businesses. A local report describes the launch programme and its artsdepot/One Room Collective curation. A market directory currently lists the food court at Short Blue Place, Barking IG11 8FJ, with daily published hours of 11:00–21:00; those hours are third-party directory data and need confirmation against the operator/council before being treated as authoritative. The earlier GLA description referred to an August–December 2026 programme; later reporting and current market-directory information indicate an ongoing food-court presence. No discrete 2027 market festival date was found. Treat this as a continuing market/place record with 2027 operating-status follow-up, not as a dated one-off event.
+
+Sources: [East London Post — Short Blue Food Court launch](https://eastlondonpost.co.uk/barking-short-blue-food-court-launch-24-october/), [Short Blue Food Court market listing](https://www.foodmarketplace.co.uk/markets/short-blue-food-court), [Mayor of London — Summer Streets projects](https://www.london.gov.uk/programmes-strategies/arts-and-culture/24-hour-london/summer-streets-fund/summer-streets-fund-projects/summer-streets-projects-2026).
+
+### 33.3 Brent — Roundwood Park proposed funfair and Harlesden's date-specific community programme
+
+Irvin Leisure's current proposed 2027 schedule lists a **Roundwood Park Family Funfair, 23 April–9 May 2027**, at Roundwood Park, NW10 3SH. The operator explicitly labels its portfolio as proposed and warns that dates can change. No park permission or council confirmation was established in this pass. Record it as a provisional operator lead only; verify event permission, final dates, hours and public access before promoting it.
+
+Brent Council's official listing confirms **Carnival de Livros** at Harlesden Library on **13 February 2027, 12:00–16:00**, free and drop-in. The programme includes textile craft, STEM activity, health checks and capoeira, and is aimed at the Brazilian community and Harlesden residents. This is a real, date-specific neighbourhood event, but it is a library cultural/community programme rather than a market or fair. Retain as a scope-review lead, not a default calendar addition.
+
+The Kilburn High Road Project Exhibition remains listed at Brent Museum from **2 December 2026 to 30 May 2027**. It is a continuing heritage exhibition rather than a market/fair; assess only if the calendar's exhibition policy explicitly includes long-running public exhibitions.
+
+Sources: [Irvin Leisure proposed funfairs](https://irvinleisure.co.uk/upcoming-funfairs/), [Brent Council — Carnival de Livros](https://www.brent.gov.uk/libraries-and-arts/arts-and-heritage/library-events/carnival-de-livros-har), [Brent Council — Kilburn High Road Project Exhibition](https://brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/the-kilburn-high-road-project-exhibition).
+
+### 33.4 Enfield — Bush Hill Park and Palmers Green neighbourhood source coverage
+
+The Great Enfield Vintage & Collectibles Fair at St Stephen's Church Hall, Bush Hill Park, has a long-running neighbourhood listing. The latest available listing enumerates **2026** dates only (including 28 November 2026); it does not publish 2027 dates. The local Palmers Green Community directory is a valuable neighbourhood discovery source, covering Bush Hill Park, Palmers Green, Arnos Grove, Winchmore Hill and nearby districts, and it lists smaller community markets such as Friends of Arnos Park Christmas Market, Human Made Christmas art and crafts market, and the Angel Yard pop-up. Those specific examples are 2026 listings and must not be rolled forward.
+
+No new individually confirmed 2027 fair/market date was found for these neighbourhoods in this pass. The next follow-up should be a direct organiser enquiry for the Great Enfield Vintage & Collectibles Fair 2027 schedule, plus continued monitoring of Palmers Green Community's event calendar and newsletters. Enfield's permanent charter market and the Forty Hall Farm Lambing Weekend remain recorded in earlier passes.
+
+Sources: [Palmers Green Community — Great Enfield Vintage & Collectibles Fair](https://www.pgweb.uk/event?event_id=22823), [Palmers Green Community — What's On](https://www.pgweb.uk/events2), [Palmers Green Community — weekly newsletter](https://www.pgweb.uk/newsletters/newsletter/).
+
+### 33.5 Twenty-eighth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Lambeth | Brockwell Park spring funfair, 23–25 April and 30 April–3 May 2027; five-year planning permission framework | Strong date-specific candidate; cross-check decision notice and operator schedule before implementation |
+| Lambeth | Brockwell Park Christmas Tree Market permission, 18 November 2026–5 January 2027 | Short 2027 carry-over candidate; public hours/format need confirmation |
+| Barking & Dagenham | Short Blue Food Court launched 24 October 2026; market directory currently lists daily 11:00–21:00 | Continuing market/source record; verify official 2027 operating status and hours |
+| Brent | Roundwood Park Family Funfair, 23 April–9 May 2027, on Irvin Leisure's proposed schedule | Provisional; permissions and final schedule not verified |
+| Brent | Carnival de Livros, Harlesden Library, 13 February 2027, 12:00–16:00, free | Confirmed date-specific community/cultural event; scope-review lead, not a market/fair |
+| Brent | Kilburn High Road Project Exhibition, 2 December 2026–30 May 2027 | Continuing exhibition; scope review only |
+| Enfield | Great Enfield Vintage & Collectibles Fair and other small Palmers Green/Bush Hill Park markets | 2026-only evidence; direct 2027 organiser follow-up required |
+
+This pass adds one strong Lambeth funfair candidate, one Lambeth short-window market lead, a Barking continuing market record, and a provisional Brent funfair lead. It also identifies a confirmed Harlesden community event outside the current market/fair core and strengthens Enfield's neighbourhood source map without inventing 2027 dates. No calendar data or application code changed; issue #42 remains incomplete.
