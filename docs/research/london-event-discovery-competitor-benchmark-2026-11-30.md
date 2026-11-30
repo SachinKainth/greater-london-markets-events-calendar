@@ -2700,3 +2700,48 @@ Sources:
 6. **Seasonal closures are explicit schedule exceptions.** Severndroog Castle's no-market period in January and February and exception in April should be represented as recurrence exceptions, not inferred from generic monthly recurrence.
 
 Research only: no application code or live calendar event data changed.
+
+
+## Hackney, Camden and Hounslow council-source updates — 30 November 2026
+
+This pass targeted council market pages and current market-service notices rather than event aggregators. It identified a newly established Sunday market offer in Dalston, a material operating-day change in Camden, and several Hounslow licence applications that should become monitored discovery leads rather than assumed events.
+
+### Hackney — Ridley Road Sunday Collective
+
+Hackney Council announced that Ridley Road Market expanded to seven-day trading in March 2026. The new **Ridley Road Sunday Collective** launched on **8 March 2026** and runs every Sunday, **10:00–16:00**, with rotating independent traders, makers and food businesses. The council says the historic market has more than 100 stalls overall; do not misattribute that total to the Sunday Collective, whose own trader lineup rotates. The Sunday programme includes handmade goods, books, clothing, textiles, ceramics and international food stalls.
+
+**Dataset treatment:** model the weekday Ridley Road street market and the Sunday Collective as related but distinct market formats under the same market place/brand. The Sunday Collective is an established recurring series, but no individual 2027 special dates were found. Source: [Hackney Council — Ridley Road Market now opens on Sundays](https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays).
+
+### Camden — Chalton Street's expanded weekday trial
+
+Camden Council states that **Chalton Street Market expanded from Wednesday–Friday to Monday–Friday from 19 October 2026**, initially on a trial basis. The council's market page gives a typical active trading window of approximately **10:00–16:00**, while licensed trading hours may extend from 07:00 to 19:00 and are weather-dependent. The council describes the market as a traditional food, clothing and household-goods market.
+
+The same council update announces two 2026 festive editions: **Queen's Crescent Market on Saturday 28 November, 12:00–18:00**, and **Chalton Street Market on Friday 4 December, 12:00–18:00**, with entertainment and additional festive stalls/traders. These are dated 2026 instances only; do not roll them forward into 2027.
+
+**Dataset treatment:** preserve the Monday–Friday expansion as a time-bounded trial/schedule change with a source timestamp and review date, not an unconditional permanent recurrence. Record the two festive events as special editions attached to their respective market series. Sources: [Camden Council — market news](https://www.camden.gov.uk/en/market-news); [Camden Council — markets in Camden](https://www.camden.gov.uk/en-GB/web/guest/markets-in-camden).
+
+### Hounslow — pending street-trading applications as a discovery signal
+
+Hounslow Council's current pending street-trading applications index includes documents with names referring to **Chiswick Open Arts Market**, **Chiswick Cheese Market**, **Chiswick Flower Market**, **Chiswick Antiques & Vintage Market** and **Brentford Market**. This is a valuable official lead list for monitoring market activity in the borough, but a pending application is not proof that a licence was granted, that the market is operating, or that any future date is confirmed.
+
+**Dataset treatment:** create research/watchlist leads only, link the application document and capture its publication/status date. Do not create public dated event instances or mark a market as active until a decision, operator page or council trading schedule confirms it. Source: [London Borough of Hounslow — pending street-trading applications](https://www.hounslow.gov.uk/downloads/download/2129/pending-street-trading-applications).
+
+### Related primary-source market references
+
+- [Hackney Council — Chatsworth Road Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market): more than 50 active traders, food, street food, handmade and unique goods; Sundays 10:00–17:00.
+- [Hackney Council — Broadway Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market): fresh produce, street food, clothing, arts and crafts; Saturday 09:00–17:00 and Sunday 10:00–17:00.
+- [Hackney Council — Kingsland Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/kingsland-market): Saturday 09:00–16:00, with a separate Saturday car boot sale 07:00–14:00; goods include vintage clothing, bric-a-brac, antiques, collectables and vinyl.
+- [Hackney Council — privately operated markets](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/privately-operated-markets): official register of private markets including Bohemia Place, Growing Communities farmers' market, Westgate Street Market and Netil Market.
+- [Hackney Council — Well Street Market](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/well-street-market): market products include street food, produce, fashion and live music; council page also references teenage/student makers markets.
+- [Camden Council — Queen's Crescent Market](https://www.camden.gov.uk/en-GB/web/guest/markets-in-camden): Thursdays and Saturdays, with typical active hours 10:00–16:30 (later in summer); trader hours weather-dependent.
+- [Camden Council — Goodge Place, Leather Lane, Plender Street and Swiss Cottage markets](https://www.camden.gov.uk/en/markets-in-camden): official operating days and typical hours, including Swiss Cottage's Wednesday farmers' market (10:00–15:00).
+
+### Dataset implications
+
+1. **A market can add a new weekly format without replacing its existing operation.** Ridley Road's Sunday Collective should coexist with the weekday street market and have its own trader/format evidence.
+2. **Trial schedules need validity intervals.** Chalton Street's Monday–Friday expansion began on 19 October 2026 as a trial. Store the start date, trial status and review requirement; do not treat the trial as an eternal recurrence rule.
+3. **Special event editions are not ordinary market sessions.** Camden's festive sessions include entertainment and additional stalls, and should be linked as special instances without changing the normal weekly schedule.
+4. **Licensing records are leads, not event confirmations.** Hounslow's pending applications provide a useful early-warning feed, but a pending application does not establish approval, trading, public access or event dates.
+5. **Separate market-level and format-level trader counts.** Hackney's 100+ Ridley Road stall count describes the overall market, not the Sunday Collective specifically; Chatsworth Road's 50+ active traders is tied to that market page and should not be copied to another series.
+
+Research only: no application code or live calendar event data changed.
