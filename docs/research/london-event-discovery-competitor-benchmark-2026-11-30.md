@@ -1304,7 +1304,7 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 | Newham | Dedicated sweep; substantial | Seven current council programmes plus Flea London; historic sites require status checks. |
 | Redbridge | Dedicated sweep; partial | Ilford trial, Wanstead and South Woodford; monitor trial review and December exceptions. |
 | Richmond upon Thames | Dedicated sweep; partial | Twickenham, Kew and seasonal leads; verify operator schedules for Duck Pond and Twickmas. |
-| Southwark | Initial and cross-borough coverage; partial | Bermondsey Antique Market and other event leads; needs a dedicated borough inventory. |
+| Southwark | Dedicated sweep; substantial but partial | Council-run markets, Peckham trading locations, private food/antiques markets, vintage/makers markets and community fairs researched; resolve Blue Market/Bermondsey schedule conflicts and historic-site status. |
 | Sutton | Dedicated sweep; partial | Sutton, Wallington and Carshalton fairs; confirm annual dates and additional community events. |
 | Tower Hamlets | Dedicated sweep; substantial | Ten council designations plus independent indoor and farm markets; resolve proposed schedule changes. |
 | Waltham Forest | Dedicated sweep; partial | Walthamstow, Lloyd Park and Wood Street; verify Sunday Social and independent pop-ups. |
@@ -1314,17 +1314,16 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 
 ### Coverage totals and interpretation
 
-- Dedicated borough-specific sweep sections/source-register passes: 31 of 32 boroughs.
-- Boroughs with initial or cross-borough evidence but no dedicated sweep: Southwark only.
-- No borough among the 32 remains without a dedicated-sweep section, although all retain residual source and date-validation gaps.
+- Dedicated borough-specific sweep sections/source-register passes: 32 of 32 boroughs.
+- All 32 boroughs now have a dedicated research section or source-register pass.
+- This is a coverage milestone, not a completeness claim: all boroughs retain residual source, recurrence and date-validation gaps.
 - City of London is tracked separately and has initial wholesale-market/status evidence but still needs a dedicated full inventory.
 - These counts describe the report's research structure, not market completeness or event-data readiness. Even “substantial” boroughs retain unresolved sources, recurrence checks and annual-date work.
 
 ### Recommended next research order
 
-1. **Southwark dedicated inventory** — convert existing Bermondsey and cross-borough leads into a full borough source register.
-2. **City of London** — complete the separate administrative-area inventory, especially Leadenhall, Carter Lane, Guildhall and seasonal programmes.
-3. **Hackney, Lambeth and Wandsworth follow-up** — deepen independent-market, dated-event and operator-schedule validation; their dedicated sweeps are present but remain partial.
+1. **City of London** — complete the separate administrative-area inventory, especially Leadenhall, Carter Lane, Guildhall and seasonal programmes.
+2. **Hackney, Lambeth, Wandsworth and Southwark follow-up** — deepen independent-market, dated-event and operator-schedule validation; dedicated sweeps are present but remain partial.
 
 ### Audit limitations
 
@@ -1520,3 +1519,63 @@ Sources: [Your Acton BID — Maker's Market](https://www.youractonbid.co.uk/your
 - Recheck Greenford Quay 2027 summer and Christmas programmes when published.
 - Ask the Northolt SKLPC venue whether the monthly table-top sale remains active.
 - Revisit Perivale, Greenford and Northolt community venues, schools, churches and town teams as 2027 calendars emerge.
+
+
+## 23. Dedicated borough sweep: Southwark
+
+Research checked 30 November 2026. Southwark's council market pages provide a useful split between council-run markets and private/community-run markets. The current council-run index names Deal Porter Square, East Street, North Cross Road, Peckham trading and The Blue Market; the private/community index names Bermondsey Square Antiques Market, Borough Market and Maltby Street Market. The wider 2017 markets policy and older Food Act schedule expose additional licensed locations, but these older lists must not be mistaken for current public-facing weekly markets.
+
+### Council-run markets and street-trading locations
+
+| Market / location | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| East Street Market, Walworth SE17 1EL | Council confirms Tue–Fri 08:00–17:00, Saturday 08:00–18:30, Sunday 08:00–16:00; closed Monday. | Current council visitor schedule. Market includes fresh produce, clothing, household goods and other general-market stalls. |
+| North Cross Road Market, East Dulwich SE22 9ET | Council confirms Saturday 08:00–17:00. | Current council visitor schedule; mixed food, coffee, handmade jewellery, vintage clothing and crafts. |
+| The Blue Market, Market Place, Southwark Park Road SE16 3UQ | Council says Monday–Saturday 09:00–17:00, closed Sunday. Its own market website instead advertises Wednesday–Saturday 10:00–17:00. | Material council/operator discrepancy. Keep both claims with source dates; do not generate a single schedule until council market team confirms the public trading programme. |
+| Deal Porter Square, 21 Surrey Quays Road SE16 7AR | Council says open every day 10:00–20:00, with street food, coffee, pastries, crepes and produce. | Council visitor page last updated 15 October 2024; current listing remains on the council market index. Recheck before 2027 recurrence. |
+| Peckham Rye Lane satellite markets | Council identifies Choumert Road, Atwell Road, Parkstone Road, Moncrieff Place and Elm Grove/Blenheim Grove as separate market/trading locations, with distinct trader mixes. | Current council market page confirms the locations and commodity mix, but not public opening hours. Keep as separate market-location records with schedule unknown rather than assigning a blanket Rye Lane schedule. |
+| Camberwell Market / Camberwell Green Farmers' Market, SE5 7AN | Council says every Saturday 10:00–15:00; organiser Urban Farmers' Market confirms the same weekly schedule and identifies farmers' produce, street food, crafts and vintage stalls. | Strong council and operator corroboration. Council's page describes it as street food/arts/crafts; operator's title uses farmers' market. Treat as one market with multiple categories, not duplicate entities. |
+| Additional historic licensed sites: Choumert Road, Highshore Road, London Bridge Approach, Parkstone Road, Albion Street, Blackwood Street Flower Market, Westmoreland Road, Atwell Road, Peckham Square and Dawes Street | Older Food Act schedule and 2017 council markets policy list these as council-operated/licensed weekly market locations. | Historic inventory leads. Some overlap with current Peckham trading page; others do not appear in the current public market index. Do not mark as active recurring markets without current operator/market-team confirmation. |
+
+Sources: [Southwark Council — council-run markets](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets); [East Street Market](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street); [North Cross Road Market](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/north-cross-road); [The Blue Market — council](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market); [The Blue Market — operator](https://thebluemarket.co.uk/); [Deal Porter Square](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square); [Peckham trading](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/peckham-trading); [Camberwell Market — council](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell); [Urban Farmers' Market — Camberwell](https://www.urban-farmers-market.co.uk/); [Southwark Markets Policy](https://www.southwark.gov.uk/sites/default/files/2025-03/Southwark%20markets%20policy%20June%202017.pdf#page=4); [Southwark historic Food Act Markets Schedule](https://moderngov.southwark.gov.uk/documents/s50495/Appendix%20A.pdf#page=1).
+
+### Private and community-run markets
+
+| Market / programme | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Borough Market, 8 Southwark Street SE1 1TL | Official operator's festive schedule for late 2026: Mon–Fri 10:00–17:00, Saturday 09:00–17:00, Sunday 10:00–16:00; closed Christmas Day, Boxing Day, 27 Dec and New Year's Day. Normal hours resume 2 Jan 2027. | Primary operator schedule; festive hours are date-bounded exceptions. Use normal-hours page for evergreen schedule and holiday page for overrides. |
+| Maltby Street Market, 41 Maltby Street SE1 3PA | Southwark Council confirms Saturday 09:00–16:00 and Sunday 11:00–16:00; closed Monday–Friday. | Council visitor schedule. This is the food/produce market; keep separate from Go East vintage/makers market held alongside it. |
+| Go East at Maltby Street, Ropewalk / Maltby Street SE1 3PA | Southwark Council event listing describes a free weekly vintage and makers market: Saturday 10:00–17:00 and Sunday 11:00–16:00. Its dated event records include weekends through December 2026 and multiple weekends Sep–Oct 2027. | Council-hosted contributed event with explicit recurrence and future dated instances. Separate from the food market despite shared location; organiser's event page says "every weekend". |
+| Bermondsey Square Antiques Market, Long Lane / Bermondsey Square SE1 | Southwark Council confirms every Friday 06:00–14:00; its event listing includes 2027 dates from January onward and a July schedule, 07:00–14:00. | Council schedule page and council-hosted event listing broadly corroborate Friday recurrence, but address labels and start time differ (06:00 vs 07:00). Preserve this discrepancy; exact entrance/footprint also needs coordinate validation. |
+| Peckham Salvage Yard / Big South London Flea, Unit 8, Copeland Park, 133 Copeland Road SE15 3SN | Copeland Park identifies Peckham Salvage Yard as a flea/vintage market with 60+ traders. Antiques Fair Map and Tarp list selected-weekend events, with next dates 16–17 January 2027, around 10:00/11:00–17:00. | Venue source confirms event identity; exact 2027 dates/times are secondary market-directory captures attributed to organiser. Keep selected-date editions, not weekly recurrence. |
+| Pexmas Festive Market, Copeland Park / Unit 8, Peckham SE15 | Copeland Park's current events calendar lists its annual small-business festive market on 5–6 December 2026, 11:00–18:00. | Primary venue event listing; dated annual seasonal event. |
+| DIY Christmas Art Market, Copeland Park Unit 8 | Venue lists 12 December 2026, 11:00–17:00. | Primary venue event listing; separate artist-led event from Pexmas and the ceramics market. |
+| Christmas Independent Ceramics Market, Copeland Park Unit 8 | Venue lists 13 December 2026, 11:00–17:00. | Primary venue event listing; separate specialist market. |
+| So Last Century Christmas Vintage Market, Dulwich Picture Gallery, College Road SE21 7AD | Organiser and gallery confirm 5–6 December 2026, 10:00–17:00, free ticketed entry; around 20–30 vintage traders across indoor and outdoor spaces. | Primary organiser and venue sources. A dated seasonal fair, not a weekly recurrence. |
+| Norwegian Church Christmas Fair, 1 Albion Street, Rotherhithe SE16 7JB | 2026 directory listings show 20–22 November, with Friday 12:00–19:00, Saturday 11:00–18:00 and Sunday 11:00–17:00; Nordic food, gifts and crafts. | Secondary listing checked against church sources by publisher; exact 2026 hours should be reconfirmed from church archive before inclusion as verified. Annual seasonal fair likely, but no automatic 2027 instance. |
+| Finnish Church Christmas Fair, 33 Albion Street, Rotherhithe SE16 7HZ | 2026 listings show 27–29 November and 4–6 December, with Nordic food, crafts and gifts. | Seasonal church fair. Captured schedule is from a specialist Christmas directory; obtain direct organiser confirmation for future dates/hours. |
+| Dulwich Village Christmas Market, Crown & Greyhound | Local 2026 guide lists a free Christmas market on 3 December 2026, 18:00–21:00. | Dated local community listing; direct venue confirmation needed before treating as a confirmed market record. |
+| Scandinavian fairs at Albion Square / Rotherhithe | Southwark Council's new-market-sites page says Albion Square hosts bi-annual Scandinavian fairs attracting thousands of visitors. | Council confirms the event tradition, but current 2026/27 dates and exact organiser programme need confirmation. Treat as an annual/biannual event lead, not a fixed recurrence. |
+
+Sources: [Southwark private/community market directory](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets); [Borough Market — visit and opening times](https://boroughmarket.org.uk/visit-us/); [Borough Market — festive opening times 2026](https://boroughmarket.org.uk/events/bank-holiday-opening-times/); [Maltby Street Market](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/maltby-street); [Go East at Maltby Street](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market); [Bermondsey Square Antiques Market](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/bermondsey); [Bermondsey Antique Market event listing](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market); [Copeland Park events](https://www.copelandpark.com/events/?_event_type=market); [Peckham Salvage Yard](https://www.copelandpark.com/events/19924/peckham-salvage-yard-13/); [Big South London Flea](https://antiquesfairmap.co.uk/sale/big-south-london-flea/); [So Last Century — Dulwich Christmas Vintage Market](https://www.solastcenturyfair.co.uk/next-events/dulwich-picture-gallery-2025-december-lspsp); [Dulwich Picture Gallery calendar](https://www.dulwichpicturegallery.org.uk/whats-on/calendar/); [Southwark new market sites — Albion Square](https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/new-sites-markets-southwark); [Norwegian Church Christmas Fair listing](https://londonforcheap.co.uk/london-christmas-markets/?market=norwegian-church-christmas-fair); [Finnish Church Christmas Fair listing](https://londonforcheap.co.uk/london-christmas-markets/?market=finnish-church-christmas-fair).
+
+### Southwark findings and data implications
+
+1. **The council's market index is a strong starting point but not the whole inventory.** Its council-run and private/community-run categories expose distinct operator models; the older policy and Food Act schedule reveal additional locations but must be temporally qualified.
+2. **The Blue Market has an unresolved hours conflict.** Council lists Monday–Saturday 09:00–17:00; operator advertises Wednesday–Saturday 10:00–17:00. This should remain a source conflict until resolved.
+3. **Maltby Street hosts two distinct market experiences.** The food/produce market and Go East vintage/makers market have different categories and schedules, despite sharing the same street/venue footprint.
+4. **Bermondsey antiques market schedule has a start-time discrepancy.** Council market page says 06:00, while council-hosted event instances show 07:00. Do not suppress this difference.
+5. **Peckham has a cluster of specialist one-off/selected-weekend events.** Copeland Park's own calendar surfaces Pexmas, DIY Christmas Art Market, ceramics, poster fairs and salvage/vintage events that would be missed by street-market-only research.
+6. **Camberwell Market is one multi-category weekly market.** The council and operator describe the same Saturday programme using slightly different labels; avoid duplicate farmer/craft/street-food records.
+7. **The borough's legacy schedule contains more named pitches than the current visitor index.** Keep historic locations such as Westmoreland Road, Blackwood Street, Highshore Road and London Bridge Approach as leads until the council confirms whether they still host public markets.
+8. **Rotherhithe's Nordic church fairs and Albion Square programme are seasonal discovery leads.** Dates are not evergreen; require each year's direct organiser announcement.
+
+### Southwark residual research gaps
+
+- Ask Southwark Markets Team to reconcile The Blue Market hours and confirm which historic Food Act sites remain active.
+- Confirm the current public trading schedules for Peckham satellite markets and whether Choumert Road/Highshore Road operate as distinct market sessions.
+- Verify Deal Porter Square's current hours, given the council page's 2024 last-updated date.
+- Confirm Go East's full 2027 calendar and reconcile its event-list date set with the generic every-weekend statement.
+- Confirm Bermondsey antiques market start time and venue boundary with BAM 2021 Ltd.
+- Seek direct church/organiser 2027 dates for the Norwegian and Finnish fairs and Albion Square Scandinavian programme.
+- Continue discovering community/school/church fairs in Nunhead, Dulwich, Camberwell, Peckham, Rotherhithe and Surrey Docks as 2027 programmes are published.
