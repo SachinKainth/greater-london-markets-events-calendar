@@ -3776,3 +3776,55 @@ The Hackney Flea Market organiser's own event calendar publishes a series of 202
 - A dealer-count or stall-capacity statement is an organiser claim, not a guaranteed attendance or trader roster for each edition.
 - Historical Council directories remain useful discovery evidence, but current operator pages should take precedence for live opening hours where available; retain the older Council schedule as provenance rather than silently overwriting it.
 
+
+
+## Further independent-market and indoor-market audit — 30 November 2026
+
+### Local Makers Market: corrected full 2027 London schedule
+
+- Rechecked the organiser's dedicated 2027 dates page rather than relying on its trader-application form or the earlier partial snapshot. The visitor page explicitly states all markets are free entry and publishes venue-specific public hours.
+- London editions currently listed:
+  - **Abney Public Hall, Stoke Newington (Hackney):** Saturday 6–Sunday 7 February 2027, Samples, Seconds & Sale Market, 11:00–16:00.
+  - **Corner Corner, Canada Water (Southwark):** Saturday 3 April (Spring Market), 11:00–16:00; Saturday 1 May (Spring Market), 11:00–16:00; Saturday 5 June, 11:00–16:00; Saturday 3 July (Summer Market), 11:00–16:00; Saturday 7 August (Summer Market), 11:00–16:00; Saturday 4 September, 11:00–16:00.
+  - **Abney Public Hall, Stoke Newington (Hackney):** Saturday 20–Sunday 21 November 2027, Festive Market, 11:00–16:00.
+  - **Christchurch Hall, Wanstead (Redbridge):** Saturday 27 November 2027, Festive Market, 11:00–16:00.
+- The organiser's trader application form is not the visitor schedule and labels selected dates as preferences only; successful applications/pitch allocations are not equivalent to visitor event confirmation. Use the public dates page for visitor-facing dates and keep application state separate.
+- **Sources:** Local Makers Market official 2027 market dates page; organiser trade application page.
+
+### Greenwich Market: distinguish weekly market formats and seasonal exceptions
+
+- Greenwich Market's official visitor page states seven-day general opening 10:00–17:30, but this is not the same as every stall category trading every day.
+- The same official page states Arts & Crafts Market days are Monday, Wednesday, Friday and weekends; Antiques & Collectables Market days are Tuesday, Thursday and Friday.
+- The operator's separate information page gives category-level public days and different hours: Thursday 07:30–17:30; Friday, Saturday, Sunday and Bank Holiday Monday 09:30–17:30. It does not clearly explain Monday/Tuesday/Wednesday category schedules in the same way as the visitor page.
+- A 2027 temporary exception is explicitly published: stalls will be closed on Mondays 4 January through 8 February 2027 inclusive, reopening Monday 15 February; surrounding shops, pubs and cafés remain open. Record this as a dated closure exception, not a change to the market's permanent recurrence.
+- Cutty Sark Street Food Market is a separate adjacent programme at Cutty Sark Gardens, not part of the Greenwich Market stall schedule. The visitor page describes Friday–Sunday service through 29 November 2026, with 10:00 start and differing Friday vs weekend closing times; do not project the 2026 season into 2027.
+- **Sources:** Greenwich Market official Visit Us page; Greenwich Market operator Info page; Greenwich Market Online Antiques & Collectables page.
+
+### Alfies Antique Market: current operator visitor details
+
+- **Alfies Antique Market**, 13–25 Church Street, Marylebone, NW8 8DT: official operator says open Tuesday–Saturday, 10:00–18:00; free entry. It is a four-floor indoor antiques/vintage market with nearly 100 dealers according to Visit London. The operator's historic-building FAQ says lifts/stairlifts provide access to several floors but full step-free access throughout is limited; store this as an accessibility qualification, not a blanket accessible/inaccessible label.
+- Distinguish the market building's public hours from each independent dealer's own business hours and availability.
+- **Sources:** Alfies official Contact and FAQ pages; Visit London Alfies listing.
+
+### Princess May Car Boot: primary organiser evidence and strict classification
+
+- **Princess May Car Boot Sale**, Princess May School, Barretts Grove, Stoke Newington, N16 8DF: the London Car Boot Co operator page confirms every Saturday and Sunday, all year round, indoor/outdoor areas, shoppers 07:30–14:00. Early-bird entry 07:30–09:00 is £5; general entry 09:00–14:00 is £1.
+- Crucially, the organiser explicitly says it is **not a market** and sales are strictly second-hand goods only, with food/drink, counterfeit goods and power tools prohibited for sellers. Model it as a car-boot sale / second-hand resale event, not as a general market or professional-trader vintage fair.
+- Third-party directory listings disagree on school address wording and some fee/time details; use the organiser's own venue page as primary and retain secondary variants as source notes only.
+- **Sources:** The London Car Boot Co official Princess May venue page; organiser homepage; Car Boot Directory secondary verification page.
+
+### Farmers' market directory reconciliation
+
+- Rechecked the London Farmers' Markets operator's current 19-location schedule against a separate Greater London farmers-market directory, which claims 22 markets. The latter includes Battersea Park, Hampstead and Highgate Farmers' Markets not visible on the current LFM operator's 19-location page. Do not add these to the LFM operator roster merely because a directory attributes them to LFM; investigate each location's present operator and active status independently.
+- The current LFM operator list itself includes the 19 named series already recorded in the preceding pass. Keep the count as a snapshot of that operator page, not a definitive count of all Greater London farmers' markets.
+- **Sources:** London Farmers' Markets official markets page; UK Farmers Markets Greater London directory.
+
+### Data-quality and modelling implications
+
+- One venue may have distinct category-specific market schedules and a general opening schedule; Greenwich demonstrates why visitor access hours must not be mistaken for the days a specific trader category operates.
+- Temporary closures of stalls, while adjacent shops remain open, are dated exceptions attached to the relevant market format.
+- Market buildings containing independent dealers require market-level hours plus optional dealer-level hours; do not imply all dealers are present or open whenever the building is open.
+- A car boot organiser's explicit classification and seller rules override a directory's generic “market” label. Maintain separate event types for car boots, professional vintage fairs and general public markets.
+- Directory market counts are scope-dependent. Record the named entities and operator attribution behind each count before comparing totals; do not merge overlapping directory snapshots into a single claimed inventory.
+- Accessibility statements should retain granularity (e.g. partial lift/stairlift coverage) rather than collapsing complex buildings into a binary flag.
+
