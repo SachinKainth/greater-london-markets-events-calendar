@@ -2316,3 +2316,74 @@ This pass revisits the next suggested neighbourhood-festival candidates. It deli
 - [Southwark Council — Bermondsey Street Festival 2026 public listing, food and independent stalls](https://www.southwark.gov.uk/southwark-presents/bermondsey-street-festival-0)
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+### Specialist antiques, vintage, flea and decorative-arts fairs — expanded 2027 schedule audit (30 November 2026)
+
+This pass prioritises primary organiser schedules, then uses specialist directories as discovery aids. It also records source conflicts rather than choosing one date silently.
+
+#### Newly verified specialist fairs
+
+| Event | Borough / venue | Published 2027 date(s) | Visitor proposition | Classification and confidence |
+|---|---|---|---|---|
+| London Antique Rug & Textile Art Fair (LARTA) | Wandsworth, The Decorative Fair, Battersea Park | 19–24 Jan | Official organiser confirms six-day fair, hundreds of antique rugs, textiles, carpets and collectible pieces; private buyers and collectors explicitly included. | Confirmed specialist decorative-arts fair |
+| Kensington Antiques Fair | Kensington & Chelsea, Kensington Town Hall, W8 7NX | Sun 30 May | Official organiser confirms return in 2027, circa 150-stall capacity, antiques and collectors' categories, general visitor access 10:30–15:30 and public ticket £6 (early access separately priced). | Confirmed indoor antiques/collectors fair |
+| CADA Art Antiques Chelsea | Kensington & Chelsea, Chelsea Old Town Hall, SW3 5EE | Conflicting: 18–21 Mar on CADA organiser page; 18–21 Nov on BADA event page | Both pages describe the same CADA London fair at Chelsea Old Town Hall, with member and guest dealers and a broad art/antiques offer. The dates conflict materially. | Confirmed fair identity and venue; date conflict unresolved — do not create a dated event until CADA confirms |
+| The Treasure House Fair | Kensington & Chelsea, Royal Hospital Chelsea, SW3 4SR | 23–29 Jun | Official organiser confirms seven-day art, antiques and design fair; ticketed public admission and curated international galleries. | Confirmed high-end art/antiques fair |
+| Firsts: London's Rare Book Fair | Kensington & Chelsea, Saatchi Gallery, SW3 4RY | 20–23 May | Official organiser confirms 100+ dealers, rare books, manuscripts, maps and ephemera; public hours 21–23 May, with 20 May invitation-only preview. | Confirmed specialist book fair; session-level public access required |
+| CADA / LAPADA source status | Mayfair / Chelsea | LAPADA: late Oct 2027, exact dates TBA | LAPADA FAQ confirms next fair in Berkeley Square in late October 2027, but does not yet publish exact dates. | Date-pending series; do not infer a week or exact instance |
+
+#### Organiser-published flea and vintage dates
+
+The Hackney Flea organiser's own live event calendar now exposes a much richer 2027 schedule than general market directories. These are individual dated event instances, not a blanket weekly recurrence.
+
+| Event | Borough / venue | Organiser-published 2027 dates captured | Notes |
+|---|---|---|---|
+| The Giant London Flea | Newham, Queen Elizabeth Olympic Park, E15 2GZ | 3 Jan; 7 Feb; 7 Mar (page date range is malformed and requires confirmation) | Organiser page confirms venue and 10:00–17:00 listing; March start/end dates conflict on the page itself |
+| Hackney Flea Market | Hackney, Stoke Newington Church Street, N16 0AS | 9–10 Jan; 13–14 Feb; 13–14 Mar; 3–4 Apr; 8–9 May; 12–13 Jun; 10–11 Jul; 28–29 Aug; 11–12 Sep; 16–17 Oct; 27–28 Nov | Organiser-published selected weekends, generally 10:00–17:00; exact venue/address should be preserved per edition |
+| Big South London Flea | Southwark, Unit 8, Copeland Park, SE15 3SN | 16 Jan; 10 Apr; 23 Oct | Organiser-published dates, 10:00–17:00 |
+| Peckham Salvage Yard | Southwark, Unit 8, Copeland Park, SE15 3SN | 16–17 Jan; 11 Apr; 24 Oct | Organiser-published dates, 10:00–17:00 |
+| Under The Flyover Flea | Hammersmith & Fulham, W6 9PJ | 1 May; 19 Jun; 7 Aug; 18 Sep | Organiser-published Saturdays, 10:00–17:00 |
+| Drumsheds Spring Flea | Enfield, 6 Glover Drive, N18 3HF | 6 Jun, 10:00–16:00 | Organiser-published single-day flea event |
+| Drumsheds Summer Flea | Enfield, 6 Glover Drive, N18 3HF | 26 Sep, 10:00–16:00 | Organiser-published single-day flea event |
+| Walthamstow Flea Market | Waltham Forest, Big Penny Social | 18 Jul and 3 Oct, 11:00–17:00 | Organiser-published dates; confirm venue postal address and any further dates nearer the time |
+
+The Hackney Flea calendar contains a malformed Giant London Flea March entry: it displays a start date of 7 March and an end date of 7 February 2027. This has been recorded as a source-data defect, not silently corrected. The same page also has a likely typo in the 3 January Giant London Flea end time ("5:00 am" despite other flea events showing 5:00 pm); hours need confirmation before visitor-facing publication.
+
+#### Specialist directory findings — useful leads, not yet organiser-confirmed
+
+Antiques Fair Map's London index is a valuable specialist discovery layer. Its own status field says several 2027 dates are "not yet confirmed", even where dates are shown in the season description. Do not treat those as organiser-confirmed instances without checking the underlying organiser page.
+
+- **Crook Log Antique & Collectors Fair, Bexleyheath:** specialist index lists 10 January, 7 March, 9 May and 3 October 2027, but marks them not yet confirmed. This directly validates the user's remembered Crook Log fair as a relevant discovery target, but the dates remain provisional pending the organiser.
+- **Wimbledon Homes & Antiques Fair:** directory lists 4 April, 2 May, 20 June, 18 July, 15 August and 5 September 2027, also marked not yet confirmed.
+- **Old Spitalfields Thursday antiques/vintage market:** weekly Thursday opening is listed, but no dated 2027 special instance was established. Model as a recurring market only after verifying the market operator's current trader-day details.
+- **Marylebone Farmers' Market and Greenwich Market:** included in the same index but are regular market series, not specialist one-off fairs; do not duplicate them as dated events.
+- **Chiswick Car Boot Sale:** official organiser confirms first Sunday monthly except January; next listed dates are 7 February, 7 March and 4 April 2027, 06:30–12:30, at Chiswick School, W4 3UN. This is primary evidence for a recurring series and explicit no-January exception.
+
+#### Product and data implications
+
+1. **Source conflict must be first-class:** CADA's own page and BADA's event listing disagree on March vs November 2027 for the same Chelsea fair. Preserve both claims, their source and capture date; suppress the dated event until resolved.
+2. **Organiser calendars can expose many event instances:** Hackney Flea's calendar contains multiple named series at different venues and boroughs. The system should parse each listing into its own dated instance and avoid collapsing all into a generic "Hackney Flea".
+3. **One organiser can operate several distinct event brands:** The Giant London Flea, Hackney Flea Market, Big South London Flea, Peckham Salvage Yard, Under The Flyover Flea, Drumsheds Fleas and Walthamstow Flea should have distinct event series linked to a common organiser.
+4. **Venue borough matters:** the same organiser's events span Hackney, Southwark, Hammersmith & Fulham, Newham, Enfield and Waltham Forest. Never infer borough from organiser name.
+5. **Specialist directories should carry provenance and confirmation state:** Antiques Fair Map is useful for discovery and postcode/radius search, but its "not yet confirmed" labels must survive ingestion.
+6. **Recurring schedule exceptions are meaningful:** Chiswick Car Boot explicitly skips January. Model recurrence plus exceptions, and preserve the published upcoming dates.
+7. **Public session vs preview:** Firsts London has an invitation-only preview on 20 May and public visitor days 21–23 May. Ticketing/access eligibility is session-level, not simply event-level.
+
+#### Sources
+
+- [LARTA — official 19–24 January 2027 dates, venue and dealer/collector offer](https://www.larta.net/)
+- [Kensington Antiques Fair — official 30 May 2027 date, circa 150 stalls and visitor information](https://kensingtonantiquesfair.co.uk/)
+- [CADA — organiser fair page with 18–21 March 2027 dates](https://www.cotswolds-antiques-art.com/cada-fairs)
+- [BADA — CADA Art Antiques Chelsea listing with conflicting 18–21 November 2027 dates](https://www.bada.org/events/cada-art-antiques-chelsea)
+- [The Treasure House Fair — official 23–29 June 2027 dates and visitor information](https://www.treasurehousefair.com/)
+- [Firsts London — official 20–23 May 2027 dates, 100+ dealers and public/preview hours](https://www.firstslondon.com/about/general-information)
+- [LAPADA — late October 2027, exact dates pending](https://lapadalondon.com/faqs/)
+- [Hackney Flea Market — organiser's 2027 event calendar and trader profile](https://hackneyfleamarket.com/)
+- [The Big South London Flea — 16 January 2027 ticket listing](https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568)
+- [Antiques Fair Map — London market/fair index, including provisional Crook Log and Wimbledon dates](https://antiquesfairmap.co.uk/area/london/)
+- [Chiswick Car Boot Sale — official recurrence, January exception and upcoming 2027 dates](https://chiswickcarbootsale.com/)
+
+Research only: no application code or live calendar event data changed.
