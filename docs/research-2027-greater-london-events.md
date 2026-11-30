@@ -3087,3 +3087,46 @@ Source: [Judy's — London vintage and flea markets](https://judysvintagefair.co
 | Cross-borough — Judy's market portfolio | Marylebone, Mile End, Hyde Park and Crouch End January 2027 dates | Existing candidates cross-checked; no duplicate records added |
 
 This pass adds two new date-specific market candidates, upgrades one existing Hackney candidate with direct organiser evidence, and identifies a council/BID-led 2027 high-street activation channel while preserving the distinction between cultural programming and commercial markets. No calendar data or application code has been changed.
+
+
+
+### 58.13 Fifty-eighth discovery pass — Judy's Battersea and Chelsea vintage markets; independent-maker calendar recheck
+
+This pass follows a major independent vintage-market organiser's newly published February programme, checks it against the existing register, and revalidates the Local Makers Market operator calendar and a specialist antiques-fair source.
+
+#### Wandsworth — Judy's Battersea Market, Battersea Arts Centre
+
+Judy's official London market page confirms **Sunday 14 February 2027, 10:30–15:30**, at **Battersea Arts Centre, Lavender Hill, SW11 5TN**. The organiser describes it as one of its larger events, combining vintage fashion, furniture, homewares, independent makers, art and prints, lighting and vintage jewellery. Tickets are required. A separate organiser news article explicitly says the team will return to Battersea Arts Centre on 14 February 2027, corroborating the date and venue. This is a new date-specific organiser-confirmed market candidate.
+
+Sources: [Judy's — official London markets](https://judysvintagefair.com/vintage-markets-london); [Judy's — Battersea and Blackheath February 2027 announcement](https://judysvintagefair.com/news/battersea-blackheath-bumper-vintage-market-weekend).
+
+#### Kensington & Chelsea — Judy's Chelsea Market, Chelsea Town Hall
+
+The same official organiser page confirms **Sunday 21 February 2027, 11:00–16:00**, at **Chelsea Town Hall, King's Road, SW3 5EE**. This edition is focused on mid-century and vintage furniture, homewares, art, prints and lighting. Tickets are required. This is a new, date-specific market candidate; it should be distinguished from the separately recorded Frock Me! and other Chelsea vintage/fashion fairs.
+
+Source: [Judy's — official London markets](https://judysvintagefair.com/vintage-markets-london).
+
+#### Cross-London — Local Makers Market 2027 programme recheck
+
+The organiser's 2027 market calendar and trader application page were rechecked. The London programme currently includes Abney Public Hall (Hackney, 6–7 February and 20–21 November), Corner Corner (Southwark, 3 April, 1 May, 5 June, 3 July, 7 August and 4 September), and Christchurch Hall, Wanstead (Redbridge, 27 November). Visitor hours are 11:00–16:00 and admission is free. These dates were already documented in pass 47 and remain source-confirmed; no duplicate candidates are added.
+
+The organiser states that 2027 trader applications close **Tuesday 1 December 2026**, with decisions due by 11 January 2027. This is a useful short-term monitoring milestone for the operator's trader programme, not a visitor event date. Recheck the market calendar after the application deadline for any further London additions or date changes.
+
+Sources: [Local Makers Market — 2027 market dates](https://localmakers.uk/markets); [Local Makers Market — trader applications and deadline](https://localmakers.uk/apply).
+
+#### Westminster — Adams Antiques Fairs 2027 dates revalidated
+
+Adams Antiques Fairs' own date page continues to publish 11 Sunday fairs at the Royal Horticultural Halls, Elverton Street, SW1 2PB, in 2027: 24 January, 28 February, 21 March, 18 April, 16 May, 13 June, 4 July, 12 September, 3 October, 7 November and 12 December. The page states the usual public hours are 10:00–16:30. These dates were already captured in the earlier report and are a source revalidation only; no duplicate records are proposed. The omission of August is respected rather than filled by inference.
+
+Source: [Adams Antiques Fairs — official 2027 dates](https://www.adamsantiquesfairs.com/fair-dates).
+
+#### Pass 58 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Wandsworth — Battersea / Lavender Hill | Judy's Battersea Market, 14 February 2027, 10:30–15:30, Battersea Arts Centre | New organiser-confirmed vintage market; tickets required |
+| Kensington & Chelsea — Chelsea / King's Road | Judy's Chelsea Market, 21 February 2027, 11:00–16:00, Chelsea Town Hall | New organiser-confirmed vintage/homewares market; tickets required |
+| Hackney — Stoke Newington; Southwark — Canada Water; Redbridge — Wanstead | Local Makers Market 2027 schedule | Existing dates revalidated against organiser calendar; no duplicates |
+| Westminster — Victoria / Pimlico | Adams Antiques Fairs, 11 published Sunday dates in 2027 | Existing series revalidated against organiser's own date page; no duplicates |
+
+This pass adds two new date-specific markets in Wandsworth and Kensington & Chelsea, and strengthens the operator-source register for Local Makers Market and Adams Antiques Fairs. It deliberately does not infer additional dates from monthly/seasonal patterns. No calendar data or application code has been changed.
