@@ -3512,3 +3512,52 @@ Research only: no application code, calendar entries or live event data changed.
 - Negative council inventory statements must be scoped to the inventory they actually describe (for example, permanent market sites), not broadened to all temporary or privately organised public events.
 - A pending licensing application is a proposal record. It must not be promoted as an approved, active or recurring public event without an approval or delivery source.
 
+
+
+## Central London market inventory and specialist-fair refresh — 30 November 2026
+
+### Westminster: reconcile the current six-market inventory and historic wider strategy
+
+- Westminster Council's current market directory says six markets require street-trading licences and its current City Plan (January 2026) names the six council-run sites: Berwick Street, Church Street, Maida Hill, Rupert Street, Strutton Ground and Tachbrook Street. The current six-market inventory should be used rather than the older 2022 strategy's wider count of nine regular markets, which included privately run farmers' markets and Cardinal Place Food Market.
+- **Berwick Street, W1:** Monday–Saturday, 08:00–18:00; fruit/vegetables, flowers, coffee, dairy and international takeaway food. A temporary stall-layout change from 23 November 2026 due to nearby scaffolding is an operational exception, not a closure.
+- **Church Street, NW8:** Monday–Saturday, 08:00–18:00; traditional goods, produce, household goods, clothing and takeaway food; antique quarter at the Lisson Grove end.
+- **Maida Hill, W9:** Friday and Saturday, 08:00–18:00; community market with food, produce, art/craft and clothing. Council says redevelopment/improvement works have been completed and temporary licence applications are being accepted.
+- **Rupert Street, W1:** Monday–Saturday, 15:00–22:00; themed trading by weekday: general market Mon/Tue, artisan food/drink/gifts Wed, world street food Thu, vintage fashion Fri, arts/crafts/jewellery Sat. Themes are subject to trader interest and may change.
+- **Strutton Ground, SW1:** Monday–Friday, 08:00–18:00; lunchtime food, coffee, clothing, jewellery and books.
+- **Tachbrook Street, SW1:** Monday–Saturday, 08:00–18:00; produce, butcher/fishmonger, clothing, household goods and international hot food.
+- **Privately operated Westminster markets:** London Farmers' Markets runs Pimlico Road Farmers' Market on Saturdays 09:00–14:00 and Marylebone Farmers' Market on Sundays 10:00–14:00. They require street-trading licences but are not part of the six council-run street-market sites. Cardinal Place Food Market appears in the older strategy as a privately run Thursday market; its current operation was not reverified in this pass, so keep it as a historical/verification lead rather than current confirmed series.
+- **Data treatment:** Maintain separate operator/management ownership and statutory licensing fields. The six current Council markets, two independent farmers' markets and older Cardinal Place listing must not be merged into one “nine Westminster markets” figure. Store Berwick Street's temporary layout as a dated operational notice.
+- **Sources:** Westminster Council's markets index and current individual pages for Berwick Street, Church Street, Maida Hill, Rupert Street, Strutton Ground and Tachbrook Street; Council privately run markets page; City Plan January 2026; older Markets Strategy (historical comparison).
+
+### Kensington and Chelsea: distinguish Council-managed markets from licensed independent operators
+
+- The Council's current markets page identifies **Portobello Market and Golborne Road** as its headline market area and describes **Chelsea Riverside Community Market** outside Chelsea Theatre on the World’s End Estate every Friday from 12:00, with rotating stalls and a staple fruit-and-vegetable offer.
+- The same Council page lists independent markets for which the Council is not the operator: Notting Hill Gate Farmers' Market; Bute Street (South Kensington) Farmers' Market; Portobello Fashion Market under the A40 Westway flyover; Acklam Village Market; Partridges Food Market at Duke of York Square; and High Street Kensington Farmers' Market.
+- The Council's 2022–27 Markets Plan adds useful source provenance: London Farmers' Markets operates High Street Kensington (Sunday) and Bute Street (Saturday); Imperial College market is Tuesday; Notting Hill market Saturday; Partridges at Duke of York Square Saturday; Portobello Green and Acklam Village Friday–Sunday. The plan is a dated strategy, so verify each operator schedule before rendering as current visitor hours.
+- **Data treatment:** Model the Portobello/Golborne market area, Portobello Fashion Market and Acklam Village Market as distinct formats/series, not a single continuous operator. Council licensing/management role must not be confused with independent operation. The Chelsea Riverside Friday community market is a distinct weekly series and its rotating stalls mean a stable trader roster should not be implied.
+- **Sources:** RBKC Council Markets and Street Trading page (updated 6 May 2026); RBKC Markets Plan 2022–2027.
+
+### City of London / wholesale market boundary
+
+- City of London pages confirm that Smithfield Market operates as a wholesale market Monday–Friday 02:00–08:00 (the page notes the majority of stalls operate approximately 03:00–09:00 and that the market officially closes at midday; reconcile this unusual source wording before presenting visitor hours). It is closed Saturday and Sunday. It is not a conventional public-facing retail market and should be excluded from a consumer market discovery list unless an explicit public-access event is separately announced.
+- Billingsgate Market is a wholesale fish market at Trafalgar Way, Poplar, E14 5ST, Tuesday–Saturday 04:00–08:30, closed Sunday/Monday and bank holidays. Children under 12 are not permitted on the market floor. Although geographically outside the City of London and in Tower Hamlets, it is operated by the City of London Corporation; store physical borough and operator separately. Do not list it as a City of London visitor market.
+- **Data treatment:** Distinguish public retail markets, wholesale trade markets and public-access events held at market venues. Operator jurisdiction is not the physical borough. Public eligibility and visitor restrictions are first-class attributes.
+- **Sources:** City of London Smithfield visitor/access page; City of London Billingsgate visitor/access page.
+
+### Central London specialist antiques and collectors fairs
+
+- **Adams Antiques Fairs**, Royal Horticultural Halls, Elverton Street, SW1 2PB: organiser-published 2027 dates are 24 January, 28 February, 21 March, 18 April, 16 May, 13 June, 4 July, 12 September, 3 October, 7 November and 12 December. All fairs 10:00–16:30. No August date is listed. Treat this as a series with 11 individually confirmed organiser dates, not a monthly recurrence that silently fills August.
+- **CADA Our Art & Antiques Fair**, Chelsea Old Town Hall, King's Road, SW3 5EE: 18–21 March 2027. Opening hours vary by day: Thu 12:00–20:00, Fri/Sat 11:00–18:00, Sun 11:00–17:00. Ticket £10, valid all four days. This is a specialist dealer fair with a ticketed public visitor offer.
+- **Kensington Antiques Fair**, West London: organiser announces Sunday 30 May 2027 and circa 150-stall capacity. The exact venue address, visitor hours and ticket terms should be fetched from the organiser's event detail before the event record is considered complete.
+- **Wimbledon Homes & Antiques Fair:** Antiques Fair Map lists selected 2027 Sundays (4 April, 2 May, 20 June, 18 July, 15 August, 5 September), 09:30–14:00, at Wimbledon. The same specialist directory labels its dates “not yet confirmed”; record these only as a secondary-source lead until the organiser's own date list is verified. The directory lists buyer entry £3 cash and under-16s free, plus seller pitch prices, but those commercial terms also need organiser confirmation.
+- **Peckham Salvage Yard:** Antiques Fair Map lists a 16–17 January 2027 weekend at Peckham. No organiser primary-source confirmation was obtained in this pass; retain as a secondary-source lead, not a confirmed date.
+- **The Giant London Flea:** Antiques Fair Map lists 3 January, 7 February and 7 March 2027, Sundays 10:00–17:00, but the directory's own status remains “not yet confirmed”. Retain as secondary-source leads until checked against the organiser's dated programme.
+- **Sources:** Adams Antiques Fairs official 2027 dates; CADA organiser fair page; Kensington Antiques Fair organiser homepage; Antiques Fair Map London listings and Sunday listing.
+
+### Additional source and completeness rules
+
+- Westminster's historic market strategy and current live inventory are not interchangeable: the strategy's nine-market figure includes independent operators and a Thursday market not reverified in the current directory. Store the source date and inventory scope with every count.
+- Borough-wide market lists should distinguish operator, statutory licensing authority, venue owner and event publisher. This prevents false attribution of independently operated markets to councils.
+- Wholesale markets should be excluded from ordinary consumer discovery by default, but retained in a separate trade/wholesale category with explicit eligibility and access restrictions.
+- A specialist directory's “next date” is useful discovery evidence but must not silently upgrade an event to organiser-confirmed status. Retain exact source and confidence level for each dated instance.
+
