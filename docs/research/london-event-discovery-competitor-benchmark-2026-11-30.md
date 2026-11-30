@@ -2443,3 +2443,44 @@ Research only: no application code or live calendar event data changed.
 - [Stallday — broad London vintage/antiques discovery index](https://stallday.co.uk/vintage-markets)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Seasonal market verification and newly announced community fairs (30 November 2026)
+
+#### New 2027 public-facing additions
+
+- **Danish Fair — St Katharine's Danish Church, Camden:** the church's official page says the next Danish Fair is 22 May 2027, at 4 St Katharine's Precinct, NW1 4HH. The event has a community-fair format, including stalls, children's activities, raffle and fundraising; the organiser invites stallholders and volunteers. The date is explicit, so this is suitable for a confirmed single dated instance. Do not infer the event's opening hours from the 2026 edition unless the 2027 page publishes them.
+- **Friends of Tower Hamlets Cemetery Park Summer Fair — Tower Hamlets:** Saturday 7 August 2027, 12:00–17:00, free entry. The organiser confirms local traders, local artists and handmade crafts, food, activities, guided walks and live entertainment, and is recruiting stallholders with an application deadline of 1 May 2027. This is a community fair with a confirmed market/maker component, not a permanent market.
+- **Eid on the Square — Trafalgar Square, Westminster:** the Mayor of London's 2027 event page explicitly confirms Saturday 22 May, 12:00–18:00, free entry, community stalls and food, and invites community groups, charities, retailers and caterers to apply for stalls. This strengthens the earlier record from a general stall application to a fully specified dated public event with confirmed programme components.
+- **Vaisakhi on the Square — Trafalgar Square, Westminster:** the GLA's official 2027 page confirms the 17 April event and invites community groups, charities, retailers and caterers to apply for stalls. Keep the event date and the stall opportunity as separate evidence fields; an invitation to apply does not prove the final trader roster.
+ 
+#### Cross-year Christmas market schedule audit
+
+- **Southbank Centre Winter Market — South Bank, Lambeth:** the current South Bank London listing states 2 November 2026–4 January 2027, daily 11:00–22:00, with craft traders until 21:00 and closures on 25 and 31 December. It confirms pop-up chalets, street-food stalls and craft traders. This is a season spanning two calendar years, not a 2027-only event. The earlier report's 3 January end date should be treated as superseded by this currently surfaced listing; retain the discrepancy in provenance rather than silently overwriting the older evidence.
+- **Borough Market Christmas trading — Southwark:** the organiser confirms its 2026 festive opening from Monday 30 November, seven days a week through December, with day-specific hours and holiday closures. It explicitly states that the market is free to enter. This is an extension of the established permanent food market, not a separately recurring Christmas market series. The organiser's page gives no 2027 Christmas schedule.
+- **Other London Christmas markets:** current 2026–27 editorial roundups list seasonal markets at Leicester Square, Trafalgar Square, London Bridge City, Covent Garden, Kingston, King's Cross, Old Spitalfields, Greenwich and Camden, among others. These are useful discovery sources for a future borough-by-borough audit, but they do not establish 2027 Christmas dates. Do not roll 2026 opening/closing dates forward or treat the 2026 season as a confirmed 2027 edition.
+- **Wembley Park and Columbia Road seasonal programmes:** editorial guides surface 2026 festive editions, but no organiser-backed 2027 dates were established in this pass. Keep these as date-pending seasonal leads.
+- **Event Traders' Christmas-market directory:** it currently marks Greenwich, Leadenhall, Leicester Square, Merton Abbey Mills, The Blue and Walthamstow Market as not yet confirmed for their next Christmas dates. Treat its "not checked yet" labels as a discovery queue, not evidence that a 2027 event is scheduled.
+
+#### Data-model and editorial implications
+
+1. **Cross-year season identity:** retain a season identifier such as 2026–27 and dated opening/closing boundaries. A season ending on 4 January must not be split into unrelated 2026 and 2027 market series.
+2. **Permanent market festive extension:** Borough Market's December hours are a date-bounded schedule exception on its permanent market, not a new market entity. Preserve standard schedule, festive override and holiday closures independently.
+3. **Market component certainty:** Danish Fair and Tower Hamlets Cemetery Park Summer Fair both have direct organiser evidence for stalls/makers; Eid and Vaisakhi on the Square have official stall invitations. Distinguish confirmed event-market component from the final trader roster.
+4. **Community organiser and fundraising purpose:** Friends of Tower Hamlets Cemetery Park is the event organiser; the cemetery park is the venue and charitable beneficiary. Keep organiser, venue and beneficiary roles distinct.
+5. **Source freshness and conflicts:** where a current listing differs from a previously captured date (Southbank 3 vs 4 January), retain both source snapshots, retrieval date and the preferred current source. Do not silently erase provenance.
+6. **No speculative annual cloning:** Christmas markets are particularly prone to date drift. Keep 2027 as unannounced until each organiser publishes its own 2027–28 dates and trading schedule.
+
+#### Sources
+
+- [Danish Church in London — official Danish Fair 22 May 2027 announcement and stallholder invitation](https://www.danskekirke.org/en/cultural-house/danish-fair)
+- [Friends of Tower Hamlets Cemetery Park — official Summer Fair 7 August 2027, hours, trader programme and application deadline](https://fothcp.org/summer-fair-2027/)
+- [Mayor of London — Eid on the Square 2027 date, hours, stalls and food programme](https://www.london.gov.uk/events/eid)
+- [Mayor of London — Vaisakhi on the Square 2027 stall invitation](https://www.london.gov.uk/events/vaisakhi-square-2027)
+- [South Bank London — current Winter Market dates, hours, closures and trader programme](https://southbank.london/whats-on/winter-market)
+- [Borough Market — official Christmas 2026 opening hours and holiday closures](https://boroughmarket.org.uk/events/christmas-at-borough-market/)
+- [Visit London — 2026 Christmas market discovery guide (not evidence for 2027 dates)](https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london)
+- [Roam London — 2026–27 Christmas/winter source comparison (not evidence for 2027–28 dates)](https://roamldn.com/london-christmas-markets-and-winter-events/)
+- [Event Traders — London Christmas-market trader directory and unconfirmed-date flags](https://eventtraders.co.uk/events/region/london/christmas-market/)
+
+Research only: no application code or live calendar event data changed.
