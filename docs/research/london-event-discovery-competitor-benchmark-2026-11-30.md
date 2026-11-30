@@ -3561,3 +3561,86 @@ Research only: no application code, calendar entries or live event data changed.
 - Wholesale markets should be excluded from ordinary consumer discovery by default, but retained in a separate trade/wholesale category with explicit eligibility and access restrictions.
 - A specialist directory's “next date” is useful discovery evidence but must not silently upgrade an event to organiser-confirmed status. Retain exact source and confidence level for each dated instance.
 
+
+
+## Camden, London Farmers' Markets and south/east London flea-event refresh — 30 November 2026
+
+### Camden: Council inventory and privately managed markets
+
+- Camden Council's current markets directory states **at least 19 regular markets**, of which **eight are public street markets managed by the Council**; the others are privately managed on private land and school car parks. This is a borough-level inventory statement, not a count of eight total markets.
+- Council-managed public street-market series named on the current directory: Chalton Street, Earlham Street, Goodge Place, Inverness Street, Leather Lane, Plender Street, Queen's Crescent and Swiss Cottage.
+- **Chalton Street, NW1 1JH:** historically Wednesday–Friday; from 19 October 2026 the Council says it is operating Monday–Friday on a trial basis. Traders are permitted 07:00–19:00, weather-dependent; the market is mostly active 10:00–16:00. The trial is a schedule validity interval and must not be treated as a permanent five-day recurrence without review.
+- **Earlham Street, WC2H 9LN:** Monday–Saturday; permitted trader hours 07:00–19:00, mostly active 10:00–19:00; street food and clothing.
+- **Goodge Place, W1T 4LZ:** Monday–Friday; permitted trader hours 07:00–19:00, mostly active 10:00–15:00; international street-food/lunchtime market.
+- **Inverness Street, NW1 7HJ:** Monday–Sunday; permitted trader hours 07:00–19:00, mostly active 10:00–18:00; souvenirs, fashion and street food.
+- Council's current pages for Leather Lane, Plender Street, Queen's Crescent and Swiss Cottage should be used as the primary records for their schedules; retain their existence in the official eight-market inventory even where this pass did not independently extract each page's full current hours. The directory's Open Data Portal link is the route to the authoritative spatial/pitch dataset.
+- Camden's private-market category includes Camden Lock/Camden Market, Camden Passage? (Camden Passage is in Islington, not Camden, and must not be included in Camden's borough count), markets in Kings Cross redevelopment areas and school-car-park markets. Preserve the Council's broad 19+ count as an inventory assertion rather than fabricating a full itemised list from it.
+- **Data treatment:** Eight Council-managed public street markets are one subset of a larger mixed-operator market ecosystem. Preserve source scope, operator, venue/land ownership and licensing separately. For Chalton Street, retain the trial's start date and a review-needed state; permitted trading hours are not public-facing hours.
+- **Sources:** Camden Council, Visit Camden's markets (current page); individual market pages linked from the directory; Camden Council Open Data Portal.
+
+### London Farmers' Markets: operator-wide schedule refresh
+
+The operator's current “The Markets” directory lists 19 London-area market series and weekly visitor schedules. The directory is a strong operator source for these recurring series, but individual date exceptions and holiday closures still need checking before a specific visit:
+
+| Market | Published recurrence | Visitor hours | Venue / postcode |
+|---|---|---|---|
+| Balham | Saturday | 09:00–13:00 | Henry Cavendish Primary School, SW12 0JA |
+| Blackheath | Sunday | 10:00–14:00 | Blackheath Station car park, SE3 9LA |
+| Bloomsbury Lunch | Wednesday and Thursday | 09:00–14:00 | Woburn Square, WC1H 0AA |
+| Ealing | Saturday | 09:00–13:00 | Leeland Road, W13 9HH |
+| Highbury Fields | Sunday, from 26 July 2026 | 10:00–14:00 | Highbury Crescent, N5 1RR |
+| High Street Kensington | Sunday | 10:00–14:00 | Phillimore Walk, W8 7RX |
+| Islington | Sunday | 10:00–14:00 | Chapel Market, N1 9PZ |
+| Marylebone | Sunday | 10:00–14:00 | St Vincent Street / Aybrook Street, W1U 4DF |
+| Notting Hill | Saturday | 10:00–14:00 | Fox Primary School, W8 7PP |
+| Parliament Hill | Saturday | 10:00–14:00 | William Ellis School / Hampstead Heath entrance, NW5 1RN |
+| Pimlico Road | Saturday | 09:00–14:00 | Orange Square, SW1W 8UT |
+| Queen's Park | Sunday | 10:00–14:00 | Salusbury Primary School, NW6 6RG |
+| South Kensington | Saturday | 09:00–14:00 | Bute Street, SW7 3EX |
+| Swiss Cottage | Wednesday | 10:00–15:00 | Eton Avenue, NW3 3EU |
+| Twickenham | Saturday | 09:00–13:00 | Holly Road Car Park, TW1 4HF |
+| Walthamstow | Sunday | 10:00–14:00 | Town Square, E17 7JN |
+| West Hampstead | Saturday | 10:00–14:00 | Thameslink station forecourt, NW6 1PF |
+| Westminster Bridge Lunch | Thursday | 10:00–15:00 | St Thomas' Hospital Gardens, SE1 7EP |
+| Wimbledon | Saturday | 09:00–13:00 | Wimbledon Park Primary School, SW19 8EJ |
+
+- **Coverage implication:** The LFM operator list includes series across many boroughs and should be reconciled against borough market inventories. It currently lists 19 locations on this page; a wider market-count figure elsewhere should not be substituted for this exact page snapshot.
+- **Data treatment:** Each series has its own schedule, venue and likely holiday exceptions. Do not assume the market runs every calendar week just because the operator says 51 weeks per year. Highbury Fields has an explicit 2026 start date; retain it as a new series rather than backdating it.
+- **Source:** London Farmers' Markets official “The Markets” directory, retrieved 30 November 2026.
+
+### Hackney and Newham: organiser-confirmed 2027 flea events
+
+The Hackney Flea Market organiser's own event calendar publishes a series of 2027 events. These are dated event instances, not a weekly recurrence:
+
+| Event | Published 2027 dates | Venue | Hours |
+|---|---|---|---|
+| The Giant London Flea | 3 January, 7 February, 7 March | Queen Elizabeth Olympic Park, E15 2GZ | 10:00–17:00 (3 January listing's end-time text is malformed; verify before display) |
+| Hackney Flea Market | 9–10 January; 13–14 February; 13–14 March; 3–4 April; 8–9 May; 12–13 June; 10–11 July; 28–29 August; 11–12 September; 16–17 October; 27–28 November | Stoke Newington Church Street, N16 0AS | 10:00–17:00 |
+| Big South London Flea | 16 January; 10 April; 23 October | Unit 8, Copeland Park, SE15 3SN | 10:00–17:00 |
+| Peckham Salvage Yard | 16–17 January; 11 April; 24 October | Unit 8, Copeland Park, SE15 3SN | 10:00–17:00 |
+| Under The Flyover Flea | 1 May; 19 June; 7 August | Hammersmith, W6 9PJ | 10:00–17:00 |
+| Drumsheds Spring Flea | 6 June | 6 Glover Drive, N18 3HF | 10:00–16:00 |
+| Walthamstow Flea Market | 18 July | Big Penny Social, Walthamstow | 11:00–17:00 |
+
+- The organiser page contains a malformed Giant London Flea 3 January time range (“10am–5am”) and a March event whose displayed date range reads 7 March to 7 February. These are source defects; retain the exact source snapshot and flag the affected instance for manual confirmation rather than silently correcting it.
+- The 2027 Hackney Flea Market events are organised at Stoke Newington Church Street; do not treat the series as a fixed monthly recurrence. The dates are event-by-event publications.
+- Big South London Flea and Peckham Salvage Yard share the Copeland Park venue but are separately named event series. Their same-weekend January programme is not a single combined market.
+- Under The Flyover Flea is physically in Hammersmith W6 9PJ (Hammersmith & Fulham), not Hackney. Drumsheds is N18 (Enfield), and the Walthamstow Flea listing is at Big Penny Social; classify by venue borough rather than organiser brand or website grouping.
+- **Sources:** Hackney Flea Market organiser event calendar; official event ticket links embedded in the calendar.
+
+### Bermondsey Antique Market: Council-hosted dated events versus weekly recurrence
+
+- Southwark Council's public event listing identifies Bermondsey Antique Market as an independently contributed event, not a Council event, and says it takes place every Friday.
+- The page currently enumerates dated instances 25 June, 2 July and 9 July 2027, each 07:00–14:00, alongside November/December 2026 dates. This is direct evidence for those three 2027 instances, while the general “every Friday” field is the stated recurrence.
+- Earlier operator/council sources in the project disagree on visitor opening time (06:00 vs 07:00). Preserve both source-specific schedules and prefer the Council's explicitly dated 2027 entries for those instances; do not overwrite the operator's claimed 06:00 opening without reconciliation.
+- The page says the event is free to attend and includes antiques, vintage, collectables, jewellery and art. Because the page is publicly contributed, its publisher is not the event organiser.
+- **Sources:** Southwark Council Bermondsey Antique Market listing; operator/market information already catalogued in the borough source register.
+
+### Coverage and modelling consequences
+
+- Camden's 19+ market count, eight Council-managed street markets and LFM's 19-operator-series directory are three different inventory scopes. Do not compare them as like-for-like totals.
+- A single organiser can run series across multiple boroughs; classify event location using the physical venue, not organiser identity.
+- One venue can host multiple independent event series (Copeland Park, Queen's Park school, etc.). Use separate series and dated instances with a shared venue entity.
+- Source defects in machine-readable event pages must be represented as validation warnings, not silently normalised into plausible dates or hours.
+- Council-hosted event platforms can publish independently contributed listings. Publisher, organiser, operator and licensing authority are separate roles.
+
