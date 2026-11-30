@@ -2594,3 +2594,34 @@ The organiser's application page also lists events in Norwich and Cambridge; tho
 - [Southwark Council — Bermondsey Antique Market weekly schedule and selected 2027 dates](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market)
 
 Research only: no application code or live calendar event data changed.
+
+
+#### Independent farmers' market directory cross-check and unresolved coverage leads
+
+A separate Greater London farmers' market directory currently lists **22 markets** across the region, including several operators and markets not present in the London Farmers' Markets operator's own current location list. This is a discovery index, not primary confirmation. It provides a useful gap list for follow-up:
+
+- **Brockley Market — Lewisham:** directory reports Saturdays 10:00–14:00.
+- **Crouch End Farmers' Market — Haringey:** Saturdays 10:00–14:00; attributed by the directory to London Farmers' Markets, although it is not present in the operator's current 19-item location list.
+- **Crystal Palace Food Market — Bromley/Lambeth boundary area:** Saturdays 10:00–15:00; verify exact trading site and borough before assigning a borough.
+- **Dulwich Farmers' Market — Southwark:** Fridays 09:00–13:00; directory attributes it to London Farmers' Markets, but it is not present in the operator's current location list.
+- **Hampstead Farmers' Market — Camden:** Saturdays 10:00–14:00.
+- **Highgate Farmers' Market — Haringey:** Sundays 10:00–14:00.
+- **Parsons Green Farmers' Market — Hammersmith & Fulham:** Sundays 10:00–14:00.
+- **Stoke Newington Farmers' Market — Hackney:** Saturdays 10:00–14:30.
+- **Wandsworth Park Farmers' Market — Wandsworth:** Sundays 10:00–14:00.
+- **West Norwood Feast — Lambeth:** first Sunday of the month, 10:00–16:00; this is a broader community high-street market/festival model rather than necessarily a conventional farmers' market.
+
+The directory also lists established markets already represented elsewhere in this report, including Borough Market, Ealing, Blackheath, Islington, Marylebone, Notting Hill, Pimlico Road, Queen's Park, Twickenham, Walthamstow and Wimbledon. Avoid duplicate series records when importing directory data; match on operator, physical site, recurring schedule and market identity, not just display name.
+
+**Operator-count discrepancy:** the LFM operator's current public page visibly enumerates 19 market names, while the independent UK Farmers Markets organiser index attributes 17 markets to London Farmers' Markets. The two sources do not currently reconcile. Preserve both observations with source dates; do not state an authoritative operator total until the operator confirms whether the 19 visible entries include new/renamed markets or whether the directory is stale. In particular, Crouch End and Dulwich are attributed to LFM by the directory but absent from the operator's own list, which is the primary source for its current operation.
+
+The same directory lists **Chislehurst Farmers Market** as monthly, but labels its date range 2000–2025. Treat it as a potentially discontinued market, not a current 2027 event. Its presence in a directory is not evidence of continued operation.
+
+#### Additional sources
+
+- [UK Farmers Markets — Greater London directory, 22 market entries and weekly schedules](https://farmers-market.org.uk/region/greater-london)
+- [UK Farmers Markets — London Farmers' Markets organiser index, currently attributing 17 markets](https://farmers-market.org.uk/organisers/london-farmers-markets)
+- [London Farmers' Markets — current primary operator market list, 19 visible entries](https://www.lfm.org.uk/markets-home/)
+- [Understead — Greater London market directory, including historic Chislehurst listing (discovery lead only)](https://understead.org/uk/greater-london/greater-london/)
+
+Research only: no application code or live calendar event data changed.
