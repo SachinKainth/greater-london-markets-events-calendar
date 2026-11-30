@@ -3107,3 +3107,90 @@ Sources:
 6. **A pending street-trading application is not an operating-market confirmation.** Brentford's application is useful evidence, but only the council's regeneration page supports the Sunday food-market identity; detailed schedule needs verification.
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+## Further borough market inventory audit — Bromley, Croydon, Sutton and Bexley (30 November 2026)
+
+### Bromley: Charter Market and test-trading programme
+
+Bromley Council confirms its Charter Market on the pedestrianised High Street between Market Square and the Churchill Theatre. It operates Thursday, Friday and Saturday, 09:00–17:00, throughout the year. The market offers traditional and specialist goods, produce, gifts, food, jewellery, crafts and vinyl.
+
+A February 2026 procurement notice for the stall assembly and maintenance service specifies 46 market stalls weekly, with the actual number varying according to trader bookings. It also describes up to seven extended markets annually, including the Christmas extension. This is an operational capacity/service requirement, not a guaranteed 46 occupied pitches each day. Bromley Council's test-trading scheme also advertises further New Year opportunities commencing February 2027; this is evidence of a trader-development programme, not an extra weekly public market series.
+
+| Field | Verified information |
+|---|---|
+| Market | Bromley Charter Market |
+| Location | High Street pedestrian area, between Market Square and Churchill Theatre, Bromley |
+| Days and hours | Thursday–Saturday, 09:00–17:00 |
+| Operational scale | Procurement requirement for up to 46 assembled stalls; weekly trader bookings vary |
+| Extended editions | Up to seven extended markets per year; Christmas extension |
+| 2027 note | Test-trading opportunities from February 2027; do not create additional public dates without a published schedule |
+
+Sources:
+- [Bromley Council — Bromley Charter Market](https://www.bromley.gov.uk/markets/bromley-charter-market)
+- [Bromley Council — Information for traders](https://www.bromley.gov.uk/markets/bromley-charter-market/2)
+- [Find a Tender — Bromley Market Stalls Assembly & Maintenance Service, published 20 February 2026](https://www.find-tender.service.gov.uk/Notice/015665-2026/PDF)
+- [Bromley Council — Test trading stall scheme](https://www.bromley.gov.uk/markets/test-trading-market-stall-scheme/2)
+
+### Croydon: five council-listed market destinations, with different recurrence patterns
+
+Croydon Council's current market directory lists five destinations. They are not five equivalent weekly markets:
+
+| Market / destination | Location | Recurrence / schedule | Classification and caveats |
+|---|---|---|---|
+| Surrey Street Market | Surrey Street, Croydon town centre, CR0 1RG | Council says seven days a week; Monday–Saturday market trading hours in licence conditions are 06:00–18:00. Sunday market is separately promoted, with Sunday venue/public hours stated as 10:30–17:00. | Long-running daily market; Sunday programme includes a distinct alternative/artisan-food offer and weekly events. Do not assume weekday and Sunday trader mix is identical. |
+| New Addington Market | Central Parade, CR0 0JD | Tuesday and Friday, 09:00–16:00 | Council trader page confirms days and hours. |
+| Clocktower Market | 18 Station Street, South Norwood, SE25 5AJ | First Saturday monthly | Council directory confirms monthly recurrence; no public hours captured in this pass. |
+| Crystal Palace Food Market | Haynes Lane, Upper Norwood, SE19 3AP | Every Saturday | Council describes fish, meat, bread, fruit, crafts and street food; no public hours captured in this pass. |
+| North End visiting markets | North End, Croydon town centre, CR0 1TY | Up to four times a year | Croydon BID organises visiting markets; no 2027 dates published in sources captured here. Not a permanent weekly market. |
+
+The Surrey Street sources contain schedule distinctions worth preserving. Croydon's market directory says it is a daily market; its licence conditions specify Monday–Saturday hours, while its market visitor page gives different Sunday public hours and highlights a new Sunday programme. The NMTF entry describes Sunday as an alternative market selling goods and artisan foods. Store the Sunday format separately or as a distinct weekly component under the Surrey Street umbrella.
+
+Sources:
+- [Croydon Council — Find a market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market)
+- [Croydon Council — Surrey Street Market](https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market)
+- [Croydon Council — Apply for a market stall pitch](https://www.croydon.gov.uk/business-licences-and-tenders/markets/apply-market-stall-pitch)
+- [Croydon Council — Surrey Street licence conditions](https://www.croydon.gov.uk/sites/default/files/Business%20licences%20and%20tenders/Markets/Application%20forms%20and%20guides/Croydon_Street_Trading_Licence_Conditions.pdf)
+- [NMTF — Surrey Street Outdoor Market](https://www.nmtf.co.uk/market-near-me/surrey-street-outdoor-market)
+
+### Sutton: Sutton High Street permanent market pitches
+
+Sutton Council identifies Sutton High Street as one of three designated streets for permanent street trading in the borough. Its market FAQ states that the market runs every day throughout the year, including bank holidays. The FAQ describes trader set-up and exit windows rather than visitor opening hours: Monday–Saturday set-up 05:30–09:00 and exit 16:00–19:00 (later in December); Sunday set-up 08:00–10:00 and exit 15:30–17:30. These are not visitor-facing market opening hours and should not be displayed as such.
+
+The council's permanent-pitch page explains that traders can obtain temporary licences before moving to an annual permanent licence, subject to a minimum of two trading days per week. That flexibility means not every pitch is necessarily occupied every day; the daily market recurrence should not be read as a guarantee of a full daily trader roster.
+
+Sources:
+- [Sutton Council — Street trading on Sutton High Street](https://www.sutton.gov.uk/businesses-and-licensing/licensing/street-trading/street-trading-sutton-high-street)
+- [Sutton Council — Sutton Market FAQ](https://www.sutton.gov.uk/documents/d/guest/sutton-market-faq-2-)
+
+### Bexley: Hall Place farmers' market, Saturday schedule discrepancy and 2026 seasonal market
+
+Hall Place & Gardens' own Farmers Market page describes a regular market in the arrivals courtyard outside the visitor centre, 10:00–14:00, on the first Sunday and third Saturday of each month. However, its general opening-times page says first Sunday and second Saturday. The Hall Place event listings independently confirm first-Sunday monthly events, and a specialist farmers-market operator's 2026 calendar lists third-Saturday dates. The Saturday recurrence therefore remains a source conflict (second vs third Saturday); preserve the two assertions and do not choose a single recurrence without clarification.
+
+| Series / event | Location | Schedule | Evidence status |
+|---|---|---|---|
+| Hall Place Farmers Market — Sunday | Arrivals courtyard, Hall Place & Gardens, Bourne Road, Bexley, DA5 1PQ | First Sunday monthly, 10:00–14:00 | Confirmed by venue's recurring listing and dated 2026 event records. |
+| Hall Place Farmers Market — Saturday | Same venue | Venue market page says third Saturday; general opening-times page says second Saturday; operator calendar for 2026 lists third Saturdays, 10:00–14:00 | Recurrence conflict. Do not generate 2027 instances until reconciled. |
+| Hall Place Christmas Craft Fair | Historic house, Hall Place | Annual event; council page captured a 14–15 November edition, 10:00–16:00 | 2026 edition only in the source captured; no 2027 date confirmed. Separate from the outdoor farmers market. |
+| Hall Place Christmas Market Weekend | Courtyard, Hall Place | 3–6 December 2026; Thu/Fri 16:00–21:00, Sat/Sun 12:00–21:00 | Explicitly a new 2026 four-day edition, free entry, 25–30 stalls; do not assume it recurs in 2027. |
+
+Sources:
+- [Hall Place & Gardens — Farmers Market](https://www.hallplace.org.uk/farmers-market/)
+- [Hall Place & Gardens — opening times and market recurrence](https://www.hallplace.org.uk/opening-times/)
+- [Hall Place & Gardens — dated event listings](https://www.hallplace.org.uk/event/)
+- [My Farmers Market — Hall Place Bexley 2026 calendar](https://www.myfarmersmarket.co.uk/bexley/)
+- [Bexley Council — Hall Place Christmas Craft Fair](https://www.bexley.gov.uk/events/hall-place-christmas-craft-fair)
+- [Bexley Council — Hall Place Christmas Market Weekend, 3–6 December 2026](https://www.bexley.gov.uk/events/hall-place-christmas-market-weekend)
+
+### Product and data-quality implications
+
+1. **Capacity is not attendance or occupied stalls.** Bromley's 46-stall assembly requirement is a service capacity, while actual bookings vary week to week.
+2. **A market destination can host distinct weekly formats.** Surrey Street's Sunday alternative/artisan-food programme should not inherit weekday trader assumptions.
+3. **Temporary visiting markets are not permanent series.** Croydon North End's up-to-four annual markets need individual dated instances when BID announces them.
+4. **Trader set-up/exit windows are not public opening hours.** Sutton's FAQ is operational guidance for traders; show visitor hours only when explicitly published.
+5. **Recurrence source conflicts must survive ingestion.** Hall Place's second-vs-third-Saturday conflict is precisely the sort of discrepancy a single canonical recurrence field would erase.
+6. **A new seasonal event is not automatically annual.** Hall Place's 2026 Christmas Market Weekend is expressly new for 2026; do not infer a 2027 repeat.
+
+Research only: no application code or live calendar event data changed.
