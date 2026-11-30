@@ -1996,3 +1996,20 @@ This pass checks for specialist formats that general event directories often fla
 - [Parsons Green Fair — trader information and date caveat](https://eventtraders.co.uk/events/parsons-green-fair/)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Specialist collector and hobby fairs: teddy-bear / doll collecting (30 November 2026)
+
+- **Hugglets Winter BearFest and Hugglets BLYTHE & friends, Kensington Town Hall, Hornton Street W8 7NX (Kensington and Chelsea):** the organiser confirms Sunday 28 February 2027. General-public opening is 11:00–16:00; Hugglets Club members enter from 10:30. Winter BearFest brings together antique and modern teddy bears, artists, clothing/accessories and bear-making supplies. The 2027 edition adds a separate additional floor for Blythe dolls, outfits, accessories and community/workshop activity; one ticket covers both floors.
+- This is a specialist collector fair rather than a general craft market. It deserves category coverage under collectibles / toys / dolls / teddy bears and a searchable organiser/series relationship. The two branded floors share one date and venue but can be represented as one event with multiple programme areas, rather than duplicate independent market instances.
+- Hugglets' own future-dates page confirms the 2027 London event and separately lists its 2027 TEDDIES Festival at the NEC in Birmingham. Only the Kensington Town Hall event belongs in the Greater London dataset.
+- **Toy Fair 2027, Olympia, 19–21 January:** the organiser confirms this is an industry trade exhibition and explicitly says the general public and children aged 5–15 are not admitted. It should therefore be excluded from the public-facing visitor calendar (or retained only in a separate trade-only events dataset if the product later supports that audience). This is a useful scope guardrail: a London event being a fair or exhibition does not automatically make it a public visitor event.
+
+#### Sources
+
+- [Hugglets — Winter BearFest 2027 event page](https://hugglets.com/festivals/wbf27-2/)
+- [Hugglets — future dates](https://hugglets.com/future-dates/)
+- [Hugglets — BLYTHE & friends programme](https://hugglets.com/bf27/)
+- [Toy Fair — visitor information and public-access restriction](https://www.toyfair.co.uk/)
+
+Research only: no application code or live calendar event data changed.
