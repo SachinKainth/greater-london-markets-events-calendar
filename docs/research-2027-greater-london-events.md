@@ -1589,3 +1589,78 @@ Sources: [Harrow Council — What's On](https://www.harrow.gov.uk/whatson), [Pin
 | Harrow | Pinner Village Hall Christmas Fair and local neighbourhood listings are currently 2026-only | Source network; no 2027 fair date confirmed in this pass |
 
 This pass strengthens local market source coverage in Hounslow, Sutton and Merton and maps Pinner's neighbourhood event channels in Harrow. It found no new fully confirmed 2027 fair date; it does identify a set of explicit third-party date leads that must remain provisional until the organisers confirm them. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 35. Neighbourhood-level follow-up — pass 30: Ealing, Wandsworth, Lewisham and Greenwich
+
+This pass examines town-centre and neighbourhood event channels in west, south-west and south-east London. It separates confirmed 2027 festivals from ongoing market networks and 2026-only activations. It also records market operating patterns as discovery sources without calculating individual 2027 occurrences.
+
+### 35.1 Ealing — Southall Children's Day is a distinct neighbourhood strand within Ealing Book Festival
+
+The Ealing Book Festival's 2027 return (27 April–2 May) was already identified in an earlier pass. A new local report adds a more geographically specific strand: a **Children's Day in Southall on 24 April 2027**, with storytelling and creative activities aimed at families beyond Ealing Broadway. The same report says school and community events begin during the week of 19 April, while the main six-day programme uses University of West London, Questors Theatre and Pitzhanger Manor & Gallery. Full programme, participating authors and ticket details were expected in February 2027. This is currently secondary-source detail and should be checked against the festival's own programme when published. Treat Southall Children's Day as a potential sub-event/venue entry, not a duplicate of the main festival until the organiser clarifies whether it has a distinct public schedule.
+
+No additional individually dated 2027 market or fair was verified in this Ealing neighbourhood pass. Acton, Hanwell, Greenford and Northolt remain priority local-source gaps for future work, including high-street groups, community centres, churches, schools and independent organisers.
+
+Source: [Ealing Spotlight — Ealing Book Festival returns in 2027](https://ealingspotlight.com/news).
+
+### 35.2 Wandsworth — official 2027 Arts Fringe dates; Tooting vintage market remains a 2026-only precedent
+
+Wandsworth Council's official culture platform confirms **Wandsworth Arts Fringe (WAF) 2027 from 9–13 June 2027**, a five-day programme spanning venues and spaces across the borough. The council describes it as an open-access festival covering theatre, comedy, music, exhibitions, experimental performance and outdoor art. The refreshed 2027 format is shorter than previous years, with artist/venue participation information and expressions of interest already published. This is a confirmed borough-wide cultural festival, not a market/fair by default; include only if the calendar's existing cultural-festival scope permits it.
+
+The council's **Totterdown Street Vintage Market** in Tooting (25 October 2026, 12:00–17:00) is a useful example of a one-off high-street activation curated with The Urban Vintage Affair. It is not evidence of a 2027 repeat. Retain Totterdown Street and the Council High Streets Team as a source/monitoring lead for future vintage and specialist markets.
+
+The borough's Welcome to Wandsworth platform is a valuable neighbourhood discovery source, covering Battersea, Putney, Tooting, Balham, Wandsworth Town, Earlsfield, Roehampton and Southfields. It should be revisited for event-specific 2027 listings as the Fringe programme and local high-street calendar develop.
+
+Sources: [Welcome to Wandsworth — WAF 2027](https://welcometowandsworth.com/wandsworth-arts-fringe/), [WAF 2027 participation page](https://welcometowandsworth.com/take-part-in-wandsworth-arts-fringe/), [Wandsworth Council — Totterdown Street Vintage Market](https://welcometowandsworth.com/whats-on/event/aDE-totterdown-street-vintage-market/), [Welcome to Wandsworth](https://welcometowandsworth.com/).
+
+### 35.3 Lewisham — People's Day confirmed; market portfolio and neighbourhood activation sources expanded
+
+The official We Are Lewisham page confirms **Lewisham People's Day on Saturday 10 July 2027 at Mountsfield Park**. It describes a free flagship festival with live music, culture, food, creativity and family activities, and explicitly invites trader expressions of interest. This is a strong date-specific public event with a relevant community-stall/food component. Keep the existing People's Day candidate and use the official organiser page as its primary source.
+
+Lewisham Council's market directory, updated in November 2026, maps permanent and privately operated market sites across several neighbourhoods:
+- **Catford Broadway:** council street market Monday–Saturday, 09:00–17:00; Catford Centre covered market is a separate private operation.
+- **Deptford High Street and Douglas Way:** market days Wednesday, Friday and Saturday, 09:00–17:30; includes general goods and bric-a-brac/second-hand trading.
+- **Lewisham town centre:** Monday–Saturday 09:00–18:00 and Sunday 10:00–16:00.
+- **Brockley Market:** Saturday, 10:00–14:00, at Lewisham College car park.
+- **Telegraph Hill Market:** Saturday, 10:00–15:00.
+- **Beckenham Place Park Food & Farmers Market, Blackheath Station market and Horniman Museum market:** Sunday operations.
+
+The Council's markets service also identifies Queensthorpe Square/Sydenham, Venner Square and other isolated pitches. Its July 2026 response to a councillor confirms that it is exploring more community-focused events and market offers at Giffin Square in Deptford and intends to expand town-centre activation around Deptford and Catford. These are source networks and policy intentions, not published 2027 event dates.
+
+**Deptford Flower Market** is an independent community/maker market at Carriage Way, SE8 4BX, usually operating on the first Saturday of the month, 09:00–16:00. No individually published 2027 dates were found; do not calculate them. **Sydenham Night Market** was a 2026 Summer Streets-funded series (Fridays 17 July–18 September 2026, 17:00–22:00) at Sydenham Station Approach. It is a useful precedent and organiser lead (Food Market Company), not a 2027 commitment.
+
+Lewisham's local What's On feed currently shows several one-off 2026 fairs and markets (including a Community Zine Fair, Christmas makers markets, FUSS Fair and open studios). These demonstrate a broad small-venue ecosystem but must not be rolled forward to 2027. The feed should be revisited during the 2027 announcement cycle.
+
+Sources: [We Are Lewisham — People's Day](https://www.wearelewisham.com/page/lewisham-peoples-day/), [Lewisham Council — Discover markets](https://lewisham.gov.uk/inmyarea/markets/deptford-markets), [We Are Lewisham — market sites](https://www.wearelewisham.com/page/Markets-in-Lewisham/), [Lewisham Council — July 2026 market activation response](https://lewisham.moderngov.co.uk/mgConvert2PDF.aspx?ID=152195), [Deptford Flower Market](https://www.wearelewisham.com/organisations/deptfordflowermarket/), [Lewisham Council — Sydenham Night Market](https://lewisham.gov.uk/articles/news/new-night-market-coming-to-sydenham-this-summer), [We Are Lewisham — What's On](https://www.wearelewisham.com/events/).
+
+### 35.4 Greenwich — Eltham, Royal Arsenal, Kidbrooke and Woolwich market network clarified
+
+Royal Greenwich Council's current market directory gives a more precise neighbourhood-level map than a generic borough market list:
+- **Eltham Producers' Market, Passey Place:** second and fourth Saturdays each month except December, 10:00–15:00. The first market of each month also features community stalls and free arts/crafts (the council wording should be checked with the operator to clarify how this overlays the second/fourth-Saturday pattern).
+- **Royal Arsenal Producers Market, Artillery Square, Woolwich:** second and fourth Saturdays except December, 10:00–15:00, with 40+ stalls, local makers, food and free live entertainment.
+- **Kidbrooke Village Sunday Market:** fourth Sunday each month except December, 10:00–15:00, including community stalls and free live entertainment.
+- **Beresford Square Market, Woolwich:** council-run daily market, Monday–Sunday 08:00–16:00, subject to bank-holiday variation.
+- The wider council directory also maps Greenwich Market, Cutty Sark Street Food Market, Dial Arch pop-ups, Kidbrooke street-food pop-ups and Severndroog Castle Producers' Market.
+
+These are ongoing market/source records. No individually dated 2027 editions were found in this pass, and none should be generated from the monthly patterns. For Royal Arsenal and Eltham, the operator CC Events/the Producers Markets website is the key source to monitor; council directory wording and operator schedules should be reconciled when 2027 dates appear.
+
+The local Blackheath & Greenwich events calendar is a useful neighbourhood-level discovery source, but the visible listings in this pass were largely current/2026 events; it is not primary evidence for 2027 market dates. **Plumstead Community Market** is another small community-maker source, with 2026 posts and a neighbourhood organiser presence; no 2027 dates were published in the material checked.
+
+Sources: [Royal Greenwich Council — markets directory](https://www.royalgreenwich.gov.uk/directory/37/markets), [Eltham Producers' Market council record](https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market), [Royal Arsenal Producers Market council record](https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market), [Kidbrooke Village Sunday Market council record](https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market), [Beresford Square Market council record](https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market), [Blackheath & Greenwich local What's On](https://blackheathandgreenwich.uk/whats-on), [Plumstead Community Market](https://plumsteadcommunitymarket.co.uk/).
+
+### 35.5 Thirtieth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Ealing | Southall Children's Day, 24 April 2027, as a neighbourhood strand of Ealing Book Festival; main festival 27 April–2 May | Secondary-source lead; verify organiser programme and whether it is a distinct entry |
+| Wandsworth | Wandsworth Arts Fringe, 9–13 June 2027, official council culture platform | Confirmed date-specific cultural festival; taxonomy review, not a market/fair |
+| Wandsworth | Totterdown Street Vintage Market, 25 October 2026 | 2026-only precedent and Council High Streets Team source lead; no 2027 repeat inferred |
+| Lewisham | People's Day, 10 July 2027, Mountsfield Park; trader expressions of interest open | Officially confirmed flagship festival with food/stalls/family programme |
+| Lewisham | Council market sites in Catford, Deptford, Lewisham, Sydenham, Brockley, Telegraph Hill, Beckenham Place Park, Blackheath and Forest Hill | Market/source network; no 2027 occurrences calculated |
+| Lewisham | Deptford Flower Market usually first Saturday monthly | Recurrence-only source; await individual 2027 dates |
+| Lewisham | Sydenham Night Market ran July–September 2026 | 2026-only activation; monitor for any 2027 return |
+| Greenwich | Eltham Producers', Royal Arsenal Producers and Kidbrooke Village Sunday markets with council-published recurrence/hours | Permanent market/source network; reconcile operator calendar; no individual 2027 dates inferred |
+| Greenwich | Beresford Square daily market and Greenwich/Cutty Sark/Dial Arch/Severndroog sites | Permanent market/source map; no one-off 2027 dates in this pass |
+| Greenwich | Plumstead Community Market | Small local organiser/source network; 2026 material only, no 2027 dates |
+
+This pass adds one official 2027 borough-wide cultural festival (Wandsworth Arts Fringe), strengthens the primary-source record for Lewisham People's Day, and materially improves the market/neighbourhood source map for Lewisham and Greenwich. Ealing's Southall Children's Day remains a secondary-source sub-event lead. No dates were calculated from recurring market patterns, and no 2026-only market activations were promoted into 2027. No calendar data or application code changed; issue #42 remains incomplete.
