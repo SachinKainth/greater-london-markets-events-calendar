@@ -1628,3 +1628,64 @@ Sources: [Smithfield visitor information](https://www.cityoflondon.gov.uk/suppor
 - Check temporary street-trading/event licences for Carter Lane, Cloth Fair and Paternoster Square only when dated City event programmes are published.
 - Monitor the parliamentary progress of the City of London (Markets) Bill, Newham planning permission and Albert Island development milestones; update market status only when the transition is formally confirmed.
 - Keep the City of London distinct from Tower Hamlets and Waltham Forest in all map, filter and borough counts, while retaining City Corporation operator relationships.
+
+
+## 25. Second-pass specialist discovery audit: antiques, flea, vintage and car-boot events
+
+**Research checked:** 30 November 2026. This pass prioritises specialist fairs and flea/car-boot events that are easy to miss in council street-market directories. Organiser-published schedules are preferred; venue listings and specialist directories are retained as corroboration or discovery leads. Selected-date events must not be converted into weekly recurrence.
+
+### Stronger organiser / venue evidence
+
+| Market / event | Location and published schedule | Evidence assessment and implementation note |
+|---|---|---|
+| Crook Log Antique & Collectors Fair | Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH. Haddon Events publishes 10 Jan, 7 Mar, 9 May and 3 Oct 2027. The fair is indoors, with up to 140 stalls; public hours 10:00–16:00 and early trade from 09:00 are shown on fair listings. | **High confidence for identity and four 2027 dates:** organiser's 2026/27 date page names the 10 January event; Antiques Atlas lists the full four-date series and venue details. The user had previously identified this fair as a coverage gap. Do not infer monthly recurrence from four dates. |
+| Chiswick Car Boot Sale | Chiswick School, Staveley Road, London W4 3UN. Organiser says first Sunday of each month except January; buyer opening 06:30–12:30. Published upcoming dates include 6 Dec 2026, 7 Feb, 7 Mar and 4 Apr 2027. | **High confidence:** direct organiser page. Store as a recurring series with explicit January exception, while retaining dated instances and a cancellation/weather check warning. |
+| Hackney Flea Market | Stoke Newington Church Street, N16 0AS. Organiser lists selected weekends, including 9–10 Jan, 13–14 Feb, 13–14 Mar, 8–9 May, 12–13 Jun, 11–12 Sep, 16–17 Oct and 27–28 Nov 2027. Usual listed hours 10:00–17:00. | **High confidence for dates as displayed on organiser calendar, with a source anomaly:** the page's 7 March Giant London Flea record has a malformed end date (7 February). Do not import that malformed event instance; seek corrected organiser confirmation. Hackney Flea itself is selected-weekend, not weekly. |
+| The Giant London Flea | Queen Elizabeth Olympic Park multi-storey car park, 3 Lesney Avenue, London E15 2GZ. Organiser calendar lists 3 Jan and 7 Feb 2027, 10:00–17:00; 7 March listing has a date-field error described above. | **High confidence for 3 Jan and 7 Feb:** organiser calendar plus the 3 January ticket page. Do not create 7 March until the organiser corrects the malformed end date. The organiser describes a large indoor flea market; the ticket page states 150+ traders. |
+| Under The Flyover Flea | Sussex Place / beneath Hammersmith Flyover, W6 9PJ. Hackney Flea Market's calendar lists 1 May, 19 Jun and 18 Sep 2027, 10:00–17:00. | **Good organiser evidence:** the organiser's calendar and ticket page describe a specialist flea market beneath the Hammersmith Flyover with 100+ traders and natural shelter. Selected dates, not weekly recurrence. Verify precise pin/entrance because the listing uses a broad venue label. |
+| Flea London at Hackney Bridge | Hackney Bridge, Queen Elizabeth Olympic Park. Venue page advertises the market every Saturday and Sunday from 1 Nov 2026 to 28 Mar 2027, with additional Christmas editions 5–6, 12–13 and 19–20 Dec. | **High confidence for the advertised run:** primary Queen Elizabeth Olympic Park venue listing. Model the dated operating period and weekend recurrence separately from the special Christmas market programme; do not extend recurrence beyond 28 March 2027 without a new announcement. |
+| So Last Century — London vintage fairs | Organiser's 2027 calendar includes New Cross (Goldsmiths) 7 Mar; Beckenham Place Mansion 29 Mar, 3 May, 31 May, 18 Jul and 30 Aug; Dulwich Picture Gallery 20 Jun; and St Dunstan's College, Catford, 16–17 Oct. | **High confidence for dates as published by organiser.** The organiser says it runs 12–18 pop-ups a year across Beckenham, Catford, New Cross and Dulwich. These are separately dated fairs, not a weekly market. The organiser's trader page is the most detailed schedule source; individual event pages may supply times closer to each date. |
+| Judy's vintage markets | Official London markets page lists East London at The Art Pavilion, Mile End Park on 17 Jan 2027 (11:00–15:30); Hampstead at St Jude's on the Hill on 23 Jan (10:30–15:30); Crouch End at Hornsey Town Hall on 31 Jan (10:30–15:30); and Blackheath Halls on 13 Feb (11:00–15:30). | **High confidence for the listed dated editions:** organiser page. The dates span Tower Hamlets, Barnet, Haringey and Greenwich; classify each edition by actual venue borough rather than treating Judy's as one fixed-location market. |
+| Walthamstow Flea Market | Big Penny Social, 1 Priestley Way, Walthamstow E17 6AL. Hackney Flea Market lists a 3 Oct 2027 edition, 11:00–17:00; the organiser describes a selected-date event with 60+ vintage traders. | **Organiser evidence for 3 Oct 2027:** include as a dated event. The official calendar does not show a regular monthly recurrence; older 8 Nov 2026 listing is historical, not evidence of a fixed schedule. |
+
+### Discovery leads and unresolved items
+
+| Lead | Current evidence | Treatment |
+|---|---|---|
+| Trash & Treasure Street Food Night Market, The Brentham Club, W5 | Specialist directory identifies the venue and organiser Trash & Treasure Markets but says no next dates have been announced. | Retain as a monitored lead, not an active recurring event. Seek organiser or Brentham Club confirmation before adding dates. |
+| Walthamstow Flea Market beyond 3 Oct 2027 | Directory and organiser records describe selected dates; no reliable weekly schedule. | Never infer monthly cadence from “every couple of months” editorial wording. Use only individually published dates. |
+| Additional London vintage/antiques listings in broad directories | Stallday lists further leads including Adams Antiques Fair, Wembley Park, Raynes Park, Sutton, Sydenham, Balham, Battersea, Colliers Wood and Uxbridge. Some have no next dates, some are only directory entries, and some may overlap with existing market entities. | Use for discovery queues only. Validate each named event against its own organiser/venue before creating an operational calendar record. Resolve duplicates and exact borough/address first. |
+| Wimbledon Homes & Antiques Fair / Merton Abbey Mills vintage editions | Specialist directory lists selected 2027 dates for Wimbledon Homes & Antiques Fair and earlier So Last Century editions at Merton Abbey Mills. | Keep separate: the antiques fair and the So Last Century vintage market are different event programmes. Current 2027 organiser-level evidence for all dates was not established in this pass; do not upgrade directory-only dates to confirmed. |
+
+### Data and product implications
+
+1. **A specialist market is often a series, not a permanent market.** Model organiser/series, venue and dated event instances separately. This supports markets that tour between boroughs and venues.
+2. **Do not infer weekly recurrence from a directory's headline.** Chiswick is a genuine first-Sunday series with a January exception; Hackney Flea, Giant London Flea, Under The Flyover and So Last Century are selected-date programmes.
+3. **Preserve organiser schedule defects.** The Hackney Flea Market calendar contains a malformed date range for the 7 March 2027 Giant London Flea entry. Flag for correction rather than silently repairing it.
+4. **Venue borough must be derived from the physical venue.** Judy's and So Last Century run multi-venue programmes; the series organiser is not the borough owner.
+5. **Car-boot cancellation risk is material.** Chiswick explicitly advises visitors to check current social updates; weather and operational cancellation should be represented as event status updates, not by deleting the recurring series.
+6. **Specialist categories need more than a generic “market” label.** Distinguish antiques/collectors, vintage furniture, vintage fashion, flea, car boot, salvage/reclamation and maker/craft events.
+7. **Outer-borough discovery must remain open.** Crook Log is a strong Bexley example; Walthamstow, Catford, Beckenham and Wembley are further proof that specialist events extend well beyond central London.
+
+### Sources
+
+- [Haddon Events — 2026/2027 dates](https://www.haddonevents.co.uk/20262027-dates.html)
+- [Antiques Atlas — Crook Log venue and published 2027 dates](https://www.antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582)
+- [Chiswick Car Boot Sale — organiser schedule and visitor information](https://chiswickcarbootsale.com/)
+- [Hackney Flea Market — organiser event calendar](https://hackneyfleamarket.com/)
+- [The Giant London Flea — 3 January 2027 event details](https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063)
+- [Under The Flyover Flea — 1 May 2027 event details](https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621)
+- [Queen Elizabeth Olympic Park — Flea London at Hackney Bridge](https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge)
+- [So Last Century — upcoming events](https://www.solastcenturyfair.co.uk/next-events/)
+- [So Last Century — trader availability and 2027 dates](https://www.solastcenturyfair.co.uk/traders)
+- [Judy's — London vintage markets](https://judysvintagefair.com/vintage-markets-london)
+- [Stallday — London vintage, antiques and flea market discovery index](https://stallday.co.uk/vintage-markets)
+- [Antiques Fair Map — London market and fair directory](https://antiquesfairmap.co.uk/area/london/)
+- [Visit London — Walthamstow Flea Market profile](https://www.visitlondon.com/things-to-do/london-areas/walthamstow/things-to-do)
+
+### Next second-pass priorities
+
+- Verify the remaining Stallday leads against organiser and venue pages, especially Adams Antiques Fair, Wembley Park, Sutton, Sydenham, Balham, Battersea, Colliers Wood and Uxbridge.
+- Search borough council and venue calendars for school/church/community-centre collectors' fairs and car-boot events, especially in outer boroughs with thin specialist coverage.
+- Reconcile every 2027 date with organiser pages and record the exact checked date, not just a directory's “upcoming” label.
+- Keep all findings in this research report until the benchmark and data model are reviewed; this pass does not change application code or live calendar data.
