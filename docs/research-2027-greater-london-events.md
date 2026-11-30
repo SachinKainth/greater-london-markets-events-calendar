@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 23  
+**Research status:** In progress — discovery pass 24  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Twenty-three discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Enfield, Haringey, Tower Hamlets and Hammersmith & Fulham, identified a date-specific Crouch End vintage market, and clarified the distinction between permanent markets, recurring market networks and one-off 2027 events. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
+Twenty-four discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Camden, Hackney, Islington and Kensington & Chelsea, identified multiple organiser-published 2027 flea-market dates and Chelsea neighbourhood events, and mapped additional permanent market networks without inferring future occurrences. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -83,20 +83,20 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
 | Brent | Wembley, Barham Park, Kilburn, Willesden, Harlesden, Kingsbury | Wembley Park Antiques & Vintage Market's 4 April date; Brent Council's Kilburn High Road Project Exhibition runs to 30 May 2027; Carnival de Livros at Harlesden Library is confirmed for 13 February; Culture Splash is a borough-wide high-street source; Saunders Markets confirms the permanent Willesden General Market on Wednesdays and Saturdays. | Partial. Continue Kingsbury, Neasden and town-centre/BID programme checks; assess exhibition and library festival against inclusion policy. |
 | Bromley | Bromley, Beckenham, Orpington, Penge, Petts Wood, Crystal Palace | MyBromley local events/markets guide; Crystal Palace Park and Bromley market leads. | Partial. Check Bromley Council, Crystal Palace Park Trust and town-centre organisers for 2027 dates. |
-| Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Council market guide; Irvin Leisure Primrose Hill Street Fair lead. | Partial. Separate permanent markets from special 2027 fairs; inspect Camden Market and King's Cross event calendars. |
+| Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Market's official events page currently displays 2026 events but no date-specific 2027 public festival/market event in the page checked. Primrose Hill Street Fair remains an operator lead from earlier passes. | Partial. Permanent market network is established; continue King's Cross, Kentish Town, Hampstead and Primrose Hill organiser/BID programme checks. |
 | Croydon | Croydon town centre, South Norwood, Upper Norwood, New Addington, Purley, Coulsdon | Croydon Council market directory; Culture Croydon; Coulsdon & Purley Festival 2027 syllabus. | Partial. Investigate Croydon BID, Boxpark, Crystal Palace and local arts/market organisers. |
 | Ealing | Ealing, Acton, Hanwell, Southall, Greenford, Northolt | Hanwell Hootie and Hanwell Carnival organiser pages; Ealing Book Festival secondary report; Gunnersbury/Rock N Roll Circus lead. | Partial. Verify Ealing Book Festival with organiser; investigate all seven towns, Ealing Summer Festivals and Southall events. |
 | Enfield | Enfield Town, Edmonton Green, Angel Edmonton, Palmers Green, Southgate | Council town-centre material confirms Edmonton Green's Pavilion has hosted 100+ events since June 2024 and describes future town-centre/market redevelopment; Angel Yard Christmas Market surfaced for 28 November 2026 only. No date-specific 2027 market/fair found. | Partial source mapping, low event-date coverage. Continue with Forty Hall, Enfield Town, Southgate and Palmers Green organisers; obtain Edmonton Green's 2027 programme. |
 | Greenwich | Greenwich, Woolwich, Greenwich Peninsula | National Maritime Museum Lunar New Year; Visit Greenwich venue/event calendar; Woolwich market leads. | Partial. Investigate Woolwich Works, Royal Arsenal, Greenwich Peninsula, Charlton and Eltham. |
-| Hackney | Hackney Central, Stoke Newington, Dalston, Shoreditch | Local Makers Market application schedule includes Abney Public Hall; general event discovery only. | Low. Verify organiser dates; inspect Hackney Council, Broadway Market, Columbia Road, Dalston and local arts networks. |
+| Hackney | Hackney Central, Stoke Newington, Dalston, Shoreditch, London Fields, Homerton | Hackney Flea Market's own site lists Stoke Newington 13–14 Feb, 13–14 Mar (date-range anomaly), 3–4 Apr, 8–9 May and 12–13 Jun 2027; Giant London Flea at Queen Elizabeth Olympic Park 7 Feb; Drumsheds Spring Flea 6 Jun. Eventbrite separately lists 9–10 Jan at Abney Public Hall. Hackney Council maps seven council-operated markets and several private market sites. | Improved. Treat date-specific organiser pages as candidates, but verify the January listing against the organiser's own calendar and resolve the March page's impossible end date before use. Permanent market patterns are not individual special-event entries. |
 | Hammersmith and Fulham | Hammersmith, Fulham, Shepherds Bush, White City | Irvin Leisure's proposed schedule lists Shepherd's Bush Green Easter Family Funfair, 26 March–11 April 2027; operator says dates may change. Visit London's area guide identifies North End Road, Lyric Square and King Street market networks, but no specific 2027 seasonal fair dates in the sources checked. | Partial source mapping. Funfair is provisional pending park/authority permission; continue Fulham Palace, Lyric Square, Hammersmith BID and neighbourhood organiser checks. |
 | Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Judy's organiser page confirms Crouch End Market at Hornsey Town Hall on 31 January 2027, 10:30–15:30. Wood Green BID documents its Craft and Street Food Market on Lymington Avenue every Saturday (launch wording points to April 2026, not a separately confirmed 2027 programme). Alexandra Palace lists Kaleidoscope Festival on 10 July 2027; broad music festival, taxonomy review required. | Partial. Crouch End is a date-specific vintage-market candidate; Wood Green is a recurring market source, not individual dated entries. Continue Tottenham, Muswell Hill and local festival source checks. |
 | Harrow | Harrow, Byron Park, Pinner, Stanmore | Hey Gorgeous at Byron Hall; Irvin Leisure Eid at Byron Park lead. | Partial. Verify park permission and investigate Harrow Council, Pinner and Harrow Arts Centre. |
 | Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal; Folk & Bespoke's 2027 Upminster Artisan Craft Fair dates at New Windmill Hall (28 Feb, 9 May, 18 Jul, 12 Sep, 10 Oct, 14 Nov, 12 Dec), currently supported by trader-facing organiser pages and an independent visitor listing. | Partial. Verify public visitor announcements and keep investigating Romford, Hornchurch, Rainham, Harold Hill and Gidea Park. |
 | Hillingdon | Uxbridge, Hayes, Ruislip, Eastcote, Harefield, West Drayton, Yiewsley | Manor Farm / Ruislip Duck Pond Market; Southlands Arts Centre's Meet the Maker and craft-market programmes; Hillingdon Heritage and Battle of Britain Bunker; Radio Hillingdon local events guide; an ambiguous council trader call for an Uxbridge market. | Partial. Confirm 2027 market dates; obtain Southlands' event calendar; clarify the year and current status of the Uxbridge market; continue Eastcote, Harefield and local community-source checks. |
 | Hounslow | Chiswick, Brentford, Isleworth, Hounslow, Feltham | Gunnersbury events page; Rock N Roll Circus 2027 lead; Irvin Leisure Turnham Green funfair listing. | Partial. Clarify borough/venue ownership and inspect Chiswick, Brentford, Osterley, Hounslow and Feltham sources. |
-| Islington | Angel, Archway, Chapel Market, Whitecross Street, Finsbury Park | Islington Council's market directory. | Partial. Permanent markets identified; investigate special fairs, Business Design Centre, local galleries and festivals. |
-| Kensington and Chelsea | Chelsea, South Kensington, Kensington, Notting Hill | Cadogan 2027 events calendar/Chelsea in Bloom; CADA and Treasure House Fair (already scheduled); Frock Me! Chelsea and Kensington dates; Hugglets Winter BearFest at Kensington Town Hall. | Improved / partial. Avoid duplicates; inspect Kensington Palace, Portobello, Saatchi Gallery and local BID programmes. |
+| Islington | Angel, Archway, Chapel Market, Whitecross Street, Finsbury Park, Stroud Green, Tufnell Park | Council directory confirms permanent markets and weekly patterns; Islington Festival of Music and Art publishes 1–9 May 2027 but is a music/arts festival, not a market. | Improved source mapping. Keep the festival for taxonomy review; continue Business Design Centre, local galleries, fairs and neighbourhood organisers. Do not calculate market dates from weekly patterns. |
+| Kensington and Chelsea | Chelsea, South Kensington, Kensington, Notting Hill, World's End | Cadogan's 2027 calendar confirms Duke of York Square Food Market special editions on 6 Feb (Chinese New Year) and 27 Mar (Easter), plus Chelsea in Bloom 17–23 May. RBKC confirms Portobello/Golborne Road and weekly Chelsea Riverside Community Market; borough events portal lists Great Exhibition Road Festival and Serendipity Arts Festival dates. | Improved. Verify the public programme and exact visitor details for special editions; Chelsea in Bloom is already in the candidate register. Separate permanent markets from special events and avoid duplicating existing fairs. |
 | Kingston upon Thames | Kingston, Surbiton, New Malden, Chessington | Surbiton Farmers' Market 16 January listing and organiser recurrence; Irvin Leisure Kingston funfair lead. | Partial. Inspect Kingston First, Rose Theatre, market square, New Malden and local festivals. |
 | Lambeth | Brixton, Clapham, Streatham, Waterloo, Vauxhall | Irvin Leisure Clapham Common funfair lead; no other date-specific candidate verified. | Low. Investigate Lambeth Council, Brixton BID, Brockwell Park, Southbank and local market operators. |
 | Lewisham | Lewisham, Catford, Deptford, Brockley, Forest Hill | Lewisham People's Day organiser page. | Partial. Inspect Deptford X, markets, Hilly Fields, Catford and local creative networks. |
@@ -1236,3 +1236,65 @@ Visit London's [Hammersmith and Fulham area guide](https://www.visitlondon.com/t
 | Hammersmith & Fulham | North End Road, Lyric Square and King Street market networks identified | Permanent/recurring market sources; no specific 2027 seasonal event dates confirmed |
 
 This pass adds one strong date-specific market candidate in Haringey and one provisional funfair lead in Hammersmith & Fulham. It also materially improves permanent-market and source-network coverage in Tower Hamlets, Wood Green and Edmonton. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 29. Twenty-fourth-pass findings — Camden, Hackney, Islington and Kensington & Chelsea
+
+### 29.1 Hackney — Hackney Flea Market's own calendar publishes multiple 2027 dates, with one material data-quality anomaly
+
+The organiser's [Hackney Flea Market website](https://hackneyfleamarket.com/) currently lists the following 2027 events:
+
+- **Hackney Flea Market, Stoke Newington Church Street:** 13–14 February, 13–14 March, 3–4 April, 8–9 May and 12–13 June, each shown as 10:00–17:00.
+- **The Giant London Flea, Queen Elizabeth Olympic Park:** 7 February, 10:00–17:00.
+- **Drumsheds Spring Flea, 6 Glover Drive, N18 3HF:** 6 June, 10:00–16:00.
+
+The organiser's website has a significant date-range defect on its March entry: it displays **Saturday 7 March 2027 to Sunday 7 February 2027**, an impossible end-before-start range. Do not use that entry as a confirmed date until corrected by the organiser. An [Eventbrite event listing](https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899376845) separately lists **9–10 January 2027, 10:00–17:00**, at Abney Public Hall, Stoke Newington, with free entry and 40 vintage traders; however, this January date was not visible on the organiser's current site when checked. Treat it as an organiser-attributed ticketing lead pending reconciliation with the organiser's own calendar.
+
+The named organiser portfolio spans several boroughs and should be reconciled by venue, not grouped into one generic Hackney event. In particular, Queen Elizabeth Olympic Park is in the Stratford area and the Drumsheds address is in Enfield; assign each event to its actual venue borough rather than the Hackney organiser's name.
+
+### 29.2 Hackney — council and independent market networks mapped at neighbourhood level
+
+Hackney Council's [market trading page](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/market-trading-licence) identifies council-operated markets including Ridley Road, Broadway Market, Chatsworth Road, Hoxton Street, Kingsland, Well Street and Clifton Street. Its [Broadway Market page](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market) confirms a Saturday market (09:00–17:00) and Sunday activity (10:00–17:00), while the [Kingsland Market page](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/kingsland-market) describes its Saturday market and car-boot sale. The council's [private-market directory](https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/privately-operated-markets) identifies Bohemia Place, Growing Communities farmers' market, Westgate Street Market and Netil Market.
+
+These are important permanent/recurring market sources, not a basis for generating special 2027 calendar entries. Check each operator for one-off fairs, seasonal editions and individually announced 2027 dates.
+
+### 29.3 Islington — the Islington Festival of Music and Art publishes its 2027 dates
+
+The festival's [official website](https://www.islingtonfestival.com/) announces **1–9 May 2027** for its next borough-wide edition, with programme, venues and ticket details to follow in the New Year. The organiser explains that the festival uses venues across Islington and combines music and art. This is a date-confirmed cultural-festival lead, but it is not a market or conventional fair; retain it for the taxonomy review rather than automatically adding it to the market/fair schedule.
+
+Islington Council's [market directory](https://www.islington.gov.uk/business/markets) documents Archway Market, Camden Passage, Chapel Market, Exmouth Market, Islington Farmers' Market, Nag's Head indoor and open-air markets, Stroud Green Market, Tufnell Park Market and Whitecross Street Market. It gives weekly operating patterns for several locations. These are permanent market references; do not calculate individual 2027 dates from their normal weekly days.
+
+### 29.4 Kensington & Chelsea — Cadogan confirms two special Duke of York Square market editions and Chelsea in Bloom
+
+Cadogan's [official 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/) publishes:
+- **Chinese New Year Food Market — 6 February 2027**, a themed edition of the weekly Duke of York Square Food Market with family entertainment.
+- **Easter Food Market — 27 March 2027**, another special edition of the weekly food market.
+- **Chelsea in Bloom — 17–23 May 2027**, a free floral-art festival across Chelsea.
+
+These are primary estate/organiser calendar announcements. For the two food-market special editions, the calendar gives the dates and nature of the programme but the page checked does not provide exact visitor hours; do not borrow the weekly market's hours without checking the event-specific visitor page. Chelsea in Bloom is already in the candidate register from an earlier pass, so this is corroboration rather than a new duplicate entry.
+
+RBKC's [markets and street-trading directory](https://www.rbkc.gov.uk/business-and-enterprise/business-advice/markets-and-street-trading) identifies Portobello and Golborne Road markets and the weekly Chelsea Riverside Community Market outside Chelsea Theatre on World's End Estate (Fridays from 12:00). The borough's official [what's-on portal](https://kensingtonandchelsea.london/events) currently exposes a large programme, including the **Great Exhibition Road Festival on 19 June 2027** and **Serendipity Arts Festival London** around South Kensington. These wider cultural events need their own visitor programme and taxonomy checks; they are not market entries by default.
+
+### 29.5 Camden — central market operator's live events page does not yet establish a new 2027 date
+
+Camden Market's [official events page](https://camdenmarket.com/events) was checked for a 2027 programme. Its visible upcoming listings are for late 2026, while the page's past-events section contains many prior seasonal activations, including night markets, South Asian Mela, Chinese New Year, St Patrick's Day, Easter and Day of the Dead. No date-specific 2027 market/festival announcement was established from the page checked.
+
+This is not evidence that Camden Market will have no 2027 programme. It is a monitoring result: recheck the organiser's event page, newsletter and King's Cross/Coal Drops Yard calendars as seasonal announcements are published. Do not carry forward past annual activations as confirmed 2027 dates.
+
+### 29.6 Twenty-fourth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hackney / Stoke Newington | Hackney Flea Market organiser lists 13–14 Feb, 13–14 Mar, 3–4 Apr, 8–9 May and 12–13 Jun 2027 | Date-specific organiser leads; March range is internally impossible and must be corrected before use |
+| Hackney / Stoke Newington | Eventbrite lists Hackney Flea Market at Abney Public Hall on 9–10 Jan 2027, 10:00–17:00, free entry | Provisional until reconciled with organiser's own calendar |
+| Stratford / Queen Elizabeth Olympic Park | The Giant London Flea listed for 7 Feb 2027, 10:00–17:00 | Organiser date-specific lead; map to actual venue borough, not organiser's Hackney identity |
+| Enfield / Drumsheds | Drumsheds Spring Flea listed for 6 Jun 2027, 10:00–16:00 | Organiser date-specific lead; venue is N18 3HF, outside Hackney |
+| Hackney | Council lists seven council-operated market networks and four private market operators | Permanent/recurring source map; no recurring dates generated |
+| Islington | Islington Festival of Music and Art publishes 1–9 May 2027 | Date-confirmed arts festival; taxonomy review, not a market/fair by default |
+| Islington | Council directory documents multiple permanent markets and their weekly patterns | Permanent-market map; do not calculate individual 2027 dates |
+| Kensington & Chelsea | Cadogan confirms Duke of York Square Chinese New Year Food Market 6 Feb and Easter Food Market 27 Mar 2027 | Date-confirmed special market editions; exact visitor hours still to verify |
+| Kensington & Chelsea | Chelsea in Bloom 17–23 May 2027 | Previously identified candidate; this pass adds primary-calendar corroboration |
+| Kensington & Chelsea | Great Exhibition Road Festival 19 June 2027 and Serendipity Arts Festival surfaced on borough portal | Cultural-event leads; confirm programme and taxonomy fit |
+| Camden | Camden Market events page shows late-2026 listings but no 2027 date-specific activation | Monitoring source; no date inferred from prior years |
+
+This pass adds several specific organiser-published flea-market and neighbourhood food-market leads, strengthens the permanent-market source map in Hackney and Islington, and corroborates Chelsea in Bloom. It also exposes a material date defect in Hackney Flea Market's March listing and a mismatch between its January Eventbrite listing and its own current calendar. These discrepancies are explicitly retained rather than silently normalised. No calendar data or application code changed; issue #42 remains incomplete.
