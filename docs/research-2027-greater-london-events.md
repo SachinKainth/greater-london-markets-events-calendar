@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 24  
+**Research status:** In progress — discovery pass 25  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Twenty-four discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Camden, Hackney, Islington and Kensington & Chelsea, identified multiple organiser-published 2027 flea-market dates and Chelsea neighbourhood events, and mapped additional permanent market networks without inferring future occurrences. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
+Twenty-five discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Camden, Hackney, Islington and Kensington & Chelsea, identified multiple organiser-published 2027 flea-market dates and Chelsea neighbourhood events, and mapped additional permanent market networks without inferring future occurrences. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -82,7 +82,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Barnet | East Barnet, Chipping Barnet, High Barnet, Finchley, East Finchley | East Barnet Festival's official 3–4 July programme; QE Boys Founder's Day Fete on 19 June; Love Barnet's Barnet Medieval Festival listing (12–13 June) conflicts with Barnet Society's 11 June index entry. | Partial. Verify Medieval Festival date directly with organiser; continue Finchley, Edgware, Mill Hill, Golders Green and other town-centre research. |
 | Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
 | Brent | Wembley, Barham Park, Kilburn, Willesden, Harlesden, Kingsbury | Wembley Park Antiques & Vintage Market's 4 April date; Brent Council's Kilburn High Road Project Exhibition runs to 30 May 2027; Carnival de Livros at Harlesden Library is confirmed for 13 February; Culture Splash is a borough-wide high-street source; Saunders Markets confirms the permanent Willesden General Market on Wednesdays and Saturdays. | Partial. Continue Kingsbury, Neasden and town-centre/BID programme checks; assess exhibition and library festival against inclusion policy. |
-| Bromley | Bromley, Beckenham, Orpington, Penge, Petts Wood, Crystal Palace | MyBromley local events/markets guide; Crystal Palace Park and Bromley market leads. | Partial. Check Bromley Council, Crystal Palace Park Trust and town-centre organisers for 2027 dates. |
+| Bromley | Bromley town centre, Beckenham, Orpington, Penge, Petts Wood, Chislehurst | Bromley Council's Charter Market page confirms the standing Thursday–Saturday market; Bromley Festival of Music and Speech publishes a provisional 2027 competition timetable and 15 May prizewinners' concert; Needful Things Antique & Collectors Fair has multiple 2027 dates on an independent fair directory, pending primary-organiser confirmation. Hayes Street Farm says no 2027 boot-fair dates have been approved by Licensing. | Partial. Verify Needful Things dates with organiser; monitor Hayes Street Farm licensing; check Crystal Palace Park Trust and town-centre organisers for date-specific events. |
 | Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Market's official events page currently displays 2026 events but no date-specific 2027 public festival/market event in the page checked. Primrose Hill Street Fair remains an operator lead from earlier passes. | Partial. Permanent market network is established; continue King's Cross, Kentish Town, Hampstead and Primrose Hill organiser/BID programme checks. |
 | Croydon | Croydon town centre, South Norwood, Upper Norwood, New Addington, Purley, Coulsdon | Croydon Council market directory; Culture Croydon; Coulsdon & Purley Festival 2027 syllabus. | Partial. Investigate Croydon BID, Boxpark, Crystal Palace and local arts/market organisers. |
 | Ealing | Ealing, Acton, Hanwell, Southall, Greenford, Northolt | Hanwell Hootie and Hanwell Carnival organiser pages; Ealing Book Festival secondary report; Gunnersbury/Rock N Roll Circus lead. | Partial. Verify Ealing Book Festival with organiser; investigate all seven towns, Ealing Summer Festivals and Southall events. |
@@ -1298,3 +1298,68 @@ This is not evidence that Camden Market will have no 2027 programme. It is a mon
 | Camden | Camden Market events page shows late-2026 listings but no 2027 date-specific activation | Monitoring source; no date inferred from prior years |
 
 This pass adds several specific organiser-published flea-market and neighbourhood food-market leads, strengthens the permanent-market source map in Hackney and Islington, and corroborates Chelsea in Bloom. It also exposes a material date defect in Hackney Flea Market's March listing and a mismatch between its January Eventbrite listing and its own current calendar. These discrepancies are explicitly retained rather than silently normalised. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 30. Twenty-fifth-pass findings — Bromley, Hounslow, Waltham Forest and Merton
+
+### 30.1 Bromley — permanent market network and several date-specific leads
+
+Bromley Council's [Charter Market page](https://www.bromley.gov.uk/markets/bromley-charter-market) confirms the permanent Bromley town-centre market operates Thursdays, Fridays and Saturdays, 09:00–17:00. This is a standing market source, not a series of individually announced special-event dates; do not create calendar occurrences by extrapolating its weekly pattern.
+
+The [Bromley Festival of Music and Speech](https://www.bromleyfestival.org/) has published a provisional 2027 timetable: piano classes on 26–28 February and 5–7 March; wind/brass, ensembles and strings on 27–28 February (with 7 March provisional); harp on 7 March; singing on 13 March; speech and drama on 13 and 20 March; choirs on 12 and 19 March; and a prizewinners' concert on 15 May at 18:30 at St George's Church, Bickley. The festival explicitly labels venues as to be confirmed and the timetable as provisional. This is primarily a competitive music/speech programme rather than a public fair or market; retain as a cultural source/taxonomy lead, not an automatic calendar addition.
+
+The independent [Antiques Atlas listing for Needful Things](https://www.antiques-atlas.com/antique_fair/needful_things/or15404) lists Oakley House, Bromley dates on 10 January, 21 February, 4 April, 9 May, 30–31 May, 29–30 August, 17 October and 21 November 2027. It describes a public antiques and collectors fair, with 10:00–16:00 visitor hours (and early-bird entry from 09:30) in its general details. This is a useful candidate lead, but the directory is not the organiser's own source; obtain organiser confirmation of the full date list, hours, admission and venue before treating it as confirmed.
+
+Hayes Street Farm's [own boot-fair website](https://hayesstreetfarmbootfairs.co.uk/) says its 2026 dates have finished and that no further dates have been approved by Licensing; it asks visitors to check for proposed 2027 dates and shows only a generic “April 2027” next-event placeholder. Do not interpret this as an approved event date. The search also returned Great Bromley Village Hall events with 2027 fairs, but Great Bromley is in Essex, outside Greater London; explicitly exclude those results from this borough audit.
+
+### 30.2 Hounslow — Chiswick car boot dates and Brentford/Boston Manor market programme
+
+The [Chiswick School PTA Car Boot Sale](https://chiswickcarbootsale.com/) explicitly states that it normally operates on the first Sunday of each month except January, and its current upcoming-sales list names **7 February, 7 March and 4 April 2027**. The organiser gives visitor hours of **06:30–12:30**, at Chiswick School, Staveley Road, W4 3UN. These are date-specific organiser-published market/boot-sale occurrences; later 2027 dates are not yet individually shown on the live page, so do not extrapolate the monthly pattern.
+
+[Good Apples' market calendar](https://www.goodapples.london/markets) lists specific 2027 dates and hours for two Hounslow market programmes:
+- **Boston Manor Park Farmers Market**, Walled Garden: 3 April, 1 May, 5 June and 3 July, each 09:30–14:30.
+- **The Brentford Project Market**, Bradshaw Yard: 10 and 24 April; 8 and 22 May; 12 and 26 June; and 10 and 24 July, each 09:30–15:00.
+
+These are date-specific listings from the market operator/source network and are strong candidates for reconciliation against the current calendar. The page says Boston Manor arts-and-crafts market dates are “coming soon”; it does not publish those dates. Hounslow's [Boston Manor Arts Market page](https://www.inhounslow.com/culture-hounslow/boston-manor-arts-market) describes the earlier pilot, while the 2026 Boston Manor management-plan document says continuation of the arts-and-crafts market was under review and on hold after the 2024 pilots. Do not imply that BAM! has resumed in 2027.
+
+Hounslow's wider [Culture in Hounslow](https://www.inhounslow.com/culture-hounslow) page remains a useful source network for its June–August Summer of Culture, community cultural festivals and seasonal programme, but no individual 2027 Summer of Culture dates were confirmed in this pass. The council's parks-event application portal is a useful permission-checking source, not evidence that any proposed event has been approved.
+
+### 30.3 Waltham Forest — a confirmed Leytonstone festival and useful market/reuse source networks
+
+The organiser's [SHAKE THE HIGH ROAD website](https://www.shakethehighroad.com/) and its [2027 ticket page](https://tickets.shakethehighroad.com/events/shakethehighroad/2449614) both publish **Saturday 8 May 2027** for the all-day Leytonstone music-and-arts festival across venues in E11. The ticket page describes a programme across multiple venues, with live artists and DJs, a family zone, food/drink vendors and talks. This is a date-confirmed, public cultural-festival candidate, but taxonomy fit should be reviewed rather than treating it as a conventional market.
+
+Waltham Forest Council's [events listing](https://www.walthamforest.gov.uk/events) exposes weekly Walthamstow Sunday Market, Walthamstow Farmers' Market, Walthamstow weekly market and Lloyd Park Saturday Market occurrences in its dated event feed. These are recurring-market source networks; do not multiply them into individual 2027 entries from the weekly pattern. The council's [other markets directory](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/other-markets) also identifies Walthamstow Flea Market at Truman's Social Club (twice yearly) and occasional pop-up vintage fairs at Walthamstow Assembly Hall, but no individual 2027 dates were confirmed here.
+
+Artillery's [Festival of Reuse and Repair](https://www.artillery.org.uk/reuse-repair) says the council-commissioned seasonal fair series runs across community spaces through May 2027. However, the page checked did not expose a usable 2027 date-by-date programme. Keep it as a high-value follow-up source and do not infer dates from the broad programme period. Waltham Forest's official [Discover Waltham Forest what's-on guide](https://www.discoverwalthamforest.co.uk/whats-on/) names Leyton Más as a major annual carnival, but this pass found only the 2026 council announcement, not a confirmed 2027 date.
+
+### 30.4 Merton — permanent farmers' market dates and emerging maker-market sources
+
+Wild Country Organics' [Wimbledon Farmers Market listing](https://wildco.co.uk/collection-points/venue/wimbledon-market/) publishes weekly Saturday dates and hours of **09:00–13:00**, including 2, 9, 16, 23 and 30 January 2027 and 6, 13, 20 and 27 February 2027. This is a dated recurring market listing from a participating grower rather than the market organiser; verify the 2027 schedule with the market operator before implementation and do not assume the same published schedule remains valid for the whole year.
+
+Merton Council's [events calendar](https://www.merton.gov.uk/communities-and-neighbourhoods/events/events-calendar) records the **Greener Living Pop-Up Market** at Wimbledon Quarter on 19 September 2026 and **Morden Market** at Abbotsbury Road on the same date, with handmade goods, jewellery, arts/crafts and food. These are useful local organiser/source leads, but the pages checked provide 2026 dates only; no 2027 editions were established. The council calendar also documents Merton Abbey Mills' Night Market and Gift & Craft Market programme in late 2026, but no 2027 dates were found in this pass.
+
+A London-wide Merton cultural strategy document describes a community heritage and creative programme planned for spring/summer 2027, leading to a December 2027 exhibition using heritage sites, high streets and public-realm spaces across the borough. This is a strategic programme description, not a published visitor event date or final programme; retain it as a follow-up lead only.
+
+### 30.5 Twenty-fifth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Bromley | Bromley Charter Market operates Thursdays–Saturdays, 09:00–17:00 | Permanent market source; no special 2027 occurrences generated |
+| Bromley | Bromley Festival of Music and Speech publishes a provisional multi-week 2027 timetable and a 15 May prizewinners' concert | Cultural/competition source; provisional venues and taxonomy review; not an automatic fair entry |
+| Bromley | Needful Things at Oakley House has multiple 2027 dates on Antiques Atlas | Promising public antiques-fair lead; primary organiser confirmation required |
+| Bromley | Hayes Street Farm says no 2027 dates have yet been approved by Licensing | Monitor only; “April 2027” placeholder is not an approved date |
+| Greater London exclusion | Great Bromley Village Hall publishes 2027 fairs but is in Essex | Exclude as outside project geography |
+| Hounslow / Chiswick | Chiswick School PTA Car Boot Sale: 7 Feb, 7 Mar and 4 Apr 2027, 06:30–12:30 | Date-specific organiser-published market candidate |
+| Hounslow / Boston Manor | Farmers Market: 3 Apr, 1 May, 5 Jun and 3 Jul 2027, 09:30–14:30 | Date-specific operator calendar; reconcile against existing catalogue |
+| Hounslow / Brentford | The Brentford Project Market: 10/24 Apr, 8/22 May, 12/26 Jun and 10/24 Jul 2027, 09:30–15:00 | Date-specific operator calendar; reconcile against existing catalogue |
+| Hounslow / Boston Manor | Boston Manor Arts Market has no new dates; official material says continuation was under review/on hold after 2024 pilots | Do not list as a 2027 event |
+| Waltham Forest / Leytonstone | SHAKE THE HIGH ROAD returns 8 May 2027 | Date-confirmed public music-and-arts festival; taxonomy review |
+| Waltham Forest | Weekly markets, twice-yearly flea market and occasional vintage fair identified | Source networks only; no unannounced occurrences inferred |
+| Waltham Forest | Reuse and Repair Fairs run as a seasonal series through May 2027, but the page checked lacks date-level programme | Follow up for programme; no date inferred |
+| Waltham Forest / Leyton | Leyton Más is a major annual carnival, but only 2026 date found | Monitor for 2027 announcement |
+| Merton / Wimbledon | Wimbledon Farmers Market listing includes individual Saturday dates in Jan–Feb 2027, 09:00–13:00 | Dated participant listing; seek direct market-operator confirmation |
+| Merton / Wimbledon and Morden | Greener Living Pop-Up Market and Morden Market were found in 2026 council listings | Source leads; no 2027 date established |
+| Merton / Merton Abbey Mills | Night Market and Gift & Craft Market source network identified | 2026 listings only; monitor for 2027 programme |
+| Merton | Borough-wide heritage/creative programme planned spring/summer 2027 with December exhibition | Strategic programme lead; visitor dates and final programme not published |
+
+This pass adds one confirmed date-specific Waltham Forest festival, three Chiswick boot-sale dates and two Hounslow market programmes with multiple published 2027 dates. It also improves Bromley and Merton source mapping, while preserving important caveats around provisional timetables, independent directory listings, permissions and recurring market patterns. No calendar data or application code changed; issue #42 remains incomplete.
