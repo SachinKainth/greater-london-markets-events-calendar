@@ -2811,3 +2811,78 @@ Source: [Barking Riverside — official events calendar](https://barkingriversid
 | Barking and Dagenham — Barking Riverside | Emerge East | Official events calendar checked 30 November 2026; 2026 edition confirmed but no 2027 listing or return announcement yet |
 
 This fifty-second pass strengthens the Havering neighbourhood source map with two named local event-organiser pipelines and records a fresh negative check for Barking Riverside's 2027 event calendar. No date has been inferred from annual recurrence, and no calendar data or application code has been changed.
+
+
+## 58. Fifty-third discovery pass — Barking & Dagenham, Havering, Hillingdon and Sutton (30 November 2026)
+
+This pass prioritised local organiser and venue channels in four boroughs, with particular attention to 2027 date announcements that may not yet be reflected in council calendars. The pass produced several date-specific additions in Barking & Dagenham and Sutton, one unresolved Hillingdon date conflict, and useful negative/monitoring evidence for Havering.
+
+### 58.1 Barking & Dagenham — CLOCKSTOCK, Barking Park, 29 May 2027
+
+The festival's own website now advertises **CLOCKSTOCK 2027** at Barking Park, Longbridge Road, IG11 8TA, on **Saturday 29 May 2027**, with published public hours **12:00–22:30**. The organiser has announced Faithless (DJ set) and Pete Tong as headliners alongside a large multi-stage house/garage programme, and tickets are on sale. Skiddle independently carries the event listing and ticket inventory, but the organiser's own site is the primary evidence.
+
+This is a substantial ticketed music festival rather than a market. Include it only if the calendar's existing public-festival/music-event inclusion policy admits large one-day park festivals; if the scope is restricted to markets, fairs and closely related community/cultural events, retain it in the research register but exclude it from the core event dataset. The event is subject to licence and the bill may change.
+
+Sources: [CLOCKSTOCK official website](https://clockstockfestival.co.uk/); [Skiddle event listing](https://www.skiddle.com/festivals/clockstock/).
+
+### 58.2 Barking & Dagenham — Barking and Dagenham Carnival, Barking Park, 10 July 2027
+
+An Eventbrite listing under **UKON CAREERS** advertises **Barking and Dagenham Carnival 2027: New Dawn** for **Saturday 10 July 2027, 13:00–18:30**, at Barking Park, Longbridge Road, IG11 8TA. The listing describes a free community carnival with costumes, music, dance, food, creative workshops and community stalls, and provides the organiser contact address info@ukoncareers.com.
+
+The evidence has a material source-status caveat: UKON Careers' own website still prominently presents its 2026 carnival (Saturday 11 July 2026), while its April 2026 “Save the Date” article also relates to that previous edition. The 2027 Eventbrite listing is therefore a specific, attributable organiser listing, but the organisation's main website has not yet been brought into alignment. Keep the 2027 date as **provisional / organiser-attributed, requiring direct confirmation**, rather than treating it as fully corroborated by the primary website. Recheck UKON's site and council event notices before calendar publication.
+
+Sources: [Eventbrite — Barking and Dagenham Carnival 2027](https://www.eventbrite.co.uk/e/barking-and-dagenham-carnival-2027-tickets-1994502182719); [UKON Careers — Barking & Dagenham Carnival](https://ukoncareers.com/); [UKON Careers — 2026 save-the-date article](https://ukoncareers.com/news/save-the-date-barking-and-dagenham-carnival/).
+
+### 58.3 Sutton — Garage Nation Outdoor Festival, Morden Park, 7 August 2027
+
+The organiser's official Garage Nation website advertises **Saturday 7 August 2027** at **Morden Park, South London**. The ticketing listing supplies the venue address (London Road, Morden, SM4 4BU), 18+ admission and a 13:00–22:00 event window (last entry 17:30). The 2027 page promotes a new 1993–1998 house and garage tent, a classic house stage and upgraded street food.
+
+This is a ticketed outdoor music festival with a food offer, not a standalone food market. Apply the calendar's established festival inclusion criteria consistently; do not classify it as a market solely because food is available.
+
+Sources: [Garage Nation official 2027 festival page](https://www.garagenationfestival.com/); [Skiddle — Garage Nation Outdoor Festival 2027](https://www.skiddle.com/festivals/garagenation/).
+
+### 58.4 Sutton — Soultasia, Morden Park, 8 August 2027
+
+Soultasia's official website lists **Soultasia London (Morden) — Sunday 8 August 2027** among its upcoming shows. The ticket listing identifies Morden Park, London Road, Morden, SM4 4BU, and publishes **13:00–22:00**, last entry 20:00, with 18+ admission. It is a soul, disco and R&B outdoor concert/festival.
+
+The event is independently listed on the organiser's own upcoming-shows page and ticketing page. As with Garage Nation, retain it only if the calendar's music-festival inclusion policy supports this type of ticketed park event; it is not a market.
+
+Sources: [Soultasia official website](https://soultasia.com/); [Skiddle — Soultasia London 2027](https://www.skiddle.com/whats-on/Sutton/Morden-Park/SOULTASIA----Outdoor-Festival-London-2027/42631644/).
+
+### 58.5 Sutton — FeastyFest, Cheam Park, 11–12 September 2027
+
+The FeastyFest organiser's visitor information confirms **11–12 September 2027** at **Cheam Park, Sutton, Surrey, SM3 8BP**. The ticketing listing describes a family-focused food, drink and music festival, including children's activities, tasting tents and chef demonstrations. This is a stronger fit for the calendar's food/festival remit than the two Morden Park music festivals, although it remains a large ticketed festival rather than a conventional street market.
+
+The organiser's page confirms dates and venue; detailed daily opening hours and the 2027 programme should be checked again when published. Do not infer hours from prior editions.
+
+Sources: [FeastyFest official — getting here / 2027 dates](https://feastyfest.co.uk/getting-here/); [Skiddle — FeastyFest 2027](https://www.skiddle.com/festivals/feastyfest/).
+
+### 58.6 Hillingdon — Business Expo date conflict remains unresolved
+
+The Hillingdon Chamber of Commerce upcoming-events page currently lists **Hillingdon Business Expo 2027** on **Thursday 3 June 2027, 09:00–16:00**, including an exhibitor-stand waitlist and visitor entry. However, the Chamber's dedicated Business Expo page and exhibiting page both explicitly state that the **2027 date and venue are to be confirmed**.
+
+Because the event's own dedicated pages contradict the date displayed in the general events feed, do not promote 3 June to a confirmed calendar date. Retain it as a conflict requiring direct Chamber clarification. The Chamber's page describes ARC, Uxbridge as the venue for the previous edition, but this must not be carried forward as the 2027 venue.
+
+Sources: [Hillingdon Chamber — upcoming events](https://hillingdonchamber.co.uk/upcoming-events/); [Hillingdon Chamber — Business Expo](https://hillingdonchamber.co.uk/hillingdon-business-expo/); [Hillingdon Chamber — exhibiting](https://hillingdonchamber.co.uk/exhibiting/).
+
+### 58.7 Havering — borough-wide events portal and Havering Show recheck
+
+The Havering London destination/events portal was checked for current listings and its neighbourhood filter coverage, including Romford, Upminster, Hornchurch, Rainham, Harold Hill, Gidea Park and other local centres. The portal currently surfaces mainly 2026 seasonal events and a small number of early-2027 items, but no newly verified 2027 market/fair programme from this pass. Continue monitoring this portal as a useful neighbourhood-level discovery channel; its current lack of a 2027 listing is not evidence that recurring events will not return.
+
+A separate trader-directory check states that the **Havering Show** has no confirmed next date and directs users to the council's official organiser page. Do not infer a 2027 date from its annual pattern.
+
+Sources: [Havering London — What's On](https://haveringlondon.com/whats-on/?type=festivals); [Event Traders — Havering Show](https://eventtraders.co.uk/events/havering-show/).
+
+### 58.8 Fifty-third-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Barking & Dagenham — Barking Park | CLOCKSTOCK, 29 May 2027, 12:00–22:30 | Organiser-confirmed date, venue and hours; classify as a large ticketed music festival, subject to the calendar's event-scope policy |
+| Barking & Dagenham — Barking Park | Borough Carnival, 10 July 2027, 13:00–18:30 | Specific Eventbrite listing attributed to UKON CAREERS; provisional pending alignment/confirmation on the organiser's main website |
+| Sutton — Morden Park | Garage Nation, 7 August 2027 | Organiser-confirmed date; ticket listing gives 13:00–22:00; music-festival scope decision |
+| Sutton — Morden Park | Soultasia, 8 August 2027, 13:00–22:00 | Organiser-confirmed date; ticket listing gives venue and hours; music-festival scope decision |
+| Sutton — Cheam Park | FeastyFest, 11–12 September 2027 | Organiser-confirmed dates and venue; family food/drink/music festival |
+| Hillingdon — Uxbridge | Business Expo, possible 3 June 2027 | Conflicting Chamber pages; do not treat date or venue as confirmed |
+| Havering — borough-wide | Havering London portal and Havering Show | Source channel rechecked; no new confirmed 2027 market/fair dates found |
+
+This pass adds a strong set of 2027 date-specific candidates while keeping the distinction between organiser confirmation, ticketing detail and unresolved source conflicts. It also reinforces the need for an explicit inclusion boundary between markets/fairs, food festivals and large ticketed music festivals. No calendar data or application code has been changed.
