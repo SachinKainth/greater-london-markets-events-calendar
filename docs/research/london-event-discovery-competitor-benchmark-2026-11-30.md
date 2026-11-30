@@ -1314,7 +1314,7 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 
 ### Coverage totals and interpretation
 
-- Dedicated borough-specific sweep sections/source-register passes: 30 of 32 boroughs.
+- Dedicated borough-specific sweep sections/source-register passes: 31 of 32 boroughs.
 - Boroughs with initial or cross-borough evidence but no dedicated sweep: Southwark only.
 - No borough among the 32 remains without a dedicated-sweep section, although all retain residual source and date-validation gaps.
 - City of London is tracked separately and has initial wholesale-market/status evidence but still needs a dedicated full inventory.
