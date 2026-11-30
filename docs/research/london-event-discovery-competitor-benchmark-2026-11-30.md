@@ -2068,3 +2068,72 @@ This pass targets annual village fairs and volunteer-run neighbourhood events th
 - [Event Traders — London fair discovery leads](https://eventtraders.co.uk/events/region/london/fair/)
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+### Specialist collecting fairs and community festivals with trader/stall components (30 November 2026)
+
+This pass broadens the audit beyond conventional street markets and general fairs. It identifies specialist collecting events and large community/cultural festivals where stalls, traders or food vendors are an explicit part of the visitor proposition. The distinction matters: a festival with stalls is not necessarily a market, and a trade-only exhibition is not a public event.
+
+#### Confirmed 2027 specialist collecting events
+
+| Event | Borough / venue | Published 2027 date(s) | Visitor details and classification | Evidence |
+|---|---|---|---|---|
+| Ealing Record Fair | Ealing, Christ the Saviour Parish Church, W5 2XA | 13 Feb; 13 Mar; 24 Apr; 15 May; 12 Jun; 24 Jul; 21 Aug; 18 Sep; 30 Oct; 20 Nov; 11 Dec; 18 Dec | Free admission, 10:00–17:00. New and second-hand records; buy/sell/trade. Organiser page gives all dates. | Ealing Record Fair organiser |
+| Orpington Record Fair (UK Vinyl Vault) | Bromley, Crofton Halls, BR6 8PR | 6 Feb | 09:30–15:30. Vinyl, CDs and music memorabilia; organiser describes it as a long-running Greater London fair. | UK Vinyl Vault |
+| London Coin & Banknote Fair | Hammersmith, Novotel London West, W6 8DR | 6 Feb; 3 Apr; 5 Jun; 4 Sep; 6 Nov | 10:00–15:00; £5 admission. 75+ specialist dealers in coins, banknotes, medals, tokens, books and antiquities. Organiser states four annual editions, with five dates currently published for 2027 (the published list should take precedence over any generic recurrence wording). | Coin Fairs organiser |
+| Bloomsbury Book Fair | Camden, Holiday Inn, Coram Street, WC1N 1HT | 17 Jan; 14 Feb; 14 Mar; 11 Apr; 9 May; 13 Jun; 11 Jul; 19 Sep; 10 Oct | 09:30–15:00; £4 cash admission. Rare, second-hand and antiquarian books, maps, prints, manuscripts, postcards and ephemera. No August date is listed. | Etc Fairs organiser |
+| Firsts: London's Rare Book Fair | Kensington & Chelsea, Saatchi Gallery | 20–23 May | Four-day rare-book fair with 100+ UK and international dealers; rare books, manuscripts, ephemera and maps. Visitor hours and ticket prices vary by day; use the organiser's visitor page as the authoritative source. | Firsts organiser |
+| London Rare & Antiquarian Book Fair (PBFA) | Hammersmith & Fulham, Mercure London Earls Court, SW6 1UD | 22–23 May | 22 May 13:00–19:00; 23 May 10:00–16:00; £2 admission. 80+ booksellers with rare books, maps, prints, ephemera and collector items. | PBFA organiser |
+| ABA Chelsea Rare Book Fair | Kensington & Chelsea, Chelsea Old Town Hall, SW3 5EE | 29–30 Oct | 29 Oct 14:00–19:00; 30 Oct 11:00–17:00. Rare books, first editions, maps, prints, manuscripts and ephemera. | ABA Chelsea Rare Book Fair |
+| Yo Comics Fair | Lambeth, Stanley Arts | 21 Mar | Free, family-friendly comics event, 11:00–17:00. Workshops, creators and giveaways; young people, local schools and youth groups are explicitly invited to sell comics. This is a strong hybrid of cultural event and youth maker market. | Yo Comics Fair |
+
+#### Community and cultural festivals with explicit market/trader elements
+
+| Event | Borough / venue | Published 2027 date(s) | Confirmed market / stall component | Evidence |
+|---|---|---|---|---|
+| New Addington Carnival | Croydon, Milne Park, CR0 0BE | 12–13 Jun | Official site confirms the two-day 2027 carnival and provides a dedicated stall page with trader categories and rates. The site describes a funfair, live performances, local procession and community programme. Record as a carnival with stalls, not as a market-only event. | New Addington Carnival organiser |
+| Eid on the Square | Westminster, Trafalgar Square, WC2N 5DN | 22 May, 12:00–18:00 | Free Mayor of London event; official page explicitly lists community stalls and food and invites community groups, charities, retailers and caterers to apply for stalls. | Greater London Authority |
+| Cross the Tracks | Lambeth, Brockwell Park | 30 May | Music festival with an explicitly described artisan market, local traders, charities, food vendors and workshops. Festival admission is ticketed; classify as a music festival with market component. | Cross the Tracks organiser |
+| St Patrick's Festival | Westminster, Trafalgar Square | 14 Mar, 12:00–18:00 | GLA procurement document for the 2026 and 2027 iterations describes market stalls and food offerings alongside performances, family activities and a parade. The 2027 date is stated as Sunday 14 March. Verify the public-facing 2027 programme closer to the event; procurement evidence is primary but not a complete visitor listing. | Greater London Authority programme tender |
+
+#### Important discovery leads and exclusions
+
+- **Greater London record-fair coverage is fragmented.** A specialist directory currently identifies organisers/venues in Ealing, Orpington and central London, while a separate pattern-based index surfaces Bexley, Chiswick, Twickenham, Wimbledon and Wembley. Treat those recurring fairs as discovery leads until their own organisers publish 2027 dates. Do not convert a monthly/bi-monthly pattern into individual dated instances.
+- **VIP Record Fairs / London record events:** a third-party listing shows a 14 March 2027 London event with venue unconfirmed and an 18 April 2027 Boxpark Wembley event. The latter is a useful lead, but confirm directly with VIP Record Fairs/Boxpark before import. A venue-unconfirmed event must not be geocoded or shown as a confirmed venue.
+- **Old Spitalfields Vinyl Market:** specialist listings describe first/third-Friday activity, but the pages captured in this pass did not establish the complete 2027 schedule directly from the organiser. Preserve as a recurrence/discovery lead pending primary confirmation.
+- **Toy Fair, Olympia (19–21 January 2027):** explicitly trade-only; the organiser says the general public and children aged 5–15 are not permitted. Exclude from public visitor listings, but retain as an example for an audience/access eligibility field.
+- **Event Traders and FairDigger:** useful discovery indexes for trader-facing and specialist events, respectively, but neither should override an organiser's own published dates, venue or visitor terms.
+- **Foodies Festival at Syon Park (29–31 May 2027) and Vegan Life Live at Alexandra Palace (22–24 October 2027):** surfaced in a secondary 2027 food-festival guide. They merit a separate primary-source check for precise trader/market content before being classified as market-bearing events.
+- **Taste of London and Meatopia:** the secondary guide says 2027 dates were not yet announced at the time of its 28 November 2026 update. Do not carry forward 2026 dates as 2027 events.
+
+#### Product and data-model implications
+
+1. **Event taxonomy must be compositional.** Keep the primary event type (record fair, book fair, carnival, music festival, cultural celebration) separate from programme features (market stalls, artisan market, food vendors, charity stalls, workshops, funfair, parade).
+2. **Audience eligibility is a first-class field.** Public, trade-only, invited industry, age-restricted, ticketed and free events should be distinguishable. The Toy Fair exclusion demonstrates why "event exists" is not equivalent to "public can attend".
+3. **Specialist categories need discoverability.** Records/vinyl, coins/banknotes, books/ephemera, comics, toys, textiles, antiques and militaria should be searchable independently of generic "market".
+4. **Recurring series and dated editions remain separate.** A monthly fair's series record can exist before every 2027 date is confirmed. Import only dates explicitly published by an organiser or sufficiently authoritative source.
+5. **Stall application evidence is not proof of the final trader lineup.** It confirms the event's market component and participation model, not the eventual number or identity of traders.
+6. **Keep visitor and exhibitor information distinct.** Entry times, admission charges, trade access, stall fees and application deadlines are different data, each with its own source and update lifecycle.
+
+#### Sources
+
+- [Ealing Record Fair — organiser's 2027 dates, venue and visitor details](https://ealingrecordfair.com/)
+- [UK Vinyl Vault — Orpington Record Fair](https://ukvinylvault.co.uk/record-fairs/)
+- [London Coin & Banknote Fair — organiser dates, venue, hours and admission](https://www.coinfairs.co.uk/london-coin-fair/)
+- [Etc Fairs — Bloomsbury Book Fair calendar and visitor information](https://etcfairs.com/book-fairs/)
+- [Firsts: London's Rare Book Fair — 2027 visitor information](https://www.firstslondon.com/about/general-information)
+- [PBFA — London Rare & Antiquarian Book Fair, May 2027](https://www.pbfa.org/fairs/london-rare-and-antiquarian-book-fair-may-2027)
+- [ABA Chelsea Rare Book Fair — 2027 dates](https://www.chelseabookfair.com/)
+- [Yo Comics Fair — 21 March 2027](https://www.yocomicsfair.co.uk/)
+- [New Addington Carnival — 2027 event](https://newaddingtoncarnival.co.uk/)
+- [New Addington Carnival — stall applications](https://newaddingtoncarnival.co.uk/stalls)
+- [Mayor of London — Eid on the Square 2027](https://www.london.gov.uk/events/eid)
+- [Cross the Tracks — 30 May 2027](https://www.xthetracks.com/)
+- [Mayor of London — St Patrick's Festival 2026/2027 programme partner tender](https://www.london.gov.uk/media/109846/download)
+- [FairDigger — Greater London record-fair discovery index](https://fairdigger.co.uk/records/county/greater-london/)
+- [The Vinyl Map — London record-fair recurrence patterns](https://thevinylmap.com/record-fairs/uk/london/)
+- [Toy Fair — public access restrictions](https://www.toyfair.co.uk/)
+
+Research only: no application code or live calendar event data changed.
