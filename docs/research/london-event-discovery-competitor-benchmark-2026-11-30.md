@@ -2484,3 +2484,37 @@ Research only: no application code or live calendar event data changed.
 - [Event Traders — London Christmas-market trader directory and unconfirmed-date flags](https://eventtraders.co.uk/events/region/london/christmas-market/)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Further outer-borough maker-market and seasonal lead audit (30 November 2026)
+
+#### Confirmed 2027 market dates
+
+- **REEvamp Community Market — Edendale Farm, Eltham, Royal Borough of Greenwich:** the organiser's own event page publishes Saturday 13 March 2027 and Saturday 27 November 2027, both 10:00–14:00. It identifies REEvamp as an initiative of Imagine Re-Evolution, invites stall applications for each date and describes a youth-led community-market project. Treat these as two dated editions at one venue, not a monthly recurrence. The page also publishes a 5 December 2026 edition; do not confuse it with either 2027 date.
+ 
+#### Important Bexley evidence and date-quality findings
+
+- **Hall Place Christmas Market Weekend — Bexley:** Bexley Council and Hall Place's own event calendar confirm a new four-day 2026 outdoor festive market, 3–6 December 2026, with 25–30 stalls, food, seasonal shopping, performances and free entry. This is strong evidence that the Hall Place site hosts a distinct outdoor festive-market programme in 2026, separate from the established Hall Place farmers' market and the indoor Hall Place Christmas Craft Fair (14–15 November 2026). No 2027 date was found; do not project the 2026 programme forward.
+- **Hall Place Christmas Craft Fair — Bexley:** the council's separate listing confirms 14–15 November 2026, 10:00–16:00, free entry, with craft stalls inside the historic house and the farmers' market outside in the courtyard. The two simultaneous programmes have distinct locations and formats and should not be collapsed into one market record.
+- **A&R Events / Bexley Flea, Vintage & Artisan Fair — Bexley:** a social-profile mirror currently displays a 2027 list of 10 Sunday dates (24 January, 28 February, 21 March, 18 April, 16 May, 20 June, 18 July, 19 September, 17 October and 21 November) plus a 12 December Bexley Christmas Fair. However, the listing is surfaced through a third-party profile mirror, while a separate antiques-fair directory still shows only 22 November 2026 as the next Bexley Antiques & Collectors Fair date. Do not import the 2027 series as confirmed until A&R's own primary channel or venue confirms that these are the same Bexley event, the exact venue and public hours. Keep it as a high-priority verification lead, not a confirmed event.
+- **Hall Place Farmers Market — Bexley:** a third-party market index currently reports first-Sunday recurrence and 2027 dates, but this pass did not retrieve a current primary organiser 2027 calendar. Do not promote the directory dates on this evidence alone; retain the previously researched Hall Place Saturday and Sunday market formats as distinct until a current organiser schedule establishes the exact 2027 sessions.
+
+#### Data-model and research implications
+
+1. **Youth-led and community-market organisers:** capture the umbrella organisation (Imagine Re-Evolution), named market brand (REEvamp), physical host (Edendale Farm) and dated editions separately. This supports accurate attribution and future organiser/venue changes.
+2. **Multiple events at one venue:** Hall Place demonstrates why venue-only deduplication fails: a farmers' market, indoor Christmas craft fair and outdoor festive market can overlap or occur on adjacent dates with different organisers, pitches and visitor hours.
+3. **Evidence hierarchy:** social-profile mirrors and directory records are useful leads, but a named 2027 date list does not by itself establish the event's precise venue, public hours or equivalence to a previously listed fair.
+4. **Avoid premature recurrence:** REEvamp has two explicitly published 2027 editions, not evidence of a monthly or seasonal recurrence rule. A&R's provisional date list should remain unconfirmed pending primary evidence.
+5. **Seasonal event history:** Hall Place's 2026 market is explicitly described as new for 2026. That is evidence of a first edition, not an annual recurrence commitment.
+
+#### Sources
+
+- [REEvamp / Imagine Re-Evolution — organiser's 2027 dates, hours, venue and stall applications](https://imaginereevolution.squarespace.com/reevamp-community-market-1)
+- [London Borough of Bexley — Hall Place Christmas Market Weekend, 3–6 December 2026](https://www.bexley.gov.uk/events/hall-place-christmas-market-weekend)
+- [Hall Place & Gardens — 2026 festive market programme, stall count and organiser attribution](https://www.hallplace.org.uk/whats-on/)
+- [London Borough of Bexley — Hall Place Christmas Craft Fair, 14–15 November 2026](https://www.bexley.gov.uk/events/hall-place-christmas-craft-fair)
+- [A&R Events — third-party mirrored social profile showing provisional Bexley 2027 date list](https://www.evepla.com/GB/London/703299349522408/A%26R-Events)
+- [Bexley Antiques & Collectors Fair — directory snapshot showing only 22 November 2026 as upcoming](https://linweb-mplace.pmx.ph9.com/bexley-antiques-collectors-fair/fair_1419)
+- [Hall Place Bexley Farmers Market — third-party market index (discovery lead, not primary 2027 confirmation)](https://mrktmap.uk/market/hall-place-bexley-farmers-market)
+
+Research only: no application code or live calendar event data changed.
