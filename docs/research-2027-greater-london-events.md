@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 19  
+**Research status:** In progress — discovery pass 20  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Nineteen discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened Barking and Dagenham, Barnet and Brent coverage, upgraded Clockstock to direct organiser evidence, and identified a further Barnet school fete with a specific 2027 date. The strongest findings include:
+Twenty discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened Barking and Dagenham, Barnet, Brent, Sutton and Hillingdon source coverage, identified Ruislip's Duck Pond market as a recurring source network, and clarified that several promising local festivals have not yet published 2027 dates. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -76,7 +76,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 
 | Local authority | Neighbourhoods / local centres in first sweep | Sources or leads identified | Coverage status / next pass |
 |---|---|---|---|
-| Barking and Dagenham | Barking, Dagenham, Barking Riverside | Clockstock Festival's official website now publishes 29 May 2027 at Barking Park, 12:00–22:30, subject to licence; East London Bazaar and Emerge East remain useful local organiser/source networks. | Partial. Verify licence outcome and investigate Dagenham, Barking Riverside, Thames Road and local community/venue organisers. |
+| Barking and Dagenham | Barking, Dagenham, Barking Riverside | Clockstock Festival's official website publishes 29 May 2027 at Barking Park, 12:00–22:30, subject to licence; East London Bazaar, Emerge East and Barking Riverside's Resident Events Panel are local organiser/source networks. | Partial. Verify licence outcome; monitor Emerge East's next edition and investigate Dagenham, Barking Riverside, Thames Road and community/venue organisers. |
 | Barnet | East Barnet, Chipping Barnet, High Barnet, Finchley, East Finchley | East Barnet Festival's official 3–4 July programme; QE Boys Founder's Day Fete on 19 June; Love Barnet's Barnet Medieval Festival listing (12–13 June) conflicts with Barnet Society's 11 June index entry. | Partial. Verify Medieval Festival date directly with organiser; continue Finchley, Edgware, Mill Hill, Golders Green and other town-centre research. |
 | Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
 | Brent | Wembley, Barham Park, Kilburn, Willesden, Harlesden, Kingsbury | Wembley Park Antiques & Vintage Market's 4 April date; Brent Council's Kilburn High Road Project Exhibition runs to 30 May 2027; Culture Splash is a borough-wide high-street source. | Partial. Continue Harlesden, Willesden, Kingsbury and town-centre/BID programme checks; assess exhibition against inclusion policy. |
@@ -91,7 +91,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Alexandra Palace programme; Judy's Crouch End Market at Hornsey Town Hall (31 January 2027). | Partial. Continue with Tottenham, Wood Green, Muswell Hill, local BIDs and Haringey Culture Collective. |
 | Harrow | Harrow, Byron Park, Pinner, Stanmore | Hey Gorgeous at Byron Hall; Irvin Leisure Eid at Byron Park lead. | Partial. Verify park permission and investigate Harrow Council, Pinner and Harrow Arts Centre. |
 | Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal; Folk & Bespoke's 2027 Upminster Artisan Craft Fair dates at New Windmill Hall (28 Feb, 9 May, 18 Jul, 12 Sep, 10 Oct, 14 Nov, 12 Dec), currently supported by trader-facing organiser pages and an independent visitor listing. | Partial. Verify public visitor announcements and keep investigating Romford, Hornchurch, Rainham, Harold Hill and Gidea Park. |
-| Hillingdon | Uxbridge, Hayes, Ruislip, Harefield | Radio Hillingdon local events guide; surfaced 2026 fairs only. | Low. Investigate council events, Battle of Britain Bunker, Manor Farm, Uxbridge BID and Ruislip organisers. |
+| Hillingdon | Uxbridge, Hayes, Ruislip, Eastcote, Harefield | Manor Farm / Ruislip Duck Pond Market; Hillingdon Heritage and Battle of Britain Bunker; Radio Hillingdon local events guide. | Partial. Confirm 2027 market dates and monitor Manor Farm, Eastcote, Uxbridge BID, Battle of Britain Bunker and local community sources. |
 | Hounslow | Chiswick, Brentford, Isleworth, Hounslow, Feltham | Gunnersbury events page; Rock N Roll Circus 2027 lead; Irvin Leisure Turnham Green funfair listing. | Partial. Clarify borough/venue ownership and inspect Chiswick, Brentford, Osterley, Hounslow and Feltham sources. |
 | Islington | Angel, Archway, Chapel Market, Whitecross Street, Finsbury Park | Islington Council's market directory. | Partial. Permanent markets identified; investigate special fairs, Business Design Centre, local galleries and festivals. |
 | Kensington and Chelsea | Chelsea, South Kensington, Kensington, Notting Hill | Cadogan 2027 events calendar/Chelsea in Bloom; CADA and Treasure House Fair (already scheduled); Frock Me! Chelsea and Kensington dates; Hugglets Winter BearFest at Kensington Town Hall. | Improved / partial. Avoid duplicates; inspect Kensington Palace, Portobello, Saatchi Gallery and local BID programmes. |
@@ -103,7 +103,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Redbridge | Ilford, Goodmayes, Wanstead, South Woodford, Woodford, Barkingside | Redbridge Council market guidance; East London Bazaar; Local Makers Market; proposed 'Christmas in Redbridge' winter attraction at Orchard Playing Fields, Goodmayes, subject to a premises-licence application. | Partial. Verify licence outcome and event dates; continue with Ilford BID, Wanstead Festival, Valentines Mansion and local organisers. |
 | Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton | Richmond May Fair organiser; Richmond Craft Fair at Richmond Green; VisitRichmond lists Rotary Fair and Barnes Fair. | Improved / partial. Confirm whether Richmond Craft Fair is a distinct event or part of Richmond May Fair; verify Rotary/Barnes with organisers; investigate Hampton, Teddington, Kew and Richmond Park/Historic Royal Palaces programmes. |
 | Southwark | Bermondsey, Peckham, Camberwell, Rotherhithe, Canada Water, Dulwich | Southwark Presents listings for Bermondsey Antique Market and Go East at Maltby Street; Local Makers Market Canada Water schedule. | Improved / partial. Both markets have extensive date-specific 2027 listings, but are publicly contributed; verify directly with operators. Continue with Dulwich Festival, Peckham, Borough, Bankside and Canada Water. |
-| Sutton | Sutton, Cheam, Carshalton, Wallington | Sutton Libraries event portal; Carshalton Frost Fair currently surfaced for 2026 only. | Low. Investigate Honeywood Museum, Carshalton, Cheam, Sutton BID and local community organisers. |
+| Sutton | Sutton, Cheam, Carshalton, Wallington, Morden | Sutton Libraries event portal; Carshalton Festival organiser; Cheam Charter Fair; FeastyFest; Morden Park ticketed festival listings. | Partial. Await Carshalton Festival and Cheam Charter Fair 2027 announcements; verify any additional local fairs with organisers. |
 | Tower Hamlets | Whitechapel, Brick Lane, Spitalfields, Bethnal Green, Canary Wharf, Poplar | Broad discovery search; no specific 2027 primary event page established in this pass. | Low. Inspect Tower Hamlets Council, Canary Wharf, Spitalfields, Brick Lane and local markets/venues. |
 | Waltham Forest | Walthamstow, Leyton, Leytonstone, Chingford, Blackhorse Lane | Artillery's Reuse and Repair Fair programme; no specific future 2027 occurrence verified. | Partial. Obtain full schedule; inspect Walthamstow, Leyton, Chingford and local creative networks. |
 | Wandsworth | Battersea, Wandsworth, Tooting, Putney, Earlsfield | Wandsworth Arts Fringe 2027; Wimbledon Art Fair venue is SW17 and needs borough-boundary confirmation; Irvin Leisure funfair leads. | Partial. Verify exact venue geography; inspect Battersea Park, Tooting, Putney and Wandsworth Council/BID sources. |
@@ -1055,3 +1055,44 @@ Search results also surfaced Garage Nation Outdoor Festival (Morden Park, 7 Augu
 | Sutton | Morden Park commercial music festivals surfaced on ticketing platforms | Exclude under current market/fair/community-event scope unless policy changes |
 
 This pass adds one new strong Barnet fete candidate, upgrades several existing candidates with primary-source evidence, and records a useful scope decision for commercial music events. Calendar data and application code remain unchanged; issue #42 remains open and the borough audit is incomplete.
+
+
+## 25. Targeted twentieth-pass findings — Hillingdon, Barking Riverside and Sutton neighbourhood sources
+
+### 25.1 Hillingdon — Ruislip Duck Pond Market is a substantial recurring source, but no date-specific 2027 schedule is published
+
+Hillingdon Council's [Manor Farm page](https://pre.hillingdon.gov.uk/manor-farm) identifies Duck Pond Markets at the Great Barn, Manor Farm, Ruislip HA4 7QL, on the **first and third Sunday of each month, 10:00–15:00**. The market operator's [Ruislip page](https://duckpondmarket.com/ruislip) describes the artisan food and craft market, its 15-year presence at the heritage site, street-food offer, accessibility information and the same standing recurrence pattern.
+
+These are useful independent council and operator sources for the Hillingdon market map. However, neither page in the current evidence set publishes a list of individual 2027 dates. Do not calculate a full year's occurrences from the recurrence rule. Request the operator's 2027 calendar or verify individual event pages before proposing dated entries.
+
+The current 2027 calendar has no Ruislip/Manor Farm Duck Pond occurrences. The shared event catalogue contains a generic Duck Pond entry for **Chiswick House & Gardens**, not Ruislip; it is a different location and must not be treated as a duplicate. The catalogue also has a Chiswick Duck Pond Christmas Market entry, likewise unrelated to Ruislip.
+
+### 25.2 Barking Riverside — Emerge East and the Resident Events Panel remain valuable, but 2027 dates are not announced
+
+The [Barking Riverside events calendar](https://barkingriverside.london/events/) currently shows no upcoming events and lists **Emerge East 2026** (12 September 2026) as a past event. The [Emerge East organiser website](https://www.emergeeast.uk/) confirms the 2026 edition as a free festival combining music, food, art, wellbeing, local makers and creative activities. Barking Riverside's [neighbourhood information](https://barkingriverside.london/whats-here/) says Emerge East takes place every September, while its [Resident Events Panel information](https://barkingriverside.london/get-involved/) describes resident-led event planning and an annual local events calendar.
+
+This establishes a strong source network and annual September pattern, but no specific 2027 date or visitor programme. Keep Emerge East as a recurrence/monitoring lead only. Do not infer a September 2027 date or assume the 2026 programme will repeat unchanged.
+
+### 25.3 Sutton — Carshalton Festival is a useful umbrella organiser, but its 2027 programme is not yet published
+
+The [Carshalton Festival official website](https://www.carshaltonfestival.com/) describes a not-for-profit, community-led week of cultural events, typically held at the end of June and beginning of July. It works with local groups across music, dance, drama, visual arts, film, spoken word and local history, with most activities free or low-cost. Its current page does not publish a 2027 date or programme.
+
+The organiser's broad remit makes this a valuable umbrella source for discovering smaller neighbourhood events, including activities organised by local churches, arts groups, schools and community organisations. Record it as a source network and recurrence-only lead; do not assign 2027 dates based on the historical pattern.
+
+The [Cheam Charter Fair official site](https://cheamcharterfair.org.uk/) also remains on its 2026 announcement. Third-party trader listings suggest May 2027 but explicitly state that the exact date is not confirmed. No 2027 date should be inferred.
+
+### 25.4 Hillingdon — Manor Farm Christmas Festival and other seasonal pages need year-specific rechecks
+
+Hillingdon Council's [Manor Farm Christmas Festival listing](https://pre.hillingdon.gov.uk/events/event/391/manor-farm-christmas-festival) is for **22 November 2026**, not 2027. The venue and wider Manor Farm site are valuable recurring event sources, but the 2026 date must not be rolled forward. Likewise, the Hillingdon at 60 exhibition already recorded in the candidate register runs through 30 September 2027; it is a long-running exhibition, so public opening days and calendar suitability still need confirmation.
+
+### 25.5 Twentieth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hillingdon | Ruislip Duck Pond Market operates on first and third Sundays; council and operator agree on 10:00–15:00 | Strong recurring market source; obtain explicit 2027 dates, do not calculate them |
+| Hillingdon | Manor Farm Christmas Festival listing is for 22 November 2026 | Do not carry forward to 2027; recheck later seasonal announcement |
+| Barking and Dagenham | Emerge East is a free annual September community festival; 2026 edition confirmed, no 2027 date yet | Source-network / recurrence lead only; monitor organiser |
+| Sutton | Carshalton Festival is a community-led late-June/early-July cultural umbrella; no 2027 programme published | Source network and recurrence lead; do not infer dates |
+| Sutton | Cheam Charter Fair organiser still publishes 2026 only | Recurrence lead; exact 2027 date unconfirmed |
+
+This pass improves source coverage without adding a new date-confirmed candidate. It also distinguishes the Ruislip Duck Pond market from the unrelated Chiswick Duck Pond catalogue entry. No calendar data or application code has changed; issue #42 remains incomplete.
