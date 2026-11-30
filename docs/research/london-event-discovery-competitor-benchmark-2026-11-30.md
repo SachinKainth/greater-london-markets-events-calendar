@@ -418,6 +418,15 @@ Sources:
 - https://www.inlondontoday.com/christmas/markets
 - https://www.inlondontoday.com/christmas/markets?event=4463C6
 
+### Snapshot and cache consistency observed during the 30 November review
+
+Search-indexed snippets and direct page fetches did not always represent the same snapshot:
+- Stallday's indexed London market page exposed Saturday 5 December listings, while a direct page fetch still labelled the page “Saturday 28 November 2026”.
+- On In London's indexed Markets page showed 19 upcoming markets including Saturday 5 December; a direct page fetch showed 18 events dated Saturday 23 May.
+- In London Today's indexed Christmas collection surfaced 5 December events, while a direct page fetch showed Sunday 22 November as the page's current date.
+
+These observations do not prove that the sites' live user interfaces are stale; crawler, cache and server-rendered snapshots may differ. They do mean that search snippets are discovery leads, not sufficient proof of current UI behaviour. For our own calendar, expose the data's last-verified time and avoid presenting a stale cached schedule as live confirmation.
+
 ## 4. Feature matrix
 
 Legend: **O** = observed on public page; **D** = documented/claimed by operator; **N** = not verified in this review; **E** = editorial/different model.
