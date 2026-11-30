@@ -613,7 +613,8 @@ This initial review is strong enough to set product direction, but it is not yet
 - Review each competitor on a narrow mobile viewport and perform a basic keyboard/screen-reader accessibility pass.
 - Expand the Bexley/Bromley/Ealing, Chiswick/Walthamstow and 5 December sample checks into a repeatable same-date audit across more inner and outer boroughs and event subcategories. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
 - Revisit the Time Out editorial model for the value of curated weekly highlights, not feature parity.
-- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.\n- Continue checking adjacent Greater London aggregators discovered during the sample audit, including AskGreaterLondon and OnToday, but keep their broader all-events/all-attractions scope separate from our specialist feature-parity requirements.
+- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.
+- Continue checking adjacent Greater London aggregators discovered during the sample audit, including AskGreaterLondon and OnToday, but keep their broader all-events/all-attractions scope separate from our specialist feature-parity requirements.
 
 ## 9. Sources and review date
 
