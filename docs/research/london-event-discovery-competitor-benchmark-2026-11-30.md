@@ -2945,3 +2945,77 @@ Sources:
 6. **Negative evidence discipline:** no evidence found for a Dagenham Heathway street market is not proof that none exists. Keep the lead unresolved and avoid converting shopping-centre opening hours into market hours.
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+## Further borough market audit — Kingston, Merton and Hillingdon (30 November 2026)
+
+### Kingston upon Thames: Ancient Market and post-fire operational context
+
+Kingston Council's current markets page identifies the Ancient Market as the borough's one permanent market, operated by Between The Bridges. It reports 20+ permanent stalls and a seven-day schedule, 10:00–17:00, with traditional produce and retail traders plus street food. The market is therefore a year-round market series, not a dated event series.
+
+**Critical incident/provenance note:** a fire at the market in October 2026 damaged stalls. Kingston Council's statement dated 9 October said the market would close from 10–18 October for safety and remedial works, while unaffected perimeter businesses remained open. That is a temporary closure interval, not evidence that the market series ceased. The current council markets page continues to describe the permanent market as trading seven days a week. Store the closure as a dated exception attached to the series, and do not mark the whole market permanently closed or assume every stall resumed unchanged.
+
+| Field | Current council/market page |
+|---|---|
+| Market | Ancient Market |
+| Borough | Kingston upon Thames |
+| Location | Market Place, Kingston upon Thames, KT1 1JS |
+| Recurrence | Daily, seven days a week |
+| Public hours | 10:00–17:00 |
+| Trader scale | 20+ permanent stalls |
+| Operator | Between The Bridges |
+| Status note | October 2026 temporary closure after fire; later current market page describes normal seven-day trading |
+
+Sources:
+- [Kingston Council — Markets in Kingston](https://www.kingston.gov.uk/business-and-licensing/licensing/street-trading-licences/markets-kingston)
+- [Kingston Council — statement on the fire at Kingston Market, updated 9 October 2026](https://www.kingston.gov.uk/your-council/statements/statement-fire-kingston-market)
+- [Kingston Council — Licensing Sub-Committee, Ancient Market application, 24 February 2026](https://moderngov.kingston.gov.uk/mgAi.aspx?ID=52224)
+
+### Merton: council-run Mitcham and Morden markets, plus private markets
+
+Merton Council's current market trading page confirms two council-run market sites and explicitly distinguishes them from private markets that are not subject to the council's street-trading market licensing regime.
+
+| Market | Borough / location | Council-published trading days | Pitch count | Classification |
+|---|---|---|---:|---|
+| Mitcham Market | Mitcham town centre | Monday–Saturday | 28 | Council-run |
+| Abbotsbury Road Market | Abbotsbury Road, Morden | Wednesday, Friday and Saturday | 6 | Council-run |
+| Merton Abbey Mills | Merton | Not stated on council page | — | Private operator |
+| The Piazza, Wimbledon | Wimbledon | Not stated on council page | — | Private operator |
+| Wimbledon Park Farmers Market | Wimbledon Park | Not stated on council page | — | Private/operator-managed; separate series |
+
+Merton's 2023 street-trading policy standard conditions state council market trading hours of 08:30–17:30 Monday–Saturday. The current market page confirms the days but does not repeat hours; treat the policy hours as the published standard condition, not as a guaranteed exact close time for every individual pitch or a substitute for current visitor guidance. The council page says Mitcham is the borough's main authority-run market and describes fruit, vegetables, clothes and pet supplies. It identifies Abbotsbury Road as close to Morden Underground and confirms the Wednesday/Friday/Saturday schedule.
+
+Sources:
+- [Merton Council — Market trading and licences](https://www.merton.gov.uk/business-and-consumers/street-trading/markets)
+- [Merton Council — Street Trading Policy 2023, council-market standard conditions](https://www.merton.gov.uk/system/files/LB%20Merton%20Street%20Trading%20Policy%202023.pdf)
+
+### Hillingdon: Uxbridge Indoor Market and Ruislip Duck Pond Market
+
+Two distinct formats surfaced in this pass:
+
+**Uxbridge Indoor Market**
+- Hillingdon Council's commercial-stalls page identifies stalls in Market Square inside The Pavilions Shopping Centre, available Thursday–Saturday.
+- NMTF's market record identifies it as an indoor general-retail market, operated by Uxbridge Market Traders Co. Ltd, with around 25 traders.
+- Treat Thursday–Saturday as the confirmed market days; the council page does not publish visitor hours. Do not substitute the shopping centre's opening hours.
+
+**Ruislip Duck Pond Market**
+- The organiser's own Ruislip page identifies the artisan food and craft market at The Great Barn, Manor Farm, Ruislip, HA4 7QL, on the first and third Sundays of each month, 10:00–15:00.
+- The organiser describes street food and artisan/craft trading and provides trader applications.
+- The page currently says the market reopens on 18 January, but the captured page does not establish a complete, dated 2027 calendar. Preserve the recurrence as organiser-stated and keep individual 2027 dates unconfirmed until published.
+
+Sources:
+- [Hillingdon Council — market stalls in The Pavilions, Uxbridge](https://pre.hillingdon.gov.uk/land-property/commercial-properties-spaces-rent)
+- [NMTF — Uxbridge Indoor Market](https://www.nmtf.co.uk/market-near-me/uxbridge-indoor-market)
+- [Duck Pond Market — Ruislip / Manor Farm](https://duckpondmarket.com/ruislip)
+
+### Product and data-quality implications
+
+1. **Temporary closures are exceptions, not series deletion.** Kingston's fire-related closure demonstrates the need for dated operational interruptions with start/end dates and source timestamps.
+2. **Market ownership is a first-class attribute.** Merton explicitly separates council-run markets from private markets; do not imply the council operates Merton Abbey Mills, The Piazza or Wimbledon Park Farmers Market.
+3. **A policy standard is not always an exact visitor schedule.** Merton's standard trading hours should be stored with their policy provenance and distinguished from a live market-page schedule.
+4. **Shopping-centre hours are not market hours.** Uxbridge has an indoor market in a shopping centre, but only Thursday–Saturday market days were confirmed in the council page.
+5. **Recurrence and dated instances remain separate.** Ruislip Duck Pond's first/third-Sunday rule is organiser-published, but no complete 2027 date list was captured in this pass; do not manufacture dated instances.
+
+Research only: no application code or live calendar event data changed.
