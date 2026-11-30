@@ -1,14 +1,14 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 14  
-**Last updated:** 29 November 2026  
+**Research status:** In progress — discovery pass 18  
+**Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
 > This is an incremental research record, not a completed audit. It does not claim that all boroughs or neighbourhoods have been exhaustively investigated. No calendar entries, event data or application code have been changed.
 
 ## 1. Executive summary
 
-Eleven discovery passes have identified a growing set of 2027 public events and source networks outside the calendar's existing concentration of established markets and art fairs. The latest pass materially strengthens Southwark market coverage and identifies an omitted autumn Affordable Art Fair date. The strongest early findings include:
+Eighteen discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened borough-level source coverage, corrected date-confidence errors, identified additional specialist markets and exposed a potentially substantial Redbridge winter attraction that remains subject to licensing. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -78,7 +78,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 |---|---|---|---|
 | Barking and Dagenham | Barking, Dagenham | Broad event search returned a third-party CLOCKSTOCK listing only. | Low. Identify council, BID, community and venue sources; verify any 2027 festival leads. |
 | Barnet | East Barnet, Chipping Barnet, High Barnet | East Barnet Festival organiser; Love Barnet town-events page and Barnet Medieval Festival lead. | Partial. Investigate Finchley, Edgware, Mill Hill, Golders Green and other town centres. |
-| Bexley | Bexleyheath, Erith, Sidcup, Slade Green | Bexley Council events and family-hub pages; Hall Place Christmas craft/market programme currently surfaced for 2026 only. | Partial. Check Hall Place 2027 programme, Danson, local BIDs and independent organisers. |
+| Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
 | Brent | Wembley, Barham Park, Kilburn | Irvin Leisure Barham Park funfair lead; no authority confirmation found. | Low. Investigate Wembley Park, Harlesden, Kilburn, Kingsbury and Brent Council/BID sources. |
 | Bromley | Bromley, Beckenham, Orpington, Penge, Petts Wood, Crystal Palace | MyBromley local events/markets guide; Crystal Palace Park and Bromley market leads. | Partial. Check Bromley Council, Crystal Palace Park Trust and town-centre organisers for 2027 dates. |
 | Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Council market guide; Irvin Leisure Primrose Hill Street Fair lead. | Partial. Separate permanent markets from special 2027 fairs; inspect Camden Market and King's Cross event calendars. |
@@ -90,7 +90,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Hammersmith and Fulham | Hammersmith, Fulham, Shepherds Bush, White City | No date-specific 2027 candidate verified in this pass; Fulham Palace Apple Day surfaced for 2026 only. | Low. Investigate Fulham Palace, Lyric Square, Shepherds Bush, Hammersmith BID and local markets. |
 | Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Alexandra Palace programme; Judy's Crouch End Market at Hornsey Town Hall (31 January 2027). | Partial. Continue with Tottenham, Wood Green, Muswell Hill, local BIDs and Haringey Culture Collective. |
 | Harrow | Harrow, Byron Park, Pinner, Stanmore | Hey Gorgeous at Byron Hall; Irvin Leisure Eid at Byron Park lead. | Partial. Verify park permission and investigate Harrow Council, Pinner and Harrow Arts Centre. |
-| Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal with local venue and community listings; no specific 2027 fair confirmed in this pass. | Partial. Inspect Romford BID/market, Queen's Theatre, Thames Chase and town-centre organisers. |
+| Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal; Folk & Bespoke's 2027 Upminster Artisan Craft Fair dates at New Windmill Hall (28 Feb, 9 May, 18 Jul, 12 Sep, 10 Oct, 14 Nov, 12 Dec), currently supported by trader-facing organiser pages and an independent visitor listing. | Partial. Verify public visitor announcements and keep investigating Romford, Hornchurch, Rainham, Harold Hill and Gidea Park. |
 | Hillingdon | Uxbridge, Hayes, Ruislip, Harefield | Radio Hillingdon local events guide; surfaced 2026 fairs only. | Low. Investigate council events, Battle of Britain Bunker, Manor Farm, Uxbridge BID and Ruislip organisers. |
 | Hounslow | Chiswick, Brentford, Isleworth, Hounslow, Feltham | Gunnersbury events page; Rock N Roll Circus 2027 lead; Irvin Leisure Turnham Green funfair listing. | Partial. Clarify borough/venue ownership and inspect Chiswick, Brentford, Osterley, Hounslow and Feltham sources. |
 | Islington | Angel, Archway, Chapel Market, Whitecross Street, Finsbury Park | Islington Council's market directory. | Partial. Permanent markets identified; investigate special fairs, Business Design Centre, local galleries and festivals. |
@@ -100,7 +100,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Lewisham | Lewisham, Catford, Deptford, Brockley, Forest Hill | Lewisham People's Day organiser page. | Partial. Inspect Deptford X, markets, Hilly Fields, Catford and local creative networks. |
 | Merton | Wimbledon, Morden, Mitcham, Colliers Wood | Wimbledon Art Fair is a strong candidate, but venue postcode/borough assignment needs checking. | Partial. Confirm venue boundary; investigate Merton Council, Wimbledon town centre, Morden and Mitcham. |
 | Newham | Stratford, West Ham, East Ham, Forest Gate, Canning Town, Royal Docks | Newham Council market pages; West Ham Park funfair operator listing. | Partial. Inspect Queen Elizabeth Olympic Park, Royal Docks, Stratford, East Ham and local BID/venue programmes. |
-| Redbridge | Ilford, Wanstead, South Woodford, Woodford, Barkingside | Redbridge Council market guidance; East London Bazaar; Local Makers Market application schedule. | Partial. Verify event access/dates; inspect Ilford BID, Wanstead Festival, Valentines Mansion and local organisers. |
+| Redbridge | Ilford, Goodmayes, Wanstead, South Woodford, Woodford, Barkingside | Redbridge Council market guidance; East London Bazaar; Local Makers Market; proposed 'Christmas in Redbridge' winter attraction at Orchard Playing Fields, Goodmayes, subject to a premises-licence application. | Partial. Verify licence outcome and event dates; continue with Ilford BID, Wanstead Festival, Valentines Mansion and local organisers. |
 | Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton | Richmond May Fair organiser; Richmond Craft Fair at Richmond Green; VisitRichmond lists Rotary Fair and Barnes Fair. | Improved / partial. Confirm whether Richmond Craft Fair is a distinct event or part of Richmond May Fair; verify Rotary/Barnes with organisers; investigate Hampton, Teddington, Kew and Richmond Park/Historic Royal Palaces programmes. |
 | Southwark | Bermondsey, Peckham, Camberwell, Rotherhithe, Canada Water, Dulwich | Southwark Presents listings for Bermondsey Antique Market and Go East at Maltby Street; Local Makers Market Canada Water schedule. | Improved / partial. Both markets have extensive date-specific 2027 listings, but are publicly contributed; verify directly with operators. Continue with Dulwich Festival, Peckham, Borough, Bankside and Canada Water. |
 | Sutton | Sutton, Cheam, Carshalton, Wallington | Sutton Libraries event portal; Carshalton Frost Fair currently surfaced for 2026 only. | Low. Investigate Honeywood Museum, Carshalton, Cheam, Sutton BID and local community organisers. |
@@ -180,7 +180,7 @@ This pass deliberately revisited low-coverage boroughs and followed cross-London
 | Enfield Pageant of Motoring | 29–30 May; Enfield Playing Fields, Great Cambridge Road, EN1 3PL | Whitewebbs Museum of Transport publishes the 50th-anniversary dates, public admission, hours and programme including classic vehicles, autojumble, trade stands, fairground rides, food and craft stalls. [Organiser / museum](https://www.whitewebbsmuseum.co.uk/enfield-pageant-of-motoring/enfield-pageant-of-motoring) | Strong specialist fair/transport-heritage candidate. |
 | Tower Hamlets Cemetery Park Summer Fair | 7 August, 12:00–17:00; Tower Hamlets Cemetery Park, E3 4PX | Friends of Tower Hamlets Cemetery Park publishes the date, free entry and programme including food traders, local makers, guided heritage/nature walks, activities and entertainment. [Organiser](https://fothcp.org/summer-fair-2027/) | Strong community/heritage fair candidate. |
 | Fresh: Art Fair | Public fair 29–31 January; private view 28 January; West Hall, Alexandra Palace, N22 7AY | The organiser lists 75+ galleries, original art, public opening times and family workshops; Alexandra Palace also lists the event as 28–31 January. [Organiser](https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/) · [Venue](https://www.alexandrapalace.com/whats-on/fresh-art-fair/) | Strong art-fair candidate for Haringey. Use the organiser's distinction between private view and public dates. Not found among the current 2027 event IDs. |
-| Hall Place Farmers Market | 7 February, 10:00–14:00; Hall Place & Gardens, Bexley, DA5 1PQ | Venue page lists a specific free 2027 market date and says the market normally takes place on the first Sunday of each month. [Venue / organiser](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/) | Strong market candidate for the published date. Do not infer the rest of the year's occurrences without date-specific pages or organiser confirmation. |
+| Hall Place Farmers Market | 3 January and 7 February, 10:00–14:00; Hall Place & Gardens, Bexley, DA5 1PQ | Hall Place & Gardens publishes separate event pages for both dates, with free entry, venue, organiser and hours. [3 January](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/) · [7 February](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/) | Strong market candidate for these individually published dates. Do not infer the rest of the year's occurrences from the standing first-Sunday pattern. |
 | Crook Log Antique & Collectors Fair | 10 January, 7 March, 9 May and 3 October; Crook Log Leisure Centre, Brampton Road, Bexleyheath, DA7 4HH | Haddon Events' [official 2026/2027 dates page](https://www.haddonevents.co.uk/20262027-dates.html) lists all four 2027 dates and describes up to 140 stalls selling antiques, collectables, vintage and memorabilia. The organiser explicitly gives 10:00–16:00 (early trade 09:00) for 10 January. Antiques Atlas independently lists all four dates and the 10:00–16:00 public hours, but the organiser's page should remain the primary authority. [Independent date listing](https://www.antiques-atlas.com/antique_fair/crook_log_leisure_centre_antiques_collectors_fair/af1582) | Strong date-specific specialist-fair candidate; indoor, public-facing, with free parking and a café. More 2027 dates may be announced. Checked against the current 2027 calendar and event catalogue: no Crook Log/Haddon event entry exists, so this is a genuine missing candidate for implementation review. |
 | FeastyFest | 11–12 September; Cheam Park, Sutton, SM3 8BP | The organiser's travel page publishes the 2027 dates and location; the ticketing listing describes a food, drink, music and family festival with market traders. [Organiser](https://feastyfest.co.uk/getting-here/) · [Ticketing/listing detail](https://www.skiddle.com/festivals/feastyfest/) | Strong food-festival candidate. Confirm programme and visitor hours with the organiser when published. |
 | Hackney Flea Market | Multiple 2027 weekends; Abney Hall / Stoke Newington Church Street, N16 0AS | The organiser lists 9–10 Jan, 13–14 Feb, 13–14 Mar, 3–4 Apr, 8–9 May, 12–13 Jun, 10–11 Jul, 28–29 Aug, 11–12 Sep, 16–17 Oct and 27–28 Nov, generally 10:00–17:00. The January Eventbrite listing describes a free market with 40 vintage traders. [Organiser's full London calendar](https://hackneyfleamarket.com/) · [January visitor listing](https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899376845) | Strong recurring flea/vintage-market candidate. Check every individual listing and venue before proposing the series as a single recurring event. |
@@ -941,3 +941,61 @@ The primary source is Haddon Events' [2026/2027 dates page](https://www.haddonev
 The current 2027 calendar and shared event catalogue were checked again: neither contains Crook Log or Haddon Events. This is therefore a genuine missing 2027 candidate, not a duplicate. The event is a strong fit for the existing **Markets** category (antiques / vintage / collectors fair), subject to the normal candidate review and implementation authorisation. The organiser may announce further dates, so revisit its schedule later in the research cycle.
 
 This user-suggested lead also demonstrates the value of combining borough-wide source discovery with local knowledge: a named venue can expose a recurring event that generic borough searches miss.
+
+
+## 23. Targeted eighteenth-pass findings — Havering, Bexley and Redbridge; borough-source recheck
+
+### 23.1 Havering — Folk & Bespoke's Upminster 2027 schedule is now date-specific
+
+The organiser's [2027 market application schedule](https://www.folkandbespoke.com/2027-apply-now/) lists seven Upminster dates at **The New Windmill Hall, St Mary's Lane, Upminster, RM14 2QH**:
+
+- 28 February 2027
+- 9 May 2027
+- 18 July 2027
+- 12 September 2027
+- 10 October 2027
+- 14 November 2027
+- 12 December 2027
+
+The organiser's [venue-specific application form](https://www.folkandbespoke.com/the-new-windmill-hall-upminster-application-form-2027/) confirms the seven dates and states that a trader application is a definite request to book, rather than an expression of interest. The independent [Pedddle visitor listing](https://pedddle.com/market/folk-bespoke-artisan-craft-market-at-the-new-windmill-hall/) independently lists the same dates, describes free entry and gives public hours of 10:00–15:00.
+
+**Evidence assessment:** this is substantially stronger than an undated or generic market lead, but the organiser's own pages are primarily trader-facing. Keep the series as a strong, date-specific candidate, not yet a fully verified public visitor listing. Seek a visitor-facing organiser announcement or venue confirmation before calendar implementation. Do not assume that every trader booking date guarantees the public event will proceed.
+
+### 23.2 Bexley — Hall Place publishes a second individually dated 2027 market occurrence
+
+Hall Place & Gardens publishes separate event pages for the **Farmers Market** on:
+
+- **Sunday 3 January 2027, 10:00–14:00** — [official event page](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/)
+- **Sunday 7 February 2027, 10:00–14:00** — [official event page](https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/)
+
+Both pages describe a free market at Hall Place & Gardens, Bourne Road, Bexley, DA5 1PQ, organised by the London Borough of Bexley. The venue's general market page says the market normally runs on the first Sunday of each month, but only list individually published dates as confirmed; do not generate the remaining 2027 dates from that recurrence rule.
+
+The 3 January occurrence was not previously in the candidate register. The current 2027 calendar and shared event catalogue were checked again and contain no Hall Place Farmers Market entry. Treat these dates as candidate additions for review, not as implemented changes.
+
+### 23.3 Redbridge — proposed 'Christmas in Redbridge' could be a major new winter attraction, but is not confirmed
+
+Redbridge Council's [licensing bulletin, application 089119](https://www.redbridge.gov.uk/media/ezgew1tf/licensing-members-bulletin-42.pdf) records a new premises-licence application by **Stradivarius Group Ltd** for Orchard Playing Fields / Goodmayes Park Extension, Goodmayes Lane, Ilford IG3 9PW. The proposal is for a seasonal family attraction called **Christmas in Redbridge**, operating in a winter season between 1 November and 10 January from 2027.
+
+The application describes a covered ice rink, circus big top, festive crazy golf, Christmas market, family funfair rides, food traders and a heated Winter Lodge. It requests public opening hours of 09:00–23:00 daily, with licensable entertainment over the same hours and alcohol sales 11:00–22:30. The consultation deadline was 11 November 2026.
+
+[Ilford Today’s 20 November report](https://ilfordtoday.co.uk/christmas-in-redbridge-goodmayes-ice-rink-licence/) says that the council had not published a decision by that date and that no 2027 opening dates, ticket prices or capacity were given. A current search did not establish a later grant/refusal decision. The name is also used by Vision Redbridge Culture & Leisure for its existing Christmas programme; the licensing application does not establish whether the proposed operator is connected to that programme.
+
+**Evidence assessment:** this is a high-value Redbridge monitoring lead, not a confirmed 2027 event. Do not describe it as approved, do not assume that a licence application guarantees delivery, and do not add a date or opening period to the calendar. Recheck the council's licensing register for application 089119 and seek an organiser/venue announcement before treating it as viable.
+
+### 23.4 Bromley and Hillingdon — source coverage improved, but no new calendar-ready 2027 date found
+
+The [MyBromley events guide](https://mybromley.co.uk/events) identifies the borough's main event channels and town centres, including Bromley, Beckenham, Orpington, Penge, Petts Wood, West Wickham, Chislehurst and Biggin Hill. It confirms the Bromley Charter Market's Thursday–Saturday operating pattern and points to Crystal Palace Park's annual summer concert programme, but explicitly warns that dates change and should be checked with organisers. The [Crystal Palace Park Live event information](https://www.crystalpalaceparklive.co.uk/event-info) says 2027 show dates will be confirmed soon. The [Hayes Street Farm Boot Fairs organiser](https://hayesstreetfarmbootfairs.co.uk/) still says no 2027 dates have been approved by licensing. No Bromley-specific new date should be inferred from 2026 fixtures or standing patterns.
+
+Hillingdon's [Business Expo page](https://hillingdonchamber.co.uk/hillingdon-business-expo/) continues to say that the 2027 date and venue are to be confirmed. Its business-networking/exhibition focus and date uncertainty mean it remains a low-priority lead rather than a calendar recommendation.
+
+### 23.5 Eighteenth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Havering | Folk & Bespoke lists seven 2027 Upminster market dates; independent visitor listing corroborates dates, free entry and 10:00–15:00 hours | Strong date-specific candidate; public-facing organiser/venue confirmation still required |
+| Bexley | Hall Place Farmers Market has official individual pages for 3 January and 7 February 2027, both 10:00–14:00 | Add both dates to candidate register; no recurrence-based extrapolation |
+| Redbridge | Proposed Christmas in Redbridge winter attraction at Orchard Playing Fields; licence application 089119 | High-value lead only; licensing outcome and organiser programme unverified |
+| Bromley | Crystal Palace Park Live 2027 dates not yet announced; Hayes Street Farm 2027 dates not approved | Source monitoring; no inferred dates |
+| Hillingdon | Business Expo 2027 date and venue remain TBC | Low-priority lead; not calendar-ready |
+
+The current 2027 calendar and shared event catalogue remain unchanged. This pass improves source coverage and candidate confidence, but does not complete any borough's research or justify implementation. Continue the borough/neighbourhood investigation and revisit the Redbridge licensing outcome, Upminster public listing and later Hall Place dates.
