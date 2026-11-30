@@ -752,3 +752,32 @@ For Saturday 5 December:
 5. **Rosters require freshness metadata.** A zero-trader roster checked weeks before the event is “not published/checked stale”, not a negative fact about the market.
 6. **Source register priority:** add the council/operator chains for Kingston, Enfield, Romford, Ilford, Wanstead and South Woodford; add Northwood Craft Market as a small independent organiser lead. Next borough gaps remain Barking and Dagenham, Sutton, outer Bromley and the wider Hillingdon/Uxbridge/Ruislip market network.
 
+## 12. Further borough source checks: Bromley, Sutton and Hillingdon — 30 November 2026
+
+### Primary-source market records
+
+| Borough | Market / operator | Confirmed schedule and details | Notes |
+|---|---|---|---|
+| Bromley | Bromley Charter Market — Bromley Council | Thursday, Friday and Saturday, 09:00–17:00, throughout the year; northern pedestrianised High Street between Market Square and the Churchill Theatre. Council lists additional festive trading every day 10–24 December 2026, 09:00–17:00. [Market page](https://www.bromley.gov.uk/markets/bromley-charter-market); [extended Christmas trading event](https://www.bromley.gov.uk/events/event/860/bromley-charter-market-extended-christmas-trading). | Council has detailed trader rules, stall arrangements, fees and a test-trading scheme. The seasonal extra days are a schedule override, not a new independent market. [Trader information](https://www.bromley.gov.uk/markets/bromley-charter-market/2); [test-trading scheme](https://www.bromley.gov.uk/markets/test-trading-market-stall-scheme). |
+| Sutton | Sutton Market — Sutton Council | Council FAQ says the market runs every day throughout the year, including bank holidays. Trading setup/exit windows differ by weekday/weekend and December. [Council market FAQ](https://www.sutton.gov.uk/documents/d/guest/sutton-market-faq-2-). | This is a significant recurring-market lead that should be represented as a daily market, not a weekly event. The FAQ is trader-facing and gives setup/exit windows, not a clear public visitor opening schedule; do not reuse those as visitor hours. |
+| Hillingdon | Duck Pond Markets at Manor Farm, Ruislip — Hillingdon Council / operator | Council venue page confirms Duck Pond Markets take place on the first and third Sunday of each month, 10:00–15:00, at Manor Farm. [Council venue page](https://pre.hillingdon.gov.uk/manor-farm). | This council page provides a stable recurring rule. Keep separate dated organiser listings for seasonal editions and special evening markets, such as the Ruislip Christmas Night Market. |
+| Hillingdon | Uxbridge Pavilions Market Square — Hillingdon Council | Council commercial-property page confirms market stalls in the Market Square within The Pavilions every Thursday to Saturday. [Council page](https://pre.hillingdon.gov.uk/land-property/commercial-properties-spaces-rent). | Public visitor hours, operator identity and exact stall count were not confirmed by this source. Record as a strong market lead but seek a public-facing operator source before publishing opening hours. |
+
+### Bromley trader-development and event-schedule observations
+
+Bromley Council's Charter Market is more than a static weekly market: it currently runs a test-trading programme with two-to-four-week placements for entrepreneurs and small businesses, and an additional Christmas trading period from 10 to 24 December 2026. The council's event listing confirms the extended period as daily 09:00–17:00 and free to visit. This suggests our source register should capture market operator initiatives and temporary schedule changes, not just market name/location/weekday recurrence.
+
+### Outstanding evidence gaps
+
+- **Sutton public opening hours:** the council FAQ describes trader access/setup and exit, not visitor-facing hours. Do not infer visitor opening times from trader logistics.
+- **Uxbridge Market Square:** the council confirms Thursday–Saturday stalls but the retrieved source does not identify public opening hours, stall numbers or the current operator.
+- **Barking and Dagenham:** this pass did not obtain a sufficiently detailed primary operator/council source for Barking Market or Dagenham Heathway Market. Retain both as source-register research tasks rather than importing generic aggregator hours.
+- **Outer Bromley:** Bromley Charter Market is well documented, but this does not establish coverage of Orpington, Beckenham, Biggin Hill, Chislehurst or smaller community markets. Continue the area-level sweep.
+
+### Calendar design implications
+
+1. Daily markets (Sutton, Kingston Ancient Market) need a different recurrence representation from weekly market sessions.
+2. Seasonal schedule extensions (Bromley Charter Market, Romford Market) need bounded date overrides with source citations.
+3. Council pages may describe trader operating windows rather than visitor opening hours; retain the distinction explicitly.
+4. Council venue pages can establish a recurring schedule even where the organiser's own pages are sparse, but should be linked to the operator and date-specific event pages when available.
+
