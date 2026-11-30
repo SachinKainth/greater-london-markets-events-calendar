@@ -3470,3 +3470,45 @@ Research only: no application code, calendar entries or live event data changed.
 - Licence pitch capacity, trader set-up/clearance windows and public visitor hours are separate fields. The Chiswick Licensing Panel pack is a useful example: pitch footprint and operational windows should not be displayed as public opening hours.
 - Boot sales, nearly-new sales, antiques fairs, flower markets and general street markets should remain separately typed even when all are browse-and-buy events. Their recurrence, indoor/outdoor constraints, trader model and public-entry details differ materially.
 
+
+
+## Further Brent, Bromley and Richmond market checks — 30 November 2026
+
+### Brent: Queen's Park Farmers' Market and Salusbury Sunday Market are separate series
+
+- **Queen's Park Farmers' Market** is operated by London Farmers' Markets at Salusbury Primary School, Salusbury Road, NW6 6RG. The operator's current market directory states every Sunday, 10:00–14:00; the market has operated since 2003. The directory is the stronger source for the recurrence and hours.
+- Third-party event calendars enumerate dated Sunday instances into 2027, including January and later months. The Artisan Food Trail page exposes 2027 dates through at least August, while the operator's own market directory confirms the weekly schedule but does not publish a year-long 2027 date list. The event calendar's dates can be stored as individually sourced third-party instances, with source provenance, but should not be represented as an explicit operator-issued annual calendar.
+- **Salusbury Sunday Market** is a distinct indoor curated market trading alongside the farmers' market. Its organiser describes independent makers, small businesses and curated vintage stalls. It operates seasonally: spring February–July and winter September–December. The organiser says seasonal dates are issued in December for spring and July for winter; no exact 2027 dates were established in this pass.
+- **Data treatment:** Separate series IDs, organisers, format and instance schedules. The indoor market is not simply an indoor extension of the farmers' market, even though the venue is shared. Do not assume the two markets share trader lists, dates, opening hours or public-access arrangements.
+- **Sources:** London Farmers' Markets official market directory; Salusbury Sunday Market organiser page; Artisan Food Trail's dated Queen's Park event calendar; MRKT MAP recurring-series page.
+
+### Bromley: Chislehurst Farmers Market
+
+- **Series:** Chislehurst Farmers Market, Hornbrook House Car Park, High Street, Chislehurst BR7 5AB.
+- **Operator:** My Farmers Market.
+- **Recurrence and visitor hours:** Third Sunday of the month, 10:00–14:00, according to the operator's market page.
+- **Current dated evidence:** The operator page displayed the 15 November 2026 instance and a named stallholder list, with an update timestamp of 13 November 2026. Its organiser-wide events page separately listed the next Chislehurst event on 20 December 2026 and 17 January 2027; the latter is a published dated instance and can be included as confirmed by the operator's event feed.
+- **2027 treatment:** Do not extrapolate all third Sundays for 2027 solely from the recurrence. Store the 17 January instance where the operator's own event feed publishes it; keep subsequent dates as recurrence-derived until published.
+- **Sources:** My Farmers Market Chislehurst page; My Farmers Market organiser events feed.
+
+### Richmond upon Thames: licensing page clarifies a negative inventory boundary
+
+- Richmond Council's current street-trading page explicitly says there are no permanent market sites in the borough. This is valuable negative evidence for the Council's permanent street-market inventory, but it does not prove that the borough has no temporary fairs, occasional sales, farmers' markets or privately organised events.
+- The Council's occasional-sales licensing definition covers sales with five or more stalls, vehicles or pitches where buyers and sellers meet; car boot sales commonly fall within the definition. The Council says car-park sales are included, while indoor-building and highway sales are excluded from this particular licensing category. Several exemptions also apply, including certain legally established markets and charity-led sales.
+- **Data treatment:** Keep the Council's permanent-market inventory assertion separate from temporary/occasional-sale licensing. Do not treat a lack of permanent council market sites as evidence that there are no public market events in Richmond. Likewise, the occasional-sale licensing definition is not evidence that a particular sale is taking place.
+- **Sources:** Richmond Council street trading page; Richmond Council occasional sales licence page.
+
+### Brentford, Hounslow: pending application is not an active 2027 schedule
+
+- A Hounslow Council-hosted pending street-trading application for Brentford Market lists proposed 2026 market dates from June to November, Saturday/Sunday visitor hours and stall arrangements. This is useful evidence of a proposed event programme and a named local initiative, but the document is a pending application, not proof that every proposed date took place or that the market has an approved 2027 programme.
+- The application lists Saturday 11:00–18:00 and Sunday 11:00–17:00 as trading windows and names individual proposed 2026 dates. These are applicant-supplied proposals, not a standing weekly schedule.
+- **Data treatment:** Preserve application status and the proposed-date provenance. Do not convert the 2026 application into a recurring weekly market or carry its dates into 2027. Seek a current organiser page, approval decision or dated 2027 announcement before promotion.
+- **Source:** Hounslow Council-hosted pending street-trading application for Brentford Market.
+
+### Data-quality implications
+
+- A shared venue can host multiple independent series with different organisers, schedules, formats and trader rosters (Queen's Park / Salusbury is a concrete example).
+- An operator's recurrence statement, a third-party event feed's generated instances, and an organiser-published dated event are three different levels of date evidence. Preserve which source asserted each date.
+- Negative council inventory statements must be scoped to the inventory they actually describe (for example, permanent market sites), not broadened to all temporary or privately organised public events.
+- A pending licensing application is a proposal record. It must not be promoted as an approved, active or recurring public event without an approval or delivery source.
+
