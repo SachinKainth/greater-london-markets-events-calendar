@@ -3410,3 +3410,110 @@ Source: [William Morris Design Line — official 2027 return announcement](https
 | Waltham Forest — Walthamstow | William Morris Design Line returns September 2027, theme Hope, free public route | New month-only creative-programme lead; exact dates and public programme pending |
 
 This pass adds three date-specific public-facing artist/maker events and one month-only design-programme lead. It deliberately does not promote the unannounced artist/venue lists or historical opening patterns to confirmed 2027 details. No calendar data or application code has been changed.
+
+
+### 58.20 Sixty-fifth discovery pass — artist-led networks, independent creative venues and competitor landscape
+
+This pass concentrates on independent and artist-led discovery channels in Hackney, Lewisham, Newham and Waltham Forest. It also records a first-pass competitor review prompted by the question of whether an equivalent London-wide events and markets website already exists. The competitor review is a snapshot of public-facing products checked on 30 November 2026, not a claim that every possible directory has been exhaustively identified.
+
+#### London-wide competitor review — an existing direct comparator has been found
+
+**What's Going On (whatsgoingon.london)** is a substantial direct comparator, and it means this project cannot credibly claim to be the first London-wide events discovery website. Its own About page says it aggregates listings from more than twenty independent sources, covers all 32 boroughs and the City of London, plots events on an interactive map, and offers filters including category, date, price, borough, ward and venue type. Its Markets category already includes craft, Christmas, sample-sale/shopping, flea, vintage, car-boot and farmers markets. The markets browse page displayed approximately 193 listings at the time checked, with borough counts across the capital. These are the operator's own coverage and aggregation claims; they have not been independently audited in this research.
+
+Sources: [What's Going On — About](https://whatsgoingon.london/about); [Markets in London](https://whatsgoingon.london/browse/events/markets); [Browse all categories](https://whatsgoingon.london/browse/events); [Browse events](https://whatsgoingon.london/browse).
+
+**The LDN Directory (theldndirectory.com)** is another close comparator. Its homepage presents itself as a weekly index of London happenings, claims 33 boroughs covered, shows a borough selector/map and featured markets, and offers event bookmarks and reminders. The visible homepage snapshot showed 61 live events, so its breadth and update cadence should be evaluated separately from its borough coverage claim.
+
+Source: [The LDN Directory](https://theldndirectory.com/).
+
+**London Travel Geek — What's On** is a large event-listing product with search, date ranges, categories and location/price filters. Its own page describes coverage weighted towards Zones 1 and 2 plus major stadiums and arenas further out, with listings read from venue box offices, Ticketmaster and DICE. It is therefore broad, but its stated geographic emphasis differs from a neighbourhood-level Greater London market and community-event audit.
+
+Source: [London Travel Geek — What's On](https://www.londontravelgeek.co.uk/whats-on/).
+
+**Time Out London** remains a major editorial discovery guide, with month-by-month event calendars and curated recommendations. Its stated approach is editorial selection of the best cultural happenings, rather than a complete structured inventory of every recurring local market, neighbourhood fair or community event.
+
+Sources: [Time Out — London events calendar](https://www.timeout.com/london/things-to-do/london-events-calendar); [Time Out London](https://www.timeout.com/london).
+
+**Specialist networks and local sources are not equivalent full-calendar competitors**, but they matter as discovery sources and as evidence of the fragmented ecosystem:
+- [London's Affordable Artists Studio Network (LAASN)](https://www.laasn.co.uk/) says its member providers support one in three London artists, represent more than one million square feet of affordable studio space and are present in 60% of London boroughs. Its [Open Studios calendar](https://www.laasn.co.uk/open-studios) is a valuable cross-London source, but it is a studio-network calendar, not a general markets-and-events directory.
+- [We Are Lewisham](https://www.wearelewisham.com/events/) provides a detailed borough-level events calendar with event categories including markets, artist studios, exhibitions, creative businesses and festivals.
+- [Discover Waltham Forest](https://www.discoverwalthamforest.co.uk/) and [Waltham Stuff](https://walthamstuff.com/) provide local discovery and community-event coverage.
+- [find.london](https://find.london/) has neighbourhood and specialist listings, including craft and open-studio trails, rather than a single comprehensive borough-by-borough master calendar.
+
+#### Competitive positioning — what this project can and cannot claim
+
+The defensible proposition is **not** “London's first events calendar” or “the only website listing London's markets”. There are already broad aggregators, editorial guides, borough calendars and specialist directories. What's Going On in particular is a direct competitor with a feature set that overlaps substantially with the planned map and advanced filters.
+
+The potential differentiation to test is narrower and quality-led:
+1. A research-led, auditable register focused on markets, fairs, open studios, makers, local festivals, community events and related public happenings, rather than every gig, class, show or nightlife listing.
+2. Explicit borough and neighbourhood coverage accounting across all 33 local authorities, including the less-covered outer boroughs and town centres.
+3. Event-level evidence and transparent confidence states: organiser-confirmed, corroborated, provisional, recurring-pattern lead or unverified; no silently inferred recurrence or dates.
+4. Better capture of small independent organisers, local creative networks, community venues, specialist fairs and events that do not appear on large ticketing platforms.
+5. Search semantics useful to residents planning a day out: multi-borough selection and postcode-radius search, coordinated with issue #31, plus date/category filters and eventually the map.
+6. Clear provenance, duplicate control, update dates and correction routes, so users can judge how trustworthy a listing is.
+
+These are hypotheses to validate, not established superiority claims. A later structured comparison should test the competitors directly for: event-type scope; recurring-market coverage; small organiser inclusion; borough/ward/neighbourhood filtering; postcode-radius search; map quality; future-date horizon; source attribution; confidence/verification; duplicate handling; accessibility; mobile usability; organiser submissions; update cadence; and data freshness. The existing competitors' features should be rechecked before making public comparison claims.
+
+#### Hackney — E8 Art & Craft Trail and independent studio discovery
+
+The E8 Art & Craft Trail's own website describes a walking trail through artists' homes and studios in Hackney E8, recurring in June and December, with fine art, illustration, ceramics and jewellery, plus an interactive map and artist pages. Its current published edition is 28–29 November 2026; no 2027 dates were found on the organiser page during this pass. This is a strong recurring-source lead for a later 2027 check, not a confirmed 2027 event.
+
+Sources: [E8 Art & Craft Trail — organiser](https://www.e8artandcrafttrail.co.uk/); [find.london — E8 Art & Craft Trail](https://find.london/craft/e8-art-and-craft-trail/).
+
+Hackney Downs Studios' event archive documents a past Independent Arts Market (11 June 2026), open studios, exhibitions and courtyard events, but the page did not show a 2027 public programme. Retain as a venue/source to monitor rather than projecting historical events into 2027.
+
+Source: [Hackney Downs Studios — events](https://eatworkart.com/hackney-downs-studios/events).
+
+Open House Hackney describes an active community space in Hackney Wick with rotating exhibitions, artist conversations, creative workshops, talks and live music. No specific 2027 public event dates were found in this pass; record as a discovery source, not a calendar candidate.
+
+Source: [Open House Hackney](https://www.openhousehackney.com/).
+
+#### Lewisham — community arts and makers sources
+
+We Are Lewisham's event calendar is a useful borough-wide discovery channel, with explicit tags for markets, artist studios, creative businesses, exhibitions, festivals and support for creatives. It currently lists numerous December 2026 events and some early-2027 performances/programmes, but no new, date-specific 2027 public market or open-studio event was verified in this pass. The previously recorded 2027 candidates remain separate and should not be duplicated.
+
+Sources: [We Are Lewisham — events](https://www.wearelewisham.com/events/); [SHAPESLewisham — events](https://www.shapeslewisham.co.uk/events/).
+
+Lee Green Open Studios is described by We Are Lewisham as an annual November event across SE12 and SE13, showcasing local artists and makers. The currently documented edition is 14–22 November 2026; no 2027 date was published. It is a strong recurring watchlist item, but the 2026 dates must not be carried forward as a 2027 booking.
+
+Sources: [We Are Lewisham — Lee Green Open Studios organisation profile](https://www.wearelewisham.com/organisations/leegreenopenstudios/); [2026 event page](https://www.wearelewisham.com/events/leegreenopenstudios-1/).
+
+Art Hub Studios in New Cross maintains its own calendar of exhibitions, open studios, markets, workshops, performances and community creative events. Its December 2026 Maker's Christmas market advertises more than 30 local-creative stalls, food, bar and art activities. No 2027 market date was found. Add Art Hub to the recurring source-monitoring register, not the confirmed 2027 candidate register.
+
+Source: [Art Hub Studios — What's On](https://www.arthub.org.uk/events).
+
+#### Waltham Forest — local creative discovery sources
+
+Waltham Stuff publishes a local events index that surfaces smaller community events and maker markets, including Creative Makers Market listings in November and December 2026. No 2027 date-specific market or open-studio event was verified in this pass. It is a useful hyperlocal source that may expose events missed by national ticketing platforms.
+
+Source: [Waltham Stuff — events](https://walthamstuff.com/).
+
+Discover Waltham Forest maintains a wider destination and events calendar. Its current listings include creative activities, workshops, exhibitions and local events, but this pass did not identify a new, confirmed 2027 market/fair/open-studio occurrence.
+
+Source: [Discover Waltham Forest](https://www.discoverwalthamforest.co.uk/).
+
+LAASN's cross-London Open Studios calendar currently lists the already-recorded Second Floor Studios & Arts Deptford weekend for 15–16 May 2027, with Saturday hours 11:00–18:00 and Sunday hours not stated. This is a source upgrade for the existing Deptford candidate, not a new event. The same calendar's other displayed open-studio dates were predominantly 2026 and must not be extrapolated to 2027.
+
+Sources: [LAASN — Open Studios calendar](https://www.laasn.co.uk/open-studios); [Second Floor Studios & Arts — Deptford 2027 listing](https://www.laasn.co.uk/open-studios/2027/5/15/open-studios-deptford).
+
+#### Newham — source-network gap
+
+This pass did not verify a new date-specific 2027 market, fair or open-studio event in Newham. SPACE's public-facing site confirms its East London studio network and SPACE Ilford site, but its currently surfaced exhibitions and workshops are not evidence of a 2027 Newham public market or open-studio event. Continue borough-specific research through Newham Council, Royal Docks, local BID/community networks, studio providers and venue newsletters; do not infer events from the presence of studios alone.
+
+Sources: [SPACE Studios](https://spacestudios.org.uk/); [LAASN](https://www.laasn.co.uk/).
+
+#### Pass 65 reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| London-wide | What's Going On is a substantial all-London event aggregator with market categories, interactive map and borough/ward filters | Direct competitor identified; no “first London events website” claim is supportable |
+| London-wide | The LDN Directory claims 33-borough coverage and features markets and a borough selector | Additional close comparator; benchmark scope and freshness |
+| London-wide | London Travel Geek and Time Out offer broad event discovery with different geographic/editorial emphases | Adjacent competitors; compare scope and data model |
+| Hackney — E8 | E8 Art & Craft Trail recurs in June and December; currently published date is 28–29 November 2026 | 2027 watchlist; no date inferred |
+| Hackney — Hackney Downs / Hackney Wick | Hackney Downs Studios and Open House Hackney offer relevant artist-led programmes | Source-network additions; no 2027 event dates verified |
+| Lewisham — Lee Green / New Cross | Lee Green Open Studios and Art Hub Studios have recurring artist/maker activity; currently surfaced dates are 2026 | 2027 watchlist and source-network additions |
+| Waltham Forest | Waltham Stuff and Discover Waltham Forest surface local creative/community events | Source-network additions; no new 2027 occurrence verified |
+| Newham / East London | SPACE and LAASN add studio-provider discovery routes, but no new Newham 2027 public event verified | Research gap retained; no event inferred |
+| Lewisham — Deptford | LAASN independently lists Second Floor Studios & Arts Open Studios, 15–16 May 2027 | Existing candidate source upgraded; no duplicate |
+
+This pass adds no new confirmed event occurrence to the 2027 calendar candidate register. Its value is the identification of a direct London-wide competitor, a more realistic differentiation strategy, and additional independent/local source channels for the next borough research passes. No calendar data or application code has been changed.
