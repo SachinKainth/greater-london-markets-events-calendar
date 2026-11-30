@@ -868,3 +868,60 @@ The operator explicitly says its schedule is proposed, may change and will be up
 | Greater London | Irvin Leisure exposes a growing multi-borough 2027 portfolio | Maintain as a high-value organiser source; verify each venue and permission |
 
 The current calendar data and application code remain unchanged. This pass improves source coverage and identifies one explicit 2027 cancellation, two Hounslow date-specific funfair candidates, and several important date/permission uncertainties. Borough coverage remains incomplete.
+
+
+## 21. Targeted sixteenth-pass findings — Ealing, Hanwell, Greenwich and Redbridge primary-source verification
+
+### 21.1 Ealing — Ealing Book Festival 2027 is now confirmed directly by its organiser
+
+The [Ealing Book Festival's official website](https://ealingbookfestival.com/) confirms that its fourth edition will run **Tuesday 27 April to Sunday 2 May 2027**, preceded by a week of schools and community events beginning **Monday 19 April**. Its [FAQ](https://ealingbookfestival.com/festival-faqs) identifies the 2027 venues as the University of West London, Questors Theatre and Pitzhanger Manor & Gallery, and confirms that individual events will be ticketed. The organiser says the full programme and tickets will be released in early 2027.
+
+This upgrades the earlier Ealing Book Festival candidate from secondary local-press evidence to date-specific primary-source evidence. The current 2027 calendar and event catalogue were checked; neither contains an Ealing Book Festival entry.
+
+**Assessment:** a strong date-confirmed public cultural-festival candidate for Ealing. It includes talks, discussions, workshops, family activities and a local-author showcase. It is not a market or fair, so its fit with the current six-category taxonomy should be reviewed explicitly rather than forcing it into an inaccurate category. The main festival dates are confirmed; individual event dates/times and the Southall Children's Day programme still await publication. [Organiser news release, 22 October 2026](https://ealingbookfestival.com/news-release-20-february-2026) (the current news index identifies the 22 October 2026 announcement; use the live festival homepage/FAQ as the date authority).
+
+### 21.2 Hanwell — correct the earlier Carnival date interpretation
+
+A source-level recheck found that the apparent **19 June 2027** date on the Hanwell Carnival homepage is attached to a **fundraising quiz night**, not an explicit Carnival-day announcement. The organiser's [main page](https://hanwellcarnival.co.uk/) currently says the 2027 Carnival date is to be confirmed. Its [About page](https://www.hanwellcarnival.co.uk/about) says the event is held annually on the third Saturday of June and that the next Carnival will take place in June 2027, but does not publish an exact date. The organiser's programme pages say updated 2027 details will be released in May.
+
+Therefore, the earlier candidate-register wording that described 19 June as the confirmed Carnival date was too strong and must be corrected: **Hanwell Carnival is a recurring-pattern / month-confirmed lead; the exact 2027 Carnival date is not yet individually confirmed.** Do not copy the quiz-night date into the calendar. The recurrence pattern points to 19 June, but it remains an inference until the organiser explicitly publishes the Carnival date.
+
+The event itself remains highly relevant: the organiser describes a free, large community festival at Elthorne Park, Hanwell, with music, community and charity stalls, food, craft tent, funfair and family attractions. [The Show](https://www.hanwellcarnival.co.uk/show) · [Craft Tent](https://www.hanwellcarnival.co.uk/craft).
+
+### 21.3 Greenwich — council market directory provides a detailed source map, not a dated 2027 programme
+
+Royal Greenwich's [official markets directory](https://www.royalgreenwich.gov.uk/directory/37/markets) lists a broad network of permanent and privately operated markets, including Greenwich Market, Beresford Square, Cutty Sark Street Food Market, Dial Arch and Kidbrooke pop-ups, Kidbrooke Village Sunday Market, Eltham Producers' Market, Royal Arsenal Producers Market and Severndroog Castle Producers Market.
+
+Two council records provide particularly useful operating details:
+
+- [Eltham Producers' Market](https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market), Passey Place, Eltham High Street, SE9 5DA: second and fourth Saturdays each month except December, 10:00–15:00; the first market of each month also has community stalls and free arts/crafts.
+- [Royal Arsenal Producers Market](https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_woolwich_farmers_market), Artillery Square, Woolwich, SE18 6ST: second and fourth Saturdays each month except December, 10:00–15:00; over 40 stalls, local produce and makers, plus free live music and entertainment.
+
+These are valuable primary sources for the Greenwich coverage matrix and the CC Events operator register. However, the pages give standing recurrence rules rather than individual 2027 dates. Do not calculate and insert a full year of occurrences from the rule. Request or await an explicit 2027 schedule, and distinguish ordinary market operation from special market events.
+
+### 21.4 Redbridge — council confirms two additional recurring market locations, but no date-specific 2027 schedule
+
+Redbridge Council's [street-trading and markets page](https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences) confirms:
+
+- Wanstead High Street farmers/community market: first Sunday of each month.
+- George Lane, South Woodford farmers/community market: third Sunday of each month.
+- Both are operated by Ace Events Ltd and include food, craft and plant stalls.
+- Wanstead has a seasonal date variation around the Wanstead Festival and an additional December market.
+
+The same page says Ilford High Road is currently trialling a market on the pedestrianised High Road, operating 09:00–18:00 every day except Wednesday. This is a developing town-centre market offer, not a special one-off event.
+
+The [Made in Wanstead local guide](https://madeinwanstead.com/posts/wanstead-market) explicitly warns that its calculated 2027 Wanstead dates are based on the recurrence rule and are not organiser-confirmed. It also identifies a separate Local Makers Market at Christchurch Hall, with **27 November 2027** currently the only 2027 date announced. That latter date should remain distinct from the Wanstead farmers/community market.
+
+**Disposition:** upgrade Redbridge's source coverage and organiser map, but do not add inferred Wanstead or South Woodford 2027 dates. Contact Ace Events for a dated schedule and monitor Ilford BID for the trial market's future.
+
+### 21.5 Sixteenth-pass reconciliation and corrections
+
+| Area | Finding | Evidence status / action |
+|---|---|---|
+| Ealing | Ealing Book Festival, 27 April–2 May 2027; venues confirmed | Primary-source date confirmation; new candidate absent from calendar/catalogue; category-fit review needed |
+| Hanwell / Ealing | Hanwell Carnival's exact date is not yet confirmed; 19 June on homepage is a quiz night | Correct previous overstatement; recurrence-only / June-confirmed lead, await organiser's explicit date |
+| Greenwich | Eltham and Royal Arsenal producers' markets have clear standing recurrence and venue details | Source coverage only; no individual 2027 dates inferred |
+| Redbridge | Wanstead and South Woodford recurring markets and Ilford market trial confirmed by council | Source coverage only; obtain organiser's dated 2027 schedule |
+| Redbridge | Local Makers Market at Christchurch Hall has a 27 November 2027 listing | Keep separate from Wanstead farmers market; verify the organiser's own event page before implementation |
+
+This pass improves primary-source coverage and corrects a material date-confidence error. The calendar and event catalogue remain unchanged. The investigation remains incomplete.
