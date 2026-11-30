@@ -3298,3 +3298,86 @@ Sources:
 - Seasonal BID programmes and third-party seasonal directory pages remain leads until a current organiser publishes the next edition.
 
 Research only: no application code, calendar entries or live event data changed.
+
+
+### Further Lewisham and Bexley market-series verification — 30 November 2026
+
+#### Wakuda: two distinct monthly borough programmes
+
+The organiser's current market page now exposes both borough programmes and an explicit recurrence:
+- **Wakuda Market, Lewisham Shopping Centre**, North Mall, Molesworth Street, SE13 7HB: last Saturday and Sunday of every month, 11:00–17:00, free entry. The organiser's upcoming calendar lists the February–May 2027 weekends (27–28 February, 27–28 March, 24–25 April and 29–30 May).
+- **Wakuda Market, Broadway Shopping Centre, Bexleyheath**: first Saturday monthly, 11:00–17:00, free entry. The organiser lists 6 February, 6 March, 3 April and 1 May 2027.
+
+These are indoor specialist markets for African and Caribbean Black-owned brands, not council-run street markets or general farmers' markets. This is direct organiser evidence, stronger than the earlier directory-only Bexleyheath lead. The Lewisham monthly programme is an additional independent series not to be conflated with Lewisham Council's outdoor Lewisham Market.
+
+Source: Wakuda organiser schedule https://www.wakuda.co.uk/markets/
+
+#### Bexley: Welling nearly-new sale dates
+
+Mum2mum Market's official event calendar publishes the following 2027 dates at Falconwood Community Centre, 31–39 Falconwood Parade, Welling:
+- 6 February, 10:30–12:30
+- 13 March, 10:30–12:30
+- 17 April, 10:30–12:30
+- 22 May, 10:30–12:30
+- 19 June, 10:30–12:30
+- 4 September, 10:30–12:30
+- 2 October, 10:30–12:30
+
+Classify these as ticketed/entry-policy-to-verify nearly-new baby and children's goods sale events, not recurring open-air public street markets. The published calendar gives exact dates and times but does not by itself establish free admission or walk-in eligibility; preserve the event-specific access terms as unknown until checked on the organiser's individual event page.
+
+Source: Mum2mum organiser event calendar https://tockify.com/mum2mummarketnearlynewsales/agenda?tags=Greater-London
+
+#### Bexley market schedule cross-check
+
+- The direct My Farmers Market organiser listing explicitly maintains two separate Hall Place series: first-Sunday and third-Saturday monthly. The Saturday listing includes a 16 January 2027 instance; the Sunday listing includes 7 February, 7 March, 4 April and 2 May 2027.
+- MRKT MAP reproduces the operator's separate recurrence and dated editions. Treat it as a secondary structured calendar, useful for discovery and cross-checking, while retaining the organiser as the source of record.
+- Bexleyheath Night Market remains a seasonal BID programme with no next dates announced on the current listing; do not project it into 2027.
+
+Sources:
+- My Farmers Market organiser: https://www.myfarmersmarket.co.uk/
+- Hall Place organiser page: https://www.myfarmersmarket.co.uk/bexley/
+- Secondary date cross-check: https://mrktmap.uk/market/hall-place-bexley-farmers-market
+- Bexleyheath Night Market current status: https://stallday.co.uk/markets/bexleyheath-night-market
+
+#### Hillingdon: licence-street inventory is not a market inventory
+
+Hillingdon's current Street Trading Policy lists a large number of designated licence streets across Uxbridge, Hayes, West Drayton, Yiewsley, Ruislip, Northwood, Ickenham, Harefield and other local centres. These are locations where street trading may be licensed, including shop-front displays and tables/chairs; they are not evidence that a public multi-stall market operates at each location.
+
+The policy is useful as a borough-wide candidate-location register for future discovery, but the product must not render every designated licence street as a market. For each candidate, require independent evidence of a market organiser/operator, at least three stalls where the local market-licence definition applies, public visitor access and a current schedule. The Council's separate Pavilions page continues to identify Uxbridge indoor market stalls in Market Square on Thursdays to Saturdays; the licence-street appendix should not be used to infer additional markets in Hayes or Ruislip.
+
+Sources:
+- Hillingdon Street Trading Policy, designated licence streets: https://modgov.hillingdon.gov.uk/documents/s30003/Appendix%202%20-%20Street%20Trading%20Policy.pdf
+- Hillingdon Pavilions market stalls: https://pre.hillingdon.gov.uk/land-property/commercial-properties-spaces-rent
+
+#### Brent: historic retail evidence cautions against inventing a current market
+
+Brent's 2018 Retail and Leisure Needs Study described Kilburn Market as trading Monday–Saturday, 09:30–17:30, but the same study concluded that Brent's town centres generally lacked street markets of significant scale. This is historic evidence, not a current 2026/2027 schedule. The Council's current street-trading page concerns licences and restrictions, not a live market directory. Keep Kilburn Market as a historical verification lead and do not create current recurring instances without a current operator/council source.
+
+Sources:
+- Brent Retail and Leisure Needs Study (2018): https://www.brent.gov.uk/-/media/files/resident-documents/planning-and-bc-documents/eb_e_01-retail-leisure-needs-study-vol1.pdf
+- Brent current street trading information: https://brent.gov.uk/business/licences-and-permits/street-trading-licences/street-trading
+
+#### Havering: market rights are a discovery and licensing constraint
+
+Havering Council's market-rights policy states that the Council owns rights to operate a market and license other markets within a 6⅔-mile radius of Romford Market, and defines a market for this purpose as a concourse of buyers and sellers with five or more trading positions. It expressly includes car boots, table-top sales, antiques fairs, speciality markets, farmers' markets and traditional markets as potential rival markets.
+
+This has two implications:
+- A proposed event in Havering may require market-rights review even if described by its organiser as a car boot, antiques fair or specialist sale.
+- The policy does not prove that any such event is currently operating. Romford remains the only verified regular traditional street market in the present borough inventory; no Upminster, Hornchurch or Rainham recurring market schedule was established in this pass.
+
+Havering's current town-centre pages confirm Romford Market on Wednesdays, Fridays and Saturdays, with extra pre-Christmas trading days; they do not identify a comparable regular market in the other six town centres.
+
+Sources:
+- Havering Market Rights Policy: https://democracy.havering.gov.uk/documents/s13323/128%20APPENDIX.pdf
+- Havering seven town centres / Romford: https://www.havering.gov.uk/havering-town-centres/haverings-seven-town-centres
+- Havering town-centre directory: https://www.havering.gov.uk/havering-town-centres
+
+#### Product implications
+
+- Indoor brand marketplaces, nearly-new sale events, farmers' markets and outdoor street markets must remain distinct event/market formats even when all use stalls.
+- Exact organiser-published future instances should be stored independently from the recurrence rule; both are useful and neither should overwrite the other.
+- A licensing geography or market-rights restriction is not evidence of an active market. Keep regulatory candidate locations and operating market entities in separate datasets.
+- Historic market schedules must carry their source date and confidence, and must not seed current recurrence.
+- Borough market discovery should include regulatory constraints (such as Havering's market rights) without treating those constraints as event listings.
+
+Research only: no application code, calendar entries or live event data changed.
