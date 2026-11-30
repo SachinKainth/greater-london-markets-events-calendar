@@ -100,7 +100,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Kingston upon Thames | Kingston, Surbiton, New Malden, Chessington, Ham/Teddington edge | Surbiton Farmers' Market 16 January listing and organiser recurrence; Irvin Leisure Kingston funfair lead. Council 2027 calendar lists Efficient Homes Show (23 January), Green Skills and Careers Fair (4 March) and monthly Repair Cafés; these are adjacent-scope/excluded, not core fairs. | Partial. Inspect Kingston First, Rose Theatre, market square, New Malden and neighbourhood organisers for visitor-facing fairs and markets. |
 | Lambeth | Brixton, Clapham, Streatham, Waterloo, Vauxhall, West Norwood | West Norwood Feast is a monthly community market on first Sundays April–December; Lambeth's official What's On feed exposes neighbourhood-level events but current January 2027 results are mainly workshops/community sessions. Streatham Common Kite Day is still 2026-only; Clapham Common funfair remains an operator lead. | Partial, but date-specific 2027 market/fair coverage remains low. Obtain West Norwood Feast's 2027 dated programme; monitor Kite Day, Brockwell Park and Waterloo/Waterloo Festival sources. |
 | Lewisham | Lewisham, Catford, Deptford, Brockley, Forest Hill | Lewisham People's Day organiser page. | Partial. Inspect Deptford X, markets, Hilly Fields, Catford and local creative networks. |
-| Merton | Wimbledon, Morden, Mitcham, Colliers Wood, Merton Abbey Mills | Wimbledon Art Fair remains a strong candidate; Wimbledon Farmers Market participant listing publishes Jan–Feb 2027 dates; Merton Council records 2026 Greener Living Pop-Up Market, Morden Market and Merton Abbey Mills market activity, but no 2027 editions found. | Partial. Verify Wimbledon market dates with operator; monitor Morden, Merton Abbey Mills and Wimbledon Quarter for 2027 announcements. |
+| Merton | Wimbledon, Morden, Mitcham, Colliers Wood, Merton Abbey Mills, Raynes Park | Wimbledon Art Fair remains a strong candidate; Wimbledon Farmers Market participant listing publishes Jan–Feb 2027 dates; Sunbury & Sandown Antiques Market confirms Wimbledon Homes & Antiques Fair at Prince George's Playing Fields, Raynes Park, on 4 Apr, 2 May, 20 Jun, 18 Jul, 15 Aug and 5 Sep 2027, 09:30–14:00; Merton Council records 2026 Greener Living Pop-Up Market, Morden Market and Merton Abbey Mills market activity. | Improved. Six date-specific outdoor antiques fairs now confirmed by the organiser; monitor Morden, Merton Abbey Mills and Wimbledon Quarter for further 2027 announcements. |
 | Newham | Stratford, West Ham, East Ham, Forest Gate, Canning Town, Royal Docks | Newham Council market pages; Irvin Leisure proposes West Ham Park Spring Family Funfair 14–23 May 2027, subject to park permission and final operator confirmation. | Partial. Verify West Ham Park permission; inspect Queen Elizabeth Olympic Park, Royal Docks, Stratford, East Ham and local BID/venue programmes. |
 | Redbridge | Ilford, Goodmayes, Wanstead, South Woodford, Woodford, Barkingside, Hainault, Chadwell Heath, Fairlop, Gants Hill, Seven Kings | Council What's On filters Markets/Festivals and Fairs across 12 neighbourhoods; Ilford High Road trial market, Wanstead/South Woodford farmers' markets; Local Makers Market 27 Nov 2027. Proposed Christmas in Redbridge at Orchard Playing Fields is subject to licensing; application describes ice rink, circus, Christmas market and funfair. | Partial. Verify licence decision, site permission and operator launch; obtain dated 2027 schedules from Wanstead/South Woodford operators; inspect Ilford BID, Valentines Mansion, Hainault Forest and neighbourhood organisers. |
 | Richmond upon Thames | Richmond, Twickenham, Barnes, Teddington, Hampton, Ham, Petersham | Richmond May Fair (8 May 2027), Ham Fair (12 June 2027) and BCA Barnes Fair (10 July 2027) confirmed on organiser pages; Rotary Fair diary placeholder 31 May with details TBC; Council's Know Your Place heritage festival returns spring 2027. | Improved / partial. Follow up Rotary's final programme; obtain Know Your Place dates/venues; investigate Teddington Village Fair, Hampton, Kew and Richmond Park/Historic Royal Palaces. |
@@ -109,7 +109,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Tower Hamlets | Whitechapel, Brick Lane, Spitalfields, Bethnal Green, Canary Wharf, Poplar | Council maps permanent market network; Canary Wharf Group confirms Winter Lights 19–30 January 2027, free, and the report also records the Tower Hamlets Cemetery Park Summer Fair on 7 August. | Partial. Inspect Tower Hamlets Council, Spitalfields, Brick Lane, Poplar Union, local markets and neighbourhood organisers for additional 2027 dates. |
 | Waltham Forest | Walthamstow, Leyton, Leytonstone, Chingford, Blackhorse Lane | SHAKE THE HIGH ROAD 8 May 2027; Artillery Reuse and Repair Fairs no 2027 date-level programme; Council confirms twice-yearly Walthamstow Flea Market at Truman's Social Club and occasional Walthamstow Assembly Hall vintage fair, with dates delegated to external organisers. | Partial. Check Hackney Flea Market and Pop Up Vintage Fairs for Walthamstow-specific 2027 dates; obtain Reuse and Repair schedule; monitor Leyton Más and inspect Chingford/Blackhorse Lane. |
 | Wandsworth | Battersea, Wandsworth, Tooting, Putney, Earlsfield | Wandsworth Arts Fringe 2027; Wimbledon Art Fair venue is SW17 and needs borough-boundary confirmation; Irvin Leisure funfair leads; The Decorative Fair at Evolution London, Battersea Park, publishes Winter (19–24 Jan), Spring (11–16 May) and Autumn (28 Sep–3 Oct) 2027 editions; LARTA's specialist rug/textile fair runs alongside the Winter Fair, 19–24 Jan. | Improved specialist-fair coverage. Verify any additional Battersea Park public events and keep specialist trade/collector fairs distinct from general public markets. |
-| Westminster | Westminster, Soho, Mayfair, Covent Garden, Paddington, Marylebone, Pimlico, Maida Hill | GLA Trafalgar Square 2027 festival listings; Westminster Council's six licensed street markets (Berwick, Church Street, Maida Hill, Rupert, Strutton Ground, Tachbrook) plus Marylebone and Pimlico farmers' markets; Adams Antiques Fairs publishes 11 Sunday dates at Royal Horticultural Halls; London Chinatown Chinese New Year celebrations are confirmed for 7 February 2027, programme pending. | Improved / partial. Monitor Council market newsletter for special editions; investigate Covent Garden/Jubilee Market, Mayfair and venue calendars; do not turn routine trading patterns into dated events. |
+| Westminster | Westminster, Soho, Mayfair, Covent Garden, Paddington, Marylebone, Pimlico, Maida Hill | GLA Trafalgar Square 2027 festival listings; Westminster Council's six licensed street markets (Berwick, Church Street, Maida Hill, Rupert, Strutton Ground, Tachbrook) plus Marylebone and Pimlico farmers' markets; Adams Antiques Fairs publishes 11 Sunday dates at Royal Horticultural Halls; London Chinatown Chinese New Year celebrations are confirmed for 7 February 2027, programme pending; Covent Garden's Jubilee Market confirms weekly antiques/collectables Mondays (05:00–17:00), general market Tue–Fri (10:30–19:00), arts & crafts Sat–Sun (10:00–18:00). | Improved / partial. Jubilee Market is a permanent source network, not a newly announced one-off event; monitor Council market newsletter for special editions and continue Mayfair/venue research. Do not turn routine trading patterns into dated event entries. |
 | City of London | Square Mile, Barbican, Smithfield, Leadenhall, Fleet Street Quarter | City of London Live calendar; Worshipful Company of Marketors livery calendar lists Inter-Livery Pancake Races (9 Feb 2027), Cart Marking (10 Jul) and Woolmen Sheep Drive/Livery Fair (26 Sep, Southwark Bridge). City Corporation confirms Beyond Bayeux and 1327 exhibitions continue into 2027. Fleet Street Quarter BID confirms the Dennis & Gnasher Mega Mischief Trail, 18 Nov 2026–15 Jan 2027, with 12 artist-designed installations. City of London Live spans neighbouring central-London districts, so attribute by actual venue. | Improved / partial. Confirm livery dates/access with organisers; check boundary attribution for Sheep Drive; continue Corporation, Barbican, Leadenhall, Smithfield, Fleet Street Quarter and City BID searches. |
 
 ## 4. Cross-London organiser and source register
@@ -2241,3 +2241,53 @@ This is recorded as a research-quality correction, not a new event candidate. Th
 | Tower Hamlets | Canary Wharf Winter Lights, 19–30 January 2027, free | Correct earlier false-negative conclusion in section 43.3; retain as confirmed public-art candidate |
 
 This pass adds one new date-confirmed market/festival, upgrades one central-London cultural event from date-unconfirmed to date-confirmed, and corrects an internal evidence contradiction concerning Canary Wharf Winter Lights. No calendar data or application code has been changed.
+
+
+## 46. Targeted forty-first-pass findings — Merton antiques fair and central-market source verification
+
+### 46.1 Merton — Wimbledon Homes & Antiques Fair, Raynes Park
+
+Sunbury & Sandown Antiques Market's official Wimbledon page publishes six 2027 dates for **Wimbledon Homes & Antiques Fair** at **Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE**:
+
+- Sunday 4 April 2027
+- Sunday 2 May 2027
+- Sunday 20 June 2027
+- Sunday 18 July 2027
+- Sunday 15 August 2027
+- Sunday 5 September 2027
+
+The organiser publishes visitor opening **09:30–14:00**, admission **£3 per person (cash only)**, free admission for under-16s and free on-site parking. It describes an outdoor-only homes and antiques fair with antique, vintage, retro, collectables, garden ephemera, furniture and paintings. The operator page gives the exact 2027 schedule; Antiques Boutique independently reproduces the same six dates and identifies the organiser as the Sunbury Antiques Market team.
+
+The venue's SW20 postcode and Raynes Park location place this event in the **London Borough of Merton**, not Wandsworth. Record six date-specific fair occurrences under Merton if the event taxonomy includes specialist antiques fairs. Do not confuse this event with Wimbledon Art Fair, which is a separate event.
+
+Sources: [Sunbury & Sandown Antiques Market — official Wimbledon page](https://sites.sunburyantiques.com/wimbledon/), [Antiques Boutique — fair listing and venue details](https://www.antiquesboutique.com/wimbledon-homes-antiques-fair/fair_655).
+
+### 46.2 Westminster — Jubilee Market, Covent Garden: permanent market network confirmed
+
+Jubilee Market's own website confirms that it operates throughout the week with three distinct market formats:
+
+- **Antiques & Collectables:** Mondays, 05:00–17:00.
+- **General Market:** Tuesday–Friday, 10:30–19:00.
+- **Arts & Crafts:** Saturday and Sunday, 10:00–18:00.
+
+The market is in Jubilee Market Hall, Covent Garden Piazza / Tavistock Street, WC2E 8BD. The official operator describes antiques and collectables spanning furniture, jewellery, fine art, china, silver and antiquarian books, alongside general retail and weekend craft stalls. Covent Garden's destination website independently corroborates the three market formats and their regular days.
+
+This materially improves the Westminster source map, but it is **not a new date-specific 2027 event**. Treat it as a permanent market/source network and do not generate 2027 daily or weekly calendar entries from the recurrence rule. A calendar may link to the market's standing information if recurring markets are supported as place records rather than event occurrences.
+
+Sources: [Jubilee Market — official operator homepage](https://jubileemarket.co.uk/), [Jubilee Market — antiques and collectables](https://jubileemarket.co.uk/our-markets-stalls/antiques-collectables/), [Covent Garden — market directory](https://www.coventgarden.london/Shop/Markets).
+
+### 46.3 Kensington and Chelsea — Hugglets Winter BearFest verification; no duplicate candidate
+
+The organiser's live 2027 event page continues to confirm **Hugglets Winter BearFest** for **Sunday 28 February 2027** at Kensington Town Hall, with general-public opening **11:00–16:00**. The event page describes the two-floor 2027 format, including the additional BLYTHE & Friends area. This candidate was already recorded in section 18.3, so this pass does **not** create a duplicate event entry. The current source check reinforces the date, venue, public hours and the instruction to represent the two linked floors as one visitor event under one ticket unless the organiser changes that arrangement.
+
+Source: [Hugglets — official Winter BearFest 2027 page](https://hugglets.com/festivals/wbf27-2/).
+
+### 46.4 Forty-first-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Merton / Raynes Park | Wimbledon Homes & Antiques Fair: 4 Apr, 2 May, 20 Jun, 18 Jul, 15 Aug and 5 Sep 2027; 09:30–14:00; £3 admission; organiser-published | Add six date-specific specialist antiques-fair occurrences under Merton; keep separate from Wimbledon Art Fair |
+| Westminster / Covent Garden | Jubilee Market: Monday antiques, Tue–Fri general market, weekend arts & crafts, with official operating hours | Add/strengthen permanent market source map only; do not generate recurring calendar dates |
+| Kensington and Chelsea | Hugglets Winter BearFest 28 Feb 2027, 11:00–16:00, two-floor format including BLYTHE & Friends | Reconfirm existing candidate; no duplicate entry |
+
+This pass adds six organiser-confirmed dates in Merton, improves the Westminster permanent-market source map and rechecks Hugglets without duplicating it. It also makes the borough attribution of the Raynes Park fair explicit. No calendar data or application code has been changed.
