@@ -3828,3 +3828,67 @@ The Hackney Flea Market organiser's own event calendar publishes a series of 202
 - Directory market counts are scope-dependent. Record the named entities and operator attribution behind each count before comparing totals; do not merge overlapping directory snapshots into a single claimed inventory.
 - Accessibility statements should retain granularity (e.g. partial lift/stairlift coverage) rather than collapsing complex buildings into a binary flag.
 
+
+
+## Additional specialist vintage markets and car-boot coverage — 30 November 2026
+
+### Judy's Vintage Fair: organiser-published London 2027 calendar
+
+Judy's current London calendar publishes the following 2027 dates. These are dated market instances, not recurrence projections. Times below are visitor-facing event hours as published by the organiser.
+
+| Date | Market / format | Venue and postcode | Visitor hours | Borough | Evidence / qualification |
+|---|---|---|---|---|---|
+| 16 Jan | Marylebone Market — vintage furniture, homewares, art and lighting | St Cyprian's Church, Clarence Gate, Glentworth Street, NW1 6AX | 10:30–15:30 | Westminster | Organiser calendar |
+| 17 Jan | East London Market — vintage fashion, furniture, homewares, thrift and flea | The Art Pavilion, Mile End Park, Clinton Road, E3 4QY | 11:00–15:30 | Tower Hamlets | Organiser calendar |
+| 23 Jan | Hampstead Market — vintage furniture, fashion, homewares and independent makers | St Jude-on-the-Hill, Central Square, NW11 7AH | 10:30–15:30 | Barnet | Organiser calendar; described as a new location |
+| 29 Jan | Hyde Park Twilight Market — vintage furniture, homewares, art and lighting | St John's Hyde Park, Hyde Park Crescent, W2 2QD | 18:00–21:30 | Westminster | Organiser describes this as an evening preview for industry insiders, designers, stylists and other early-access visitors; do not classify as trade-only |
+| 30 Jan | Hyde Park Market — vintage furniture, homewares, art and lighting | St John's Church, Hyde Park Crescent, W2 2QD | 10:30–15:30 | Westminster | Organiser calendar |
+| 31 Jan | Crouch End Market — vintage furniture, homewares, art and lighting | Hornsey Town Hall, The Broadway, N8 9JJ | 10:30–15:30 | Haringey | Organiser calendar |
+| 13 Feb | Blackheath Market — vintage furniture, homewares and decorative art | Blackheath Halls, 23 Lee Road, SE3 9RQ | 11:00–15:30 | Greenwich | Organiser describes 30 specialist traders |
+| 14 Feb | Battersea Market — vintage fashion, furniture, homewares and makers | Battersea Arts Centre, Lavender Hill, SW11 5TN | 10:30–15:30 | Wandsworth | Organiser calendar |
+| 21 Feb | Chelsea Market — vintage homewares, furniture, art and lighting | Chelsea Old Town Hall, King's Road, SW3 5EE | 11:00–16:00 | Kensington and Chelsea | Organiser calendar |
+| 6 Mar | Regent's Park Market — vintage fashion, furniture, homewares, art and jewellery | Cecil Sharp House, 2 Regent's Park Road, NW1 7AY | 10:30–15:30 | Camden | Organiser calendar |
+| 20 Mar | Hyde Park Market — vintage fashion, furniture, homewares, art and lighting | St John's Church, Hyde Park Crescent, W2 2QD | 10:30–15:30 | Westminster | Separate dated instance at same venue |
+| 11 Apr | Crouch End Market — vintage furniture, homewares, art and lighting | Hornsey Town Hall, The Broadway, N8 9JJ | 10:30–15:30 | Haringey | Separate dated instance at same venue |
+
+**Data handling:** Judy's ticketed, curated vintage fairs are distinct event instances, even when the same venue and format recur. Retain event-specific admission terms and access information from each event page; the organiser's general FAQ gives varying ticket prices, so do not assign one universal price to every instance. The organiser's event descriptions evidence the advertised product categories, not the final stallholder roster.
+
+**Primary sources:** [Judy's London market calendar](https://judysvintagefair.com/calendar?filter_location=London); [Judy's London market listings](https://judysvintagefair.com/vintage-markets-london).
+
+### So Last Century: 2027 vintage fair and market programme
+
+So Last Century publishes a London programme across Beckenham, Catford, New Cross and Dulwich, with vintage furniture, lighting, ceramics, glass, homewares, decorative objects, prints, maps, records and fashion. The trader availability page lists these dated 2027 events:
+
+| Date | Event | Venue | Borough | Evidence / qualification |
+|---|---|---|---|---|
+| 7 Mar | Vintage Fair | Goldsmiths, University of London, New Cross, SE14 6NW | Lewisham | Organiser-published date |
+| 29 Mar (Easter Monday) | Vintage Market at the Mansion | Beckenham Place Mansion, Beckenham Hill Road, BR3 1SY | Lewisham | Organiser-published date |
+| 3 May (Bank Holiday Monday) | Vintage Market at the Mansion | Beckenham Place Mansion, BR3 1SY | Lewisham | Organiser-published date |
+| 31 May (Bank Holiday Monday) | Vintage Market at the Mansion | Beckenham Place Mansion, BR3 1SY | Lewisham | Organiser-published date |
+| 20 Jun | Summer Vintage Market | Dulwich Picture Gallery, SE21 7AD | Southwark | Organiser-published date |
+| 18 Jul | Vintage Market at the Mansion | Beckenham Place Mansion, BR3 1SY | Lewisham | Organiser-published date |
+| 30 Aug (Bank Holiday Monday) | Vintage Market at the Mansion | Beckenham Place Mansion, BR3 1SY | Lewisham | Organiser-published date |
+| 16–17 Oct | Vintage Fair | St Dunstan's College, Catford, SE6 4TY | Lewisham | Organiser-published two-day date |
+
+The trader availability page does not consistently publish visitor opening hours for these 2027 instances. Do not copy the hours of the December 2026 Beckenham event (10:00–16:00) onto the 2027 events. Trader booking availability is not a public visitor ticket or confirmation of individual traders. The December 2026 Beckenham event page describes more than 40 vintage traders, but that count belongs to that specific 2026 event only.
+
+**Primary sources:** [So Last Century — upcoming events](https://www.solastcenturyfair.co.uk/next-events/); [So Last Century — trader availability and 2027 dates](https://www.solastcenturyfair.co.uk/traders); [So Last Century — organiser and venue overview](https://www.solastcenturyfair.co.uk/).
+
+### Car-boot sales: additional organiser-verified records and classification
+
+| Series | Venue | Public schedule | Trading / access details | Classification and confidence |
+|---|---|---|---|---|
+| St Augustine's School Car Boot Sale | St Augustine's Primary School, Kilburn Park Road / Oxford Road, London NW6 | Every Saturday, 07:30–14:00; early-bird admission 07:30–10:30, general admission 10:30–14:00 | Indoor and outdoor areas; early-bird entry £5 and general entry £1 on the organiser page. Seller rules explicitly restrict sales to second-hand goods; the organiser states it is not a market. | Active recurring car-boot series; exact 2027 individual dates are not separately enumerated. Keep out of general-market counts while retaining in the wider event calendar. |
+| Honeydale Farm Boot Sale | 217 Maidstone Road, Sidcup, Kent DA14 5AW | Organiser states Wednesdays, Sundays and Bank Holiday Mondays, seasonally from April to end October, weather permitting; buyers from 07:30 | Sellers from 06:30; pedestrians 50p, parking £1, under-16s free. No dogs. | Active seasonal car-boot series, but the organiser page's “April 14th” season-start date is not year-qualified and no 2027 dated instances are published. Store recurrence as source-stated / year-unconfirmed; do not generate 2027 dates. |
+| Chiswick Car Boot Sale | Chiswick School, Staveley Road, W4 3UN | First Sunday monthly except January; organiser currently lists 7 Feb, 7 Mar and 4 Apr 2027; 06:30–12:30 | Buyers £2; under-12s free. Vehicle entrance Staveley Road; walk-in seller entrance Burlington Lane. | Dated 2027 instances confirmed by organiser; keep classified as a car boot sale, not a general market. |
+
+**Primary sources:** [St Augustine's School — London Car Boot Co](https://www.londoncarboot.com/venues/st-augustines-school/); [London Car Boot Co venue overview](https://www.londoncarboot.com/); [Honeydale Farm Boot Sale](https://honeydale.co.uk/bootsale); [Chiswick Car Boot Sale](https://chiswickcarbootsale.com/).
+
+### Research and data-quality notes
+
+- A weekly or seasonal organiser schedule is evidence of a recurring series, not proof that every future date will operate. Preserve recurrence separately from dated instances and allow weather/venue exceptions.
+- The Honeydale page's unqualified season-start date is not safe to convert into a 2027 date. A calendar generator must not silently resolve year ambiguity.
+- St Augustine's and Honeydale are useful for a broad events calendar but should not inflate the count of conventional markets. Preserve organiser-defined event type and second-hand-only restrictions.
+- Judy's and So Last Century are curated vintage event operators with multiple venues and dated editions. Model operator, event series, venue and dated instance separately; do not flatten all editions into one permanently open market.
+- For a multi-day event, preserve the inclusive date range and do not fabricate per-day hours when the organiser has not published them.
+- Borough attribution above follows the physical venue location, not the event operator's office or brand name. Postcode districts alone are not authoritative borough evidence where a venue is close to a boundary; verify the venue address against borough geography before ingestion.
