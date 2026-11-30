@@ -3130,3 +3130,51 @@ Source: [Adams Antiques Fairs — official 2027 dates](https://www.adamsantiques
 | Westminster — Victoria / Pimlico | Adams Antiques Fairs, 11 published Sunday dates in 2027 | Existing series revalidated against organiser's own date page; no duplicates |
 
 This pass adds two new date-specific markets in Wandsworth and Kensington & Chelsea, and strengthens the operator-source register for Local Makers Market and Adams Antiques Fairs. It deliberately does not infer additional dates from monthly/seasonal patterns. No calendar data or application code has been changed.
+
+
+### 58.14 Fifty-ninth discovery pass — Mum2Mum community resale markets and vintage-fair data reconciliation
+
+This pass tests specialist community-market operators and rechecks known vintage-fair listings for date and source-quality changes. It focuses on smaller indoor markets with identifiable local organisers and venue addresses.
+
+#### Multi-borough — Mum2Mum Market nearly-new sales
+
+Mum2Mum Market's organiser-owned event calendar publishes a 2027 Greater London schedule with three borough-level venue clusters not previously represented as date-specific candidates in this report. The organiser describes these as indoor community markets where parents sell good-quality pre-loved baby, children's and maternity clothes, toys, books and equipment. Buyers can turn up without booking; the published standard admission is **£2 for adults, with children free**. This is a specialist second-hand market category and should be retained as a market candidate, subject to the calendar's final category taxonomy.
+
+| Borough / neighbourhood | Venue | Published 2027 dates | Visitor hours |
+|---|---|---|---|
+| Bromley — Orpington | Orpington Methodist Church, Sevenoaks Road, BR6 9JH | 30 January | 14:00–16:00 |
+| Bexley — Welling | Falconwood Community Centre, 31–39 Falconwood Parade, DA16 2PG | 6 February; 13 March; 17 April; 22 May; 19 June; 4 September; 2 October | 10:30–12:30 |
+| Newham — Plaistow | Newham African Caribbean Resource Centre, 627–633 Barking Road, E13 9EZ | 13 February | 13:00–15:00 |
+
+The Greater London agenda explicitly lists the dates and times. The organiser's Bromley and Bexley pages independently identify the local organisers and venues; the Newham page identifies the Plaistow venue and local organiser. The organiser's general buyer guidance confirms £2 adult admission and free entry for children. Do not infer further dates from the operator's description of regular sales: only the individually published dates above are included.
+
+Sources: [Mum2Mum Market — Greater London event agenda](https://tockify.com/mum2mummarketnearlynewsales/agenda?tags=Greater-London); [Bromley organiser and Orpington venue](https://www.mum2mummarket.co.uk/m2mmbromley.html); [Bexley organiser and Falconwood Community Centre](https://www.mum2mummarket.co.uk/m2mmbexley.html); [Newham organiser and Plaistow venue](https://www.mum2mummarket.co.uk/m2mmnewham.html); [Mum2Mum Market — shopping information and admission](https://www.mum2mummarket.co.uk/buy-nearly-new.html); [Mum2Mum Market — event model](https://www.mum2mummarket.co.uk/).
+
+#### Bexley — A&R Events' 2027 flea / vintage / artisan schedule: unverified lead
+
+An A&R Events profile on a third-party events directory publishes a proposed **Bexley Flea/Vintage & Artisan Fair** schedule for **24 January, 28 February, 21 March, 18 April, 16 May, 20 June, 18 July, 19 September, 17 October and 21 November 2027**, plus a **Bexley Christmas Fair on 12 December 2027**. The profile does not provide a venue, visitor hours, admission or direct 2027 event pages. Treat this as an organiser-attributed but indirectly hosted lead only; do not create date-specific calendar entries until the organiser publishes primary event pages and identifies the site.
+
+Do not conflate this with the separately listed **Bexley Antiques & Collectors Fair** at Freemantle Hall, Bexley High Street: the venue/fair listing currently gives 22 November 2026 as its latest date and does not publish a 2027 schedule. The relationship, if any, between the A&R profile's "Bexley Flea/Vintage & Artisan Fair" and the Freemantle Hall fair has not been established.
+
+Sources: [A&R Events profile on Evepla](https://www.evepla.com/GB/London/703299349522408/A%26R-Events); [Bexley Antiques & Collectors Fair — venue/fair listing](https://linweb-mplace.pmx.ph9.com/bexley-antiques-collectors-fair/fair_1419).
+
+#### Stratford — Giant London Flea: January hours resolved by venue evidence; March defect persists
+
+The Hackney Flea Market organiser's calendar still displays **3 January 2027, 10:00–05:00**, which appears to be a malformed closing time. This is no longer an entirely unresolved visitor-hours question: **Here East's own event page** and the matching **Eventbrite ticket page** both publish **10:00–17:00**, at Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, E15 2GZ. Record 10:00–17:00 as venue- and ticketing-corroborated, but retain a note that the organiser's own calendar remains inconsistent and should be corrected.
+
+The organiser calendar separately lists **7 February 2027, 10:00–17:00**, corroborated by the current event listing. Its **7 March 2027** record remains malformed: it shows 7 March as the start and 7 February as the end. Do not add a March occurrence until the organiser corrects the impossible range.
+
+Sources: [Hackney Flea Market — organiser calendar](https://hackneyfleamarket.com/); [Here East — Giant London Flea, 3 January 2027](https://hereeast.com/events/the-giant-london-flea-market-/); [Eventbrite — Giant London Flea, 3 January 2027](https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063).
+
+#### Pass 59 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Bromley — Orpington | Mum2Mum Market, 30 January 2027, 14:00–16:00 | New organiser-calendar market candidate; venue confirmed |
+| Bexley — Welling | Mum2Mum Market, seven published dates February–October 2027, 10:30–12:30 | New organiser-calendar market series; venue and local organiser confirmed |
+| Newham — Plaistow | Mum2Mum Market, 13 February 2027, 13:00–15:00 | New organiser-calendar market candidate; venue and local organiser confirmed |
+| Bexley — venue not stated | A&R Events Bexley Flea/Vintage & Artisan Fair, ten proposed dates plus Christmas Fair | Secondary-hosted organiser-profile lead only; no venue/hours or primary event pages |
+| Stratford — Queen Elizabeth Olympic Park | Giant London Flea, 3 January 2027 | 10:00–17:00 corroborated by venue and ticketing page; organiser calendar still says 05:00 |
+| Stratford — Queen Elizabeth Olympic Park | Giant London Flea, 7 March 2027 | Still blocked by impossible end date; do not infer or add |
+
+This pass adds nine date-specific Mum2Mum market occurrences across Bromley, Bexley and Newham, identifies a further Bexley vintage-fair portfolio lead that needs primary verification, and partially resolves a previously documented Giant London Flea data defect using venue evidence. No calendar data or application code has been changed.
