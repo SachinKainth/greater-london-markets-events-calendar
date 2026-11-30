@@ -1899,3 +1899,60 @@ Sources: [Westminster Council — markets overview](https://www.westminster.gov.
 | Westminster | Marylebone and Pimlico Farmers' Markets | Council-confirmed weekly market sources; no individual 2027 dates generated |
 
 This pass adds one high-confidence food-festival candidate and two substantial exhibition records, and improves the Westminster market-source map. It also confirms that Ealing Summer Festivals remains an announcement gap. No calendar data or application code changed.
+
+
+## 40. Neighbourhood-level follow-up — pass 35: Ealing, Barnet and Enfield
+
+This pass revisited community-run organisers and primary venue calendars. It adds a substantial Ealing-wide open-studio/art-trail source, upgrades the evidence for East Barnet Festival and Enfield Pageant of Motoring, and records an Ealing street-food organiser's explicit return announcement for 2027 without inventing dates.
+
+### 40.1 Ealing — Borough of Ealing Art Trail (BEAT) returns in September 2027
+
+The **Borough of Ealing Art Trail (BEAT)** organiser's own website now says **"Returning September 2027"** and describes the main event as taking place over two consecutive weekends in September. The public is invited to visit artists and buy work directly from local creators. The organiser's 2026 edition involved more than 230 artists across 68 venues across the borough. Artist applications for 2027 are expected to open in February, and eligibility is limited to artists who live, work or study in Ealing.
+
+This is a strong borough-wide participatory arts event and open-studio sales trail, rather than a conventional market. It has a clear public-facing visitor offer and direct art sales, so it is relevant to the calendar's arts/craft-fair scope. Exact 2027 dates, venue list and opening hours are not yet published. Record September / two consecutive weekends as a date window only; do not calculate dates from prior-year patterns.
+
+Source: [BEAT — official organiser site](https://ealingbeat.org.uk/).
+
+### 40.2 Ealing — T&T Street Food Friday Night Markets explicitly return in 2027
+
+T&T Street Food Markets' own website states that its **Street Food Friday Night Markets will be back in 2027** in Ealing. The page describes a family-friendly street-food event with hawker food, a licensed bar, music, artisan shopping, face painting and local charity fundraising. It identifies **The Brentham Club, 38A Meadvale Road, Ealing W5 1NP** as the site and publishes the normal operating pattern as **5pm–9pm on the second Friday of the month**.
+
+However, the page does not give any individual 2027 dates or a dated 2027 programme. Record this as a primary-source 2027 return announcement and venue/source lead only. Do not calculate second-Friday dates or assume all 2027 months will operate; confirm the actual 2027 schedule with the organiser before adding event instances.
+
+Source: [T&T Street Food Markets — official site](https://www.tandtmarkets.com/).
+
+### 40.3 Barnet — East Barnet Festival's organiser confirms 3–4 July, resolving a secondary-source date discrepancy
+
+The **East Barnet Festival** organiser's current website explicitly says the 2026 event will not run and invites visitors to save **3–4 July 2027**. It advertises stalls and food, music, dance, entertainment, cars in the park and funfair activity, and invites traders to book stalls. This is strong primary-source confirmation of a broad community festival with a substantial public market/fair component.
+
+A Barnet Society news index currently shows **2 July 2027**, which conflicts with the organiser's explicit 3–4 July dates. The organiser's own page should take precedence; retain the secondary-source mismatch in the source-quality notes and recheck nearer the event. Do not change the candidate to 2 July.
+
+Sources: [East Barnet Festival — official organiser site](https://www.eastbarnetfestival.co.uk/), [Barnet Society — events index](https://www.barnetsociety.org.uk/news/).
+
+### 40.4 Enfield — Pageant of Motoring has detailed 50th-anniversary programme and visitor information
+
+Whitewebbs Museum of Transport's official page confirms the **Enfield Pageant of Motoring**, **29–30 May 2027**, at **Enfield Playing Fields, Great Cambridge Road, Enfield EN1 3PL**. The 2027 edition is the event's 50th anniversary and is organised by Enfield and District Veteran Vehicle Trust as a fundraiser for the museum.
+
+The organiser's current programme description includes hundreds of classic and specialist vehicles, autojumble, trade stands, fairground rides, food stalls, craft stalls, live music, arena displays and demonstrations. Public gates open at 08:00; the show starts at 09:00. Saturday closes at 18:00 (last entry 17:00), Sunday closes at 17:00 (last entry 16:00). Published gate prices are £15 adults, £5 children aged 5–12 and free under 5s; family ticket £35. This is an existing candidate, so upgrade its evidence and visitor-detail record rather than duplicating it.
+
+Source: [Whitewebbs Museum — Enfield Pageant of Motoring 2027](https://www.whitewebbsmuseum.co.uk/enfield-pageant-of-motoring/enfield-pageant-of-motoring).
+
+### 40.5 Hanwell — organiser page now places 19 June 2027 beside the 2027 Carnival call-to-action, but date interpretation needs a clean confirmation
+
+The current Hanwell Carnival homepage displays **19 June 2027** immediately below "Book your tickets to support the Carnival" and above "Get ready for 2027 Hanwell Carnival edition". Its site describes the Carnival as a free, volunteer-run public event at Elthorne Park, with live music, community shows, arts and crafts and family attractions. The organiser's participation page confirms a substantial craft tent and community-trader stalls; the craft-tent page says 2027 applications open in the new year.
+
+There is a known historical ambiguity: 19 June had previously appeared in the site's context as a fundraising quiz-night date, and the current date link leads to the participation page rather than a date-specific event announcement. Therefore do not silently treat the date as fully resolved. Update the monitoring record to say the organiser homepage now associates 19 June with the 2027 Carnival call-to-action, but request a date-specific organiser confirmation before promoting it as a confirmed event instance. The craft/stall component itself is firmly established.
+
+Sources: [Hanwell Carnival — official homepage](https://www.hanwellcarnival.co.uk/), [How to participate](https://www.hanwellcarnival.co.uk/participate), [Craft Tent](https://www.hanwellcarnival.co.uk/bookedcrafttent).
+
+### 40.6 Thirty-fifth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Ealing | Borough of Ealing Art Trail (BEAT), returns September 2027 over two consecutive weekends | Primary-source return announcement; exact dates and venues pending; strong open-studio/art-sales candidate |
+| Ealing | T&T Street Food Friday Night Markets return in 2027 at The Brentham Club, W5 1NP; normal pattern 5pm–9pm second Friday monthly | Primary-source return announcement; no individual 2027 dates published; do not calculate occurrences |
+| Barnet | East Barnet Festival, 3–4 July 2027, with stalls, food, cars, funfair and live entertainment | Primary-source date confirmation; secondary Barnet Society index says 2 July, retain discrepancy and prefer organiser |
+| Enfield | Enfield Pageant of Motoring, 29–30 May 2027, Enfield Playing Fields; 50th anniversary, autojumble, trade stands, food, craft stalls and fairground | Existing candidate upgraded with detailed primary-source programme, hours and admission |
+| Ealing / Hanwell | Hanwell Carnival homepage now associates 19 June 2027 with 2027 edition call-to-action; craft tent and community stalls confirmed | Date interpretation remains ambiguous due prior quiz-night reference and non-date-specific link target; obtain explicit organiser confirmation |
+
+This pass strengthens the Ealing arts and street-food pipeline, resolves the East Barnet Festival date in favour of its organiser, and improves Enfield Pageant's visitor-facing details. It deliberately keeps Hanwell Carnival's date as an unresolved evidence issue rather than promoting a potentially misread date. No calendar data or application code changed.
