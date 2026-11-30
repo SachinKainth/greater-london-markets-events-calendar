@@ -359,7 +359,7 @@ Legend: **O** = observed on public page; **D** = documented/claimed by operator;
 | Map/list synchronisation | N | N | N | N | N | N | N | N | N |
 | Near-me / current-location discovery | D | N | N | O/D (Events Near You) | N | N (postcode search) | O (browser location) | O | O (postcode/location) |
 | Open-now filter | N | N | N | N | N | N | N | O | N |
-| Has traders / producer filter | N | N | N | N | N | N | N | O | O (producer directory) |
+| Trader/producer discovery | N | N | N | N | N | N | N | O | O (producer directory) |
 | Has website filter | N | N | N | N | N | N | N | O | N |
 | Route planning | N | N | N | N | N | O | N | N | N |
 | Venue directory | O | N | O (venue pages/guides) | O | E | N | O | O | N |
