@@ -2013,3 +2013,58 @@ Research only: no application code or live calendar event data changed.
 - [Toy Fair — visitor information and public-access restriction](https://www.toyfair.co.uk/)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Village, neighbourhood and community fairs: outer-London pass (30 November 2026)
+
+This pass targets annual village fairs and volunteer-run neighbourhood events that are often absent from market directories. The key distinction is between a genuinely announced 2027 instance, an organiser-confirmed recurring pattern whose exact 2027 date is not yet published, and an unverified third-party lead.
+
+#### 2027 dates confirmed by organiser or venue
+
+- **Ham Fair, Ham Common, Richmond upon Thames:** Saturday 12 June 2027. The Ham and Petersham Association states the fair is held annually on the second Saturday in June. The 2027 page describes 150+ stalls spanning small businesses, crafts, art, collectables, vintage clothing and bric-a-brac, alongside food, entertainment, children's rides, an art tent and vintage vehicles. This is a strong public community-fair record, not a recurring weekly market.
+- **Handmade in Highgate, Highgate (Camden):** the organiser publishes three 2027 fair weekends: 23–25 April, 19–21 November and 26–28 November. The page gives different opening hours for Friday evening, Saturday and Sunday. This is a curated designer-maker fair; retain each weekend as its own dated edition or a series with three instances, and preserve per-day hours.
+- **Hanwell Carnival, Elthorne Park, W7 (Ealing):** the official site has a live 2027 event promotion dated 19 June 2027, while the about page says the annual carnival is held on the third Saturday in June. Another site variant still says the 2027 date is to be confirmed. Record the 19 June date as supported by the current ticket/promo page but flag the duplicate-domain/page inconsistency for a final organiser confirmation before import. The carnival is a free community event with music, arts, crafts, family attractions and community groups; it is broader than a market and should be categorised as a community festival with market/stall content only where programme evidence supports it.
+- **Richmond May Fair, Richmond Green:** Saturday 8 May 2027, 10:00–17:00, confirmed by its own organiser site; VisitRichmond describes approximately 200 stalls, charities, small businesses, schools, food and entertainment.
+- **Twickenham Rotary Fair, Twickenham Green:** Monday 31 May 2027, 10:00–16:00, listed by VisitRichmond as a community/charity fair.
+- **Barnes Fair, Barnes Green:** Saturday 10 July 2027, 09:30–17:30, listed by VisitRichmond and the Barnes community association. Treat as a major annual community event with market, charity, food and entertainment elements, not as a general recurring market.
+- **London Lunar New Year Fair, Woolwich Works, SE18 6HD (Greenwich):** 16–17 January 2027. The organiser advertises 100+ East Asian-themed stalls, food, crafts, cultural activities and performances. Some event highlights are explicitly marked TBC; do not represent the unconfirmed programme as final.
+- **The Textile Society London Antique & Vintage Textile Fair, Chelsea Old Town Hall, SW3 5EE (Kensington and Chelsea):** Sunday 17 October 2027, 10:00–16:30. The Textile Society confirms early/trade/member entry from 10:00 and general entry from 11:30; ticket price is listed as £5–£15. This is a specialist textile collectors' fair and belongs in the antiques/collectables taxonomy, not the general makers' market category.
+- **Affordable Art Fair Battersea Autumn, Evolution London, SW11 4NJ (Wandsworth):** 13–17 October 2027. Organiser confirms the dates and venue. This is a commercial contemporary-art fair; distinct from the Spring edition and from the Decorative Antiques & Textiles Fair.
+
+#### Recurrence confirmed, exact 2027 date not yet published
+
+- **Chislehurst Rotary Summer Fair, Chislehurst Common (Bromley):** Rotary's own page says the fair is held on the second Saturday in June. The 2026 edition was Saturday 13 June, 10:00–16:00. No 2027 event page/date was found in this pass. Store the recurrence rule as organiser-described, but do not generate a 2027 event instance until the Rotary publishes or confirms it.
+- **Highgate Fair in the Square, Pond Square N6 (Camden):** the organiser describes an annual Saturday afternoon in June; 2026 was 13 June, 12:30–17:30. Its 2027 performer applications open at the end of January 2027, but no exact 2027 fair date is yet published. Keep date pending.
+- **Hanwell Carnival:** the official about page gives the third-Saturday-in-June annual rule, but because the live site has inconsistent 2027 date status, retain an explicit verification flag until the organiser confirms which page is authoritative.
+- **Parsons Green Fair, Parsons Green (Hammersmith & Fulham):** trader information says annual first Saturday in July but explicitly says the 2027 exact date is unconfirmed. Do not calculate and import an instance.
+- **Chelsfield Village Fair, St Margarets Fair, Eltham Palace Summer Fair, Canons Summer Fair, W3 Harvest Fair and Hanwell Winter Craft Market:** Event Traders lists these as recurring/seasonal discovery leads but says the next dates have not been checked or found. They are leads, not verified 2027 calendar entries.
+- **Canons Summer Fair, Canons House & Grounds, Mitcham CR4 4HD (Merton):** official venue page confirms a 2026 event on 18 July, 11:00–16:00, free entry, with community organisations, charities, eco-traders, makers, food and live music. A 2025 edition was postponed due to extreme weather. No 2027 date is published. Capture the weather/postponement history as operational context, not as a recurring date guarantee.
+- **Chislehurst Fireworks, Chislehurst Recreation Ground (Bromley):** the official site advertises a November 2027 event but the exact date is not shown in the page text captured. This is a ticketed fireworks/community event, not a market; include only if the calendar's scope includes community festivals and seasonal public events.
+
+#### Exclusions and interpretation
+
+- **Careers fairs** surfaced in broad fair searches are outside the market/community-fair scope unless the product later adds a dedicated careers/exhibitions category.
+- A recurring month or weekday pattern is not a confirmed dated edition. The app should preserve the organiser's recurrence statement and separately track whether a particular year's date has been announced.
+- Community festivals may contain stalls but should not automatically be classified as markets. Store event type and programme elements separately (e.g. festival with craft stalls, food vendors, charity stalls, dog show, live stage).
+- Where two official pages conflict on the 2027 date (Hanwell Carnival), record the discrepancy and do not silently collapse it.
+
+#### Sources
+
+- [Ham Fair 2027 — Ham and Petersham Association](https://hamandpetersham.com/ham-fair-homepage/)
+- [Handmade in Highgate — future fairs and daily opening times](https://hand-made-in-highgate.com/future-fairs-and-application-details/)
+- [Hanwell Carnival — official 2027 promotion](https://www.hanwellcarnival.co.uk/)
+- [Hanwell Carnival — annual date pattern](https://www.hanwellcarnival.co.uk/about)
+- [Hanwell Carnival — alternate page with date TBC](https://hanwellcarnival.co.uk/)
+- [Richmond May Fair — official 2027 date](https://www.richmondmayfair.co.uk/)
+- [VisitRichmond — 2027 fairs and festivals](https://www.visitrichmond.co.uk/events/fairs-and-festivals)
+- [Chislehurst Rotary — annual summer fair pattern](https://www.visitchislehurst.org.uk/businesses/rotary-club-of-chislehurst/)
+- [Highgate Fair in the Square — 2026 event and annual pattern](https://www.fairinthesquare.co.uk/home)
+- [Highgate Fair in the Square — 2027 performer applications](https://www.fairinthesquare.co.uk/be-on-the-stage)
+- [Canons House — 2026 Summer Fair](https://www.thecanonsmitcham.co.uk/sustainablefair)
+- [Chislehurst Fireworks — 2027 event promotion](https://www.chislehurstfireworks.com/)
+- [London Lunar New Year Fair — Woolwich Works 2027](https://urbangardenfair.com/)
+- [Textile Society — London Antique & Vintage Textile Fair, 17 October 2027](https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2)
+- [Affordable Art Fair — Battersea Autumn 2027](https://affordableartfair.com/fairs/london-battersea-autumn/)
+- [Event Traders — London fair discovery leads](https://eventtraders.co.uk/events/region/london/fair/)
+
+Research only: no application code or live calendar event data changed.
