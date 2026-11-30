@@ -2659,3 +2659,44 @@ The London Book Fair publishes **16–18 March 2027** at ExCeL, Newham, and desc
 6. **Do not treat estate-calendar publisher as necessarily the operational event producer.** Cadogan publishes the neighbourhood programme; final event operations, trader booking and on-the-day access may be managed by the market/event operator.
 
 Research only: no application code or live calendar event data changed.
+
+
+## Greenwich market-operator and council-directory reconciliation — 30 November 2026
+
+A borough-level pass through the Royal Borough of Greenwich's own markets directory and operator pages identified several recurring market programmes and, importantly, conflicting published schedules. These are useful for coverage and source-provenance design, but the pages reviewed do not publish individual 2027 dated instances for these recurring markets. Store the series and recurrence evidence; do not manufacture a year of event instances from a rule.
+
+### Confirmed recurring series and operator details
+
+| Market / format | Physical location | Published schedule | Evidence and treatment |
+|---|---|---|---|
+| Royal Arsenal Farmers' Market | Artillery Square, Royal Arsenal, Woolwich, SE18 6GD | Second Saturday and last Saturday monthly, 10:00–15:00 | GCDA operator page; more than 40 independent local businesses. Recurring series confirmed; no 2027 date list found. |
+| Kidbrooke Village Sunday Market | Kidbrooke Village Centre, Elford Close, SE3 9FA | Fourth Sunday monthly except December, 10:00–15:00 | Royal Borough directory; CC Events operator; fresh bread, cheese, coffee, gifts, small-business and community stalls, plus free live entertainment. |
+| Kidbrooke Village Street Food Pop-ups | Pegler Square, Kidbrooke Village, SE3 9FW | Daily, 12:00–19:30 | Royal Borough directory; two street-food traders every day, run by CC Events. Treat as a recurring food offer/pop-up programme, not a full multi-stall market. |
+| Severndroog Castle Producers Market | Castle Wood, Shooters Hill, SE18 3RT | First Sunday monthly except April, 10:00–15:00 | Royal Borough directory; CC Events; food, drink, candles, eco-products and health/beauty stalls. The castle's own December 2026 page confirms a monthly market in the grounds and states that it returns in March after the December event, with no January or February markets. |
+| Eltham Producers' Market | Passey Place, Eltham High Street, SE9 5DA | Council directory: second and fourth Saturday monthly except December, 10:00–15:00 | Royal Borough directory; CC Events. However, Visit Greenwich pages give a conflicting fourth-Sunday schedule (10:00–14:00) and another local page says fourth Saturday. Do not settle the recurrence until the operator confirms the current schedule. |
+| Greenwich Vintage Market | 2 Greenwich Church Street, SE10 9BQ | Operator: Friday–Sunday, 09:00–17:00 | Market's own website; vintage, retro, craft and handmade products, with refreshments. Visit Greenwich's directory currently displays a different weekday pattern and hours (Tuesday, Thursday–Sunday, 08:00–18:00). Preserve the conflict and prefer a direct operator check before publishing hours. |
+
+Sources:
+- [Royal Borough of Greenwich — markets directory](https://www.royalgreenwich.gov.uk/directory/37/markets)
+- [Royal Arsenal Farmers' Market — GCDA operator schedule and 40+ businesses](https://www.gcdamarkets.org.uk/royalarsenalmarket)
+- [Royal Arsenal Farmers' Market — Visit Greenwich listing](https://www.visitgreenwich.org.uk/shopping/royal-arsenal-farmers-market-p1393221)
+- [Kidbrooke Village Sunday Market — council directory record](https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_sunday_market)
+- [Kidbrooke Village Street Food Pop-ups — council directory record](https://www.royalgreenwich.gov.uk/directory_record/8305051/kidbrooke_village_street_food_pop-ups)
+- [Severndroog Castle Producers Market — council directory record](https://www.royalgreenwich.gov.uk/directory_record/8305052/severndroog_castle_producers_market)
+- [Severndroog Castle — December 2026 Producers' Market and seasonal pause](https://severndroogcastle.org.uk/etn/christmas-producers-market/)
+- [Eltham Producers' Market — council directory record](https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market)
+- [Eltham Producers Market — Visit Greenwich listing](https://www.visitgreenwich.org.uk/shopping/eltham-producers-market-p1393551)
+- [Eltham shopping — Visit Greenwich local page](https://www.visitgreenwich.org.uk/eltham/shopping)
+- [Greenwich Vintage Market — operator website and stated hours](https://www.greenwichvintagemarket.co.uk/)
+- [Greenwich Vintage Market — Visit Greenwich directory listing](https://www.visitgreenwich.org.uk/shopping/the-greenwich-vintage-market-p1421051)
+
+### Dataset implications
+
+1. **Recurrence is not a dated instance.** These operator and council pages establish operating rules, not a verified 2027 event calendar. A calendar may calculate candidate dates for navigation, but must label them as generated from a recurring schedule and retain the source rule and last-checked timestamp.
+2. **Do not collapse daily food pop-ups into a full market.** Kidbrooke's two daily traders belong in a street-food/pop-up category with a different scale and visitor expectation from its separate fourth-Sunday makers/community market.
+3. **One organiser can operate multiple formats at nearby sites.** CC Events operates distinct Kidbrooke and Severndroog/Eltham programmes. Keep series, venue and operator relationships separate.
+4. **The first market of the month can be a richer edition.** The council describes Eltham's first monthly market as adding community stalls and free arts/crafts, while its schedule says second and fourth Saturdays. This could be a separate special edition only after the operator clarifies how the first-of-month statement relates to the stated dates; do not infer an extra monthly date.
+5. **Source conflicts should be first-class data.** Eltham's Saturday/Sunday conflict and Greenwich Vintage Market's weekday/hour conflict demonstrate why a single opening-hours field is inadequate. Retain source-specific assertions, observation timestamps, and a resolution status.
+6. **Seasonal closures are explicit schedule exceptions.** Severndroog Castle's no-market period in January and February and exception in April should be represented as recurrence exceptions, not inferred from generic monthly recurrence.
+
+Research only: no application code or live calendar event data changed.
