@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 25  
+**Research status:** In progress — discovery pass 31  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Twenty-five discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Camden, Hackney, Islington and Kensington & Chelsea, identified multiple organiser-published 2027 flea-market dates and Chelsea neighbourhood events, and mapped additional permanent market networks without inferring future occurrences. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
+Thirty-one discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Camden, Hackney, Islington and Kensington & Chelsea, identified multiple organiser-published 2027 flea-market dates and Chelsea neighbourhood events, and mapped additional permanent market networks without inferring future occurrences. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -1664,3 +1664,66 @@ Sources: [Royal Greenwich Council — markets directory](https://www.royalgreenw
 | Greenwich | Plumstead Community Market | Small local organiser/source network; 2026 material only, no 2027 dates |
 
 This pass adds one official 2027 borough-wide cultural festival (Wandsworth Arts Fringe), strengthens the primary-source record for Lewisham People's Day, and materially improves the market/neighbourhood source map for Lewisham and Greenwich. Ealing's Southall Children's Day remains a secondary-source sub-event lead. No dates were calculated from recurring market patterns, and no 2026-only market activations were promoted into 2027. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 36. Neighbourhood-level follow-up — pass 31: Hillingdon, Haringey, Havering and Kensington & Chelsea
+
+### 36.1 Hillingdon — Uxbridge market trials and Ruislip's Great Barn
+
+Hillingdon Council's September 2026 trader call advertised Uxbridge town-centre market trials for 5 and 19 September 2026, seeking makers, vintage/second-hand traders, community groups and food vendors. These are historic trials, not 2027 dates. Council committee minutes on 24 November 2026 report that officers were gathering trader feedback to inform the future role and frequency of Uxbridge markets, with the BID involved. No 2027 Uxbridge market dates were found.
+
+Ruislip Residents' Association describes the Great Barn as a market hub: an Artisan Food and Craft Market on the third Sunday monthly (10:00–15:00), a Farmers Market on the first Sunday (10:00–14:00), and two annual horticultural/craft shows by Ruislip Central Horticultural Society. This is a useful source map for Ruislip and Duck Pond Market; no individual 2027 dates are published on the page, so none are calculated.
+
+Hillingdon Business Chamber promotes a 2027 Business Expo at ARC Uxbridge, but date and venue are TBC. It is primarily a business-to-business exhibition, not a core public market/fair candidate.
+
+Sources: [Hillingdon Council — Uxbridge market trader call](https://www.linkedin.com/posts/london-borough-of-hillingdon_calling-all-traders-makers-and-food-vendors-activity-7491415091662483456-VNq0), [Council committee minutes, 24 November 2026](https://www.hillingdondocs.uk/meetings/m-sc-cri-2026-11-24.html), [Ruislip Residents' Association — Great Barn markets](https://www.ruislipresidents.org.uk/about-ruislip/activities/venues/), [Hillingdon Business Expo 2027](https://hillingdonchamber.co.uk/hillingdon-business-expo/).
+
+### 36.2 Haringey — Wood Green, Bowes Park and Tottenham market networks
+
+Wood Green BID describes seasonal markets and community/cultural events in the town centre; its visible programme in this pass is still centred on late-2026 activity, with no 2027 market dates found. Myddleton Road Market's trader page says it is booking traders for a new Wood Green Market on Lymington Avenue every Saturday. Haringey's markets-strategy committee paper records Muswell Hill Creatives as a quarterly artisan market and Lymington Avenue as a BID/Council trial site. These are source networks, not individual future event dates.
+
+Tottenham Green Outdoor Market is listed by the National Market Traders Federation as a permanent Sunday market, 11:00–16:00, with food, produce, makers, vintage/craft stalls and family entertainment. This is a standing market, not a special-event schedule.
+
+Haringey's London Borough of Culture year runs May 2027 to March 2028; Proudly Haringey says its programme will be announced in March 2027. This is a major monitoring lead across Tottenham, Wood Green, Crouch End, Muswell Hill and other neighbourhoods, not a date-specific festival entry.
+
+Sources: [Wood Green BID events](https://woodgreenbid.com/events-in-wood-green/), [Myddleton Road Market trader information](https://www.myddletonroadmarket.co.uk/trader-form), [Haringey Markets Strategy committee paper](https://www.minutes.haringey.gov.uk/documents/g10893/Public%2Breports%2Bpack%2B27th-Mar-2025%2B19.00%2BOverview%2Band%2BScrutiny%2BCommittee.pdf?T=10), [NMTF — Tottenham Green Outdoor Market](https://www.nmtf.co.uk/market-near-me/tottenham-green-outdoor-market), [Proudly Haringey — London Borough of Culture](https://proudlyharingey.com/about-us).
+
+### 36.3 Havering — Folk & Bespoke publishes seven Upminster artisan-fair dates
+
+The organiser Folk & Bespoke has published a 2027 schedule for artisan craft fairs at **The New Windmill Hall, St Mary's Lane, Upminster, RM14 2QH**. Dates are **28 February, 9 May, 18 July, 12 September, 10 October, 14 November and 12 December 2027**, all **10:00–15:00**. The organiser's exhibitor application form treats bookings as definite requests but reserves the right to cancel; retain the dates as organiser-published candidates and recheck operational status nearer each event. Its event calendar describes the Upminster fair as an artisan craft fair with 30+ makers, supporting the public market format.
+
+Havering's official What's On portal has neighbourhood filters for Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park, Elm Park and others. Visible craft/Christmas market examples in this pass are 2026-only. Havering Show has no confirmed 2027 date; do not infer a return. Third-party Willow Farm car-boot dates also need direct operator confirmation.
+
+Sources: [Folk & Bespoke — 2027 schedule](https://www.folkandbespoke.com/2027-apply-now/), [Upminster 2027 exhibitor application](https://www.folkandbespoke.com/the-new-windmill-hall-upminster-application-form-2027/), [Folk & Bespoke event calendar](https://www.folkandbespoke.com/calendar/list/), [Havering London — What's On](https://haveringlondon.com/whats-on/), [Havering Show trader information](https://eventtraders.co.uk/events/havering-show/).
+
+### 36.4 Kensington & Chelsea — specialist vintage, antiques and food-market dates
+
+**Frock Me! Vintage Fashion Fair** has published these 2027 organiser dates:
+- Chelsea Old Town Hall, King's Road, SW3: **7 February, 11 April and 9 May**, 11:00–17:30.
+- Kensington Town Hall, Hornton Street, W8 7NX: **14 March**, 11:00–17:30.
+The organiser describes 60+ dealers at Chelsea and 100+ at Kensington, specialising in vintage/antique fashion, jewellery and textiles. These are strong specialist vintage-fair candidates.
+
+The **Cotswold Art & Antiques Dealers' Association Fair** returns to Chelsea Old Town Hall, SW3, on **18–21 March 2027**. Published hours are Thursday 12:00–20:00, Friday/Saturday 11:00–18:00 and Sunday 11:00–17:00; admission £10. This is a specialist public art and antiques fair.
+
+Cadogan's official calendar lists special Duke of York Square Food Market editions: **Chinese New Year on 6 February** with family entertainment and **Easter on 27 March 2027** with an Easter Bunny visit. Special-edition opening hours are not stated. Cadogan also confirms **Chelsea in Bloom, 17–23 May 2027**; this strengthens the existing candidate and is not a duplicate.
+
+RBKC's market directory maps Portobello Road/Golborne Road, Chelsea Riverside Community Market outside Chelsea Theatre every Friday from 12:00, Notting Hill Gate Farmers' Market, Bute Street/South Kensington Farmers' Market, Portobello Fashion Market, Acklam Village and High Street Kensington Farmers' Market. These are permanent/recurring market sources; no individual 2027 dates are calculated.
+
+Sources: [Frock Me! 2027 dates](https://www.frockmevintagefashion.com/fair-dates), [Frock Me! February 2027](https://www.frockmevintagefashion.com/fair-dates/feb2027), [Frock Me! March 2027](https://www.frockmevintagefashion.com/fair-dates/march2027), [Frock Me! April 2027](https://frockmevintagefair.squarespace.com/fair-dates/april2027), [Frock Me! May 2027](https://www.frockmevintagefashion.com/fair-dates/may2027), [CADA Fair 2027](https://www.cotswolds-antiques-art.com/cada-fairs), [Cadogan 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/), [RBKC market directory](https://www.rbkc.gov.uk/business-and-enterprise/business-advice/markets-and-street-trading).
+
+### 36.5 Thirty-first-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hillingdon | Uxbridge market trials 5/19 September 2026; Council assessing future role and frequency | Historic trial/source lead; no 2027 dates |
+| Hillingdon | Ruislip Great Barn monthly artisan and farmers' markets plus two annual horticultural/craft shows | Recurrence/source map only |
+| Haringey | Wood Green BID, Myddleton Road/Lymington Avenue and Tottenham Green market networks | Source map; no special 2027 dates inferred |
+| Haringey | London Borough of Culture May 2027–March 2028; programme due March 2027 | Monitoring lead, not a dated event |
+| Havering | Folk & Bespoke Upminster artisan fairs: 28 Feb, 9 May, 18 Jul, 12 Sep, 10 Oct, 14 Nov, 12 Dec; 10:00–15:00 | Organiser-published date-specific fair candidates; recheck cancellation status |
+| Havering | Council What's On neighbourhood portal; visible local fairs are 2026-only | Monitoring source; no 2027 repeats inferred |
+| Kensington & Chelsea | Frock Me! Chelsea 7 Feb, 11 Apr, 9 May; Kensington 14 Mar, 11:00–17:30 | Strong organiser-published vintage-fair candidates |
+| Kensington & Chelsea | CADA Art & Antiques Fair, 18–21 March, Chelsea Old Town Hall | Strong specialist fair candidate |
+| Kensington & Chelsea | Duke of York Square themed food markets 6 Feb and 27 Mar; Chelsea in Bloom 17–23 May | Venue-partner-published market dates; existing flower-show candidate corroborated |
+| Kensington & Chelsea | Portobello/Golborne, Chelsea Riverside, Notting Hill Gate, Bute Street, Acklam Village and High Street Kensington markets | Permanent/recurring market map |
+
+This pass adds seven organiser-published Upminster artisan-fair dates, four Frock Me! dates across Chelsea and Kensington, a four-day CADA antiques fair and two themed Duke of York Square food-market dates. It also strengthens the Chelsea in Bloom evidence and expands Hillingdon/Haringey/Havering neighbourhood source coverage. No recurring weekly/monthly dates were calculated, no 2026-only event was promoted into 2027, and no calendar data or application code changed. Issue #42 remains incomplete.
