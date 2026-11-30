@@ -1689,3 +1689,54 @@ Sources: [Smithfield visitor information](https://www.cityoflondon.gov.uk/suppor
 - Search borough council and venue calendars for school/church/community-centre collectors' fairs and car-boot events, especially in outer boroughs with thin specialist coverage.
 - Reconcile every 2027 date with organiser pages and record the exact checked date, not just a directory's “upcoming” label.
 - Keep all findings in this research report until the benchmark and data model are reviewed; this pass does not change application code or live calendar data.
+
+
+## 26. Second-pass verification: additional antiques fairs and car-boot series
+
+**Research checked:** 30 November 2026. This pass follows up the unverified leads in section 25. The distinction between an organiser-published recurrence and a directory's inferred cadence remains important.
+
+### Newly verified organiser schedules
+
+| Market / event | Location and schedule | Evidence assessment and treatment |
+|---|---|---|
+| Adams Antiques Fair | Lindley Hall, Royal Horticultural Halls, Elverton Street, London SW1P 2PB. Organiser lists 11 dates in 2027: 24 Jan, 28 Feb, 21 Mar, 18 Apr, 16 May, 13 Jun, 4 Jul, 12 Sep, 3 Oct, 7 Nov and 12 Dec. Usual hours 10:00–16:30. | **High confidence:** direct organiser calendar. Although described as monthly, there is no August date; preserve the actual dated instances rather than generate a blind monthly recurrence. This is Westminster, not a Victoria-only generic listing. |
+| Wembley Park Antiques & Vintage Market | Canada Lane, off First Way, Wembley HA9 0QA. Organiser/venue page confirms 29 Nov 2026 and the next edition on 4 Apr 2027. Public hours 10:00–15:00; trade entry from 08:00. Indoor/undercover, 250+ dealers described by the venue. | **High confidence:** Wembley Park venue page and dedicated organiser site agree on the 4 April 2027 date and distinguish this Sunday event from the discontinued last-Wednesday antiques market previously run by a different operator. Geographically assign to Brent (HA9), not Harrow; some third-party listings mislabel it. |
+| Sydenham Car Boot Sale | Lower level, Girton Road Car Park, 5 Girton Road, London SE26 5DJ. Organiser says every Sunday; sellers usually set up from 09:00 and buyers from 10:00. | **High confidence for weekly Sunday recurrence and location:** direct organiser website. The source does not publish a closing time in the captured visitor information; leave end time unknown rather than copying an aggregator estimate. Confirm operating season and any weather/holiday exceptions. |
+| Balham Carboot | Henry Cavendish Primary School, Hydethorpe Road, London SW12 0JA. Organiser says every other Sunday from February through December, 10:00–14:00, rain or shine. | **High confidence for stated recurrence, season and hours:** direct organiser page. The organiser's page labels the next run “February 2027” but does not expose a complete dated 2027 calendar in the captured content. Generate dates only once the organiser's actual sequence/first date is confirmed. Keep distinct from Balham Farmers' Market at the same school/road and from Henry's Artisan & Craft Market. |
+
+### Leads explicitly not promoted to confirmed events
+
+| Lead | Evidence found | Treatment |
+|---|---|---|
+| Battersea Boot | A car-boot directory gives 401 Battersea Park Road / Dagnall Street, SW11 5AP, but says the next date is being confirmed. | Existing venue/event lead only. Do not infer a Sunday recurrence or publish a date without organiser confirmation. |
+| Sutton Car Boot Sale, St Helier Open Space | Specialist car-boot directory reports a seasonal break and no restart date, with buyer entry from 06:00 on Wednesdays when operating. | Seasonal dormant lead; no 2027 dates. Do not show as currently operating or generate Wednesday recurrence until organiser restarts the season. |
+| Colliers Wood Vintage Market | Stallday listing says selected dates and no next dates announced. | Discovery lead only; no current recurrence or 2027 date verified. |
+| Uxbridge markets | Broad directory has a generic Uxbridge Markets lead without next dates or an identifiable current organiser schedule. | Keep as a borough discovery task; do not create a market entity from the generic label. |
+
+### Important entity and geography checks
+
+1. **Wembley Park's Sunday antiques fair is not the old Wednesday market.** The venue explicitly says the previous last-Wednesday monthly antiques market was run by a different operator and no longer takes place. Old aggregator entries must be retired or marked historical rather than merged with the Sunday series.
+2. **Wembley Park is in Brent.** The postcode HA9 and the physical address at Canada Lane/First Way place this event in Brent; a third-party listing categorises it as Harrow. Borough assignment must follow the venue boundary, not the event directory's area tag.
+3. **Balham has multiple separate market activities at the same school.** Farmers' market, artisan/craft market and car boot sale need separate event identities, categories, schedules and organiser relationships. Shared venue does not make them duplicates.
+4. **A weekly event may still lack an end time.** Sydenham organiser confirms Sunday and buyer start time but does not publish an end time in the inspected visitor information. Keep it unknown.
+5. **A monthly label can hide skipped months.** Adams Antiques Fairs publishes 11 Sundays in 2027, with no August date. Use explicit dates or an exception-aware recurrence model.
+
+### Sources
+
+- [Adams Antiques Fairs — official 2026/2027 dates](https://www.adamsantiquesfairs.com/fair-dates)
+- [Adams Antiques Fairs — venue and contact](https://www.adamsantiquesfairs.com/contact-us)
+- [Wembley Park — Antiques & Vintage Market event page](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/)
+- [Wembley Park Antiques & Vintage Market — organiser site](https://wembleyantiquesmarket.com/)
+- [Sydenham Car Boot Sale — organiser website](https://www.sydenhamcarboot.co.uk/)
+- [Balham Carboot — organiser schedule](https://www.balhamcarboot.com/balhamcarboot)
+- [Battersea Carboot Sale — current date status](https://carbootdirectory.co.uk/listings/battersea-carboot-sale/)
+- [Sutton Car Boot Sale — seasonal status](https://carbootdirectory.co.uk/listings/sutton-car-boot-sale/)
+- [Stallday — Colliers Wood Vintage Market](https://stallday.co.uk/markets/vintage-market)
+
+### Next verification queue
+
+- Obtain the actual dated 2027 sequence for Balham Carboot before expanding its fortnightly recurrence.
+- Verify Sydenham's seasonal operating period, end time and cancellation policy with the organiser.
+- Recheck Sutton after its seasonal break and seek an official 2027 restart announcement.
+- Find a named Uxbridge organiser and venue-level market programme, rather than relying on the generic directory label.
+- Continue checking independent car boots and antiques fairs in outer boroughs against council, school, leisure-centre and organiser calendars.
