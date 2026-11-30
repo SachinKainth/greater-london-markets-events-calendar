@@ -82,7 +82,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Barnet | East Barnet, Chipping Barnet, High Barnet, Finchley, East Finchley | East Barnet Festival organiser confirms 3–4 July 2027 with stalls, food, cars, funfair and entertainment; Barnet Society index has conflicting 2 July reference. QE Boys Founder's Day Fete 19 June; Barnet Medieval Festival date conflict remains (Love Barnet 12–13 June vs Barnet Society 11 June). | Partial. Prefer East Barnet organiser date; verify Medieval Festival directly; continue Finchley, Edgware, Mill Hill, Golders Green and town-centre organisers. |
 | Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
 | Brent | Wembley, Barham Park, Kilburn, Willesden, Harlesden, Kingsbury | Wembley Park Antiques & Vintage Market, 4 April 2027, Canada Lane; Kilburn High Road Project Exhibition to 30 May; Carnival de Livros 13 Feb; Culture Splash; Willesden General Market. Irvin Leisure proposes Barham Park funfair 21 May–6 June and Kilburn Grange Park funfair 25 June–4 July; park permissions unverified. | Partial. Verify proposed funfair permissions and final dates; follow Brent Creates, Culture Splash, Diwali event organiser and town-centre/BID channels. |
-| Bromley | Bromley town centre, Beckenham, Orpington, Penge, Petts Wood, Chislehurst | Bromley Charter Market operates Thursday–Saturday 09:00–17:00; Council's test-trading scheme recommences 4 February 2027. Needful Things Antique & Collectors Fair remains a secondary-source date lead. Hayes Street Farm says no 2027 boot-fair dates have been approved by Licensing. | Partial. Verify Needful Things dates with organiser; monitor Hayes Street Farm licensing; continue Crystal Palace Park Trust and Chislehurst/Orpington neighbourhood organiser checks. |
+| Bromley | Bromley town centre, Beckenham, Orpington, Penge, Petts Wood, Chislehurst | Bromley Charter Market operates Thursday–Saturday 09:00–17:00; Council's test-trading scheme recommences 4 February 2027. Needful Things organiser confirms 10 Jan, 27 Feb, 4 Apr, 30–31 May (Antique, Collectable & Plant Festival), 29–30 Aug (same festival), 17 Oct and 21 Nov 2027 at Oakley House. Hayes Street Farm still has no approved 2027 boot-fair dates. | Improved. Recheck Needful Things nearer event; monitor Hayes Street Farm licensing; continue Crystal Palace Park Trust and Chislehurst/Orpington neighbourhood organiser checks. |
 | Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Market's official events page currently displays 2026 events but no date-specific 2027 public festival/market event in the page checked. Irvin Leisure proposes Primrose Hill Street Fair on 23 May 2027; operator schedule remains provisional and permissions/taxonomy require confirmation. | Partial. Verify Primrose Hill proposal with organiser and permissions; continue King's Cross, Kentish Town, Hampstead and Primrose Hill organiser/BID programme checks. |
 | Croydon | Croydon town centre, South Norwood, Upper Norwood, New Addington, Purley, Coulsdon | Council market network includes Surrey Street, Clocktower, Crystal Palace Food Market, New Addington and North End; Culture Croydon event portal; A Very Croydon Christmas 2026 night market. Clocktower schedule conflicts between Council's first-Saturday general directory and second-Saturday dedicated page. | Partial. Clocktower date conflict is a blocker; seek Council/organiser clarification. Continue Croydon BID, Boxpark, Crystal Palace Park and Purley/Coulsdon neighbourhood checks. |
 | Ealing | Ealing, Acton, Hanwell, Southall, Greenford, Northolt | BEAT Art Trail returns September 2027 over two weekends (exact dates pending); T&T Street Food Friday Night Markets announce 2027 return at Brentham Club but no dates; Hanwell Carnival craft/stall offer confirmed but 19 June date interpretation remains ambiguous; Ealing Book Festival and Pitzhanger exhibition programme. | Partial. Obtain BEAT dates/venue list; T&T 2027 schedule; explicit Hanwell Carnival date confirmation; monitor Ealing Summer Festivals; investigate Southall and Gunnersbury Park. |
@@ -2036,3 +2036,70 @@ Source: [Irvin Leisure — proposed upcoming funfairs](https://irvinleisure.co.u
 | Southwark | Burgess Park Whitsun Funfair, 28 May–6 June 2027 | Irvin Leisure proposed schedule; verify permission |
 
 This pass adds one organiser-confirmed Wembley date, several provisional operator schedule leads, a significant proposed Goodmayes winter attraction and better neighbourhood source coverage for Redbridge and Waltham Forest. It also rejects a set of apparently date-specific Wembley Park market listings because their page context is not clear enough to establish what event they refer to. No calendar data or application code changed.
+
+
+## 42. Targeted thirty-seventh-pass findings — Bromley, Croydon and City of London source systems
+
+### 42.1 Bromley — Needful Things publishes its 2027 dates directly
+
+The **Needful Things Antique Events** organiser's own website now publishes its 2027 programme at Oakley House, Bromley Common (BR2 8HA):
+
+| Event date | Organiser's published format |
+|---|---|
+| 10 January 2027 | Antique fair |
+| 27 February 2027 | Antique fair |
+| 4 April 2027 | Antique fair |
+| 30–31 May 2027 | Two-day Antique, Collectable & Plant Festival |
+| 29–30 August 2027 | Two-day Antique, Collectable & Plant Festival |
+| 17 October 2027 | Antique fair |
+| 21 November 2027 | Antique fair |
+
+The organiser publishes public hours **10:00–16:00**, with early-bird entry from **09:30**. The website describes a dealer-led antiques and collectables event with up to 75 dealers. These are direct organiser dates and supersede the earlier secondary-source-only status in the Bromley coverage row. The organiser's published 2027 schedule does **not** list the 21 February, 9 May or 30 August? No: it lists 29–30 August; do not substitute the separate Antiques Atlas date list, which differs (including 21 February and 9 May). The organiser's own current schedule is the controlling source.
+
+Source: [Needful Things Antique Events — official 2027 dates](https://www.needful-things.co.uk/).
+
+### 42.2 Bromley — test-trading market is a programme, not a sequence of public event dates
+
+Bromley Council's official Test Trading Market Stall Scheme page says new trading periods recommence **Thursday 4 February 2027** at Bromley Charter Market. The scheme offers selected local businesses 2–4 week trial periods, normally on Thursdays, Fridays and Saturdays. The Council says successful applicants will receive further details; individual trader cohorts and public activation details are not yet published. Record this as a market-development/source lead, not as a set of dated special-market events. The same page describes the usual Charter Market as Thursday–Saturday and its event calendar separately records the 10–24 December 2026 Christmas extension.
+
+Sources: [Bromley Council — Test Trading Market Stall Scheme](https://www.bromley.gov.uk/markets/test-trading-market-stall-scheme), [Bromley Council — events calendar](https://www.bromley.gov.uk/events).
+
+### 42.3 Bromley — Hayes Street Farm remains unconfirmed
+
+The Hayes Street Farm Boot Fair organiser's homepage says its 2026 season has ended and **no further dates have been approved by Licensing**; it asks visitors to check for proposed 2027 dates. A generic “Next Event April 2027” label appears, but the page has no individual date list and explicitly distinguishes proposed dates from licensing approval. Do not add an April date or calculate the former fortnightly pattern. This confirms the existing report's hold status rather than creating a calendar candidate.
+
+Source: [Hayes Street Farm Boot Fairs — organiser status](https://hayesstreetfarmbootfairs.co.uk/).
+
+### 42.4 Croydon — source-system coverage and market-date blocker
+
+The Culture Croydon events calendar is a Council-backed borough-wide discovery portal covering music, theatre, exhibitions, community workshops and family events. The current view exposes the 2026 A Very Croydon Christmas night market (4 December, 16:00–21:00, Katharine Street and Braithwaite Hall) and a recurring Saturday pop-up at Unit 49, Whitgift Centre, but no newly confirmed 2027 market/fair dates in the page checked. The existing Surrey Street/Clocktower market date conflict remains unresolved; the portal is a source network, not a substitute for operator clarification.
+
+Croydon Council's Civic Mayor event page lists many civic flag-raising ceremonies in 2027, but these are formal civic observances rather than public fairs or market events. They are excluded from the candidate register unless a separately advertised public festival or fair is identified.
+
+Sources: [Culture Croydon events calendar](https://www.culturecroydon.com/events/), [Croydon Council — Civic Mayor events](https://www.croydon.gov.uk/council-and-elections/mayors-croydon/civic-mayor-croydon/events).
+
+### 42.5 City of London — calendar discovery source and boundary discipline
+
+City of London Live's calendar describes itself as a Square Mile-first calendar, with selected central-London events added afterwards and dates checked with organisers. It is a useful discovery and cross-check source for the City, including Guildhall/Barbican/Leadenhall/Smithfield neighbourhoods. The current checked page includes City-attributed exhibitions running into 2027, but most of its visible public-market and seasonal listings belong to neighbouring Westminster, South Bank, Bankside or Shoreditch/Clerkenwell areas. Use its area labels and actual venue address to attribute each event; do not treat every central-London result as a City of London event. No new 2027 City fair/market date was verified in this pass.
+
+Source: [City of London Live — calendar](https://cityoflondon.live/calendar/).
+
+### 42.6 Boundary exclusion — Great Bromley Village Hall
+
+A search result for “Great Bromley” surfaced 2027 antiques fairs and a festival at Great Bromley Village Hall. The venue is in Great Bromley, Essex, outside Greater London and outside the 33-authority project boundary. These events are excluded despite the similar place name; they must not be confused with the London Borough of Bromley or its Bromley Common venues.
+
+Source checked: [Great Bromley Village Hall — events](https://www.greatbromleyvillagehall.org.uk/events/).
+
+### 42.7 Thirty-seventh-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Bromley | Needful Things organiser confirms 10 Jan, 27 Feb, 4 Apr, 30–31 May, 29–30 Aug, 17 Oct and 21 Nov 2027; 10:00–16:00, early bird 09:30 | Upgrade from secondary-source lead to primary organiser confirmation; retain dates exactly as published |
+| Bromley | Council test-trading market periods recommence 4 Feb 2027; 2–4 week trader cohorts | Market-development lead; not a one-off dated event programme |
+| Bromley | Hayes Street Farm homepage says no 2027 boot-fair dates approved by Licensing; generic April 2027 placeholder only | Keep excluded from confirmed calendar; monitor licensing and individual date publication |
+| Croydon | Culture Croydon portal confirms borough-wide discovery coverage; no new 2027 fair/market date in current view | Add/retain as source network; maintain Clocktower first-/second-Saturday blocker |
+| Croydon | Civic Mayor 2027 flag-raising calendar contains civic ceremonies, not public fairs | Exclude from core candidate register; retain as an explicit scope distinction |
+| City of London | City of London Live calendar checked; area labels span Square Mile and neighbouring central-London districts | Add as discovery/cross-check source; attribute by actual venue boundary; no new 2027 City fair date verified |
+| Essex (outside scope) | Great Bromley Village Hall 2027 antiques fairs and festival | Explicit geographic exclusion; not London Borough of Bromley |
+
+This pass upgrades one substantial Bromley antiques-fair programme to primary-source confirmation, clarifies the status of Bromley's February test-trading scheme and Hayes Street Farm licensing, and strengthens Croydon and City of London source coverage without promoting civic ceremonies or neighbouring-area events into the core calendar.
