@@ -388,6 +388,8 @@ This is a small, deliberately cautious spot-check using named markets in Bexley,
 | **Hall Place markets, Bexley** | Roam LDN's market list included Hall Place Christmas Market Weekend and Farmers Market entries with dated sessions and descriptions. Stallday has separate Hall Place Bexley Farmers Market and Hall Place Bexley Saturday Farmers Market pages, including next trading dates and trader lists (17 and 7 traders respectively in the inspected snapshot). | The two sites model different things: Roam describes visitor-facing market events; Stallday separates recurring market-day sessions and trader rosters. Our canonical model should distinguish a venue, a recurring market and a specific date/session. |
 | **Acton Market, Ealing** | Roam LDN lists Acton Market with address, regular Wednesday–Saturday hours and a direct organiser link. Stallday includes Acton Market in its London market directory. What's Going On has an event listing located at Acton Market, but the result inspected was a one-off event at the venue rather than a dedicated market record. | A venue being present as an event location is not equivalent to the market itself being discoverable as a recurring market. Search and event modelling must support both. |
 | **Bromley Charter Market, Bromley** | Roam LDN includes Bromley Charter Market in its London market listing. Stallday has a dedicated market page with location, opening days/hours and the operator identified as London Borough of Bromley. Its date-specific pages for 27–28 November 2026 explicitly say no traders are listed. | The useful distinction is between a market being open and its trader roster being known. Unknown roster data should not hide a market or be represented as a confirmed empty market. |
+| **Duck Pond Christmas Market, Chiswick House (Hounslow)** | Roam LDN displays a 1 November–24 December season span. Stallday lists 5–6 and 19–20 December but its page was last checked 9 October. The organiser's own calendar lists 1 November, 5–6 December, 19–20 December and 21–24 December; Chiswick House's host page also lists the weekday run. | A season span is not a daily schedule. Stallday's date list was stale/incomplete by the 30 November review. Store the actual date sessions and last-checked time, not just a broad date range. |
+| **Walthamstow Flea Market, Waltham Forest** | Antiques Fair Map's page still showed 8 November 2026 as the next date when inspected on 30 November, alongside “no upcoming dates published yet” and a 2 November check date. Stallday said no next dates had been announced (page checked 9 October). Time Out's dedicated page dates from 10 May 2022 and links to a 2021 event URL. | This is a useful freshness test: even specialist and editorial pages can go stale. Do not carry a past occurrence forward as the next event; surface “no date announced” where appropriate and flag stale source checks. |
  
 **Sample-audit implication:** The specialist sites are not interchangeable. Antiques Fair Map is strongest on occasional antiques fairs and verification detail; Roam LDN offers broad market-event coverage and calendar workflows; Stallday adds market-day and trader-level information. The product opportunity is to combine reliable market/fair discovery and event-date evidence across all boroughs without implying that every market has a current trader roster.
 
@@ -397,6 +399,44 @@ Sources:
 - Roam LDN markets: https://roamldn.com/events/markets/
 - Roam LDN Acton Market example: https://roamldn.com/events/
 - Stallday Acton/Bromley/Hall Place records: https://stallday.co.uk/explore ; https://stallday.co.uk/markets/bromley-charter-market ; https://stallday.co.uk/markets/hall-place-bexley-farmers-market ; https://stallday.co.uk/markets/hall-place-bexley-saturday-farmers-market
+
+### 4.2 Date-fidelity case study: Duck Pond Christmas Market, Chiswick House
+
+This case was checked against the market organiser and the host venue, as well as the aggregators:
+
+- The organiser's own event calendar lists 1 November, 5–6 December, 19–20 December and 21–24 December 2026 as separate dated events.
+- Chiswick House & Gardens' event page lists the same date groups.
+- Roam LDN's event summary uses the overall 1 November–24 December span, which is useful as a seasonal umbrella but insufficient to communicate the individual market days without opening the organiser's page.
+- Stallday's market page (marked checked 9 October) lists 5–6 and 19–20 December but omits the 21–24 December weekday run confirmed by both organiser and host pages.
+- There is also a time discrepancy: the organiser's individual calendar entries show 10:00–15:00, while the host venue's event page shows 10:00–16:00; local Chiswick reporting says weekend hours are 10:00–16:00 and weekday hours 10:00–15:00.
+
+This is not merely a competitor feature issue. It demonstrates that our canonical event model should support:
+1. A recurring/seasonal market identity.
+2. A set of discrete dated sessions, not a single continuous date interval.
+3. Per-session opening hours and exceptions.
+4. Multiple source references with precedence and a recorded verification time.
+5. A visible “hours differ between sources” or “confirm with organiser” state where unresolved.
+
+Sources:
+- Organiser calendar: https://duckpondmarket.com/events?category=Chiswick
+- Organiser Chiswick page: https://duckpondmarket.com/chiswick
+- Host venue: https://chiswickhouseandgardens.org.uk/event/duck-pond-festive-market/
+- Local date/hour cross-check: https://www.chiswicktoday.co.uk/chiswick-christmas-markets/
+- Roam LDN listing: https://roamldn.com/events/this-weekend/
+- Stallday listing: https://stallday.co.uk/markets/duck-pond-market-chiswick-house-gardens
+
+### 4.3 Freshness case study: Walthamstow Flea Market
+
+- Antiques Fair Map's Walthamstow Flea Market page showed 8 November 2026 as the next date on the 30 November review, while also stating that no future dates had been published; the source-check date displayed was 2 November.
+- Stallday's page stated that the next dates had not been announced and displayed a 9 October check date.
+- Time Out's dedicated page was dated 10 May 2022 and linked to an event URL from 2021.
+
+The appropriate product response is not to guess the next date. A stale past date should not remain labelled “next”; an explicit no-date-announced state is preferable, alongside the source's last-check timestamp.
+
+Sources:
+- https://antiquesfairmap.co.uk/sale/walthamstow-flea-market/
+- https://stallday.co.uk/markets/walthamstow-flea-market
+- https://www.timeout.com/london/things-to-do/walthamstow-flea-market
 
 ## 5. What matters most for our calendar
 
@@ -478,7 +518,7 @@ This initial review is strong enough to set product direction, but it is not yet
 - Inspect individual event detail pages on each aggregator for source attribution, dates/times, recurrence, cancellation and accessibility information.
 - Test bookmark/reminder flows and whether they require accounts, email permission or browser notifications.
 - Review each competitor on a narrow mobile viewport and perform a basic keyboard/screen-reader accessibility pass.
-- Expand the early Bexley/Bromley/Ealing spot-check into a repeatable same-date sample across more inner and outer boroughs. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
+- Expand the Bexley/Bromley/Ealing and Chiswick/Walthamstow spot-checks into a repeatable same-date sample across more inner and outer boroughs. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
 - Revisit the Time Out editorial model for the value of curated weekly highlights, not feature parity.
 - Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.
 
