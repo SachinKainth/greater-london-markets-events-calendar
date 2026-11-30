@@ -49,6 +49,7 @@ The counts shown by competitors are volatile snapshots. They are not directly co
 - Coverage of all 33 London boroughs and more than 20 independent sources.
 - Daily scraper runs, accuracy of venue coordinates, automatic duplicate detection and consolidation of multiple showtimes.
 - Real-time discovery and the completeness of borough/ward filtering.
+- The About page describes aggregation from “over twenty independent sources”, while its FAQ refers to “hundreds of sources”; the public source-count wording is therefore not consistent and should be treated as a marketing claim, not a measured coverage metric.
 - Saved-search and bookmark persistence across sessions was not exercised.
 
 **Useful lessons**
@@ -71,6 +72,7 @@ Sources:
 **Product model:** borough-led weekly index with a neighbourhood/community emphasis.
 
 **Observed/documented capabilities**
+- The inspected homepage snapshot displayed 74 live events and 33 boroughs (counts are volatile, not quality measures).
 - Public page states 33 boroughs and exposes an Inner/Outer London split, borough map, borough selection, and All/Today/Week/Month/Free shortcuts.
 - A category selector and event count are visible.
 - The page describes bookmarks and reminders and exposes Saved/Reading List interface labels. Persistence and reminder delivery were not tested.
@@ -99,6 +101,7 @@ Sources:
 **Product model:** large event listings feed integrated into a practical London guide.
 
 **Observed/documented capabilities**
+- The inspected page snapshot reported 10,319 events, with the first 150 displayed; this count is not comparable to specialist market inventories.
 - The listing page provides Today, Tomorrow, This weekend, Next 7 days, Next 30 days and Any date shortcuts, plus From/To date inputs.
 - Category controls include gigs, comedy, theatre, classical, club nights, dance, opera, exhibitions, talks, family, sport, film events, festivals and other.
 - More filters expose Where, Price and Sort selectors.
@@ -163,7 +166,7 @@ Sources:
 **Observed/documented capabilities**
 - Homepage provides Things to do today/this week/this weekend and a broad editorial guide structure.
 - A dedicated “things to do today” page is updated daily and includes an editor's pick plus selected event recommendations.
-- The annual events calendar is a month-by-month guide to the editors' selection of the best events and cultural happenings over the year.
+- The annual events calendar is a month-by-month guide to the editors' selection of the best events and cultural happenings over the year. The inspected 2026 calendar page was dated 10 March 2026 and explicitly describes the page as an editorial selection.
 - Markets and fairs are included in editorial round-ups and seasonal guides, including individual event descriptions, opening dates and what visitors can expect.
 - The wider site includes newsletters and editorial guides for different audiences and interests.
 
