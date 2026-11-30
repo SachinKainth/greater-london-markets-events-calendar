@@ -290,36 +290,42 @@ Sources:
 Legend: **O** = observed on public page; **D** = documented/claimed by operator; **N** = not verified in this review; **E** = editorial/different model.
 
 | Capability | What's Going On | LDN Directory | London Travel Geek | On In London | Time Out | Antiques Fair Map | Roam LDN | Stallday |
-|---|---|---|---|---|---|
-| Broad event aggregation | D | O/D curated index | O/D | D | E |
-| Market/fair category | O | O | N (general categories) | O | O/E |
-| Market subcategories | O | N | N | N | E |
-| 33-borough positioning | D | O | N (Zones 1/2 + major arenas) | O | E |
-| Borough browse/filter | D | O | N (location selector) | O (borough directory) | N |
-| Ward filter | D | N | N | N | N |
-| Search by event/venue | O | N | O | O (natural-language prompt) | O (site search) |
-| Postcode search | O | N | N | N | N |
-| Radius/distance search | D/N | N | N | N | N |
-| Quick date filters | O | O | O | O | O/E |
-| Custom date range | D | N | O | N | E |
-| Free/price filtering | O | O (Free shortcut; price submission) | O | O (Free shortcut) | E |
-| Map view | D (map route not inspected) | O (map navigation) | N | D (map link) | N |
-| Map/list synchronisation | N | N | N | N | N |
-| Venue directory | O | N | O (venue pages/guides) | O | E |
-| Event source attribution | D (original ticket links) | O (event URL submitted) | O (source links on listings) | O/D (explicit policy) | E |
-| Saved events/bookmarks | D | O/D | N | N | N |
-| Saved searches | D | N | N | N | N |
-| Reminders/notifications | D | D | N | N | Newsletter (not event reminder) |
-| Calendar export/subscription | N | N | N | N | N |
-| Public event submission | D (contact/claim) | O | D (free consideration) | O (manual review) | N |
-| Correction/removal route | D | N | D (contact) | O/D | N |
-| Recurring schedules | N | O (submission fields and examples) | N | N | E |
-| Daily/twice-weekly refresh claim | D (daily) | N (weekly positioning) | D (twice weekly) | D (daily) | O (daily editorial page) |
-| Explicit sourcing policy | D | N | D (source methodology) | O | E |
-| Duplicate-handling claim | D | N | N | D | E |
-| Accessibility structured filters | N | N | N | N | N |
-| Family-friendly structured filters | D (family category) | N | O (family category) | D/O (family category) | E |
-| Search-engine/borough content | D | O | O | O | O |
+|---|---|---|---|---|---|---|---|---|
+| Broad event aggregation | D | O/D curated index | O/D | D | E | N (specialist directory) | O/D | O/D |
+| Market/fair-specific scope | O | O | N (general categories) | O | O/E | O | O | O |
+| Market subcategories | O | N | N | N | E | O | O | O |
+| 33-borough positioning | D | O | N (Zones 1/2 + major arenas) | O | E | N (London subset) | O | O |
+| Borough/area browse | D | O | N (location selector) | O (borough directory) | N | N | O (area selector) | O (area browse) |
+| Ward filter | D | N | N | N | N | N | N | N |
+| Search by event/venue | O | N | O | O (natural-language prompt) | O (site search) | N | O | O (dishes/stalls/markets/areas) |
+| Postcode search | O | N | N | N | N | O | N | N |
+| Radius/distance search | D (radius not confirmed) | N | N | N | N | O (miles) | N | N |
+| Indoor/outdoor filter | N | N | N | N | E | O | N | N |
+| Day/time filters | O | O (date shortcuts) | O | O (quick date) | E | O | O | O |
+| Custom date range | D | N | O | N | E | O (date/day inputs) | O (rolling window) | N |
+| Free/price filtering | O | O (Free shortcut; price submission) | O | O (Free shortcut) | E | O | O | O (where listed) |
+| Map view | D (map route not inspected) | O (map navigation) | N | D (map link) | N | O | O | O |
+| Map/list synchronisation | N | N | N | N | N | N | N | N |
+| Route planning | N | N | N | N | N | O | N | N |
+| Venue directory | O | N | O (venue pages/guides) | O | E | N | O | O |
+| Event source attribution | D (original ticket links) | O (event URL submitted) | O (source links on listings) | O/D (explicit policy) | E | O | O/D | O/D |
+| Last-checked/verification date | N | N | N | O/D (source policy) | E | O | D (source checked) | O/D |
+| Saved events/bookmarks | D | O/D | N | N | N | O (save control) | N | O (follow traders; not market bookmarks) |
+| Saved searches | D | N | N | N | N | N | N | N |
+| Reminders/notifications | D | D | N | N | Newsletter (not event reminder) | O (weekly email) | N | D (follow feature; delivery not tested) |
+| Calendar export/subscription | N | N | N | N | N | N | O | N |
+| Public event submission | D (contact/claim) | O | D (free consideration) | O (manual review) | N | O | O | D (trader/operator portals) |
+| Correction/removal route | D | N | D (contact) | O/D | N | O | O (feedback) | O |
+| Recurring schedules | N | O (submission fields and examples) | O (recurring listing examples) | O (event listings) | E | O | O | O |
+| Explicit unconfirmed-date state | N | N | N | N | E | O | O | D |
+| Market-day trader roster | N | N | N | N | N | N | N | O |
+| Public data-quality metrics | N | N | N | N | N | N | N | O |
+| Daily/twice-weekly refresh claim | D (daily) | N (weekly positioning) | D (twice weekly) | D (daily) | O (daily editorial page) | N | D (daily rebuild) | D (live dataset page) |
+| Explicit sourcing policy | D | N | D (source methodology) | O | E | O | O | O |
+| Duplicate-handling claim | D | N | N | D | E | N | N | N |
+| Accessibility structured filters | N | N | N | N | N | N | N | N |
+| Family-friendly structured filters | D (family category) | N | O (family category) | D/O (family category) | E | N | D/O | N |
+| Search-engine/borough content | D | O | O | O | O | O | O | O |
 
 This matrix describes public evidence, not a black-box test of every interaction. “Not verified” should not be read as “the competitor definitely lacks the feature”.
 
@@ -337,8 +343,10 @@ These capabilities are relevant to our narrower scope and should be treated as b
 6. **Clear recurrence:** distinguish a permanent market's normal schedule from individually confirmed dates, seasonal breaks and one-off exceptions.
 7. **Source transparency:** identify the primary organiser/source and indicate when the date or schedule was last verified.
 8. **Correction route:** make it easy to report a changed date, cancellation, closure, wrong location or duplicate.
-9. **Shareability:** share a stable event link and preserve the user's chosen date/filter context where practical.
-10. **Responsive and accessible use:** mobile-first controls, keyboard operation, visible focus, readable contrast, semantic labels and non-map alternatives.
+9. **Calendar integration:** add an individual date to Google/Outlook/Apple Calendar and offer a self-updating subscription feed once recurrence data is trustworthy.
+10. **Shareability:** share a stable event link and preserve the user's chosen date/filter context where practical.
+11. **Useful physical attributes:** indoor/outdoor, opening hours, entry price and buyer/seller information where relevant and source-backed.
+12. **Responsive and accessible use:** mobile-first controls, keyboard operation, visible focus, readable contrast, semantic labels and non-map alternatives.
 
 ### 5.2 Specialist differentiators
 
