@@ -1791,3 +1791,57 @@ Sources: [Croydon Council — Find a market](https://www.croydon.gov.uk/business
 | Croydon | A Very Croydon Christmas night market, 4–6 December 2026 | Historic 2026 activation only; monitor, do not roll forward |
 
 This pass adds a strong Southwark recurring antiques-market source, two City civic/heritage event leads and a possible cross-boundary sheep-drive fair, while improving the Bromley and Croydon market maps. It also records the Clocktower Market date conflict as a blocker rather than silently choosing one source. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 38. Neighbourhood-level follow-up — pass 33: Richmond upon Thames and Kingston upon Thames
+
+This pass concentrated on community associations, Rotary clubs, council heritage programmes and the Kingston municipal events calendar. It strengthens Richmond's confirmed village-fair coverage and distinguishes confirmed 2027 dates from the early-stage Rotary listing and broader public-interest exhibitions in Kingston.
+
+### 38.1 Richmond upon Thames — Ham Fair, Barnes Fair and Richmond May Fair confirmed by organisers
+
+Three substantial community fairs now have direct organiser evidence:
+
+- **Richmond May Fair**, Richmond Green, **Saturday 8 May 2027, 10:00–17:00**. The organiser describes a village fair with around 200 stalls, charities, small businesses and schools, plus a craft fair, food, entertainment, dog show and Victorian funfair. The organiser's 2027 page is explicit; VisitRichmond independently lists the same date and hours. This is an existing candidate and should be treated as corroborated, not duplicated.
+- **Ham Fair**, Ham Common, TW10 7JU, **Saturday 12 June 2027, 11:00–16:30**. The Ham and Petersham Association's own page confirms the date and describes more than 150 stalls including crafts, art, collectables, vintage clothing and bric-a-brac, alongside food, children's rides, live music, school performances, dog show and vintage vehicles. Free community fair. Strong confirmed candidate.
+- **BCA Barnes Fair**, Barnes Green, SW13, **Saturday 10 July 2027, 09:30–17:30**. The Barnes Community Association's official events listing and stallholder page both confirm the date. The event page describes more than 300 stalls, a fairground, performance stages, shopping, food and family activities. Strong confirmed candidate.
+
+Sources: [Richmond May Fair — organiser](https://www.richmondmayfair.co.uk/), [Ham and Petersham Association — Ham Fair](https://hamandpetersham.com/ham-fair-homepage/), [Ham Fair 2027 details](https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/), [Barnes Community Association — 2027 stallholder information](https://www.barnes-ca.org/barnes-fair-stallholder-applications), [Barnes Community Association — events](https://www.barnes-ca.org/bca-events).
+
+### 38.2 Twickenham — Rotary Fair has a 2027 diary placeholder, not a fully confirmed programme
+
+The Rotary Club of Twickenham-upon-Thames' official future-events diary contains **The Rotary Fair on Monday 31 May 2027, 12:00–18:00**, but labels the details "to be decided". This is a useful organiser-side date lead, but the time window and final public programme are not yet substantiated by a dedicated 2027 event page. The Club's dedicated fair page describes the 2026 edition (25 May, 10:00–15:30) and the event as an annual Spring Bank Holiday community/charity fair with around 50 charity and voluntary stalls, local arts and crafts, music, dance and food. Do not carry the 2026 hours forward. Record 31 May as organiser diary lead / provisional pending a 2027 public announcement.
+
+Sources: [Rotary Club of Twickenham-upon-Thames — future diary](https://rotary-ribi.org/clubs/diary.php?ClubID=896), [Rotary Fair event page (2026 edition)](https://rotary-ribi.org/clubs/page.php?ClubID=896&PgID=997013).
+
+### 38.3 Richmond heritage programme — Know Your Place returns in spring 2027
+
+Richmond Council confirms its **Know Your Place heritage festival** will return in **spring 2027**. The council describes a programme of exhibitions, talks, walks, tours and workshops delivered with local voluntary organisations, history societies and enthusiasts. No individual 2027 dates, venues or full programme have been published yet. This is a borough-wide cultural/heritage source network and a seasonal monitoring lead, not a dated fair candidate. The Council's Local Studies Library page independently repeats the spring 2027 return.
+
+This source is useful for finding smaller neighbourhood organisations in Barnes/Mortlake/East Sheen, Richmond/Kew/Petersham/Ham and Twickenham/Whitton/Teddington. Check participating societies and venues when the 2027 programme is released.
+
+Sources: [Richmond Council — Know Your Place](https://www.richmond.gov.uk/know_your_place), [Richmond Council — Local Studies Library](https://www.richmond.gov.uk/services/libraries/branch_libraries/local_studies_collection).
+
+### 38.4 Kingston upon Thames — municipal calendar exposes adjacent public events, but not all qualify as fairs
+
+The Royal Borough of Kingston's official events calendar is publishing a forward 2027 programme. Two entries deserve taxonomy review:
+- **Kingston and Richmond Efficient Homes Show**, **23 January 2027**, at a school venue in the Ham/Teddington area. The Council describes a free public-facing exhibition with expert talks and supplier exhibits about insulation, heat pumps and home energy improvements. This is a specialist consumer exhibition, not a market or general public fair. Keep outside the core event register unless the agreed scope includes specialist expos.
+- **Kingston's Green Skills and Careers Fair**, **4 March 2027**. The Council describes an employment and training fair showcasing local/regional green-sector jobs and training. This is a careers fair rather than a visitor-facing market/community fair; record as an adjacent-scope candidate, not core inclusion.
+
+The same Council calendar lists monthly Kingston Library Repair Cafés from 6 February 2027, first Saturday mornings, 10:30. These are repair/community service sessions, not markets or fairs, and are excluded from the core register. Their presence demonstrates the value of the Council's date-filtered calendar but should not broaden the project into a generic community-activities directory.
+
+Sources: [Kingston Council — events calendar](https://www.kingston.gov.uk/events?page=1), [Kingston Council — Green Economy events](https://www.kingston.gov.uk/climate-and-sustainability/green-economy/green-economy-events).
+
+### 38.5 Thirty-third-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Richmond | Richmond May Fair, 8 May 2027, 10:00–17:00, Richmond Green | Existing candidate; organiser and VisitRichmond corroborate |
+| Ham / Richmond | Ham Fair, 12 June 2027, 11:00–16:30, Ham Common | Confirmed by organising association; strong fair candidate |
+| Barnes / Richmond | BCA Barnes Fair, 10 July 2027, 09:30–17:30, Barnes Green | Confirmed by Barnes Community Association; strong fair candidate |
+| Twickenham / Richmond | Rotary Fair, 31 May 2027, diary placeholder 12:00–18:00 | Provisional organiser diary entry; details explicitly TBC; do not reuse 2026 hours |
+| Richmond borough-wide | Know Your Place heritage festival returns spring 2027 | Council-confirmed seasonal programme; monitor for dates and venue list |
+| Kingston | Efficient Homes Show, 23 January 2027 | Free specialist consumer exhibition; adjacent-scope review |
+| Kingston | Green Skills and Careers Fair, 4 March 2027 | Careers/training fair; adjacent-scope review, not core visitor fair |
+| Kingston | Monthly Repair Cafés from 6 February 2027 | Community repair sessions; excluded from markets/fairs register |
+
+This pass improves confidence in Richmond's 2027 fair calendar, identifies the Rotary Fair as a promising but not fully programmed lead, and adds the Council-confirmed heritage festival as a source-network follow-up. Kingston's forward calendar provides useful discovery but also reinforces the need for consistent scope boundaries. No calendar data or application code changed.
