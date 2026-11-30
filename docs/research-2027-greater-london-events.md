@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 20  
+**Research status:** In progress — discovery pass 23  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Twenty discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened Barking and Dagenham, Barnet, Brent, Sutton and Hillingdon source coverage, identified Ruislip's Duck Pond market as a recurring source network, and clarified that several promising local festivals have not yet published 2027 dates. The strongest findings include:
+Twenty-three discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened source coverage in Enfield, Haringey, Tower Hamlets and Hammersmith & Fulham, identified a date-specific Crouch End vintage market, and clarified the distinction between permanent markets, recurring market networks and one-off 2027 events. Earlier passes also identified several promising local festivals whose 2027 dates remain unpublished or provisional. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -86,11 +86,11 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Council market guide; Irvin Leisure Primrose Hill Street Fair lead. | Partial. Separate permanent markets from special 2027 fairs; inspect Camden Market and King's Cross event calendars. |
 | Croydon | Croydon town centre, South Norwood, Upper Norwood, New Addington, Purley, Coulsdon | Croydon Council market directory; Culture Croydon; Coulsdon & Purley Festival 2027 syllabus. | Partial. Investigate Croydon BID, Boxpark, Crystal Palace and local arts/market organisers. |
 | Ealing | Ealing, Acton, Hanwell, Southall, Greenford, Northolt | Hanwell Hootie and Hanwell Carnival organiser pages; Ealing Book Festival secondary report; Gunnersbury/Rock N Roll Circus lead. | Partial. Verify Ealing Book Festival with organiser; investigate all seven towns, Ealing Summer Festivals and Southall events. |
-| Enfield | Enfield Town, Edmonton, Palmers Green, Southgate | No sufficiently evidenced 2027 candidate in this pass. | Low. Target council events, Forty Hall, Enfield Town BID, Edmonton and Southgate sources. |
+| Enfield | Enfield Town, Edmonton Green, Angel Edmonton, Palmers Green, Southgate | Council town-centre material confirms Edmonton Green's Pavilion has hosted 100+ events since June 2024 and describes future town-centre/market redevelopment; Angel Yard Christmas Market surfaced for 28 November 2026 only. No date-specific 2027 market/fair found. | Partial source mapping, low event-date coverage. Continue with Forty Hall, Enfield Town, Southgate and Palmers Green organisers; obtain Edmonton Green's 2027 programme. |
 | Greenwich | Greenwich, Woolwich, Greenwich Peninsula | National Maritime Museum Lunar New Year; Visit Greenwich venue/event calendar; Woolwich market leads. | Partial. Investigate Woolwich Works, Royal Arsenal, Greenwich Peninsula, Charlton and Eltham. |
 | Hackney | Hackney Central, Stoke Newington, Dalston, Shoreditch | Local Makers Market application schedule includes Abney Public Hall; general event discovery only. | Low. Verify organiser dates; inspect Hackney Council, Broadway Market, Columbia Road, Dalston and local arts networks. |
-| Hammersmith and Fulham | Hammersmith, Fulham, Shepherds Bush, White City | No date-specific 2027 candidate verified in this pass; Fulham Palace Apple Day surfaced for 2026 only. | Low. Investigate Fulham Palace, Lyric Square, Shepherds Bush, Hammersmith BID and local markets. |
-| Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Alexandra Palace programme; Judy's Crouch End Market at Hornsey Town Hall (31 January 2027). | Partial. Continue with Tottenham, Wood Green, Muswell Hill, local BIDs and Haringey Culture Collective. |
+| Hammersmith and Fulham | Hammersmith, Fulham, Shepherds Bush, White City | Irvin Leisure's proposed schedule lists Shepherd's Bush Green Easter Family Funfair, 26 March–11 April 2027; operator says dates may change. Visit London's area guide identifies North End Road, Lyric Square and King Street market networks, but no specific 2027 seasonal fair dates in the sources checked. | Partial source mapping. Funfair is provisional pending park/authority permission; continue Fulham Palace, Lyric Square, Hammersmith BID and neighbourhood organiser checks. |
+| Haringey | Tottenham, Wood Green, Muswell Hill, Crouch End, Alexandra Palace | Judy's organiser page confirms Crouch End Market at Hornsey Town Hall on 31 January 2027, 10:30–15:30. Wood Green BID documents its Craft and Street Food Market on Lymington Avenue every Saturday (launch wording points to April 2026, not a separately confirmed 2027 programme). Alexandra Palace lists Kaleidoscope Festival on 10 July 2027; broad music festival, taxonomy review required. | Partial. Crouch End is a date-specific vintage-market candidate; Wood Green is a recurring market source, not individual dated entries. Continue Tottenham, Muswell Hill and local festival source checks. |
 | Harrow | Harrow, Byron Park, Pinner, Stanmore | Hey Gorgeous at Byron Hall; Irvin Leisure Eid at Byron Park lead. | Partial. Verify park permission and investigate Harrow Council, Pinner and Harrow Arts Centre. |
 | Havering | Romford, Hornchurch, Upminster, Rainham, Harold Hill, Gidea Park | Havering London events portal; Folk & Bespoke's 2027 Upminster Artisan Craft Fair dates at New Windmill Hall (28 Feb, 9 May, 18 Jul, 12 Sep, 10 Oct, 14 Nov, 12 Dec), currently supported by trader-facing organiser pages and an independent visitor listing. | Partial. Verify public visitor announcements and keep investigating Romford, Hornchurch, Rainham, Harold Hill and Gidea Park. |
 | Hillingdon | Uxbridge, Hayes, Ruislip, Eastcote, Harefield, West Drayton, Yiewsley | Manor Farm / Ruislip Duck Pond Market; Southlands Arts Centre's Meet the Maker and craft-market programmes; Hillingdon Heritage and Battle of Britain Bunker; Radio Hillingdon local events guide; an ambiguous council trader call for an Uxbridge market. | Partial. Confirm 2027 market dates; obtain Southlands' event calendar; clarify the year and current status of the Uxbridge market; continue Eastcote, Harefield and local community-source checks. |
@@ -1188,3 +1188,51 @@ The [Barking and Dagenham Carnival organiser's official website](https://ukoncar
 | Barking and Dagenham | Eventbrite lists African Carnival at Parsloes Park on 18 July 2027, organised by African Parents in Europe | Provisional lead; independent primary-source and park-permission verification required |
 
 This pass adds no new fully reconciled market/fair date. It confirms one existing Brent cultural-event candidate with strong council evidence, documents new independent source networks in Sutton and Hillingdon, and surfaces two Dagenham carnival leads whose date claims need direct reconciliation. No calendar data or application code changed; issue #42 remains incomplete.
+
+
+## 28. Twenty-third-pass findings — Enfield, Haringey, Tower Hamlets and Hammersmith & Fulham
+
+### 28.1 Haringey — Judy's Crouch End Market is a date-specific vintage-market candidate
+
+Judy's official [Crouch End market announcement](https://judysvintagefair.com/news/back-at-hornsey-town-hall-for-judys-crouch-end-launch) lists **Sunday 31 January 2027, 10:30–15:30**, at **Hornsey Town Hall, The Broadway, London N8 9JJ**. The organiser describes a vintage market with furniture, homewares, art and prints, lighting and other selected objects, with traders from across the UK and Europe. The page includes a ticket link and visitor-facing practical information. This is a strong date-specific organiser source and a plausible calendar market/fair candidate; check against the existing event IDs/catalogue before implementation to prevent duplication.
+
+### 28.2 Haringey — Wood Green Craft and Street Food Market is a recurring source, not a list of confirmed 2027 dates
+
+Wood Green BID's [market announcement](https://woodgreenbid.com/events/wood-green-market/) identifies a craft and street-food market on **Lymington Avenue, N22**, between Lidl and EE, and describes a Saturday market with food, crafts, handmade goods and local products. The BID's [news item](https://woodgreenbid.com/) from August 2026 promotes the Saturday market, which indicates the "from April 18th" launch date on the market page refers to the 2026 season rather than a newly announced 2027 start. The source establishes an active market and a valuable local BID/organiser contact, but does not publish an explicit 2027 schedule or exception calendar. Record it as a recurring market/source network; do not generate every Saturday in 2027.
+
+Wood Green BID's [events page](https://woodgreenbid.com/events-in-wood-green/) is also a useful neighbourhood source for seasonal markets and town-centre events, but its currently visible dated programme is largely 2026. Continue monitoring it for a 2027 Christmas programme and local creative-market announcements.
+
+### 28.3 Haringey — Alexandra Palace's 2027 calendar supplies a wider cultural lead
+
+Alexandra Palace's official [2027 what's-on calendar](https://www.alexandrapalace.com/whats-on/?y=2027-1) lists **Kaleidoscope Festival on 10 July 2027**. This is a broad music and arts festival rather than a market or conventional fair. Retain it as a scope-review lead only; the venue calendar listing establishes the date but not a market component or detailed public programme in the page inspected. The same calendar includes many concerts and sporting fixtures; these should not be imported wholesale into a markets-and-events calendar without a deliberate expansion of the inclusion policy.
+
+### 28.4 Tower Hamlets — permanent market map strengthened; no specific 2027 fair date verified
+
+Tower Hamlets Council's [official markets directory](https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx) provides a useful neighbourhood-level map and operating patterns for Columbia Road Flower Market (Sunday, 08:00–14:00), Petticoat Lane street food (weekdays), Whitechapel Market (Monday–Saturday), Chrisp Street Market (Monday–Saturday), Roman Road Market (Tuesday, Thursday and Saturday), Watney Market (Monday–Saturday) and Bethnal Green Market (Monday–Saturday). These are permanent/recurring markets, not a set of special 2027 event dates. Do not generate individual 2027 entries from the weekly patterns. The council's 2026 events listings also surface Poplar Union's Black Owned Market and Afro-Hair Fayre, both on 24 October 2026; these are useful seasonal organiser leads but do not establish 2027 dates.
+
+### 28.5 Enfield — town-centre and community sources identified, but no 2027 market/fair date confirmed
+
+Enfield Council's [Edmonton Green town-centre consultation](https://letstalk.enfield.gov.uk/edmontongreen) says the Pavilion on the Green has hosted more than 100 events since opening in June 2024 and describes the council's ambition to strengthen the town centre around its market, station and public green. The council's [new trading units announcement](https://www.enfield.gov.uk/news-and-events/2025/12/open-for-business-new-trading-units-at-edmonton-green) identifies the Green Pop-Up units and a council-led route for independent local traders. These are useful source-network and place-making leads, not confirmed 2027 public event listings.
+
+Enfield Council's [Angel Yard update](https://letstalk.enfield.gov.uk/shapingedmonton/news_feed/shaping-edmonton-at-the-angel-yard-christmas-market) describes a community event alongside Angel Yard's Christmas Market on **28 November 2026**, not 2027. Do not roll this date forward. The local Palmers Green community portal and Enfield market directory help map additional neighbourhood activity, but no specific 2027 market/fair date was verified in this pass. Continue with Forty Hall, Enfield Town, Palmers Green and Southgate organisers and request a 2027 programme from Edmonton Green.
+
+### 28.6 Hammersmith & Fulham — proposed Shepherd's Bush funfair and established market networks
+
+Irvin Leisure's [upcoming funfair schedule](https://irvinleisure.co.uk/upcoming-funfairs/) lists **Shepherd's Bush Green Easter Family Funfair from 26 March to 11 April 2027**. The operator's page explicitly describes its forthcoming programme as proposed and says dates may change. Treat this as a provisional operator listing only; verify the current schedule, park/landowner permission and public access with the responsible authority before considering it confirmed.
+
+Visit London's [Hammersmith and Fulham area guide](https://www.visitlondon.com/things-to-do/london-areas/hammersmith-and-shepherds-bush/things-to-do-in-hammersmith-and-fulham) identifies the permanent North End Road Market and food-market activity around Lyric Square and King Street, alongside seasonal Hammersmith and Fulham street events. This strengthens the local source map but does not establish individual 2027 seasonal event dates. Continue checking Fulham Palace, Hammersmith BID, local town-centre organisers and Shepherd's Bush.
+
+### 28.7 Twenty-third-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Haringey | Judy's Crouch End Market at Hornsey Town Hall, 31 January 2027, 10:30–15:30 | Date-specific organiser-published vintage-market candidate; check catalogue/calendar for duplicates |
+| Haringey | Wood Green Craft and Street Food Market on Lymington Avenue is a Saturday market, launched in 2026 | Recurring market/source network; do not infer 2027 occurrences |
+| Haringey | Alexandra Palace lists Kaleidoscope Festival on 10 July 2027 | Date-specific broad cultural/music festival; taxonomy review, not a market/fair candidate by default |
+| Tower Hamlets | Council maps seven permanent market locations and weekly operating patterns | Permanent-market reference/source map; do not calculate individual 2027 dates |
+| Tower Hamlets | Poplar Union's Black Owned Market and Afro-Hair Fayre were listed for 24 October 2026 | Seasonal source leads only; no 2027 announcement found |
+| Enfield | Edmonton Green Pavilion, Green Pop-Up and Angel Yard identify local event/trader infrastructure | Source network; Angel Yard date found is 2026 only; no 2027 market/fair date confirmed |
+| Hammersmith & Fulham | Shepherd's Bush Green Easter Family Funfair, 26 March–11 April 2027, listed by Irvin Leisure | Provisional operator schedule; park permission and current dates require verification |
+| Hammersmith & Fulham | North End Road, Lyric Square and King Street market networks identified | Permanent/recurring market sources; no specific 2027 seasonal event dates confirmed |
+
+This pass adds one strong date-specific market candidate in Haringey and one provisional funfair lead in Hammersmith & Fulham. It also materially improves permanent-market and source-network coverage in Tower Hamlets, Wood Green and Edmonton. No calendar data or application code changed; issue #42 remains incomplete.
