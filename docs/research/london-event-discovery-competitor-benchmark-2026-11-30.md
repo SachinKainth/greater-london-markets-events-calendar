@@ -336,51 +336,109 @@ Sources:
 Source:
 - https://www.visitlondon.com/things-to-do/shopping/market/londons-top-markets
 
+### 3.11 AskGreaterLondon
+
+**Product model:** a community data hub and live Greater London event feed, broader than a specialist markets calendar. It also combines weather, beaches, tide times, fuel, jobs and other local data.
+
+**Observed/documented capabilities**
+- Events page has keyword search, a town selector and categories including Markets & Fairs, alongside Today and Weekend shortcuts.
+- Event detail pages expose a date/time, venue, borough, full postcode/address, price/free status, organiser and a map link.
+- Homepage describes postcode-based personalisation, sorting events by distance and a weekend preview; it also exposes a public, unauthenticated API.
+- The site says it updates through the day, invites users to report errors and identifies a number of upstream data providers, including Eventbrite, parkrun, GOV.UK and local venues.
+- The Saturday 5 December 2026 page surfaced hundreds of market entries across inner and outer boroughs, including Ealing Farmers' Market, Bromley Charter Market, Southall Market, Ilford Market, Romford Market, Hounslow High Street Market, Queens Square Market and others.
+
+**Not verified / cautions**
+- No explicit independent verification or source-check timestamp was found on the sampled event detail pages.
+- “Town” search is not the same as a tested multi-borough filter or a postcode-radius control; the homepage describes distance sorting but exact radius semantics were not established.
+- A displayed event count is volatile and must not be treated as a coverage or accuracy metric.
+- Some recurring market entries are presented as date-specific events. Audit whether the date, hours and address are derived from the operator's current schedule.
+
+**Useful lessons**
+- A broad, public event feed can combine market discovery with community data and an open API without requiring visitor accounts.
+- Event detail pages with a named organiser, postcode and direct map link are useful baseline expectations.
+- We should not copy its broad data-hub scope; the relevant lesson is convenient local search and machine-readable access to our specialist dataset.
+
+Sources:
+- https://www.askgreaterlondon.co.uk/
+- https://www.askgreaterlondon.co.uk/events
+- https://www.askgreaterlondon.co.uk/events/713838
+- https://www.askgreaterlondon.co.uk/events/717360
+- https://www.askgreaterlondon.co.uk/events/717503
+
+### 3.12 OnToday — Greater London
+
+**Product model:** a UK-wide event and attraction directory with a Greater London regional site.
+
+**Observed/documented capabilities**
+- Greater London page offers category filters, date shortcuts, district browsing, map access and cards/list presentation.
+- Visitors can save favourites; the site exposes booking states such as “No Booking Needed”, “Booking Required”, “Booking Optional” and “Booking? Check”.
+- Event submission is free and requires a postcode, enabling location placement. The FAQ says no account is needed to submit.
+- Listing cards distinguish “Found by OnToday”, “Added by OnToday” and “Added by the community”.
+- Completed events drop out of active listings; their detail pages remain for around 30 days marked as finished, then are removed.
+- Corrections, cancellations, postponements and sold-out changes can be requested by email.
+
+**Important transparency caveat**
+- OnToday's FAQ explicitly says listings are **not independently verified**. Submitted listings are reviewed before publication, but auto-discovered listings may be miscategorised or outdated. This is a useful example of candid provenance and limitations, not a quality standard we should copy.
+
+**Not verified**
+- No saved searches, reminders or calendar subscription/export found in the inspected public pages.
+- Map/list state synchronisation, postcode radius semantics and multi-borough selection were not tested.
+
+**Useful lessons**
+- Explicit per-listing provenance labels are valuable.
+- Booking status and a correction route are practical visitor-facing features.
+- A submission form that requires a full postcode improves geocoding discipline, although it does not itself prove the event information is accurate.
+
+Sources:
+- https://greater-london.ontoday.uk/
+- https://greater-london.ontoday.uk/?category=Shopping+%26+Markets
+- https://greater-london.ontoday.uk/help.php
+
 ## 4. Feature matrix
 
 Legend: **O** = observed on public page; **D** = documented/claimed by operator; **N** = not verified in this review; **E** = editorial/different model.
 
-| Capability | What's Going On | LDN Directory | London Travel Geek | On In London | Time Out | Antiques Fair Map | Roam LDN | Stallday | London Farmers' Markets |
-|---|---|---|---|---|---|---|---|---|---|
-| Broad event aggregation | D | O/D curated index | O/D | D | E | N (specialist directory) | O/D | O/D | N (own markets only) |
-| Market/fair-specific scope | O | O | N (general categories) | O | O/E | O | O | O | O (farmers' markets) |
-| Market subcategories | O | N | N | N | E | O | O | O | O (produce categories) |
-| 33-borough positioning | D | O | N (Zones 1/2 + major arenas) | O | E | N (London subset) | O | O | N (18 operator markets) |
-| Borough/area browse | D | O | N (location selector) | O (borough directory) | N | N | O (area selector) | O (area browse) | O (market list) |
-| Ward filter | D | N | N | N | N | N | N | N | N |
-| Search by event/venue | O | N | O | O (natural-language prompt) | O (site search) | N | O | O (dishes/stalls/markets/areas) | N |
-| Postcode search | O | N | N | N | N | O | N | N | O |
-| Radius/distance search | D (radius not confirmed) | N | N | N | N | O (miles) | N | N | N (nearest search only) |
-| Indoor/outdoor filter | N | N | N | N | E | O | N | N | N |
-| Day/time filters | O | O (date shortcuts) | O | O (quick date) | E | O | O | O | O |
-| Custom date range | D | N | O | N | E | O (date/day inputs) | O (rolling window) | N | N |
-| Free/price filtering | O | O (Free shortcut; price submission) | O | O (Free shortcut) | E | O | O | O (where listed) | N |
-| Map view | D (map route not inspected) | O (map navigation) | N | D (map link) | N | O | O | O | O |
-| Map/list synchronisation | N | N | N | N | N | N | N | N | N |
-| Near-me / current-location discovery | D | N | N | O/D (Events Near You) | N | N (postcode search) | O (browser location) | O | O (postcode/location) |
-| Open-now filter | N | N | N | N | N | N | N | O | N |
-| Trader/producer discovery | N | N | N | N | N | N | N | O | O (producer directory) |
-| Has website filter | N | N | N | N | N | N | N | O | N |
-| Route planning | N | N | N | N | N | O | N | N | N |
-| Venue directory | O | N | O (venue pages/guides) | O | E | N | O | O | N |
-| Event source attribution | D (original ticket links) | O (event URL submitted) | O (source links on listings) | O/D (explicit policy) | E | O | O/D | O/D | O (operator's own sites) |
-| Last-checked/verification date | N | N | N | O/D (source policy) | E | O | D (source checked) | O/D | N |
-| Saved events/bookmarks | D | O/D | N | N | N | O (save control) | N | O (follow traders; not market bookmarks) | N |
-| Saved searches | D | N | N | N | N | N | N | N | N |
-| Reminders/notifications | D | D | N | N | Newsletter (not event reminder) | O (weekly email) | N | D (follow feature; delivery not tested) | O (newsletter) |
-| Calendar export/subscription | N | N | N | N | N | N | O | N | N |
-| Public event submission | D (contact/claim) | O | D (free consideration) | O (manual review) | N | O | O | D (trader/operator portals) | N (own markets only) |
-| Correction/removal route | D | N | D (contact) | O/D | N | O | O (feedback) | O | O/D (operator contact) |
-| Recurring schedules | N | O (submission fields and examples) | O (recurring listing examples) | O (event listings) | E | O | O | O | O |
-| Explicit unconfirmed-date state | N | N | N | N | E | O | O | D | N |
-| Market-day trader/producer roster | N | N | N | N | N | N | N | O | O (producer directory) |
-| Public data-quality metrics | N | N | N | N | N | N | N | O | N |
-| Daily/twice-weekly refresh claim | D (daily) | N (weekly positioning) | D (twice weekly) | D (daily) | O (daily editorial page) | N | D (daily rebuild) | D (live dataset page) | N |
-| Explicit sourcing policy | D | N | D (source methodology) | O | E | O | O | O | O (operator certification/standards) |
-| Duplicate-handling claim | D | N | N | D | E | N | N | N | N |
-| Accessibility structured filters | N | N | N | N | N | N | N | N | N |
-| Family-friendly structured filters | D (family category) | N | O (family category) | D/O (family category) | E | N | D/O | N | N (visitor guidance only) |
-| Search-engine/borough content | D | O | O | O | O | O | O | O | O |
+| Capability | What's Going On | LDN Directory | London Travel Geek | On In London | Time Out | Antiques Fair Map | Roam LDN | Stallday | London Farmers' Markets | AskGreaterLondon | OnToday (Greater London) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Broad event aggregation | D | O/D curated index | O/D | D | E | N (specialist directory) | O/D | O/D | N (own markets only) | O/D | O/D |
+| Market/fair-specific scope | O | O | N (general categories) | O | O/E | O | O | O | O (farmers' markets) | O | O |
+| Market subcategories | O | N | N | N | E | O | O | O | O (produce categories) | N | N |
+| 33-borough positioning | D | O | N (Zones 1/2 + major arenas) | O | E | N (London subset) | O | O | N (18 operator markets) | D (Greater London) | D (Greater London) |
+| Borough/area browse | D | O | N (location selector) | O (borough directory) | N | N | O (area selector) | O (area browse) | O (market list) | O (town selector) | O (district browse) |
+| Ward filter | D | N | N | N | N | N | N | N | N | N | N |
+| Search by event/venue | O | N | O | O (natural-language prompt) | O (site search) | N | O | O (dishes/stalls/markets/areas) | N | O | O |
+| Postcode search | O | N | N | N | N | O | N | N | O | O | O |
+| Radius/distance search | D (radius not confirmed) | N | N | N | N | O (miles) | N | N | N (nearest search only) | D (distance sorting; radius unverified) | O (postcode/county search; radius unverified) |
+| Indoor/outdoor filter | N | N | N | N | E | O | N | N | N | N | N |
+| Day/time filters | O | O (date shortcuts) | O | O (quick date) | E | O | O | O | O | O (Today/Weekend) | O (Today/Weekend) |
+| Custom date range | D | N | O | N | E | O (date/day inputs) | O (rolling window) | N | N | N | N |
+| Free/price filtering | O | O (Free shortcut; price submission) | O | O (Free shortcut) | E | O | O | O (where listed) | N | O | O (booking status; price not a core filter) |
+| Map view | D (map route not inspected) | O (map navigation) | N | D (map link) | N | O | O | O | O | O (event map links) | O |
+| Map/list synchronisation | N | N | N | N | N | N | N | N | N | N | N |
+| Near-me / current-location discovery | D | N | N | O/D (Events Near You) | N | N (postcode search) | O (browser location) | O | O (postcode/location) | D (postcode personalisation) | O (location-aware browse) |
+| Open-now filter | N | N | N | N | N | N | N | O | N | N | N |
+| Trader/producer discovery | N | N | N | N | N | N | N | O | O (producer directory) | N | N |
+| Has website filter | N | N | N | N | N | N | N | O | N | N | N |
+| Route planning | N | N | N | N | N | O | N | N | N | N | N |
+| Venue directory | O | N | O (venue pages/guides) | O | E | N | O | O | N | N | O (attraction/venue listings) |
+| Event source attribution | D (original ticket links) | O (event URL submitted) | O (source links on listings) | O/D (explicit policy) | E | O | O/D | O/D | O (operator's own sites) | O (organiser + source providers) | O (provenance labels) |
+| Last-checked/verification date | N | N | N | O/D (source policy) | E | O | D (source checked) | O/D | N | N | N |
+| Saved events/bookmarks | D | O/D | N | N | N | O (save control) | N | O (follow traders; not market bookmarks) | N | N | O (favourites) |
+| Saved searches | D | N | N | N | N | N | N | N | N | N | N |
+| Reminders/notifications | D | D | N | N | Newsletter (not event reminder) | O (weekly email) | N | D (follow feature; delivery not tested) | O (newsletter) | N | N |
+| Calendar export/subscription | N | N | N | N | N | N | O | N | N | N | N |
+| Public event submission | D (contact/claim) | O | D (free consideration) | O (manual review) | N | O | O | D (trader/operator portals) | N (own markets only) | D (contact/suggestions) | O |
+| Correction/removal route | D | N | D (contact) | O/D | N | O | O (feedback) | O | O/D (operator contact) | O (contact) | O (email) |
+| Recurring schedules | N | O (submission fields and examples) | O (recurring listing examples) | O (event listings) | E | O | O | O | O | O | O |
+| Explicit unconfirmed-date state | N | N | N | N | E | O | O | D | N | N | O (Booking? Check, not date confidence) |
+| Market-day trader/producer roster | N | N | N | N | N | N | N | O | O (producer directory) | N | N |
+| Public data-quality metrics | N | N | N | N | N | N | N | O | N | N | N |
+| Daily/twice-weekly refresh claim | D (daily) | N (weekly positioning) | D (twice weekly) | D (daily) | O (daily editorial page) | N | D (daily rebuild) | D (live dataset page) | N | D (updated through the day) | D (live/current listings) |
+| Explicit sourcing policy | D | N | D (source methodology) | O | E | O | O | O | O (operator certification/standards) | D | O/D |
+| Duplicate-handling claim | D | N | N | D | E | N | N | N | N | N | N |
+| Accessibility structured filters | N | N | N | N | N | N | N | N | N | N | N |
+| Family-friendly structured filters | D (family category) | N | O (family category) | D/O (family category) | E | N | D/O | N | N (visitor guidance only) | O (category) | O (category) |
+| Search-engine/borough content | D | O | O | O | O | O | O | O | O | O | O |
 
 This matrix describes public evidence, not a black-box test of every interaction. “Not verified” should not be read as “the competitor definitely lacks the feature”.
 
@@ -443,6 +501,35 @@ Sources:
 - https://antiquesfairmap.co.uk/sale/walthamstow-flea-market/
 - https://stallday.co.uk/markets/walthamstow-flea-market
 - https://www.timeout.com/london/things-to-do/walthamstow-flea-market
+
+### 4.4 Same-date cross-site audit: Saturday 5 December 2026
+
+This pass uses one date and a mix of recurring markets, seasonal markets and maker fairs. The organiser/venue is the reference point where an authoritative schedule was found. “Not surfaced” is not treated as proof that a competitor has no record.
+
+| Example | Primary/organiser evidence | Directory observations | Audit result |
+|---|---|---|---|
+| **Borough Market, Southwark** | Borough Market's own festive timetable says Saturday 09:00–17:00, with seven-day December trading starting 30 November. | Stallday lists 09:00–17:00 and 110 traders; Roam's December listing gives Saturday 09:00–17:00; London Travel Geek also reports Saturday 09:00–17:00. AskGreaterLondon's Saturday 5 December detail page says 10:00–17:00. | AskGreaterLondon's start time is one hour late against the operator's published Saturday hours. This is a concrete schedule-accuracy discrepancy, not a stylistic difference. |
+| **Ealing Farmers' Market, Ealing** | London Farmers' Markets operates the weekly West Ealing market. | Stallday lists 09:00–13:00 and 29 traders; AskGreaterLondon has the correct Ealing borough and W13 9HH postcode; Roam lists the market but assigns its area label “Richmond and Kew”. | A location taxonomy can be wrong even when the event itself is present. Use the verified postcode/coordinates and borough boundary, not a manually guessed area label. |
+| **Duck Pond Market, Chiswick House, Hounslow** | The organiser's event page confirms Saturday 5 December, 10:00–15:00, at Chiswick House & Gardens. | Stallday has a date-specific page but says no traders are listed and shows a 9 October check date. Its main Saturday page lists the market without a trader roster. | “Market is scheduled” and “trader roster is published” are separate facts. A missing roster must not be interpreted as a cancelled market. |
+| **Crafty Fox Christmas Market, RSA House, Westminster** | Crafty Fox's own market-dates page confirms Saturday 5 December, 11:00–17:00, at RSA House. | London Travel Geek's 2026 Christmas-market guide includes the date, venue and hours. Stallday's broad Saturday page includes the market but says no traders are listed yet. | Editorial guides can add maker-market context; specialist directories may expose the date but not the maker roster. |
+| **Cockpit Winter Open Studios, Deptford, Lewisham** | Cockpit confirms 5–6 December, 12:00–18:00, with more than 70 makers at Deptford; tickets start at £6. | Stallday's broad Saturday page includes Cockpit Open Studios Deptford, 12:00–18:00, with no trader roster. | Open studios are relevant to our scope but are not necessarily modelled as conventional markets. We need a category distinct from market/fair and a clear ticket/admission field. |
+| **Christmas Fair at Eltham Palace, Greenwich** | English Heritage confirms 5–6 December, 10:00–16:00; the fair is included with palace admission and members enter free. | AskGreaterLondon and Roam were not surfaced in the targeted exact-name checks; that is an inconclusive search result, not evidence of omission. | Primary organiser pages often contain useful price/admission conditions and accessibility/visitor information that generic calendar summaries may omit. |
+| **Go East Vintage Flea Weekender, Wapping, Tower Hamlets** | Antiques Atlas records 5–6 December, 10:00–17:00, at Wapping Power Station, with admission prices and 70+ traders. | Stallday lists the event at 10:00–17:00 but no traders; AskGreaterLondon surfaces a 5 December event but its result labels the place only as “London”. | Exact venue/postcode and admission details matter, especially for ticketed specialist fairs. |
+ 
+**Sources**
+- Borough Market official festive hours: https://boroughmarket.org.uk/events/bank-holiday-opening-times/ ; https://boroughmarket.org.uk/visit-us/
+- Stallday Borough Market: https://stallday.co.uk/markets/borough-market/on/2026-12-05
+- Roam LDN December listings: https://roamldn.com/events/december/
+- AskGreaterLondon Borough Market: https://www.askgreaterlondon.co.uk/events/717360
+- Ealing Farmers' Market: https://stallday.co.uk/markets/ealing-farmers-market/on/2026-12-05 ; https://www.askgreaterlondon.co.uk/events/713838 ; https://roamldn.com/events/december/
+- Duck Pond organiser: https://duckpondmarket.com/events/2026/12/05-duck-pond-market-chiswick
+- Stallday Duck Pond: https://stallday.co.uk/markets/duck-pond-market-chiswick-house-gardens/on/2026-12-05
+- Crafty Fox organiser: https://www.craftyfoxmarket.co.uk/market-dates/
+- London Travel Geek: https://www.londontravelgeek.co.uk/articles/christmas-markets-london/
+- Cockpit: https://cockpitstudios.org/whats-on/winter-2026-deptford/
+- English Heritage: https://www.english-heritage.org.uk/visit/whats-on/eltham-palace-christmas-fair-sat-5-to-sun-6-dec//
+- Go East Vintage: https://www.antiques-atlas.com/dbevents/december2026fairs.php
+- AskGreaterLondon Go East result: https://www.askgreaterlondon.co.uk/events/this-weekend
 
 ## 5. What matters most for our calendar
 
@@ -524,9 +611,9 @@ This initial review is strong enough to set product direction, but it is not yet
 - Inspect individual event detail pages on each aggregator for source attribution, dates/times, recurrence, cancellation and accessibility information.
 - Test bookmark/reminder flows and whether they require accounts, email permission or browser notifications.
 - Review each competitor on a narrow mobile viewport and perform a basic keyboard/screen-reader accessibility pass.
-- Expand the Bexley/Bromley/Ealing and Chiswick/Walthamstow spot-checks into a repeatable same-date sample across more inner and outer boroughs. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
+- Expand the Bexley/Bromley/Ealing, Chiswick/Walthamstow and 5 December sample checks into a repeatable same-date audit across more inner and outer boroughs and event subcategories. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
 - Revisit the Time Out editorial model for the value of curated weekly highlights, not feature parity.
-- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.
+- Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.\n- Continue checking adjacent Greater London aggregators discovered during the sample audit, including AskGreaterLondon and OnToday, but keep their broader all-events/all-attractions scope separate from our specialist feature-parity requirements.
 
 ## 9. Sources and review date
 
@@ -536,9 +623,9 @@ All pages below were inspected or referenced on **30 November 2026**. Competitor
 - The LDN Directory: https://theldndirectory.com/ ; https://theldndirectory.com/about
 - London Travel Geek: https://www.londontravelgeek.co.uk/whats-on/ ; https://www.londontravelgeek.co.uk/
 - On In London: https://www.oninlondon.com/ ; https://www.oninlondon.com/about ; https://www.oninlondon.com/boroughs ; https://www.oninlondon.com/venues ; https://www.oninlondon.com/events ; https://www.oninlondon.com/submit ; https://www.oninlondon.com/editorial-policy
-- Time Out: https://www.timeout.com/london ; https://www.timeout.com/london/things-to-do/things-to-do-in-london-today ; https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london
+- Time Out: https://www.timeout.com/london ; https://www.timeout.com/london/things-to-do/things-to-do-in-london-today ; https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london\n- AskGreaterLondon: https://www.askgreaterlondon.co.uk/ ; https://www.askgreaterlondon.co.uk/events ; https://www.askgreaterlondon.co.uk/events/713838 ; https://www.askgreaterlondon.co.uk/events/717360 ; https://www.askgreaterlondon.co.uk/events/717503\n- OnToday: https://greater-london.ontoday.uk/ ; https://greater-london.ontoday.uk/?category=Shopping+%26+Markets ; https://greater-london.ontoday.uk/help.php
 - London Farmers' Markets: https://www.lfm.org.uk/markets-home/ ; https://www.lfm.org.uk/markets/show_nearest/ ; https://www.lfm.org.uk/markets/ealing/ ; https://www.lfm.org.uk/faq/
 - Visit London: https://www.visitlondon.com/things-to-do/shopping/market/londons-top-markets
 - Antiques Fair Map: https://antiquesfairmap.co.uk/area/london/ ; https://antiquesfairmap.co.uk/sale/crook-log-antique-and-collectors-fair/ ; https://antiquesfairmap.co.uk/fairs-markets-map/ ; https://antiquesfairmap.co.uk/markets/ ; https://antiquesfairmap.co.uk/about/
-- Roam LDN: https://roamldn.com/events/markets/ ; https://roamldn.com/events/
-- Stallday: https://stallday.co.uk/ ; https://stallday.co.uk/browse ; https://stallday.co.uk/vintage-markets ; https://stallday.co.uk/data ; https://stallday.co.uk/vendors ; https://stallday.co.uk/for-operators ; https://stallday.co.uk/for-developers
+- Roam LDN: https://roamldn.com/events/markets/ ; https://roamldn.com/events/ ; https://roamldn.com/events/december/
+- Stallday: https://stallday.co.uk/ ; https://stallday.co.uk/browse ; https://stallday.co.uk/vintage-markets ; https://stallday.co.uk/data ; https://stallday.co.uk/vendors ; https://stallday.co.uk/for-operators ; https://stallday.co.uk/for-developers ; https://stallday.co.uk/london-markets ; https://stallday.co.uk/farmers-markets ; https://stallday.co.uk/markets/borough-market/on/2026-12-05 ; https://stallday.co.uk/markets/ealing-farmers-market/on/2026-12-05 ; https://stallday.co.uk/markets/duck-pond-market-chiswick-house-gardens/on/2026-12-05
