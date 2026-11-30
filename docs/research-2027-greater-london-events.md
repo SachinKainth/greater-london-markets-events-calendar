@@ -2774,3 +2774,40 @@ Sources: [Park Rock Lewisham — Event Traders lead](https://eventtraders.co.uk/
 | Southwark — Bermondsey | Bermondsey Street Festival | 2026 edition verified; 2027 date remains unannounced |
 
 This fifty-first pass adds two date-specific Telegraph Hill programme candidates and upgrades Brockley Max's 2027 date window from an expected lead to an organiser-confirmed announcement. It also resolves the borough attribution for the Beckenham Place Park Mansion vintage-market series and keeps other annual-festival leads appropriately provisional. No calendar data or application code has been changed.
+
+
+## 57. Targeted fifty-second-pass findings — Havering's Romford BID and Pride event pipelines
+
+### 57.1 Havering — Romford BID begins recruiting for a 2027 Diwali celebration
+
+Romford Business Improvement District's own report on the **free Diwali Celebration at Romford Market Place on 1 November 2026** now explicitly invites performers, community groups, local businesses, food traders and sponsors to register interest for **Diwali 2027**. The 2026 event was delivered with HASWA, Havering Changing and Clarion Futures and featured Bollywood/Bhangra performances, live music, dance, workshops, henna, face painting, family activities, South Asian street food and market stalls selling jewellery, clothing, gifts and handmade products.
+
+This is a high-value, organiser/BID-confirmed 2027 programme lead, but **not a date or venue confirmation for the 2027 edition**. The 2026 edition was postponed because of poor weather before taking place on 1 November; do not infer a 2027 date from the 2026 date or Diwali calendar alone. The BID explicitly asks interested participants to contact it at hello@romfordbid.co.uk. Track for an event page, public date, market layout and trader application process.
+
+Source: [Romford BID — Romford Comes Together to Celebrate Diwali 2026, including invitation to get involved in 2027](https://romfordbid.co.uk/events/celebrate-diwali-festival-of-light/).
+
+### 57.2 Havering — Pride in Romford 2027 is in planning, but remains secondary-source evidence
+
+A June 2026 report in The Havering Daily records comments from a Kaleidoscope Romford representative that organisers were already planning **Pride in Romford 2027** and inviting interested people to get involved. The 2026 edition took place at Mercury Shopping Centre and included community stalls, music and entertainment. The article describes Kaleidoscope's wider programme and the importance of inclusive local community events.
+
+This is a useful named-organiser lead for Havering, but the 2027 statement is reported speech in local media, not a date-specific announcement on the organiser's own channel. No 2027 date, venue, public programme or stallholder arrangements are confirmed. Retain as a monitoring lead only and seek a direct update from Kaleidoscope Romford before promotion to the confirmed candidate register.
+
+Source: [The Havering Daily — Romford Pride returns; organisers planning 2027 edition](https://thehaveringdaily.co.uk/2026/06/08/romford-pride-returns-with-colourful-celebration-of-lgbtq-community-here-in-havering/).
+
+### 57.3 Barking Riverside — current event calendar has no 2027 listings
+
+A fresh check of the Barking Riverside Limited events calendar on 30 November 2026 shows **zero upcoming events**. Its archive confirms Emerge East took place on 12 September 2026 as a free community, creativity and nature festival featuring music, food, art, wellbeing and family activities; the 2025 edition also included food/craft traders. No 2027 Emerge East date or return announcement is present on the current official calendar.
+
+This does not establish that Emerge East will not return. It means the 2027 edition remains unannounced on the development's own events channel. Retain it as a seasonal monitoring lead and recheck the Barking Riverside events calendar and Residents Events Panel announcements in 2027 rather than carrying forward September dates.
+
+Source: [Barking Riverside — official events calendar](https://barkingriverside.london/events/).
+
+### 57.4 Fifty-second-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Havering — Romford Market Place | Diwali 2027 | Romford BID is actively seeking performers, traders, community groups and sponsors; named programme pipeline, but no 2027 date/venue confirmed |
+| Havering — Romford / Mercury Shopping Centre | Pride in Romford 2027 | Local-media report quotes Kaleidoscope organiser on planning; secondary-source lead only, no date or venue confirmation |
+| Barking and Dagenham — Barking Riverside | Emerge East | Official events calendar checked 30 November 2026; 2026 edition confirmed but no 2027 listing or return announcement yet |
+
+This fifty-second pass strengthens the Havering neighbourhood source map with two named local event-organiser pipelines and records a fresh negative check for Barking Riverside's 2027 event calendar. No date has been inferred from annual recurrence, and no calendar data or application code has been changed.
