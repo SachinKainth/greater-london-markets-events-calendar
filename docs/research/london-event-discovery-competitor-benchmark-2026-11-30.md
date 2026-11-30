@@ -2260,3 +2260,59 @@ This pass prioritises organiser- or venue-published 2027 dates and explicit publ
 - [Taste of London — organiser confirms 2027 return, exact dates pending](https://london.tastefestivals.com/)
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+### Further neighbourhood fairs and park festivals: confirmed 2027 dates vs discovery leads (30 November 2026)
+
+This pass revisits the next suggested neighbourhood-festival candidates. It deliberately separates events with official 2027 dates and explicit food/stall components from annual events whose next edition is not yet announced.
+
+#### Additional 2027 events with primary-source date evidence
+
+| Event | Borough / venue | Published 2027 date(s) | Public-facing component evidenced | Classification and confidence |
+|---|---|---|---|---|
+| Parsons Green Fair | Hammersmith & Fulham, Parsons Green | 4 Jul | Organiser's live visitor page announces Saturday 4 July, free entry, 100+ independent stalls, food stalls, children's attractions and community fundraising. | Confirmed free community fair with stalls and food |
+| London Craft Beer Festival | Southwark, Southwark Park | 16–17 Jul (subject to permissions and licence) | Organiser's official page confirms dates and venue and advertises 800+ beers from 150+ breweries, food, drinks and music. No trader roster or separate artisan market is confirmed. | Confirmed ticketed food-and-drink festival; do not classify as general market |
+| Park Rock Bexleyheath | Bexley, Danson Park | 14–15 Aug | Official 2027 site confirms the two-day event, venue, ticketing and says there will be food, drinks and music. Opening times and detailed food/vendor arrangements remain pending. | Confirmed ticketed music festival with food/drink offer; vendor market not established |
+
+#### High-value neighbourhood market/festival leads — not yet 2027 event records
+
+| Candidate | Borough / location | What primary or authoritative evidence establishes | 2027 status and treatment |
+|---|---|---|---|
+| Cally Festival | Islington, Caledonian Road | Official 2026 programme documents a street market with 70+ stalls selling food, art and goods; trading was by invitation to local businesses, organisations, charities and established traders. | No 2027 date/programme found. Keep as a high-priority annual-series lead; do not create a 2027 instance yet |
+| Hampstead Summer Festival Big Fair | Camden, Heath Street / Keats House area | Official 2026 programme documents a free Big Fair with 110 craft and food stalls, plus a separate art fair and garden party. | Official site still promotes 2026; no 2027 date found. Keep date-pending |
+| North End Road Summer Festival | Hammersmith & Fulham, Fulham | Visit London describes the regular North End Road food/produce market and says its summer festival brings additional street-food, jewellery and home-accessory stallholders, music and entertainment. | No 2027 festival date found. Retain as recurring event lead, separate from the regular market |
+| Somers Town Festival | Camden, Somers Town | Festival description identifies food, art, music, dance and theatre; Event Traders lists an expected July 2027 date but explicitly says exact dates are unconfirmed and no trader application page was found. | Secondary-only timing lead; no 2027 instance until organiser confirmation |
+| Thamesmead Festival | Greenwich / Bexley edge, Southmere Lake, Thamesmead | Peabody procurement notice (10 Jul 2026) sought an experienced cultural organisation to deliver the annual festival for three consecutive years, 2027–2029. | Establishes planned 2027–2029 series, not exact 2027 date or market component. Track as a cultural-festival lead, not a market |
+| Wood Street Festival | Waltham Forest, Walthamstow | Appears in Event Traders' Greater London community-festival discovery index, with no confirmed 2027 date or verified trader application. | Discovery lead only; primary organiser evidence needed |
+| Hillingdon Show | Hillingdon, exact 2027 venue/site to confirm | Event Traders lists an expected October 2027 date but says the date is unconfirmed and no trader application was found. | Secondary-only lead; no dated event record |
+| Latino Life in the Park | Ealing, Walpole Park | Find.London reports the 2026 edition had food from across Latin America and says organisers are taking 2027 registrations, but no date is announced. | 2027 date pending; food component evidenced historically, verify 2027 trading arrangements |
+| As One In The Park | Ealing, Walpole Park (2026 site) | Event Traders reports an expected July 2027 date but explicitly says organiser has not announced an exact date; 2026 edition was at Walpole Park. | Secondary-only timing lead; verify 2027 venue and food/trader programme |
+| Pride in London | Central London parade footprint | Official 2027 parade applications are open, but the page reviewed did not establish a 2027 public date or a market/stall programme. | Parade participation application is not evidence of a public market; keep out of market dataset pending date and stall evidence |
+| Bermondsey Street Festival | Southwark, Bermondsey Street / Tanner Street Park | Southwark Council's 2026 listing confirms a free annual street festival with food, independent stalls and street entertainment; 2026 edition was 19 September. | No official 2027 date found. Event Traders' "expected September 2027" is a lead, not a confirmed date |
+
+#### Data and discovery implications
+
+1. **A food offer is not automatically a market:** London Craft Beer Festival and Park Rock have food/drink components, but the sources do not establish independent craft or general retail stalls. They should be searchable under food/drink, not presented as markets.
+2. **Separate a regular market from its special festival edition:** North End Road Market operates routinely; its summer festival adds temporary stallholders and entertainment. Model the regular market series and special event edition separately, with linked venue/location records.
+3. **Procurement can establish a future series without establishing an event instance:** Thamesmead's 2027–2029 delivery contract is strong evidence of a planned series but does not provide the 2027 public date or content.
+4. **Do not mistake a trader directory's expected month for organiser confirmation:** Somers Town, Hillingdon Show and As One In The Park remain leads until their organisers publish dates.
+5. **Market evidence should be edition-specific:** Cally Festival and Hampstead Summer Festival have excellent 2026 stall evidence, but no 2027 date or programme. Preserve the historic market-component evidence and revisit when the 2027 programme appears.
+
+#### Sources
+
+- [Parsons Green Fair — official 2027 visitor page, 4 July, 100+ independent stalls and food stalls](https://www.parsonsgreenfair.org/)
+- [London Craft Beer Festival — official 16–17 July 2027 dates, Southwark Park and food/drink programme](https://londoncraftbeerfestival.co.uk/)
+- [Park Rock Bexleyheath — official 14–15 August 2027 dates at Danson Park and food/drink offer](https://bexleyheath.parkliveuk.com/)
+- [The Cally Festival — official 2026 programme and 70+ stall street market](https://thecallyfestival.co.uk/programme/)
+- [Hampstead Summer Festival — official 2026 Big Fair with 110 craft and food stalls](https://www.hampsteadsummerfestival.com/)
+- [Visit London — North End Road Market and additional summer festival stallholders](https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market)
+- [Somers Town Festival — Event Traders date explicitly marked expected/unconfirmed](https://eventtraders.co.uk/events/somers-town-festival/)
+- [Peabody Thamesmead Festival 2027–2029 procurement notice](https://www.sell2wales.gov.wales/search/show/search_view.aspx?ID=JUL635748&catID=)
+- [Event Traders — London community festival discovery index (lead source only)](https://eventtraders.co.uk/events/region/london/community-festival/)
+- [Find.London — Latino Life in the Park, 2027 registration but date pending](https://find.london/international-culture/latino-life-in-the-park/)
+- [Pride in London — 2027 parade participation applications](https://prideinlondon.org/parade/)
+- [Southwark Council — Bermondsey Street Festival 2026 public listing, food and independent stalls](https://www.southwark.gov.uk/southwark-presents/bermondsey-street-festival-0)
+
+Research only: no application code or live calendar event data changed.
