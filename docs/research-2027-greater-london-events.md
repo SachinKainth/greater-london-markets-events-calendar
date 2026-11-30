@@ -110,7 +110,7 @@ This matrix records the first discovery sweep, not completion. “Source found�
 | Waltham Forest | Walthamstow, Leyton, Leytonstone, Chingford, Blackhorse Lane | SHAKE THE HIGH ROAD 8 May 2027; Artillery Reuse and Repair Fairs no 2027 date-level programme; Council confirms twice-yearly Walthamstow Flea Market at Truman's Social Club and occasional Walthamstow Assembly Hall vintage fair, with dates delegated to external organisers. | Partial. Check Hackney Flea Market and Pop Up Vintage Fairs for Walthamstow-specific 2027 dates; obtain Reuse and Repair schedule; monitor Leyton Más and inspect Chingford/Blackhorse Lane. |
 | Wandsworth | Battersea, Wandsworth, Tooting, Putney, Earlsfield | Wandsworth Arts Fringe 2027; Wimbledon Art Fair venue is SW17 and needs borough-boundary confirmation; Irvin Leisure funfair leads. | Partial. Verify exact venue geography; inspect Battersea Park, Tooting, Putney and Wandsworth Council/BID sources. |
 | Westminster | Westminster, Soho, Mayfair, Covent Garden, Paddington, Marylebone, Pimlico, Maida Hill | GLA Trafalgar Square 2027 festival listings; Westminster Council's six licensed street markets (Berwick, Church Street, Maida Hill, Rupert, Strutton Ground, Tachbrook) plus Marylebone and Pimlico farmers' markets. | Improved / partial. Monitor Council market newsletter for special editions; investigate Covent Garden/Jubilee Market, Mayfair and venue calendars; do not turn routine trading patterns into dated events. |
-| City of London | Square Mile, Barbican, Smithfield, Leadenhall | City of London Live calendar; Worshipful Company of Marketors livery calendar lists Inter-Livery Pancake Races (9 Feb 2027), Cart Marking (10 Jul) and Woolmen Sheep Drive/Livery Fair (26 Sep, Southwark Bridge). City Corporation confirms Beyond Bayeux and 1327 exhibitions continue into 2027. City of London Live spans neighbouring central-London districts, so attribute by actual venue. | Improved / partial. Confirm livery dates/access with organisers; check boundary attribution for Sheep Drive; continue Corporation, Barbican, Leadenhall, Smithfield and City BID searches. |
+| City of London | Square Mile, Barbican, Smithfield, Leadenhall, Fleet Street Quarter | City of London Live calendar; Worshipful Company of Marketors livery calendar lists Inter-Livery Pancake Races (9 Feb 2027), Cart Marking (10 Jul) and Woolmen Sheep Drive/Livery Fair (26 Sep, Southwark Bridge). City Corporation confirms Beyond Bayeux and 1327 exhibitions continue into 2027. Fleet Street Quarter BID confirms the Dennis & Gnasher Mega Mischief Trail, 18 Nov 2026–15 Jan 2027, with 12 artist-designed installations. City of London Live spans neighbouring central-London districts, so attribute by actual venue. | Improved / partial. Confirm livery dates/access with organisers; check boundary attribution for Sheep Drive; continue Corporation, Barbican, Leadenhall, Smithfield, Fleet Street Quarter and City BID searches. |
 
 ## 4. Cross-London organiser and source register
 
@@ -2103,3 +2103,50 @@ Source checked: [Great Bromley Village Hall — events](https://www.greatbromley
 | Essex (outside scope) | Great Bromley Village Hall 2027 antiques fairs and festival | Explicit geographic exclusion; not London Borough of Bromley |
 
 This pass upgrades one substantial Bromley antiques-fair programme to primary-source confirmation, clarifies the status of Bromley's February test-trading scheme and Hayes Street Farm licensing, and strengthens Croydon and City of London source coverage without promoting civic ceremonies or neighbouring-area events into the core calendar.
+
+
+## 43. Targeted thirty-eighth-pass findings — City of London temporary public art and borough source reconciliation
+
+### 43.1 Fleet Street Quarter — Dennis & Gnasher Mega Mischief Trail
+
+Fleet Street Quarter BID's own event page confirms the **Dennis & Gnasher Mega Mischief Trail** runs from **18 November 2026 to 15 January 2027** across Fleet Street Quarter in the City of London. It comprises **12 artist-designed installations** created in partnership with Beano and Wild in Art to mark the 75th anniversary of Dennis the Menace. The BID's launch report confirms the trail opened on 18 November and remains in place until 15 January 2027; visitors can follow a digital map and audio trail, with QR codes on the sculptures. The trail is free to explore as a public-space installation, although individual nearby workshops and other programme events may require booking.
+
+This is a useful **cross-year temporary public-art candidate**: 2027 visitors can still experience it until 15 January. It is not a market or fair, so include only if the calendar's temporary public-art / public festival scope is retained. Do not misattribute the Fleet Street Quarter to Westminster or the wider central-London area; the BID identifies it as the City of London district.
+
+Sources: [Fleet Street Quarter BID — official event page](https://fleetstreetquarter.co.uk/events/festive-fleet-street-quarter-dennis-gnashers-mega-mischief-trail/), [Fleet Street Quarter BID — launch report](https://fleetstreetquarter.co.uk/news/king-kenny-lights-up-the-fleet-street-quarter-with-dennis-and-gnasher/), [City of London Live — calendar entry](https://cityoflondon.live/calendar/).
+
+### 43.2 Fleet Street Quarter — seasonal programme is broader than the sculpture trail
+
+The BID's 2026 festive programme lists workshops, guided walks, light switch-ons, family activities and two Christmas market activations: St Bride's Church on 1 December (11:00–16:00) and New Street Square on 9–10 December (12:00–13:00). These are **2026-only dates** and must not be carried into 2027. The wider programme provides a high-value source to monitor for a future Festive Fleet Street Quarter 2027 announcement, but no 2027 Christmas market or light-trail dates were found in this pass.
+
+Source: [Fleet Street Quarter BID — Festive Fleet Street Quarter 2026 programme](https://fleetstreetquarter.co.uk/events/festive-fleet-street-quarter-2026-2/).
+
+### 43.3 Canary Wharf Winter Lights — 2027 date remains unverified
+
+A search result surfaced third-party claims that Canary Wharf Winter Lights 2027 will run 19–30 January. The official Canary Wharf material retrieved in this pass was for the **2025** and **2026** editions only (2026 ran 20–31 January, 17:00–22:00, free). No official 2027 announcement or programme was located. Do not use the third-party 19–30 January dates or infer a January recurrence from prior editions. Retain Canary Wharf Group's official event/news channels as a high-priority follow-up source.
+
+Sources checked: [Canary Wharf official 2026 map](https://canarywharf.com/wp-content/uploads/2026/01/WinterLightsMap-2026.pdf), [Canary Wharf official 2025 brochure](https://canarywharf.com/wp-content/uploads/2025/01/Winter-Lights-Brochure-2025.pdf). Third-party 2027 date claims were not accepted as evidence.
+
+### 43.4 Bromley / Penge — neighbourhood organiser network, no 2027 date confirmation
+
+Bromley Council's directory identifies Penge Partners as a local voluntary organisation coordinating the annual Penge Festival in May/June and supporting local groups with events. The directory entry is a useful neighbourhood organiser lead but was last updated in 2022 and contains no 2027 announcement. No date has been inferred from the annual pattern. Add Penge Partners to the source register / follow-up list and seek a direct 2027 organiser announcement before recording a candidate date.
+
+Source: [Bromley Council — Penge Partners directory entry](https://www.bromley.gov.uk/directory-record/6098/penge-partners).
+
+### 43.5 Bexley / Crook Log — organiser schedule still partial
+
+Haddon Events' official 2026/2027 dates page currently lists **Sunday 10 January 2027** at Crook Log Leisure Centre, Bexleyheath, with up to 140 stalls selling antiques, collectables, vintage and memorabilia. The organiser labels the 2027 schedule “more to be announced”. This independently supports the January date already recorded, but does not validate the other dates circulated by third-party directories; retain the previously recorded Haddon event dates only where the organiser has individually published them. Do not treat the absence of further dates on this page as cancellation of other dates without checking the organiser's dedicated event listings.
+
+Source: [Haddon Events — official 2026/2027 dates](https://www.haddonevents.co.uk/20262027-dates.html).
+
+### 43.6 Thirty-eighth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| City of London / Fleet Street Quarter | Dennis & Gnasher Mega Mischief Trail, 18 Nov 2026–15 Jan 2027; 12 artist-designed installations; free public-space trail | Add as cross-year temporary public-art candidate / taxonomy review; primary BID source confirms exact end date and format |
+| City of London / Fleet Street Quarter | 2026 festive programme includes St Bride's Church Christmas Market 1 Dec and New Street Square Christmas Market 9–10 Dec | 2026-only; no 2027 recurrence inferred; monitor 2027 programme |
+| Tower Hamlets / Canary Wharf | Third-party 2027 Winter Lights date claim (19–30 Jan) surfaced; official material checked only confirms 2025/2026 editions | Reject 2027 date pending official organiser announcement; follow up Canary Wharf Group |
+| Bromley / Penge | Bromley Council directory identifies Penge Partners as annual Penge Festival coordinator in May/June | Add local organiser/source lead; no 2027 date published |
+| Bexley / Crook Log | Haddon Events' official page lists 10 Jan 2027 and says more 2027 dates to be announced | Confirms January event; schedule remains incomplete; don't rely on secondary-only additions |
+
+This pass adds a primary-source-confirmed cross-year temporary public-art trail, identifies a Penge neighbourhood organiser for follow-up, and rejects an apparently precise Canary Wharf Winter Lights 2027 date because it is not yet supported by the official organiser. It also records the distinction between a published partial Haddon Events schedule and dates reported by third-party directories.
