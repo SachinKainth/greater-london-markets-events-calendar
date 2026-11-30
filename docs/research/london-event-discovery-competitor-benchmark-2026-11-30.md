@@ -3423,3 +3423,50 @@ Sources:
 - Borough market inventories should preserve "active existence, schedule unknown" rather than choosing between false precision and omitting a plausible market entirely.
 
 Research only: no application code, calendar entries or live event data changed.
+
+
+## Additional outer-borough market and boot-sale verification — 30 November 2026
+
+### Bexley: Crook Log Antique & Collectors Fair
+
+- **Series:** Crook Log Antique & Collectors Fair, Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH.
+- **Format:** Indoor antiques and collectors fair; organiser Haddon Events describes capacity of up to 140 stalls, covering antiques, collectables, vintage and memorabilia.
+- **2027 dates:** 10 January, 7 March, 9 May and 3 October. Haddon Events' own 2026/27 dates page explicitly confirms the 10 January 2027 event; its page says further 2027 dates are to be announced. Antiques Fair Map and Antiques Atlas list the additional three dates. Treat the latter three as organiser-calendar-derived secondary corroboration, not as independently re-confirmed on the organiser's page in this pass.
+- **Hours:** 10:00–16:00; early trade from 09:00 is listed by specialist fair directories. Entry fees should be checked with the organiser before publishing as fixed.
+- **Data treatment:** Store the four dated instances with source-specific confirmation levels; do not infer a monthly or quarterly recurrence rule from this selected-date programme.
+- **Sources:** Haddon Events 2026/27 dates; Antiques Fair Map Crook Log listing; Antiques Atlas venue listing.
+
+### Bromley: Tripes Farm and Hayes Street Farm boot fairs
+
+- **Tripes Farm**, Chelsfield Lane, Orpington BR6 7RS, is in the London Borough of Bromley. Its official homepage says its annual car boot sales, running for more than 30 years, will return in 2027. However, the linked schedule page still contains only the 2026 date list (22 March through 20 September) and does not yet enumerate 2027 dates. Record the 2027 return as organiser-confirmed season intent, but do not create dated 2027 instances or copy the 2026 fortnightly pattern forward.
+- **Hayes Street Farm Boot Fairs**, Hayes Lane, Bromley, says its 2026 season has ended and that no further dates have been approved by Licensing; it asks visitors to watch for proposed 2027 dates and labels the next event only as April 2027. Its general information says the season normally runs April–September, usually fortnightly, but this is not a confirmed 2027 schedule. Keep it in the pending-date watchlist, not the confirmed calendar.
+- Hayes Street Farm's page also says dates can change because of weather and licensing. Model approvals/cancellations as dated status changes; do not treat a generic April indication as an exact event date.
+- **Sources:** Tripes Farm homepage and schedule; Hayes Street Farm Boot Fairs official homepage.
+
+### Hounslow: Chiswick Flower Market
+
+- **Series:** Chiswick Flower Market, Old Market Place and adjacent Chiswick High Road, W4 2DR (market footprint extends along the High Road).
+- **Format:** Monthly specialist flower and plant market; organiser's homepage describes approximately 35 traders, including plant nurseries and British flower growers.
+- **Recurrence:** First Sunday of each month except January.
+- **Seasonal visitor hours:** 09:00–16:00 May–September; 09:30–15:30 October–April.
+- **2027 instances:** The organiser's calendar, checked 30 November 2026, only lists 4 October, 1 November and 6 December 2026. The recurrence is explicitly organiser-published, but no 2027 dates are enumerated on that calendar. Store recurrence as a stated rule with unmaterialised future instances; do not present 2027 first Sundays as confirmed dated events.
+- **Operational detail:** A Hounslow Licensing Panel pack from December 2025 describes a permitted market footprint of up to 65 3m x 3m pitches and Sunday trading 09:00–16:00, with set-up from 07:00 and clearance by 17:30. These are licence/pitch parameters, not additional visitor hours; retain the distinction.
+- **Sources:** Chiswick Flower Market calendar and homepage; Hounslow Licensing Panel public pack (8 December 2025).
+
+### Havering: 1st Upminster Scouts Indoor Boot Sale
+
+- **Series:** 1st Upminster Scouts Indoor Boot Sale, Gwillcoo Hall, 25–27 Brookdale Avenue, Upminster RM14 2LT.
+- **Format:** Scout-group fundraising indoor boot sale; buyers from 10:00, sellers from 09:00, typically finishes around 13:00; buyer entry is listed as free by the specialist directory.
+- **Recurrence:** First Saturday of each month, according to the Scout sale description reproduced by a specialist directory and a listing said to be checked against the organiser/council website in September–October 2026.
+- **2027 treatment:** A directory calculates 2 January and 6 February 2027 from the monthly recurrence and explicitly labels them expected, not organiser-published dates. Keep these as projected instances only, not confirmed events. Seek the Scout Group's own dated notice before upgrading confidence.
+- **Other lead:** Elm Park Indoor Boot Sale appears in the same directory, but its current date pattern and organiser confirmation were not sufficiently established in this pass; retain as an unverified lead only.
+- **Sources:** Specialist Car Boot Directory listing; Car Boot Calendar listing referencing the Havering Council/organiser description.
+
+### Cross-borough evidence and data-quality decisions
+
+- A recurring rule and an organiser's intention to return are not equivalent to a dated event instance. The 2027 Tripes Farm return, Chiswick Flower Market's first-Sunday rule and the Upminster Scouts monthly pattern should remain distinct data states until dated instances are published.
+- Third-party event directories can provide useful corroboration and discovery coverage, but their derived dates must be labelled as projections where the organiser has not published them. This is particularly important for Crook Log's later 2027 dates and the Upminster Scouts 2027 instances.
+- A generic month label (for example, “April 2027”) is not a date. A licence approval pending state must not be rendered as an event that visitors can confidently plan around.
+- Licence pitch capacity, trader set-up/clearance windows and public visitor hours are separate fields. The Chiswick Licensing Panel pack is a useful example: pitch footprint and operational windows should not be displayed as public opening hours.
+- Boot sales, nearly-new sales, antiques fairs, flower markets and general street markets should remain separately typed even when all are browse-and-buy events. Their recurrence, indoor/outdoor constraints, trader model and public-entry details differ materially.
+
