@@ -1845,3 +1845,57 @@ Sources: [Kingston Council — events calendar](https://www.kingston.gov.uk/even
 | Kingston | Monthly Repair Cafés from 6 February 2027 | Community repair sessions; excluded from markets/fairs register |
 
 This pass improves confidence in Richmond's 2027 fair calendar, identifies the Rotary Fair as a promising but not fully programmed lead, and adds the Council-confirmed heritage festival as a source-network follow-up. Kingston's forward calendar provides useful discovery but also reinforces the need for consistent scope boundaries. No calendar data or application code changed.
+
+
+## 39. Neighbourhood-level follow-up — pass 34: Ealing, Hounslow and Westminster
+
+This pass concentrated on the Ealing Green/Walpole Park cultural cluster, Syon Park's newly published food-festival programme, and Westminster's street-market network. It distinguishes a date-confirmed commercial food festival with an artisan market from gallery exhibitions and permanent markets, which have different inclusion implications.
+
+### 39.1 Hounslow / Brentford — Foodies Festival at Syon Park publishes full 2027 dates and programme
+
+The **Foodies Festival** organiser's official event page confirms **Saturday 29–Monday 31 May 2027** at **Syon Park, Brentford, TW8 8JF**. The published opening hours are Saturday 11:00–21:00, Sunday 11:00–21:00 and Monday 11:00–20:00. The programme includes chef theatres, live music, street food, family activities and an **artisan market**. Tickets are on sale; the organiser page currently advertises adult tickets from £27 and a family ticket from £59.
+
+This is a strong, date-specific public food-festival candidate with explicit artisan-market content. It should be checked against the existing catalogue for duplicate or overlapping Syon Park event entries and classified consistently: festival/food market, rather than a standalone farmers' market. Do not copy the 2026 timetable embedded in the page's older timetable section; use the explicit 2027 opening hours above.
+
+Sources: [Foodies Festival — official 2027 Syon Park page](https://foodiesfestival.com/events/syon-park-london-2/), [Foodies Festival — official event home](https://foodiesfestival.com/).
+
+### 39.2 Ealing — Pitzhanger publishes two substantial 2027 exhibitions; Ealing Summer Festivals still has no 2027 dates
+
+Pitzhanger Manor & Gallery's official programme now lists two exhibitions for **6 May–8 August 2027**:
+- **Many Stories** — figurative painting by 17 women artists from the South Asian diaspora.
+- **Paula Rego: Nursery Rhymes** — 25 prints by Paula Rego.
+
+Both are at Pitzhanger Manor & Gallery, Ealing Green, London W5 5EQ, and are included with general admission. The venue's page gives Wednesday–Sunday opening hours of 10:00–17:00 (first Thursday until 20:00). These are date-confirmed exhibitions, not fairs or markets. Retain them in the adjacent-scope exhibition register only if the project explicitly includes substantial public exhibitions; otherwise keep them as venue/source intelligence rather than core calendar entries.
+
+The official Ealing Summer Festivals website still presents its 2026 programme at Walpole Park and does not publish 2027 dates. Do not roll forward 2026 Comedy, Jazz, Blues, Beer or other festival dates. The official FAQ gives general 2026 event timing patterns but those are not a 2027 schedule. Keep Ealing Summer Festivals as a high-priority late-announcement watch.
+
+Sources: [Pitzhanger — current and upcoming exhibitions](https://www.pitzhanger.org.uk/whats-on/exhibitions/), [Many Stories](https://www.pitzhanger.org.uk/whatson/many-stories/), [Paula Rego: Nursery Rhymes](https://www.pitzhanger.org.uk/whatson/paula-rego/), [Ealing Summer Festivals — official site](https://ealingsummerfestivals.com/), [Ealing Summer Festivals FAQ](https://ealingsummerfestivals.com/faqs/).
+
+### 39.3 Westminster — council market pages provide a more complete neighbourhood market map
+
+Westminster City Council's current market pages identify six council-licensed street markets and privately run farmers' markets. This pass reviewed the individual neighbourhood descriptions and trading patterns:
+- **Berwick Street, Soho W1** — Monday–Saturday, 08:00–18:00; traditional produce, flowers, coffee, dairy and takeaway food.
+- **Church Street, Marylebone NW8** — Monday–Saturday, 08:00–18:00; broad fresh-food and household market, including the Lisson Grove antiques quarter.
+- **Maida Hill W9** — Friday and Saturday, 08:00–18:00; food, art/craft, clothing and community-market offer following public-realm improvement works.
+- **Rupert Street, Soho W1** — Monday–Saturday, 15:00–22:00; themed days include artisan food/drink/gifts on Wednesday, vintage fashion on Friday, and arts/crafts/jewellery on Saturday. The Council warns themes can change with trader interest.
+- **Strutton Ground SW1** — Monday–Friday, 08:00–18:00; weekday food, coffee, books, jewellery and clothing.
+- **Tachbrook Street, Pimlico SW1** — Monday–Saturday, 08:00–18:00; produce, fish/butchery, household goods and hot food.
+- **Marylebone Farmers' Market** — Sunday, 10:00–14:00.
+- **Pimlico Farmers' Market** — Saturday, 09:00–13:00.
+
+These are standing market patterns, not one-off 2027 event dates; no dates have been calculated from weekday recurrence. The Council's market newsletter archive is a potential source for special editions and temporary activations. Its June 2026 licensing committee report on 2027 street-trading fees is a regulatory/operational document, not evidence of additional event dates.
+
+Sources: [Westminster Council — markets overview](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster), [Berwick Street](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1), [Church Street](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/church-street-nw8), [Maida Hill](https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9), [Rupert Street](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1), [Strutton Ground](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1), [Tachbrook Street](https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1), [Privately run markets](https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/privately-run-markets).
+
+### 39.4 Thirty-fourth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Hounslow / Brentford | Foodies Festival, Syon Park, 29–31 May 2027; daily hours published; artisan market, street food and family programme | Strong date-specific public festival candidate; organiser page is primary; check catalogue duplicates |
+| Ealing | Many Stories, Pitzhanger, 6 May–8 August 2027 | Date-confirmed major exhibition; adjacent-scope, not a market/fair |
+| Ealing | Paula Rego: Nursery Rhymes, Pitzhanger, 6 May–8 August 2027 | Date-confirmed exhibition; adjacent-scope, not a market/fair |
+| Ealing | Ealing Summer Festivals at Walpole Park | 2027 dates not published; monitor official organiser; do not infer from 2026 |
+| Westminster | Berwick Street, Church Street, Maida Hill, Rupert Street, Strutton Ground and Tachbrook Street markets | Council-confirmed permanent market network; no individual 2027 one-off dates inferred |
+| Westminster | Marylebone and Pimlico Farmers' Markets | Council-confirmed weekly market sources; no individual 2027 dates generated |
+
+This pass adds one high-confidence food-festival candidate and two substantial exhibition records, and improves the Westminster market-source map. It also confirms that Ealing Summer Festivals remains an announcement gap. No calendar data or application code changed.
