@@ -878,7 +878,7 @@ The [Ealing Book Festival's official website](https://ealingbookfestival.com/) c
 
 This upgrades the earlier Ealing Book Festival candidate from secondary local-press evidence to date-specific primary-source evidence. The current 2027 calendar and event catalogue were checked; neither contains an Ealing Book Festival entry.
 
-**Assessment:** a strong date-confirmed public cultural-festival candidate for Ealing. It includes talks, discussions, workshops, family activities and a local-author showcase. It is not a market or fair, so its fit with the current six-category taxonomy should be reviewed explicitly rather than forcing it into an inaccurate category. The main festival dates are confirmed; individual event dates/times and the Southall Children's Day programme still await publication. [Organiser news release, 22 October 2026](https://ealingbookfestival.com/news-release-20-february-2026) (the current news index identifies the 22 October 2026 announcement; use the live festival homepage/FAQ as the date authority).
+**Assessment:** a strong date-confirmed public cultural-festival candidate for Ealing. It includes talks, discussions, workshops, family activities and a local-author showcase. It is not a market or fair, so its fit with the current six-category taxonomy should be reviewed explicitly rather than forcing it into an inaccurate category. The main festival dates are confirmed; individual event dates/times and the Southall Children's Day programme still await publication. The organiser's [news index](https://ealingbookfestival.com/news) dates the 2027 announcement to 22 October 2026; use the live festival homepage and FAQ as the date authorities.
 
 ### 21.2 Hanwell — correct the earlier Carnival date interpretation
 
