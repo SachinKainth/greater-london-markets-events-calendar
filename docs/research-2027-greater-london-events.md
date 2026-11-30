@@ -2717,3 +2717,60 @@ Sources: [Serendipity Arts — official London 2027 announcement](https://serend
 | Kensington and Chelsea — Chelsea | Chelsea Arts Festival, September 2027 | Seasonal return confirmed by organiser; exact dates and full programme not yet established |
 
 This fiftieth pass adds Serendipity Arts Festival London as a new confirmed-date candidate, while explicitly separating it from the overlapping Great Exhibition Road Festival and refreshing several existing city-wide programme leads. No calendar data or application code has been changed.
+
+
+## 56. Targeted fifty-first-pass findings — Telegraph Hill and Brockley 2027 programmes
+
+### 56.1 Lewisham — Telegraph Hill Festival confirmed for 6–21 March 2027
+
+The festival's own homepage confirms **Telegraph Hill Festival, 6–21 March 2027**, centred on Telegraph Hill, SE14. The organiser says it is now accepting submissions for the 2027 programme. Its about page describes a 16-day, voluntary, community-led festival of local talent, promoting artists, makers, creators and community groups, with events hosted by local venues and organisations. The festival is self-funding and receives no public funding; the detailed programme is not yet listed on its events page.
+
+This is a new, date-specific neighbourhood festival candidate for Lewisham. Its broad programme may include arts, performances, makers and community events; do not invent the programme, venue list, hours or free/ticketed status before individual event records are published.
+
+Sources: [Telegraph Hill Festival — 2027 dates and event submissions](https://www.telegraphhillfestival.org.uk/), [About the festival — scope, structure and funding](https://www.telegraphhillfestival.org.uk/about/), [Events page — programme status](https://www.telegraphhillfestival.org.uk/events/).
+
+### 56.2 Lewisham — Telegraph Hill Open Studios, 20–21 March 2027
+
+The organiser's dedicated Open Studios page states that **Open Studios will run on 20–21 March 2027**, within the main festival's 6–21 March dates. It says an artist map will be added, but no individual studio event records currently have valid dates on the page. The page is therefore date-specific evidence for the two-day Open Studios programme, but not yet a complete visitor itinerary.
+
+Record this as a distinct named programme strand under the Telegraph Hill Festival, not as a separate unrelated festival. It is particularly relevant to the calendar's makers/open-studios remit. Follow up for participating artists, addresses, public opening hours, accessibility and any booking requirements once the map and individual listings appear.
+
+Source: [Telegraph Hill Festival — Open Studios 2027](https://www.telegraphhillfestival.org.uk/open-studios/).
+
+### 56.3 Lewisham — Brockley Max confirms 4–12 June 2027, with material delivery caveats
+
+Brockley Max's organiser-published article, dated **13 October 2026**, states that the next festival will take place **Friday 4 June to Saturday 12 June 2027**. The organiser says the 2027 festival will look quite different, following changes to the organising team and financial challenges. It is seeking fundraising, sponsors, volunteers and community collaboration. The article specifically confirms that **Folk In The Garden at the Wickham Arms will return in 2027**, but does not provide a date for that strand.
+
+This upgrades Brockley Max from the earlier cross-London expected-date lead to an organiser-confirmed date window. It is a nine-day, multi-event community arts festival, rather than a single fair. The financial and organisational caveats matter: preserve the date confirmation, but do not assume that the 2026 scale (roughly 100 events) or every 2026 venue/strand will recur. Individual event dates, the public programme, opening hours and trader opportunities remain to be published.
+
+Sources: [Brockley Max — 13 October 2026 organiser update and 2027 dates](https://brockleymax.co.uk/2026/10/cartoons-kids-ceilidh-and-festive-frolics-brockley-maxs-autumn-events-schedule/), [Brockley Max — 15 August 2026 organiser update on 2027 transition and Folk In The Garden](https://brockleymax.co.uk/2026/08/magnificent-memories-of-brockley-max/).
+
+### 56.4 Beckenham Place Park — borough attribution clarified for the vintage-market portfolio
+
+The So Last Century trader page continues to list its 2027 **Vintage Market at the Mansion** dates at Beckenham Place Park: **29 March, 3 May, 31 May, 18 July and 30 August**. It also lists a 7 March Goldsmiths fair, a 20 June Dulwich Picture Gallery summer vintage market, and a 16–17 October St Dunstan's College vintage fair. These dates were already recorded in section 17.3; this pass does not create duplicate candidates or claim new public opening times.
+
+The earlier report correctly flagged the BR3 postcode and park-boundary issue, but the event venue is the Mansion. Lewisham Council's own conservation-area page states that the conservation area focuses on the Grade II* listed Beckenham Place mansion and associated parkland. The Council also describes the park as its largest green space, and its official markets page lists the Sunday Food & Farmers Market at Beckenham Place Park. This supports attributing the Mansion event to **Lewisham** for borough-level calendar purposes, notwithstanding the Beckenham postal address and the park's historic boundary complexities. The park itself spans a large area; use the actual event footprint if future evidence places a market outside the Mansion grounds.
+
+Sources: [So Last Century — 2027 trader/event dates](https://www.solastcenturyfair.co.uk/traders), [Lewisham Council — Beckenham Place Park conservation area and Mansion](https://lewisham.gov.uk/myservices/planning/conservation/conservation-areas/beckenham-place-park-conservation-area), [Lewisham Council — Beckenham Place Park](https://lewisham.gov.uk/inmyarea/regeneration/improvements-to-parks/beckenhamplacepark/progress-updates), [Lewisham Council — markets directory](https://lewisham.gov.uk/inmyarea/markets/deptford-markets).
+
+### 56.5 Other local-festival leads checked — not promoted to confirmed candidates
+
+- **Park Rock Lewisham:** a trader-discovery directory lists an expected June 2027 event, but the Park Live organiser's currently available information does not provide a specific Lewisham date or location. Keep it as a lead only; do not confuse it with the confirmed Park Rock Richmond and Park Rock Bexleyheath editions.
+- **Penge Festival:** the organiser's public site still describes the 2026 festival; Bromley Council's Penge Partners directory confirms the annual May/June festival history but is an old 2022 record. No 2027 date has been confirmed by the organiser.
+- **Bermondsey Street Festival:** Southwark Council's contributed listing and the festival's own homepage still relate to the 19 September 2026 edition. Third-party trader listings say September 2027 is expected, but the organiser has not announced a 2027 date. Do not carry forward the 2026 date.
+
+Sources: [Park Rock Lewisham — Event Traders lead](https://eventtraders.co.uk/events/park-rock-lewisham/), [Park Live organiser](https://parkliveuk.com/), [Penge Festival](https://www.pengefestival.org/), [Bromley Council — Penge Partners](https://www.bromley.gov.uk/directory-record/6098/penge-partners), [Bermondsey Street Festival — organiser](https://bermondseystreetfestival.com/), [Southwark Council — contributed festival listing](https://www.southwark.gov.uk/southwark-presents/bermondsey-street-festival-0).
+
+### 56.6 Fifty-first-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Lewisham — Telegraph Hill, SE14 | Telegraph Hill Festival, 6–21 March 2027 | New organiser-confirmed 16-day community arts festival; programme not yet listed; self-funded delivery caveat |
+| Lewisham — Telegraph Hill, SE14 | Telegraph Hill Open Studios, 20–21 March 2027 | New organiser-confirmed two-day programme strand; artist map and individual visitor details pending |
+| Lewisham — Brockley | Brockley Max, 4–12 June 2027 | Earlier expected-date lead upgraded to organiser-confirmed date window; programme and delivery scale subject to funding/team changes |
+| Lewisham — Beckenham Place Park Mansion | So Last Century Vintage Market at the Mansion, 29 March, 3 May, 31 May, 18 July and 30 August | Existing candidates; official council evidence supports Lewisham borough attribution for the Mansion site; do not infer visitor hours |
+| Lewisham / borough-wide | Park Rock Lewisham, expected June 2027 | Third-party trader lead only; no exact date/location confirmation |
+| Bromley — Penge | Penge Festival | Annual May/June source network; no 2027 organiser confirmation |
+| Southwark — Bermondsey | Bermondsey Street Festival | 2026 edition verified; 2027 date remains unannounced |
+
+This fifty-first pass adds two date-specific Telegraph Hill programme candidates and upgrades Brockley Max's 2027 date window from an expected lead to an organiser-confirmed announcement. It also resolves the borough attribution for the Beckenham Place Park Mansion vintage-market series and keeps other annual-festival leads appropriately provisional. No calendar data or application code has been changed.
