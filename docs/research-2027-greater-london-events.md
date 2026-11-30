@@ -3358,3 +3358,55 @@ Source: [Chiswick Regatta — official 2027 event page](https://www.chiswickrega
 | Hounslow — Chiswick | Chiswick Regatta, 1 May 2027 | Excluded as standalone sporting competition outside current market/fair/exhibition/festival scope |
 
 This pass adds one date-specific public open-studios event and one month-only art-fair lead, while materially improving the reliability of the New Addington Carnival record by exposing its funding risk. No calendar data or application code has been changed.
+
+
+### 58.19 Sixty-fourth discovery pass — West London open studios, Crouch End art trail and Peckham ceramics market
+
+This pass focuses on small artist-led programmes and specialist maker markets, checking organiser-owned 2027 pages rather than relying on broad event directories.
+
+#### Hounslow and Hammersmith & Fulham — Artists at Home: West London open studios, 18–20 June 2027
+
+The organiser's official website now publishes the **Artists at Home 2027** weekend across Chiswick, Hammersmith and Shepherd's Bush:
+
+- **Friday 18 June:** 18:00–21:00.
+- **Saturday 19 June:** 11:00–18:00.
+- **Sunday 20 June:** 11:00–18:00.
+
+The scheme has run since 1973. Artists open homes, flats and studios to visitors, showing paintings, glass, ceramics, printmaking, sculpture, photography, textiles and jewellery. The organiser's visitor page says the studios are spread across approximately three square miles in West London; the artist area map and individual studio list should be checked closer to the event. This is a new, organiser-confirmed, multi-neighbourhood open-studios candidate, spanning Chiswick (Hounslow) and Hammersmith / Shepherd's Bush (Hammersmith & Fulham). Do not assign every participating address to a single borough; venue-level borough attribution should follow the published 2027 trail map.
+
+Sources: [Artists at Home — official homepage](https://www.artistsathome.co.uk/); [about and 2027 dates](https://www.artistsathome.co.uk/p/189/about-us); [plan your visit — exact opening times and area](https://www.artistsathome.co.uk/p/122/plan-your-visit); [event description](https://www.artistsathome.co.uk/p/124/the-event).
+
+#### Haringey — Crouch End Open Studios 2027: art trail and group exhibition
+
+Crouch End Open Studios' official homepage and dedicated 2027 artist application page confirm the **Art Trail on Saturday 15 and Sunday 16 May 2027**, alongside a Crouch End Open Studios group exhibition. Applications close **Tuesday 8 December 2026**; artist selection is expected before the end of December. The event invites artists working in ceramics, sculpture, film, performance, installation, textiles and other visual disciplines. Its about page says the annual event attracts thousands of visitors and includes both established and emerging artists.
+
+This is a new, date-specific Haringey public art-trail candidate. The 2027 participating artist list, studio/venue addresses, visitor opening hours and group-show dates are not yet published; the previous year's 59 artists / 40 venues / free entry are historical context only and must not be represented as confirmed 2027 quantities or access terms.
+
+Sources: [Crouch End Open Studios — official homepage](https://crouchendopenstudios.org.uk/); [2027 application and Art Trail dates](https://crouchendopenstudios.org.uk/apply-ceos-2027/); [organiser about page](https://crouchendopenstudios.org.uk/about/); [official events page](https://crouchendopenstudios.org.uk/events/).
+
+#### Southwark — Independent Ceramics Market, Peckham: Valentine's edition, 14 February 2027
+
+The Independent Ceramics Market's own website lists a **Valentine's Edition on Sunday 14 February, 11:00–17:00, in Peckham**, alongside additional September and December 2027 market dates. The corresponding Eventbrite listing, under the Hackney Flea Market organiser account, identifies the venue as **Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN**, gives the same 11:00–17:00 opening hours, and states £2 entry. It describes a market of more than 150 established and early-career ceramic artists selling contemporary ceramic work directly to visitors. The organiser's site describes an open-submission model and accessible, dog-friendly venues.
+
+This is a new specialist maker-market candidate for Southwark. The official website's event listing does not show a year alongside each date in the page extract, so the 2027 year and exact venue are cross-supported by the dated Eventbrite listing rather than the organiser page alone. Keep the Eventbrite event and organiser-owned site together in the source register; verify the ticket page and venue details again nearer the event.
+
+Sources: [Independent Ceramics Market — official organiser site](https://independentceramicsmarket.com/); [Eventbrite — 14 February 2027, venue, hours and admission](https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588); [This Thing With Ceramics — independent event-directory cross-check](https://www.thisthingwithceramics.co.uk/ceramics-events-uk?category=London).
+
+#### Waltham Forest — William Morris Design Line: September 2027 return
+
+The William Morris Design Line's official about page says the Walthamstow design route will return in **September 2027** with the theme **Hope**. The route runs from Wood Street along Forest Road to Blackhorse Lane, with William Morris Gallery near its midpoint. The programme is intended to include work made by local people, supported by an open call and microgrants of £100, £250 and £500; it is free to visit and open to makers, venues and residents along the route. The page does not yet publish exact dates, a programme, opening hours or the 2027 participating venues.
+
+This is a new month-only Waltham Forest creative-public-programme lead, not yet a date-specific market or festival listing. Its 2020–2026 history includes murals, workshops, street-art tours, open studios and commissions as part of the London Design Festival design district. The 2027 programme may contain several distinct public activities; only visitor-facing events with confirmed dates and public access should later become calendar records. Do not assume it runs on all dates of London Design Festival.
+
+Source: [William Morris Design Line — official 2027 return announcement](https://www.wmdesignline.com/about).
+
+#### Pass 64 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Hounslow — Chiswick; Hammersmith & Fulham — Hammersmith and Shepherd's Bush | Artists at Home, 18–20 June 2027; Fri 18–21, Sat/Sun 11–18 | New organiser-confirmed, multi-borough open-studios event; individual studio list/map pending |
+| Haringey — Crouch End | Crouch End Open Studios Art Trail, 15–16 May 2027, with group exhibition | New organiser-confirmed date-specific art-trail candidate; 2027 artists, venues, hours and exhibition dates pending |
+| Southwark — Peckham | Independent Ceramics Market Valentine's edition, 14 February 2027, 11–17, Unit 8 Copeland Park, £2 | New specialist ceramics-market candidate; date/venue cross-checked between organiser and ticketing listing |
+| Waltham Forest — Walthamstow | William Morris Design Line returns September 2027, theme Hope, free public route | New month-only creative-programme lead; exact dates and public programme pending |
+
+This pass adds three date-specific public-facing artist/maker events and one month-only design-programme lead. It deliberately does not promote the unannounced artist/venue lists or historical opening patterns to confirmed 2027 details. No calendar data or application code has been changed.
