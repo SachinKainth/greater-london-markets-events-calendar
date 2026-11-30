@@ -1285,10 +1285,10 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 | Bromley | Dedicated sweep; partial | Charter, Orpington, Penge, Chislehurst, Keston and Beckenham Place Mansion; continue smaller fairs. |
 | Camden | Dedicated sweep; substantial | Council and private markets mapped; verify specialist programmes and seasonal dates. |
 | Croydon | Dedicated sweep; unresolved | Clocktower recurrence conflicts; verify North End visiting markets and pop-ups. |
-| Ealing | Initial and cross-borough coverage; partial | Ealing Farmers' Market, Horsenden and wider event leads; needs a dedicated borough inventory. |
+| Ealing | Dedicated sweep; substantial but partial | Acton, Ealing Broadway, Southall, Hanwell and Greenford markets/fairs; resolve venue and schedule conflicts and continue Northolt/Perivale discovery. |
 | Enfield | Dedicated sweep; partial | Charter Market and council event leads; continue independent and outer-neighbourhood coverage. |
 | Greenwich | Dedicated sweep; substantial | Council/private directory and multiple recurring programmes; verify vintage-market schedule. |
-| Hackney | **Not yet covered to dedicated-sweep standard** | Priority gap: council street markets, Broadway Market, Ridley Road, Chatsworth Road, Netil, Columbia Road boundary/overlap, weekend makers and antiques events. |
+| Hackney | Dedicated sweep; partial | Council-operated and private-market inventory added; continue independent-market, operator-schedule and dated-event validation. |
 | Hammersmith and Fulham | Dedicated sweep; partial | North End Road, Lyric Square, Wood Lane, Fulham Farmers' Market; verify other neighbourhood events and stale Parsons Green lead. |
 | Haringey | Dedicated sweep; partial | Council strategy and Seven Sisters; current operator/schedules for Tottenham Green, Myddleton Road and Muswell Hill unresolved. |
 | Harrow | Dedicated sweep; partial | Greenhill Place and Headstone Manor; verify Harrow Gateway and independent dates. |
@@ -1298,7 +1298,7 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 | Islington | Dedicated sweep; substantial | Council inventory includes multiple street, indoor and school markets; verify private market changes. |
 | Kensington and Chelsea | Dedicated sweep; substantial | Portobello/Golborne and specialist markets; verify independent schedules and Sunday exceptions. |
 | Kingston upon Thames | Dedicated sweep; partial | Ancient Market, Christmas Market and Frost Fair; track temporary post-fire stall recovery. |
-| Lambeth | **Not yet covered to dedicated-sweep standard** | Priority gap: Brixton, Lower Marsh, Herne Hill, Venn Street, Streatham, West Norwood, community and seasonal makers markets. |
+| Lambeth | Dedicated sweep; partial | Council market inventory added; continue independent operators, venue hours and dated seasonal programmes. |
 | Lewisham | Dedicated sweep; substantial | Council directory plus Brockley, Telegraph Hill, Horniman and other independent markets; verify 2027 dates. |
 | Merton | Dedicated sweep; partial | Mitcham, Morden and independent venues; confirm operator recurrence and market identity. |
 | Newham | Dedicated sweep; substantial | Seven current council programmes plus Flea London; historic sites require status checks. |
@@ -1308,25 +1308,23 @@ This is a coverage-of-research matrix, not a claim that every market in each bor
 | Sutton | Dedicated sweep; partial | Sutton, Wallington and Carshalton fairs; confirm annual dates and additional community events. |
 | Tower Hamlets | Dedicated sweep; substantial | Ten council designations plus independent indoor and farm markets; resolve proposed schedule changes. |
 | Waltham Forest | Dedicated sweep; partial | Walthamstow, Lloyd Park and Wood Street; verify Sunday Social and independent pop-ups. |
-| Wandsworth | **Not yet covered to dedicated-sweep standard** | Priority gap: Tooting, Balham, Battersea, Wandsworth Town, Putney, Southfields and farmers'/community markets. |
+| Wandsworth | Dedicated sweep; substantial but partial | Council street markets, Tooting covered markets, farmers', community, wholesale and seasonal fairs researched; Southfields and residual pop-ups remain. |
 | Westminster | Dedicated sweep; substantial | Council street markets and farmers' markets; verify independent and seasonal programmes. |
-| City of London (separate) | **Not yet covered to dedicated-sweep standard** | Priority gap: Leadenhall, Billingsgate, Smithfield transition/status, New Spitalfields (boundary/location verification), Carter Lane and Guildhall-area seasonal events. |
+| City of London (separate) | Initial evidence; incomplete | Smithfield and Billingsgate schedules/relocation status researched; Leadenhall, Carter Lane, Guildhall and full specialist inventory remain. |
 
 ### Coverage totals and interpretation
 
 - Dedicated borough-specific sweep sections/source-register passes: 30 of 32 boroughs.
-- Boroughs with initial or cross-borough evidence but no dedicated sweep: Ealing and Southwark.
-- Boroughs not yet covered to dedicated-sweep standard: Hackney, Lambeth and Wandsworth.
-- City of London is tracked separately and remains a dedicated research gap.
+- Boroughs with initial or cross-borough evidence but no dedicated sweep: Southwark only.
+- No borough among the 32 remains without a dedicated-sweep section, although all retain residual source and date-validation gaps.
+- City of London is tracked separately and has initial wholesale-market/status evidence but still needs a dedicated full inventory.
 - These counts describe the report's research structure, not market completeness or event-data readiness. Even “substantial” boroughs retain unresolved sources, recurrence checks and annual-date work.
 
 ### Recommended next research order
 
-1. **Hackney** — high-density independent and specialist market ecosystem; also resolve Columbia Road's borough/location context without duplicating the Tower Hamlets record.
-2. **Lambeth** — multiple established neighbourhood markets and community programmes.
-3. **Wandsworth** — broad geographic spread with several distinct town-centre and farmers' markets.
-4. **City of London** — separate administrative area with wholesale, historic and specialist markets; verify operational changes and relocations carefully.
-5. **Ealing and Southwark dedicated inventories** — convert cross-borough mentions into full source-register coverage.
+1. **Southwark dedicated inventory** — convert existing Bermondsey and cross-borough leads into a full borough source register.
+2. **City of London** — complete the separate administrative-area inventory, especially Leadenhall, Carter Lane, Guildhall and seasonal programmes.
+3. **Hackney, Lambeth and Wandsworth follow-up** — deepen independent-market, dated-event and operator-schedule validation; their dedicated sweeps are present but remain partial.
 
 ### Audit limitations
 
@@ -1464,3 +1462,61 @@ Sources: [Tooting Market — official contact and opening times](https://tooting
 5. **Wholesale customer hours are first-class schedule data.** New Covent Garden Flower and Fruit/Vegetable markets have different overnight opening windows; public/customer access is not equivalent to general leisure-market opening.
 6. **Seasonal and one-off markets need explicit dated editions.** Rookery Christmas Fair, Salad Days, Putney Wharf and the Decorative Fair should be date-bounded records, not recurrence guesses.
 7. **Borough-wide completeness still has gaps.** This pass has not fully audited Tooting's smaller pop-ups, Southfields, Wandsworth Common, Battersea Power Station seasonal events, school/church fairs or every local business-district event calendar. The borough should be marked “dedicated sweep — substantial, residual local discovery outstanding,” not “complete.”
+
+
+## 22. Dedicated borough sweep: Ealing
+
+Research checked 30 November 2026. This pass converts Ealing from cross-borough mentions to a dedicated inventory spanning Acton, Ealing Broadway/West Ealing, Southall, Hanwell, Greenford, Northolt and Perivale. Public information is fragmented across the council, Ealing Culture, market operators, BIDs, venues and community publishers.
+
+### Standing and recurring markets
+
+| Market / programme | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Acton Market, The Mount, King Street W3 9NW | Official operator says Wednesday–Saturday, 10:00–16:30; operated by Action West London as a social enterprise for 20+ years, with food, fresh produce, fashion and homeware traders. | Primary operator source. A later paragraph on the same page says Wednesday–Friday, so Saturday needs direct recheck. Winter closure usually late December to late January; weather closures possible. |
+| Southall Market, Uxbridge Road opposite North Road | Ealing Council says Tuesday, Wednesday and Friday, with Saturday the busiest day; food, clothing and electronics. | Primary council visitor source. Older 2014–19 council strategy says Wednesday, Friday and Saturday, with trader hours Wed 07:00–14:00, Fri 07:00–13:00, Saturday all day; privately operated, 50 pitches and around 25 average traders. Conflicting days mean no automated recurrence until manager confirmation. Historical pitch count/hours are not current. |
+| Ealing Farmers' Market, Leeland Road / The Avenue, West Ealing W13 | London Farmers' Markets says every Saturday 09:00–13:00, established September 2001, and headline says returned to Leeland Road. A 2026 anniversary report and directory identify The Avenue, W13 8PH. | Primary operator confirms weekly recurrence; exact current pitch location is inconsistent across sources. Verify coordinates/entrance and preserve previous location as an alias/history. |
+| Ealing Record Fair, Christ the Saviour Parish Church Hall, New Broadway W5 2XA | Organiser describes an almost-monthly collectors' fair with extra December dates, free entry and ~25 tables. Published 2027 dates: 13 Feb, 13 Mar, 24 Apr, 15 May, 12 Jun, 24 Jul, 21 Aug, 18 Sep, 30 Oct, 20 Nov, 11 Dec and 18 Dec. | Direct organiser source. Main page says 10:00–17:00; About page says 09:00–17:00. Preserve date list but flag door time unresolved. Specialist record/vinyl fair, not a general antiques fair. |
+| Unity & Diversity Pop-Ups, Hanwell Community Centre, Westcott Crescent W7 1PD | Ealing Culture lists 24 Oct, 21 Nov and 5 Dec 2026, 12:00–16:00, free; each has a different community theme and mix of stalls/services. | Council-backed culture calendar and organiser booking pages. Dated editions verified; do not infer monthly 2027 recurrence. |
+| The Wandering Fox Market, South Ealing Cemetery, South Ealing Road W5 4RH | Ealing Culture lists artists, makers and vintage traders, including 31 Oct and 12 Dec 2026 from 11:00. | Dated council culture listings; organiser social account linked. No stable recurrence/end time verified. Market uses Magnolia Lawn, Main Drive and disused chapel. |
+| Greenford Quay Street Food Saturdays / seasonal markets, Tillermans Court and Grenan Square UB6 0FP | Venue describes a monthly summer Street Food Saturdays series curated by Trash & Treasure. Venue archive lists a Festive Street Food & Artisan Market on 30 Nov, 12:00–17:00, and other Christmas food/gift editions. | Primary venue evidence. Summer page has no durable annual schedule; create dated instances only when announced. |
+| Northfields Night Market, Northfields area | Ealing Culture craft archive lists a curated West London Creatives pop-up on 14 November 2026 from 14:30. | Council calendar discovery lead; venue address and future dates not confirmed in captured listing. Seek organiser confirmation. |
+| Northolt monthly indoor table-top market, SKLPC Community Centre and Sports Ground, India Gardens UB5 6RE | Ealing planning committee report (2011) approved continued use for a monthly indoor second-hand table-top sale, maximum 12/year, public hours 08:00–13:00. | Historical planning permission only. No current 2026/27 operator schedule found; do not include as active without fresh confirmation. |
+| Greenford Community Market, Greenford High Street / Ruislip Road | Ealing's 2018 Retail and Town Centres Study describes a monthly event on the last Saturday, 11:00–16:00, near Greggs and Iceland. | Historical council-commissioned study; current operation not verified. Dormant discovery lead, not live recurrence. |
+
+Sources: [Acton Market](https://www.actonmarket.co.uk/); [Ealing Council — Southall](https://www.ealing.gov.uk/info/201143/tourism/95/southall); [Ealing Council Markets Strategy 2014–19](https://ealing.moderngov.co.uk/Data/Cabinet/201406171900/Agenda/Item%2021%20-%20Appendix%201.pdf#page=26); [London Farmers' Markets — Ealing](https://www.lfm.org.uk/markets/ealing/); [Ealing Farmers' Market 25th anniversary report](https://www.ealing.news/food-drink/ealing-farmers-market-celebrates-25th-anniversary/); [Ealing Record Fair](https://ealingrecordfair.com/); [Ealing Record Fair — about](https://ealingrecordfair.com/about); [Ealing Culture — Unity & Diversity](https://ealingculture.org/event/unity-diversity-spring-pop-ups/); [The Wandering Fox Market](https://ealingculture.org/whatson/the-wandering-fox-market-3/); [Greenford Quay — Street Food Saturdays](https://www.greenfordquay.com/community/street-food-saturdays-a-slice-of-fun); [Greenford Quay — Festive Market](https://www.greenfordquay.com/events/festive-street-food-artisan-market/); [Ealing Culture craft listings](https://ealingculture.org/whatson/category/craft/list/?tribe-bar-date=2026-11-14); [Northolt table-top planning report](https://www.ealing.moderngov.co.uk/Data/Planning%20Committee/20110615/Agenda/07%20-%20SKLPC%20Community%20Centre%20%26%20Sports%20Ground%20-%20Report.pdf#page=1); [Ealing Retail and Town Centres Study](https://www.ealing.gov.uk/download/downloads/id/17372/retail_needs_update_-_boroughwide_review_reduced_size_file.pdf#page=37).
+
+### Dated markets, fairs and community events
+
+| Event / programme | Evidence and schedule | Confidence and caveats |
+|---|---|---|
+| Your Acton Maker's Market, Churchfield Road W3 6AY | Acton BID lists 2026 editions 18 Apr, 20 Jun, 19 Sep and 12 Dec, 10:00–16:30, free, 40+ independent traders. | Primary BID source. Dated editions, not an evergreen recurrence. |
+| Pitzhanger Duck Pond Market, Pitzhanger Manor & Gallery, Ealing Green W5 5EQ | Venue confirms 26 Apr 2026, 10:00–16:00, free; makers, crafts, vintage and street food. | Primary venue source for one edition only; do not infer regular recurrence. |
+| Ealing Broadway Christmas Food Market, Town Square, Ealing Broadway Centre W5 5JY | Opened 28 Nov 2026 and runs until Christmas Eve, with street-food stalls, covered seating, daily 16:00 artificial snow and community performances/cabin on selected dates. | Seasonal multi-day installation, reported by local news; obtain direct centre page for future editions. |
+| Hanwell Methodist Church Winter Craft Market, Church Road W7 1DJ | Seventh edition on 21 Nov 2026, 10:00–15:00, free, 29 stallholders; crafts, jewellery, food and refreshments. | Local community report and event directory; direct church confirmation not located. Do not auto-create 2027 date. |
+| St Thomas the Apostle Christmas Fair, Boston Road, Hanwell | Community report lists 28 Nov 2026, 13:00–16:00, £1 entry, under-11s free. | Dated church/community fair; no 2027 announcement. |
+| Holy Cross Church Christmas Market, Ferrymead Gardens, Greenford UB6 | Ealing Council Greenford Town Team lists 22 Nov 2026, 11:00–15:00. | Council town-team listing; one dated community market. |
+| W3 Winter Fair, North Acton Pavilion / North Acton Playing Fields | 5 Dec 2026, 13:00–16:00, free, with stalls, food, cakes and entertainment. | Local event roundup; seek primary venue/organiser confirmation before treating as verified event data. |
+| North Acton Square food/craft markets and Summer Sessions, Victoria Road W3 | Ealing reporting and Mayor of London's Summer Streets programme confirm funded summer 2026 curated food/craft markets by Standard Markets plus DJ/live-music sessions, ending August 2026. | GLA programme plus local reporting; 2026 seasonal programme only, no 2027 continuation confirmed. |
+
+Sources: [Your Acton BID — Maker's Market](https://www.youractonbid.co.uk/your-acton-makers-market/); [Pitzhanger — Duck Pond Market](https://www.pitzhanger.org.uk/whatson/duck-pond-market/); [Ealing Broadway Christmas food market](https://www.ealing.news/business/christmas-food-market-returns-to-ealing-broadway-shopping-centre/); [Hanwell community reports](https://hanwell.org.uk/news/?topic=education); [Hanwell Winter Craft Market listing](https://www.stallfinder.com/event/7th-winter-craft-market-hanwell-london-w7/262862/); [Greenford Town Team activities](https://dosomethinggood.ealing.gov.uk/your-voice-your-town/greenford-town-team-meetings-activities/); [Christmas in Ealing 2026 roundup](https://www.jauntout.com/christmas/ealing/); [Mayor of London — Summer Streets 2026](https://www.london.gov.uk/programmes-strategies/arts-and-culture/supporting-london-night/summer-streets-fund/summer-streets-fund-projects); [North Acton Square summer events](https://www.ealing.news/news/north-acton-square-to-host-summer-events/).
+
+### Borough-specific findings and data implications
+
+1. Acton has two distinct layers: a standing weekday market and a separately organised Maker's Market street event.
+2. Ealing Farmers' Market requires venue-history handling: the organiser's page says Leeland Road, while 2026 coverage and a directory say The Avenue. Verify the current pitch coordinates and retain the former location as history/alias.
+3. Southall Market has conflicting council schedules; direct manager confirmation is required before recurrence generation.
+4. Ealing Record Fair has 12 published 2027 dates, but organiser pages disagree on opening time.
+5. Hanwell's small community markets are exposed through local journalism and Ealing Culture rather than a single market directory.
+6. Greenford Quay has recurring summer and seasonal activity, but no verified permanent weekly market. Old Greenford Community Market and Northolt table-top sale are historical leads only.
+7. Northolt and Perivale remain thinly evidenced. No current standing market was confirmed in Perivale or Northolt; the 2011 table-top planning permission is not evidence of present operation.
+8. Ealing Culture is a useful discovery index across the borough's towns, but individual listings still need organiser/date/venue verification.
+
+### Ealing residual research gaps
+
+- Reconcile Southall Market's current days with its market manager.
+- Confirm Ealing Farmers' Market exact pitch location and Record Fair opening time.
+- Verify whether Dickens Yard has an actual weekly artisan market; current evidence found was a visitor-guide claim, not a current organiser calendar.
+- Confirm Northfields Night Market venue and future dates with West London Creatives.
+- Recheck Greenford Quay 2027 summer and Christmas programmes when published.
+- Ask the Northolt SKLPC venue whether the monthly table-top sale remains active.
+- Revisit Perivale, Greenford and Northolt community venues, schools, churches and town teams as 2027 calendars emerge.
