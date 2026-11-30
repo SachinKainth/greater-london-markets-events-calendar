@@ -3019,3 +3019,91 @@ Sources:
 5. **Recurrence and dated instances remain separate.** Ruislip Duck Pond's first/third-Sunday rule is organiser-published, but no complete 2027 date list was captured in this pass; do not manufacture dated instances.
 
 Research only: no application code or live calendar event data changed.
+
+
+---
+
+## Further borough market inventory audit — Waltham Forest, Newham, Redbridge and Hounslow (30 November 2026)
+
+### Waltham Forest: council directory exposes several distinct market series
+
+Waltham Forest Council's local-markets directory lists Walthamstow Market, Lloyd Park Market, Walthamstow Farmers' Market, Wood Street Indoor Market and Walthamstow Sunday Social Market, plus other flea-market and pop-up vintage formats. These are not all the same market and should be modelled separately.
+
+| Market / series | Location | Recurrence and hours | Evidence / notes |
+|---|---|---|---|
+| Walthamstow Market | Walthamstow High Street, E17 | Tuesday–Friday 08:00–17:00; Saturday 08:00–17:30 | Council page last updated 5 June 2026; closed Monday and Sunday. General street market, food, clothing and household goods. |
+| Walthamstow Farmers' Market | Town Square, top of High Street, E17 7JN | Sunday 10:00–14:00 | Council says 20+ stalls; fresh produce, pasta, eggs, honey, preserves, vegetables, cheese, poultry and plants. |
+| Lloyd Park Market | Forest Road, E17 4PP | Saturday 10:00–16:00; Sunday 10:00–16:00, hot-food stalls only | Council says around 30 food stalls on Saturday; Sunday offer is specifically hot food only. |
+| Walthamstow Sunday Social Market | Walthamstow High Street, E17 7JY | Sunday 10:00–16:00 | Council describes street food, community entertainment and local brands. Page last updated January 2026; next review date September 2026, so reconfirm current operation before promoting as live. |
+| Wood Street Indoor Market | Wood Street, Walthamstow | Not captured in this pass | Council directory confirms it as a separate established market; obtain current days/hours from operator before publishing. |
+
+The borough's visitor-facing market pages are particularly valuable because they distinguish Sunday markets from the Tuesday–Saturday main street market, and specify the Lloyd Park Sunday hot-food-only limitation. The market directory also mentions additional flea markets and pop-up vintage fairs without a complete current schedule; treat these as discovery leads, not dated calendar instances.
+
+Sources:
+- [Waltham Forest Council — Local markets directory](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets)
+- [Waltham Forest Council — Walthamstow Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market)
+- [Waltham Forest Council — Walthamstow Farmers' Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market)
+- [Waltham Forest Council — Lloyd Park Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market)
+- [Waltham Forest Council — Walthamstow Sunday Social Market](https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market)
+
+### Newham: council's nine-location inventory and market-specific schedules
+
+Newham Council's market risk assessment identifies nine street-trading locations: Queen's Market, Queen's Square, Stratford Indoor, Stratford Outdoor, The Grove, Woodgrange Road, Pilgrim's Way, Kelland Road and High Street North. The council's public visitor pages provide detailed schedules for some markets, while the risk assessment provides a borough-wide operational inventory and days for others.
+
+| Market / location | Council schedule located | Evidence notes |
+|---|---|---|
+| Queen's Market, Green Street, Upton Park, E13 9BA | Tuesday, Thursday, Friday, Saturday; 09:00–18:00 | Covered market; fresh produce, fish, meat, clothing, jewellery, fabrics, haberdashery and household goods. |
+| Queen's Sunday Market | Sunday; 10:00–16:00 | Separate casual-trader-only Sunday format at Queen's Market; variable second-hand and new goods, produce, clothing, jewellery and fabric. Do not fold into weekday roster. |
+| Queen's Square Market, Green Street, Upton Park | Tuesday–Saturday 09:00–18:00; Sunday 10:00–16:00 | Separate open-air market next to Queen's Market. |
+| Pilgrim's Way Market, East Ham, E6 | Council visitor page says Monday–Sunday, 09:00–18:00; risk assessment says five days Tuesday, Wednesday, Thursday, Friday and Saturday | Explicit source conflict; do not silently reconcile. Council visitor page also describes 13 stalls and produce, crafts, clothing, bedding, footwear and bags. |
+| Stratford Indoor Market | Risk assessment: Monday–Saturday, Sunday casual | Seven-day location including Sunday casual trading; visitor hours not captured in this pass. |
+| Stratford Outdoor Market | Risk assessment: Tuesday–Saturday, Sunday casual | Visitor hours not captured in this pass. |
+| The Grove Market | Risk assessment: Tuesday–Saturday | Visitor hours not captured in this pass. |
+| Woodgrange Road | Risk assessment: Saturday only | Visitor hours and current market title/format need verification. |
+| Kelland Road | Risk assessment: Monday–Saturday | Visitor hours and current market title/format need verification. |
+| High Street North | Risk assessment: Monday–Saturday | Visitor hours and current market title/format need verification. |
+
+The assessment says Newham operates two indoor and seven outdoor locations. Its table includes Sunday casual trading exceptions at several markets; this is not the same as a full permanent Sunday market schedule. The Queen's Sunday Market is explicitly a casual-only format, separate from Queen's Market's permanent weekday trading. The borough inventory should preserve nine location records, with visitor schedule confidence varying by source completeness.
+
+Sources:
+- [Newham Council — Markets directory](https://www.newham.gov.uk/community-parks-leisure/newham-markets)
+- [Newham Council — Queen's Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/3)
+- [Newham Council — Queen's Sunday Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/4)
+- [Newham Council — Queen's Square Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/5)
+- [Newham Council — Pilgrim's Way Market](https://www.newham.gov.uk/community-parks-leisure/newham-markets/2)
+- [Newham Council — Markets and Street Trading Risk Assessment v4](https://www.newham.gov.uk/downloads/file/1946/market-risk-assessment-v4)
+
+### Redbridge: Ilford High Road trial market and monthly farmers' markets
+
+Redbridge Council currently describes an Ilford High Road trial market in the pedestrian area. Its current town-centre events page says the market is open until 18:00 every day except Wednesday; its street-trading licences page and Ilford BID-linked trial-market page specify 09:00–18:00 and Thursday–Tuesday. This aligns on the six trading days, but the council's "every day except Wednesday" statement does not explicitly list opening time. Treat this as a trial market, not as a long-established permanent market, and retain the BID market coordinator as the operational contact.
+
+Redbridge Council also identifies two monthly farmers'/community markets:
+- Wanstead High Street: first Sunday of each month.
+- George Lane, South Woodford: third Sunday of each month.
+Both are operated on the council's behalf by Ace Events Ltd and offer food, craft and plant stalls. The council page includes a special seasonal exception note for Wanstead (additional December date and September date change) but the captured text is tied to a particular annual calendar and must not be projected into 2027 without a fresh schedule.
+
+Sources:
+- [Redbridge Council — Town centre events and busking / Ilford BID market](https://www.redbridge.gov.uk/business/licences-and-permits/town-centre-events-and-busking)
+- [Redbridge Council — Street trading licences](https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences/)
+- [Redbridge Council — Ilford trial market](https://www.redbridge.gov.uk/discover/ilford-trial-market/)
+
+### Hounslow: Brentford Market is evidenced, but exact recurrence requires a fresh operational source
+
+Hounslow Council's Brentford town-centre regeneration page explicitly identifies a Sunday food market at Market Place as part of the town's cultural offer. A separate Hounslow Council pending street-trading application record identifies Brentford Market, Market Place, Brentford, TW8 8EN, with a 4 November 2026 representation deadline. The application material found in this pass is a street-trading application, not by itself proof of a settled recurring public schedule. Record Brentford Market as a council-acknowledged Sunday food-market series, but retain the exact hours, trader roster and recurrence details as requiring current operator confirmation.
+
+The borough's pending applications page also lists Chiswick and other street-trading applications. Pending applications are not approved markets and must not be promoted as confirmed operating events.
+
+Sources:
+- [Hounslow Council — Brentford town-centre regeneration](https://www.hounslow.gov.uk/regeneration/brentford-town-centre-regeneration)
+- [Hounslow Council — Pending street-trading applications](https://www.hounslow.gov.uk/street-market-trading-licensing/pending-street-trading-applications)
+
+### Product and data-quality implications
+
+1. **One borough may have many separate market series and formats.** Waltham Forest and Newham demonstrate why borough market inventory should not collapse all formats into a single "town market".
+2. **Sunday casual trading is a distinct schedule type.** Newham's Queen's Sunday Market and other casual-Sunday exceptions need separate availability rules from permanent weekly trader schedules.
+3. **Market restrictions belong on the date/format.** Lloyd Park's Sunday hot-food-only restriction is not a property of the Saturday produce market.
+4. **Trial status and operator partnerships matter.** Ilford High Road is explicitly a trial market supported by Ilford BID; show trial/validity metadata and the responsible operator/contact.
+5. **Visitor schedule and licensing inventory can disagree.** Newham's Pilgrim's Way page says daily while the risk assessment lists five days; preserve both source assertions and flag for reconciliation.
+6. **A pending street-trading application is not an operating-market confirmation.** Brentford's application is useful evidence, but only the council's regeneration page supports the Sunday food-market identity; detailed schedule needs verification.
+
+Research only: no application code or live calendar event data changed.
