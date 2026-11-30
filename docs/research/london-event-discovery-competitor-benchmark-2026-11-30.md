@@ -3644,3 +3644,39 @@ The Hackney Flea Market organiser's own event calendar publishes a series of 202
 - Source defects in machine-readable event pages must be represented as validation warnings, not silently normalised into plausible dates or hours.
 - Council-hosted event platforms can publish independently contributed listings. Publisher, organiser, operator and licensing authority are separate roles.
 
+
+
+## Southwark and Lambeth council market inventories — 30 November 2026
+
+### Southwark: current Council-run markets and private/community markets
+
+- Southwark Council's current markets landing page separates Council-run markets from private/community-run markets and states that private market operators need a licence for markets with five or more pitches.
+- The current Council-run markets page names five headline destinations: **Deal Porter Square**, **East Street**, **North Cross Road**, **Peckham trading/Rye Lane** and **The Blue Market**. The Blue Market's own page gives a clear current schedule: Monday–Saturday 09:00–17:00, closed Sunday, at 4 Market Place, Southwark Park Road, SE16 3UQ. The other four pages require individual schedule verification; do not infer opening hours from general town-centre or shop hours.
+- The current private/community-run page names Bermondsey Square antiques market, Borough Market, Maltby Street Market and other privately run/community destinations. Borough Market is a food market and is physically in Southwark; do not repeat its historic wholesale-market description from the older 2017 policy as if it were the current retail offer.
+- Southwark's 2017 Markets Policy lists a wider set of Council-licensed weekly markets: East Street, Choumert Road, Highshore Road, London Bridge, Parkstone Road, North Cross Road, The Blue, Albion Street, Atwell Road, Blackwood Street Flower Market, Westmoreland Road and Deal Porter Square. It separately lists privately operated markets licensed by the Council: Bermondsey Square Antiques Market, Camberwell Green Farmers Market, Peckham Square Farmers Market, Druid Street Market and Camberwell Green Food Market. This is a dated policy inventory, not a verified current operating schedule.
+- A later retail background paper (2019) gives another historical inventory: Council-operated East Street, North Cross Road, The Blue, Choumert Road, Deal Porter Square, Peckham Square, Camberwell Green and London Bridge; privately operated/licensed Bermondsey Antiques, Maltby Street, Tabard Street/Borough High Street and Peckham Levels. The differences across sources show why an inventory should carry a source date and status rather than merging every historical name into the current live directory.
+- **Data treatment:** Keep current Council directory, dated policy inventory, older retail background paper and independently contributed Council-hosted event listings as separate evidence layers. A licensed operator is not necessarily Council-operated; a Council-hosted event page is not proof the Council runs the event.
+- **Sources:** Southwark Council markets and street trading landing page; current Council-run markets directory; Blue Market page; private/community markets page; Southwark Markets Policy (2017); Retail Background Paper (2019).
+
+### Lambeth: four operator-managed markets on behalf of the Council
+
+- Lambeth Council's current markets and street-trading page identifies four markets run on the Council's behalf: **Lower Marsh**, **Herne Hill Market (Sundays)**, **Venn Street (Saturdays)** and **Streatham Market (monthly March–December)**. The Council invites traders to apply directly to trade at these named markets.
+- The same page says the Council is not currently designating new street-trading pitches while it focuses on filling existing pitches. This is a licensing/pitch availability statement, not evidence that the four market series are closed.
+- The page does not provide a complete set of current public visitor hours for all four markets. Do not substitute trader licence hours, nearby shop hours or third-party old schedules for verified visitor hours. Retrieve each market operator's current schedule and venue details before promoting a specific visit.
+- **Data treatment:** Operator is described as running markets “on behalf of” the Council; record Council as licensing/commissioning authority and the named operator separately when confirmed. Streatham's recurrence is monthly March–December, but no 2027 dated instances were established from the Council page in this pass.
+- **Sources:** Lambeth Council Markets and Street Trading page (current page checked 30 November 2026).
+
+### Bermondsey Antique Market: expand the Council-hosted dated-instance extraction
+
+- Southwark Council's publicly contributed Bermondsey Antique Market page labels the market “Every Friday” and lists dated 2027 instances at 07:00–14:00. The page currently enumerates 30 April, 7/14/21/28 May, 4/11/18/25 June and 2/9 July 2027, in addition to 1 January and the November/December 2026 dates. It also labels the next upcoming date as 13 November 2026, so its “next up” summary is stale relative to the full dated-instance list.
+- The event page explicitly states it is publicly contributed and not a Council event. It is free to attend and describes antiques, vintage, collectables, jewellery and art.
+- **Data treatment:** Store the individual dated instances as published; flag the stale “next up” summary and preserve the 07:00–14:00 Council-hosted instance hours alongside the previously captured 06:00–14:00 specialist-directory/operator schedule. Publisher is not organiser.
+- **Source:** Southwark Council Bermondsey Antique Market event page, checked 30 November 2026.
+
+### Southwark market data integrity and inventory rules
+
+- The 2017 Council policy, 2019 retail background paper and current Council markets directory expose different inventory scopes and names. Do not sum their rows or report a single definitive number without a dated reconciliation exercise.
+- A market may appear as Council-operated, Council-licensed private operation, community-run, independently operated, or simply an event contributed to the Council website. These are separate relationships and must be represented separately.
+- The current Council-run directory's short list is a discovery index, not proof that no other regular licensed markets exist. Historical inventory entries absent from the current page should be marked “historical / current operation unverified” rather than deleted or treated as confirmed.
+- “Every Friday” recurrence on an event page may coexist with an incomplete or stale list of upcoming dates. Keep recurrence and dated-instance publication state independent.
+
