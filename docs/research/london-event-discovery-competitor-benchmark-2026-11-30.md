@@ -224,17 +224,18 @@ Sources:
 **Product model:** broader London events calendar with a dedicated markets/flea-markets collection and map-led location discovery.
 
 **Observed/documented capabilities**
-- Dedicated “Markets and Flea Markets in London” page displays a rolling date window, event count, free filter, area selector, near-me control and a link to show all results on a map.
+- Dedicated “Markets and Flea Markets in London” page displays a rolling date window, event count, free filter, area selector, near-me control and a link to show all results on a map. The near-me control says the location remains in the browser and is not sent or stored.
 - Market cards include title, date/time, venue/area, free label, short description and source/event link.
 - Its market page states 186 markets for 20 November–19 December 2026 at the inspected snapshot, with 144 free entries, busiest day and most-listed areas. These are volatile site-defined counts, not independently audited totals.
 - The wider calendar shows event cards with map link, “Add to calendar” action and original event listing link.
 - FAQ says Add to calendar supports Google Calendar, Outlook and Apple Calendar; a calendar subscription at the top adds the whole list as a self-updating feed.
 - FAQ says dated entries are checked against organiser/venue pages, expired cards disappear after the event, and annual events without announced dates are labelled “dates to be confirmed” until organisers publish dates.
-- The market page says its source data comes from organiser and venue pages, not other aggregators or resale sites, and the list updates with each daily rebuild.
+- The market page says its source data comes from organiser and venue pages, not other aggregators or resale sites, and the list updates with each daily site rebuild. The main calendar says its 364 official sources are read twice a week; distinguish source-reading cadence from the daily page rebuild.
 - Event submissions are accepted and checked within a day; a feedback form is available for mistakes and omissions.
 
 **Not verified**
 - Exact map/list synchronisation, clustering, postcode-radius semantics and mobile interaction.
+- The site uses neighbourhood/area groupings rather than a borough filter. A small page sample showed some potentially incongruous area labels (for example, Surrey Street Market in Croydon labelled “Brixton”, and Ealing Farmers' Market in W13 labelled “Richmond and Kew”). Treat these as candidates for a wider location-taxonomy audit, not a definitive finding about the site's intended area model.
 - The full event-detail correction workflow and calendar feed behaviour were not exercised.
 - Borough and area taxonomies are not equivalent to the 33 local authorities; the page uses neighbourhood/area groupings.
 
@@ -254,9 +255,10 @@ Sources:
 **Product model:** market and trader discovery platform, with a particularly strong street-food/trader-roster focus.
 
 **Observed/documented capabilities**
-- Public browse page supports searches for dishes, stalls, markets and areas, with Today, This weekend, Any day and Near me shortcuts.
+- Public browse page supports searches for dishes, stalls, markets and areas, with Today, This weekend, Any day and Near me shortcuts. The map/directory page also exposes Daily, Weekend, Weekday, Near me, Open now, Has traders and Has a website filters.
 - Market pages are organised by day and show each market's trading hours and trader counts. The site says it records the market/trader/date/pitch/hours relationship rather than only a static market location.
 - The vintage/antiques/flea guide lists 84 markets at the inspected snapshot and shows date-specific markets, hours and trader counts where available.
+- The craft-and-makers guide lists 22 markets, with 8 in the next seven days and 110 traders listed in its 29 November 2026 snapshot.
 - Public market directory lists 441 London markets at the inspected snapshot; market pages link to day-specific rosters.
 - Trader pages/directory and market operator pages are visible. Traders can claim a stall and set their week; operators can provide a roster that populates the market-day page.
 - Public dataset-status page publishes counts and freshness/completeness indicators, plus a source taxonomy distinguishing user corrections, manual research, vendor submissions, official datasets, operator feeds, operator websites, social profiles and third-party discovery sources.
@@ -355,6 +357,10 @@ Legend: **O** = observed on public page; **D** = documented/claimed by operator;
 | Free/price filtering | O | O (Free shortcut; price submission) | O | O (Free shortcut) | E | O | O | O (where listed) | N |
 | Map view | D (map route not inspected) | O (map navigation) | N | D (map link) | N | O | O | O | O |
 | Map/list synchronisation | N | N | N | N | N | N | N | N | N |
+| Near-me / current-location discovery | D | N | N | O/D (Events Near You) | N | N (postcode search) | O (browser location) | O | O (postcode/location) |
+| Open-now filter | N | N | N | N | N | N | N | O | N |
+| Has traders / producer filter | N | N | N | N | N | N | N | O | O (producer directory) |
+| Has website filter | N | N | N | N | N | N | N | O | N |
 | Route planning | N | N | N | N | N | O | N | N | N |
 | Venue directory | O | N | O (venue pages/guides) | O | E | N | O | O | N |
 | Event source attribution | D (original ticket links) | O (event URL submitted) | O (source links on listings) | O/D (explicit policy) | E | O | O/D | O/D | O (operator's own sites) |
