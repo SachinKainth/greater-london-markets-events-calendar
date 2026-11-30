@@ -1,6 +1,6 @@
 # Greater London 2027 events research
 
-**Research status:** In progress — discovery pass 18  
+**Research status:** In progress — discovery pass 19  
 **Last updated:** 30 November 2026  
 **Issue:** [#42 — Comprehensive borough-by-borough investigation](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/42)
 
@@ -8,7 +8,7 @@
 
 ## 1. Executive summary
 
-Eighteen discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened borough-level source coverage, corrected date-confidence errors, identified additional specialist markets and exposed a potentially substantial Redbridge winter attraction that remains subject to licensing. The strongest findings include:
+Nineteen discovery passes have identified a growing set of 2027 public events and source networks beyond the calendar's established markets and art fairs. Recent work has strengthened Barking and Dagenham, Barnet and Brent coverage, upgraded Clockstock to direct organiser evidence, and identified a further Barnet school fete with a specific 2027 date. The strongest findings include:
 
 - London-wide open-building and garden-access programmes with dates already published.
 - Borough festivals and fairs in Barnet, Lewisham and Richmond.
@@ -41,7 +41,7 @@ The initial searches also exposed an important taxonomy question. Several strong
 | Lunar New Year at the National Maritime Museum | 13 February, 10:00–16:00; Greenwich | Royal Museums Greenwich publishes a free public festival with performances and family activities. [Venue](https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027) | Date, venue, hours and free access confirmed. Review fit with current categories. |
 | Wimbledon Art Fair | 13–16 May; Wimbledon Art Studios, 10 Riverside Yard, SW17 0BB | Organiser publishes the dates, free tickets, daily times and 180+ participating artists/makers. [Organiser](https://www.wimbledonartfair.com/) | Strong art-market/open-studios candidate. Confirm borough boundary from venue address before assigning geography; the event name alone is not sufficient. |
 | Lewisham People's Day | 10 July; Mountsfield Park, Lewisham | We Are Lewisham publishes the date and describes a free borough festival with food, arts, crafts, community stalls and family activities. [Organiser / local culture portal](https://www.wearelewisham.com/page/lewisham-peoples-day/) | Strong public-festival candidate; programme and visitor hours still to follow. |
-| East Barnet Festival | 3–4 July; East Barnet | Organiser publishes the dates and describes food stalls, music, dance, entertainment, cars and funfair activity. [Organiser](https://www.eastbarnetfestival.co.uk/) | Strong community-fair/festival candidate. Check visitor entry details and programme nearer publication. |
+| Q.E. Boys Founders Day Fete | 19 June 2027, 13:00–16:30; Queen Elizabeth's School, Queen's Road, Barnet EN5 4DQ | The school's official post-event message from the headmaster explicitly thanks visitors for the 2026 fete and invites volunteers for next year's Founder’s Day on Saturday 19 June 2027; the FQE committee describes the annual fete with numerous stalls. [School message](https://www.qebarnet.co.uk/email_news/202606/webversion.html) · [FQE committee](https://www.qebarnet.co.uk/about-us/fqe/fqe-executivecommittee/) · [Love Barnet listing](https://lovebarnet.co.uk/event/q-e-boys-founders-day-fete/) | Strong date-specific public fete candidate for Barnet. Confirm public visitor access and final programme/hours with the school/FQE before implementation. |\n| East Barnet Festival | 3–4 July; East Barnet | Organiser publishes the dates and describes food stalls, music, dance, entertainment, cars and funfair activity. [Organiser](https://www.eastbarnetfestival.co.uk/) | Strong community-fair/festival candidate. Check visitor entry details and programme nearer publication. |
 | Hey Gorgeous | 20–21 March; Byron Hall, Harrow, HA3 5BD | Organiser publishes the 2027 dates and describes a shopping/lifestyle event with 100+ stallholders across fashion, food, crafts and other products. [Organiser](https://heygorgeous.events/) | Strong specialist shopping-fair candidate. 2027 opening hours were not established from the page checked; do not reuse 2026 hours. |
 | Hanwell Hootie | 8 May; multiple venues in Hanwell | Organiser publishes the 2027 date and describes a free, volunteer-led festival across pubs, parks and public spaces. [Organiser](https://www.hanwellhootie.co.uk/) | Date and free access confirmed. Music-led event; review whether it fits the calendar's visitor-event scope. |
 | Hanwell Carnival | 19 June; Elthorne Park, Hanwell, W7 2AD | Organiser publishes the 2027 date and describes a free community event with live music, community shows, arts and crafts and family attractions. [Organiser](https://www.hanwellcarnival.co.uk/) | Strong community-festival candidate; programme/hours not yet published. |
@@ -76,10 +76,10 @@ This matrix records the first discovery sweep, not completion. “Source found�
 
 | Local authority | Neighbourhoods / local centres in first sweep | Sources or leads identified | Coverage status / next pass |
 |---|---|---|---|
-| Barking and Dagenham | Barking, Dagenham | Broad event search returned a third-party CLOCKSTOCK listing only. | Low. Identify council, BID, community and venue sources; verify any 2027 festival leads. |
-| Barnet | East Barnet, Chipping Barnet, High Barnet | East Barnet Festival organiser; Love Barnet town-events page and Barnet Medieval Festival lead. | Partial. Investigate Finchley, Edgware, Mill Hill, Golders Green and other town centres. |
+| Barking and Dagenham | Barking, Dagenham, Barking Riverside | Clockstock Festival's official website now publishes 29 May 2027 at Barking Park, 12:00–22:30, subject to licence; East London Bazaar and Emerge East remain useful local organiser/source networks. | Partial. Verify licence outcome and investigate Dagenham, Barking Riverside, Thames Road and local community/venue organisers. |
+| Barnet | East Barnet, Chipping Barnet, High Barnet, Finchley, East Finchley | East Barnet Festival's official 3–4 July programme; QE Boys Founder's Day Fete on 19 June; Love Barnet's Barnet Medieval Festival listing (12–13 June) conflicts with Barnet Society's 11 June index entry. | Partial. Verify Medieval Festival date directly with organiser; continue Finchley, Edgware, Mill Hill, Golders Green and other town-centre research. |
 | Bexley | Bexleyheath, Erith, Sidcup, Slade Green, Bexley | Bexley Council events and family-hub pages; Hall Place publishes individual 2027 Farmers Market dates (3 January and 7 February); Haddon Events' Crook Log fairs. | Partial. Continue with Danson, Sidcup, Erith, Crayford, Welling, local BIDs and independent organisers. |
-| Brent | Wembley, Barham Park, Kilburn | Irvin Leisure Barham Park funfair lead; no authority confirmation found. | Low. Investigate Wembley Park, Harlesden, Kilburn, Kingsbury and Brent Council/BID sources. |
+| Brent | Wembley, Barham Park, Kilburn, Willesden, Harlesden, Kingsbury | Wembley Park Antiques & Vintage Market's 4 April date; Brent Council's Kilburn High Road Project Exhibition runs to 30 May 2027; Culture Splash is a borough-wide high-street source. | Partial. Continue Harlesden, Willesden, Kingsbury and town-centre/BID programme checks; assess exhibition against inclusion policy. |
 | Bromley | Bromley, Beckenham, Orpington, Penge, Petts Wood, Crystal Palace | MyBromley local events/markets guide; Crystal Palace Park and Bromley market leads. | Partial. Check Bromley Council, Crystal Palace Park Trust and town-centre organisers for 2027 dates. |
 | Camden | Camden Town, King's Cross, Primrose Hill, Kentish Town, Chalk Farm | Camden Council market guide; Irvin Leisure Primrose Hill Street Fair lead. | Partial. Separate permanent markets from special 2027 fairs; inspect Camden Market and King's Cross event calendars. |
 | Croydon | Croydon town centre, South Norwood, Upper Norwood, New Addington, Purley, Coulsdon | Croydon Council market directory; Culture Croydon; Coulsdon & Purley Festival 2027 syllabus. | Partial. Investigate Croydon BID, Boxpark, Crystal Palace and local arts/market organisers. |
@@ -999,3 +999,59 @@ Hillingdon's [Business Expo page](https://hillingdonchamber.co.uk/hillingdon-bus
 | Hillingdon | Business Expo 2027 date and venue remain TBC | Low-priority lead; not calendar-ready |
 
 The current 2027 calendar and shared event catalogue remain unchanged. This pass improves source coverage and candidate confidence, but does not complete any borough's research or justify implementation. Continue the borough/neighbourhood investigation and revisit the Redbridge licensing outcome, Upminster public listing and later Hall Place dates.
+
+
+## 24. Targeted nineteenth-pass findings — Barking and Dagenham, Barnet and Brent
+
+### 24.1 Barking and Dagenham — CLOCKSTOCK is now confirmed by its own festival website
+
+The [official CLOCKSTOCK Festival website](https://clockstockfestival.co.uk/) now publishes **Saturday 29 May 2027** at **Barking Park, Longbridge Road, Barking IG11 8TA**, with public hours of **12:00–22:30**. The operator advertises tickets as on sale and names Faithless (DJ set), Pete Tong and a substantial multi-stage line-up. The official site explicitly qualifies the event as **subject to licence** and says the bill may change.
+
+This upgrades the earlier third-party-only lead to a date-specific primary-source candidate. It is a large commercial music festival rather than a market/fair. Retain it only if the calendar's broad public-festival inclusion policy includes ticketed music festivals; otherwise document it as an intentional scope exclusion rather than silently treating it as a market. Recheck the Barking and Dagenham licensing decision before treating delivery as secure. [Official event page](https://clockstockfestival.co.uk/) · [Skiddle listing](https://www.skiddle.com/festivals/clockstock/).
+
+### 24.2 Barnet — QE Boys Founder's Day Fete adds a specific school/community fair
+
+Queen Elizabeth's School's official [June 2026 post-event message](https://www.qebarnet.co.uk/email_news/202606/webversion.html), signed by the headmaster, explicitly says that the next Founder's Day will take place on **Saturday 19 June 2027** and invites volunteers to begin planning. The school's [FQE committee page](https://www.qebarnet.co.uk/about-us/fqe/fqe-executivecommittee/) describes the annual Founder's Day Fete as a major school-community event, with Stapylton Field transformed into a fete ground with numerous stalls. Love Barnet publishes a visitor listing of **13:00–16:30** at Queen Elizabeth's School, Queen's Road, Barnet EN5 4DQ.
+
+**Assessment:** strong date-specific school/charity fete candidate. The school is the primary date authority; the local listing supplies the visitor hours. Confirm the public visitor arrangements and 2027 programme with the school/FQE before calendar implementation.
+
+### 24.3 Barnet — East Barnet Festival's official organiser confirms the 2027 return
+
+The [East Barnet Festival official website](https://www.eastbarnetfestival.co.uk/) states that the festival will return on **3–4 July 2027** at Oak Hill Park, East Barnet. Its artist application page confirms the weekend, says performances will run 12:00–21:00 on both days, and invites stallholders, performers and volunteers. The organiser describes a free community festival with live music, dance, arts and cultural activities, craft/community stalls, classic cars, children's activities, food and drink.
+
+This is primary-source confirmation of an already identified candidate and materially improves confidence in the programme and its public/community character. The precise visitor hours for non-performance areas should still be checked when the full programme is released.
+
+### 24.4 Barnet — Barnet Medieval Festival date discrepancy remains unresolved
+
+Love Barnet's event-specific page and town-events page publish **12–13 June 2027** at Lewis of London Ice Cream Farm, Fold Farm, Galley Lane, EN5 4RA. However, the Barnet Society's current event index displays **11 June 2027**. The Society's article about the 2026 edition confirms the venue and event's two-day format but does not independently confirm the 2027 dates. The festival's own website currently exposes venue/travel information but no date-specific 2027 announcement in the pages checked.
+
+Do not treat the conflicting dates as resolved. The Love Barnet event-specific listing is the stronger date-specific record, but obtain direct confirmation from the festival organiser before committing the dates. Record the discrepancy as a data-quality issue, not as two separate events.
+
+### 24.5 Brent — verify the Wembley antiques market and Kilburn heritage exhibition separately
+
+The Wembley Park venue's [official event page](https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/) and the [market organiser](https://wembleyantiquesmarket.com/) both identify **Sunday 4 April 2027** as the next Wembley Park Antiques & Vintage Market at Canada Lane, off First Way, Wembley HA9 0QA. The organiser's page lists public entry from 10:00, but does not yet state a 2027 closing time or admission terms. Do not copy the November 2026 hours or pricing into the 2027 record. This is an existing candidate, now corroborated by the venue.
+
+Brent Council lists the [Kilburn High Road Project Exhibition](https://www.brent.gov.uk/libraries-arts-and-heritage/brent-museum-and-archives/the-kilburn-high-road-project-exhibition) at Brent Museum, Willesden Green Library Centre, from **2 December 2026 to 30 May 2027**. It presents the culmination of a three-year heritage project and is a council-published exhibition whose run includes 2027. It is not a newly announced 2027 event. Confirm opening days/hours and assess whether a long-running heritage exhibition meets the calendar's inclusion policy before adding it.
+
+Brent Council's [Culture Splash](https://www.brent.gov.uk/neighbourhoods-and-communities/culture-splash) remains a useful borough-wide source for high-street festivals, fairs and local activity. The page describes a programme across Brent but did not provide a specific 2027 event schedule in this pass. Continue separate neighbourhood checks for Harlesden, Willesden, Kilburn, Kingsbury and Wembley.
+
+### 24.6 Sutton — distinguish confirmed festivals from recurrence guesses and generic ticket listings
+
+The [Cheam Charter Fair official website](https://cheamcharterfair.org.uk/) still displays its 2026 date and does not announce a 2027 date. Third-party trader/event pages suggest May 2027 but explicitly say the exact date is unconfirmed. Keep it as a recurring annual-fair lead only; do not enter 16 May 2027 or another date by inference.
+
+Search results also surfaced Garage Nation Outdoor Festival (Morden Park, 7 August 2027) and Soultasia (Morden Park, 8 August 2027) through ticketing platforms. These are commercial music events, not markets, craft fairs or community festivals. Unless the inclusion policy is deliberately broadened to commercial concerts, keep them outside the candidate register to avoid turning the calendar into a generic gig/ticketing directory. FeastyFest remains the stronger Sutton public-festival candidate already recorded.
+
+### 24.7 Nineteenth-pass reconciliation
+
+| Area | Finding | Disposition |
+|---|---|---|
+| Barking and Dagenham | CLOCKSTOCK official site confirms 29 May 2027, Barking Park, 12:00–22:30 | Date-specific primary evidence; subject to licence; review against commercial-music inclusion policy |
+| Barnet | Q.E. Boys Founders Day Fete, 19 June 2027; school/headmaster evidence | New strong date-specific fete candidate; verify visitor access/programme |
+| Barnet | East Barnet Festival, 3–4 July 2027, Oak Hill Park | Existing candidate upgraded with direct organiser confirmation |
+| Barnet | Barnet Medieval Festival: Love Barnet says 12–13 June; Barnet Society index says 11 June | Unresolved discrepancy; obtain organiser confirmation |
+| Brent | Wembley Park Antiques & Vintage Market, 4 April 2027 | Existing candidate corroborated by venue and organiser |
+| Brent | Kilburn High Road Project Exhibition runs to 30 May 2027 | Existing exhibition lead; confirm public hours and category fit |
+| Sutton | Cheam Charter Fair's 2027 date not announced by organiser | Recurrence-only lead; no inferred date |
+| Sutton | Morden Park commercial music festivals surfaced on ticketing platforms | Exclude under current market/fair/community-event scope unless policy changes |
+
+This pass adds one new strong Barnet fete candidate, upgrades several existing candidates with primary-source evidence, and records a useful scope decision for commercial music events. Calendar data and application code remain unchanged; issue #42 remains open and the borough audit is incomplete.
