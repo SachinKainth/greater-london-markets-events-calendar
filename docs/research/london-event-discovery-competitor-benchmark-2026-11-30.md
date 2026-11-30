@@ -3250,3 +3250,51 @@ Sources:
 - Farmers' markets in a borough may be independent of the council even when listed on its official directory; preserve operator attribution and the visitor schedule.
 
 Research only: no application code, calendar entries or live event data changed.
+
+
+### Further Bexley borough market discovery — 30 November 2026
+
+#### Erith: new Pier Road community market
+
+- **Pier Road Erith Market**, at 68 Erith Hub, Pier Road, Erith: organiser/GCDA market page says it launched in June 2026 and runs on the first Saturday of each month. It describes a community market for local producers, makers, bakers, growers and street-food traders, with free public entry.
+- The page confirms the recurring series and its launch month, but the 2027 calendar is not yet enumerated. Preserve the first-Saturday recurrence as an organiser-stated rule; do not generate confirmed 2027 instances until the organiser publishes or confirms the dates.
+- This is a new, distinct market series and should not be confused with the historic Erith market. A 2025 Erith cultural/heritage strategy states that there was no longer a regular market at that time and describes previous occasional event markets. The June 2026 Pier Road launch therefore represents a newer initiative, not evidence of uninterrupted historic continuity.
+
+Sources:
+- GCDA market page: https://www.gcdamarkets.org.uk/copy-of-home
+- Erith Culture, Heritage & Creativity Strategy: https://static1.squarespace.com/static/5ee8a2093afe8a2fbc6fe6a4/t/681a05384fd2fa6188898b99/1746535749704/FINAL-Erith-Culture-Heritage-Strategy.pdf
+
+#### Bexleyheath: monthly indoor brand market and seasonal night-market history
+
+- **Wakuda Market at Broadway Shopping Centre, Bexleyheath**: the organiser lists a monthly indoor market on the first Saturday, 11:00–17:00, free entry. Its published upcoming list includes Bexleyheath dates beginning 6 February 2027 (and subsequent first-Saturday editions in the displayed calendar). This is a specialist marketplace for African and Caribbean Black-owned brands and is separate from a general outdoor street market.
+- **Bexleyheath Night Market**, The Broadway by the Clocktower: Bexley Council's High Streets for All page records a programme of night markets on the last Friday of each month from June through October as part of a town-centre initiative. Bexleyheath BID's promotional pages also describe the monthly Friday-evening concept. However, the material located does not establish a continuing 2027 series; retain as a historical/seasonal programme lead, not a confirmed 2027 recurrence.
+- **Bexleyheath Christmas Market** appears in third-party market directories, but no current organiser-published 2027 dates were verified in this pass. Keep it as a seasonal lead only.
+
+Sources:
+- Wakuda organiser dates and locations: https://www.wakuda.co.uk/markets/
+- Bexley Council High Streets for All programme: https://www.bexley.gov.uk/discover-bexley/high-streets-and-town-centres/high-streets-all-programme
+- Bexleyheath BID/Enjoy Bexleyheath night-market announcement: https://www.enjoybexleyheath.co.uk/news/n5zirjv15y18mmeaea8ok9cz6tyz2m
+- Stallday Bexleyheath seasonal listings (discovery lead only): https://stallday.co.uk/markets/bexleyheath-night-market
+
+#### Hall Place: distinguish two farmers' market series
+
+Further operator verification clarifies that Hall Place has two separate farmers' market series:
+- **Hall Place Sunday Farmers Market**: first Sunday monthly, 10:00–14:00.
+- **Hall Place Saturday Farmers Market**: third Saturday monthly, 10:00–14:00.
+
+The direct My Farmers Market operator page explicitly lists both series and their separate monthly rules. This resolves the earlier apparent Saturday recurrence ambiguity in favour of a third-Saturday operator schedule, while Hall Place's own general opening-times page has at one point described a second-Saturday schedule. Retain the venue/council discrepancy as a source assertion, but use the market operator's explicit separate Saturday series as the current best-supported operational rule. The operator's 2026 calendar is not itself a confirmed 2027 date list.
+
+Sources:
+- My Farmers Market current market overview: https://www.myfarmersmarket.co.uk/
+- Hall Place operator market page: https://www.myfarmersmarket.co.uk/bexley/
+- Hall Place venue page: https://www.hallplace.org.uk/whats-on/farmers-market/
+
+#### Bexley data-model implications
+
+- A borough can have no established general street-market inventory in a particular town centre yet gain a new community-market series; retain start date and provenance rather than implying historic continuity.
+- Distinguish indoor specialist brand markets from outdoor general street markets.
+- Separate multiple recurring markets at one venue by series, day, operator and format (Hall Place Sunday vs Saturday).
+- A monthly rule is not a list of confirmed dated instances; use recurrence only when the product explicitly labels it as organiser-stated and unconfirmed for individual dates.
+- Seasonal BID programmes and third-party seasonal directory pages remain leads until a current organiser publishes the next edition.
+
+Research only: no application code, calendar entries or live event data changed.
