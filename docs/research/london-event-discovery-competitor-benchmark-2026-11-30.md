@@ -3381,3 +3381,45 @@ Sources:
 - Borough market discovery should include regulatory constraints (such as Havering's market rights) without treating those constraints as event listings.
 
 Research only: no application code, calendar entries or live event data changed.
+
+
+### Harrow and Brent follow-up: regulatory evidence versus operating markets — 30 November 2026
+
+#### Harrow
+
+Harrow Council's current street-trading pages distinguish:
+- a stall/pitch licence for a trader in an authorised area;
+- a market licence for an outdoor space with three or more stalls;
+- temporary/event market applications, for which the Council may request a trader/pitch list.
+
+The policy regulates markets and stalls but does not itself provide a public directory or prove that a recurring market is currently operating in Harrow, Wealdstone, Pinner, Stanmore, Kenton or other town centres. Harrow's 2024 Economic Needs Study and town-centre guides are useful for geography and retail context, not as evidence of current market schedules. The Council's Countdown to Christmas Market listing for 21 November 2026 at St Mary the Virgin Kenton is a dated one-off community/festive market; it must not be converted into a recurring annual series without a 2027 announcement.
+
+Sources:
+- Harrow street-trading licence and market definition: https://www.harrow.gov.uk/licences/street-trading
+- Harrow market-licence application process: https://www.harrow.gov.uk/licences/street-trading/3
+- Harrow Countdown to Christmas Market (2026 dated event): https://www.harrow.gov.uk/events/event/11195/countdown-to-christmas-market
+- Harrow Economic Needs Study 2024: https://www.harrow.gov.uk/downloads/file/32802/EBLE01_Harrow_Economic_Needs_Study_Update_2024.pdf
+
+#### Brent and Kilburn
+
+Brent's current Kilburn town-centre regeneration page explicitly describes Kilburn as having a local market. This is stronger evidence that the market remains part of the town-centre identity than the 2018 retail study alone, but it does not publish a current operating schedule, public opening hours, operator or trader roster. The 2018 study records a Kilburn Market sign advertising Monday–Saturday 09:30–17:30; this is historic visual evidence and must not be treated as a current timetable.
+
+The 2018 study also concluded that most Brent town centres did not have street markets of significant scale at that time. This is a dated borough-wide planning assessment, not proof that no smaller or newer markets have since opened. Brent's current street-trading licence page describes temporary and casual licensing, not a comprehensive market directory.
+
+Record Kilburn Market as an active-existence lead with schedule and operator verification outstanding. Do not create daily recurrence from the old sign. Do not infer a market in Wembley, Harlesden, Willesden, Kingsbury, Neasden or other centres solely from street-trading restrictions or licence availability.
+
+Sources:
+- Brent current Kilburn town-centre page: https://www.brent.gov.uk/business/regeneration/revitalising-our-high-streets/improve-kilburn-high-road
+- Brent Retail and Leisure Needs Study (2018): https://www.brent.gov.uk/-/media/files/resident-documents/planning-and-bc-documents/eb_e_01-retail-leisure-needs-study-vol1.pdf
+- Brent street-trading licence: https://brent.gov.uk/business/licences-and-permits/street-trading-licences/street-trading
+- Kilburn Neighbourhood Plan evidence: https://www.brent.gov.uk/-/media/files/resident-documents/planning-and-bc-documents/spd_010-kilburn-neighbourhood-area-and-forum.pdf
+
+#### Research and data implications
+
+- Current council references to a "local market" can establish likely current existence but not a schedule; store existence confidence separately from hours and recurrence confidence.
+- A dated historic photograph/sign may support a former or historic timetable, never a current one without corroboration.
+- A council market licence definition is a legal classification threshold, not an assertion that a market is operating at a particular location.
+- One-off community/festive market listings must remain dated events unless an organiser explicitly publishes recurrence.
+- Borough market inventories should preserve "active existence, schedule unknown" rather than choosing between false precision and omitting a plausible market entirely.
+
+Research only: no application code, calendar entries or live event data changed.
