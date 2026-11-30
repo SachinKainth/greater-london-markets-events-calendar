@@ -2518,3 +2518,79 @@ Research only: no application code or live calendar event data changed.
 - [Hall Place Bexley Farmers Market — third-party market index (discovery lead, not primary 2027 confirmation)](https://mrktmap.uk/market/hall-place-bexley-farmers-market)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Borough market coverage and 2027 independent-maker schedule audit (30 November 2026)
+
+#### Newly published 2027 London maker-market dates
+
+**Local Makers Market — organiser's 2027 schedule**
+
+The organiser's 2027 calendar now publishes the following London dates, each described as free entry for visitors. These are confirmed dated market editions, not inferred recurrence dates:
+
+| Date | Market / venue | London area | Published visitor hours |
+|---|---|---|---|
+| 6 February 2027 | Samples, Seconds & Sale — Abney Public Hall | Stoke Newington, Hackney | 11:00–16:00 |
+| 7 February 2027 | Samples, Seconds & Sale — Abney Public Hall | Stoke Newington, Hackney | 11:00–16:00 |
+| 3 April 2027 | Spring Market — Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 1 May 2027 | Spring Market — Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 5 June 2027 | Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 3 July 2027 | Summer Market — Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 7 August 2027 | Summer Market — Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 4 September 2027 | Corner Corner | Canada Water, Southwark | 11:00–16:00 |
+| 20 November 2027 | Festive Market — Abney Public Hall | Stoke Newington, Hackney | 11:00–16:00 |
+| 21 November 2027 | Festive Market — Abney Public Hall | Stoke Newington, Hackney | 11:00–16:00 |
+| 27 November 2027 | Festive Market — Christchurch Hall | Wanstead, Redbridge | Not stated on the listing |
+
+The organiser's application page also lists events in Norwich and Cambridge; those are outside the Greater London dataset and are not included above. It explicitly says trader applications are applications only and pitches are not booked or confirmed at that stage. That is exhibitor-side availability, not proof of the final public trader lineup. The 2027 application deadline is 1 December 2026 and decisions are due by 11 January 2027.
+
+#### Permanent and weekly market coverage: primary-operator audit
+
+- **London Farmers' Markets (LFM):** the operator's own markets page lists 17 Greater London markets and says it operates 51 weeks of the year. The current schedule is:
+  - Balham — Saturday 09:00–13:00, Henry Cavendish Primary School, SW12 0JA.
+  - Blackheath — Sunday 10:00–14:00, Blackheath Station car park, SE3 9LA.
+  - Bloomsbury Lunch — Wednesday and Thursday 09:00–14:00, Woburn Square, WC1H 0AA.
+  - Ealing — Saturday 09:00–13:00, Leeland Road, W13 9HH.
+  - Highbury Fields — Sunday 10:00–14:00, Highbury Crescent, N5 1RR; operator says this schedule began 26 July 2026.
+  - High Street Kensington — Sunday 10:00–14:00, Phillimore Walk, W8 7RX.
+  - Islington — Sunday 10:00–14:00, Chapel Market, N1 9PZ.
+  - Marylebone — Sunday 10:00–14:00, St Vincent Street and Aybrook Street, W1U 4DF.
+  - Notting Hill — Saturday 10:00–14:00, Fox Primary School, W8 7PP.
+  - Parliament Hill — Saturday 10:00–14:00, entrance near the tennis courts / William Ellis School, NW5 1RN.
+  - Pimlico Road — Saturday 09:00–14:00, Orange Square, SW1W 8UT.
+  - Queen's Park — Sunday 10:00–14:00, Salusbury Primary School, NW6 6RG.
+  - South Kensington — Saturday 09:00–14:00, Bute Street, SW7 3EX.
+  - Swiss Cottage — Wednesday 10:00–15:00, Eton Avenue, NW3 3EU.
+  - Twickenham — Saturday 09:00–13:00, Holly Road Car Park, TW1 4HF.
+  - Walthamstow — Sunday 10:00–14:00, Town Square by 17 & Central, E17 7JN.
+  - West Hampstead — Saturday 10:00–14:00, Thameslink station forecourt, NW6 1PF.
+  - Westminster Bridge Lunch — Thursday 10:00–15:00, St Thomas' Hospital Gardens, SE1 7EP.
+  - Wimbledon — Saturday 09:00–13:00, Wimbledon Park Primary School, SW19 8JX.
+  
+  **Count correction:** the operator's page presents 19 named market locations in its current listing, not 17. The 19 entries above are the source-level count and should be used for coverage auditing. This operator schedule is evidence of recurring market operations, not a complete set of 2027 dated exceptions; the operator should be rechecked for closures and seasonal moves before each visit.
+- **Jubilee Market — Covent Garden, Westminster:** the market operator confirms three distinct weekly programmes in the same covered hall: Antiques & Collectables every Monday 05:00–17:00; General Market Tuesday–Friday 10:30–19:00 (the page's header rounds some hours to 19:00, while a linked page has shown 19:00); and Arts & Crafts Saturday–Sunday 10:00–18:00. This is one venue/market operator with three day-specific market formats, not three unrelated venues. The adjacent Apple Market is a separate Covent Garden market, with handmade crafts Tuesday–Sunday and antiques/collectables on Mondays. Do not merge Apple Market and Jubilee Market solely because both are in the Piazza.
+- **Wanstead Market — Redbridge:** Made in Wanstead's schedule audit identifies the first-Sunday monthly pattern and lists expected 2027 dates, but explicitly states they are not yet confirmed by Ace Events. Keep a recurring series with provisional candidate dates and a verification task; do not publish the dates as confirmed instances.
+- **Bermondsey Antique Market — Southwark:** Southwark Council's contributed-event page describes every-Friday operation and exposes selected 2027 dates. This complements the weekly operator schedule above; retain the contributed-listing status and do not imply that Southwark Council organises the market.
+
+#### Coverage and product implications
+
+1. **Separate market brand, operator, venue and format:** Jubilee Market and Apple Market show that a single destination can host several distinct market propositions. A venue can also host multiple weekday-specific market formats.
+2. **Recurring schedules are not event calendars:** LFM's 51-week operating statement and weekly schedule should populate market opening patterns, with exceptions and one-off relocations represented separately. Avoid generating hundreds of false independent event instances without an operational reason.
+3. **Market locations can be hosted on school premises:** LFM venues include schools and hospital grounds. The data model must support a market's public access window and the host site's normal access policy, rather than assuming the site is generally open.
+4. **Operator coverage is not borough completeness:** LFM's list is a valuable primary-source baseline, but it does not cover every London farmers' market or every independent operator. Keep borough-level source discovery open.
+5. **Applications versus visitor confirmation:** Local Makers Market's published 2027 dates are visitor-facing schedule evidence; its stall application form is explicitly not a booked pitch or final trader list.
+6. **Count validation:** where a source introduces a count in prose or a heading, count the individual listed markets before repeating it. The LFM page's visual list yields 19 entries, despite an initial 17-market count in the page extraction; retain the itemised list and corrected count.
+7. **Borough geography:** classify Corner Corner as Southwark (Canada Water), Abney Public Hall as Hackney (Stoke Newington), and Christchurch Hall as Redbridge (Wanstead). Preserve venue address/postcode as the primary geographic evidence where available.
+
+#### Sources
+
+- [Local Makers Market — official 2027 visitor dates and market hours](https://localmakers.uk/markets)
+- [Local Makers Market — 2027 stall application dates and explicit application-not-booking caveat](https://localmakers.uk/apply)
+- [London Farmers' Markets — operator's current market list, weekly hours and 51-week operating statement](https://www.lfm.org.uk/markets-home/)
+- [Jubilee Market — official operator weekly market schedule](https://jubileemarket.co.uk/)
+- [Jubilee Market — official Antiques & Collectables market details](https://jubileemarket.co.uk/our-markets-stalls/antiques-collectables/)
+- [Covent Garden — Apple Market and Jubilee Market distinctions and weekly programmes](https://www.coventgarden.london/Shop/Markets)
+- [Made in Wanstead — Wanstead Market dates and explicit unconfirmed 2027 status](https://madeinwanstead.com/posts/wanstead-market)
+- [Southwark Council — Bermondsey Antique Market weekly schedule and selected 2027 dates](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market)
+
+Research only: no application code or live calendar event data changed.
