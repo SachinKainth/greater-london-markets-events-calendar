@@ -2632,3 +2632,55 @@ This materially improves the earlier Park Rock Richmond discovery lead recorded 
 | Bexley — Danson Park | Park Rock Bexleyheath, 14–15 August 2027 | Keep distinct from Park Rock Richmond; separate borough/venue and date |
 
 This forty-eighth pass upgrades Park Rock Richmond from an unverified lead to an organiser-confirmed 2027 event and adds a second, distinct Old Deer Park festival with published visitor hours and a shopping component. No calendar data or application code has been changed.
+
+
+## 54. Targeted forty-ninth-pass findings — late-year Hackney Flea dates and portfolio revalidation
+
+### 54.1 Hackney — three additional 2027 Stoke Newington Flea weekends now published
+
+The current Hackney Flea Market Ltd event calendar now lists three further **Hackney Flea Market** weekends at **Stoke Newington Church Street, N16 0AS**, each from **10:00–17:00**:
+
+- **11–12 September 2027**
+- **16–17 October 2027**
+- **27–28 November 2027**
+
+The organiser's locations section identifies Abney Hall, 73A Stoke Newington Church Street, Hackney, London N16 0AS, and describes Hackney Flea Market as one of several distinct pop-up brands in its wider vintage-market portfolio. These three late-year weekends were not in the earlier dated Hackney series captured in the report and extend its coverage into autumn. Add them as distinct two-day occurrences, not as inferred monthly recurrence.
+
+Source: [Hackney Flea Market Ltd — official event calendar and venue/location portfolio](https://hackneyfleamarket.com/).
+
+### 54.2 Cross-borough portfolio — revalidation and date-quality checks
+
+The same live organiser calendar continues to publish and reconfirm the following 2027 portfolio dates already recorded in earlier report sections:
+
+| Event | 2027 dates shown | Venue / borough attribution | Published hours |
+|---|---|---|---|
+| Under The Flyover Flea | 1 May, 19 June, 7 August, 18 September | Hammersmith, W6 9PJ; exact site address still not stated on the calendar | 10:00–17:00 |
+| Drumsheds Spring Flea | 6 June | 6 Glover Drive, Tottenham N18 3HF — Enfield | 10:00–16:00 |
+| Drumsheds Summer Flea | 26 September | 6 Glover Drive, Tottenham N18 3HF — Enfield | 10:00–16:00 |
+| Walthamstow Flea Market | 18 July, 3 October | Big Penny Social, 1 Priestley Way, Walthamstow E17 6AL — Waltham Forest | 11:00–17:00 |
+| Big South London Flea | 16 January, 10 April, 23 October | Unit 8, Copeland Park, 133 Copeland Road, Peckham SE15 3SN — Southwark | 10:00–17:00 |
+| Peckham Salvage Yard | 16–17 January, 11 April, 24 October | Unit 8, Copeland Park, 133 Copeland Road, Peckham SE15 3SN — Southwark | 10:00–17:00 |
+
+The page confirms distinct event names for Big South London Flea and Peckham Salvage Yard at the same Copeland Park venue; keep the organiser's separate listings distinct pending any further evidence of shared or merged visitor programming. The organiser page provides the exact address for Copeland Park and Big Penny Social in its locations section. For Under The Flyover, retain the less precise Hammersmith W6 9PJ location and do not invent a street address.
+
+### 54.3 Known source defects remain — do not silently normalise
+
+Two malformed Giant London Flea fields remain visible on the organiser page:
+
+- **3 January 2027:** the page displays 10:00–05:00, with the end time apparently in the wrong part of the clock. It is not safe to infer whether the intended end time is 17:00.
+- **7 March 2027:** the page displays a start date of 7 March and an end date of 7 February, an impossible date range.
+
+Keep both Giant London Flea entries flagged for organiser correction. Do not use a plausible-looking 10:00–17:00 schedule from adjacent events to repair the 3 January listing, and do not assume the March date is a one-day event until the organiser confirms it. The official calendar's Hackney Flea Market weekends are separately and consistently displayed; the Giant London Flea defects do not invalidate those distinct entries.
+
+### 54.4 Forty-ninth-pass reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Hackney — Stoke Newington | Hackney Flea Market, 11–12 September, 16–17 October and 27–28 November 2027, 10:00–17:00 | Three new organiser-published weekends; add as distinct two-day occurrences for later calendar review |
+| Hammersmith & Fulham — Hammersmith | Under The Flyover Flea, 1 May, 19 June, 7 August and 18 September | Previously recorded; live organiser page reconfirms dates and hours; exact site address still required |
+| Enfield — Tottenham | Drumsheds Spring Flea 6 June and Summer Flea 26 September | Previously recorded; live organiser page reconfirms venue and hours |
+| Waltham Forest — Walthamstow | Walthamstow Flea Market, 18 July and 3 October | Previously recorded; live organiser page reconfirms Big Penny Social and hours |
+| Southwark — Peckham | Big South London Flea 16 January, 10 April, 23 October; Peckham Salvage Yard 16–17 January, 11 April, 24 October | Previously recorded; live organiser page reconfirms separate event names, dates, venue and hours |
+| Stratford / Queen Elizabeth Olympic Park | Giant London Flea 3 January and 7 March | Existing leads remain blocked by malformed time/date fields; request organiser correction |
+
+This forty-ninth pass adds three new autumn Hackney Flea weekends and improves confidence in the wider cross-London organiser portfolio without duplicating previously recorded dates. It also preserves the two Giant London Flea data-quality blockers. No calendar data or application code has been changed.
