@@ -329,6 +329,26 @@ Legend: **O** = observed on public page; **D** = documented/claimed by operator;
 
 This matrix describes public evidence, not a black-box test of every interaction. “Not verified” should not be read as “the competitor definitely lacks the feature”.
 
+### 4.1 Early sample check: outer-borough market coverage
+
+This is a small, deliberately cautious spot-check using named markets in Bexley, Bromley and Ealing. It is not a statistical coverage audit. Search-engine results and cached page snapshots can be incomplete; “not found” below means not surfaced in the inspected page/search, not proven absent from the competitor's underlying data.
+
+| Market / area | Evidence surfaced | What it tells us |
+|---|---|---|
+| **Crook Log Antique & Collectors Fair, Bexleyheath** | Antiques Fair Map has a dedicated listing with full venue/address, indoor status, Sunday hours, four 2027 dates and a 2 November 2026 source-check timestamp. A targeted search of Roam LDN and Stallday did not surface this specific fair. What's Going On's Bexley weekend page (16–18 October 2026) showed a Crook Log ward filter but zero market-category events for that weekend; the fair was not scheduled that weekend. | Specialist fair directories can find and model events that broad market aggregators may not surface in a short search. Do not interpret the non-matching weekend as a missed event. This is a useful future sample to re-test around the published January/March/May/October 2027 dates. |
+| **Hall Place markets, Bexley** | Roam LDN's market list included Hall Place Christmas Market Weekend and Farmers Market entries with dated sessions and descriptions. Stallday has separate Hall Place Bexley Farmers Market and Hall Place Bexley Saturday Farmers Market pages, including next trading dates and trader lists (17 and 7 traders respectively in the inspected snapshot). | The two sites model different things: Roam describes visitor-facing market events; Stallday separates recurring market-day sessions and trader rosters. Our canonical model should distinguish a venue, a recurring market and a specific date/session. |
+| **Acton Market, Ealing** | Roam LDN lists Acton Market with address, regular Wednesday–Saturday hours and a direct organiser link. Stallday includes Acton Market in its London market directory. What's Going On has an event listing located at Acton Market, but the result inspected was a one-off event at the venue rather than a dedicated market record. | A venue being present as an event location is not equivalent to the market itself being discoverable as a recurring market. Search and event modelling must support both. |
+| **Bromley Charter Market, Bromley** | Roam LDN includes Bromley Charter Market in its London market listing. Stallday has a dedicated market page with location, opening days/hours and the operator identified as London Borough of Bromley. Its date-specific pages for 27–28 November 2026 explicitly say no traders are listed. | The useful distinction is between a market being open and its trader roster being known. Unknown roster data should not hide a market or be represented as a confirmed empty market. |
+ 
+**Sample-audit implication:** The specialist sites are not interchangeable. Antiques Fair Map is strongest on occasional antiques fairs and verification detail; Roam LDN offers broad market-event coverage and calendar workflows; Stallday adds market-day and trader-level information. The product opportunity is to combine reliable market/fair discovery and event-date evidence across all boroughs without implying that every market has a current trader roster.
+
+Sources:
+- Crook Log: https://antiquesfairmap.co.uk/sale/crook-log-antique-and-collectors-fair/
+- What's Going On Bexley snapshot: https://whatsgoingon.london/browse/events/this-weekend/bexley
+- Roam LDN markets: https://roamldn.com/events/markets/
+- Roam LDN Acton Market example: https://roamldn.com/events/
+- Stallday Acton/Bromley/Hall Place records: https://stallday.co.uk/explore ; https://stallday.co.uk/markets/bromley-charter-market ; https://stallday.co.uk/markets/hall-place-bexley-farmers-market ; https://stallday.co.uk/markets/hall-place-bexley-saturday-farmers-market
+
 ## 5. What matters most for our calendar
 
 ### 5.1 Baseline visitor parity
@@ -407,7 +427,7 @@ This initial review is strong enough to set product direction, but it is not yet
 - Inspect individual event detail pages on each aggregator for source attribution, dates/times, recurrence, cancellation and accessibility information.
 - Test bookmark/reminder flows and whether they require accounts, email permission or browser notifications.
 - Review each competitor on a narrow mobile viewport and perform a basic keyboard/screen-reader accessibility pass.
-- Sample the same set of representative markets/fairs across outer and inner boroughs to compare actual coverage and stale/duplicate records. Use the same date window and categories, and log false positives as well as omissions.
+- Expand the early Bexley/Bromley/Ealing spot-check into a repeatable same-date sample across more inner and outer boroughs. Use published event dates, the same date window and market subcategories; log source quality, wrong borough/venue assignment, stale/duplicate records, false positives and omissions. Do not treat a search-engine miss as definitive proof of absence.
 - Revisit the Time Out editorial model for the value of curated weekly highlights, not feature parity.
 - Keep specialist source networks (borough councils, BIDs, market operators, studio networks and local cultural organisations) in the coverage research; they are sources, not direct full-scope product competitors.
 
