@@ -2886,3 +2886,71 @@ Sources: [Havering London — What's On](https://haveringlondon.com/whats-on/?ty
 | Havering — borough-wide | Havering London portal and Havering Show | Source channel rechecked; no new confirmed 2027 market/fair dates found |
 
 This pass adds a strong set of 2027 date-specific candidates while keeping the distinction between organiser confirmation, ticketing detail and unresolved source conflicts. It also reinforces the need for an explicit inclusion boundary between markets/fairs, food festivals and large ticketed music festivals. No calendar data or application code has been changed.
+
+
+### 58.9 Fifty-fourth discovery pass — Woolwich, Westminster, Lewisham and cross-borough travelling funfairs
+
+This pass adds one new market, one confirmed Mayoral public festival, and a stronger official source for an already identified Lewisham flagship event. It also audits the currently published 2027 portfolio of travelling funfair operator Irvin Leisure. The operator labels its programme **proposed**, says dates and times may change, and notes that more 2027 dates will be added. These listings are therefore retained as operator-sourced monitoring leads, not council-approved or fully confirmed public events. No permission/licensing evidence was established in this pass.
+
+#### New and upgraded event records
+
+**Royal Borough of Greenwich — Woolwich: London Lunar New Year Fair 2027**
+
+Urban Garden Fair advertises a two-day London Lunar New Year Fair at **Woolwich Works, The Fireworks Factory, 11 No. 1 Street, SE18 6HD**, on **16–17 January 2027**. The organiser describes more than 100 East Asian-themed stalls, food, handmade goods, cultural activities and live performances. The page says entry is **£2.50 in advance / £4.50 on the door**, with free entry for children under 12; event highlights are marked TBC. Trader/workshop applications are open. This is a new, date-specific market/festival candidate with an identifiable organiser and venue; revisit for programme, public opening hours and advance-ticket details.
+
+Source: [Urban Garden Fair — London Lunar New Year Fair 2027](https://urbangardenfair.com/).
+
+**Westminster — Trafalgar Square: Eid on the Square 2027**
+
+The Greater London Authority's official event page confirms **Saturday 22 May 2027, 12:00–18:00**, at **Trafalgar Square, WC2N 5DN**. Admission is free. The Mayor's annual Eid al-Adha celebration includes live performances, arts and culture, family activities, community stalls and food. The GLA is actively inviting performers, artists, community groups, activity providers, charities, retailers and caterers to participate. This is a strong official, date-and-time-confirmed public event.
+
+Source: [Greater London Authority — Eid on the Square 2027](https://www.london.gov.uk/events/eid).
+
+**Lewisham — Mountsfield Park: People's Day 2027 (official source upgrade)**
+
+The We Are Lewisham official platform confirms **Saturday 10 July 2027** at Mountsfield Park. It describes live music, culture, food, creativity, family activities, arts, crafts and community stalls; trader expressions of interest and a culture-newsletter update route are available. This event was already captured as a 2027 lead in an earlier pass; this is an authoritative source upgrade and stronger confirmation, not a duplicate event record.
+
+Source: [We Are Lewisham — Lewisham People's Day](https://www.wearelewisham.com/page/lewisham-peoples-day/).
+
+#### Irvin Leisure — proposed 2027 travelling funfair portfolio
+
+The operator's pages were reviewed across all four pagination pages on 30 November 2026. The following 2027 dates are explicitly displayed by Irvin Leisure. The operator warns that these are proposed dates, may change, and are not presented as evidence of local-authority permission. Treat them as leads for later council parks/licensing checks and organiser revalidation.
+
+| Borough / area | Operator-listed event | Proposed dates | Notes |
+|---|---|---|---|
+| Newham — West Ham Park | Spring Family Funfair | 14–23 May 2027 | Operator listing |
+| Harrow — Byron Park | EID at Byron Park | 15–16 May 2027 | Event title suggests an Eid-linked funfair; verify public programme and event identity |
+| Brent — Barham Park, Wembley | Family Funfair | 21 May–6 June 2027 | Operator listing |
+| Camden — Primrose Hill | Street Fair | 23 May 2027 | Listed as free entry |
+| Southwark — Burgess Park | Annual Whitsun Funfair | 28 May–6 June 2027 | Operator listing |
+| Lambeth / Wandsworth — Clapham Common | Summer Family Funfair | 11–20 June 2027 | Common spans borough boundary; confirm precise footprint |
+| Kingston upon Thames — Fairfield Recreation Ground | Family Funfair | 11–27 June 2027 | Operator listing |
+| Brent — Kilburn Grange Park | Family Funfair | 25 June–4 July 2027 | Operator listing |
+| Brent — Roe Green Park, Kingsbury | Summer Family Funfair | 2–18 July 2027 | Operator listing |
+| Hackney — Hackney Downs Park | Family Funfair | 9–18 July 2027 | Operator listing |
+| Newham — West Ham Park | Summer Family Funfair | 23–26 July 2027 | Distinct second operator-listed run |
+| Tower Hamlets — Mile End Park | Summer Family Funfair | 23 July–8 August 2027 | Operator listing |
+| Hammersmith & Fulham — Shepherd's Bush Green | Summer Family Funfair | 30 July–15 August 2027 | Operator listing |
+| Brent — Barham Park, Wembley | Family Funfair | 13–30 August 2027 | Distinct second operator-listed run |
+| Islington — Highbury Fields | Family Funfair | 20–30 August 2027 | Operator listing |
+| Hackney — North Millfields | Family Funfair | 3–12 September 2027 | Operator listing |
+| Hounslow — Turnham Green, Chiswick | Classic Family Funfair | 16–20 September 2027 | Operator listing |
+| Bromley — Crystal Palace Park | Halloween & Half Term Funfair | 22–31 October 2027 | Confirm exact event footprint within the wider park |
+| Camden — Primrose Hill | Street Fair | 28 November 2027 | Listed as free entry |
+| Lambeth — Clapham Common | Winter Funfair | 27 December 2027–2 January 2028 | Cross-year event; confirm precise borough footprint |
+
+The operator's first page also displayed other proposed dates, including Hampton Court Palace Green outside Greater London and several earlier portfolio leads already recorded in this report (for example Roundwood Park, Shepherd's Bush Green, Crystal Palace Park, Mile End Park and Clapham Common). Avoid duplicating existing event records; reconcile these as source updates where appropriate. The 2027 list is a moving operator schedule, so recheck before any calendar inclusion.
+
+Sources: [Irvin Leisure — proposed upcoming funfairs, page 1](https://irvinleisure.co.uk/upcoming-funfairs/); [page 2](https://irvinleisure.co.uk/upcoming-funfairs/page/2/); [page 3](https://irvinleisure.co.uk/upcoming-funfairs/page/3/); [page 4](https://irvinleisure.co.uk/upcoming-funfairs/page/4/).
+
+#### Pass 54 reconciliation
+
+| Finding | Disposition |
+|---|---|
+| London Lunar New Year Fair, Woolwich Works, 16–17 January | New organiser-published candidate; programme details TBC |
+| Eid on the Square, Trafalgar Square, 22 May, 12:00–18:00 | New GLA-confirmed free public event |
+| Lewisham People's Day, Mountsfield Park, 10 July | Existing lead; official source upgrade |
+| Irvin Leisure proposed funfair programme | New multi-borough operator watchlist; permission and exact footprint remain unverified; reconcile overlaps with earlier leads |
+| Hampton Court Palace Green funfair | Outside Greater London; exclude from this borough audit |
+
+This pass broadens coverage beyond council calendars and captures a valuable travelling-operator source network. The proposed funfair entries must remain visibly lower-confidence than council-approved or event-organiser-confirmed public programmes. No calendar data or application code has been changed.
