@@ -1808,3 +1808,77 @@ Sources: [Smithfield visitor information](https://www.cityoflondon.gov.uk/suppor
 - Obtain 2027 dates for Hayes Street Farm, Tripes Farm, Queen Mary's Hospital, Raynes Park and Needful Things from their own organisers.
 - Check the Croydon/Purley, Havering, Enfield and Hounslow council event calendars for school-hall and scout-group indoor sales.
 - Continue searching for outer-borough church, school and community-centre fairs that do not appear in the mainstream market directories.
+
+
+## 28. Community-scale makers' markets, seasonal fairs and small-venue discovery
+
+Research checked 30 November 2026. This pass deliberately targets events that are easy to miss in mainstream market directories: curated maker pop-ups in halls, arts-centre fairs, venue-led seasonal events, church/community-centre markets and specialist community formats. A published event date is distinguished from an organiser's annual/seasonal pattern; application listings are not treated as evidence that a trader pitch is booked.
+
+### Strong organiser/venue evidence and published 2027 dates
+
+| Event / series | Physical venue and borough | Verified schedule / status | Evidence and data treatment |
+|---|---|---|---|
+| Local Makers Market — Abney Public Hall editions | Abney Public Hall, Stoke Newington, Hackney | Sat 6–Sun 7 Feb 2027 (Samples, Seconds & Sale); Sat 20–Sun 21 Nov 2027 (Festive Market); visitor hours 11:00–16:00; free entry. | Organiser's 2027 calendar and venue/location pages. Indoor venue series with separately dated editions. The trader application form explicitly says selection is an application only, not a confirmed pitch. |
+| Local Makers Market — Christchurch Hall | Christchurch Hall, Wanstead, Redbridge | Sat 27 Nov 2027, 11:00–16:00; free entry. | Organiser's venue page confirms the single 2027 date and visitor hours. This is distinct from Wanstead's monthly High Street market and from other Christchurch Green events. |
+| Local Makers Market — Corner Corner | Corner Corner, Canada Water, Southwark | Sat 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug and 4 Sep 2027; 11:00–16:00; free entry. | Organiser's venue page confirms these six dated 2027 editions. Do not infer further monthly dates beyond September. |
+| OSO Arts Centre seasonal fairs | OSO Arts Centre, Old Sorting Office, 49 Station Road, Barnes SW13 0LF, Richmond | Spring Fair Sat 24 Apr 2027 10:00–15:00; Autumn Fair Sat 23 Oct 2027 10:00–15:00; Christmas Fair Fri 3 Dec 2027 15:00–20:00. | Direct venue page now publishes all three 2027 dates, correcting the earlier research note that the spring date was still to be confirmed. Free entry; artisan stalls include arts, crafts, jewellery, homewares, food and drink. |
+| Salad Days Market — Corner Corner Sample Sale | Corner Corner, Canada Water SE16 7LL, Southwark | Sat 30–Sun 31 Jan 2027, 11:00–16:00; free entry; organiser advertises 50 brands each day and 20–70% off RRP. | Direct organiser event listing. This is a dated sample-sale edition, not a recurring weekly market. The same venue also hosts a separate Local Makers Market series; keep organiser/series IDs separate. |
+| Clapham Vintage & Flea | Omnibus Theatre, Clapham, Lambeth | Organiser homepage announces return Sun 24 Jan 2027 and says it will be a regular event. | Direct organiser homepage, but the page does not yet expose a full 2027 date list or visitor hours. Record the announced first date; do not generate weekly/monthly recurrence until the schedule is published. Keep separate from the Clapham Makers Market series. |
+| Go East vintage and makers market | Maltby Street / The Ropewalk, Bermondsey, Southwark | Southwark Council event page describes it as a free weekly weekend market; its dated list includes 16–17 and 23–24 Oct 2027, 11:00–16:00. | Council-hosted event page explicitly says this is a publicly contributed event, not a council event. The recurrence claim and dated instances should be stored separately; the published dates are useful even though the page's date list is not a complete calendar. |
+| Sydenham Arts Trail | Sydenham, Lewisham | September 2027; exact dates to be confirmed. | PM Makerspace's own events page confirms a future 2027 trail listing but says dates, venues and participation arrangements remain TBC. This is an arts-trail/community-event lead, not a market instance. |
+
+### Community and specialist leads that should remain unconfirmed or date-pending
+
+| Lead | Borough / venue | What is actually supported | Required next check |
+|---|---|---|---|
+| Wanstead Market | Wanstead High Street, Redbridge | Local specialist guide says first Sunday monthly, 10:00–16:00 and identifies Ace Events as operator on behalf of Redbridge Council. It explicitly says the 2027 first-Sunday dates are calculated from the rule and are not organiser-confirmed; September can move for the Wanstead Festival. | Obtain the council/organiser's dated 2027 calendar before creating instances. Keep separate from Local Makers Market at Christchurch Hall. |
+| Labbaik Events winter markets | Ilford, Redbridge | Organiser site advertises 2026 winter markets at 287 Cranbrook Road and says 2027 dates are coming soon. | Monitor for dated 2027 announcements; do not infer recurrence or exact venue dates. |
+| London Metropolitan University Makers Market | Aldgate and Holloway campuses, City of London / Islington; possible off-campus venue | University page confirms 2026 campus/off-campus market days and says applications reopen in 2027. The 2026 dates were marked TBC and no 2027 market dates are yet published. | Monitor the university's 2027 programme. Distinguish student enterprise market from a public recurring market; confirm public access and actual dates. |
+| Ealing Festive Fayre | Haven Green Baptist Church, Ealing W5, Ealing | Specialist vendor directory describes a free annual pop-up of West London makers and gives 2027 date as not announced; it attributes the event to Ealing Council, which has not been independently confirmed here. | Treat organiser attribution and annual recurrence as directory-only until council/church or event organiser evidence is found. |
+| Honey & Co. Studio Makers' Market | Honey & Co. Studio, Bloomsbury WC1N, Camden | Vendor directory describes an annual free festive makers market, with 2027 date not announced (usually late November). | Find the studio's own announcement before adding a dated 2027 event. |
+| Handmade in Highgate Winter Designer/Maker Fair | Highgate Literary and Scientific Institution, N6, Haringey | Vendor directory describes an annual curated designer/maker fair with multiple weekend editions; 2027 dates not announced. | Confirm with the institution/organiser. Do not create multiple dates from the annual description. |
+| Friends of Pax Lodge Christmas Bazaar | Pax Lodge, Hampstead NW3, Camden | Vendor directory lists an annual November bazaar, but 2027 date is not announced and details are limited. | Seek direct Friends of Pax Lodge / WAGGGS confirmation. |
+| Danish Christmas Fair | Danish YWCA, Maresfield Gardens NW3, Camden | Vendor directory lists an annual late-November fair; 2027 date not announced. | Verify with Danish YWCA before import. |
+| Swedish Church Christmas Fair | Swedish Church, Harcourt Street W1H, Westminster | Vendor directory lists an annual mid-November fair; 2027 date not announced. | Verify date and public admission with the church. |
+| Not A Phase Market | Signature Brew Blackhorse Road, Waltham Forest | Specialist event listing describes a recurring alternative-maker market and a 7 Feb 2027 date, with further 2027 dates claimed. | Retrieve the organiser's own calendar and verify all editions, access and timings before promotion. Directory listing alone is insufficient. |
+
+### Findings and implementation implications
+
+1. **Community venues are first-class market venues.** Halls, churches, arts centres, schools, university campuses and community spaces can host meaningful markets even when the venue itself is not a permanent market. Store venue and organiser separately from the dated event series.
+2. **A series may have only one or a few announced dates.** OSO publishes three annual fairs; Local Makers publishes a defined set of venue-specific dates; Clapham Vintage & Flea announces a 2027 return but not its full calendar. Do not fill gaps using assumed cadence.
+3. **Different organisers can use the same venue.** Corner Corner hosts both Local Makers Market and Salad Days Market; these must remain separate event series with their own event categories, dates and source provenance.
+4. **A shared place name is not a shared market.** Wanstead High Street Market and Local Makers Market at Christchurch Hall are different markets, operators, venues and schedules.
+5. **Venue/operator claims and visitor-facing facts differ.** Trader applications, pitch fees and application deadlines are not visitor opening hours or confirmation that a particular stallholder will attend. The Local Makers application form explicitly disclaims pitch confirmation.
+6. **Council event calendars may host third-party events.** Southwark's Go East page says the event is publicly contributed and not a council event. Record the publisher/source host separately from the organiser/operator.
+7. **Event trails should not be forced into the market category.** Sydenham Arts Trail is a community arts event with participation details pending; it belongs in the broader neighbourhood-events scope, not automatically in markets.
+8. **The research gap is now more about discovering and validating small organisers than finding another general directory.** Local community newsletters, school newsletters, church calendars, venue hire/event pages and organiser social channels are important discovery surfaces. They are leads until the event itself is confirmed.
+
+### Sources
+
+- [Local Makers Market — 2027 calendar](https://localmakers.uk/markets)
+- [Local Makers Market — Corner Corner venue and dated programme](https://localmakers.uk/market-locations/corner-corner)
+- [Local Makers Market — Christchurch Hall venue and dated programme](https://localmakers.uk/market-locations/wanstead)
+- [Local Makers Market — trader application and pitch-status caveat](https://localmakers.uk/apply)
+- [OSO Arts Centre — OSO Fairs and 2027 dates](https://www.osoarts.org.uk/oso-fairs)
+- [Salad Days Market — upcoming markets and January 2027 Sample Sale](https://saladdaysmarket.co.uk/events-salad-days-market-south-london)
+- [Clapham Makers Market — organiser homepage and Clapham Vintage & Flea announcement](https://www.claphammakersmarket.com/)
+- [Southwark Council — Go East at Maltby Street Market](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market)
+- [PM Makerspace — Sydenham Arts Trail 2027 listing](https://pmmakerspace.com/events)
+- [Made in Wanstead — Wanstead Market guide and explicit 2027 date caveat](https://madeinwanstead.com/posts/wanstead-market)
+- [Labbaik Events — official events page](https://www.labbaikevents.com/)
+- [London Metropolitan University — Makers Market](https://new-www.londonmet.ac.uk/services-and-facilities/enterprise/programmes/makers-market/)
+- [VendorsMap — Ealing Festive Fayre lead](https://vendorsmap.com/events/43503)
+- [VendorsMap — Honey & Co. Studio Makers' Market lead](https://vendorsmap.com/events/45474)
+- [VendorsMap — Handmade in Highgate lead](https://vendorsmap.com/events/43494)
+- [VendorsMap — Friends of Pax Lodge Christmas Bazaar lead](https://vendorsmap.com/events/44957)
+- [VendorsMap — Danish Christmas Fair lead](https://vendorsmap.com/events/44992)
+- [VendorsMap — Swedish Church Christmas Fair lead](https://vendorsmap.com/events/44991)
+- [Not A Phase Market — specialist event listing (date verification still required)](https://ludusguide.com/events/not-a-phase-market-london)
+
+### Next research targets
+
+- Continue the borough-by-borough small-venue sweep using local newsletters, school/community-centre calendars and church event pages, rather than relying on market directories alone.
+- Verify the full 2027 calendar and organiser identity for Clapham Vintage & Flea and Not A Phase Market.
+- Recheck annual festive fairs in Camden, Haringey, Ealing and Redbridge when their 2027 announcements appear.
+- Follow the 2027 announcement pages for Labbaik Events and London Metropolitan University's Makers Market.
+- Keep Go East's weekend recurrence and its published dated instances distinct; audit the organiser's own channels for any gaps in Southwark Council's contributed-event listing.
