@@ -829,3 +829,59 @@ The Bromley Council magazine also names Orpington, Penge Maple Road and Chislehu
 6. **Small specialist fairs need a separate discovery stream.** Antiques, vintage and collectors fairs may be listed by specialist directories rather than council event calendars. Preserve organiser identity, date currency and confidence so stale listings do not become false future events.
 7. **Barking and Dagenham remains incomplete.** The Heathway and Valence House leads need primary council/venue confirmation; absence of a retrieved primary page is not evidence that the events or market do not exist.
 
+
+
+## 14. Small independent and specialist market coverage; Barking schedule follow-up — 30 November 2026
+
+### Barking Market: current evidence still conflicts
+
+The current public evidence now provides a clearer source comparison, but does not yet settle the operating days:
+
+- The Barking Market directory entry hosted by Redbridge Council says the market is on East Street, IG11 8EU, has approximately 80 stalls and a food-court area, and opens Monday–Saturday, 09:00–17:00. It publishes the contact email barkingmarket@lbbd.gov.uk, which identifies LBBD as the relevant council contact despite the directory's Redbridge web host. [Directory entry](https://www.redbridge.gov.uk/discover/directory/barking-market/).
+- The National Market Traders Federation (NMTF) record identifies LBBD as operator and names the council market manager, but lists Monday, Tuesday, Thursday, Friday and Saturday (not Wednesday). It estimates around 60 stalls on each trading day and provides different weekday/Saturday pitch rates. [NMTF Barking Outdoor Market record](https://www.nmtf.co.uk/market-near-me/barking-outdoor-market).
+- Both records are current enough to be useful discovery evidence, but neither is a direct dated confirmation from the council market manager. The NMTF record is more operationally detailed; the council-linked directory is more explicit about public opening hours and current approximate stall count.
+
+**Dataset decision:** retain Monday–Saturday, 09:00–17:00 only as a provisional public-facing schedule claim, with a source-conflict/review flag. Store the NMTF Monday/Tuesday/Thursday/Friday/Saturday assertion separately. The immediate resolution task is a direct confirmation from the LBBD market manager; do not silently merge the records or treat Wednesday as verified.
+
+Dagenham Heathway remains a weaker record: AskGreaterLondon lists a Saturday market, 09:00–17:00, at Heathway, RM9 5XP, but this pass did not find a current council or operator page confirming the market's continuing schedule. [AskGreaterLondon listing](https://www.askgreaterlondon.co.uk/events/712745). It remains an aggregator-only lead, not a confirmed recurring event.
+
+### Islington: borough council confirms several distinct market formats
+
+Islington Council's customer-facing market guide is unusually useful because it distinguishes council-managed and independently operated markets and provides public opening hours for several smaller formats. [Islington Council market guide](https://www.islington.gov.uk/business/markets/market-information-for-customers).
+
+| Market | Schedule and details | Treatment |
+|---|---|---|
+| Archway Market | Every Saturday, 10:00–17:00, Navigator Square; over 20 independent local businesses, including vintage fashion, collectables, curiosities and a second-hand bookstall. | Council-confirmed recurring independent-business market. |
+| Tufnell Park Market | Every Saturday, 10:00–14:30, Yerbury Primary School; around 20 independent small businesses focused on small-batch food, drinks and fresh produce. | Council-confirmed recurring school-site market. |
+| Stroud Green Market | Sundays, 10:00–14:30, Stroud Green Primary School; founded in 2017, with local businesses and English farmers. | Council-confirmed recurring market; organiser page should be used for date-specific trader detail. |
+| Whitecross Street Market | Monday–Thursday 11:00–14:00; Friday 09:00–18:00. | Council-confirmed weekday street-food/general market; note the materially different Friday hours. |
+| Camden Passage | Main market days Wednesday and Saturday, approximately 08:00–17:00; additional stalls may operate Thursday, Friday and Sunday subject to short-notice change. | Council-confirmed core days, but variable extra days should not be encoded as guaranteed recurrence. |
+| Nag's Head Indoor Market | Seven days a week, at 22 Seven Sisters Road, N7 6AG. The council guide describes second-hand and antique items, clothes, crafts, jewellery and international food. | Indoor daily market; current visitor hours need separate confirmation rather than assuming the general council market page gives them. |
+
+The council guide also references a Sunday car-boot format at the Nag's Head/Seven Sisters Road location, with visitor entry free and published Sunday hours 10:00–14:30. This should be represented as a distinct event/market session rather than merged into the indoor market's daily operation.
+
+### Wanstead: separate market identities and confirmed maker-market date
+
+Wanstead illustrates why discovery needs to distinguish the general High Street market from independently curated craft events:
+
+- The Local Makers Market organiser confirms its next market as Saturday 5 December 2026 at Christchurch Hall, Wanstead, and has published a 2027 market programme/application page. Its currently listed Wanstead date for 2027 is Saturday 27 November at Christchurch Hall. [Organiser home page](https://localmakers.uk/); [2027 applications and date list](https://localmakers.uk/apply-market).
+- The organiser lists further London 2027 dates at Abney Public Hall, Stoke Newington (6–7 February and 20–21 November) and Corner Corner, Canada Water (3 April, 1 May, 5 June, 3 July, 7 August and 4 September). These are published event dates, not merely inferred monthly recurrence. [2027 date list](https://localmakers.uk/apply-market).
+- Made in Wanstead's local guide distinguishes the Ace Events High Street market (first Sunday monthly, with a separate third-Saturday December market) from the Local Makers Market at Christchurch Hall and from pub-hosted seasonal markets. It also notes that the regular 2027 first-Sunday dates are inferred from recurrence and are not all individually confirmed by Ace Events. [Local market guide](https://madeinwanstead.com/posts/wanstead-market).
+
+**Dataset decision:** maintain separate organiser/event identities for Ace Events' High Street market, Local Makers Market at Christchurch Hall, and one-off pub Christmas markets. Only publish the 27 November 2027 Local Makers date as an announced event; mark the first-Sunday 2027 Ace dates as expected recurrence pending organiser confirmation.
+
+### Bermondsey: specialist antiques market
+
+Southwark Council's event page describes Bermondsey Antique Market as a free-to-attend, publicly contributed event (not a council-run event), held every Friday. It lists antiques, vintage, collectables, jewellery and art, with published sessions 07:00–14:00. The page currently exposes future dated entries for 25 June, 2 July and 9 July 2027, as well as December 2026 dates. [Southwark Council event page](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market).
+
+**Dataset decision:** this is a strong council-hosted discovery record for a privately organised specialist market. Keep the organiser/operator classification distinct from council ownership. Use the weekly Friday recurrence only while the event page continues to confirm it, and preserve explicit dated entries where available.
+
+### Research implications
+
+1. **Council-hosted directories are not necessarily council-operated events.** Southwark explicitly labels Bermondsey Antique Market as publicly contributed; distinguish platform publisher, event organiser and venue/operator.
+2. **Market pages can contain several separate formats at one address.** Islington's indoor market and Sunday car boot should not be collapsed into one generic record.
+3. **School sites and church halls are significant market venues.** Archway, Tufnell Park, Stroud Green and Christchurch Hall demonstrate that borough research must include community and education venues, not just high streets and civic squares.
+4. **Announced dated events and recurrence-derived expected dates need different confidence states.** The Local Makers 27 November 2027 date is explicitly listed; Ace Events' other 2027 first-Sunday dates are inferred from a rule and require confirmation.
+5. **A source's host domain does not necessarily identify the market operator.** The Barking directory is hosted on a Redbridge domain but provides LBBD contact details; retain source publisher and market operator as separate fields.
+6. **Barking and Dagenham is not closed out.** Direct manager confirmation is still needed for Barking's Wednesday trading status, and Dagenham Heathway needs primary confirmation of existence, recurrence and public hours.
+
