@@ -2387,3 +2387,59 @@ Antiques Fair Map's London index is a valuable specialist discovery layer. Its o
 - [Chiswick Car Boot Sale — official recurrence, January exception and upcoming 2027 dates](https://chiswickcarbootsale.com/)
 
 Research only: no application code or live calendar event data changed.
+
+
+### Further specialist-fair and dated-vintage-market pass (30 November 2026)
+
+#### Newly verified 2027 visitor events
+
+- **Adams Antiques Fairs — Royal Horticultural Halls, Westminster:** organiser publishes 11 Sunday dates: 24 January, 28 February, 21 March, 18 April, 16 May, 13 June, 4 July, 12 September, 3 October, 7 November and 12 December 2027. Published hours are 10:00–16:30. No August date is listed; do not fill the gap by assuming a monthly recurrence. The organiser's page gives the venue as Elverton Street, SW1 2PB.
+- **Kensington Antiques Fair — West London:** organiser confirms Sunday 30 May 2027 and describes capacity for approximately 150 stalls. Its product mix spans antiques, vintage, collectables, watches, toys, jewellery, militaria, stamps and coins. This is a useful generalist specialist-fair record rather than a permanent market.
+- **CADA Art & Antiques Fair — Chelsea Old Town Hall, Kensington & Chelsea:** the Cotswold Art & Antiques Dealers' Association page publishes 18–21 March 2027, with daily hours and £10 admission. Retain the organiser page as the primary date source; a conflicting trade-association listing was surfaced during discovery and should be monitored rather than silently blended into the record.
+- **The London Antique Rug & Textile Art Fair (LARTA) — The Decorative Fair, Battersea Park, Wandsworth:** 19–24 January 2027. Organiser describes antique rugs, carpets, tribal weavings and textile art, with pieces for sale and public visitor information.
+- **Winter Decorative Fair — Battersea Park, Wandsworth:** 19–24 January 2027. The organiser describes a visitor-facing antiques, design and collectors' fair, established in 1985. LARTA is co-located in the same venue/date window but is a distinct specialist fair and must not be deduplicated into the Decorative Fair series.
+- **London Antique & Vintage Textile Fair — Chelsea Old Town Hall, Kensington & Chelsea:** 17 October 2027, 10:00–16:30. Textile Society confirms visitor entry, ticket prices (£5–£15), early/trade/member entry from 10:00 and general entry from 11:30.
+- **So Last Century — multi-venue vintage programme:** organiser has published a substantial 2027 schedule: Goldsmiths, New Cross on 7 March; Beckenham Place Park on 29 March, 3 May, 31 May, 18 July and 30 August; Dulwich Picture Gallery on 20 June; and St Dunstan's College, Catford on 16–17 October. These are separately dated venue editions of one organiser's programme, not one continuous market or one venue recurrence.
+- **East Barnet Festival — Barnet:** organiser confirms its return on 3–4 July 2027 and explicitly promotes stalls and food alongside music, dance, entertainment, cars and funfair attractions. The organiser says the festival will not run in 2026 while it plans its return; do not treat the 2027 edition as a routine uninterrupted annual recurrence.
+- **Great Exhibition Road Festival — South Kensington, Kensington & Chelsea:** organiser confirms 19–20 June 2027 for its free science-and-arts festival. The current official description confirms food from around the world but does not establish an independent market or stall marketplace. Include only if the calendar's wider public-event scope admits it; otherwise keep it as a cultural-event lead, not a market record.
+- **London Book Fair — ExCeL, Newham:** 16–18 March 2027, with professional publishing-industry attendance criteria. Its exhibitor/illustrators' gallery is industry-facing; do not list it as a general-public market or visitor fair. Model as trade-only or exclude from the public visitor index.
+- **London Textile Fair — Business Design Centre, Islington:** 12–13 January 2027, 09:00–18:00. The organiser explicitly describes it as a specialised trade exhibition for fashion fabrics, apparel accessories, print studios and garment manufacturers. Exclude from the general-public visitor calendar; retain as a trade-only classification test if the data model supports it.
+
+#### Dated market and recurring-series evidence
+
+- **Bermondsey Antique Market — Southwark:** Southwark Council's contributed-event page describes a free-to-attend antiques, vintage and collectables market operating every Friday. Its dated schedule currently exposes 25 June, 2 July and 9 July 2027, each 07:00–14:00. Treat the weekly recurrence statement and the individually surfaced dates as separate evidence. The page also labels the event as publicly contributed rather than council-organised, which should be preserved in organiser/provenance fields.
+- **The Giant London Flea — Stratford, Newham:** Antiques Fair Map's current directory snapshot reports selected Sunday dates of 3 January, 7 February and 7 March 2027, but the earlier audit already found a malformed 7 March date range in the organiser calendar. Keep 3 January and 7 February as secondary-index leads pending direct organiser confirmation; do not ingest 7 March until the malformed primary listing is corrected.
+- **Peckham Salvage Yard — Southwark:** directory reports 16–17 January 2027 as the next selected weekend, but this pass did not locate a corresponding direct organiser event page. Keep as a secondary discovery lead, not a confirmed dated event.
+- **Wimbledon Homes & Antiques Fair — Merton:** directory reports 4 April, 2 May, 20 June, 18 July, 15 August and 5 September 2027, while explicitly marking them not yet confirmed. Do not promote these to confirmed instances without the organiser's own 2027 schedule.
+- **Crook Log Antique & Collectors Fair — Bexley:** directory repeats 10 January, 7 March, 9 May and 3 October 2027, but marks them not yet confirmed. Preserve the previously established distinction between organiser-backed recurrence information and a dated instance; do not elevate the directory dates.
+- **Hackney Flea Market, Walthamstow Flea Market and Greenwich Market:** the specialist directory provides useful current discovery coverage, but this snapshot does not establish new 2027 dated editions for these series. Do not create dated records from their general operating patterns.
+
+#### Data-model and editorial implications
+
+1. **Fair series versus co-located exhibitions:** LARTA and the Winter Decorative Fair share venue and dates but have different organisers, scopes and visitor propositions. Preserve distinct series/instances and allow venue/time overlap; deduplication by venue plus date would be destructive.
+2. **Dated editions versus monthly recurrence:** Adams' 11 published dates include an August gap and irregular summer/autumn spacing. Store explicit dated instances, not a simplistic monthly recurrence rule.
+3. **Public, trade and mixed sessions:** Textile Society's textile fair has separate early and general visitor entry; London Book Fair and London Textile Fair are trade-oriented. Audience eligibility and entry windows belong at session level.
+4. **Organiser versus contributed listing:** Southwark Council explicitly identifies Bermondsey Antique Market as a contributed event, not a council event. The publisher of a listing must not automatically become the event organiser.
+5. **Evidence confidence must remain visible:** Antiques Fair Map is useful for discovery and cross-checking, but its own snapshot marks several dates "not yet confirmed". Keep those as leads until an organiser or venue source confirms them.
+6. **Event component taxonomy:** Great Exhibition Road Festival confirms food but not a market. A food offer alone is insufficient evidence of an independent market component.
+7. **Cancellations and relaunches:** East Barnet Festival's explicit 2026 hiatus followed by a 2027 relaunch is an event-history fact, not a routine recurrence exception. Preserve cancellation/return status and source dates.
+8. **Geography:** record the physical venue borough independently of the fair's brand or organiser. For example, the Royal Horticultural Halls are in Westminster, Chelsea Old Town Hall is in Kensington & Chelsea, and the Decorative Fair site is in Wandsworth.
+
+#### Sources
+
+- [Adams Antiques Fairs — official 2027 dates, venue and opening hours](https://www.adamsantiquesfairs.com/fair-dates)
+- [Kensington Antiques Fair — official 30 May 2027 date and circa 150-stall visitor offer](https://kensingtonantiquesfair.co.uk/)
+- [CADA — organiser's 18–21 March 2027 dates and visitor information](https://www.cotswolds-antiques-art.com/cada-fairs)
+- [LARTA — official 19–24 January 2027 dates and specialist scope](https://www.larta.net/)
+- [Winter Decorative Fair — official 19–24 January 2027 dates and visitor offer](https://decorativefair.com/winter-fair/)
+- [Textile Society — official London Antique & Vintage Textile Fair listing, 17 October 2027](https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2)
+- [So Last Century — organiser's 2027 trader/event calendar](https://www.solastcenturyfair.co.uk/traders)
+- [East Barnet Festival — official 3–4 July 2027 return announcement](https://www.eastbarnetfestival.co.uk/)
+- [Great Exhibition Road Festival — official 19–20 June 2027 dates](https://www.greatexhibitionroadfestival.co.uk/about-us/about-festival/)
+- [London Book Fair — official visitor information and 16–18 March 2027 dates](https://www.londonbookfair.co.uk/en-gb/visit.html)
+- [The London Textile Fair — official 12–13 January 2027 dates and trade-only positioning](https://thelondontextilefair.co.uk/)
+- [Southwark Council — Bermondsey Antique Market recurrence, dated listings and contributed-event status](https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market)
+- [Antiques Fair Map — London market/fair index and provisional 2027 dates](https://antiquesfairmap.co.uk/area/london/)
+- [Stallday — broad London vintage/antiques discovery index](https://stallday.co.uk/vintage-markets)
+
+Research only: no application code or live calendar event data changed.
