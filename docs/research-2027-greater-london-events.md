@@ -3039,3 +3039,51 @@ Sources: [Stall & Craft Collective — Greater London craft fairs](https://www.s
 | Greater London — specialist directories | Craft-fair and show listings | Discovery-only sources; verify against organisers and apply event-scope rules |
 
 This pass adds one new organiser-confirmed craft fair, improves the provenance of an existing Deptford open-studios lead, and identifies a promising but not yet primary-source-verified Spitalfields schedule. It also strengthens the seasonal source register for Cockpit's two major maker communities. No calendar data or application code has been changed.
+
+
+
+### 58.12 Fifty-seventh discovery pass — independent vintage-market operators and high-street activation programmes
+
+This pass follows independent market operators across multiple London neighbourhoods and checks local-authority/BID high-street initiatives. The aim is to find specific public dates while distinguishing commercial markets from cultural activations that do not permit trading.
+
+#### Lewisham — Judy's Blackheath Market, Blackheath Halls
+
+Judy's official event page confirms **Blackheath Market** on **Saturday 13 February 2027, 11:00–15:30**, at **Blackheath Halls, 23 Lee Road, Blackheath, SE3 9RQ**. The organiser describes a curated vintage furniture, homewares and decorative-art market with **30 specialist traders**. The page publishes timed entry tiers (£5 early entry, £4 general advance, £5/£4 on-door general entry, £2 from 14:30 and free entry from 15:00); under-16s go free. This is a new date-specific, organiser-confirmed fair candidate. The venue's borough attribution is Lewisham, corroborated by We Are Lewisham's organisation directory; do not assign it to Greenwich merely because Blackheath crosses borough boundaries.
+
+Sources: [Judy's — Blackheath Market, 13 February 2027](https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0); [We Are Lewisham — Blackheath Halls](https://www.wearelewisham.com/organisations/blackheathhalls/); [Royal Borough of Greenwich — Blackheath Halls directory record](https://www.royalgreenwich.gov.uk/directory_record/3350/blackheath_halls).
+
+#### Barnet — Judy's Hampstead Market, St Jude's on the Hill
+
+Judy's London market listing announces a new **Hampstead Market** at **St Jude's on the Hill, Central Square, Hampstead Garden Suburb, NW11 7AH**, on **Saturday 23 January 2027, 10:30–15:30**. The organiser describes hand-picked independent vintage traders specialising in mid-century furniture, lighting, art and homewares, sourced from the UK and Europe. The listing says this is a brand-new location for the operator. The church's own contact page confirms the venue address. This is a new, date-specific organiser-published market candidate; admission details should be taken from the individual event/ticket page when available, not inferred from other Judy's events.
+
+Sources: [Judy's — London markets](https://judysvintagefair.com/vintage-markets-london); [St Jude's — official contact/location](https://www.stjudeonthehill.com/contact).
+
+#### Hackney — Go East Vintage & Creatives Market, Eastway Baths (source upgrade)
+
+The existing candidate register already notes **Go East Vintage & Creatives Market** at **Eastway Baths, 80 Eastway, Hackney Wick, E9 5JH**, on **Saturday 23 January 2027, 14:00–19:00**, free entry. This pass upgrades its provenance: the organiser's own event page gives the exact date, hours, address and free-entry status, and describes a curated mix of vintage traders, independent makers, artists and creatives. Eventbrite independently attributes the event to Go East Vintage and repeats the same details. This is a source upgrade to the existing pass-11 lead, not a new duplicate.
+
+Sources: [Go East Vintage — official event page](https://goeast.uk/); [Eventbrite — Go East Vintage & Creatives Market at Eastway Baths](https://www.eventbrite.co.uk/e/go-east-vintage-creatives-market-at-eastway-baths-tickets-2004373382744).
+
+#### Bexley — Broadway Stage 2027: local activation source, not a market
+
+Bexley Council's new **Broadway Stage** initiative, delivered with Bexleyheath BID and Broadway Shopping Centre, invites schools, community groups, voluntary organisations, performance collectives and creatives to propose curated performances, workshops, dance, theatre, music and visual-art pop-ups across Bexleyheath Broadway throughout 2027. Expressions of interest opened 16 November 2026 on a rolling basis, with priority for first-quarter 2027 activity. The council explicitly says **commercial trading is not permitted** under this scheme. It therefore should not be classified as a market or fair, and no specific public event date is yet confirmed. It is nevertheless a valuable primary-source channel for future community cultural activations and evidence of a structured town-centre programming partnership.
+
+Source: [London Borough of Bexley — Broadway Stage: bring your performance to the Broadway Stage](https://www.bexley.gov.uk/towncentres/broadwaystage).
+
+#### Cross-borough operator reconciliation
+
+Judy's London portfolio also publishes several January 2027 events already present in the report's wider candidate register, including Marylebone (16 January), East London at the Art Pavilion in Mile End (17 January), Hyde Park (29–30 January) and Crouch End (31 January). These were treated as cross-checks and not duplicated. The new discoveries in this pass are the Blackheath and Hampstead editions above. The operator describes itself as curating London vintage and flea markets since 2004, making its venue portfolio a useful recurring source to revisit as further 2027 dates are announced.
+
+Source: [Judy's — London vintage and flea markets](https://judysvintagefair.com/vintage-markets-london).
+
+#### Pass 57 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Lewisham — Blackheath Village | Judy's Blackheath Market, 13 February 2027, 11:00–15:30, Blackheath Halls | New organiser-confirmed market; 30 specialist traders; timed admission tiers |
+| Barnet — Hampstead Garden Suburb | Judy's Hampstead Market, 23 January 2027, 10:30–15:30, St Jude's on the Hill | New organiser-published market; venue address corroborated; admission details to confirm |
+| Hackney — Hackney Wick | Go East Vintage & Creatives Market, 23 January 2027, 14:00–19:00, Eastway Baths | Existing candidate strengthened by direct organiser and ticketing evidence; free entry |
+| Bexley — Bexleyheath Broadway | Broadway Stage 2027 | New council/BID activation programme; commercial trading expressly excluded; monitor for dated public performances and workshops |
+| Cross-borough — Judy's market portfolio | Marylebone, Mile End, Hyde Park and Crouch End January 2027 dates | Existing candidates cross-checked; no duplicate records added |
+
+This pass adds two new date-specific market candidates, upgrades one existing Hackney candidate with direct organiser evidence, and identifies a council/BID-led 2027 high-street activation channel while preserving the distinction between cultural programming and commercial markets. No calendar data or application code has been changed.
