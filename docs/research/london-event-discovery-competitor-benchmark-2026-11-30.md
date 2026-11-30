@@ -2745,3 +2745,51 @@ Hounslow Council's current pending street-trading applications index includes do
 5. **Separate market-level and format-level trader counts.** Hackney's 100+ Ridley Road stall count describes the overall market, not the Sunday Collective specifically; Chatsworth Road's 50+ active traders is tied to that market page and should not be copied to another series.
 
 Research only: no application code or live calendar event data changed.
+
+
+## Islington council market inventory and 2027 Southwark dated-instance audit — 30 November 2026
+
+### Islington: additional official market coverage and precise format distinctions
+
+Islington Council's current customer-facing markets page provides a consolidated primary-source schedule for council-managed and privately operated markets. The existing report already records Archway, Stroud Green, Tufnell Park, Whitecross Street and Camden Passage. This audit adds two material omissions and tightens the data model for shared market locations.
+
+| Market / format | Location | Council-published schedule | Dataset treatment |
+|---|---|---|---|
+| Nag's Head Indoor Market | 22 Seven Sisters Road, Holloway, N7 6AG | Seven days: Mon 08:00–20:30; Tue–Thu 08:00–21:30; Fri–Sat 08:00–22:30; Sun 08:00–20:00 | Established indoor market, operating since 1975; second-hand and antiques, clothes, crafts, jewellery and international hot-food stalls. This is a distinct indoor market, not the Nags Head open-air weekend market. |
+| Nags Head Open-Air Weekend Market | Grafton Primary School playground, Bowman's Place, Holloway | Saturday 08:00–16:00 traditional general market; Sunday 10:00–14:30 car boot; free visitor entry | Privately run. Model Saturday market and Sunday car boot as separate market formats/sessions at one venue, with different visitor expectations and inventory. |
+| Chapel Market | Angel, Islington | Tuesday–Saturday 09:00–18:00; Sunday 08:30–16:00 | Traditional street market; six-day schedule. The Sunday Islington Farmers' Market is a separate specialist series operating within the same street/market location, 10:00–14:00. |
+| Exmouth Market | Clerkenwell | Monday–Friday 09:00–18:00 | Council lists more than 20 designated food pitches. Do not infer weekend trading from surrounding independent shops/restaurants. |
+| Camden Passage | Angel | Main days Wednesday and Saturday, approximately 08:00–17:00; extra Thursday/Friday/Sunday stalls are variable and subject to short-notice change | Council identifies three separate market areas: Pierrepoint Arcade, Charlton Place and Camden Passage. Store core recurrence separately from opportunistic extra-day trading. |
+
+The same page reconfirms Archway Market (Saturday 10:00–17:00, 20+ independent businesses), Stroud Green Market (Sunday 10:00–14:30), Tufnell Park Market (Saturday 10:00–14:30, around 20 small businesses) and Whitecross Street (Monday–Thursday 11:00–14:00; Friday 09:00–18:00). These are council-published visitor schedules, not dated 2027 event instances.
+
+**Primary source:** [Islington Council — Market information for customers](https://www.islington.gov.uk/business/markets/market-information-for-customers). The page also provides operator contacts and links for several markets.
+
+### Southwark: Go East at Maltby Street — exact published 2027 coverage
+
+Southwark Council's contributed-event page describes **Go East at Maltby Street Market** as a free weekly vintage and makers market alongside the Ropewalk, featuring vintage fashion, jewellery, art, ceramics, homeware, vinyl and cameras. The listing explicitly says it is a publicly contributed event, not a council event, and states a weekend recurrence.
+
+The page now enumerates Saturday and Sunday instances from **2 January through 24 October 2027**, each shown as **11:00–16:00**. It does not currently expose November or December 2027 dates. This is stronger than a generic recurring-hours claim: preserve the individual council-hosted dated records that are actually listed, but do not auto-generate November/December dates from the recurrence rule. The page's Saturday 11:00–16:00 session also differs from the organiser/market description surfaced elsewhere which states Saturday 10:00–17:00; keep that source-specific hours conflict visible rather than flattening the schedule.
+
+**Primary listing:** [Southwark Council — Go East at Maltby Street Market](https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market).
+
+### Barking Market: current council-linked directory still does not resolve the schedule conflict
+
+The Redbridge Council-hosted Barking Market page now explicitly describes the "newly updated" market at **East Street, Barking, IG11 8EU**, with approximately **80 stalls**, a food-court area and public opening **Monday–Saturday, 09:00–17:00**. It publishes the LBBD contact address barkingmarket@lbbd.gov.uk. NMTF's market record still lists Monday, Tuesday, Thursday, Friday and Saturday and approximately 60 stalls per trading day, with LBBD named as operator.
+
+This strengthens the current Monday–Saturday / 80-stall claim as a current council-linked public-information assertion, but the page is hosted by Redbridge rather than LBBD and the NMTF record remains inconsistent. It does not establish whether the market's current manager has explicitly approved the six-day schedule or whether every listed day has the full stall count.
+
+**Dataset treatment:** retain both assertions with source publisher, source timestamp and review status. Do not treat 80 stalls as a guaranteed daily attendance or pitch count, and do not silently delete NMTF's Wednesday omission. Direct confirmation from the LBBD market manager remains outstanding.
+
+Sources: [Redbridge Council-hosted Barking Market listing](https://www.redbridge.gov.uk/discover/directory/barking-market/); [NMTF Barking Outdoor Market record](https://www.nmtf.co.uk/market-near-me/barking-outdoor-market).
+
+### Data-model implications
+
+1. **Same street, different market series:** Chapel Market's Sunday farmers' market should be a distinct series from the general street market, despite co-location and overlapping public hours.
+2. **Same venue, different format and audience:** Nags Head's Saturday general market and Sunday car boot need separate recurrence, category, trader inventory and visitor-session records; its indoor market is a third distinct series.
+3. **Core versus variable operating days:** Camden Passage's Wednesday/Saturday core schedule should not be contaminated by variable extra-day trading.
+4. **Dated recurrence feeds can be incomplete:** Go East's page currently exposes 2027 dates only through 24 October. Preserve the published instances and the recurrence rule separately; missing late-year dates are not confirmation and should be generated only as provisional candidates if the product supports them.
+5. **Council-hosted does not mean council-operated:** both Go East and Bermondsey Antique Market are explicitly marked publicly contributed. Store event publisher and event organiser independently.
+6. **Market scale claims need scope:** Islington's "20+ pitches" for Exmouth Market and around 20 traders at Tufnell Park belong to those individual markets; Barking's approximate 80 stalls is a current market-level claim, not guaranteed attendance on every trading day.
+
+Research only: no application code or live calendar event data changed.
