@@ -1268,3 +1268,66 @@ Sources: [Tower Hamlets market directory](https://www.towerhamlets.gov.uk/lgnl/b
 6. **Barking Market's operating days remain unresolved.** A hosted directory says Monday–Saturday, while NMTF says Monday, Tuesday, Thursday, Friday and Saturday. Direct operator confirmation remains a priority.
 7. **Havering's market inventory appears concentrated around Romford.** The pass verified Romford Market and several seasonal/community fairs, but did not find reliable evidence for additional permanent borough markets; absence of evidence is not proof none exist.
 8. **Borough assignment requires coordinate-level verification.** Hackney Bridge's E15 postcode is not sufficient on its own to settle the borough boundary; geocode the venue entrance and check the administrative polygon before assigning Newham or Tower Hamlets.
+
+
+## 19. Greater London borough coverage audit and residual gaps
+
+### Coverage matrix (research status as at 30 November 2026)
+
+This is a coverage-of-research matrix, not a claim that every market in each borough has been exhaustively discovered. “Initial source pass” means the report contains one or more named market/event sources for the borough. “Dedicated sweep” means the report includes a distinct borough section or a substantive borough-specific source-register pass. City of London is tracked separately from the 32 boroughs.
+
+| Area | Current research status | Evidence / next action |
+|---|---|---|
+| Barking and Dagenham | Dedicated sweep; unresolved | Barking Market days conflict; Dagenham Heathway and Valence House need primary confirmation. |
+| Barnet | Dedicated sweep; partial | The Spires and Chipping Barnet; continue independent and seasonal fairs. |
+| Bexley | Dedicated sweep; partial | Hall Place, Lesnes Abbey, Crook Log antiques fair; clarify Danson House current status and 2027 dates. |
+| Brent | Dedicated sweep; partial | Queen's Park, Wembley Park's separate programmes; continue neighbourhood coverage. |
+| Bromley | Dedicated sweep; partial | Charter, Orpington, Penge, Chislehurst, Keston and Beckenham Place Mansion; continue smaller fairs. |
+| Camden | Dedicated sweep; substantial | Council and private markets mapped; verify specialist programmes and seasonal dates. |
+| Croydon | Dedicated sweep; unresolved | Clocktower recurrence conflicts; verify North End visiting markets and pop-ups. |
+| Ealing | Initial and cross-borough coverage; partial | Ealing Farmers' Market, Horsenden and wider event leads; needs a dedicated borough inventory. |
+| Enfield | Dedicated sweep; partial | Charter Market and council event leads; continue independent and outer-neighbourhood coverage. |
+| Greenwich | Dedicated sweep; substantial | Council/private directory and multiple recurring programmes; verify vintage-market schedule. |
+| Hackney | **Not yet covered to dedicated-sweep standard** | Priority gap: council street markets, Broadway Market, Ridley Road, Chatsworth Road, Netil, Columbia Road boundary/overlap, weekend makers and antiques events. |
+| Hammersmith and Fulham | Dedicated sweep; partial | North End Road, Lyric Square, Wood Lane, Fulham Farmers' Market; verify other neighbourhood events and stale Parsons Green lead. |
+| Haringey | Dedicated sweep; partial | Council strategy and Seven Sisters; current operator/schedules for Tottenham Green, Myddleton Road and Muswell Hill unresolved. |
+| Harrow | Dedicated sweep; partial | Greenhill Place and Headstone Manor; verify Harrow Gateway and independent dates. |
+| Havering | Dedicated sweep; partial | Romford Market and seasonal fairs; investigate whether additional permanent markets operate. |
+| Hillingdon | Dedicated sweep; partial | Northwood, Ruislip Duck Pond, Uxbridge; resolve hours and trial-market status. |
+| Hounslow | Dedicated sweep; substantial lead inventory | Chiswick market network and Brentford leads; validate each organiser's current schedule and 2027 dates. |
+| Islington | Dedicated sweep; substantial | Council inventory includes multiple street, indoor and school markets; verify private market changes. |
+| Kensington and Chelsea | Dedicated sweep; substantial | Portobello/Golborne and specialist markets; verify independent schedules and Sunday exceptions. |
+| Kingston upon Thames | Dedicated sweep; partial | Ancient Market, Christmas Market and Frost Fair; track temporary post-fire stall recovery. |
+| Lambeth | **Not yet covered to dedicated-sweep standard** | Priority gap: Brixton, Lower Marsh, Herne Hill, Venn Street, Streatham, West Norwood, community and seasonal makers markets. |
+| Lewisham | Dedicated sweep; substantial | Council directory plus Brockley, Telegraph Hill, Horniman and other independent markets; verify 2027 dates. |
+| Merton | Dedicated sweep; partial | Mitcham, Morden and independent venues; confirm operator recurrence and market identity. |
+| Newham | Dedicated sweep; substantial | Seven current council programmes plus Flea London; historic sites require status checks. |
+| Redbridge | Dedicated sweep; partial | Ilford trial, Wanstead and South Woodford; monitor trial review and December exceptions. |
+| Richmond upon Thames | Dedicated sweep; partial | Twickenham, Kew and seasonal leads; verify operator schedules for Duck Pond and Twickmas. |
+| Southwark | Initial and cross-borough coverage; partial | Bermondsey Antique Market and other event leads; needs a dedicated borough inventory. |
+| Sutton | Dedicated sweep; partial | Sutton, Wallington and Carshalton fairs; confirm annual dates and additional community events. |
+| Tower Hamlets | Dedicated sweep; substantial | Ten council designations plus independent indoor and farm markets; resolve proposed schedule changes. |
+| Waltham Forest | Dedicated sweep; partial | Walthamstow, Lloyd Park and Wood Street; verify Sunday Social and independent pop-ups. |
+| Wandsworth | **Not yet covered to dedicated-sweep standard** | Priority gap: Tooting, Balham, Battersea, Wandsworth Town, Putney, Southfields and farmers'/community markets. |
+| Westminster | Dedicated sweep; substantial | Council street markets and farmers' markets; verify independent and seasonal programmes. |
+| City of London (separate) | **Not yet covered to dedicated-sweep standard** | Priority gap: Leadenhall, Billingsgate, Smithfield transition/status, New Spitalfields (boundary/location verification), Carter Lane and Guildhall-area seasonal events. |
+
+### Coverage totals and interpretation
+
+- Dedicated borough-specific sweep sections/source-register passes: 28 of 32 boroughs.
+- Boroughs with initial or cross-borough evidence but no dedicated sweep: Ealing and Southwark.
+- Boroughs not yet covered to dedicated-sweep standard: Hackney, Lambeth and Wandsworth.
+- City of London is tracked separately and remains a dedicated research gap.
+- These counts describe the report's research structure, not market completeness or event-data readiness. Even “substantial” boroughs retain unresolved sources, recurrence checks and annual-date work.
+
+### Recommended next research order
+
+1. **Hackney** — high-density independent and specialist market ecosystem; also resolve Columbia Road's borough/location context without duplicating the Tower Hamlets record.
+2. **Lambeth** — multiple established neighbourhood markets and community programmes.
+3. **Wandsworth** — broad geographic spread with several distinct town-centre and farmers' markets.
+4. **City of London** — separate administrative area with wholesale, historic and specialist markets; verify operational changes and relocations carefully.
+5. **Ealing and Southwark dedicated inventories** — convert cross-borough mentions into full source-register coverage.
+
+### Audit limitations
+
+The report currently has no uniform per-borough denominator for “all markets” because councils publish inventories inconsistently and independent operators are fragmented. A borough can have a strong council directory and still have many independent fairs missing. The next iteration should add per-market records with source type, last checked date, evidence grade, schedule confidence, recurrence type, status, geocoding confidence and unresolved questions; then measure borough completeness against a repeatable source-discovery checklist rather than a raw count of named markets.
