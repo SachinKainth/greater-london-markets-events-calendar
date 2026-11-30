@@ -2954,3 +2954,42 @@ Sources: [Irvin Leisure — proposed upcoming funfairs, page 1](https://irvinlei
 | Hampton Court Palace Green funfair | Outside Greater London; exclude from this borough audit |
 
 This pass broadens coverage beyond council calendars and captures a valuable travelling-operator source network. The proposed funfair entries must remain visibly lower-confidence than council-approved or event-organiser-confirmed public programmes. No calendar data or application code has been changed.
+
+
+### 58.10 Fifty-fifth discovery pass — Chelsea estate calendar and Brick Lane venue portfolio
+
+This pass targets organiser/estate calendars and independent venue networks, adding two date-specific 2027 events and a set of October follow-up leads.
+
+#### Chelsea — Cadogan estate event programme
+
+Cadogan Estates' dedicated **2027 events calendar** was checked on 30 November 2026. It publishes the following additional programme detail:
+
+- **Chelsea Art Market**, Duke of York Square, **18 April and 13 June 2027**. Cadogan describes an open-air market featuring around 30 artists, with painting, ceramics, print, sculpture, embroidery and collage. This is a new date-specific market candidate not previously found in the report. 2027 public opening hours, stall layout and admission details are not yet stated; do not copy times from earlier editions.
+- **Chelsea History Festival**, October 2027, exact dates TBC. Cadogan describes a programme of history, storytelling and performances. Retain as a seasonal follow-up lead, not a dated event.
+- **Chelsea Dog Day**, October 2027, exact date TBC. Cadogan describes a dog-themed neighbourhood celebration including a dog-themed market and dog-related entertainment. This is a relevant market lead; await the date, public programme and exact footprint.
+- **Strawberries & Screen**, Duke of York Square, 9–11 July 2027, is listed as complimentary live screenings of Wimbledon matches. This is not itself a market/fair; retain only as context for the estate's public activation programme unless later evidence identifies a market component.
+- The same calendar confirms the weekly **Duke of York Square Food Market** runs every Saturday, 10:00–16:00, with 45 food and drink stalls. This is a useful primary-source schedule/scale confirmation for the existing standing-market record, not a new event occurrence.
+- Cadogan also lists Chelsea in Bloom (17–23 May) and Chelsea Arts Festival (16–19 September); both are already captured elsewhere in this report and are not duplicated.
+
+Source: [Cadogan Estates — 2027 events calendar](https://www.cadogan.co.uk/cadogan-events-calendar/). The InChelsea event archive provides contextual evidence of earlier Chelsea Art Market editions, but prior-year opening hours are not carried forward to 2027: [Chelsea Art Market — InChelsea](https://www.inchelsea.co.uk/events/chelsea-art-market).
+
+#### Tower Hamlets — Brick Lane Jazz Festival
+
+The organiser confirms **Thursday 22 to Sunday 25 April 2027** for the sixth Brick Lane Jazz Festival. The festival spans multiple independent venues on and around Brick Lane and the Truman Brewery, including Rough Trade East, Ninety One, Brick Lane Tap Room and Café 1001; the organiser describes a programme spanning jazz, hip-hop, neo-soul, R&B, broken beat and electronic music. The Truman Brewery's own events listing independently confirms the dates, location and programme. The 2027 lineup is already being published and tickets are on sale.
+
+This is a significant neighbourhood-scale cultural event with a clear organiser and venue footprint, but it is principally a ticketed music festival rather than a market, fair or exhibition. Keep it in the research candidate register as a **taxonomy-review / broader public-festival candidate**; do not automatically include it in a markets-and-fairs calendar without an explicit scope decision. The associated Brick Lane Conference runs 22–24 April and includes talks, workshops, mentoring, networking and exhibits; treat it as a distinct programme strand rather than a separate public market.
+
+Sources: [Brick Lane Jazz Festival — official 2027 site](https://www.bricklanejazzfestival.com/); [organiser — About 2027](https://www.bricklanejazzfestival.com/about); [The Truman Brewery — upcoming events](https://www.trumanbrewery.com/web/upcoming-events.pl); [Rich Mix — festival event listing](https://richmix.org.uk/live-events/brick-lane-jazz-festival-2027/).
+
+#### Pass 55 reconciliation
+
+| Borough / neighbourhood | Finding | Disposition |
+|---|---|---|
+| Kensington & Chelsea — Duke of York Square | Chelsea Art Market, 18 April and 13 June 2027 | New organiser/estate-confirmed market dates; visitor hours and admission TBC |
+| Kensington & Chelsea — Chelsea | Chelsea History Festival, October 2027 | Month-only seasonal lead; exact dates/programme pending |
+| Kensington & Chelsea — Chelsea | Chelsea Dog Day, October 2027 | Month-only lead; explicitly includes a dog-themed market |
+| Kensington & Chelsea — Duke of York Square | Weekly Food Market, Saturdays 10:00–16:00, 45 stalls | Existing standing market; Cadogan source upgrade, not a new occurrence |
+| Tower Hamlets — Brick Lane / Truman Brewery | Brick Lane Jazz Festival, 22–25 April 2027 | Organiser and venue-confirmed cultural festival; taxonomy review, not automatically a market/fair |
+| Kensington & Chelsea — Duke of York Square | Strawberries & Screen, 9–11 July | Estate-listed public activation; not a market/fair on current evidence |
+
+The pass demonstrates the value of estate-level calendars and venue portfolios: they reveal small specialist markets and neighbourhood activations that are easily missed by borough-wide event listings. No calendar data or application code has been changed.
