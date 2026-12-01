@@ -1,0 +1,32 @@
+name: 2027 Bexley browser preview
+on:
+  push:
+    branches: [preview-2027-bexley]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated browser tooling
+        run: |
+          npm install --no-save --package-lock=false playwright
+          npx playwright install --with-deps chromium
+      - name: Verify 2027 in a real browser
+        run: |
+          python3 -m http.server 8765 --bind 127.0.0.1 >/tmp/calendar-http.log 2>&1 &
+          node scripts/preview-bexley-browser.mjs
+      - name: Upload browser evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: bexley-2027-browser-preview
+          path: preview-evidence/
+          if-no-files-found: error
+          retention-days: 14
