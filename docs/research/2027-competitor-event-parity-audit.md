@@ -1550,3 +1550,52 @@ Spanish indexed 18 November snapshot reports 291 events / 108 markets. The follo
 - Stroud Green Market
 
 June P at 17 distinct title strings against 108 headline listings; arithmetic difference 91. Snapshot is older than May's newer index; seek newer June denominators before comparing. Recurrence metadata displayed generically as recurring events, so June dates require independent schedule validation. Matrix now 15 P, 24 R, 1 N, 116 pending, 0 fully reconciled: 40/156 investigated to some degree. No production data changed.
+
+## 50. June market extraction — batch 2 (1 December 2026)
+
+English, Spanish and French indexed snapshots agree on 291 total events and 108 markets (Spanish dated 18 November, French 20 November). Direct indexed cards expose the following 34 additional titles, deduplicated against section 49. Sources: https://roamldn.com/events/june/ ; https://roamldn.com/es/eventos/junio/ ; https://roamldn.com/fr/evenements/juin/ .
+
+- Alfies Antiques Market
+- Barking Market
+- Beresford Square Market
+- Berwick Street Market
+- Ridley Road Market
+- Roman Road Market
+- Roman Road Square Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Stratford Indoor Market
+- Stratford Outdoor Market
+- Street Food Market at St James’s Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- The Blue Market
+- The Grove Market
+- The Mall Wood Green Market Hall
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Portobello Road Antiques Market
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Ealing Farmers' Market
+- Stepney City Farm Farmers Market
+- Balham Farmers' Market
+
+Cumulative 51 distinct title strings against 108 headline records, arithmetic difference 57; not a verified unique-record count. June P. Exclude Notting Hill & Portobello Market walking tour from market extraction. Repeated title-level discrepancies: Stratford Outdoor Market/The Grove Market potential aliases; Ealing temporary address superseded by operator's Leeland Road location; Catford and Surrey Street comparator area labels should not be used as boroughs. No exact June recurrence instances independently confirmed in this batch.
+
+Supplemental specialist-event verification (not counted as Roam market cards absent direct category evidence):
+
+- London Film Fair, 6 June 2027: organiser's dated event page confirms collectors' fair, with public adult admission from 10:00. The event page starts at 08:00, so distinguish early entry from standard admission; verify admission tiers and venue details before publishing. https://londonfilmconvention.co.uk/event/june-2027/ .
+- Treasure House Fair, 23–29 June 2027, Royal Hospital Chelsea: primary organiser homepage confirms dates; classify as art/antiques/design fair. Verify preview access and daily visitor hours before creating sessions. https://www.treasurehousefair.com/ .
+- London Concours, 8–10 June 2027, Honourable Artillery Company: Roam's dedicated card lists the event as sporting, while organiser homepage and ticket page support the dates; one older homepage text calls them provisional. Classify separately as automotive exhibition, not market, and verify day-specific public admission before publishing. https://roamldn.com/events/london-concours/ ; https://londonconcours.co.uk/ ; https://londonconcours.co.uk/tickets/ .
+
+Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 fully reconciled. Production data unchanged.
