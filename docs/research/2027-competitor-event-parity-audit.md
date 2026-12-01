@@ -4925,3 +4925,46 @@ National Maritime Museum Lunar New Year 13 Feb reconfirmed https://www.rmg.co.uk
 ### Matrix checkpoint
 
 Visit London February P retained; 21/21 main editorial recommendations dispositioned; additional targeted thematic leads assessed, not full linked-guide inventory. Three new core identities, six published programme days (two Docklands, one Out at Sea, three Bookshop Crawl). Cumulative 285 missing identities (153 standing, 132 dated), 506 published programme days. Initial discovery remains 156/156 investigated (82 P, 24 R, 50 N); explicit second-pass records 18/156, January 13/13 and February 5/13. Zero C; full parity not established. First-pass and second-pass progress are separate views of the same underlying 156-cell matrix; neither resets earlier findings. No production edits, application tests or deployment. Next: Time Out London February.
+
+## 123. Matrix-first: Time Out London February 2027 (1 December 2026)
+
+The dedicated https://www.timeout.com/london/london-events-in-february explicitly remains a February 2026 guide; do not roll any of its dates into 2027. Reviewed the current 12-item general market editorial (7 Oct 2026) https://www.timeout.com/london/shopping/best-london-markets and targeted individual dated February 2027 announcements. These are bounded source slices, not the complete February event inventory.
+
+### General market guide: 12/12 identity dispositions
+
+| Comparator title | Canonical existing ledger identity | Reconciliation |
+|---|---|---|
+| Borough Market | borough-market | Normal Monday closure; festive December Mondays are exceptions |
+| Covent Garden Market | apple-market-covent-garden | Antiques/craft formats within Apple Market; comparator appears to mix Jubilee opening hours; keep Jubilee separate |
+| Brick Lane Market | brick-lane-street | Sunday street market distinct from indoor Truman Brewery operations; comparator weekday hours not evidence of street stalls |
+| Greenwich Market | greenwich | Existing operator February Monday exceptions (1 and 8 Feb), not uninterrupted daily trading |
+| Alfies Antique Market | alfies | Existing standing identity |
+| Brixton Village and Market Row | brixton-village-market-row | Existing grouped indoor market; individual trader hours vary |
+| Columbia Road Flower Market | columbia-road-flower | Existing Sunday series |
+| Maltby Street Market | maltby-street | Friday evenings summer only; not a February recurrence |
+| Broadway Market | broadway-hackney | Existing identity; use existing council schedule rather than infer session dates |
+| Portobello Road Market | portobello-road | Comparator address incorrectly copied from Columbia Road E2; retain actual Kensington and Chelsea venue and day-specific formats |
+| Old Spitalfields Market | old-spitalfields-daily | Existing identity; Thursday antiques separate existing subprogramme, no new identity |
+| Camden Market | camden-market | Existing estate umbrella, multiple constituent sites; no duplicate identities created |
+
+All twelve already counted missing, not production coverage. Rechecked Borough Market primary FAQ https://boroughmarket.org.uk/frequently-asked-questions/ (normally closed Mondays) and holiday schedule https://boroughmarket.org.uk/events/bank-holiday-opening-times/ (festive seven-day opening). Maltby operator https://www.maltbystreetmarket.co.uk/welcome expressly qualifies Friday 17:30–21:00 as summer-only. Greenwich exception established in section 119; use existing primary schedule. Other market mappings use prior verified ledger; individual February opening exceptions not all rechecked. No projected recurrence days counted.
+
+### Dated February 2027 exhibition and extended-event leads
+
+| Identity | Published dates | Disposition and source |
+|---|---|---|
+| Origins by Luxmuralis | 19–27 Feb 18:30–21:30 | New separate immersive installation candidate; https://www.stpauls.co.uk/origins confirms dates, adult £20, child £11.50, gallery add-on admission £30 adult/£21.50 child; flashing lights/loud sound warning. Comparator https://www.timeout.com/london/news/dazzling-immersive-light-show-st-pauls-cathedral-2027-101426 |
+| Paula Rego: Dog Woman | 5 Feb–23 May | New primary-confirmed run https://courtauld.ac.uk/whats-on/exh-paula-rego-dog-woman/ ; comparator https://www.timeout.com/london/art/paula-rego-dog-woman |
+| Paula Rego: Pendle Witches | 5 Feb–23 May | Accompanying named display in Project Space, https://courtauld.ac.uk/whats-on/exh-paula-rego-pendle-witches/ ; link to Dog Woman, do not duplicate parent ticket or visit |
+| WONDER: Why We Believe in Magic | 4 Feb–18 Apr | New primary-confirmed run https://www.somersethouse.org.uk/whats-on/wonder ; old comparator title Abracadabra! Magical Thinking in an Unmagical World at https://www.timeout.com/london/things-to-do/abracadabra-magical-thinking-in-an-unmagical-world is same venue/dates/concept, retain alias rather than duplicate |
+| Audrey Amiss: The Surviving Exhibitions | 10 Jul 2026–7 Feb 2027 | New primary-confirmed carryover run https://wellcomecollection.org/audrey-amiss-the-surviving-exhibitions-press-release ; comparator https://www.timeout.com/london/art/audrey-amiss-the-surviving-exhibitions |
+| Tim Walker's Fairyland: Love and Legends | 9 Oct 2026–7 Feb 2027 | New primary-confirmed carryover run https://www.npg.org.uk/whatson/exhibitions/2026/tim-walkers-fairyland-love-and-legends ; Time Out card start 1 Dec differs from official opening, use primary date |
+| The 90s: Art and Fashion | 8 Oct 2026–14 Feb 2027 | New carryover run supported by Tate's own shop exhibition-related edition description https://shop.tate.org.uk/abigail-lane-arse-over-tate-1992-972026/ed1168.html ; comparator https://www.timeout.com/london/art/the-90s ; verify visitor booking calendar separately |
+| Monet: Painting Time | 25 Feb–27 Jun | Existing run lead, repeated by Time Out; full primary exhibition dates remain pending |
+| Caesar | 23 Feb–21 Mar comparator | Extended immersive theatre lead https://www.timeout.com/london/theatre/caesar ; primary session check outstanding |
+
+Six named exhibition/display records (including the associated Pendle Witches display) and one immersive installation have venue or institutional date evidence. Retain separately from core event count under existing exhibition/extended representation policy; Origins is treated consistently with other ticketed immersive installations such as LUMINISCENCE, not as nine new market or festival days. Individual admission and daily opening/session schedules not fully reconciled. No full exhibition or theatre-category denominator established. The top-ten art guide still overlaps January section 111; no duplicate counts. Linked flea-market and car-boot guides surfaced in searches but have not been fully crosswalked in this pass.
+
+### Matrix checkpoint
+
+Time Out February remains P. General market guide 12/12 standing identities dispositioned, targeted dated announcements assessed. Dedicated February guide stale; no complete target-year inventory established. Initial discovery 156/156 (82 P, 24 R, 50 N), second-pass investigation 19/156 (January 13/13, February 6/13). Zero fully reconciled cells. No newly counted core identities or programme days; cumulative 285 missing core identities (153 standing, 132 dated), 506 published programme days. Separate exhibition and immersive records enriched. No production edits, application tests or deployment. Next: Stallday February; reuse previously recorded leads and independent primary-source research within licensing limits.
