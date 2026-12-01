@@ -3279,4 +3279,32 @@ All 13 comparators now have a preliminary status for all 12 months. This is the 
 4. Start with core markets/fairs and previously enumerated Roam and Stallday identities, respecting Stallday's licensing/access restrictions; then specialist operators and primary confirmed fairs/festivals. Do not republish competitor directory content as a feed.
 5. Independently confirm missing in-scope dates, stage additions in a separate implementation PR with tests/validation, and revisit unresolved months as organisers announce dates.
 
-No claim of full parity, no production changes, no automatic merge. 
+No claim of full parity, no production changes, no automatic merge.
+
+## 91. Production-data baseline and reconciliation batch 1 (1 December 2026)
+
+Inspected actual annual schedule and shared catalogue on main and research branch (identical blobs: js/data/2027/calendar.js 53537f658d4518c32e303b178018358bdf6f0e7e; js/data/eventCatalog.js f64a4cbb62917984936c2e5a95540100c288a1fd). Parsed the JSON individualEvents array and enumerated the recurring rules. There are 94 individual entries, 13 distinct individual event IDs, six monthly rules and one weekly rule (20 unique scheduled IDs overall). These are not 20 physical series: some IDs cover multiple venues/editions. Catalogue-only definitions are not scheduled coverage. Public ACTIVE_YEAR remains 2026. Earlier benchmark references to additions do not establish actual code coverage; use these blobs as the comparison baseline.
+
+### London Farmers' Markets — 19 absent series
+
+All 19 operator directory identities in section 26 are missing from the actual annual file/catalogue, not just missing title matches. Official https://www.lfm.org.uk/markets-home/ and https://www.lfm.org.uk/markets/show_nearest/ establish standing schedules; confirm exceptions and venue/borough before staging. Ealing's dedicated https://www.lfm.org.uk/markets/ealing/ confirms return to Leeland Road W13 9HH, resolving older temporary The Avenue W13 8PH listings (https://www.lfm.org.uk/news/a-busy-few-weeks-ahead/). Use individual operator URLs for implementation and do not infer every 2027 date is confirmed. Bloomsbury Lunch is one series on two weekdays; Chapel Market's general street market is a separate identity from Islington Farmers' Market. The Westminster Bridge Lunch market is at St Thomas' Hospital Gardens on the Lambeth side. Marylebone appears in both comparator sources; count once.
+
+### Antiques Fair Map and additional primary market leads
+
+| Series | Published dates / rule | Production comparison | Primary source and caveat |
+|---|---|---|---|
+| Crook Log Antique & Collectors Fair, Bexleyheath | 10 Jan, 7 Mar, 9 May, 3 Oct | Missing, four announced dates | https://www.haddonevents.co.uk/2027-dates.html confirms all four, DA7 4HH; public 10–16 shown for January, later hours to check; old /20262027-dates.html now 404 |
+| Wimbledon Homes & Antiques Fair, Raynes Park | 4 Apr, 2 May, 20 Jun, 18 Jul, 15 Aug, 5 Sep | Missing, six announced dates | https://sentry.sunburyantiques.com/wimbledon/ confirms full schedule, SW20 8TE, 09:30–14:00 |
+| Hackney Flea Market, Abney Hall | 9–10 Jan, 13–14 Feb, 13–14 Mar, 3–4 Apr, 8–9 May, 12–13 Jun, 10–11 Jul, 28–29 Aug, 11–12 Sep, 16–17 Oct, 27–28 Nov | Missing, 22 announced day entries | https://hackneyfleamarket.com/?page=2 and https://hackneyfleamarket.com/ ; 10–17, N16 0AS; not Local Makers Market despite overlapping venue |
+| Giant London Flea, Olympic Park | 3 Jan, 7 Feb, 7 Mar | Missing; Jan/Feb clear, March date range malformed | Same operator; Jan ticket https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063 confirms 10–17 (operator erroneously says 05:00 end); March ticket link returned 404, hold March pending |
+| Big South London Flea, Copeland Park | 16 Jan, 10 Apr, 23 Oct | Missing, three announced dates | Operator and January ticket https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568 confirm Jan 16 10–17 |
+| Peckham Salvage Yard, Copeland Park | 17 Jan, 11 Apr, 24 Oct | Missing, three announced dates | January separate ticket https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639 confirms Sunday 17 Jan only; do not duplicate Jan 16 based on broader operator range. Related weekend with Big South London Flea. |
+| Walthamstow Flea Market, Big Penny Social | 18 Jul, 3 Oct | Missing, two announced dates | Operator, 11–17, E17 6AL |
+| Marylebone Farmers' Market | Sundays | Missing, counted within 19 LFM | Operator directory above |
+| Greenwich Market | Standing daily market | Missing identity; individual 2027 operation not checked here | Primary recurrence and hours still to reconcile |
+| Old Spitalfields Thursday antiques and vintage | Standing Thursday market | Missing identity; individual 2027 operation not checked here | Primary recurrence and hours still to reconcile |
+| Under The Flyover Flea, Hammersmith | 1 May, 19 Jun, 7 Aug, 18 Sep | Missing, four announced dates; supplemental operator lead | https://hackneyfleamarket.com/?page=2 ; 10–17, W6 9PJ; exact pitch location to verify |
+| Drumsheds Flea, Tottenham | 6 Jun, 26 Sep | Missing, two announced dates; supplemental operator lead | https://hackneyfleamarket.com/?page=2 ; 10–16, N18 3HF; both editions share series |
+| Spitalfields Arts Market, Market Street | 5–7 Mar, 2–4 Apr, 7–9 May, 4–6 Jun, 2–4 Jul, 6–8 Aug, 3–5 Sep, 1–3 Oct, 5–7 Nov, 3–5 Dec | Missing, 30 announced day entries | https://www.spitalfields.co.uk/spitalfields-arts-market/ ; public hours still to verify; separate from Old Spitalfields Thursday antiques and daily traders market |
+
+Batch counts: 31 unique missing identities (19 LFM + 9 additional Antiques Fair Map identities after removing Marylebone overlap + two supplemental flea series + Spitalfields Arts Market). Of these, 19 have primary standing recurrence, 10 have at least one clearly announced 2027 date, two require primary recurrence verification. Count of clearly announced dated day entries is 78 (Crook 4 + Wimbledon 6 + Hackney 22 + Giant 2 + Big South 3 + Peckham 3 + Walthamstow 2 + Flyover 4 + Drumsheds 2 + Arts 30); additional Giant March unresolved. No individual weekly market days counted in that total. Some hours/precise boroughs remain outstanding. No source-month cell promoted to C because broader source and identity reconciliation is incomplete. No production edits, tests or deployment in this research pass. Next: reconcile Roam market series against this baseline, extend operator-primary register, then stage implementation separately.
