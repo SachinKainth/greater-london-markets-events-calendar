@@ -1306,3 +1306,67 @@ April arithmetic difference 84; status P, not complete. Grand Designs Live is co
 - Wood Street Indoor Market operator confirms Tuesday–Saturday 10:00–17:30 at 98 and 102 Wood Street, Walthamstow, Waltham Forest, individual traders may operate fewer days. Roam incorrectly labels neighbourhood Stratford. https://woodstreetindoormarket.co.uk/visit.html ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/wood-street-indoor-market .
 - April comparator Alfies metadata says Thursday 19:00 despite prose describing Tuesday–Saturday 10:00–18:00. Official operator confirms latter; ignore inconsistent metadata. https://alfiesantiques.com/faqs/ .
 - April comparator Greenwich Market metadata says weekdays 08:00–16:00, conflicting with its own prose (daily 10:00–17:30). Preserve existing operator-based schedule, not comparator metadata.
+
+## 43. April market extraction — batch 2 (1 December 2026)
+
+The Spanish April snapshot dated 28 November reports 534 total events and 110 markets (previous English 25 November snapshot 385/109). Use 110 as latest observed headline denominator; distinct extracted titles are not confirmed unique records. The Spanish day-by-day excerpt exposes 54 additional titles, deduplicated against the title-only block of section 42. Sources: https://roamldn.com/es/eventos/abril/ ; https://roamldn.com/events/april/ ; https://roamldn.com/fr/evenements/avril/ .
+
+- Beresford Square Market
+- Berwick Street Market
+- Bloomsbury Lunch Farmers' Market
+- Borough Market
+- Brixton Village
+- Camden Market
+- Catford Market
+- Chapel Market
+- Chrisp Street Market
+- Nag’s Head Indoor Market
+- Old Spitalfields Market
+- Petticoat Lane Street Food, Wentworth Street
+- Ridley Road Market
+- Roman Road Market
+- Roman Road Square Market
+- Spitalfields Thursday Antiques Market
+- Stratford Indoor Market
+- Stratford Outdoor Market
+- Street Food Market at St James’s Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- The Blue Market
+- The Grove Market
+- The Mall Wood Green Market Hall
+- Walthamstow Market
+- Maida Hill Market
+- Maltby Street Market
+- Archway Market
+- Balham Farmers' Market
+- Broadway Market
+- Brockley Market
+- Camden Passage Market
+- Crystal Palace Food Market
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Alexandra Palace Farmers’ Market
+- Blackheath Farmers' Market
+- Brick Lane Market
+- Chatsworth Road Market
+- Columbia Road Flower Market
+- Ridley Road Sunday Collective
+- Stroud Green Market
+
+Cumulative 79 distinct title strings; arithmetic gap 31 against latest headline. April remains P. Exclude the Notting Hill & Portobello Market walking tour and Pollock's Toy Museum Pop-Up from market title counts unless explicit market classification is obtained. Stratford Outdoor Market and The Grove Market both appear as comparator titles at The Broadway with identical trading-day metadata: investigate possible alias/duplicate before treating as separate series. Geographic labels remain approximate (Surrey Street Market is Croydon, not Brixton; Catford Market is Lewisham, not Greenwich).
+
+- Walthamstow Market council visitor schedule is Tue–Fri 08:00–17:00, Sat 08:00–17:30, closed Mon and Sun. Separate Sunday Social and farmers' market programmes are independently listed; don't transfer their operating days to traditional market. Sources: https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market . No exact April instances verified in this pass.
+- Stroud Green Market has a council directory entry and Sunday recurrence in comparator, but exact 2027 dates remain to be confirmed. https://www.islington.gov.uk/business/markets/market-information-for-customers .
