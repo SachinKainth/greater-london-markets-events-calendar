@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | — | — | — | — | — | — | — | — | — |
+| Roam LDN | P | P | P | P | — | — | — | — | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1267,3 +1267,42 @@ Cumulative 95 distinct market title strings against the 108 headline listings; a
 - Bermondsey: operator public homepage and council visitor page agree Fridays 06:00–14:00; operator stall-booking page gives 07:00–14:00. Prefer visitor-facing schedule, preserve discrepancy; Good Friday 26 March remains an exception requiring dated confirmation. Sources: https://bermondseyantiquemarket.co.uk/ ; https://bermondseyantiquemarket.co.uk/book-a-stall/ ; https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/bermondsey .
 - Spitalfields Thursday Antiques and Vinyl Market are separate programmes sharing Old Spitalfields Market. Comparator explicitly lists Thursday 08:00–18:00 and vinyl first/third Fridays 10:00–17:00; retain operator recurrence discrepancy described in section 35. Exact March instances not independently verified.
 - Hall Place and Beckenham Place Park searches returned February or rolling directory cards rather than direct March cards; do not increment March count. Roman Road Market and Queen's Market likewise not directly exposed by the current March excerpts, despite independently documented series. Remaining arithmetic gap retained for later reconciliation.
+
+## 42. March checkpoint and April extraction — batch 1 (1 December 2026)
+
+March remains partial at 95 distinct market title strings / 108 reported records. Direct find/search on current March page https://roamldn.com/events/march/ does not expose Hall Place, Beckenham Place Park, Roman Road Market or Queen's Market. Retain 13-record arithmetic difference and revisit via rendered interactive calendar or accessible category feed. Do not infer from adjacent months.
+
+April indexed English snapshot (25 November) reports 385 total events and 109 markets. Spanish indexed page adds Bromley Charter Market; dedicated comparator Grand Designs Live card explicitly classifies it as market. The following 25 titles are directly supported by these April sources: https://roamldn.com/events/april/ ; https://roamldn.com/es/eventos/abril/ ; https://roamldn.com/events/grand-designs-live/ .
+
+- Acton Market
+- Alfies Antiques Market
+- Deal Porter Square Market
+- East Street Market
+- Enfield Market
+- Exmouth Market
+- Greenwich Market
+- Pilgrim’s Way Market
+- Portobello Road Market
+- Queen’s Market
+- Queen’s Square Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Westminster Bridge Lunch Farmers' Market
+- Whitechapel Market
+- Whitecross Street Market
+- Wood Street Indoor Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Bromley Charter Market
+- Grand Designs Live
+
+April arithmetic difference 84; status P, not complete. Grand Designs Live is counted for comparator extraction but reclassified as a consumer home-design exhibition for our calendar. Primary organiser confirms 30 April–3 May 2027, ExCeL London, Newham: https://www.granddesignslive.com/visit/tickets . Vaisakhi on the Square (festival, not part of market denominator), 17 April 2027 12:00–18:00, Trafalgar Square, Westminster, free; official stall applications offered: https://www.london.gov.uk/events/vaisakhi-square-2027 .
+
+- Enfield Market operator confirms Thursday–Saturday 09:00–16:00; food court is separately described as daily. https://enfieldmarket.co.uk/visit/ ; https://enfieldmarket.co.uk/ .
+- Wood Street Indoor Market operator confirms Tuesday–Saturday 10:00–17:30 at 98 and 102 Wood Street, Walthamstow, Waltham Forest, individual traders may operate fewer days. Roam incorrectly labels neighbourhood Stratford. https://woodstreetindoormarket.co.uk/visit.html ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/wood-street-indoor-market .
+- April comparator Alfies metadata says Thursday 19:00 despite prose describing Tuesday–Saturday 10:00–18:00. Official operator confirms latter; ignore inconsistent metadata. https://alfiesantiques.com/faqs/ .
+- April comparator Greenwich Market metadata says weekdays 08:00–16:00, conflicting with its own prose (daily 10:00–17:30). Preserve existing operator-based schedule, not comparator metadata.
