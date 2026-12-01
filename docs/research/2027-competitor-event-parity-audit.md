@@ -713,3 +713,31 @@ The additional language versions confirm that Archway Market, Crystal Palace Foo
 - Lower Stable Street Market — surfaced by Roam as running to 14 January, but King's Cross official dates show no January trading; retain as a false positive, not an omission.
 - Cygnet Square Indoor and Outdoor Winter Market — Roam lists 2 January but Stallday currently shows zero traders; provisional, not confirmed.
 
+
+
+## 20. January monthly-market dates — third and fourth Sunday (batch 10)
+
+The French January page exposes the later-Sunday first-occurrence records that were not visible in the earlier extract:
+
+| # | January-indexed title | Roam-listed date | Primary-source recurrence | Match / status |
+|---:|---|---|---|---|
+| 112 | South Woodford Market | Sunday 17 January 2027 | Redbridge Council and Ace Events: third Sunday monthly, George Lane, E18 1AY; 10:00–16:00. | No exact-title match in benchmark document; primary series and recurrence verified. Add to inventory. |
+| 113 | Kidbrooke Village Sunday Market | Sunday 24 January 2027 | Royal Greenwich Council: fourth Sunday monthly except December, Kidbrooke Village Centre, Elford Close, SE3 9FA; 10:00–15:00; run by CC Events. | Exact-title match in benchmark document; primary date and recurrence verified. |
+
+**Important Kidbrooke recurrence conflict:** older GCDA and Berkeley material describes the market as first Sunday of the month. The current Royal Greenwich Council market directory, crawled last week, says fourth Sunday except December, and Roam's January page lists 24 January 2027 (the fourth Sunday). Use the current council directory and the current Roam listing for January 2027; retain the older first-Sunday pages as historical evidence, not the active schedule.
+
+Primary sources:
+- South Woodford Market: Redbridge Council https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences ; Ace Events https://www.aceeventsltd.co.uk/our-markets
+- Kidbrooke Village Sunday Market: Royal Greenwich Council https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_sunday_market ; market operator https://www.theproducersmarkets.co.uk/
+
+### 20.1 Updated January indexed-title sample
+
+| Measure | Current result |
+|---|---:|
+| Roam January headline market count | 124 |
+| Distinct title strings surfaced in English, German and French January indexed extracts | 113 |
+| Exact-title matches in benchmark research among those 113 | 81 |
+| No exact-title matches among those 113 | 32 |
+| Complete enumeration of the 124 January records | Not complete |
+
+The January indexed extract is now close to the headline count, but 113 distinct titles must not be represented as 113 of 124 verified event records: the category count may include duplicate listings, aliases, overlapping sub-markets and date-specific sessions. Continue checking the remaining 11-record difference and reconcile all repeated titles by identity, date and venue.
