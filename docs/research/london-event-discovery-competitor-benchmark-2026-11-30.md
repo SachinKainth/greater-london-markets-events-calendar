@@ -4065,3 +4065,10 @@ The January page's directly surfaced title sample is now 88 (61 exact-title matc
 - **Lower Stable Street Market:** Roam's January indexed extract reports a run to 14 January 2027, but King's Cross official pages list the Christmas market only on 26–29 November and 10–13 December 2026; the regular weekend market is seasonal from Easter. Treat Roam's January date range as a false positive and do not generate January sessions. https://www.kingscross.co.uk/christmas/markets
 - **Southbank Centre Winter Market:** organiser confirms 2 November 2026–3 January 2027, closed 25 December, 31 December and 1 January; open 2–3 January only. The multiple Roam titles are aliases/duplicates; Roam's 4 January end date is incorrect. https://www.southbankcentre.co.uk/activity/winter-market/
 
+
+
+## Roam January index — additional 13 market titles checked (batch 7)
+
+A targeted indexed search of Roam's January 2027 page surfaced 13 further market titles beyond the earlier 89-title sample. All 13 have exact-title matches in the existing research document: Whitechapel Market, Wood Street Indoor Market, Whitecross Street Market, Hoxton Street Market, Fulham Farmers' Market, Pimlico Road Farmers' Market, Brick Lane Market, Chatsworth Road Market, High Street Kensington Farmers' Market, Horniman Market, Islington Farmers' Market, Blackheath Farmers' Market and Food and Farmers Market at Beckenham Place Park.
+
+The January indexed-title sample is now 102 (74 exact-title matches, 28 no-exact-title matches). These are title-level matches only; each source's schedule, date-specific sessions, holiday exceptions and location attribution still require row-level verification. The complete 124-category enumeration remains outstanding. See section 17 of the companion parity audit.
