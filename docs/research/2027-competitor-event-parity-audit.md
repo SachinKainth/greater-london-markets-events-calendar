@@ -1148,3 +1148,38 @@ Additional specialist verification:
 
 - Affordable Art Fair Battersea Spring: organiser confirms 3–7 March 2027 at Battersea Park, Wandsworth, not Kensington and Chelsea as Roam's neighbourhood label suggests. Roam categorises as exhibition, so do not add to the market denominator. https://affordableartfair.com/fairs/london-battersea-spring/ .
 - Old Spitalfields Vinyl Market: dedicated operator event page and Visit London support first and third Friday each month; operator journal's daily-market article instead states first and second Friday. The event directory lists 10:00–17:00. Keep the dedicated event schedule preferred but flag conflicting general article; 5 and 19 March are projected from recurrence, not confirmed dated sessions. Sources: https://oldspitalfieldsmarket.com/events/vinyl-market ; https://oldspitalfieldsmarket.com/journal/discover-the-daily-market ; https://oldspitalfieldsmarket.com/events ; https://www.visitlondon.com/blog/brick-lane-market-guide . French March indexed excerpt describes the vinyl stalls but does not expose the exact card title in this batch; do not count it yet.
+
+## 36. March market extraction — batch 2 (1 December 2026)
+
+Indexed English, French and Spanish monthly extracts expose 25 additional distinct market titles (normalised apostrophes and case; no duplicates against section 35). Sources: https://roamldn.com/events/march/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ .
+
+- Holcombe Market
+- Lewisham Market
+- Lower Marsh Market
+- Nag's Head Indoor Market
+- Old Spitalfields Market
+- Pilgrim’s Way Market
+- Ealing Farmers' Market
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+- Stepney City Farm Farmers Market
+- Acton Market
+- Brockley Market
+- Romford Market
+- Columbia Road Flower Market
+- Archway Market
+- Balham Farmers' Market
+- Broadway Market
+- Crystal Palace Food Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Blackheath Farmers' Market
+
+Cumulative 69 distinct title strings against the 108 headline listings; arithmetic gap 39, not confirmed missing unique identities. March remains partial. Stepney title spelling normalised to earlier audit form. Latest live English page still reports 591 events / 108 markets as of 28 November, but rendered day-by-day listing excludes recurring cards; indexed older extracts remain useful for title discovery only.
+
+- Roam's neighbourhood labels are not administrative boroughs: Brockley Market is at Lewisham College (Lewisham), Balham Farmers' Market at Henry Cavendish Primary School (Lambeth), Wimbledon Farmers' Market at Wimbledon Park Primary School (Merton); derive borough from venue rather than copying tags. Ealing temporary Avenue location remains a stale-source risk relative to LFM's operator listing. Existing schedule conflicts remain open.
+- London Book Fair, 16–18 March 2027, ExCeL London: dates and venue confirmed by organiser, but organiser explicitly identifies the event as B2B for publishing professionals, not a consumer book event. Record as out-of-scope for default public-facing markets/fairs, distinct from consumer rare-book fairs; do not inflate parity count. Sources: https://www.londonbookfair.co.uk/en-gb/visit/venue-and-travel.html ; https://www.londonbookfair.co.uk/en-gb/help.html . Comparator: https://roamldn.com/events/march/ .
