@@ -3586,3 +3586,39 @@ No missing identity or date counts added for these 31 existing day entries (15+2
 Calthorpe flea market recurring rule, Herne Hill Market, Netil Market, LOANHOOD Barking, Parched, wedding fairs, London Cocktail Week, MOVE IT, Car Culture, Motorsport Expo, Future Icons Selects, Kew Orchids and London Games Festival remain for next batch; no counts here. Extended entertainment and long-running exhibitions retain separate scope/representation review, rather than duplicating every calendar day indiscriminately. London Vegan Fayre date TBC and Hyper Japan return undated. No claim of complete comparator parity.
 
 Batch: 18 new dated programme identities and 70 published day entries. Cumulative 150 missing identities (109 standing, 41 dated) and 227 published missing day entries, including labelled membership/preview days but excluding extrapolated recurrences. No source-month cell promoted to C. No production changes, tests or deployment. Next: second dated-core batch, unresolved admission/date evidence, and independent primary-market checks from remaining comparator leads.
+
+## 98. Second dated core batch and remaining market leads (1 December 2026)
+
+Actual annual/catalogue blobs unchanged since section 91. Compared the following identities against existing annual records and sections 91–97; all absent. Dates verified from current primary pages in this pass. MegaCon and Photography & Video Show and Card Show XL are supplemental venue/organiser leads, not asserted as direct comparator listings. Count programme envelopes as published days, not guaranteed independently bookable public sessions.
+
+| Ledger key | Identity | Borough | Venue | 2027 programme | Published days | Primary source |
+|---|---|---|---|---|---:|---|
+| kew-orchids | Kew Orchid Festival | Richmond upon Thames | Princess of Wales Conservatory | 6 Feb–14 Mar | 37 | https://www.kew.org/kew-gardens/whats-on/orchids |
+| kew-orchids-after-hours | Kew Orchids After Hours | Richmond upon Thames | Kew Gardens | 12–13, 19–20, 26–27 Feb; finishes 22:00 | 6 | https://www.kew.org/kew-gardens/whats-on/orchids-after-hours |
+| london-games-festival | London Games Festival | Multiple boroughs | Multiple venues including Business Design Centre | 12–19 Apr; programme envelope, not daily public sessions | 8 | https://festival.games.london/ |
+| move-it | MOVE IT | Newham | ExCeL | 19–21 Mar | 3 | https://www.excel.london/visitor/whats-on/move-it-2027 |
+| future-icons-selects | Future Icons Selects | Tower Hamlets | Shoreditch Tab Centre | 12–15 May; public hours/admission pending | 4 | https://www.futureicons.co.uk/blog-1/future-icons-selects-2027 |
+| parched | Parched | Camden | Mare Street Market King's Cross | 29 Sep; public evening, trade separate | 1 | https://www.parchedevent.com/ |
+| london-cocktail-week | London Cocktail Week | Multiple boroughs | Participating London bars | 15–21 Mar; individual venues and age restrictions | 7 | https://londoncocktailweek.com/bars/search/?filter=0%2C0%2C0%2C0%2C1&search= |
+| car-culture-uk | Car Culture UK | Newham | ExCeL | 27–28 Feb; general admission includes Motorsport Expo | 2 | https://carshowco.com/culture/car-culture-uk-tickets/general-admission/ |
+| motorsport-expo | Motorsport Expo | Newham | ExCeL | 26–28 Feb, 10–18; mixed industry/fan audience; 26 Feb independent ticket eligibility pending | 3 | https://www.excel.london/visitor/whats-on/motorsport-expo |
+| photography-video-show | Photography & Video Show | Newham | ExCeL | 13–16 Mar; consumer tickets and distinct trade/student terms | 4 | https://www.photographyshow.com/ |
+| megacon-live | MegaCon Live London | Newham | ExCeL | 23–24 Jan | 2 | https://megaconlive.com/london/tickets/ |
+| london-card-show-xl | London Card Show XL | Newham | ExCeL | 16–18 Apr | 3 | https://londoncardshow.co.uk/lcs-xl-info/ |
+
+Two additional standing market identities absent from the annual schedule and previous counted batches:
+- Calthorpe's Flea Market, Calthorpe Community Garden, 258–274 Gray's Inn Road, Camden WC1X 8LH: third Sunday monthly 10–14. Venue https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market-1-9kw4c-2b8cz-cmt2a and organiser ticket page https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284 establish recurrence. Comparator https://whatsgoingon.london/events/s/0654f0f2 lists seven 2027 dates through July; primary page does not independently enumerate them, so count as standing only, no seven days added. Seller pitch fee is not public entry price.
+- Herne Hill Market, Railton Road by Herne Hill station, Lambeth/Southwark boundary: operator https://www.weareccfm.com/our-markets/herne-hill/ confirms every Sunday 10–16. Exact pitch borough and holiday exceptions pending. No individual 2027 dates counted.
+
+### Programme and admission distinctions
+
+- Kew daytime festival envelope is 37 calendar days; separate six evening events are distinct ticketed sessions, not six additional unique calendar dates. Kew confirms Monday quiet-entry sessions (8/15/22 Feb and 1/8 Mar) within existing programme, no extra count. Morning Orchids Tour page https://www.kew.org/morning-orchids-tour extends through 20 March, beyond main festival end; do not infer additional festival days or tour availability, investigate separate tour dates if in scope.
+- Games Festival eight-day envelope confirmed, but public New Game Plus expo is two days and exact 2027 session dates not established in inspected pages. Games Finance Market 15–16 Apr is explicitly B2B and not a separate public entry: https://festival.games.london/gfm/registration/introduction/studio . Official ticket site still displays 2026 dates. Do not generate eight guaranteed public events.
+- Car Culture and Motorsport Expo have separately branded programmes and overlapping tickets. Organiser Car Culture general admission explicitly includes Motorsport Expo; model linked programmes and shared visit, not unrelated trips. Motorsport Expo's first day public eligibility remains pending. London International Motor Show listed by ExCeL on 26–28 Feb remains held pending distinct organiser identity and admission; avoid counting same co-located programme three times.
+- Future Icons 2027 announcement confirms date but site still carries 2026 visitor ticket details; do not reuse hours. London Cocktail Week organiser confirms change from October to March. Parched public event and trade/press portions must remain distinct.
+- LOANHOOD Barking 9 Jan remains secondary/comparator-supported only; organiser ticket not retrieved. Venue 28 and Crown & Greyhound wedding fair direct organiser/admission confirmation still outstanding; Netil Market exact trading schedule unresolved. Hold these out of counted set.
+- Additional CCFM operator directory https://www.weareccfm.com/our-markets/ identifies Oval as a further primary lead; not counted until identity/schedule reconciliation. Do not recount Alexandra Palace, Stepney or Telegraph Hill.
+
+### Counts
+
+Added 12 dated programme identities and two standing market identities, 80 programme-day entries, including 37-day Kew and eight-day Games Festival envelopes. Cumulative 164 missing identities (111 standing, 53 dated), 307 published programme-day entries. These include overlapping programmes, range days and some restricted/unverified admission days, not independent confirmed public sessions. No extrapolated market recurrence days. No source-month cell promoted to C. No production changes or tests. Next: primary verification of held local fairs, remaining primary dated leads from initial audit and independent operator checks on remaining Stallday leads; maintain separate long-running exhibition and extended entertainment ledgers.
