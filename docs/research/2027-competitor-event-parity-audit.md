@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | P | P | P | — | — | — | — |
+| Roam LDN | P | P | P | P | P | P | P | P | P | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1891,3 +1891,46 @@ The Spanish monthly index dated 18 November (278 total events / 108 markets) dir
 - Chrisp Street Market
 
 Cumulative 72 distinct title strings / 108 reported market records; arithmetic difference 36, not a verified missing-record count. August P. The indexed Spanish list presents generic recurrence rather than specific confirmed sessions. The Notting Hill & Portobello Market walking tour is excluded. Existing borough and schedule conflicts remain open; no new individual August market dates independently confirmed. Matrix unchanged: 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. Production data unchanged.
+
+## 60. August market extraction — batch 4 and checkpoint (1 December 2026)
+
+Direct August indexed results expose three additional title strings, deduplicated against sections 57–59. Sources: https://roamldn.com/events/august/ (Whitechapel), https://roamldn.com/es/eventos/agosto/ (Surrey Street), https://roamldn.com/fr/evenements/aout/ (Spitalfields Vinyl).
+
+- Whitechapel Market
+- Surrey Street Market
+- Spitalfields Vinyl Market
+
+Cumulative 75/108 title strings, arithmetic difference 33. Targeted Swiss Cottage and Watney searches returned rolling directory or adjacent month evidence rather than direct August cards. August remains P; no exact dated sessions verified. Carry unresolved difference forward rather than infer recurrence membership.
+
+## 61. September market extraction — batch 1 (1 December 2026)
+
+English snapshot dated 25 November reports 275 events / 108 markets. Direct English day-by-day results expose the first 19 titles below; Spanish and French indexed results expose the final five. Sources: https://roamldn.com/events/september/ ; https://roamldn.com/es/eventos/septiembre/ ; https://roamldn.com/fr/evenements/septembre/ .
+
+- Acton Market
+- Alfies Antiques Market
+- Beresford Square Market
+- Berwick Street Market
+- Bloomsbury Lunch Farmers' Market
+- Borough Market
+- Brixton Village
+- Camden Market
+- Camden Passage Market
+- Ridley Road Market
+- Roman Road Square Market
+- Romford Market
+- Rupert Street Market
+- Seven Sisters Market
+- Archway Market
+- Balham Farmers' Market
+- Broadway Market
+- Brockley Market
+- Crystal Palace Food Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Surrey Street Market
+- Tachbrook Street Market
+- Spitalfields Vinyl Market
+
+September P at 24/108 title strings; arithmetic difference 84, not verified missing unique records. No individual recurring market dates independently confirmed. English comparator describes two headline festivals and one provisional date. Official London Design Festival homepage now explicitly confirms its 25th anniversary edition 18–26 September 2027: https://londondesignfestival.com/ ; https://londondesignfestival.com/about/ . City Hall confirms Black On The Square 4 September 2027, 12:00–18:00: https://www.london.gov.uk/events?type=all . Both dates primary-confirmed; separate programme/venue details pending. Classify festivals separately from market denominator. London Fashion Week comparator card remains provisional, no new primary date verified.
+
+Matrix now 18 P, 24 R, 1 N, 113 pending, 0 C; 43/156 investigated to some degree. No production data changed.
