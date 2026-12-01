@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | P | P | P | P | R | P | P | P | P | P | P |
+| Stallday | P | P | P | P | P | P | P | P | P | P | P | P |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2988,3 +2988,13 @@ Primary verification:
 - Drayton Manor High School PTA Car Boot Sale, Hanwell: official PTA page announces suspension while recruiting a new manager, but notice does not clearly identify year; no dated 2027 restart confirmed. Keep suspended/return-unverified status rather than active recurrence. https://www.draytonmanorhighschool.co.uk/pta.html .
 
 Cumulative 441/441 directory rows; 0 arithmetic difference. All accessible area groups enumerated; verify prior transcription and identity matching before claiming full reconciliation. Exact-title counts are preliminary. All Stallday months have now been considered against the annual directory, June remains recurring-inventory-only, December P from confirmed Hampton Court dates. No complete monthly event reconciliation or production-data changes. Matrix: 29 P, 25 R, 3 N, 99 pending, 0 C; 57/156 investigated to some degree.
+
+## 76. Stallday dated programme and access-policy follow-up (1 December 2026)
+
+Inventory checkpoint in section 75 reports 441/441 directory rows enumerated. Verified the current directory headline remains 441 markets across 230 areas (https://stallday.co.uk/markets). The previous duplicated section 74 has been consolidated; no extra directory rows counted. Full independent identity reconciliation remains outstanding.
+
+Spitalfields Arts Market: the estate's official visitor page explicitly confirms ten three-day 2027 editions on Market Street, Tower Hamlets: 5–7 March, 2–4 April, 7–9 May, 4–6 June, 2–4 July, 6–8 August, 3–5 September, 1–3 October, 5–7 November and 3–5 December. January and February have no published editions. This is separate from the daily Traders Market; participating artists vary by edition and visitor hours have not been independently confirmed here. Primary: https://www.spitalfields.co.uk/spitalfields-arts-market/ . Comparator: https://stallday.co.uk/markets/spitalfields-arts-market (33 days includes three December 2026 days; not 33 days in 2027). June advances from R to P, with independently confirmed dates.
+
+Access-policy finding: https://stallday.co.uk/for-developers describes a read-only REST API and MCP with field provenance, free attributed non-commercial access subject to terms and key limits, and commercial/bulk/redistribution licensing requirements. Do not use the audit as an import feed or redistribute their directory. Independently verify event facts with primary organisers; review https://stallday.co.uk/data/licence and obtain appropriate permission before any further bulk acquisition or integration. No API credentials requested, no API calls made, no production event data changed.
+
+Matrix now 30 P, 24 R, 3 N, 99 pending, 0 C; 57/156 investigated to some degree. All Stallday cells P, none fully reconciled. Next comparator: What's Going On, February onward, while preserving outstanding primary-source reconciliation for the existing sites.
