@@ -1602,6 +1602,610 @@ export const calendarData = {
   year: 2027,
   status: "provisional",
   individualEvents,
+  normalSchedules: [
+  {
+    "eventId": "barnesFarmers",
+    "days": {
+      "6": {
+        "opens": "08:30",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "brookGreenFarmers",
+    "days": {
+      "6": {
+        "opens": "09:30",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "bermondseyAntiqueMarket",
+    "days": {
+      "5": {
+        "opens": "06:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "alfiesAntiques",
+    "days": {
+      "2": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "berwickStreetMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "broadwayMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "blueMarket",
+    "days": {
+      "1": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "archwayMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "camdenPassageMarket",
+    "days": {
+      "3": {
+        "opens": "08:00",
+        "closes": "17:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "17:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "chapelMarket",
+    "days": {
+      "0": {
+        "opens": "08:30",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "exmouthMarket",
+    "days": {
+      "1": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "nagsHeadIndoorMarket",
+    "days": {
+      "0": {
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "1": {
+        "opens": "08:00",
+        "closes": "20:30"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "21:30"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "21:30"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "21:30"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "22:30"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "22:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "stroudGreenMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "tufnellParkMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "brickLaneStreetMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "columbiaRoadFlowerMarket",
+    "days": {
+      "0": {
+        "opens": "08:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "petticoatLaneMarket",
+    "days": {
+      "0": {
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "whitechapelMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "chrispStreetMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "romanRoadMarket",
+    "days": {
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "romanRoadSquareMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "watneyMarket",
+    "days": {
+      "1": {
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:30",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:30",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "bethnalGreenMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  }
+],
   monthlyEvents: [
     { sunday: 1, eventId: "flowers", exclude: { months: [1] } },
     { sunday: 1, eventId: "duckPond" },
