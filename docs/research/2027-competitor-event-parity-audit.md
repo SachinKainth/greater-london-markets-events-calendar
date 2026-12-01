@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | P | P | P | P | P | — | — |
+| Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2057,3 +2057,52 @@ English indexed monthly snapshot dated 28 November reports 332 total events / 10
 October P at 26/108 cumulative title strings; arithmetic difference 82, not verified missing identities. The accessible opened English page still gives the headline count but omits recurring market cards. Chelsea History Festival is shown as 1–4 October with usual dates, not confirmed; retain as provisional. MCM London Comic Con appears in the day grid 24–26 October, requiring reconciliation against existing organiser-backed research before importing. Do not infer dates from the day grid alone. No exact recurring sessions independently verified in this batch.
 
 Matrix now 19 P, 24 R, 1 N, 112 pending, 0 C; 44/156 investigated to some degree. Production event data unchanged.
+
+## 67. October market extraction — batch 3 (1 December 2026)
+
+English indexed October snapshot dated 28 November (332 total events / 108 markets) explicitly names the first 35 market titles below in its 1–3 October excerpts; the Spanish indexed Saturday 2 October excerpt explicitly names Crystal Palace. Sources: https://roamldn.com/events/october/ ; https://roamldn.com/es/eventos/octubre/ . Deduplicated exclusively against October title blocks in sections 64 and 66 (26 distinct titles), not the intervening September section.
+
+- Camden Market
+- Catford Market
+- Petticoat Lane Street Food, Wentworth Street
+- Pilgrim’s Way Market
+- Queen’s Square Market
+- Ridley Road Market
+- Archway Market
+- Balham Farmers' Market
+- Broadway Market
+- Brockley Market
+- Camden Passage Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Alexandra Palace Farmers’ Market
+- Blackheath Farmers' Market
+- Brick Lane Market
+- Chatsworth Road Market
+- Columbia Road Flower Market
+- Food and Farmers Market at Beckenham Place Park
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Ridley Road Sunday Collective
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+- Crystal Palace Food Market
+
+Cumulative 62 distinct title strings / 108 headline market listings; arithmetic difference 46, not verified missing unique records. October remains P. The opened English page's find tool does not expose recurring West Green and Petticoat Lane Street Food cards, although indexed excerpts name them. Preserve distinction between indexed and live accessible text. No individually dated recurring October sessions independently confirmed. Existing geographic and seasonal trading caveats apply.
+
+- MCM London Comic Con: official organiser FAQ explicitly confirms 24–26 October 2027 at ExCeL London, Newham, alongside 28–30 May 2027. This corroborates earlier research and resolves section 66's date verification requirement. Classify as fan convention with retail exhibitors, not conventional market. https://www.mcmcomiccon.com/london/en-us/help/faqs.html .
+- The Whisky Show: organiser and ticket seller explicitly confirm 1–3 October 2027, Old Billingsgate, City of London; public specialist whisky festival/exhibition rather than conventional market. French October index names it; do not include in market title count without explicit category evidence. https://roamldn.com/fr/evenements/octobre/ ; https://whiskyshow.com/london/ ; https://www.thewhiskyexchange.com/events/16729/whisky-show .
+- November and December 2027 preliminary retrieval: direct monthly URLs https://roamldn.com/events/november/ and https://roamldn.com/events/december/ currently explicitly identify 2026, with snapshots dated 22 and 28 November respectively. No 2027 denominator inferred. Mark both N (no target-year inventory located via standard monthly URL), not complete or zero events. Further targeted search for year-specific routes and dated events remains necessary.
+
+Matrix now 19 P, 24 R, 3 N, 110 pending, 0 C; 46/156 investigated to some degree. Production data unchanged.
