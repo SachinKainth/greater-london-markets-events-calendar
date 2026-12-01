@@ -7,8 +7,10 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions | 324 |
+| Pending candidate dispositions (including proposed changes and holds) | 324 |
 | Fully verified and integrated staged candidates | 0 |
+| Verified — integration proposed in this PR | 2 |
+| Held pending conflicting evidence | 2 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
@@ -109,7 +111,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | collect-fair | Collect contemporary craft fair | dated | 3 | Pending | — |
 | ☐ | columbia-road-flower | Columbia Road Flower Market | standing | 0 | Pending | — |
 | ☐ | creative-mile-love | LOVE Art Trail | dated | 2 | Pending | — |
-| ☐ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Pending | — |
+| ☐ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Verified — awaiting integration | crookLogAntiques; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
 | ☐ | crouch-end-open-studios | Crouch End Open Studios | dated | 2 | Pending | — |
 | ☐ | crown-greyhound-wedding-fair | Crown & Greyhound Dulwich Boutique Wedding Fair | dated | 1 | Pending | — |
 | ☐ | crystal-palace-carboot | Crystal Palace Car Boot Sale | standing | 0 | Pending | — |
@@ -144,7 +146,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Pending | — |
 | ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Pending | — |
 | ☐ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Pending | — |
-| ☐ | giant-london-flea | Giant London Flea | dated | 2 | Pending | — |
+| ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
 | ☐ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Pending | — |
 | ☐ | goldsmiths-fair | Goldsmiths' Fair | dated | 12 | Pending | — |
 | ☐ | goodge-place | Goodge Place Market | standing | 0 | Pending | — |
@@ -156,7 +158,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | guildhall-pancake-races | 23rd Shrove Tuesday Inter-Livery Pancake Races | dated | 1 | Pending | — |
 | ☐ | hackney-flea | Hackney Flea Market | dated | 22 | Pending | — |
 | ☐ | hali-london | HALI London 50th anniversary fair and programme | dated | 7 | Pending | — |
-| ☐ | hall-place-farmers | Hall Place Farmers' Market | dated | 2 | Pending | — |
+| ☐ | hall-place-farmers | Hall Place Farmers' Market | dated | 2 | Verified — awaiting integration | hallPlaceFarmers; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
 | ☐ | ham-fair | Ham Fair | dated | 1 | Pending | — |
 | ☐ | ham-parade-market | Ham Parade Market | standing | 0 | Pending | — |
 | ☐ | hampstead-community-outdoor | Hampstead Community Market | standing | 0 | Pending | — |
@@ -273,7 +275,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | parched | Parched | dated | 1 | Pending | — |
 | ☐ | pbfa-london-rare-book | London Rare & Antiquarian Book Fair | dated | 2 | Pending | — |
 | ☐ | peckham-carboot | Peckham Car Boot | standing | 0 | Pending | — |
-| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Pending | — |
+| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
 | ☐ | petticoat-lane | Petticoat Lane Market | standing | 0 | Pending | — |
 | ☐ | petticoat-lane-food | Petticoat Lane Street Food | standing | 0 | Pending | — |
 | ☐ | photo-london | Photo London | dated | 4 | Pending | — |
@@ -390,4 +392,4 @@ All original 324 keys start pending. A check mark means the entire identity has 
 
 ## Batch evidence index
 
-No new verification batches completed yet. Existing baseline reconciliation and first dated pilot are next. Preserve source limits and distinguish verified facts from old catalogue values, research leads and inferred occurrences.
+- [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) — two identities, six dates proposed; two conflicting flea-market records held. Existing baseline reconciliation remains outstanding. Integration is not counted until merge.

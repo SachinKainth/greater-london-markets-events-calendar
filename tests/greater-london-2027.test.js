@@ -19,6 +19,8 @@ const datesBetween = (first, last) => {
 // every individually announced 2027 date, so an accidental omission or extra
 // date in calendar.js fails the test rather than merely changing a total.
 const expectedDatesByEventId = {
+  crookLogAntiques: ["2027-01-10", "2027-03-07", "2027-05-09", "2027-10-03"],
+  hallPlaceFarmers: ["2027-01-03", "2027-02-07"],
   londonArtFair: datesBetween("2027-01-20", "2027-01-24"),
   decorativeFair: [
     ...datesBetween("2027-01-19", "2027-01-24"),
@@ -65,7 +67,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(94);
+    expect(calendarData.individualEvents).toHaveLength(100);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
@@ -122,7 +124,7 @@ describe("Greater London 2027 individually announced events", () => {
         category: defaults.category,
         class: defaults.class,
         location: expectedLocation,
-        link: defaults.link
+        link: overrides.link ?? defaults.link
       });
 
       if (expectedTime === undefined) {
@@ -135,6 +137,9 @@ describe("Greater London 2027 individually announced events", () => {
 
   test("does not invent opening hours for entries whose organisers have not published them", () => {
     const noPublishedHours = [
+      ["2027-03-07", "Crook Log Antique & Collectors Fair"],
+      ["2027-05-09", "Crook Log Antique & Collectors Fair"],
+      ["2027-10-03", "Crook Log Antique & Collectors Fair"],
       ["2027-03-03", "Affordable Art Fair – Battersea Spring"],
       ["2027-05-05", "Affordable Art Fair – Hampstead"],
       ["2027-05-11", "The Decorative Fair – Spring"],

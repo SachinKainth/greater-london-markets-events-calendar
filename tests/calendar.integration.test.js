@@ -39,11 +39,13 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThan(365);
     expect(dayRows.every(day => day.querySelector(".event"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(214);
+    expect(document.querySelectorAll(".event")).toHaveLength(220);
 
     const eventLabels = Array.from(document.querySelectorAll(".event"))
       .map(event => event.textContent);
 
+    expect(eventLabels.filter(label => label.includes("Crook Log Antique & Collectors Fair"))).toHaveLength(4);
+    expect(eventLabels.filter(label => label.includes("Hall Place Farmers' Market"))).toHaveLength(2);
     expect(eventLabels.some(label => label.includes("Local Makers Market"))).toBe(true);
     expect(eventLabels.some(label => label.includes("Art | Chiswick High Road"))).toBe(false);
     expect(eventLabels.some(label => label.includes("W4 Art & Design Winter Fair"))).toBe(false);

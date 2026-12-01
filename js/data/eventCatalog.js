@@ -168,5 +168,7 @@ export const eventCatalog = {
   londonCoffeeFestival: { name:"London Coffee Festival", location:"The Truman Brewery, 15 Hanbury Street, London E1 6QR", area:"london", category:"fairs", class:"fair", link:"https://www.londoncoffeefestival.com/" },
   treasureHouseFair: { name:"The Treasure House Fair", location:"Royal Hospital Chelsea, South Grounds, London SW3 4SR", area:"london", category:"fairs", class:"fair", link:"https://www.treasurehousefair.com/visitors" },
   britishArtFair: { name:"British Art Fair", location:"Saatchi Gallery, King's Road, London SW3 4RY", area:"london", category:"art-markets", class:"art", link:"https://www.britishartfair.co.uk/fair-information" },
-  spiritOfChristmas: { name:"Spirit of Christmas Fair", location:"Olympia, Hammersmith Road, London W14 8UX", area:"london", category:"fairs", class:"fair", link:"https://www.spiritofchristmasfair.co.uk/" }
+  spiritOfChristmas: { name:"Spirit of Christmas Fair", location:"Olympia, Hammersmith Road, London W14 8UX", area:"london", category:"fairs", class:"fair", link:"https://www.spiritofchristmasfair.co.uk/" },
+  crookLogAntiques: { name: "Crook Log Antique & Collectors Fair", location: "Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH", area: "london", category: "fairs", class: "fair", link: "https://www.haddonevents.co.uk/2027-dates.html" },
+  hallPlaceFarmers: { name: "Hall Place Farmers' Market", location: "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ", time: "10:00–14:00", area: "london", category: "markets", class: "markets", link: "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/" }
 };
