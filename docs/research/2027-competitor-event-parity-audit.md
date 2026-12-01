@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | P | — | P | — | — | — | — | — | P | P | — |
+| Stallday | P | P | P | P | P | — | P | P | — | P | P | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2541,3 +2541,128 @@ Primary-source checks:
 - Separate food halls, parent venues and individual fair editions; Stratford Outdoor Market and The Grove Market share a location and remain possible aliases; Billingsgate is trade-access rather than ordinary public retail. Remaining recurrence/status verification outstanding.
 
 Directory cumulative 203/441 records, arithmetic gap 238. Next area Abbey Wood. February advances to P based on directly verified Card Market edition linked to directory series. Matrix: 23 P, 24 R, 3 N, 106 pending, 0 C; 50/156 investigated to some degree. Production calendar unchanged.
+
+## 73. Stallday directory extraction — batch 5 (1 December 2026)
+
+Directory https://stallday.co.uk/markets, accessible snapshot lines 228–346, reports 441 records / 230 areas. Extracted 44 further directory records across 22 areas, in displayed order. Record names only; not confirmed event instances.
+
+### Abbey Wood
+
+- Lesnes Abbey Christmas Market
+- Lesnes Abbey Farmers Market
+
+### Acton
+
+- Acton Market
+- Your Acton Maker's Market
+
+### Aldgate
+
+- Petticoat Lane Market
+- Petticoat Lane Street Food
+
+### Barking
+
+- Barking Market
+- Barking’s Street Food Market
+
+### Battersea Power Station
+
+- River Walk Market
+- Salad Days Christmas Market
+
+### Beckenham Place Park
+
+- Beckenham Place Park Market
+- So Last Century Vintage Market at the Mansion
+
+### Bethnal Green
+
+- Bethnal Green Market
+- Columbia Road Flower Market
+
+### Bexley
+
+- Hall Place Bexley Farmers Market
+- Hall Place Bexley Saturday Farmers Market
+
+### Bexleyheath
+
+- Bexleyheath Christmas Market
+- Bexleyheath Night Market
+
+### Brentham
+
+- Trash & Treasure Market at The Brentham Club
+- Trash & Treasure Street Food Night Market
+
+### Charlton
+
+- Charlton House Christmas Market
+- Horn Fair at Charlton House
+
+### Covent Garden
+
+- East Colonnade Market
+- The Apple Market
+
+### Croydon town centre
+
+- North End
+- Surrey Street Market
+
+### Enfield Town
+
+- Enfield Market
+- Enfield Vegan Market
+
+### Euston
+
+- Crafty Fox Market at The British Library
+- Real Food Market, Euston Station
+
+### Harrow
+
+- Greenhill Place Market Harrow
+- Market Place Harrow
+
+### Herne Hill
+
+- Friends of Brockwell Park Car Boot Sale
+- Herne Hill Market
+
+### Ilford
+
+- Ilford High Road Market
+- Maison Noor
+
+### Kidbrooke
+
+- Kidbrooke Village Street Food Pop-ups
+- Kidbrooke Village Sunday Market
+
+### Kingston
+
+- Kingston Ancient Market
+- Kingston Christmas Market
+
+### Leicester Square
+
+- Christmas in Leicester Square
+- Market Place Food Hall Leicester Square
+
+### Lewisham
+
+- Lewisham Market
+- Wakuda Market
+
+Benchmark substring check: 24 matches, 20 no-hits. Candidate gaps: Lesnes Abbey Christmas Market; Lesnes Abbey Farmers Market; Barking’s Street Food Market; River Walk Market; Salad Days Christmas Market; Beckenham Place Park Market; So Last Century Vintage Market at the Mansion; Trash & Treasure Market at The Brentham Club; Charlton House Christmas Market; Horn Fair at Charlton House; East Colonnade Market; The Apple Market; Enfield Vegan Market; Crafty Fox Market at The British Library; Real Food Market, Euston Station; Greenhill Place Market Harrow; Friends of Brockwell Park Car Boot Sale; Maison Noor; Christmas in Leicester Square; Market Place Food Hall Leicester Square. Generic names, aliases and food-hall records require identity and scope checks. Directory record counts are not unique event counts.
+
+Primary checks:
+- Brentham Club: T&T operator homepage explicitly confirms Friday night markets returning in 2027, at 38A Meadvale Road W5 1NP, and gives second-Friday recurrence 17:00–21:00. No individual 2027 dates announced. Older separate page advertises a last-Sunday vintage/artisan market; do not assume this is the same programme or still active in 2027. https://www.tandtmarkets.com/ ; https://www.tandtmarkets.com/home .
+- So Last Century: organiser's trader calendar explicitly lists Beckenham Place Mansion on 29 March, 3 May, 31 May, 18 July and 30 August 2027; applications not yet open, visitor hours not published there. Previously recorded dates corroborated; distinguish trader-facing planned dates from individual public admission details. Its public events page includes a malformed December 2026–2027 range; trader calendar clarifies the 12–13 December edition is 2026 only. https://www.solastcenturyfair.co.uk/traders ; https://www.solastcenturyfair.co.uk/next-events/ .
+- Hall Place: dedicated market page and venue homepage specify first Sunday and third Saturday; general opening-times page specifies second Saturday. January 3 and February 7 individually published 10:00–14:00, already recorded; no March instance obtained. Keep Saturday conflict open. https://www.hallplace.org.uk/farmers-market/ ; https://www.hallplace.org.uk/ ; https://www.hallplace.org.uk/opening-times/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ .
+- Enfield Vegan Market: Stallday next dates unannounced, organiser's Enfield trader page references 2023; current organiser calendar does not list Enfield. Retain historic lead, not a confirmed annual 2027 edition. https://stallday.co.uk/markets/enfield-vegan-market ; https://www.veganmarkets.co.uk/enfield-traders ; https://www.veganmarkets.co.uk/calendar .
+- Supplemental discoveries (not established Stallday records, separate organiser): Vegan Events UK confirms Walthamstow 4 April 2027 12:00–18:00, Big Penny Social, E17 6AL, and Kingston 18 September 2027 10:30–16:30, Tolworth Recreation Centre, KT6 7LQ. Vegan Society's Walthamstow hours conflict (10:30–16:30); prefer organiser visitor page, retain discrepancy. These events are distinct from Vegan Market Co's Enfield series. https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow ; https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston ; https://www.vegansociety.com/news/events/london-walthamstow-vegan-festival .
+
+Directory cumulative 247/441; arithmetic gap 194. Next area Leyton. March, May, July and August Stallday cells advance to P on directory-linked So Last Century planned dates, not fully verified sessions. September vegan festival is supplemental and does not change Stallday cell status. Matrix: 27 P, 24 R, 3 N, 102 pending, 0 C; 54/156 investigated to some degree. Production calendar unchanged.
