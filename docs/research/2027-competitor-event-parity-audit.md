@@ -834,3 +834,26 @@ Alfies Antiques Market; Brixton Village; Camden Passage Market; Deal Porter Squa
 Important: many of these baseline no-hits have since been added to the expanded research document with primary-source evidence. That is the intended outcome of the gap audit; it does not change the baseline match calculation. Some are aliases/sub-markets rather than wholly new venues (for example the Southbank 2026-suffixed listing), and Lower Stable Street is a false-positive January range. The 112 count is title-level de-duplicated; it is not 112 fully verified market identities or sessions.
 
 The 12-record difference from Roam's 124 headline remains unresolved. It must be closed by identifying the remaining records or explaining the source's counting unit; do not assume all 12 are missing unique market titles.
+
+
+## 25. Supplemental cross-check corrections and Roam rolling-page findings (1 December 2026)
+
+- **Kingston Christmas Market is not an overall Roam omission.** It appears in Roam's current rolling events page with a run through 3 January 2027, although its card was not exposed in the January page snippets reviewed. The earlier section 16 omission wording is superseded.
+- **King's Cross Winter Market, Canopy Market and Bloomsbury Lunch Farmers' Market** are present in the multilingual January extracts (sections 18–19), not Roam omissions.
+- **Passey Place Market** appears in Roam's current rolling events/today inventory but not as a verified January event card. Roam describes it as the first market of each month; Royal Greenwich Council's current directory identifies the canonical event as Eltham Producers' Market and says second/fourth Saturdays except December (10:00–15:00). The official January dates would therefore be 9 and 23 January if the series is operating, but no January card was confirmed in this audit. Keep it out of the 112 direct-title sample and record the recurrence mismatch.
+- **Cutty Sark Street Food Market** is a seasonal 2026 series ending 29 November; no January 2027 sessions.
+- **Royal Arsenal Producers Market** has published 2026 dates only through 28 November; no 2027 January dates were found. Do not infer future sessions from the normal second/fourth-Saturday pattern.
+- **Extended Play Record Fair** is confirmed only for 28 November 2026; no January 2027 session was found.
+- **Judy's six January markets** and **Jubilee Market** remain additional independent coverage gaps against Roam's current inventory, but these are supplemental checks outside the agreed 13-site comparator set. They are not included in the 112-title count.
+- **The Decorative Fair Winter Fair** (19–24 January 2027, Evolution London) is a specialist antiques/design fair already in the main research inventory; it is not a market-category record.
+
+Sources:
+- Roam current rolling events page: https://roamldn.com/events/
+- Roam current events/today page: https://roamldn.com/events/today/
+- Royal Greenwich Council Eltham Producers' Market: https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market
+- Cutty Sark market season: https://greenwichmarket.london/cutty-sark-market/ ; https://www.royalgreenwich.gov.uk/directory_record/8305049/cutty_sark_street_food_market
+- Royal Arsenal Producers Market: https://www.theproducersmarkets.co.uk/
+- Extended Play Record Fair: https://setspace.uk/event/extended-play-record-fair-set-social/
+- Judy's London calendar: https://judysvintagefair.com/calendar?filter_location=London
+- Jubilee Market: https://jubileemarket.co.uk/
+- Winter Decorative Fair: https://decorativefair.com/winter-fair/
