@@ -521,3 +521,39 @@ The January page's accessible indexed extracts now provide **88 distinct title s
 | Complete enumeration of the January 124 | Not complete |
 
 The 124 headline count, the 120 recurring records on the rolling market page, the 88 directly surfaced January titles and the 23 cross-reference titles are four different measures. Do not combine them or imply one is a complete export of another. Continue searching the January-filtered source for the remaining records and verify individual session dates.
+
+
+## 15. Roam January cross-check — long-running markets and source corrections (1 December 2026)
+
+The rolling market directory's “Longer runs” section and the January page's indexed text surface several winter markets that cross the year boundary. These need to be treated separately from weekly market series and checked against their own organisers.
+
+| Roam title / listing | Roam-reported date range | Primary-source result | January 2027 treatment |
+|---|---|---|---|
+| Southbank Centre Winter Market / Southbank Centre Winter Market 2026 | Roam has duplicate titles; one record says 2 Nov 2026–4 Jan 2027, another says 2 Nov–24 Dec. | Southbank Centre's official activity page says 2 Nov 2026–3 Jan 2027, stalls 11:00–22:00, bars 11:00–23:00; closed 25 Dec, 31 Dec and 1 Jan. | One market series only. Jan 1 closed; Jan 2 and Jan 3 open. Remove the duplicate 2026-named event as a separate record and use the organiser's 3 Jan end date, not Roam's 4 Jan. |
+| King's Cross Winter Market | Roam's rolling directory has an earlier 26 Nov–24 Dec range. | King's Cross official Christmas-market page says Granary Square, 26 Nov 2026–3 Jan 2027; 1 Jan closed; 2–3 Jan 11:00–22:00. | Confirmed Jan 2–3 sessions. Candidate January event addition if absent from the main benchmark inventory. |
+| Kingston Christmas Market | Roam rolling directory shows Kingston Christmas Market through 3 Jan 2027. | Kingston First's official town Christmas page and the council planning application confirm 12 Nov 2026–3 Jan 2027. Council planning record says break begins 4 Jan. | Confirmed January 1–3 date range. Daily opening hours vary; confirm New Year's Day hours with organiser before publishing exact time. |
+| Canopy Market | Roam's rolling directory lists Canopy Market 16 Oct 2026–14 Jan 2027. | Operator and King's Cross official pages describe the regular market as year-round: full market Fri–Sun, street-food-only edition Wed–Thu. The separate Christmas Under the Canopy programme ends 23 Dec. | Treat the regular weekly Canopy Market as a continuing series; do not confuse it with the Christmas Under the Canopy seasonal event. January recurrence is supported by the year-round schedule, subject to holiday closure confirmation. |
+| Lower Stable Street Market | Roam's rolling directory and indexed January text show 16 Oct 2026–14 Jan 2027 / Thu–Sun. | King's Cross official page lists Lower Stable Street Christmas Market only on 26–29 Nov and 10–13 Dec 2026. The regular Lower Stable Street weekend market is described by its operator as running from Easter. No January 2027 sessions are published. | **Do not add as a confirmed January market.** Record as a likely stale/over-extended Roam date range requiring correction or direct operator confirmation. |
+
+Primary sources:
+- Southbank Centre: https://www.southbankcentre.co.uk/activity/winter-market/
+- King's Cross Christmas markets: https://www.kingscross.co.uk/christmas/markets
+- Kingston First: https://kingstonuponthames.info/christmas
+- Kingston council planning record: https://www.planningapp.org/committee-appraisals/ifoorkckhd9mnre6oiq
+- Canopy Market operator: https://canopymarket.co.uk/about/
+- King's Cross Canopy Market: https://www.kingscross.co.uk/the-canopy-market
+
+### 15.1 Primary-source resolution of Street Food Market at St James's Piccadilly
+
+The remaining Street Food Market at St James's Piccadilly title gap is now primary-verified. St James's Church's official Visit Us page identifies the StreetFoodish Market in its courtyard at 197 Piccadilly, London W1J 9LL, Monday–Friday 11:00–15:00, closed bank holidays. The page says the market is run in collaboration with StreetFoodish and that vendors rotate weekly.
+
+Primary source: https://www.sjp.org.uk/visit-us/
+
+### 15.2 Outstanding title-level questions after batch 5
+
+- **Holcombe Market:** Haringey's 2024 strategy describes daily Monday–Saturday retail units and says they are not technically a market under market legislation. Roam attributes a current council listing to Haringey, but its direct source page returned HTTP 403 in this inspection. Keep as a market-type retail cluster with legal/scope caveat, not a confirmed licensed market event.
+- **The Mall Wood Green Market Hall:** Haringey's 2024 strategy describes a privately operated daily retail market hall. Roam attributes a current listing to Haringey Council, but the direct source page returned HTTP 403. Keep as an ongoing indoor retail-market venue pending a current operator confirmation.
+- **Lymington Avenue Market:** Roam attributes an active Saturday listing to Haringey Council, but the direct source page returned HTTP 403; older BID/council material describes a proposed/feasibility project. Current operation and January 2027 sessions remain unresolved.
+- **Southbank Centre Winter Market 2026:** resolved as a duplicate title/alias, not a separate market. Use the official Southbank Centre end date and closure dates above.
+- **Lower Stable Street Market:** Roam's Jan-range listing conflicts with King's Cross official dates; treat as a source discrepancy and do not create January sessions.
+
