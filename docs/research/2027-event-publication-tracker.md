@@ -1,0 +1,393 @@
+# 2027 event verification and publication tracker
+
+Living implementation companion to [PR #57's research audit](2027-competitor-event-parity-audit.md#260-final-research-handoff--1-december-2026) and [staging register](2027-event-staging-register.json). Implementation: #59. Historical research remains unchanged; this tracker records actual delivery and verification, not revised historical discovery totals.
+
+## Status at 1 December 2026
+
+| Measure | Count |
+|---|---:|
+| Original staged candidate identities | 324 |
+| Pending candidate dispositions | 324 |
+| Fully verified and integrated staged candidates | 0 |
+| Existing scheduled production IDs at baseline | 20 |
+| Existing explicit dated entries at baseline | 94 |
+| Existing recurring rules at baseline | 7 |
+| Baseline IDs newly verified in this tracker | 0 |
+
+Existing means present in the 2027 dataset, not independently verified today or already live on the active 2026 site. IDs are not physical event identities: some span multiple venues or editions. Catalogue-only definitions are not scheduled coverage. Baseline source blobs: calendar `53537f658d4518c32e303b178018358bdf6f0e7e`, catalogue `f64a4cbb62917984936c2e5a95540100c288a1fd`, register `1a6fe214841282210a48d033878fcbec72404e9b`. The baseline was extracted directly from code; source links below are existing catalogue links, not a new live-source review.
+
+## Existing 2027 dataset baseline
+
+| Production ID | Name | Venue(s) | Explicit dates or recurrence rule | Existing catalogue source | Verification status |
+| --- | --- | --- | --- | --- | --- |
+| decorativeFair | The Decorative Fair | Evolution London, Battersea Park, London SW11 4NJ | 2027-01-19, 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24, 2027-05-11, 2027-05-12, 2027-05-13, 2027-05-14, 2027-05-15, 2027-05-16, 2027-09-28, 2027-09-29, 2027-09-30, 2027-10-01, 2027-10-02, 2027-10-03 | https://decorativefair.com/ | Existing — live verification pending |
+| londonArtFair | London Art Fair | Business Design Centre, 52 Upper Street, London N1 0QH | 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24 | https://www.londonartfair.co.uk/ | Existing — live verification pending |
+| adamsAntiques | Adams Antiques Fair | Royal Horticultural Halls, Elverton Street, London SW1 2PB | 2027-01-24, 2027-02-28, 2027-03-21, 2027-04-18, 2027-05-16, 2027-06-13, 2027-07-04, 2027-09-12, 2027-10-03, 2027-11-07, 2027-12-12 | https://www.adamsantiquesfairs.com/fair-dates | Existing — live verification pending |
+| openArtShow | Open Art Show | JM Gallery, 230 Portobello Road, London W11 1LJ | 2027-02-04, 2027-02-05, 2027-02-06, 2027-02-07, 2027-02-08, 2027-02-09 | https://www.openartspaces.co.uk/show | Existing — live verification pending |
+| localMakers | Local Makers Market | Abney Public Hall, Stoke Newington, London; Corner Corner, Canada Water, London; Christchurch Hall, Wanstead, London | 2027-02-06, 2027-02-07, 2027-04-03, 2027-05-01, 2027-06-05, 2027-07-03, 2027-08-07, 2027-09-04, 2027-11-20, 2027-11-21, 2027-11-27 | https://localmakers.uk/markets | Existing — live verification pending |
+| affordableArtFair | Affordable Art Fair | Evolution London, Battersea Park, London; Lower Fairground Site, Hampstead Heath, London NW3 1TH | 2027-03-03, 2027-03-04, 2027-03-05, 2027-03-06, 2027-03-07, 2027-05-05, 2027-05-06, 2027-05-07, 2027-05-08, 2027-05-09, 2027-10-13, 2027-10-14, 2027-10-15, 2027-10-16, 2027-10-17 | https://affordableartfair.com/london/ | Existing — live verification pending |
+| cadaFair | CADA Art & Antiques Fair | Chelsea Old Town Hall, King's Road, London SW3 5EE | 2027-03-18, 2027-03-19, 2027-03-20, 2027-03-21 | https://www.cotswolds-antiques-art.com/cada-fairs | Existing — live verification pending |
+| londonCoffeeFestival | London Coffee Festival | The Truman Brewery, 15 Hanbury Street, London E1 6QR | 2027-05-15, 2027-05-16 | https://www.londoncoffeefestival.com/ | Existing — live verification pending |
+| foodiesFestival | Foodies Festival | Syon Park, Brentford, London TW8 8JF | 2027-05-29, 2027-05-30, 2027-05-31 | https://foodiesfestival.com/ | Existing — live verification pending |
+| kensingtonAntiques | Kensington Antiques Fair | Kensington Town Hall, Hornton Street, London W8 7NX | 2027-05-30 | https://kensingtonantiquesfair.co.uk/ | Existing — live verification pending |
+| treasureHouseFair | The Treasure House Fair | Royal Hospital Chelsea, South Grounds, London SW3 4SR | 2027-06-23, 2027-06-24, 2027-06-25, 2027-06-26, 2027-06-27, 2027-06-28, 2027-06-29 | https://www.treasurehousefair.com/visitors | Existing — live verification pending |
+| britishArtFair | British Art Fair | Saatchi Gallery, King's Road, London SW3 4RY | 2027-09-23, 2027-09-24, 2027-09-25, 2027-09-26 | https://www.britishartfair.co.uk/fair-information | Existing — live verification pending |
+| spiritOfChristmas | Spirit of Christmas Fair | Olympia, Hammersmith Road, London W14 8UX | 2027-11-01, 2027-11-02, 2027-11-03, 2027-11-04, 2027-11-05, 2027-11-06, 2027-11-07 | https://www.spiritofchristmasfair.co.uk/ | Existing — live verification pending |
+| flowers | Flowers | Old Market Place | { sunday: 1, eventId: "flowers", exclude: { months: [1] } } | https://chiswickflowermarket.com/calendar/ | Existing — live verification pending |
+| duckPond | Duck Pond | Chiswick House & Gardens | { sunday: 1, eventId: "duckPond" } | https://duckpondmarket.com/chiswick | Existing — live verification pending |
+| carBoot | Car Boot Sale | Chiswick School | { sunday: 1, eventId: "carBoot", exclude: { months: [1] } } | https://chiswickcarbootsale.com/ | Existing — live verification pending |
+| antiques | Antiques | Old Market Place | { sunday: 2, eventId: "antiques" } | https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/ | Existing — live verification pending |
+| cheese | Cheese | Old Market Place | { sunday: 3, eventId: "cheese" } | https://www.chiswickcheesemarket.uk/ | Existing — live verification pending |
+| foodSt | FoodSt | Old Market Place | { sunday: 4, eventId: "foodSt" } | https://www.foodst.co.uk/ | Existing — live verification pending |
+| foodMarket | The Food Market | Pavilion, Market Drive | { eventId: "foodMarket", exclude: { dates: ["2027-03-28", "2027-12-26"] } } | https://thefoodmarketchiswick.com/ | Existing — live verification pending |
+
+Review each baseline ID and its dates, venues and exceptions against primary evidence. Cross-reference prior audit evidence where available; add missing evidence, not duplicate identities. Record corrections separately and never assume old data is verified because it is already in the code.
+
+## Candidate checklist
+
+All original 324 keys start pending. A check mark means the entire identity has been resolved, not merely that its first date was added. Statuses: **Pending**, **Verified — awaiting integration**, **Partially integrated**, **Integrated — verified**, **Already covered — verified**, **Held**, **Excluded**. Only integrated/covered/excluded with documented reasons are terminal; held and partial remain open. For each transition record date-level disposition, production ID, evidence manifest, review date and PR. For excluded entries the reason is mandatory. No mark solely for discovery or unverified existing coverage.
+
+| Done | Staging key | Event | Type | Published programme days in research | Status | Production ID / evidence / PR |
+| --- | --- | --- | --- | --- | --- | --- |
+| ☐ | acton-general | Acton Market | standing | 0 | Pending | — |
+| ☐ | adventure-travel-show | Adventure Travel Show / Gravel & Adventure Bike Expo | dated | 2 | Pending | — |
+| ☐ | age-exchange-book-sale | Age Exchange Monthly Book Sale | dated | 2 | Pending | — |
+| ☐ | alexandra-palace-farmers | Alexandra Palace Farmers' Market | standing | 0 | Pending | — |
+| ☐ | alfies | Alfies Antique Market | standing | 0 | Pending | — |
+| ☐ | antique-doll-bear-toy | London International Antique Doll, Bear & Toy Fair | dated | 1 | Pending | — |
+| ☐ | apple-market-covent-garden | Apple Market | standing | 0 | Pending | — |
+| ☐ | archway | Archway Market | standing | 0 | Pending | — |
+| ☐ | artists-at-home | Artists At Home Open Studios | dated | 3 | Pending | — |
+| ☐ | asiana-bridal-show-london | Tilda Asiana Bridal Show London | dated | 1 | Pending | — |
+| ☐ | baby-show-london | The Baby Show London | dated | 6 | Pending | — |
+| ☐ | balham-carboot | Balham Car Boot | standing | 0 | Pending | — |
+| ☐ | barking | Barking Market | standing | 0 | Pending | — |
+| ☐ | barnes-fair | Barnes Fair | dated | 1 | Pending | — |
+| ☐ | barnes-farmers | Barnes Farmers Market | standing | 0 | Pending | — |
+| ☐ | beckenham-place | Food & Farmers Market at Beckenham Place Park | standing | 0 | Pending | — |
+| ☐ | beresford-square | Beresford Square Market | standing | 0 | Pending | — |
+| ☐ | bermondsey-antiques | Bermondsey Antique Market | standing | 0 | Pending | — |
+| ☐ | berwick-street | Berwick Street Market | standing | 0 | Pending | — |
+| ☐ | bethnal-green | Bethnal Green Market | standing | 0 | Pending | — |
+| ☐ | bfi-flare | BFI Flare: London LGBTQIA+ Film Festival | dated | 12 | Pending | — |
+| ☐ | bfi-london-film-festival | BFI London Film Festival | dated | 12 | Pending | — |
+| ☐ | big-south-london-flea | Big South London Flea | dated | 3 | Pending | — |
+| ☐ | black-on-square | Black on the Square | dated | 1 | Pending | — |
+| ☐ | blue-market | The Blue Market | standing | 0 | Pending | — |
+| ☐ | borough-market | Borough Market | standing | 0 | Pending | — |
+| ☐ | boston-manor-farmers | Boston Manor Farmers Market | dated | 5 | Pending | — |
+| ☐ | brentford-project-market | The Brentford Project Market | dated | 11 | Pending | — |
+| ☐ | brentham-street-food | Trash & Treasure Street Food Friday Night Market | standing | 0 | Pending | — |
+| ☐ | brick-lane-street | Brick Lane Sunday Market | standing | 0 | Pending | — |
+| ☐ | brixton-village-market-row | Brixton Village / Market Row | standing | 0 | Pending | — |
+| ☐ | broadway-hackney | Broadway Market | standing | 0 | Pending | — |
+| ☐ | brockley | Brockley Market | standing | 0 | Pending | — |
+| ☐ | bromley-charter | Bromley Charter Market | standing | 0 | Pending | — |
+| ☐ | brook-green | Brook Green Farmers Market | standing | 0 | Pending | — |
+| ☐ | calthorpe-flea | Calthorpe's Flea Market | standing | 0 | Pending | — |
+| ☐ | camberwell-green | Camberwell Green Market | standing | 0 | Pending | — |
+| ☐ | camden-market | Camden Market | standing | 0 | Pending | — |
+| ☐ | camden-passage | Camden Passage Market | standing | 0 | Pending | — |
+| ☐ | canary-wharf-winter-lights | Canary Wharf Winter Lights | dated | 12 | Pending | — |
+| ☐ | canopy | Canopy Market | standing | 0 | Pending | — |
+| ☐ | capital-antique-pimlico | Capital Antique Market | standing | 0 | Pending | — |
+| ☐ | capital-carboot | Capital Carboot Sale | standing | 0 | Pending | — |
+| ☐ | car-culture-uk | Car Culture UK | dated | 2 | Pending | — |
+| ☐ | card-market-london | Card Market London | dated | 2 | Pending | — |
+| ☐ | catford | Catford Market | standing | 0 | Pending | — |
+| ☐ | ceilidh-club-burns-porchester | Ceilidh Club Burns Night | dated | 2 | Pending | — |
+| ☐ | ceramic-art-london | Ceramic Art London | dated | 4 | Pending | — |
+| ☐ | chalton-street | Chalton Street Market | standing | 0 | Pending | — |
+| ☐ | chapel | Chapel Market | standing | 0 | Pending | — |
+| ☐ | chatsworth-road | Chatsworth Road Market | standing | 0 | Pending | — |
+| ☐ | chelsea-rare-book-fair | Chelsea Rare Book Fair | dated | 2 | Pending | — |
+| ☐ | chinese-new-year-london | London Chinese New Year celebrations | dated | 1 | Pending | — |
+| ☐ | chingford-saturday | North Chingford Village / Chingford Saturday Market | standing | 0 | Pending | — |
+| ☐ | chrisp-street | Chrisp Street Market | standing | 0 | Pending | — |
+| ☐ | church-street | Church Street Market | standing | 0 | Pending | — |
+| ☐ | classic-car-boot-kings-cross | Classic Car Boot Sale | dated | 2 | Pending | — |
+| ☐ | collect-fair | Collect contemporary craft fair | dated | 3 | Pending | — |
+| ☐ | columbia-road-flower | Columbia Road Flower Market | standing | 0 | Pending | — |
+| ☐ | creative-mile-love | LOVE Art Trail | dated | 2 | Pending | — |
+| ☐ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Pending | — |
+| ☐ | crouch-end-open-studios | Crouch End Open Studios | dated | 2 | Pending | — |
+| ☐ | crown-greyhound-wedding-fair | Crown & Greyhound Dulwich Boutique Wedding Fair | dated | 1 | Pending | — |
+| ☐ | crystal-palace-carboot | Crystal Palace Car Boot Sale | standing | 0 | Pending | — |
+| ☐ | crystal-palace-food | Crystal Palace Food Market | standing | 0 | Pending | — |
+| ☐ | danish-fair-st-katharines | Danish Fair | dated | 1 | Pending | — |
+| ☐ | deal-porter-square | Deal Porter Square Market | standing | 0 | Pending | — |
+| ☐ | deptford | Deptford Market | standing | 0 | Pending | — |
+| ☐ | destinations-travel-show | Destinations: Holiday & Travel Show | dated | 4 | Pending | — |
+| ☐ | diy-art-market-peckham | DIY Art Market | dated | 1 | Pending | — |
+| ☐ | docklands-lunar-new-year | London Museum Docklands Lunar New Year festival | dated | 2 | Pending | — |
+| ☐ | drumsheds-flea | Drumsheds Flea | dated | 2 | Pending | — |
+| ☐ | duck-pond-richmond | Richmond Duck Pond Market | standing | 0 | Pending | — |
+| ☐ | duck-pond-ruislip | Ruislip Duck Pond Market | standing | 0 | Pending | — |
+| ☐ | dulwich-beer-cider-festival | Dulwich Beer & Cider Festival | dated | 3 | Pending | — |
+| ☐ | dulwich-festival | Dulwich Festival | dated | 10 | Pending | — |
+| ☐ | ealing-record-fair | Ealing Record Fair | dated | 12 | Pending | — |
+| ☐ | earlham-street | Earlham Street Market | standing | 0 | Pending | — |
+| ☐ | east-colonnade-covent-garden | East Colonnade Market | standing | 0 | Pending | — |
+| ☐ | east-street | East Street Market | standing | 0 | Pending | — |
+| ☐ | eid-square | Eid on the Square | dated | 1 | Pending | — |
+| ☐ | elephant-passage | Latin American Market at Liverpool Grove / Elephant Passage | dated | 52 | Pending | — |
+| ☐ | eltham-producers | Eltham Producers' Market (Passey Place) | standing | 0 | Pending | — |
+| ☐ | enfield | Enfield Market | standing | 0 | Pending | — |
+| ☐ | exmouth | Exmouth Market | standing | 0 | Pending | — |
+| ☐ | firsts-london | Firsts London Rare Book Fair | dated | 4 | Pending | — |
+| ☐ | flea-hackney-bridge | Flea London at Hackney Bridge | standing | 0 | Pending | — |
+| ☐ | free-from-festival-london | Free From Festival London | dated | 2 | Pending | — |
+| ☐ | fresh-art-fair | Fresh: Art Fair Alexandra Palace | dated | 3 | Pending | — |
+| ☐ | frock-me-chelsea | Frock Me! Chelsea | dated | 3 | Pending | — |
+| ☐ | frock-me-kensington | Frock Me! Kensington | dated | 1 | Pending | — |
+| ☐ | frock-me-victoria | Frock Me! Victoria | dated | 1 | Pending | — |
+| ☐ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Pending | — |
+| ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Pending | — |
+| ☐ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Pending | — |
+| ☐ | giant-london-flea | Giant London Flea | dated | 2 | Pending | — |
+| ☐ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Pending | — |
+| ☐ | goldsmiths-fair | Goldsmiths' Fair | dated | 12 | Pending | — |
+| ☐ | goodge-place | Goodge Place Market | standing | 0 | Pending | — |
+| ☐ | grand-designs | Grand Designs Live | dated | 4 | Pending | — |
+| ☐ | grays-antiques | Grays Antique Market | standing | 0 | Pending | — |
+| ☐ | great-exhibition-road | Great Exhibition Road Festival | dated | 2 | Pending | — |
+| ☐ | greenwich | Greenwich Market | standing | 0 | Pending | — |
+| ☐ | groundwork-flower | Groundwork Flower Market | dated | 2 | Pending | — |
+| ☐ | guildhall-pancake-races | 23rd Shrove Tuesday Inter-Livery Pancake Races | dated | 1 | Pending | — |
+| ☐ | hackney-flea | Hackney Flea Market | dated | 22 | Pending | — |
+| ☐ | hali-london | HALI London 50th anniversary fair and programme | dated | 7 | Pending | — |
+| ☐ | hall-place-farmers | Hall Place Farmers' Market | dated | 2 | Pending | — |
+| ☐ | ham-fair | Ham Fair | dated | 1 | Pending | — |
+| ☐ | ham-parade-market | Ham Parade Market | standing | 0 | Pending | — |
+| ☐ | hampstead-community-outdoor | Hampstead Community Market | standing | 0 | Pending | — |
+| ☐ | hampstead-regents-wedding-fair | Hampstead and Regents Park Wedding Fair | dated | 1 | Pending | — |
+| ☐ | hampstead-saturday-indoor | Hampstead Saturday Indoor Market | standing | 0 | Pending | — |
+| ☐ | hampton-court-festive | Hampton Court Palace Festive Fayre | dated | 6 | Pending | — |
+| ☐ | hampton-court-food | Hampton Court Palace Food Festival | dated | 3 | Pending | — |
+| ☐ | handmade-chelsea | Handmade Chelsea | dated | 3 | Pending | — |
+| ☐ | handmade-highgate | Handmade in Highgate | dated | 9 | Pending | — |
+| ☐ | herne-hill | Herne Hill Market | standing | 0 | Pending | — |
+| ☐ | highgate-plant-fair | Plant Heritage Highgate April Plant Fair | dated | 1 | Pending | — |
+| ☐ | horniman | Horniman Market | standing | 0 | Pending | — |
+| ☐ | hounslow-west-market-boot | Hounslow West Market and Car Boot | standing | 0 | Pending | — |
+| ☐ | hoxton-street | Hoxton Street Market | standing | 0 | Pending | — |
+| ☐ | hugglets-bearfest | Hugglets Winter BearFest / BLYTHE & friends | dated | 1 | Pending | — |
+| ☐ | hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | dated | 3 | Pending | — |
+| ☐ | ideal-home | Ideal Home Show | dated | 10 | Pending | — |
+| ☐ | imagine-southbank | Imagine family festival | dated | 11 | Pending | — |
+| ☐ | independent-ceramics-market-peckham | Independent Ceramics Market | dated | 5 | Pending | — |
+| ☐ | independent-schools-show-spring | Independent Schools Show Spring | dated | 1 | Pending | — |
+| ☐ | inverness-street | Inverness Street Market | standing | 0 | Pending | — |
+| ☐ | islington-square-saturday | Islington Square Saturday Market (Urban Food Fest) | standing | 0 | Pending | — |
+| ☐ | jubilee-covent-garden | Jubilee Market | standing | 0 | Pending | — |
+| ☐ | judys-battersea | Judy's Battersea Market | dated | 1 | Pending | — |
+| ☐ | judys-blackheath | Judy's Blackheath Market | dated | 1 | Pending | — |
+| ☐ | judys-chelsea | Judy's Chelsea Market | dated | 1 | Pending | — |
+| ☐ | judys-crouch-end | Judy's Crouch End Market | dated | 1 | Pending | — |
+| ☐ | judys-east-london | Judy's East London | dated | 1 | Pending | — |
+| ☐ | judys-hampstead | Judy's Hampstead Market | dated | 1 | Pending | — |
+| ☐ | judys-hyde-park | Judy's Hyde Park Market | dated | 2 | Pending | — |
+| ☐ | judys-marylebone | Judy's Marylebone Market | dated | 1 | Pending | — |
+| ☐ | judys-regents-park | Judy's Regent's Park Market | dated | 1 | Pending | — |
+| ☐ | kelland-road | Kelland Road Market | standing | 0 | Pending | — |
+| ☐ | kew-orchids | Kew Orchid Festival | dated | 37 | Pending | — |
+| ☐ | kew-orchids-after-hours | Kew Orchids After Hours | dated | 6 | Pending | — |
+| ☐ | kew-village | Kew Village Market | standing | 0 | Pending | — |
+| ☐ | kidbrooke-village | Kidbrooke Village Sunday Market | standing | 0 | Pending | — |
+| ☐ | kings-cross-winter | King's Cross Winter Market | dated | 2 | Pending | — |
+| ☐ | kingston-christmas | Kingston Christmas Market | dated | 2 | Pending | — |
+| ☐ | leadenhall-lunch | Trash & Treasure Street Food Lunchtimes | standing | 0 | Pending | — |
+| ☐ | leather-lane | Leather Lane Market | standing | 0 | Pending | — |
+| ☐ | leicester-square-christmas-market | Leicester Square Christmas Market / Skate Leicester Square festive market | dated | 3 | Pending | — |
+| ☐ | lewisham | Lewisham Market | standing | 0 | Pending | — |
+| ☐ | LFM-Balham | Balham Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Blackheath | Blackheath Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Bloomsbury-Lunch | Bloomsbury Lunch Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Ealing | Ealing Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-High-Street-Kensington | High Street Kensington Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Highbury-Fields | Highbury Fields Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Islington | Islington Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Marylebone | Marylebone Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Notting-Hill | Notting Hill Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Parliament-Hill | Parliament Hill Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Pimlico-Road | Pimlico Road Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Queens-Park | Queens Park Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-South-Kensington | South Kensington Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Swiss-Cottage | Swiss Cottage Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Twickenham | Twickenham Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Walthamstow | Walthamstow Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-West-Hampstead | West Hampstead Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Westminster-Bridge-Lunch | Westminster Bridge Lunch Farmers' Market | standing | 0 | Pending | — |
+| ☐ | LFM-Wimbledon | Wimbledon Farmers' Market | standing | 0 | Pending | — |
+| ☐ | listed-property | Listed Property Show | dated | 2 | Pending | — |
+| ☐ | little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | dated | 1 | Pending | — |
+| ☐ | lloyd-park | Lloyd Park Market | standing | 0 | Pending | — |
+| ☐ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Pending | — |
+| ☐ | loanhood-newham | LOANHOOD Newham Clothes Swap | dated | 1 | Pending | — |
+| ☐ | london-anime-gaming-con | London Anime & Gaming Con | dated | 6 | Pending | — |
+| ☐ | london-antique-textile | London Antique & Vintage Textile Fair | dated | 1 | Pending | — |
+| ☐ | london-bookshop-crawl | London Bookshop Crawl | dated | 3 | Pending | — |
+| ☐ | london-card-show-xl | London Card Show XL | dated | 3 | Pending | — |
+| ☐ | london-cocktail-week | London Cocktail Week | dated | 7 | Pending | — |
+| ☐ | london-coin-fair | London Coin & Banknote Fair | dated | 5 | Pending | — |
+| ☐ | london-comic-mart | London Comic Mart | dated | 7 | Pending | — |
+| ☐ | london-concours | London Concours | dated | 3 | Pending | — |
+| ☐ | london-design-festival | London Design Festival | dated | 9 | Pending | — |
+| ☐ | london-festival-architecture | London Festival of Architecture | dated | 30 | Pending | — |
+| ☐ | london-festival-railway-modelling | London Festival of Railway Modelling | dated | 2 | Pending | — |
+| ☐ | london-film-comic-con | London Film & Comic Con | dated | 2 | Pending | — |
+| ☐ | london-film-fair | London Film Fair | dated | 5 | Pending | — |
+| ☐ | london-gallery-weekend | London Gallery Weekend | dated | 3 | Pending | — |
+| ☐ | london-games-festival | London Games Festival | dated | 8 | Pending | — |
+| ☐ | london-gaming-market | London Gaming Market | dated | 1 | Pending | — |
+| ☐ | london-open-gardens | London Open Gardens | dated | 2 | Pending | — |
+| ☐ | london-parade | London Parade | dated | 1 | Pending | — |
+| ☐ | lord-mayors-show | Lord Mayor's Show | dated | 1 | Pending | — |
+| ☐ | lower-marsh | Lower Marsh Market | standing | 0 | Pending | — |
+| ☐ | maida-hill | Maida Hill Market | standing | 0 | Pending | — |
+| ☐ | maltby-street | Maltby Street Market | standing | 0 | Pending | — |
+| ☐ | mcm-comic-con | MCM London Comic Con | dated | 6 | Pending | — |
+| ☐ | megacon-live | MegaCon Live London | dated | 2 | Pending | — |
+| ☐ | mind-body-soul | Mind Body Soul Experience / OM Yoga Show / Vegan Life Live | dated | 3 | Pending | — |
+| ☐ | motorsport-expo | Motorsport Expo | dated | 3 | Pending | — |
+| ☐ | move-it | MOVE IT | dated | 3 | Pending | — |
+| ☐ | myddelton-house-snowdrop-sale | Ultimate Snowdrop Sale | dated | 1 | Pending | — |
+| ☐ | myddleton-road | Myddleton Road Market | dated | 5 | Pending | — |
+| ☐ | nags-head-indoor | Nag's Head Indoor Market | standing | 0 | Pending | — |
+| ☐ | national-wedding | National Wedding Show | dated | 2 | Pending | — |
+| ☐ | nest-burns-ceilidh | Nest Collective Burns Night Ceilidh | dated | 3 | Pending | — |
+| ☐ | nest-burns-family-ceilidh | Nest Collective Family Burns Ceilidh | dated | 1 | Pending | — |
+| ☐ | netil-market | Netil Market | standing | 0 | Pending | — |
+| ☐ | new-addington-market | New Addington Market | standing | 0 | Pending | — |
+| ☐ | nmm-lunar-new-year | National Maritime Museum Lunar New Year | dated | 1 | Pending | — |
+| ☐ | nmm-out-at-sea | Out at Sea family festival | dated | 1 | Pending | — |
+| ☐ | north-cross-road | North Cross Road Market | standing | 0 | Pending | — |
+| ☐ | north-end-road | North End Road Outdoor Market | standing | 0 | Pending | — |
+| ☐ | notting-hill-carnival | Notting Hill Carnival | dated | 3 | Pending | — |
+| ☐ | old-marylebone-wedding-showcase | New Year Wedding Showcase | dated | 1 | Pending | — |
+| ☐ | old-spitalfields-antiques | Old Spitalfields Thursday Antiques Market | standing | 0 | Pending | — |
+| ☐ | old-spitalfields-daily | Old Spitalfields Daily Market | standing | 0 | Pending | — |
+| ☐ | open-house-festival | Open House Festival | dated | 9 | Pending | — |
+| ☐ | other-art-fair | The Other Art Fair London | dated | 4 | Pending | — |
+| ☐ | oval-farmers | Oval Farmers' Market | standing | 0 | Pending | — |
+| ☐ | parched | Parched | dated | 1 | Pending | — |
+| ☐ | pbfa-london-rare-book | London Rare & Antiquarian Book Fair | dated | 2 | Pending | — |
+| ☐ | peckham-carboot | Peckham Car Boot | standing | 0 | Pending | — |
+| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Pending | — |
+| ☐ | petticoat-lane | Petticoat Lane Market | standing | 0 | Pending | — |
+| ☐ | petticoat-lane-food | Petticoat Lane Street Food | standing | 0 | Pending | — |
+| ☐ | photo-london | Photo London | dated | 4 | Pending | — |
+| ☐ | photography-video-show | Photography & Video Show | dated | 4 | Pending | — |
+| ☐ | pilgrims-way | Pilgrim's Way Market | standing | 0 | Pending | — |
+| ☐ | plender-street | Plender Street Market | standing | 0 | Pending | — |
+| ☐ | portobello-green | Portobello Green Market | standing | 0 | Pending | — |
+| ☐ | portobello-road | Portobello Road Market | standing | 0 | Pending | — |
+| ☐ | pride-london | Pride in London parade | dated | 1 | Pending | — |
+| ☐ | primrose-hill-food | Primrose Hill Food Market | standing | 0 | Pending | — |
+| ☐ | princess-may-carboot | Princess May School Car Boot | standing | 0 | Pending | — |
+| ☐ | queens-crescent | Queen's Crescent Market | standing | 0 | Pending | — |
+| ☐ | queens-market | Queen's Market | standing | 0 | Pending | — |
+| ☐ | queens-square | Queens Square Market | standing | 0 | Pending | — |
+| ☐ | queens-sunday | Queen's Sunday Market | standing | 0 | Pending | — |
+| ☐ | rathbone | Rathbone Market | standing | 0 | Pending | — |
+| ☐ | reel-thing-burns-ceilidh | Reel Thing Events Burns Night Ceilidh | dated | 1 | Pending | — |
+| ☐ | rhs-chelsea | RHS Chelsea Flower Show | dated | 5 | Pending | — |
+| ☐ | richmond-may-craft | Richmond May Fair / Craft Fair | dated | 1 | Pending | — |
+| ☐ | ridley-road | Ridley Road Market | standing | 0 | Pending | — |
+| ☐ | ridley-road-sunday | Ridley Road Sunday Collective | standing | 0 | Pending | — |
+| ☐ | roman-road | Roman Road Market | standing | 0 | Pending | — |
+| ☐ | roman-road-square | Roman Road Square Market (Globe Town) | standing | 0 | Pending | — |
+| ☐ | romford | Romford Market | standing | 0 | Pending | — |
+| ☐ | royal-arsenal | Royal Arsenal Producers Market | standing | 0 | Pending | — |
+| ☐ | rscds-burns-ceilidh | RSCDS London Burns Ceilidh and Supper | dated | 1 | Pending | — |
+| ☐ | rupert-street | Rupert Street Market | standing | 0 | Pending | — |
+| ☐ | rye-lane-indoor | Rye Lane Market (indoor) | standing | 0 | Pending | — |
+| ☐ | salad-days-sample-sale | Salad Days Small Business Sample Sale | dated | 2 | Pending | — |
+| ☐ | second-floor-deptford | Second Floor Studios & Arts Deptford Open Studios | dated | 2 | Pending | — |
+| ☐ | serendipity-arts | Serendipity Arts Festival London | dated | 9 | Pending | — |
+| ☐ | seven-sisters | Seven Sisters Market | standing | 0 | Pending | — |
+| ☐ | shepherds-bush | Shepherd's Bush Market | standing | 0 | Pending | — |
+| ☐ | slc-catford | So Last Century Vintage Fair — Catford | dated | 2 | Pending | — |
+| ☐ | slc-dulwich | So Last Century Summer Vintage Market — Dulwich | dated | 1 | Pending | — |
+| ☐ | slc-mansion | So Last Century Vintage Market at the Mansion | dated | 5 | Pending | — |
+| ☐ | slc-new-cross | So Last Century Vintage Fair — New Cross | dated | 1 | Pending | — |
+| ☐ | somerset-house-sami-national-day | Sámi National Day | dated | 1 | Pending | — |
+| ☐ | south-harrow-indoor | South Harrow Indoor Market | standing | 0 | Pending | — |
+| ☐ | south-woodford | South Woodford Market | standing | 0 | Pending | — |
+| ☐ | southbank-unlimited | Unlimited Festival | dated | 5 | Pending | — |
+| ☐ | southbank-winter | Southbank Centre Winter Market | dated | 1 | Pending | — |
+| ☐ | southbank-winter-light | Southbank Centre Winter Light | dated | 10 | Pending | — |
+| ☐ | spitalfields-arts-market | Spitalfields Arts Market | dated | 30 | Pending | — |
+| ☐ | spitalfields-vinyl | Old Spitalfields Vinyl Market | standing | 0 | Pending | — |
+| ☐ | st-augustine-carboot | St Augustine's School Car Boot | standing | 0 | Pending | — |
+| ☐ | st-james-street-food | St James's Piccadilly Street Food Market | standing | 0 | Pending | — |
+| ☐ | st-patricks-festival | St Patrick's Festival | dated | 1 | Pending | — |
+| ☐ | stampex-international | Stampex International | dated | 4 | Pending | — |
+| ☐ | stepney-farm | Stepney City Farm Farmers' Market | standing | 0 | Pending | — |
+| ☐ | stoke-newington-farmers | Stoke Newington Farmers' Market | standing | 0 | Pending | — |
+| ☐ | stratford-indoor | Stratford Indoor Market | standing | 0 | Pending | — |
+| ☐ | stratford-outdoor | Stratford Outdoor Market | standing | 0 | Pending | — |
+| ☐ | stroud-green | Stroud Green Market | standing | 0 | Pending | — |
+| ☐ | strutton-ground | Strutton Ground Market | standing | 0 | Pending | — |
+| ☐ | surbiton-farmers | Surbiton Farmers' Market | standing | 1 | Pending | — |
+| ☐ | surrey-street | Surrey Street Market | standing | 0 | Pending | — |
+| ☐ | swiss-cottage-general | Swiss Cottage Market | standing | 0 | Pending | — |
+| ☐ | tachbrook | Tachbrook Street Market | standing | 0 | Pending | — |
+| ☐ | telegraph-hill | Telegraph Hill Market | standing | 0 | Pending | — |
+| ☐ | thames-side-woolwich | Thames-Side Studios Woolwich Open Studios | dated | 2 | Pending | — |
+| ☐ | thamesmead-model-railway | Thamesmead Model Railway Exhibition | dated | 2 | Pending | — |
+| ☐ | the-grove | The Grove Market | standing | 0 | Pending | — |
+| ☐ | trafalgar-square-christmas | Christmas in Trafalgar Square | dated | 3 | Pending | — |
+| ☐ | trooping-colour | Trooping the Colour | dated | 1 | Pending | — |
+| ☐ | tudor-barn-eltham-showcase | Tudor Barn Wedding Showcase Evening | dated | 1 | Pending | — |
+| ☐ | tufnell-park | Tufnell Park Market | standing | 0 | Pending | — |
+| ☐ | under-the-flyover-flea | Under The Flyover Flea | dated | 4 | Pending | — |
+| ☐ | urban-makers-spitalfields | Urban Makers at Old Spitalfields Market | standing | 0 | Pending | — |
+| ☐ | vaisakhi-square | Vaisakhi on the Square | dated | 1 | Pending | — |
+| ☐ | vegan-festival-kingston | London Vegan Festival Kingston | dated | 1 | Pending | — |
+| ☐ | vegan-festival-walthamstow | London Vegan Festival Walthamstow | dated | 1 | Pending | — |
+| ☐ | venn-street | Venn Street Market | standing | 0 | Pending | — |
+| ☐ | venue28-wedding-fair | Venue 28 Boutique Wedding Fair | dated | 1 | Pending | — |
+| ☐ | victoria-park | Victoria Park Market | standing | 0 | Pending | — |
+| ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Pending | — |
+| ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Pending | — |
+| ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Pending | — |
+| ☐ | walthamstow-flea | Walthamstow Flea Market | dated | 2 | Pending | — |
+| ☐ | walthamstow-saturday-social | Walthamstow Saturday Social Food Market | standing | 0 | Pending | — |
+| ☐ | walthamstow-sunday-social | Walthamstow Sunday Social Market | standing | 0 | Pending | — |
+| ☐ | walthamstow-traditional | Walthamstow Market | standing | 0 | Pending | — |
+| ☐ | wandsworth-arts-fringe | Wandsworth Arts Fringe | dated | 5 | Pending | — |
+| ☐ | wanstead | Wanstead Market | standing | 0 | Pending | — |
+| ☐ | watney | Watney Market | standing | 0 | Pending | — |
+| ☐ | welcome-to-whisky | Welcome to Whisky 2027 | dated | 2 | Pending | — |
+| ☐ | wembley-antiques | Wembley Park Antiques & Vintage Market | dated | 1 | Pending | — |
+| ☐ | west-green | West Green Market | standing | 0 | Pending | — |
+| ☐ | western-international-sunday | Western International Sunday Market | standing | 0 | Pending | — |
+| ☐ | whisky-show-london | Whisky Show | dated | 3 | Pending | — |
+| ☐ | whitechapel | Whitechapel Market | standing | 0 | Pending | — |
+| ☐ | whitecross | Whitecross Street Market | standing | 0 | Pending | — |
+| ☐ | wimbledon-art-fair | Wimbledon Art Fair | dated | 4 | Pending | — |
+| ☐ | wimbledon-homes-antiques | Wimbledon Homes & Antiques Fair | dated | 6 | Pending | — |
+| ☐ | wine-tribe-africa-centre | Wine Tribe Festival: African Wine Exhibition | dated | 1 | Pending | — |
+| ☐ | winter-by-the-river | Winter by the River | dated | 3 | Pending | — |
+| ☐ | wood-street-indoor | Wood Street Indoor Market | standing | 0 | Pending | — |
+| ☐ | woodgrange | Woodgrange Market | standing | 0 | Pending | — |
+| ☐ | wow-london-festival | WOW London Festival (Women of the World) | dated | 3 | Pending | — |
+
+## Required update in every data PR
+
+1. Compare current annual schedule and catalogue with the staged identity, aliases, dates and venues before adding anything.
+2. Record live primary-source evidence and check date in a small batch-specific manifest under `docs/research/verification/`; capture confirmed dates, venue/address, borough, eligibility, hours and admission or explicitly unknown optional fields. Hold unsupported core facts. Distinguish confirmed occurrences from normal recurrence.
+3. Update this checklist and summary counts in the same PR as the corresponding data changes; include the production ID and evidence/PR reference. Record partial and held dates individually in the batch manifest.
+4. Add every newly scheduled identity discovered outside the original register to a separate additional-discovery table below, with the same verification gate. Do not silently change the original 324 denominator.
+5. Run relevant tests and CI, review preview where applicable, and reconcile status against actual code after merge. A proposed integration is not merged coverage until the PR lands. No concurrent writes to shared files; independent verification batches may proceed in parallel.
+
+## Additional discoveries outside original register
+
+| Identity | Status | Production ID | Evidence / PR |
+|---|---|---|---|
+| — | No additional identities recorded yet | — | — |
+
+## Batch evidence index
+
+No new verification batches completed yet. Existing baseline reconciliation and first dated pilot are next. Preserve source limits and distinguish verified facts from old catalogue values, research leads and inferred occurrences.
