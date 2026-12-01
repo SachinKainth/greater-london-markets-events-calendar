@@ -1858,3 +1858,36 @@ Cumulative 46 distinct title strings against 108 headline market listings; arith
 - Camden Fringe: Roam labels 3–30 August 2027, but festival organiser homepage identifies 3–30 August as 2026 and confirms only the return in 2027. Do not publish the carried-over date range as confirmed. https://camdenfringe.com/ ; https://www.thecockpit.org.uk/camden .
 
 Matrix unchanged: 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. No production data changed.
+
+## 59. August market extraction — batch 3 (1 December 2026)
+
+The Spanish monthly index dated 18 November (278 total events / 108 markets) directly exposes the first 24 additional titles below; the French indexed result explicitly exposes Catford and Chrisp Street. Sources: https://roamldn.com/es/eventos/agosto/ ; https://roamldn.com/fr/evenements/aout/ . The English snapshot dated 25 November also reports 278/108: https://roamldn.com/events/august/ . These are older snapshots than the 28 November Spanish result recorded in section 57 (319/108); market headline unchanged. Deduplicated against title-only blocks of sections 57–58.
+
+- Beresford Square Market
+- Blackheath Farmers' Market
+- Brick Lane Market
+- Chapel Market
+- Chatsworth Road Market
+- Greenwich Market
+- Myddleton Road Market
+- Ridley Road Sunday Collective
+- Seven Sisters Market
+- Church Street Market
+- Exmouth Market
+- Holcombe Market
+- Ridley Road Market
+- Roman Road Square Market
+- Rupert Street Market
+- Shepherd's Bush Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Road Antiques Market
+- South Kensington Farmers' Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Catford Market
+- Chrisp Street Market
+
+Cumulative 72 distinct title strings / 108 reported market records; arithmetic difference 36, not a verified missing-record count. August P. The indexed Spanish list presents generic recurrence rather than specific confirmed sessions. The Notting Hill & Portobello Market walking tour is excluded. Existing borough and schedule conflicts remain open; no new individual August market dates independently confirmed. Matrix unchanged: 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. Production data unchanged.
