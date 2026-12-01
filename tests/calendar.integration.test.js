@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThan(365);
     expect(dayRows.every(day => day.querySelector(".event"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(304);
+    expect(document.querySelectorAll(".event")).toHaveLength(369);
 
     const eventLabels = Array.from(document.querySelectorAll(".event"))
       .map(event => event.textContent);
@@ -67,10 +67,26 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("The Little Children's Market — Enfield Nearly New Sale"))).toHaveLength(1);
     expect(eventLabels.filter(label => label.includes("New Year Wedding Showcase — Old Marylebone Town Hall"))).toHaveLength(1);
     expect(eventLabels.filter(label => label.includes("Hampstead and Regents Park Wedding Fair"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Hackney Flea Market"))).toHaveLength(22);
+    expect(eventLabels.filter(label => label.includes("Big South London Flea"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Peckham Salvage Yard"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Drumsheds Flea"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Under the Flyover Flea"))).toHaveLength(4);
+    expect(eventLabels.filter(label => label.includes("Walthamstow Flea Market"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Hyde Park Winter Wonderland"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("King's Cross Winter Market"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Kingston Christmas Market"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Leicester Square Christmas Market & Skate Leicester Square"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Christmas in Trafalgar Square"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Winter by the River"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Southbank Centre Winter Market"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Southbank Centre Winter Light"))).toHaveLength(10);
+    expect(eventLabels.filter(label => label.includes("Tilda Asiana Bridal Show London"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("London New Year's Day Parade"))).toHaveLength(1);
     expect(eventLabels.some(label => label.includes("Local Makers Market"))).toBe(true);
     expect(eventLabels.some(label => label.includes("Art | Chiswick High Road"))).toBe(false);
     expect(eventLabels.some(label => label.includes("W4 Art & Design Winter Fair"))).toBe(false);
-    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(20);
+    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(30);
     expect(eventLabels.filter(label => label.includes("Open Art Show"))).toHaveLength(6);
   });
 
