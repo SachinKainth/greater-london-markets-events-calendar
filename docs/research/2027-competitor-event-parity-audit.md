@@ -1092,3 +1092,59 @@ Corrected cumulative distinct title count 91, against headline 112; arithmetic d
 - March first snapshot: https://roamldn.com/events/march/ reports 413 total listings including 108 markets and two festivals; counts are snapshot-specific. March extraction now P, not complete.
 - St Patrick's Festival: Roam's 14 March 2027 date confirmed by City Hall; Trafalgar Square, Westminster, 12:00–18:00, free. Further programme pending. Primary: https://www.london.gov.uk/events/st-patricks-day . Distinguish festival from 17 March calendar holiday.
 - NAYA Music Radio Arts & Culture Festival: Roam lists 19–20 March 2027, Grand Empire, Catford, Lewisham; primary confirms these two days and adds separate Gospel On Spin festival on 21 March at same venue. Organiser describes marketplace/exhibitions and trade fair across the programme. Sunday has separate admission and tickets not yet on sale; do not silently extend Friday/Saturday ticket validity or count as independent standalone market sessions without dates/hours. Primary: https://nayaglobalfest.com/uk ; comparator: https://roamldn.com/events/naya-music-radio-arts-culture-fest-london/ .
+
+## 35. March market extraction — batch 1 (1 December 2026)
+
+March headline snapshots: 24 November English 413 events / 108 markets; 27 November English 582 events / 108 markets; 28 November French 591 events / 108 markets. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ . Indexed day-by-day excerpts explicitly expose the following 44 distinct market titles, of which 43 match the February extracted title set after apostrophe/case normalisation:
+
+- Barking Market
+- Beresford Square Market
+- Berwick Street Market
+- Brixton Village
+- Camden Market
+- Catford Market
+- Chrisp Street Market
+- Church Street Market
+- Deal Porter Square Market
+- Exmouth Market
+- Greenwich Market
+- Portobello Road Market
+- Ridley Road Market
+- Roman Road Square Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Stratford Indoor Market
+- Street Food Market at St James's Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- The Blue Market
+- The Mall Wood Green Market Hall
+- Watney Market
+- Whitechapel Market
+- Whitecross Street Market
+- Alfies Antiques Market
+- Borough Market
+- Chapel Market
+- East Street Market
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Portobello Road Antiques Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen's Sunday Market
+- Queens Park Farmers' Market
+
+Not seen in the extracted February set: Lloyd Park Saturday Market. This is a title-level difference, not proof of absence from February or new opening. March arithmetic difference 64, not verified missing unique identities; status remains P. Exclude walking tours whose titles contain Market.
+
+Additional specialist verification:
+
+- Affordable Art Fair Battersea Spring: organiser confirms 3–7 March 2027 at Battersea Park, Wandsworth, not Kensington and Chelsea as Roam's neighbourhood label suggests. Roam categorises as exhibition, so do not add to the market denominator. https://affordableartfair.com/fairs/london-battersea-spring/ .
+- Old Spitalfields Vinyl Market: dedicated operator event page and Visit London support first and third Friday each month; operator journal's daily-market article instead states first and second Friday. The event directory lists 10:00–17:00. Keep the dedicated event schedule preferred but flag conflicting general article; 5 and 19 March are projected from recurrence, not confirmed dated sessions. Sources: https://oldspitalfieldsmarket.com/events/vinyl-market ; https://oldspitalfieldsmarket.com/journal/discover-the-daily-market ; https://oldspitalfieldsmarket.com/events ; https://www.visitlondon.com/blog/brick-lane-market-guide . French March indexed excerpt describes the vinyl stalls but does not expose the exact card title in this batch; do not count it yet.
