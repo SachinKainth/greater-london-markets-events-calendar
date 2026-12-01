@@ -10,6 +10,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-09",
+    "eventId": "ageExchangeBookSale"
+  },
+  {
     "date": "2027-01-10",
     "eventId": "crookLogAntiques",
     "overrides": {
@@ -153,6 +157,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-31",
+    "eventId": "londonComicMart"
+  },
+  {
     "date": "2027-02-04",
     "eventId": "openArtShow"
   },
@@ -171,6 +179,17 @@ const individualEvents = [
       "location": "Abney Public Hall, Stoke Newington, London",
       "time": "11:00–16:00"
     }
+  },
+  {
+    "date": "2027-02-06",
+    "eventId": "londonCoinFair",
+    "overrides": {
+      "link": "https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/"
+    }
+  },
+  {
+    "date": "2027-02-06",
+    "eventId": "ageExchangeBookSale"
   },
   {
     "date": "2027-02-07",
@@ -206,6 +225,10 @@ const individualEvents = [
       "time": "11:00–15:30",
       "link": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0"
     }
+  },
+  {
+    "date": "2027-02-13",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-02-14",
@@ -288,6 +311,14 @@ const individualEvents = [
     "eventId": "crookLogAntiques"
   },
   {
+    "date": "2027-03-13",
+    "eventId": "ealingRecordFair"
+  },
+  {
+    "date": "2027-03-14",
+    "eventId": "vipRecordRussellSquare"
+  },
+  {
     "date": "2027-03-18",
     "eventId": "cadaFair",
     "overrides": {
@@ -328,11 +359,22 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-21",
+    "eventId": "londonComicMart"
+  },
+  {
     "date": "2027-04-03",
     "eventId": "localMakers",
     "overrides": {
       "location": "Corner Corner, Canada Water, London",
       "time": "11:00–16:00"
+    }
+  },
+  {
+    "date": "2027-04-03",
+    "eventId": "londonCoinFair",
+    "overrides": {
+      "link": "https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/"
     }
   },
   {
@@ -354,6 +396,10 @@ const individualEvents = [
   {
     "date": "2027-04-18",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-04-24",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-05-01",
@@ -416,6 +462,10 @@ const individualEvents = [
     "eventId": "crookLogAntiques"
   },
   {
+    "date": "2027-05-09",
+    "eventId": "londonComicMart"
+  },
+  {
     "date": "2027-05-11",
     "eventId": "decorativeFair",
     "overrides": {
@@ -453,6 +503,10 @@ const individualEvents = [
   {
     "date": "2027-05-15",
     "eventId": "londonCoffeeFestival"
+  },
+  {
+    "date": "2027-05-15",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-05-16",
@@ -494,8 +548,20 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-05",
+    "eventId": "londonCoinFair"
+  },
+  {
+    "date": "2027-06-12",
+    "eventId": "ealingRecordFair"
+  },
+  {
     "date": "2027-06-13",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-06-20",
+    "eventId": "londonComicMart"
   },
   {
     "date": "2027-06-23",
@@ -559,12 +625,24 @@ const individualEvents = [
     "eventId": "adamsAntiques"
   },
   {
+    "date": "2027-07-24",
+    "eventId": "ealingRecordFair"
+  },
+  {
     "date": "2027-08-07",
     "eventId": "localMakers",
     "overrides": {
       "location": "Corner Corner, Canada Water, London",
       "time": "11:00–16:00"
     }
+  },
+  {
+    "date": "2027-08-08",
+    "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-08-21",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-09-04",
@@ -575,8 +653,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-04",
+    "eventId": "londonCoinFair",
+    "overrides": {
+      "link": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/"
+    }
+  },
+  {
     "date": "2027-09-12",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-09-18",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-09-23",
@@ -685,6 +774,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-24",
+    "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-10-30",
+    "eventId": "ealingRecordFair"
+  },
+  {
     "date": "2027-11-01",
     "eventId": "spiritOfChristmas"
   },
@@ -709,6 +806,13 @@ const individualEvents = [
     "eventId": "spiritOfChristmas"
   },
   {
+    "date": "2027-11-06",
+    "eventId": "londonCoinFair",
+    "overrides": {
+      "link": "https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/"
+    }
+  },
+  {
     "date": "2027-11-07",
     "eventId": "adamsAntiques"
   },
@@ -723,6 +827,10 @@ const individualEvents = [
       "location": "Abney Public Hall, Stoke Newington, London",
       "time": "11:00–16:00"
     }
+  },
+  {
+    "date": "2027-11-20",
+    "eventId": "ealingRecordFair"
   },
   {
     "date": "2027-11-21",
@@ -740,8 +848,20 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-12-05",
+    "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-12-11",
+    "eventId": "ealingRecordFair"
+  },
+  {
     "date": "2027-12-12",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-12-18",
+    "eventId": "ealingRecordFair"
   }
 ]
   .sort((a, b) => a.date.localeCompare(b.date));
