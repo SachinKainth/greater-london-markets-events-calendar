@@ -6,9 +6,8 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 const batches = [
-  { pr: 61, sha: "6ff914060ffc2e795591cafa0edd75acaf2ea0a1", total: 220, judys: 0, specialists: 0 },
-  { pr: 62, sha: "684bf814f29123492b39a63ef988c9ebfc6bd6e5", total: 235, judys: 15, specialists: 0 },
-  { pr: 63, sha: "0a712ab1d382af93d920d10f9924b6f60b02aded", total: 262, judys: 15, specialists: 27 }
+  { pr: 64, sha: "d5b878c6de0814a3dcfe4eff4c81546050314fd3", total: 292, judys: 15, specialists: 27, local: 0 },
+  { pr: 65, sha: "57ec44debcb359c7937be4371b4044da2fec2bf9", total: 304, judys: 15, specialists: 27, local: 12 }
 ];
 const report = [];
 await mkdir("preview-evidence", { recursive: true });
@@ -49,6 +48,12 @@ try {
         let specialistCount=0;
         for(const name of ["Ealing Record Fair","London Coin & Banknote Fair","London Comic Mart & London Pop & Collectibles Market","Age Exchange Monthly Book Sale","VIP Record Fair Russell Square"]) specialistCount+=await events.filter({hasText:name}).count();
         assert.equal(specialistCount,batch.specialists);
+        let localCount=0;
+        for(const name of ["Myddleton Road Market","New Year Wedding Showcase — Old Marylebone Town Hall","Go East Vintage & Creatives Market","The Little Children's Market — Enfield Nearly New Sale","Ultimate Snowdrop Sale","Salad Days Small Business Sample Sale","Hampstead and Regents Park Wedding Fair"]) localCount+=await events.filter({hasText:name}).count();
+        assert.equal(localCount,batch.local);
+        assert.equal(await events.filter({hasText:"Canary Wharf Winter Lights"}).count(),12);
+        assert.equal(await events.filter({hasText:"Fresh: Art Fair Alexandra Palace"}).count(),3);
+        assert.equal(await events.filter({hasText:"LOANHOOD Barking"}).count(),0);
         assert.deepEqual(await hall.locator("a").evaluateAll(links=>links.map(a=>a.href)),[
           "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
           "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
