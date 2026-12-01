@@ -741,3 +741,22 @@ Primary sources:
 | Complete enumeration of the 124 January records | Not complete |
 
 The January indexed extract is now close to the headline count, but 113 distinct titles must not be represented as 113 of 124 verified event records: the category count may include duplicate listings, aliases, overlapping sub-markets and date-specific sessions. Continue checking the remaining 11-record difference and reconcile all repeated titles by identity, date and venue.
+
+
+## 21. Reconciliation corrections after multilingual extraction (1 December 2026)
+
+Later German, French, Spanish and Italian indexed extracts resolve several earlier “not surfaced” assumptions:
+
+- **King's Cross Winter Market** is present in the French January page's Saturday 2 January listing. It is not a Roam omission; its title was absent from the benchmark research document and has now been added as a verified year-crossing market.
+- **Canopy Market** is present in the January indexed long-run section. It is not a Roam omission; keep the regular year-round series distinct from Christmas Under the Canopy.
+- **Bloomsbury Lunch Farmers' Market** is present in the January Wednesday/Thursday indexed extract. It is not a Roam omission; its series is now added to the benchmark research inventory.
+- **Archway Market, Crystal Palace Food Market and Lloyd Park Saturday Market** are present in the French January Saturday 2 January extract. Remove them from the possible-omission list.
+- **South Woodford Market** is listed on Sunday 17 January (third Sunday); **Kidbrooke Village Sunday Market** is listed on Sunday 24 January (fourth Sunday). Both are primary-verified.
+- **Kingston Christmas Market** remains a likely Roam January omission: Kingston First and the council planning record confirm its run through 3 January, but it was not surfaced in the Roam January indexed extracts reviewed.
+- **Lower Stable Street Market** remains a Roam false-positive January range: Roam shows it through 14 January, while King's Cross official dates show only November/December sessions.
+- **Cygnet Square Indoor and Outdoor Winter Market** remains provisional for 2 January: Stallday lists the date but currently shows zero traders.
+- **Southbank Centre Winter Market** is one series, not three separate markets; official Centre dates end 3 January, with 1 January closed.
+
+The current de-duplicated January title sample remains 113 distinct titles (81 exact-title matches, 32 title-level no-hits). The source-reported category count remains 124. The 11-record difference is unresolved; it may reflect unexposed records, duplicate aliases, or different counting units. Do not infer which without a complete export.
+
+The only recurring-directory series still not independently surfaced in the January indexed text after the multilingual checks are Ealing Farmers' Market, Columbia Road Flower Market and Swiss Cottage Farmers' Market. Their normal recurrence is supported by primary operator pages, but January holiday/session status should be checked before calling them competitor omissions.
