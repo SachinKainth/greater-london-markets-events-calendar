@@ -9,10 +9,10 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Original staged candidate identities | 324 |
 | Pending candidate dispositions (including proposed changes and holds) | 324 |
 | Fully verified and integrated staged candidates | 0 |
-| Verified — integration proposed in stacked PRs #61–#64 | 22 |
+| Verified — integration proposed in stacked PRs #61–#65 | 29 |
 | Partially verified — integration proposed | 1 |
 | Additional identities verified — integration proposed | 2 (one shared-ticket programme) |
-| Held pending conflicting or insufficient evidence | 4 |
+| Held pending conflicting or insufficient evidence | 5 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
@@ -149,7 +149,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Pending | — |
 | ☐ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Pending | — |
 | ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
-| ☐ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Pending | — |
+| ☐ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Verified — awaiting integration | goEastVintage; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 proposed dates; PR #65 |
 | ☐ | goldsmiths-fair | Goldsmiths' Fair | dated | 12 | Pending | — |
 | ☐ | goodge-place | Goodge Place Market | standing | 0 | Pending | — |
 | ☐ | grand-designs | Grand Designs Live | dated | 4 | Pending | — |
@@ -164,7 +164,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | ham-fair | Ham Fair | dated | 1 | Pending | — |
 | ☐ | ham-parade-market | Ham Parade Market | standing | 0 | Pending | — |
 | ☐ | hampstead-community-outdoor | Hampstead Community Market | standing | 0 | Pending | — |
-| ☐ | hampstead-regents-wedding-fair | Hampstead and Regents Park Wedding Fair | dated | 1 | Pending | — |
+| ☐ | hampstead-regents-wedding-fair | Hampstead and Regents Park Wedding Fair | dated | 1 | Verified — awaiting integration | hampsteadRegentsWeddingFair; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 proposed dates; PR #65 |
 | ☐ | hampstead-saturday-indoor | Hampstead Saturday Indoor Market | standing | 0 | Pending | — |
 | ☐ | hampton-court-festive | Hampton Court Palace Festive Fayre | dated | 6 | Pending | — |
 | ☐ | hampton-court-food | Hampton Court Palace Food Festival | dated | 3 | Pending | — |
@@ -224,9 +224,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | LFM-Westminster-Bridge-Lunch | Westminster Bridge Lunch Farmers' Market | standing | 0 | Pending | — |
 | ☐ | LFM-Wimbledon | Wimbledon Farmers' Market | standing | 0 | Pending | — |
 | ☐ | listed-property | Listed Property Show | dated | 2 | Pending | — |
-| ☐ | little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | dated | 1 | Pending | — |
+| ☐ | little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | dated | 1 | Verified — awaiting integration | littleChildrensMarketEnfield; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 proposed dates; PR #65 |
 | ☐ | lloyd-park | Lloyd Park Market | standing | 0 | Pending | — |
-| ☐ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Pending | — |
+| ☐ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Held | [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); direct primary ticket inaccessible; PR #65 |
 | ☐ | loanhood-newham | LOANHOOD Newham Clothes Swap | dated | 1 | Pending | — |
 | ☐ | london-anime-gaming-con | London Anime & Gaming Con | dated | 6 | Pending | — |
 | ☐ | london-antique-textile | London Antique & Vintage Textile Fair | dated | 1 | Pending | — |
@@ -255,8 +255,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | mind-body-soul | Mind Body Soul Experience / OM Yoga Show / Vegan Life Live | dated | 3 | Pending | — |
 | ☐ | motorsport-expo | Motorsport Expo | dated | 3 | Pending | — |
 | ☐ | move-it | MOVE IT | dated | 3 | Pending | — |
-| ☐ | myddelton-house-snowdrop-sale | Ultimate Snowdrop Sale | dated | 1 | Pending | — |
-| ☐ | myddleton-road | Myddleton Road Market | dated | 5 | Pending | — |
+| ☐ | myddelton-house-snowdrop-sale | Ultimate Snowdrop Sale | dated | 1 | Verified — awaiting integration | ultimateSnowdropSale; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 proposed dates; PR #65 |
+| ☐ | myddleton-road | Myddleton Road Market | dated | 5 | Verified — awaiting integration | myddletonRoadMarket; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 5 proposed dates; PR #65 |
 | ☐ | nags-head-indoor | Nag's Head Indoor Market | standing | 0 | Pending | — |
 | ☐ | national-wedding | National Wedding Show | dated | 2 | Pending | — |
 | ☐ | nest-burns-ceilidh | Nest Collective Burns Night Ceilidh | dated | 3 | Pending | — |
@@ -268,7 +268,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | north-cross-road | North Cross Road Market | standing | 0 | Pending | — |
 | ☐ | north-end-road | North End Road Outdoor Market | standing | 0 | Pending | — |
 | ☐ | notting-hill-carnival | Notting Hill Carnival | dated | 3 | Pending | — |
-| ☐ | old-marylebone-wedding-showcase | New Year Wedding Showcase | dated | 1 | Pending | — |
+| ☐ | old-marylebone-wedding-showcase | New Year Wedding Showcase | dated | 1 | Verified — awaiting integration | oldMaryleboneWeddingShowcase; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 proposed dates; PR #65 |
 | ☐ | old-spitalfields-antiques | Old Spitalfields Thursday Antiques Market | standing | 0 | Pending | — |
 | ☐ | old-spitalfields-daily | Old Spitalfields Daily Market | standing | 0 | Pending | — |
 | ☐ | open-house-festival | Open House Festival | dated | 9 | Pending | — |
@@ -306,7 +306,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | rscds-burns-ceilidh | RSCDS London Burns Ceilidh and Supper | dated | 1 | Pending | — |
 | ☐ | rupert-street | Rupert Street Market | standing | 0 | Pending | — |
 | ☐ | rye-lane-indoor | Rye Lane Market (indoor) | standing | 0 | Pending | — |
-| ☐ | salad-days-sample-sale | Salad Days Small Business Sample Sale | dated | 2 | Pending | — |
+| ☐ | salad-days-sample-sale | Salad Days Small Business Sample Sale | dated | 2 | Verified — awaiting integration | saladDaysSampleSale; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 2 proposed dates; PR #65 |
 | ☐ | second-floor-deptford | Second Floor Studios & Arts Deptford Open Studios | dated | 2 | Pending | — |
 | ☐ | serendipity-arts | Serendipity Arts Festival London | dated | 9 | Pending | — |
 | ☐ | seven-sisters | Seven Sisters Market | standing | 0 | Pending | — |
@@ -399,3 +399,4 @@ All original 324 keys start pending. A check mark means the entire identity has 
 - [Judy's verification](verification/2027-judys-2026-12-01.md) — nine original staged identities, one additional Wandsworth identity, 15 dates; four additional dates for original identities. PR #62 stacked on #61. No terminal integration count until merge.
 - [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md) — four fully supported original keys, one partial; 27 proposed dates, six held dates across three keys (including Russell Square October). Pop & Collectibles Market represented in the same seven Comic Mart entries rather than inflating dates. PR #63 stacked on #62.
 - [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md) — seven original keys, 30 dates; private view excluded and unspecified Winter Lights hours left unknown. Stacked on #63. No terminal integration count until merge.
+- [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md) — seven original keys and twelve dates proposed; Barking clothes swap held. Separate structured source observations and decisions retained, including access failures and competing address/schedule evidence.
