@@ -1183,3 +1183,23 @@ Cumulative 69 distinct title strings against the 108 headline listings; arithmet
 
 - Roam's neighbourhood labels are not administrative boroughs: Brockley Market is at Lewisham College (Lewisham), Balham Farmers' Market at Henry Cavendish Primary School (Lambeth), Wimbledon Farmers' Market at Wimbledon Park Primary School (Merton); derive borough from venue rather than copying tags. Ealing temporary Avenue location remains a stale-source risk relative to LFM's operator listing. Existing schedule conflicts remain open.
 - London Book Fair, 16–18 March 2027, ExCeL London: dates and venue confirmed by organiser, but organiser explicitly identifies the event as B2B for publishing professionals, not a consumer book event. Record as out-of-scope for default public-facing markets/fairs, distinct from consumer rare-book fairs; do not inflate parity count. Sources: https://www.londonbookfair.co.uk/en-gb/visit/venue-and-travel.html ; https://www.londonbookfair.co.uk/en-gb/help.html . Comparator: https://roamldn.com/events/march/ .
+
+## 37. March market extraction — batch 3 (1 December 2026)
+
+The indexed Spanish March snapshot (25 November; 414 total events, 108 markets) and French/Spanish search excerpts expose the following 10 additional distinct market titles. Sources: https://roamldn.com/es/eventos/marzo/ ; https://roamldn.com/fr/evenements/mars/ .
+
+- Fulham Farmers' Market
+- South Kensington Farmers' Market
+- Stoke Newington Farmers' Market
+- Telegraph Hill Market
+- Tufnell Park Market
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Bloomsbury Lunch Farmers' Market
+
+Cumulative 79 distinct market title strings across batches 35–37, arithmetic difference 29 against the headline 108. This is not a verified record-level completeness measure. Live English snapshot still 591 total / 108 markets (28 November); current accessible day-by-day view omits recurring cards. March status P.
+
+- Fulham Farmers' Market: current organiser homepage confirms Saturdays 09:30–15:00 at New Kings Road School (formerly Thomas's Academy), SW6 4LY, Hammersmith and Fulham. Roam's rolling directory identifies relaunch on 31 October 2026. Older organiser At The Market page indexed with Sunday wording; prioritise current homepage, retain historical discrepancy. No exact March 2027 dated instances confirmed by organiser; recurrence evidence only. Sources: https://www.fulhamfarmersmarket.com/ ; https://www.fulhamfarmersmarket.com/at-the-market ; https://roamldn.com/events/markets/ .
+- Camden Passage and Brick Lane Market remain additional directory-supported recurrence leads, but this pass did not independently surface their cards in the March indexed snapshot; do not include them in March extracted-title count until direct evidence. Same for Hall Place's March edition.
