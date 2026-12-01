@@ -904,9 +904,9 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Stallday | P | P | P | P | P | P | P | P | P | P | P | P |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | P | P | P | P | P | P | P | P | P | P | N |
-| AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
-| OnToday Greater London | P | — | — | — | — | — | — | — | — | — | — | — |
-| In London Today | N | — | — | — | — | — | — | — | — | — | — | — |
+| AskGreaterLondon | P | N | N | N | N | N | N | N | N | N | N | N |
+| OnToday Greater London | P | N | N | N | N | N | N | N | N | N | N | N |
+| In London Today | P | N | N | N | N | N | N | N | N | N | N | N |
 
 ### Antiques Fair Map register
 
@@ -3226,3 +3226,57 @@ Further comparator leads by month, awaiting individual primary-source verificati
 - Dec: month guide still 2026; annual calendar's Christmas tree switch-on and Chanukah Menorah dates lack explicit year, no 2027 December programme established in this pass. Do not roll forward 2026 events. Exclude Warner Bros Studio Tour in Hertfordshire even when marketed as London. Generic holiday dates, restaurants and standard attraction opening hours are not dated public events.
 
 February–November P (November based on comparator annual series lead independently updated to 2027); December N (no dated target-year inventory in inspected guide; not zero events). Visit London all 12 cells investigated to some degree. Overall 81 P, 24 R, 18 N, 33 pending, 0 C; 123/156 investigated to some degree. No production data changed; detailed per-event reconciliation and remaining source extraction outstanding. Next AskGreaterLondon, OnToday Greater London, In London Today (11 outstanding months each).
+
+## 87. AskGreaterLondon — outstanding 2027 source discovery (1 December 2026)
+
+https://www.askgreaterlondon.co.uk/events remains a stale 16 November 2026 snapshot, with 3,846 further-out entries in the summary. It exposes town, keyword and category controls but no accessible explicit future month selector. The Markets & Fairs category link https://www.askgreaterlondon.co.uk/events?category=Markets+%26+Fairs&town= returned HTTP 429. No authenticated access, undocumented endpoints or rate-limit circumvention attempted. Grouped indexed searches spanning February–December, plus individual February/March checks, returned mostly wrong-year or out-of-region records. Not a complete extraction.
+
+- Welly Wednesdays, George & Dragon: repeated records https://askgreaterlondon.co.uk/events/1367773 and https://www.askgreaterlondon.co.uk/events/1178185 describe six genuine 2027 dates across Jan–Mar, but venue primary https://www.georgeanddragonchipstead.com/whats-on locates it in Chipstead near Sevenoaks, Kent. Exclude all six; one comparator URL also returned 404.
+- Forest School Training at Gillham Wood, Bexhill-on-Sea, includes 23–25 February 2027 module, postcode TN39 3BA, outside Greater London. https://www.askgreaterlondon.co.uk/events/1639 .
+- Rochester Art Fair 12 March 2027 is indexed on https://www.askgreaterlondon.co.uk/towns/the%20precinct ; venue in Rochester, not Greater London; not primary date-verified as out-of-scope.
+- Prague Christmas Market trip via Gatwick, https://www.askgreaterlondon.co.uk/events/858926 ; actual event overseas, departure airport outside Greater London.
+- Rural Resilience 2027 is a November 2026 conference in Wittersham, Kent (https://askgreaterlondon.co.uk/events/1167067); multiple Kent school tours are for 2027 admissions but take place in 2026. Exclude wrong-year and wrong-region results.
+- Live feed itself labels Tonbridge, Sittingbourne, Rochester, Uckfield and Folkestone as Greater London; geographic label cannot be trusted. News stories also appear as events. Require independently established borough/postcode and actual event date.
+
+Jan P retained; Feb–Dec N (no reliable in-scope target-year inventory located in this grouped discovery pass, not individually enumerated months). 81 P, 24 R, 29 N, 22 pending, 0 C; 134/156 attempted to some degree.
+
+## 88. OnToday Greater London — remaining month source discovery (1 December 2026)
+
+https://greater-london.ontoday.uk/ current snapshot reports 432 today and 3,378 upcoming events/attractions; https://greater-london.ontoday.uk/?category=Shopping+%26+Markets reports 16 today, 33 upcoming and 9,276 historical/current events across the site. These counts are not 2027 counts, are dynamic, and cannot be reconciled against the previous snapshot as if a fixed inventory. Public navigation exposes weekend, Christmas, Boxing Day, booking, category and district filters, but no explicit date-range/year selector established in accessible page. Grouped indexed February–December searches and separate February/March checks did not locate a reliable target-month dataset.
+
+Sample category quality: Camden Lock Market, Netil Market, Walthamstow Market and Tooting Market listed as attractions (recurring venue operation rather than independently dated 2027 events); Kingston Christmas Market lists a seasonal venue with no 2027/28 dates. Private Lives and History in the Making are exhibitions categorised Shopping & Markets, not markets. Advertised tours and standard attractions are mixed in. Hogwarts in the Snow through 17 January 2027 is at Leavesden, Hertfordshire, outside Greater London. The education feed includes a museum closure on 1 January, not an event. An indexed January wellness event (Intuitive Activations with Laura Day, 29 January, HOME Wellness Primrose Hill, https://greater-london.ontoday.uk/?booking=Required&category=Health%2C+Fitness+%26+Wellbeing) is an extended workshop lead, not primary-verified. No complete extraction or production identity matching.
+
+Jan P retained; Feb–Dec N (grouped discovery only, no reliable target-year inventory located). 81 P, 24 R, 40 N, 11 pending, 0 C; 145/156 attempted to some degree.
+
+## 89. In London Today — New Year's Day correction and later-month discovery (1 December 2026)
+
+Newly located https://www.inlondontoday.com/christmas/new-years-day has ten explicitly dated 1 January 2027 listings; January upgrades N to P. The ten titles are enumerated below, not the entire January inventory. https://www.inlondontoday.com/christmas/markets remains the 2026 season guide. Grouped indexed searches February–December plus individual February–May searches did not locate later 2027 inventory; no year selector or complete source denominator established.
+
+| New Year's Day listing | Evidence and disposition |
+|---|---|
+| Queen's House Ice Rink | Greenwich, comparator date; primary session still to check https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink |
+| Winter Palace: Christmas Beast Ball | Hampton Court Palace, distinguish 2026/27 edition from separately announced 2027/28 edition; primary session pending https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace/ |
+| Kingston Christmas Market | Local BID confirms 12 Nov 2026–3 Jan 2027; All Saints Church extension ends 24 Dec, separate location. https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/ ; https://kingstonuponthames.info/christmas |
+| Festive Lights at Young V&A | Museum confirms until 4 Jan 2027; listing start date varies between museum pages (27 vs 30 Nov), exact 1 Jan opening to verify. https://www.vam.ac.uk/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027 |
+| Hampton Court Palace Ice Rink | Separate from Winter Palace; comparator session, primary check pending https://www.hamptoncourtpalaceicerink.co.uk/opening-times-prices/ |
+| Save the Sleigh Trail | Morden Hall Park; National Trust confirms end 3 Jan 2027, headline start 28 Nov 2026, verify exact 1 Jan site access and gift collection. https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events/5630136f-0e87-427a-8f16-3ee98cd1432a |
+| Skate at Somerset House | Comparator ends 10 Jan 2027; primary session check pending https://www.somersethouse.org.uk/skate-times-tickets-faqs |
+| Southbank Centre Winter Market | Incorrect comparator 1 Jan opening and 4 Jan end. Organiser explicitly closed 1 Jan and from 3 Jan onwards, despite headline season ending 3 Jan. Treat 2 Jan as last indicated trading day, verify schedule before production update. https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925038 |
+| Skate Leicester Square | Comparator includes market stalls alongside skating; separate market/ice-rink programme and session verification pending https://www.skateleicestersquare.co.uk/ |
+| Hyde Park Winter Wonderland | Comparator ends 3 Jan 2027, previously verified section 82 https://hydeparkwinterwonderland.com/ |
+| Christmas at Kew | Comparator ends 3 Jan 2027; primary session check pending https://www.kew.org/kew-gardens/whats-on/christmas |
+
+Correction: the New Year's Day guide contains eleven listings (the earlier quick count of ten omitted one of the two Hampton Court programmes). All eleven listed above; no claim of completeness for January. Scope includes Hampton Court only under the agreed Greater London geographic boundary where venue coordinates/borough support it; postal address alone insufficient.
+
+Jan P, Feb–Dec N. Final initial-discovery matrix: 82 P, 24 R, 50 N, 0 pending, 0 C; 156/156 attempted to some degree. N is a grouped or targeted discovery outcome, not evidence of no events or exhaustive month extraction. No production changes.
+
+## 90. Initial matrix milestone and reconciliation plan (1 December 2026)
+
+All 13 comparators now have a preliminary status for all 12 months. This is the end of initial discovery only, not completion of the parity audit. Section 27 remains the live matrix. 82 partial cells, 24 recurring-directory cells, 50 unavailable/unlocated dated-inventory cells, zero fully reconciled cells. The remaining work is substantive:
+1. Establish an explicit source denominator where accessible, or document source limitations and schedule revisits for rolling/unannounced programmes.
+2. Build a structured identity ledger of unique event series and dated instances, preserving comparator links and primary evidence, with date/venue/borough and scope classification.
+3. Compare against actual 2027 production data as well as the research inventory. Mark covered, partial, missing, date unconfirmed, excluded, unresolved. Resolve duplicate and wrong-year records.
+4. Start with core markets/fairs and previously enumerated Roam and Stallday identities, respecting Stallday's licensing/access restrictions; then specialist operators and primary confirmed fairs/festivals. Do not republish competitor directory content as a feed.
+5. Independently confirm missing in-scope dates, stage additions in a separate implementation PR with tests/validation, and revisit unresolved months as organisers announce dates.
+
+No claim of full parity, no production changes, no automatic merge. 
