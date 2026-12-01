@@ -760,3 +760,55 @@ Later German, French, Spanish and Italian indexed extracts resolve several earli
 The current de-duplicated January title sample remains 113 distinct titles (81 exact-title matches, 32 title-level no-hits). The source-reported category count remains 124. The 11-record difference is unresolved; it may reflect unexposed records, duplicate aliases, or different counting units. Do not infer which without a complete export.
 
 The only recurring-directory series still not independently surfaced in the January indexed text after the multilingual checks are Ealing Farmers' Market, Columbia Road Flower Market and Swiss Cottage Farmers' Market. Their normal recurrence is supported by primary operator pages, but January holiday/session status should be checked before calling them competitor omissions.
+
+
+## 22. Supplemental specialist-market cross-check outside the 13-site set (1 December 2026)
+
+To test whether the Roam January category is missing specialist vintage and permanent markets, I checked primary organisers and the market operators' own calendars. These sources are outside the agreed 13-site comparator register and are recorded separately; they do not change the 113-title Roam January sample.
+
+### 22.1 Judy's — six confirmed London markets not surfaced by Roam
+
+Judy's official London calendar lists six January 2027 markets. Exact-title searches against Roam's January page did not surface these events, and Judy's titles do not appear in Roam's current 107-market “today” inventory. Treat them as strong candidate omissions from Roam's market discovery coverage:
+
+| Market | Date | Time | Venue |
+|---|---|---|---|
+| judys Marylebone Market | Sat 16 Jan 2027 | 10:30–15:30 | St Cyprian's Church, Clarence Gate, Glentworth Street, NW1 6AX |
+| judys East London Market | Sun 17 Jan 2027 | 11:00–15:30 | The Art Pavilion, Mile End Park, Clinton Road, E3 4QY |
+| judys Hampstead Market | Sat 23 Jan 2027 | 10:30–15:30 | St Jude's on the Hill, Central Square, NW11 7AH |
+| judys Hyde Park Twilight Market | Fri 29 Jan 2027 | 18:00–21:30 | St John's Hyde Park, Hyde Park Crescent, W2 2QD |
+| judys Hyde Park Market | Sat 30 Jan 2027 | 10:30–15:30 | St John's Church, Hyde Park Crescent, W2 2QD |
+| judys Crouch End Market | Sun 31 Jan 2027 | 10:30–15:30 | Hornsey Town Hall, The Broadway, N8 9JJ |
+
+Primary organiser pages:
+- London market calendar: https://judysvintagefair.com/calendar?filter_location=London
+- East London / Hampstead overview: https://judysvintagefair.com/vintage-markets-london
+- Marylebone event: https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3
+- Hampstead event: https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037
+- Hyde Park Twilight: https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487
+- Hyde Park and Crouch End event details: https://judysvintagefair.com/vintage-markets-london
+
+### 22.2 Jubilee Market — permanent daily market absent from Roam's current inventory
+
+Jubilee Market in Covent Garden is a permanent covered market with three distinct weekly formats:
+- Monday antiques and collectables, 05:00–17:00
+- Tuesday–Friday general market, 10:30–19:00
+- Saturday–Sunday arts and crafts, 10:00–18:00
+
+Jubilee Market was not surfaced by exact-title search on Roam's January page or in its current 107-market “today” inventory. It is a candidate Roam coverage omission if the product's scope includes permanent public markets as well as dated events. Keep the three trading formats as sub-series under one market identity.
+
+Primary sources:
+- Jubilee Market: https://jubileemarket.co.uk/
+- Covent Garden destination operator: https://www.coventgarden.london/Shop/Markets
+
+### 22.3 Other independent checks and schedule corrections
+
+- **The Decorative Fair Winter Fair:** primary organiser confirms 19–24 January 2027 at Evolution London, Battersea Park, SW11 4NJ, with 130+ specialist dealers. This is an antiques/design fair, not a weekly market; it is already in the main research inventory but was not surfaced by Roam January exact-title search. Source: https://decorativefair.com/plan-your-visit/ and https://decorativefair.com/winter-fair/
+- **Kingston Christmas Market:** correction to section 16: it is present in Roam's current events/today long-run list through 3 January 2027, so it is not an overall Roam omission. The January-page static/indexed extract did not expose its record clearly. Kingston First and council planning sources confirm the date range.
+- **Cutty Sark Street Food Market:** Greenwich Market and Royal Greenwich Council confirm the 2026 season ended 29 November 2026. Do not add January 2027 sessions. Source: https://greenwichmarket.london/cutty-sark-market/ and https://www.royalgreenwich.gov.uk/directory_record/8305049/cutty_sark_street_food_market
+- **Royal Arsenal Producers Market:** organiser's published 2026 schedule ended 28 November 2026; no January 2027 dates are published yet. Do not infer January sessions from its second/fourth-Saturday recurrence. Source: https://www.theproducersmarkets.co.uk/ and the organiser's 2026 date sheet.
+- **Extended Play Record Fair:** SET Social's official event page only confirms 28 November 2026; no January 2027 date was surfaced. Source: https://setspace.uk/event/extended-play-record-fair-set-social/
+- **Passey Place / Eltham Producers' Market:** Roam's current “today” inventory calls this “Passey Place Market” and describes it as the first market of each month. Royal Greenwich Council's current directory identifies the canonical event as Eltham Producers' Market at Passey Place, SE9 5DA, run by CC Events, and says it runs on the **second and fourth Saturday of each month except December**, 10:00–15:00. The official recurrence therefore points to 9 and 23 January 2027, not the first of the month. A January-page exact-title query returned Roam's January page, but the dated event card was not visible in the static snippet; treat the two January sessions as a candidate pending a direct Roam event record. Source: https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market
+
+### 22.4 Scope of this supplemental pass
+
+The Judy's six events and Jubilee Market are additional market coverage leads, not part of the 13-site competitor count and not included in the 113-title Roam January sample. The Decorative Fair is an antiques fair, not a market; it remains a separate fair-type event. The Eltham Producers' Market recurrence is primary-verified, but Roam's “first of month” description conflicts with the council's second/fourth-Saturday schedule and needs correction.
