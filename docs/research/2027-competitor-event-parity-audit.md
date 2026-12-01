@@ -894,7 +894,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 
 | Website | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| What's Going On | P | P | P | P | P | P | P | — | — | — | — | — |
+| What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
 | The LDN Directory | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Travel Geek | P | — | — | — | — | — | — | — | — | — | — | — |
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -3023,3 +3023,25 @@ Sources:
 Other indexed leads: Crown & Greyhound Dulwich Boutique Wedding Fair, Venue 28 Beckenham wedding fair (14 March), Listed Property Show (5 February), Go East Vintage & Creatives Market at Eastway (23 January). Primary verification outstanding. Search also surfaced Walthamstow, Islington, Bloomsbury and Twickenham farmers' market series with June headings; compare against existing LFM primary inventory rather than assuming all generated dates valid. August–December targeted search yielded no additional directly applicable public market records in this pass; retain pending for systematic category/borough extraction. June street-food category misclassifies Robert Plant concert, a second illustration of unreliable category metadata.
 
 Matrix: January–July What's Going On P, August–December pending. Overall 36 P, 24 R, 3 N, 93 pending, 0 C; 63/156 investigated to some degree. No production data changed.
+
+## 78. What's Going On — outstanding leads and August–December targeted pass (1 December 2026)
+
+Targeted indexed event and borough/category searches, with explicit 2027 year checks, yielded the following records. No complete year-filtered inventory or denominator established. The distinction between core and extended entertainment is retained.
+
+| Event | 2027 date(s) | Location | Evidence / scope |
+|---|---|---|---|
+| Go East Vintage & Creatives Market | 23 Jan, 14:00–19:00 | Eastway Baths, 80 Eastway, Hackney | Organiser confirms free public market. https://www.goeast.uk/ ; https://whatsgoingon.london/events/s/8895c96c |
+| Listed Property Show | 5–6 Feb | Olympia | Venue confirms both days, comparator lists first day; public specialist consumer exhibition, exact hours not reconciled. https://www.olympia.co.uk/events/the-listed-property-show ; https://whatsgoingon.london/events/s/48d530db |
+| Venue 28 Boutique Wedding Fair | 14 Mar, 11:00–14:00 | Beckenham, Bromley | Ticket index corroborates borough listing; direct ticket page returned HTTP 429, organiser attribution not independently inspected. https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594 ; https://whatsgoingon.london/browse/events/markets/bromley |
+| Crown & Greyhound Boutique Wedding Fair | 21 Mar, 11:00–14:00 | Dulwich, Southwark | Ticket index corroborates comparator; public wedding fair. https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580 ; https://whatsgoingon.london/events/s/24a7fb69 |
+| WAH In The City | 15 Aug | Gunnersbury Park, Ealing/Hounslow park area | Promoter confirms new location and date; extended music festival stream. https://worriedabouthenry.com/event/wah-in-the-city-gunnersbury-park/ ; https://whatsgoingon.london/events/s/347ff803 |
+| Parched | 29 Sep, 18:00–20:30 | Mare Street Market King's Cross | Official site confirms public consumer non-alcoholic drinks tasting, separate from trade/press registration. https://www.parchedevent.com/ ; https://whatsgoingon.london/events/s/c7cc80d3 |
+| Mind Body Soul Experience | 22–24 Oct | Alexandra Palace, Haringey | Organiser confirms public marketplace and wellbeing show; shared admission with OM Yoga Show and Vegan Life Live. https://www.mindbodysoul.show/ ; https://london.omyogashow.com/ ; https://london.veganlifelive.com/ ; https://whatsgoingon.london/events/s/ae561b56 |
+| Red Bull Dance Your Style World Final | 6 Nov | Copper Box Arena | Organiser and ticket partner confirm; extended dance competition, not market. https://www.redbull.com/gb-en/events/red-bull-dance-your-style-world-final-london-2027 ; https://www.ticketmaster.co.uk/red-bull-dance-your-style-world-london-06-11-2027/event/35006555B18251BA ; https://whatsgoingon.london/events/s/17e0f78a |
+| Aladdin | 7 Dec 2027–9 Jan 2028 | Lyric Hammersmith | Venue confirms currently published run, further dates to be announced; extended theatre stream. https://lyric.co.uk/shows/aladdin-2027/ ; https://whatsgoingon.london/events/s/15bad432 |
+
+October's Mind Body Soul Experience is linked to two separately branded co-located events (OM Yoga Show, Vegan Life Live), both independently organiser-confirmed for the same dates and venue. Model shared admission and programme relationship; do not count as three unrelated trips. The latter two are supplemental primary-source discoveries rather than proven direct comparator entries in this pass.
+
+Exclusion/uncertainty: September Trade Drinks Expo, F&B Retail Expo, Street Food Business Expo and Hospitality Tech Expo comparator listings describe B2B shows (28–29 Sep); KBX describes a trade show (15–17 Sep). Exclude from public-market inventory unless public eligibility separately demonstrated. https://whatsgoingon.london/events/s/0fd83846 ; https://whatsgoingon.london/events/s/232fd71b ; https://whatsgoingon.london/events/s/a4c053fe ; https://whatsgoingon.london/events/s/f985e729 ; https://whatsgoingon.london/events/s/ee9a2623 . Search hit for Sutton Big Purple Psychic & Holistic Fair references Sunday 22 November (2026, not 2027); a 2027 calendar heading is insufficient evidence of a target-year edition. https://whatsgoingon.london/events/s/38ab2bc3 . No late-year market-only full inventory located. August, November and December are partial on extended entertainment evidence only in this pass; September and October have core leads. No exact-title comparison or production matching attempted here; all records require identity/date/location reconciliation.
+
+All 12 What's Going On cells now P. Overall 41 P, 24 R, 3 N, 88 pending, 0 C; 68/156 investigated to some degree. No production event data changed. Next: The LDN Directory, inspect its accessible listing and date/borough surfaces.
