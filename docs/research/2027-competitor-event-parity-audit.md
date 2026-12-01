@@ -4183,3 +4183,58 @@ January guide's one-pick-per-day panel has 20 rows (1–20 Jan only): annual sou
 ### Matrix checkpoint
 
 London Travel Geek January P retained: 18/18 major-calendar heading, 2/2 convention-guide heading, 16/16 annual exhibition carryover section, 20/20 editorial one-pick panel classified; supplementary seasonal/festival and exhibition sections mapped above. These are overlapping bounded inventories, not summed site-wide unique records. Full rolling January inventory, remaining On now entries, detailed primary extended/exhibition verification remain blockers. Fourth cell has explicit second-pass record (4/156); zero C; initial 82 P/24 R/50 N unchanged. New core addition 1 series/3 days: cumulative 258 missing identities (148 standing,110 dated), 450 published programme days. Separate 30 candidate exhibition runs not added to those totals. No production changes, tests or deployment. Next: Visit London January, then remaining January source cells; revisit full London Travel Geek inventory when accessible rather than assume editorial selection equals complete parity.
+
+## 110. Matrix-first: Visit London January 2027 (1 December 2026)
+
+Source: https://www.visitlondon.com/things-to-do/london-by-month/january (editorial update 27 November 2026). Reconciled all 20 numbered editorial recommendations, excluding the separately labelled advertisement. This is a bounded guide, not a complete site-wide event inventory.
+
+| Guide row | Identity or topic | Disposition |
+|---|---|---|
+| 1 | London New Year's Day Parade | Already counted london-parade, 1 Jan |
+| 2 | Canary Wharf Winter Lights | Already counted canary-wharf-winter-lights, 19–30 Jan |
+| 3 | London Short Film Festival | Already counted, 22–31 Jan |
+| 4 | London Art Fair | Existing baseline, 20–24 Jan; preview remains held per section 109 |
+| 5 | Burns Night | General cultural occasion, not one event; five discrete organiser-backed events below; individual restaurant claims held |
+| 6 | Cirque du Soleil KURIOS | Extended run, now primary-confirmed 13 Jan–28 Feb; session inventory not enumerated |
+| 7 | The Guilty | Extended theatre run 18 Jan–3 Apr, overlaps section 109 |
+| 8 | Phantom of the Opera | Extended ongoing theatrical run |
+| 9 | Bill Bailey: Vaudevillian | Extended comedy run, comparator opening 13 Jan; primary session validation pending |
+| 10 | Queen Elizabeth II: Her Life in Style | Existing exhibition run candidate section 109; associated tour not a second exhibition |
+| 11 | Dirty Dancing | Extended theatrical run, opening 19 Jan, overlaps section 109 |
+| 12 | Lightroom | Three distinct exhibition/immersive runs, primary date corrections below |
+| 13 | Christmas lights bus tour | Extended seasonal commercial tour through 3 Jan; no confirmed session inventory |
+| 14 | Total London Experience | Routine commercial sightseeing, exclude core |
+| 15 | Afternoon tea bus tour | Routine commercial sightseeing, exclude core |
+| 16 | Warner Bros Studio Tour seasonal features | Leavesden, Hertfordshire, outside Greater London |
+| 17 | Paris day trip | Destination outside Greater London, exclude |
+| 18 | Family attractions | Routine attractions; no specific dated programme identified in row |
+| 19 | Veganuary restaurant recommendations | General theme, not a dated public event; retain specific public events only if discovered |
+| 20 | Parks and winter walks | Routine open space/sightseeing, exclude core |
+
+Supplementary Visit London light festival guide https://www.visitlondon.com/things-to-do/whats-on/special-events/best-light-festivals identifies Southbank Winter Light as separate from the already counted Southbank Winter Market and Canary Wharf festival. Primary operator page below confirms free access and end date; its rolling start display varies by crawl (24/25 November to 1 December), so do not store that dynamic start as the season's original opening. Target-year range 1–10 January retained; individual installations have different dates.
+
+### New core missing ledger additions
+
+Exact-title and related-key checks across the audit and benchmark found no existing Burns Night, ceilidh, Porchester Hall, Grand Junction, St Columba or Southbank Winter Light series; existing Canary Wharf and Southbank market entries are not duplicates. Distinct organisers and separate family session are retained. Borough is assigned by physical venue. Programme days are event-date pairs, not unique calendar dates.
+
+| Ledger key | Identity | Borough | Venue | 2027 programme dates | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| southbank-winter-light | Southbank Centre Winter Light | Lambeth | Riverside Terrace, SE1 8XX | 1–10 Jan; best after dark, individual artwork dates vary | 10 | Free, no ticket | https://www.southbankcentre.co.uk/whats-on/winter-light/ |
+| ceilidh-club-burns-porchester | Ceilidh Club Burns Night | Westminster | Porchester Hall, Bayswater | 22, 23 Jan; 22 Jan doors 19:00, dancing 20:00–23:00 | 2 | 22 Jan standard £66, concession £56; concessions shown sold out at capture; 23 Jan tariff to verify separately | https://ceilidhclub.com/burns-night-london-2027/ ; https://ceilidhclub.com/event/ceilidh-club-burns-night-london-22-1-27-porchester-hall/ |
+| nest-burns-ceilidh | Nest Collective Burns Night Ceilidh | Westminster | Grand Junction, W2 5TF | 28, 29, 30 Jan 18:30–22:30 | 3 | Standard from £20, concession £18, door surcharge £1; food extra | https://thenestcollective.co.uk/events/burns-night-ceilidh ; https://grandjunction.org.uk/events/nest-collective-burns-night-ceilidh/ |
+| nest-burns-family-ceilidh | Nest Collective Family Burns Ceilidh | Westminster | Grand Junction, W2 5TF | 30 Jan 15:00–17:00 | 1 | Separate family session; price not established | https://thenestcollective.co.uk/events/burns-family-ceilidh |
+| reel-thing-burns-ceilidh | Reel Thing Events Burns Night Ceilidh | Kensington and Chelsea | St Columba's Church Lower Hall, SW1X 0BD | 28 Jan 19:00–22:00 | 1 | £18 standard, £15 each for groups of four or more; advance only | https://events.reeling.com/events/reelthingeventsltd/2550415 |
+| rscds-burns-ceilidh | RSCDS London Burns Ceilidh and Supper | Kensington and Chelsea | St Columba's Church Hall, SW1X 0BD | 16 Jan 19:00–22:30 | 1 | Non-member £30, member £25, student/spectator £15; ticket only | https://www.rscdslondon.org.uk/burns-ceilidh |
+
+Do not generate a fictitious citywide 25 January event or copy 2026 venue dinners to 2027. Langan's, Wolseley City and Sussex Bistro remain secondary leads until individual primary dates and access terms verified. Standard, concession and group tariffs must be separately represented for the future price filter; unknown is not free.
+
+### Extended programme and exhibition-run reconciliation
+
+- KURIOS: official promoter https://www.cirquedusoleil.com/shows?city=london&country=united-kingdom&sf51744398=1 confirms Royal Albert Hall 13 Jan–28 Feb; authorised ticket inventory https://www.ticketmaster.co.uk/cirque-du-soleil-kurios-tickets/artist/1953504?venueId=254432 confirms an opening-day session. Supersedes section 9 secondary-only status; no daily performances inferred or core count added.
+- Lightroom, 12 Lewis Cubitt Square, Camden: https://lightroom.uk/whats-on/ currently confirms Larger Than Life (Aardman) through 21 Feb (Visit London says 4 Jan), David Bowie: You're Not Alone through 10 Apr, and Matisse: Joy opening 27 Jan. Individual Matisse page https://lightroom.uk/whats-on/matisse-joy/ shows booking through 9 May, one day later than comparator, adult from £25, student/under-18 from £15, selected under-3 slots free, £2 order fee. Use booking period not daily opening. Three candidate extended immersive runs retained separately pending cross-run schema and complete session matching; no core programme days inflated.
+- Lightroom's separate Bowie Lates birthday special is primary-confirmed 8 Jan https://lightroom.uk/bowie-lates/ ; retain as linked extended special session, exact time and ticket price not verified.
+- Bayeux Tapestry remains existing run candidate; January ticket availability reported sold out by Visit London, primary status pending. Generic attraction and tour recommendations excluded, not falsely treated as missing calendar entries.
+
+### Matrix checkpoint
+
+Visit London January P retained; 20/20 editorial recommendations dispositioned, plus light-festival guide follow-up. Full rolling listings, other linked category guides, individual Burns Night venue claims and extended session matching still outstanding. Fifth cell with explicit second-pass record (5/156); 0 C, 82 P, 24 R, 50 N unchanged. Six newly counted core identities, 18 programme days: cumulative 264 missing identities (148 standing, 116 dated), 468 published programme days. Separate exhibition/extended runs not included. Next: remaining January comparators (Time Out and other generalist/directories without explicit second-pass crosswalks); preserve full-source blockers rather than treating editorial pages as complete. Documentation only, no production changes, tests or deployment.
