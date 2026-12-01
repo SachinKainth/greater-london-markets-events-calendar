@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
+| Stallday | P | — | — | — | — | — | — | — | — | P | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2148,3 +2148,64 @@ Spanish indexed October snapshot explicitly dated 18 November 2026 reports 268 t
 Cumulative 95 distinct title strings / 108 headline market listings; arithmetic difference 13. October P. The older Spanish snapshot labels these as recurring events; no individually dated market sessions independently verified. Exclude the Notting Hill & Portobello Market walking tour. Stratford Outdoor Market/The Grove Market potential alias remains unresolved. The indexed French excerpt corroborates some recurring trading information but no additional distinct titles were extracted from it in this pass: https://roamldn.com/fr/evenements/octobre/ .
 
 November/December retrieval follow-up: exact-target-year site searches for market listings in November 2027 and December 2027 returned no results. Attempts to access https://roamldn.com/events/november/?year=2027 and https://roamldn.com/events/december/?year=2027 failed in the accessible web retrieval tool; these are attempted parameter variants, not verified supported routes. Spanish November page explicitly displays November 2026: https://roamldn.com/es/eventos/noviembre/ . The comparator's seasonal Christmas guide explicitly covers 2026–27 winter, not the late-2027 Christmas season: https://roamldn.com/london-christmas-markets-and-winter-events/ . Retain N for both months, no 2027 denominator or absence of events inferred. Do not migrate 2026 Christmas listings into 2027. All 12 Roam month cells have now received investigation, none fully reconciled. Matrix unchanged: 19 P, 24 R, 3 N, 110 pending, 0 C; 46/156 investigated to some degree. No production data changed.
+
+## 69. Stallday directory extraction — batch 1 (1 December 2026)
+
+Source: https://stallday.co.uk/markets (retrieved 1 December; crawl labelled yesterday). Directory header reports 441 market records across 230 areas, 60 with traders out today. The map inventory at https://stallday.co.uk/explore corroborates the mixed venue/series structure. This is a rolling directory, not 441 confirmed 2027 dated events. Extracted the first four area groups in displayed order, 35 titles (Spitalfields 10, Brick Lane 9, Angel 8, Chelsea 8). Names are recorded for identity comparison, not copied descriptions.
+
+### Spitalfields
+
+- Old Spitalfields Antiques Market
+- Old Spitalfields Market
+- Old Spitalfields Vinyl Market
+- Spitalfields Arts Market
+- Spitalfields Saturday Style Market
+- Spitalfields Street Food Kiosks (Lamb Street)
+- Spitalfields Traders Market
+- The Kitchens at Old Spitalfields Market
+- Urban Makers at Old Spitalfields Market
+- Urban Makers Wednesdays
+
+### Brick Lane
+
+- Artisan
+- Backyard Market
+- Brick Lane Market
+- Brick Lane Vintage Market
+- Ely's Yard Food Trucks
+- Provisions
+- Rinse Showrooms
+- The Tea Rooms
+- Upmarket
+
+### Angel
+
+- Angel Central Market
+- Camden Passage Market
+- Chapel Market
+- Charlton Place Market
+- Good Housekeeping Live with Country Living Christmas Market
+- Islington Farmers' Market
+- Islington Square’s Saturday Market
+- Pierrepont Arcade Market
+
+### Chelsea
+
+- ABA Chelsea Rare Book Fair
+- Chelsea Art Market
+- Chelsea Physic Garden Christmas Fair
+- Chelsea Winter Village
+- Duke of York Square Food Market
+- Handmade Chelsea - The Contemporary Craft & Design Fair
+- London Antique & Vintage Textile Fair
+- The Chelsea Vintage Furniture & Flea Market
+
+Exact title substring check against benchmark document as fetched for this pass: 14 hits, 21 no-hits. This is not production database matching; generic short titles can create false positives and aliases false negatives. No-hit leads: Spitalfields Arts Market; Spitalfields Saturday Style Market; Spitalfields Street Food Kiosks (Lamb Street); Spitalfields Traders Market; The Kitchens at Old Spitalfields Market; Urban Makers at Old Spitalfields Market; Backyard Market; Ely's Yard Food Trucks; Provisions; Rinse Showrooms; The Tea Rooms; Upmarket; Angel Central Market; Charlton Place Market; Good Housekeeping Live with Country Living Christmas Market; Islington Square’s Saturday Market; Pierrepont Arcade Market; Chelsea Physic Garden Christmas Fair; Chelsea Winter Village; Handmade Chelsea - The Contemporary Craft & Design Fair; The Chelsea Vintage Furniture & Flea Market. All titles still require identity and schedule reconciliation.
+
+Primary checks:
+- London Antique & Vintage Textile Fair: Textile Society confirms Sunday 17 October 2027, 10:00–16:30, Chelsea Old Town Hall, London. Stallday dated record agrees. https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2 ; https://stallday.co.uk/markets/london-antique-vintage-textile-fair .
+- Truman Brewery's operator directory confirms Artisan, Backyard Market, Upmarket, Provisions, Rinse Showrooms, The Tea Rooms and Brick Lane Vintage Market as differentiated offerings. Backyard and Rinse are weekend operations; Upmarket's operator page says seven days, while Visit London distinguishes its weekend craft/retail edition. Separate food hall, retail formats and individual market series rather than creating duplicate venue events. https://www.trumanbrewery.com/web/markets.pl ; https://www.trumanbrewery.com/web/markets.pl?wtID=15 ; https://www.trumanbrewery.com/web/markets.pl?wtID=1864 ; https://www.trumanbrewery.com/web/markets.pl?wtID=17 ; https://www.visitlondon.com/blog/brick-lane-market-guide . No exact 2027 recurring sessions established.
+- Islington Council treats Pierrepoint Arcade, Charlton Place and Camden Passage as constituent areas of Camden Passage Market; Stallday lists them separately. Keep parent/child geography and avoid counting these as three independent series without distinct programme evidence. Islington Square's Saturday market has a separate venue/operator visitor page. https://www.islington.gov.uk/business/markets/market-information-for-customers ; https://www.islingtonsquare.com/market-in-islington .
+- Stallday's status labels (no dates listed, next dates not announced, trading today) are not evidence that a 2027 series is confirmed or cancelled. Existing dated 2026 entries are not automatically projected to 2027.
+
+Directory checkpoint: 35/441 titles extracted, arithmetic gap 406. Next area group: Peckham. Stallday January remains P; October also P from the directly dated textile fair. Other months remain pending until inventory/dated evidence is assigned. Matrix: 20 P, 24 R, 3 N, 109 pending, 0 C; 47/156 investigated to some degree. Production calendar unchanged.
