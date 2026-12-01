@@ -3622,3 +3622,47 @@ Two additional standing market identities absent from the annual schedule and pr
 ### Counts
 
 Added 12 dated programme identities and two standing market identities, 80 programme-day entries, including 37-day Kew and eight-day Games Festival envelopes. Cumulative 164 missing identities (111 standing, 53 dated), 307 published programme-day entries. These include overlapping programmes, range days and some restricted/unverified admission days, not independent confirmed public sessions. No extrapolated market recurrence days. No source-month cell promoted to C. No production changes or tests. Next: primary verification of held local fairs, remaining primary dated leads from initial audit and independent operator checks on remaining Stallday leads; maintain separate long-running exhibition and extended entertainment ledgers.
+
+## 99. Cultural festivals, specialist vintage fairs and local wedding fairs (1 December 2026)
+
+Rechecked actual annual and catalogue blobs (unchanged section 91 baseline), prior missing identity batches 91–98, and primary sources in this pass. All fifteen dated identities below are absent. Frock Me! and Judy's new venue series are independent supplementary organiser leads, not claimed as direct comparator card membership; distinct venue series are counted consistently with section 96.
+
+| Ledger key | Identity | Borough | Venue | Published 2027 programme | Day entries | Primary evidence |
+|---|---|---|---|---|---:|---|
+| london-parade | London Parade | Westminster | Central London | 1 Jan, starts 13:00 | 1 | https://londonparade.com/ ; https://www.visitlondon.com/things-to-do/london-by-month/january |
+| canary-wharf-winter-lights | Canary Wharf Winter Lights | Tower Hamlets | Canary Wharf | 19–30 Jan, free; visitor guide 17–22 | 12 | https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/ |
+| st-patricks-festival | St Patrick's Festival | Westminster | Trafalgar Square | 14 Mar 12–18, free | 1 | https://www.london.gov.uk/events/st-patricks-day |
+| vaisakhi-square | Vaisakhi on the Square | Westminster | Trafalgar Square | 17 Apr 12–18, free | 1 | https://www.london.gov.uk/events/vaisakhi-square-2027 |
+| eid-square | Eid on the Square | Westminster | Trafalgar Square | 22 May 12–18, free | 1 | https://www.london.gov.uk/events/eid |
+| notting-hill-carnival | Notting Hill Carnival | Kensington and Chelsea / Westminster | Notting Hill, multi-location | 28–30 Aug; Saturday Panorama ticketed, Sunday/Monday free | 3 | https://nhcarnival.org/carnival-info |
+| black-on-square | Black on the Square | Westminster | Trafalgar Square | 4 Sep 12–18, free | 1 | https://www.london.gov.uk/events |
+| frock-me-chelsea | Frock Me! Chelsea | Kensington and Chelsea | Chelsea Old Town Hall | 7 Feb, 11 Apr, 9 May, 11–17:30 | 3 | https://frockmevintagefair.squarespace.com/fair-dates |
+| frock-me-kensington | Frock Me! Kensington | Kensington and Chelsea | Kensington Town Hall | 14 Mar 11–17:30 | 1 | https://frockmevintagefair.squarespace.com/fair-dates |
+| frock-me-victoria | Frock Me! Victoria | Westminster | Lindley Hall, Royal Horticultural Halls | 6 Jun 11–17:30 | 1 | https://frockmevintagefair.squarespace.com/fair-dates |
+| judys-blackheath | Judy's Blackheath Market | Lewisham (venue borough to verify) | Blackheath Halls, 23 Lee Road SE3 9RQ | 13 Feb 11–15:30 | 1 | https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0 |
+| judys-battersea | Judy's Battersea Market | Wandsworth | Battersea Arts Centre SW11 5TN | 14 Feb 10:30–15:30 | 1 | https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec |
+| judys-chelsea | Judy's Chelsea Market | Kensington and Chelsea | Chelsea Town Hall | 21 Feb 11–16 | 1 | https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db |
+| venue28-wedding-fair | Venue 28 Boutique Wedding Fair | Bromley | 28 Beckenham Road BR3 4LS | 14 Mar 11–14; free admission | 1 | https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594 |
+| crown-greyhound-wedding-fair | Crown & Greyhound Dulwich Boutique Wedding Fair | Southwark | 73 Dulwich Village SE21 7BJ | 21 Mar 11–14; admission price not established | 1 | https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580 |
+
+### Additional standing markets
+
+- Oval Farmers' Market, St Mark's Church grounds, Kennington Park Road, Lambeth SE11 4PW: every Saturday 10–15, official operator https://www.weareccfm.com/our-markets/oval/. Distinct from other CCFM markets already counted.
+- Netil Market, 13–23 Westgate Street, Hackney E8 3RL: operator https://eatworkart.com/netil-market gives Mon/Tue/Sun 09–18 and Wed–Sat 09–22, with individual trader variations. Standing public market identity, not a separately confirmed Saturday event. Operator page carries older publication metadata but current accessible hours; recheck before publication. This resolves the standing opening schedule question from sections 79 and 98, not any individual 2027 special market date.
+
+### Source and identity decisions
+
+- London Parade official indexed homepage explicitly states 1 January 2027 at 13:00; direct opening blocked by robots. Visit London independently corroborates January date, earlier section 9 contains prior evidence. Do not assume exact end time/route from previous years.
+- City Hall current event directory https://www.london.gov.uk/events confirms St Patrick's, Vaisakhi, Eid and Black on the Square dates and hours. This supersedes earlier unconfirmed 15 March St Patrick's lead. Distinguish the official square event from other celebrations and religious calendar dates. City Hall's 7 July memorial is for survivors and bereaved families; do not treat as a public festival. Online-only ceremonies and undated June events excluded or held.
+- Notting Hill Carnival's three-day programme includes separate ticketed Saturday Panorama, with free Sunday/Monday street programme; count one grouped festival series and three programme days, not three unrelated events.
+- Judy's February Blackheath and Battersea dates additionally confirmed by organiser's 24 November announcement https://judysvintagefair.com/news/battersea-blackheath-bumper-vintage-market-weekend. Chelsea has its individual ticket listing. January venues counted previously are not repeated.
+- Wedding fair ticket pages now accessible and explicitly identify LK Wedding Fayres as organiser; previous rate-limit blocker resolved. Dulwich ticket page mangles address fields but title and description establish venue; confirm exact postcode against venue site before publishing.
+- LARTA (London Antique Rug & Textile Art Fair) https://larta.net/visitor-info/ confirms 19–24 Jan on the mezzanine of The Decorative Fair. Existing annual decorativeFair already covers all six days; record a missing named subprogramme/description enhancement, no extra independent identity/day counts.
+- London Art Fair public dates 20–24 Jan already present in annual schedule under londonArtFair; earlier section 9 VIP preview excluded appropriately. Five additional existing date matches, not missing days.
+- London Short Film Festival organiser https://www.shortfilms.org.uk/how-to-lsff confirms 22–31 Jan; retain in separate extended film/entertainment stream for now, not included in core count. Some programme pages index 2026 events under newer navigation, so individual screening dates not yet verified.
+- LOANHOOD Barking 9 Jan still corroborated only by comparator/secondary pages and generic waste-authority partnership page https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps; no organiser dated listing retrieved, remains held. 
+- Source use: no further bulk acquisition from Stallday; Oval and Netil independently verified via operators.
+
+### Counts
+
+Added 15 dated identities and two standing identities; 30 published programme-day entries. Cumulative 181 missing identities (113 standing, 68 dated), 337 published programme-day entries. Includes programme envelopes, overlapping days and restricted admission; excludes extrapolated weekly days. Five London Art Fair existing dates and LARTA's six co-located days are not added to missing count. No production edits, tests or deployment; no source-month cells promoted to C. Next: independent operator-led checks of remaining Stallday leads, other dated fair calendars and structured readiness/implementation planning.
