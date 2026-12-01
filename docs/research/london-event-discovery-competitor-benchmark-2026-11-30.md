@@ -4107,3 +4107,12 @@ The indexed January title sample is now 111 (80 exact-title matches, 31 no-exact
 - **Kidbrooke Village Sunday Market:** Roam lists Sunday 24 January 2027. Royal Greenwich Council's current directory confirms the fourth Sunday of every month except December, 10:00–15:00 at Kidbrooke Village Centre, Elford Close, SE3 9FA, run by CC Events. Older GCDA and Berkeley pages say first Sunday; treat these as superseded/historical and use the current council directory for 2027. https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_sunday_market ; https://www.theproducersmarkets.co.uk/
 
 The January indexed-title sample is now 113 (81 exact-title matches, 32 no-exact-title matches). The Roam page headline remains 124 market listings, so the final 11-record difference still needs enumeration and duplicate/alias reconciliation.
+
+
+## Corrections after multilingual January source reconciliation
+
+The later French/Spanish/Italian January extracts show that King's Cross Winter Market, Canopy Market and Bloomsbury Lunch Farmers' Market are present in Roam's January data; they are not competitor omissions. Archway Market, Crystal Palace Food Market and Lloyd Park Saturday Market are also present in the French Saturday 2 January extract. South Woodford Market is listed for 17 January and Kidbrooke Village Sunday Market for 24 January.
+
+Kingston Christmas Market remains a likely Roam January omission despite its official 12 November 2026–3 January 2027 run. Lower Stable Street Market remains a false-positive Roam date range (official King's Cross dates end in December). Cygnet Square's 2 January listing remains provisional because Stallday currently shows zero traders. Southbank Centre Winter Market is one series, with the organiser's end date 3 January and closure on 1 January.
+
+The January indexed-title sample is 113 (81 exact-title matches, 32 no-exact-title matches); the 124-category count is not yet fully reconciled. Ealing Farmers' Market, Columbia Road Flower Market and Swiss Cottage Farmers' Market remain recurring-directory cross-checks not independently surfaced in the January indexed extract.
