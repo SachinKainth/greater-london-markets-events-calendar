@@ -135,3 +135,44 @@ All pages below were inspected or surfaced on 1 December 2026. Snapshots are vol
 - AskGreaterLondon — https://www.askgreaterlondon.co.uk/events
 - OnToday — https://greater-london.ontoday.uk/ ; https://greater-london.ontoday.uk/?category=Shopping+%26+Markets
 - In London Today — https://www.inlondontoday.com/christmas/markets
+
+
+## 9. Primary-source verification — batch 1 (1 December 2026)
+
+Eight competitor-discovered 2027 events/series have now been checked against primary organiser, venue, promoter or official estate sources. Exact-title searches against the existing benchmark research document did not find these names before the new additions were written; therefore their status is **confirmed competitor-led addition to the research inventory**, not yet a match against a production event database.
+
+| Event | Verified 2027 date(s) | Primary source | Parity status after this pass |
+|---|---|---|---|
+| London Parade (London's New Year's Day Parade) | 1 Jan, 13:00–16:30; free street viewing, ticketed grandstands/Fun Zone | https://londonparade.com/ ; https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london | Confirmed candidate gap; now added to main research inventory. Current organiser name retained with legacy alias. |
+| Canary Wharf Winter Lights 2027 | 19–30 Jan; free public event; 17:00–22:00 hours corroborated by Visit London | https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/ | Confirmed candidate gap; now added. Organiser confirms dates/free access; hours sourced from visitor guide. |
+| London Short Film Festival 2027 | 22–31 Jan; public programme across London venues | https://www.shortfilms.org.uk/lsff-2027-official-competition-announced ; https://www.shortfilms.org.uk/how-to-lsff | Confirmed candidate gap; now added as a festival run. Individual venue/session records await programme release (3 Dec). |
+| London Art Fair 2027 | 19–24 Jan overall; public access 20–24 Jan; 19 Jan VIP preview only | https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/ | Confirmed candidate gap; now added with separate public and VIP access periods. |
+| Johnstone's Paint Masters Snooker 2027 | 10–17 Jan; Alexandra Palace, West Hall; doors 11:30 | https://www.alexandrapalace.com/whats-on/johnstones-paint-masters-snooker-2027/ | Confirmed candidate gap; now added to extended entertainment stream. |
+| MCM Comic Con London | 28–30 May and 24–26 Oct; ExCeL; public daily opening hours published | https://www.mcmcomiccon.com/london/en-us/help/faqs.html ; https://www.mcmcomiccon.com/london/en-us.html | Confirmed candidate gap; both London editions now added to main research inventory. |
+| Labyrinth on the Thames 2027 | 29 Jul–1 Aug (BICEP LIVE) and 7 Aug (HUGEL); Old Royal Naval College | https://ornc.org/whats-on/labyrinth-on-the-thames/ | Confirmed candidate gap; now added as one series with five dated sessions. London Travel Geek surfaced only the 31 July session, demonstrating partial competitor coverage. |
+| BST Hyde Park 2027 | 24 Jun–11 Jul series; announced shows 24 Jun, 26 Jun, 3 Jul, 10–11 Jul | https://www.royalparks.org.uk/whats-on/bst-hyde-park ; https://www.bst-hydepark.com/info-details/general-info/ | Confirmed candidate gap; now added as a festival series with separate concert dates. |
+| Cirque du Soleil: KURIOS — Cabinet of Curiosities | 13 Jan–28 Feb; Royal Albert Hall | https://www.visitlondon.com/things-to-do/event/51101701-cirque-du-soleil-royal-albert-hall ; https://www.timeout.com/london/news/cirque-du-soleil-kurios-royal-albert-hall-091526 | Strong secondary-source candidate; primary venue/organiser event page not located in this pass. Retain unresolved pending primary confirmation. |
+
+### Access and session nuances recorded
+
+- London Art Fair: 19 January is a VIP preview, not a general-public day; public visitor days begin 20 January.
+- LSFF: public programme, Access Hub and industry programme have separate release dates and potentially different eligibility; only public programme dates are currently established.
+- MCM: May and October are separate London editions; do not merge into one May event or assume October access hours without rechecking the FAQ.
+- Labyrinth on the Thames: official venue lists five dated sessions; a comparator guide's single 31 July entry is incomplete at series level.
+- BST Hyde Park: series window and announced headliner show dates are distinct levels; add future headliners as sessions only when announced.
+- London Parade: use current organiser brand as canonical name; retain “London's New Year's Day Parade” as a search alias.
+- These records are added to the research document only. They are not yet represented in a structured production event database.
+
+## 10. Current audit progress snapshot
+
+| Measure | Current result |
+|---|---:|
+| Comparator/reference sites in register | 13 |
+| Sites with a first live public source surface identified | 13 |
+| Sites with a complete 2027 event extraction | 0 |
+| January 2027 Roam LDN headline market count | 124 |
+| Competitor-led 2027 candidates primary-verified in batch 1 | 8 |
+| Strong secondary-only candidate retained | 1 |
+| Full cross-site match and deduplication | Not yet complete |
+
+This is a first reconnaissance and verification batch, not a parity-completion claim. The highest-value next work is to extract Roam LDN's January 2027 market filter (124 entries) and compare those individual market/session records against the existing market research, then repeat by month and by competitor.
