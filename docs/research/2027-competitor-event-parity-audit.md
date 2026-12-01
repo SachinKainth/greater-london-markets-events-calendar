@@ -1973,3 +1973,22 @@ Cumulative 52 distinct titles / 108 headline market records; arithmetic differen
 Separate provisional comparator festival cards: Totally Thames (1–30 September), Open House London (12–20 September), London Fashion Week (17–21 September) explicitly label 2027 dates unconfirmed and cite earlier editions. Retain leads only, not confirmed 2027 dates. https://roamldn.com/es/eventos/totally-thames/ ; https://roamldn.com/es/eventos/open-house-london/ ; https://roamldn.com/events/london-fashion-week/ .
 
 Matrix unchanged: 18 P, 24 R, 1 N, 113 pending, 0 C. 43/156 cells investigated to some degree. No production data changed.
+
+## 63. September market extraction — batch 3 (1 December 2026)
+
+French indexed monthly page dated 18 November explicitly names the first five titles below; Spanish indexed monthly excerpts explicitly name the final five. The English page continues to report 275 events / 108 markets. Sources: https://roamldn.com/fr/evenements/septembre/ ; https://roamldn.com/es/eventos/septiembre/ ; https://roamldn.com/events/september/ . Deduplicated against title-only blocks in sections 61–62.
+
+- Walthamstow Market
+- Watney Market
+- Whitechapel Market
+- Whitecross Street Market
+- Wood Street Indoor Market
+- Greenwich Market
+- Holcombe Market
+- Portobello Green Vintage Market
+- Portobello Road Antiques Market
+- South Kensington Farmers' Market
+
+Cumulative 62 distinct title strings / 108 reported market records; arithmetic difference 46. September remains P. This is not a verified count of missing unique records or independently confirmed dated market sessions. The French index places Friday 19:30 metadata beneath Wood Street Indoor Market, despite the prose identifying daytime Tue–Sat trading; Deptford Market similarly has Mon/Wed/Fri 11:00 metadata that conflicts with previously verified Wed/Fri/Sat recurrence. These may be displaced adjacent event metadata; preserve primary-source schedule decisions from sections 42 and 47 rather than interpreting the fields as definitive comparator schedules. Spanish excerpts do not expose exact recurrence hours for these entries. No additional primary schedule verification performed in this batch.
+
+Matrix unchanged: 18 P, 24 R, 1 N, 113 pending, 0 C. 43/156 cells investigated to some degree. No production data changed.
