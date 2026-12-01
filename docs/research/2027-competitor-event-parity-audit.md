@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | — | — | — | — | — | — | — | — | P | — | — |
+| Stallday | P | — | — | P | — | — | — | — | — | P | P | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2209,3 +2209,153 @@ Primary checks:
 - Stallday's status labels (no dates listed, next dates not announced, trading today) are not evidence that a 2027 series is confirmed or cancelled. Existing dated 2026 entries are not automatically projected to 2027.
 
 Directory checkpoint: 35/441 titles extracted, arithmetic gap 406. Next area group: Peckham. Stallday January remains P; October also P from the directly dated textile fair. Other months remain pending until inventory/dated evidence is assigned. Matrix: 20 P, 24 R, 3 N, 109 pending, 0 C; 47/156 investigated to some degree. Production calendar unchanged.
+
+## 70. Stallday directory extraction — batch 2 (1 December 2026)
+
+Direct directory records https://stallday.co.uk/markets (retrieved 1 December, lines 27–50 in accessible snapshot) show 41 additional names across six area groups. The source reports 441 records, 230 areas, 53 trading today (volatile). This recovers the interrupted prior research turn; all names rechecked before committing.
+
+### Peckham
+
+- Atwell Road
+- Choumert Road
+- Elm Grove (Blenheim Grove)
+- Independent Ceramics Market
+- Moncrieff Place
+- Parkstone Road
+- Peckham Carboot
+- Satanic Flea Market
+
+### Walthamstow
+
+- CRATE St James Street
+- Lloyd Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Flea Market
+- Walthamstow Market
+- Walthamstow Saturday Social
+- Walthamstow Sunday Social
+- Wood Street Indoor Market
+
+### King's Cross
+
+- Canopy Market
+- Crafty Fox Christmas Market - King's Cross
+- Lower Stable Street Market
+- Mexican Christmas Market
+- Real Food Market, King's Cross
+- Shōtengai pan-Asian Market
+- Welsh Autumn Market
+
+### Camden Town
+
+- BOXPARK Camden
+- Camden Market
+- Camden Vintage Market
+- Hawley Wharf
+- Inverness Street Market
+- Plender Street Market
+
+### Chiswick
+
+- Chiswick Car Boot Sale
+- Chiswick Cheese Market
+- Chiswick Flower Market
+- Chiswick High Road Antique and Vintage Market
+- Duck Pond Market @ Chiswick House & Gardens
+- Food St
+
+### Kensington
+
+- Frock Me! Vintage Fair
+- High Street Kensington Farmers' Market
+- Open Art Market (Kensington)
+- The Big Kensington Vintage Flea Market
+- The Kensington Botanical Market
+- The London International Antique Doll, Bear & Toy Fair
+
+Benchmark substring check: 21 matches, 20 no-hits. Candidate gaps: Elm Grove (Blenheim Grove); Satanic Flea Market; CRATE St James Street; Walthamstow Saturday Social; Crafty Fox Christmas Market - King's Cross; Mexican Christmas Market; Real Food Market, King's Cross; Shōtengai pan-Asian Market; Welsh Autumn Market; BOXPARK Camden; Camden Vintage Market; Inverness Street Market; Plender Street Market; Chiswick High Road Antique and Vintage Market; Duck Pond Market @ Chiswick House & Gardens; Frock Me! Vintage Fair; Open Art Market (Kensington); The Big Kensington Vintage Flea Market; The Kensington Botanical Market; The London International Antique Doll, Bear & Toy Fair. Neither match nor no-hit proves identity or production coverage. Directory cumulative 76/441.
+
+- London International Antique Doll, Bear & Toy Fair: organiser ticket page confirms 10 October 2027, Kensington Town Hall, public admission from 10:30, premium early entry from 08:30 and 09:30, event ends 15:00. Event metadata starts 08:00 but admission options differ. Stallday has no next dates listed. https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/ ; https://stallday.co.uk/markets/the-london-international-antique-doll-bear-toy-fair .
+- Walthamstow Saturday Social: official visitor homepage confirms every Saturday 11:00–17:00 in Town Square; trader page states 11:00–18:00. Keep public-facing hours preferred, conflict retained. Separate from traditional street market and Sunday Social. https://walthamstowsundaysocial.com/ ; https://walthamstowsundaysocial.com/become-a-trader/ .
+- Food St: Hounslow pending street trading application lists representation deadline 7 December 2026; no licence approval inferred from application. https://www.hounslow.gov.uk/street-market-trading-licensing/pending-street-trading-applications .
+- Peckham's five street-location records may be components of a larger market network, not distinct scheduled public events. Retain identity review. Seasonal listings without new dates not automatically repeated in 2027.
+
+## 71. Stallday directory extraction — batch 3 (1 December 2026)
+
+Direct directory records https://stallday.co.uk/markets (lines 51–92 in accessible snapshot) show 41 additional names across nine area groups.
+
+### Brixton
+
+- Black Culture Market
+- Brixton Farmers' Market
+- Brixton Market
+- Brixton Village
+- Pop Brixton
+
+### Catford
+
+- Catford Centre covered market
+- Catford Food Market
+- Catford Market
+- Mountsfield Park Market
+- So Last Century Vintage Fair, Catford
+
+### Deptford
+
+- Cockpit Open Studios Deptford
+- Deptford Market
+- DMY Saturday Market
+- DMY Sunday Market
+- Douglas Way Market
+
+### Fulham
+
+- Fulham Palace Christmas Fair
+- North End Road Christmas Market
+- North End Road Market
+- North End Road Summer Festival
+- Riverside Market at Fulham Pier
+
+### Victoria
+
+- Adams Antiques Fair
+- Cardinal Place Market
+- Market Halls Victoria
+- Market Place Food Hall Victoria
+- Strutton Ground Market
+
+### Bermondsey
+
+- Bermondsey Antique Market
+- Maltby Street Market
+- Spa Terminus
+- The Blue Market
+
+### Clapham
+
+- Clapham Makers Market
+- Clapham Vintage & Flea
+- The Common Market
+- Venn Street Market
+
+### Hammersmith
+
+- Hammersmith Food Market
+- Hammersmith Summer Street Fest
+- Wednesday Mixed Market
+- World Food Market
+
+### Highgate
+
+- Courtyard Market N6
+- Duck Pond Market Highgate
+- Handmade In Highgate
+- The Highgate Vintage Furniture & Flea
+
+Benchmark substring check: 19 matches, 22 no-hits. Candidate gaps: Black Culture Market; Pop Brixton; Catford Food Market; Mountsfield Park Market; So Last Century Vintage Fair, Catford; DMY Saturday Market; DMY Sunday Market; Fulham Palace Christmas Fair; North End Road Christmas Market; Riverside Market at Fulham Pier; Cardinal Place Market; Market Halls Victoria; Market Place Food Hall Victoria; Spa Terminus; The Common Market; Hammersmith Food Market; Hammersmith Summer Street Fest; Wednesday Mixed Market; World Food Market; Courtyard Market N6; Duck Pond Market Highgate; The Highgate Vintage Furniture & Flea. Treat as title-level search only. Distinguish food halls, separate programmes, retail venues and constituent street locations before importing.
+
+- Handmade In Highgate: organiser confirms 23–25 April, 19–21 November and 26–28 November 2027, at Highgate Literary and Scientific Institution, 11 South Grove N6 6BS. For each edition Friday 17:00–20:00, Saturday 10:00–18:00, Sunday 11:00–17:00. Stallday dated record agrees. No listed traders does not imply event cancellation. https://hand-made-in-highgate.com/future-fairs-and-application-details/ ; https://stallday.co.uk/markets/handmade-in-highgate .
+- Cockpit Open Studios Deptford: organiser's current listing confirms winter 2026 dates only; no 2027 open-studios dates found in this pass. Retain recurring seasonal lead, not projected date. https://cockpitstudios.org/open-studios/ ; https://cockpitstudios.org/open-studios-faq/ .
+- Further identity/schedule checks pending for remaining records. No new exact 2027 dates inferred from generic recurrence.
+
+Cumulative Stallday directory 117/441 records, arithmetic gap 324. Next area Holloway. Stallday January, April, October and November P; other cells pending. Matrix: 22 P, 24 R, 3 N, 107 pending, 0 C; 49/156 investigated to some degree. No production event data changed.
