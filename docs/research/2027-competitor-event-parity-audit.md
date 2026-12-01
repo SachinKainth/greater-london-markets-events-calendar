@@ -1934,3 +1934,42 @@ English snapshot dated 25 November reports 275 events / 108 markets. Direct Engl
 September P at 24/108 title strings; arithmetic difference 84, not verified missing unique records. No individual recurring market dates independently confirmed. English comparator describes two headline festivals and one provisional date. Official London Design Festival homepage now explicitly confirms its 25th anniversary edition 18–26 September 2027: https://londondesignfestival.com/ ; https://londondesignfestival.com/about/ . City Hall confirms Black On The Square 4 September 2027, 12:00–18:00: https://www.london.gov.uk/events?type=all . Both dates primary-confirmed; separate programme/venue details pending. Classify festivals separately from market denominator. London Fashion Week comparator card remains provisional, no new primary date verified.
 
 Matrix now 18 P, 24 R, 1 N, 113 pending, 0 C; 43/156 investigated to some degree. No production data changed.
+
+## 62. September market extraction — batch 2 (1 December 2026)
+
+The French indexed snapshot dated 18 November, Spanish indexed excerpt and English indexed excerpt agree with or corroborate the earlier 275 events / 108 markets headline. Direct named cards and snippets expose 28 additional market title strings, deduplicated against section 61. Sources: https://roamldn.com/fr/evenements/septembre/ ; https://roamldn.com/es/eventos/septiembre/ ; https://roamldn.com/events/september/ .
+
+- Catford Market
+- Maida Hill Market
+- Maltby Street Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen’s Sunday Market
+- Chrisp Street Market
+- Church Street Market
+- Deal Porter Square Market
+- Deptford Market
+- East Street Market
+- Exmouth Market
+- Swiss Cottage Farmers' Market
+- Ealing Farmers' Market
+- Fulham Farmers' Market
+- North Cross Road Market
+- Pimlico Road Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+- Stepney City Farm Farmers Market
+
+Cumulative 52 distinct titles / 108 headline market records; arithmetic difference 56. September P. These are comparator title memberships, not independently confirmed September dated sessions or unique event identities. Ealing temporary location, Maltby Street Friday seasonality and inaccurate geographic tags for Deptford, Catford and Walthamstow are previously recorded caveats. French indexed Pimlico Road text appears to include an adjacent West Hampstead venue description; do not transfer the Iverson Road address to Pimlico. No new primary schedule verification in this batch.
+
+Separate provisional comparator festival cards: Totally Thames (1–30 September), Open House London (12–20 September), London Fashion Week (17–21 September) explicitly label 2027 dates unconfirmed and cite earlier editions. Retain leads only, not confirmed 2027 dates. https://roamldn.com/es/eventos/totally-thames/ ; https://roamldn.com/es/eventos/open-house-london/ ; https://roamldn.com/events/london-fashion-week/ .
+
+Matrix unchanged: 18 P, 24 R, 1 N, 113 pending, 0 C. 43/156 cells investigated to some degree. No production data changed.
