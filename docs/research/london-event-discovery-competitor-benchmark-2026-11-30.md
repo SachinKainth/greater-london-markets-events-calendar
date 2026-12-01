@@ -4055,3 +4055,13 @@ The January page's directly surfaced title sample is now 88 (61 exact-title matc
 - **Lower Stable Street Market:** Roam's rolling directory/index gives a 16 October 2026–14 January 2027 range, but King's Cross official pages list the seasonal market only 26–29 November and 10–13 December; the regular weekend market runs from Easter. Do not create January 2027 sessions without operator confirmation. https://www.kingscross.co.uk/christmas/markets ; https://localstalls.com/uk/event/london/lower-stable-street-market
 - **Street Food Market at St James's Piccadilly:** St James's Church official Visit Us page confirms StreetFoodish Market in the courtyard at 197 Piccadilly, W1J 9LL, Monday–Friday 11:00–15:00, closed bank holidays; vendors rotate weekly. https://www.sjp.org.uk/visit-us/
 
+
+
+## Additional year-crossing market reconciliation from Roam — batch 6
+
+- **King's Cross Winter Market:** official King's Cross source confirms Granary Square, 26 November 2026–3 January 2027; closed 1 January, open 2–3 January 11:00–22:00, free. This title was not found in Roam's January indexed extract and is a competitor omission candidate. https://www.kingscross.co.uk/christmas/markets
+- **Kingston Christmas Market:** Kingston First and the council planning record confirm 12 November 2026–3 January 2027, with the break beginning 4 January. The main inventory already covers the series; New Year's Day hours need confirmation. https://kingstonuponthames.info/christmas ; https://www.planningapp.org/committee-appraisals/ifoorkckhd9mnre6oiq
+- **Canopy Market:** operator and King's Cross pages confirm the regular market runs year-round: full market Friday–Sunday and street-food-only edition Wednesday–Thursday. Keep separate from Christmas Under the Canopy, which ends 23 December. This series was not found in Roam's January indexed extract. https://canopymarket.co.uk/about/ ; https://www.kingscross.co.uk/the-canopy-market
+- **Lower Stable Street Market:** Roam's January indexed extract reports a run to 14 January 2027, but King's Cross official pages list the Christmas market only on 26–29 November and 10–13 December 2026; the regular weekend market is seasonal from Easter. Treat Roam's January date range as a false positive and do not generate January sessions. https://www.kingscross.co.uk/christmas/markets
+- **Southbank Centre Winter Market:** organiser confirms 2 November 2026–3 January 2027, closed 25 December, 31 December and 1 January; open 2–3 January only. The multiple Roam titles are aliases/duplicates; Roam's 4 January end date is incorrect. https://www.southbankcentre.co.uk/activity/winter-market/
+
