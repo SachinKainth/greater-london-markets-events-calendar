@@ -3892,3 +3892,49 @@ The trader availability page does not consistently publish visitor opening hours
 - Judy's and So Last Century are curated vintage event operators with multiple venues and dated editions. Model operator, event series, venue and dated instance separately; do not flatten all editions into one permanently open market.
 - For a multi-day event, preserve the inclusive date range and do not fabricate per-day hours when the organiser has not published them.
 - Borough attribution above follows the physical venue location, not the event operator's office or brand name. Postcode districts alone are not authoritative borough evidence where a venue is close to a boundary; verify the venue address against borough geography before ingestion.
+
+
+## Additional 2027 flea-market operator audit — 30 November 2026
+
+### Flea London at Hackney Bridge: dated winter season
+
+The Queen Elizabeth Olympic Park official event listing confirms Flea London at Hackney Bridge from **1 November 2026 to 28 March 2027**, every Saturday and Sunday. Hackney Bridge and Flea London's own pages publish visitor hours of **11:00–17:00**. The operator describes a curated mix of vintage fashion, jewellery, art, books, vinyl, cameras, brocante, homeware, independent designers, makers and food traders. The venue is Units 1–28, Echo Building, East Bay Lane, London E15 2SJ.
+
+The operator and venue also advertise special Christmas-market dates on 5–6, 12–13 and 19–20 December 2026. Treat these as themed editions within the seasonal programme, not as six extra weekly series. The Olympic Park's event listing gives the season's end date; do not extend the series beyond 28 March 2027 without a fresh announcement.
+
+**Sources:** [Queen Elizabeth Olympic Park — Flea London at Hackney Bridge](https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge); [Hackney Bridge — Weekend Flea Market](https://hackneybridge.org/em_event/weekend-flea-market/); [Flea London official site](https://flealondon.com/).
+
+### Hackney Flea operator: published 2027 London dates
+
+The organiser's own events page publishes the following 2027 dates and public hours. These are event instances, not a weekly recurrence.
+
+| Date | Event | Venue / location | Borough | Public hours | Notes |
+|---|---|---|---|---|---|
+| 3 Jan | The Giant London Flea | Queen Elizabeth Olympic Park, E15 2GZ | Unassigned — exact venue within multi-borough park not specified | 10:00–17:00 | Organiser date; verify precise site before assigning borough |
+| 9–10 Jan | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 16 Jan | Big South London Flea | Unit 8, Copeland Park, SE15 3SN | Southwark | 10:00–17:00 | Organiser date |
+| 16–17 Jan | Peckham Salvage Yard | Unit 8, Copeland Park, SE15 3SN | Southwark | 10:00–17:00 | Separate event listing at the same venue/weekend; retain separate series identity |
+| 7 Feb | The Giant London Flea | Queen Elizabeth Olympic Park, E15 2GZ | Unassigned — exact venue within multi-borough park not specified | 10:00–17:00 | Organiser date |
+| 13–14 Feb | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 13–14 Mar | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 1 May | Under The Flyover Flea | Hammersmith, W6 9PJ | Hammersmith and Fulham | 10:00–17:00 | Organiser date; exact site address not specified in listing |
+| 8–9 May | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 19 Jun | Under The Flyover Flea | Hammersmith, W6 9PJ | Hammersmith and Fulham | 10:00–17:00 | Organiser date; exact site address not specified in listing |
+| 12–13 Jun | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 18 Sep | Under The Flyover Flea | Hammersmith, W6 9PJ | Hammersmith and Fulham | 10:00–17:00 | Organiser date; exact site address not specified in listing |
+| 26 Sep | Drumsheds Summer Flea | 6 Glover Drive, N18 3HF | Enfield | 10:00–16:00 | Organiser date |
+| 3 Oct | Walthamstow Flea Market | Big Penny Social, Walthamstow | Waltham Forest | 11:00–17:00 | Organiser date; venue address/postcode not included in event listing |
+| 16–17 Oct | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+| 23 Oct | Big South London Flea | Unit 8, Copeland Park, SE15 3SN | Southwark | 10:00–17:00 | Organiser date |
+| 24 Oct | Peckham Salvage Yard | Unit 8, Copeland Park, SE15 3SN | Southwark | 10:00–17:00 | Organiser date |
+| 27–28 Nov | Hackney Flea Market | Stoke Newington Church Street, N16 0AS | Hackney | 10:00–17:00 | Organiser date |
+
+**Source:** [Hackney Flea — official events calendar](https://hackneyfleamarket.com/). The page contains a malformed Giant London Flea March date (start shown as 7 March and end shown as 7 February 2027). That malformed record is deliberately excluded from the table and must be retained as a source validation warning, not silently repaired or treated as a confirmed March event. The events page also does not state a full street address for every venue; do not infer a precise pin from a venue name alone.
+
+### Source cross-check and data-quality implications
+
+- Flea London at Hackney Bridge is a seasonal weekend market with a published end date, unlike an indefinitely recurring weekly series. Store the 1 November 2026–28 March 2027 validity interval and weekly recurrence separately.
+- The Queen Elizabeth Olympic Park spans multiple boroughs. A park-level event listing without a precise sub-venue must not be assigned a borough solely from the park brand or a postcode that may cover a boundary area.
+- Hackney Flea's listings sometimes place two distinct event brands at the same Copeland Park venue and on the same weekend. Do not deduplicate solely by venue and date; retain the organiser's distinct series identity.
+- The malformed March date demonstrates why event ingestion needs date-range validation and a visible source warning. Preserve the original source text and mark the instance unresolved instead of swapping the start/end dates.
+- Event-page hours and venue-wide opening hours are different data. Use the event-specific hours for the market; do not substitute the host venue's longer food-and-drink opening hours.
