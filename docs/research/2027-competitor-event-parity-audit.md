@@ -1427,3 +1427,83 @@ English indexed snapshot: 353 total events / 108 markets; newer Spanish snapshot
 May P at 8 distinct titles / 109 latest observed headline listings; arithmetic difference 101. Grand Designs Live spans April and May (one event identity, two month memberships), classified as a consumer exhibition in our proposed calendar but comparator market category. RHS Chelsea Flower Show 18–22 May 2027 confirmed by organiser at Royal Hospital Chelsea, with separate member/public admission days and street food/trade stands. Treat as horticultural show, not counted in comparator market denominator without explicit market category evidence. Sources: https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show ; https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit .
 
 Matrix now 14 P, 24 R, 1 N, 117 pending, 0 fully reconciled (39/156 investigated to some degree). No production calendar data updated.
+
+## 47. May market extraction — batch 2 (1 December 2026)
+
+The Spanish monthly indexed snapshot dated 28 November (481 events, 109 markets) explicitly exposes 65 further titles after deduplication against section 46. Source: https://roamldn.com/es/eventos/mayo/ . English and French older indexed snapshots report 353 events and 108 markets: https://roamldn.com/events/may/ ; https://roamldn.com/fr/evenements/mai/ .
+
+- Beresford Square Market
+- Brixton Village
+- Broadway Market
+- Bromley Charter Market
+- Camden Market
+- Camden Passage Market
+- Catford Market
+- Chapel Market
+- Chrisp Street Market
+- Church Street Market
+- Crystal Palace Food Market
+- Deal Porter Square Market
+- Deptford Market
+- Ealing Farmers' Market
+- East Street Market
+- Enfield Market
+- Fulham Farmers' Market
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- Maida Hill Market
+- Maltby Street Market
+- Nag's Head Indoor Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Old Spitalfields Market
+- Parliament Hill Farmers' Market
+- Pilgrim's Way Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Portobello Road Antiques Market
+- Portobello Road Market
+- Queen's Market
+- Queen's Square Market
+- Ridley Road Market
+- Roman Road Market
+- Roman Road Square Market
+- Romford Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- South Kensington Farmers' Market
+- Stepney City Farm Farmers Market
+- Stoke Newington Farmers' Market
+- Stratford Indoor Market
+- Stratford Outdoor Market
+- Surrey Street Market
+- Tachbrook Street Market
+- Telegraph Hill Market
+- The Blue Market
+- The Grove Market
+- The Mall Wood Green Market Hall
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- Walthamstow Market
+- Watney Market
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen's Sunday Market
+- Queens Park Farmers' Market
+- Ridley Road Sunday Collective
+- Stroud Green Market
+
+Cumulative 73 distinct title strings against 109 headline market records; arithmetic difference 36, not a verified count of missing unique identities. May remains P. Stratford Outdoor Market and The Grove Market are separate comparator title strings but potential aliases; do not create duplicate production series. Ealing temporary address and Maltby Street year-round Friday metadata are previously documented source problems. Deptford Market is physically Lewisham, not Greenwich; council and NMTF support Wednesday/Friday/Saturday trading, with High Street and Douglas Way components. Sources: https://lewisham.gov.uk/inmyarea/markets/deptford-markets ; https://www.nmtf.co.uk/market-near-me/deptford-high-street-market ; https://www.nmtf.co.uk/market-near-me/douglas-way-market . No individual May instances confirmed in this batch.
+
+Festival and scope verification:
+
+- Dulwich Festival: organiser's Artists' Open House page confirms festival 7–16 May 2027; older homepage/fairs page still shows 2026 programme, so no individual 2027 fair dates inferred. https://dulwichfestival.co.uk/artists-open-house/ ; https://dulwichfestival.co.uk/fairs/ . Comparator: https://roamldn.com/events/dulwich-festival/ .
+- Eid on the Square: GLA confirms 22 May 2027, 12:00–18:00, Trafalgar Square, free. Programme/stall details still pending; record festival, not standalone market. https://www.london.gov.uk/events/eid ; https://www.london.gov.uk/events .
+- London Wine Fair: Roam's provisional 18–20 May dates conflict with organiser-confirmed 17–19 May 2027 at Olympia. Trade-focused exhibition; exclude from default public-facing scope, retain discrepancy as competitor quality finding. https://roamldn.com/events/london-wine-fair/ ; https://londonwinefair.com/ ; https://londonwinefair.com/faqs/ .
+
+Matrix unchanged: 14 P, 24 R, 1 N, 117 pending, 0 fully reconciled. No production event data changed.
