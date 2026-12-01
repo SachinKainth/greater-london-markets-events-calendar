@@ -675,3 +675,41 @@ Primary sources:
 | Complete enumeration of the 124 January records | Not complete |
 
 The distinction remains important: 105 is a de-duplicated title sample from the indexed January content, not 105 of 124 individually verified event records. Repeated sessions, aliases, sub-markets and duplicate winter-market entries must still be resolved against the source's 124 count.
+
+
+## 19. Multilingual January page extraction — batch 9 (1 December 2026)
+
+The German and French January 2027 versions of Roam's page expose additional portions of the same event data, particularly the Saturday 2 January first-occurrence list. Six further title strings not included in the 105-title sample are now identified:
+
+| # | Additional January-indexed title | Exact-title match in benchmark document | Result |
+|---:|---|---|---|
+| 106 | Chapel Market | Yes | Existing exact-title match; Islington Council confirms Tuesday–Sunday trading. |
+| 107 | Archway Market | Yes | Existing exact-title match; Islington Council confirms Saturday 10:00–17:00 at Navigator Square. |
+| 108 | Crystal Palace Food Market | Yes | Existing exact-title match; operator/Croydon Council confirm Saturday 10:00–15:00 at Haynes Lane. |
+| 109 | Lloyd Park Saturday Market | Yes | Existing exact-title match; Waltham Forest Council confirms Saturday 10:00–16:00. |
+| 110 | King's Cross Winter Market | No | New candidate title gap; King's Cross official page confirms the market runs to 3 January 2027, closed 1 January and open 2–3 January 11:00–22:00. |
+| 111 | Indoor and Outdoor Winter Market (Cygnet Square / Thamesmead) | No | Provisional Jan 2 listing. Stallday lists 2 January as one of three planned dates but shows zero traders; organiser confirmation is still required. |
+
+**Updated January indexed-title sample:** 111 distinct title strings; 80 exact-title matches and 31 title-level no-hits against the benchmark research document. The title sample is now compiled from English, German and French indexed versions of the same January page. It remains a partial sample, not a 124-row record export.
+
+Sources:
+- Roam German January page: https://roamldn.com/de/veranstaltungen/januar/
+- Roam French January page: https://roamldn.com/fr/evenements/janvier/
+- Chapel Market: https://www.islington.gov.uk/business/markets
+- Archway Market: https://www.islington.gov.uk/business/markets
+- Crystal Palace Food Market: https://www.crystalpalacefoodmarket.co.uk/ ; https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market
+- Lloyd Park Market: https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market
+- King's Cross Winter Market: https://www.kingscross.co.uk/christmas/markets
+- Cygnet Square Indoor and Outdoor Winter Market: https://stallday.co.uk/markets/indoor-and-outdoor-winter-market ; venue/community operator: https://www.thamesmeadnow.org.uk/whats-on/community/cygnet-square-market-1-february/
+
+### 19.1 Revised possible competitor omissions
+
+The additional language versions confirm that Archway Market, Crystal Palace Food Market and Lloyd Park Saturday Market are present in Roam's January data; remove them from the possible-omission list. The following remain possible omissions from the accessible January indexed records, pending full category extraction and holiday/session checks:
+
+- Ealing Farmers' Market — LFM confirms Saturday 09:00–13:00 at Leeland Road, W13 9HH; not surfaced in the January snippets inspected.
+- Columbia Road Flower Market — official site says every Sunday 08:00–15:00, but the 3 January 2027 holiday status is still being checked with traders; not surfaced in the January snippets inspected.
+- Swiss Cottage Farmers' Market — LFM confirms Wednesday 10:00–15:00, weekly rain or shine; not surfaced in the January snippets inspected.
+- Kingston Christmas Market — primary sources confirm a 12 November 2026–3 January 2027 run; not surfaced in the Roam January indexed snippets inspected, despite the January dates.
+- Lower Stable Street Market — surfaced by Roam as running to 14 January, but King's Cross official dates show no January trading; retain as a false positive, not an omission.
+- Cygnet Square Indoor and Outdoor Winter Market — Roam lists 2 January but Stallday currently shows zero traders; provisional, not confirmed.
+
