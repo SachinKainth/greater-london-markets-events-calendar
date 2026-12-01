@@ -1599,3 +1599,40 @@ Supplemental specialist-event verification (not counted as Roam market cards abs
 - London Concours, 8–10 June 2027, Honourable Artillery Company: Roam's dedicated card lists the event as sporting, while organiser homepage and ticket page support the dates; one older homepage text calls them provisional. Classify separately as automotive exhibition, not market, and verify day-specific public admission before publishing. https://roamldn.com/events/london-concours/ ; https://londonconcours.co.uk/ ; https://londonconcours.co.uk/tickets/ .
 
 Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 fully reconciled. Production data unchanged.
+
+## 51. June market extraction — batch 3 (1 December 2026)
+
+English indexed snapshot dated 25 November reports 291 events / 108 markets. Twenty-two further title strings are explicitly exposed there, plus four in targeted Spanish and French monthly index searches (Acton, Camden Passage, Fulham and Victoria Park). Deduplicated against title-only blocks in sections 49–50. Sources: https://roamldn.com/events/june/ ; https://roamldn.com/es/eventos/junio/ ; https://roamldn.com/fr/evenements/juin/ .
+
+- Lewisham Market
+- Lower Marsh Market
+- Walthamstow Market
+- Watney Market
+- Whitechapel Market
+- Romford Market
+- Swiss Cottage Farmers' Market
+- Maida Hill Market
+- Maltby Street Market
+- Brockley Market
+- Crystal Palace Food Market
+- South Kensington Farmers' Market
+- Stoke Newington Farmers' Market
+- Telegraph Hill Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- South Woodford Market
+- Acton Market
+- Camden Passage Market
+- Fulham Farmers' Market
+- Victoria Park Market
+
+Cumulative 77 distinct title strings against headline 108; arithmetic difference 31. June remains P. This does not establish unique-record completeness, individual dated instances or production parity.
+
+- Whitechapel Market: indexed English comparator attaches Wednesday 19:00 metadata to the market; Tower Hamlets Council explicitly confirms Monday–Saturday 08:00–18:00 visitor schedule. Its November 2026 proposed trading-hour changes are a separate regulatory issue; no implementation assumed. Source: https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx .
+- Maltby Street's Friday trading remains summer-only; no exact seasonal start established. Fulham's relaunch and Saturday schedule previously verified; no separately dated June sessions confirmed. Seven Sisters description/metadata adjacency to unrelated pub quiz in indexed excerpt is a further reason not to ingest extracted recurrence fields blindly.
+- Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 C; 40/156 investigated to some degree. Production data unchanged.
