@@ -894,7 +894,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 
 | Website | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| What's Going On | P | — | — | — | — | — | — | — | — | — | — | — |
+| What's Going On | P | P | P | P | P | P | P | — | — | — | — | — |
 | The LDN Directory | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Travel Geek | P | — | — | — | — | — | — | — | — | — | — | — |
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2998,3 +2998,28 @@ Spitalfields Arts Market: the estate's official visitor page explicitly confirms
 Access-policy finding: https://stallday.co.uk/for-developers describes a read-only REST API and MCP with field provenance, free attributed non-commercial access subject to terms and key limits, and commercial/bulk/redistribution licensing requirements. Do not use the audit as an import feed or redistribute their directory. Independently verify event facts with primary organisers; review https://stallday.co.uk/data/licence and obtain appropriate permission before any further bulk acquisition or integration. No API credentials requested, no API calls made, no production event data changed.
 
 Matrix now 30 P, 24 R, 3 N, 99 pending, 0 C; 57/156 investigated to some degree. All Stallday cells P, none fully reconciled. Next comparator: What's Going On, February onward, while preserving outstanding primary-source reconciliation for the existing sites.
+
+## 77. What's Going On — dated market and fair follow-up (1 December 2026)
+
+The citywide markets page https://whatsgoingon.london/browse/events/markets showed 193 events across its rolling inventory, including December 2026. Its public date filters expose any date/today/tomorrow/weekend/week/next week, not an explicit 2027 month selector. The accessible first page ends at 5 December 2026 and a Show more events button; no full year export established. Category and individual detail pages can reveal dated 2027 instances. This is a targeted extraction, not a complete denominator.
+
+| Record | 2027 dates | Venue | Evidence and classification |
+|---|---|---|---|
+| Wedding Fayre | 5 February–27 March tour | Multiple UK venues | Misclassified as Craft Market at Graeae's Hackney office. Primary producer confirms musical, opening in Derby; actual Greater London run is Queen's Theatre Hornchurch 19–20 February. Retain only in extended entertainment if appropriate. |
+| Groundwork Flower Market | 13–14 February | Dray Walk Gallery, Truman Brewery, Tower Hamlets | Organiser ticket listing confirms florists, plant sellers and makers; public market. |
+| LOANHOOD Newham Clothes Swap | 13 March, 11:30–15:30 | East Ham Library, 328 Barking Road | Organiser ticket listing confirms date, free public clothes swap. |
+| LOANHOOD Barking & Dagenham Clothes Swap | 9 January, 11:30–15:30 | Barking Learning Centre | Comparator detail and secondary listings agree; organiser ticket detail not separately retrieved. Keep venue/address and primary confirmation pending. |
+| Calthorpe's Flea Market | 17 Jan, 21 Feb, 21 Mar, 18 Apr, 16 May, 20 Jun, 18 Jul | Calthorpe Community Garden, 258–274 Gray's Inn Road, Camden | Comparator lists seven dates; organiser website and current organiser ticket listing confirm third Sunday recurrence 10:00–14:00. Individual 2027 dates not visible on primary ticket page, so mark dates comparator-published with primary recurrence support; £15 is seller pitch fee, not visitor admission. |
+| National Wedding Show | 10–11 April | ExCeL London, Newham | Official organiser confirms public consumer wedding exhibition; separate from Wedding Fayre musical. |
+
+Sources:
+- https://whatsgoingon.london/events/s/ee25152d ; https://graeae.org/event/wedding-fayre/
+- https://whatsgoingon.london/events/s/ea554aa0 ; https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872
+- https://whatsgoingon.london/events/s/d6ed05e0 ; https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462
+- https://whatsgoingon.london/events/s/38fc4a11
+- https://whatsgoingon.london/events/s/0654f0f2 ; https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market ; https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284
+- https://whatsgoingon.london/browse/events/craft-market/newham ; https://www.nationalweddingshow.co.uk/london-excel
+
+Other indexed leads: Crown & Greyhound Dulwich Boutique Wedding Fair, Venue 28 Beckenham wedding fair (14 March), Listed Property Show (5 February), Go East Vintage & Creatives Market at Eastway (23 January). Primary verification outstanding. Search also surfaced Walthamstow, Islington, Bloomsbury and Twickenham farmers' market series with June headings; compare against existing LFM primary inventory rather than assuming all generated dates valid. August–December targeted search yielded no additional directly applicable public market records in this pass; retain pending for systematic category/borough extraction. June street-food category misclassifies Robert Plant concert, a second illustration of unreliable category metadata.
+
+Matrix: January–July What's Going On P, August–December pending. Overall 36 P, 24 R, 3 N, 93 pending, 0 C; 63/156 investigated to some degree. No production data changed.
