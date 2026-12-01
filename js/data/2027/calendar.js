@@ -3,6 +3,20 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-03",
+    "eventId": "hallPlaceFarmers",
+    "overrides": {
+      "link": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+    }
+  },
+  {
+    "date": "2027-01-10",
+    "eventId": "crookLogAntiques",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
+  },
+  {
     "date": "2027-01-19",
     "eventId": "decorativeFair",
     "overrides": {
@@ -122,6 +136,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-07",
+    "eventId": "hallPlaceFarmers",
+    "overrides": {
+      "link": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+    }
+  },
+  {
     "date": "2027-02-08",
     "eventId": "openArtShow"
   },
@@ -172,6 +193,10 @@ const individualEvents = [
       "name": "Affordable Art Fair – Battersea Spring",
       "location": "Evolution London, Battersea Park, London"
     }
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "crookLogAntiques"
   },
   {
     "date": "2027-03-18",
@@ -264,6 +289,10 @@ const individualEvents = [
       "name": "Affordable Art Fair – Hampstead",
       "location": "Lower Fairground Site, Hampstead Heath, London NW3 1TH"
     }
+  },
+  {
+    "date": "2027-05-09",
+    "eventId": "crookLogAntiques"
   },
   {
     "date": "2027-05-11",
@@ -489,6 +518,10 @@ const individualEvents = [
   {
     "date": "2027-10-03",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-10-03",
+    "eventId": "crookLogAntiques"
   },
   {
     "date": "2027-10-13",
