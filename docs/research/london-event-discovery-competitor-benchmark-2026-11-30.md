@@ -3989,3 +3989,22 @@ Nine Roam-discovered series absent by exact title from this document have been v
 Additional exact-title candidates still needing current primary confirmation: Holcombe Market, Roman Road Square Market (keep distinct from Roman Road Market), Street Food Market at St James's Piccadilly and Strutton Ground Market. “Southbank Centre Winter Market 2026” appears to be an alias/duplicate of the existing Southbank Centre Winter Market series, with a reported run to 4 January 2027; verify the January tail against the organiser.
 
 The Roam monthly page and its date-filtered map are not a complete static export in the current rendered view. The January market-only map filter returned no event records in the text snapshot, while indexed extracts expose a partial set. Full 124-record enumeration remains outstanding. See the companion audit document docs/research/2027-competitor-event-parity-audit.md, section 11, for the title-level match table, extraction limitations and source register.
+
+
+## Roam LDN January 2027 market parity — verification batch 2
+
+A second set of indexed extracts surfaced 21 additional title strings, taking the distinct title sample to 68. Thirteen have exact-title matches in this document; eight do not. Combined with batch 1, the current partial sample has 46 exact-title matches and 22 title-level no-hits. This is not a complete extraction of Roam's 124 headline market-category listings.
+
+Five additional candidate series have been verified from primary sources:
+
+| Series | Verified schedule / 2027 evidence | Primary source |
+|---|---|---|
+| Notting Hill Farmers' Market | Every Saturday 10:00–14:00, Fox Primary School, Edge Street W8 7PP | https://www.lfm.org.uk/markets/notting-hill/ |
+| Wimbledon Farmers' Market | Every Saturday 09:00–13:00, Wimbledon Park Primary School, Havana Road SW19 8EJ | https://www.lfm.org.uk/markets/wimbledon/ |
+| Stepney City Farm Farmers Market | Every Saturday, north drive off Stepney Green; operator pages conflict on 10:00–15:00 vs 10:00–16:00 | https://stepneycityfarm.org/at-the-farm/farmers-market/ ; https://stepneycityfarm.org/at-the-farm/events/ |
+| West Green Market | Operator says first Saturday monthly at Harris Primary School Playground, Tottenham N15 3QR; January's first Saturday is 2 January, but operator's date widget did not load | https://westgreenmarket.com/ |
+| The Latin American Market at Liverpool Grove / Elephant Passage | Southwark Council lists 2, 9, 16, 23 and 30 January 2027 sessions, approximately 09:55–15:55 | https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove |
+
+Haringey's 2024 council market strategy also documents The Mall Wood Green Market Hall (daily, privately operated) and Holcombe Market (daily Monday–Saturday retail units, explicitly described as not technically a market under market legislation). It labels Lymington Avenue Market as planned/infrequent, while Roam's current neighbourhood listing attributes an active Saturday listing to Haringey Council. Treat all three as unresolved for 2027 until current operating evidence is reconciled. Sources: https://www.minutes.haringey.gov.uk/documents/s150559/Haringey%2BMarket%2BStrategy%2B-%2BFINAL-%2B110624.pdf ; https://woodgreenbid.co.uk/themes/events-and-marketing/lymington-avenue-market/
+
+The companion audit document, section 12, contains the additional title-level matching table, source details, date and hours caveats, and updated pilot totals.
