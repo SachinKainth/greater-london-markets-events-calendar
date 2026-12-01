@@ -1821,3 +1821,40 @@ August P, 23/108 distinct titles, arithmetic difference 85. The live accessible 
 Notting Hill Carnival: official organiser confirms ticketed Panorama steel band competition Saturday 28 August, free family day Sunday 29 August and free adult parade Monday 30 August 2027. Roam headline festival range is 29–30 August; model the Saturday competition as an associated separate ticketed event. Primary https://nhcarnival.org/carnival-info ; comparator https://roamldn.com/notting-hill-carnival/ . Do not count these festivals in market-title totals. Spanish monthly snapshot also lists Greenwich+Docklands International Festival with usual dates 21 August–6 September explicitly unconfirmed; retain as lead, not fixed dates.
 
 Matrix now 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. No production data changed.
+
+## 58. August market extraction — batch 2 (1 December 2026)
+
+Explicitly named cards in the indexed English, Spanish and French August results expose 23 additional distinct market titles after deduplication against section 57. Sources: https://roamldn.com/events/august/ ; https://roamldn.com/es/eventos/agosto/ ; https://roamldn.com/fr/evenements/aout/. English page dated 25 November reports 278 events / 108 markets; the accessible day-by-day section only displays non-recurring Carnival, despite recurring cards being exposed in search excerpts.
+
+- Old Spitalfields Market
+- Petticoat Lane Market
+- Pilgrim’s Way Market
+- Deal Porter Square Market
+- Street Food Market at St James’s Piccadilly
+- Strutton Ground Market
+- Tachbrook Street Market
+- The Blue Market
+- Alexandra Palace Farmers’ Market
+- Brixton Village
+- Broadway Market
+- Camden Market
+- Berwick Street Market
+- Archway Market
+- Balham Farmers' Market
+- Brockley Market
+- Crystal Palace Food Market
+- Fulham Farmers' Market
+- Hoxton Street Market
+- Lloyd Park Saturday Market
+- Columbia Road Flower Market
+- East Street Market
+- Food and Farmers Market at Beckenham Place Park
+
+Cumulative 46 distinct title strings against 108 headline market listings; arithmetic difference 62. August remains P. Do not treat this as a count of verified unique records or exact dated instances. The French snippet references vinyl stalls but does not expose the full title in this pass; not counted.
+
+- St James's Piccadilly: venue visitor page and operator support weekday food-market hours and bank-holiday closure. 30 August 2027 is the summer bank holiday; exclude that Monday under the published recurrence exception, subject to any later special announcement. https://www.sjp.org.uk/visit-us/ ; https://www.sjp.org.uk/street-food-market/ ; https://www.streetfoodish.com/ . The venue's TAP artisanal marketplace is a separate event with published dates only through December; no August 2027 dates verified. https://www.sjp.org.uk/whats-on/tap-at-piccadilly-artisanal-marketplace/ .
+- Pilgrim's Way current Newham Council directory confirms daily trading; do not copy the five-day schedule in older risk assessment. https://www.newham.gov.uk/community-parks-leisure/newham-markets/2 .
+- Correction to section 57: Roam's Carnival headline is 29–30 August, but its full description explicitly mentions the ticketed 28 August steel-band competition; not an omission from its prose. Preserve distinct event/session modelling, without claiming competitor absence.
+- Camden Fringe: Roam labels 3–30 August 2027, but festival organiser homepage identifies 3–30 August as 2026 and confirms only the return in 2027. Do not publish the carried-over date range as confirmed. https://camdenfringe.com/ ; https://www.thecockpit.org.uk/camden .
+
+Matrix unchanged: 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. No production data changed.
