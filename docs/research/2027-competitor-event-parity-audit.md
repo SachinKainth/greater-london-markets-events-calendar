@@ -1067,3 +1067,12 @@ Sections 28–31 contain 85 title rows, 77 unique after apostrophe and case norm
 - Highbury Fields Farmers' Market
 
 Corrected cumulative total 91 distinct title strings, against 112 headline market records; arithmetic gap 21. Not a verified record-level denominator. French text confirms Latin American Market at Liverpool Grove but no recurrence specified. February remains partial.
+
+
+## 31. February deduplication and French source cross-check
+
+Mechanically deduplicated bullet-title entries in sections 28 onward (apostrophe and case normalisation). Previous batches overlapped: actual prior unique count 91. French source https://roamldn.com/fr/evenements/fevrier/ directly exposes the following additional titles:
+
+
+
+Corrected cumulative distinct title count 91, against headline 112; arithmetic difference 21. Earlier running totals superseded. Title strings are not verified unique event identities. February status remains partial. The English and French indexed excerpts omit some cards; do not infer missing records from absence.
