@@ -4313,3 +4313,45 @@ Three new distinct exhibition-run candidates, two with verified primary date ran
 ### Matrix checkpoint
 
 Time Out January remains P. Dedicated January guide stale, 27/27 Christmas market guide rows and 10/10 current art guide rows dispositioned; full rolling inventory, other editorial categories and full primary extended/exhibition matching outstanding. Sixth explicit second-pass record (6/156); 0 C, 82 P, 24 R, 50 N unchanged. One new counted core identity / three days: cumulative 265 missing identities (148 standing, 117 dated), 471 published programme days. Separate exhibition-run candidates not added to core totals. Next January comparator: Stallday, or another remaining January cell with an accessible bounded inventory. No production calendar edits, tests or deployment.
+
+## 112. Matrix-first: Stallday January 2027 — targeted reconciliation (1 December 2026)
+
+Reused previously enumerated annual directory (441 rows across 230 areas, sections 69–76). No further bulk acquisition, API use or reproduction of the directory. Independently researched selected previously held or incomplete identities and two individually accessible comparator claims. The annual directory denominator is not a January session denominator. Production baseline checked unchanged: annual blob 53537f658d4518c32e303b178018358bdf6f0e7e and catalogue f64a4cbb62917984936c2e5a95540100c288a1fd. Neither contains the new identities below; prior missing ledger also checked.
+
+### January-focused dispositions
+
+| Identity | January disposition | Evidence and caveat |
+|---|---|---|
+| Ham Parade Market | Exclude 2 Jan; new standing annual series, January exception | Comparator https://stallday.co.uk/markets/ham-parade-market/on/2027-01-02 displays traders for 2 Jan, but organiser https://www.hamparademarket.org/term-and-conditions explicitly excludes January; https://www.hamparademarket.org/find-us confirms location and normal hours. No special exception verified. |
+| Surbiton Farmers' Market | Existing missing standing identity; now dated 16 Jan, 09–13, free | https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/ explicitly identifies first 2027 market at Maple Road KT6 4AW, with organiser attribution. Add one published missing day, not another identity. |
+| Islington Square Saturday Market | New missing standing series; exact January dates not individually published | Current venue https://www.islingtonsquare.com/market-in-islington and https://www.islingtonsquare.com/all-events/saturday-market confirm Saturdays 11–17, free entry. Current December Christmas programme separate; do not assume 2 Jan operation. |
+| Myddleton Road Market | Existing missing identity and five dated instances already counted | https://www.myddletonroadmarket.co.uk/markets confirms Saturday 2 Jan 11–16, then Sundays 7 Feb, 7 Mar, 4 Apr, 2 May. Do not count again or replace Saturday exception with Sunday 3 Jan. |
+| Wood Green Saturday Market, Lymington Avenue | Hold January return | Same operator lists bounded 2026 autumn and Christmas programmes; 2 Jan event above is Myddleton Road, not Wood Green. Trader application alone insufficient. |
+| Forty Hall Farmers' Market | Hold January; venue closure evidence | https://www.fortyhallfarm.org.uk/ announces public farm closure 13 Dec to 27–28 Mar 2027; farm shop reopens 6 Jan, not proof of market. https://foodgatherer.com/new-events describes monthly rule but no dated January market found. Do not infer 10 Jan from rule; obtain market-specific clarification before asserting cancellation. |
+| East Sheen Saturday Garden Market | Hold 2027 return | https://www.richmond.gov.uk/news/news_april_2026/east_sheen_community_market describes summer 2026 programme; no January 2027 date established. |
+| Bexley Mum2mum Nearly New Market | Hold dated edition; venue identity confirmed | https://www.mum2mummarket.co.uk/m2mmbexley.html confirms Falconwood Community Centre DA16 2PG; embedded booking calendar does not expose 2027 dates in retrieved text. https://www.bexley.gov.uk/events/bexley-mum2mum-nearly-new-market-7-nov is 2026 only. Do not assign a date from ambiguous multi-event agenda snippets. |
+| Camberwell Green Market | Existing standing identity; normal Saturday hours reconfirmed | https://www.urban-farmers-market.co.uk/ states 10–15 Saturday, consistent with council. No independently dated January sessions. |
+| Decorative Fair Winter Fair | Existing annual decorativeFair; enrich conditional admission | https://decorativefair.com/plan-your-visit/ confirms 19 Jan 12–20 (£20), 20–21 Jan 11–20 (£10), 22–23 Jan 11–19 (£10), 24 Jan 11–18 (£10); entry free after 16:00 each day. LARTA remains related subprogramme, no duplicate identity or day count. |
+| Bermondsey Antique Market | Existing standing identity; January holiday exception remains to reconcile | https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market lists 1 Jan as a dated instance; prior audit already identified council January dates. https://bermondseyantiquemarket.co.uk/book-a-stall/ says Fri 07–14; earlier ledger 06–14, retain hours conflict and confirm bank-holiday opening with operator. No extra days counted in this pass. |
+| Keston Village Hall Antiques Fair | Supplemental lead, not confirmed Stallday membership | https://www.antiques-atlas.com/antique_fair/keston_village_hall_antiques_vintage_and_collectables_fair/af3413 lists 3 Jan; separate organiser profile https://www.antiques-atlas.com/antique_fair/ridgeon_turner_ltd/or3028 corroborates within same directory. Independent venue/organiser confirmation still required; no count. |
+
+### New missing standing identities
+
+| Ledger key | Identity | Borough | Venue and rule | Admission | Primary |
+|---|---|---|---|---|---|
+| islington-square-saturday | Islington Square Saturday Market (Urban Food Fest) | Islington | Boulevard, 116 Upper Street N1 1QP; Sat 11–17; January exceptions unknown | Free | https://www.islingtonsquare.com/market-in-islington ; https://www.islingtonsquare.com/all-events/saturday-market |
+| ham-parade-market | Ham Parade Market | Richmond upon Thames (border area; verify physical stall boundary) | Ham Parade KT2 5PU; first Saturday 10–14, excluding January | Unknown | https://www.hamparademarket.org/term-and-conditions ; https://www.hamparademarket.org/find-us ; https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281 |
+
+Ham Parade is an annual gap discovered by correcting January exclusion, not a January event. Do not use a postcode's postal town as proof of physical borough.
+
+### Supplemental confirmed dated event (not proven Stallday membership)
+
+| Ledger key | Identity | Borough | Venue | Published 2027 date | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | Enfield | Enfield Grammar (Upper) School | 23 Jan, starts 10:30; end time pending | 1 | Unknown, do not use seller booking fee | https://www.thelittlechildrensmarket.co.uk/events-in/london ; https://www.thelittlechildrensmarket.co.uk/ |
+
+Discovered via independent nearly-new-market organiser research, distinct from Mum2mum Bexley. Operator London-region listing also contains Harpenden, outside Greater London; excluded. Record event dates, not assumed monthly recurrence.
+
+### Matrix checkpoint
+
+Stallday January remains P; 12 targeted dispositions plus one supplemental dated event. Existing directory 441/441 rows enumerated in initial pass, not a completed identity/session crosswalk. No claim of January denominator or full second-pass parity. Seventh explicit second-pass cell (7/156); 0 C, 82 P, 24 R, 50 N unchanged. Three new core identities (two standing, one dated), two additional published missing programme days (Surbiton existing series plus Enfield new series): cumulative 268 missing identities (150 standing, 118 dated), 473 published programme days. No extrapolated recurring dates added. Ham Parade excluded from January; conditional free admission at Decorative Fair recorded rather than labelling the entire event free. Next: What's Going On January or another outstanding January comparator. Continue independent primary verification, respecting Stallday access/licensing constraints. Documentation only; no application changes, tests or deployment.
