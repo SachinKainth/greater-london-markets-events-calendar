@@ -3539,3 +3539,50 @@ Southbank detailed closure notice explicitly states closed 1 Jan and from 3 Jan 
 ### Counts and next steps
 
 Six additional standing identities and ten dated identities: 16 added, cumulative 132 missing identities (109 standing, 23 dated). Published missing day entries: previous 137 plus 20 (winter market tails 5 including two Kingston range days, Judy's 6, Hampton Court fairs 9) = 157. This is a published-day ledger, not 157 independently verified daily openings. No extrapolated weekly days included. Some entries require final admission/hour/session checks. No production changes or tests, no source-month cell promoted to C. Next: compare prior primary-confirmed core fairs and festivals from sections 77–86 with actual data, distinguish existing covered series from missing and partial, then undertake remaining Stallday-led independent verification within licensing limits.
+
+## 97. Core dated fairs, festivals and consumer exhibitions — production reconciliation (1 December 2026)
+
+Rechecked unchanged annual schedule and catalogue blobs from section 91. Compared candidate identity, venue and dates against the actual 94 individual records and seven recurring rules; none of the 18 identities below are present in that schedule. Current primary event sources rechecked. Published programme dates are not necessarily daily public admission, so the count is programme-day coverage, not independently booked sessions.
+
+| Ledger key | Identity | Borough | Venue | Published programme dates | Day entries | Primary source |
+|---|---|---|---|---|---:|---|
+| go-east-vintage | Go East Vintage & Creatives Market | Hackney | Eastway Baths | 23 Jan 14–19 | 1 | https://www.goeast.uk/ |
+| listed-property | Listed Property Show | Hammersmith and Fulham | Olympia | 5–6 Feb | 2 | https://www.olympia.co.uk/events/the-listed-property-show |
+| groundwork-flower | Groundwork Flower Market | Tower Hamlets | Dray Walk Gallery, Truman Brewery | 13–14 Feb | 2 | https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872 |
+| creative-mile-love | LOVE Art Trail | Hounslow | Brentford, multiple venues | 13–14 Feb 11–17 | 2 | https://www.creativemile.org/ |
+| collect-fair | Collect contemporary craft fair | Westminster | Somerset House | 26–28 Feb; previews 24–25 Feb not counted | 3 | https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session |
+| loanhood-newham | LOANHOOD Newham Clothes Swap | Newham | East Ham Library | 13 Mar 11:30–15:30 | 1 | https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462 |
+| ideal-home | Ideal Home Show | Hammersmith and Fulham | Olympia | 2–11 Apr; includes Eat & Drink Festival as related programme, not separate counted trip | 10 | https://www.idealhomeshow.co.uk/plan-visit/faqs |
+| national-wedding | National Wedding Show | Newham | ExCeL | 10–11 Apr | 2 | https://www.nationalweddingshow.co.uk/london-excel |
+| grand-designs | Grand Designs Live | Newham | ExCeL | 30 Apr–3 May | 4 | https://www.granddesignslive.com/visit/tickets |
+| ceramic-art-london | Ceramic Art London | Hammersmith and Fulham | Olympia West | 6–9 May; 6 May limited ticketed private view 18–21; 7–8 May 10–18; 9 May 10–17 | 4 | https://www.ceramicartlondon.com/visitor-information/ |
+| photo-london | Photo London | Hammersmith and Fulham | Olympia National Hall | 13–16 May public; 12 May VIP preview not counted | 4 | https://photolondon.org/?mod=article_inline |
+| rhs-chelsea | RHS Chelsea Flower Show | Kensington and Chelsea | Royal Hospital Chelsea | 18–22 May; 18–19 members only, 20–22 public; 21 May late programme | 5 | https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit |
+| mcm-comic-con | MCM London Comic Con | Newham | ExCeL | 28–30 May and 24–26 Oct (organiser FAQ; reconfirm autumn before release) | 6 | https://www.mcmcomiccon.com/london/en-us/help/faqs.html |
+| great-exhibition-road | Great Exhibition Road Festival | Kensington and Chelsea / Westminster | South Kensington, multi-venue | 19–20 Jun 12–18 | 2 | https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/ |
+| serendipity-arts | Serendipity Arts Festival London | Kensington and Chelsea / Westminster | South Kensington, multi-venue | 19–27 Jun | 9 | https://serendipityarts.org/serendipity-arts-festival-london-2027 |
+| pride-london | Pride in London parade | Westminster | Central London; route pending | 3 Jul | 1 | https://events.prideinlondon.org/parade2027/rta |
+| london-design-festival | London Design Festival | Multiple boroughs | London, programme pending | 18–26 Sep | 9 | https://londondesignfestival.com/ |
+| mind-body-soul | Mind Body Soul Experience / OM Yoga Show / Vegan Life Live | Haringey | Alexandra Palace | 22–24 Oct; related co-located programmes grouped for count | 3 | https://www.mindbodysoul.show/ |
+
+Counting and admission decisions: Collect Open is part of Collect and not an additional trip; preview days held pending general ticket eligibility. Ceramic Art London's private view has limited publicly offered tickets and is included with a distinct admission label; Photo London's VIP preview excluded. RHS member days are included as programme days but must be labelled, with public dates 20–22 May. The official RHS visitor page also identifies 21 May late admission and Saturday 17:30 closure, not extra day entries. MCM autumn 24–26 October is published on the organiser FAQ; as the dates are Sunday–Tuesday, reconfirm before publication. Ideal Home Show incorporates Eat & Drink Festival (https://www.idealhomeshow.co.uk/show-sections/eat-drink-festival); no second set of ten days counted. Mind Body Soul and its two co-located shows are grouped pending visitor ticket verification (https://london.omyogashow.com/ ; https://london.veganlifelive.com/), rather than three duplicated trips. Great Exhibition Road and Serendipity overlap but have distinct programmes and are separate series. Borough metadata for multi-venue festivals is provisional; do not invent a single venue or postcode. Distinguish festival envelope from confirmed individual sessions.
+
+### Already covered — exact schedule-date check
+
+The following five catalogue IDs (seven editions/programmes) have all of the expected dates in the actual annual individualEvents array, with relevant location fields checked against prior source register. This is date/identity coverage, not a complete check of visitor hours or admission terms.
+
+| Event | ID | Exact existing scheduled dates | Primary |
+|---|---|---|---|
+| Affordable Art Fair (three editions) | affordableArtFair | 2027-03-03, 2027-03-04, 2027-03-05, 2027-03-06, 2027-03-07, 2027-05-05, 2027-05-06, 2027-05-07, 2027-05-08, 2027-05-09, 2027-10-13, 2027-10-14, 2027-10-15, 2027-10-16, 2027-10-17 | https://affordableartfair.com/london/ |
+| London Coffee Festival | londonCoffeeFestival | 2027-05-15, 2027-05-16 | https://www.londoncoffeefestival.com/ |
+| Foodies Festival Syon Park | foodiesFestival | 2027-05-29, 2027-05-30, 2027-05-31 | https://foodiesfestival.com/events/syon-park-london-2/ |
+| British Art Fair | britishArtFair | 2027-09-23, 2027-09-24, 2027-09-25, 2027-09-26 | https://www.britishartfair.co.uk/fair-information |
+| Spirit of Christmas Fair | spiritOfChristmas | 2027-11-01, 2027-11-02, 2027-11-03, 2027-11-04, 2027-11-05, 2027-11-06, 2027-11-07 | https://www.spiritofchristmasfair.co.uk/ |
+
+No missing identity or date counts added for these 31 existing day entries (15+2+3+4+7). The London Coffee Festival organiser confirms two industry days, 13–14 May; public 15–16 May already covered, no gap. Spirit of Christmas Fair's 2027 schedule is already correct; the co-located Luxury Travel Fair 5–7 Nov is a new lead, pending separate scope/admission and grouping verification. Affordable Art Fair previews and visitor hours still need a final check.
+
+### Held / next verification
+
+Calthorpe flea market recurring rule, Herne Hill Market, Netil Market, LOANHOOD Barking, Parched, wedding fairs, London Cocktail Week, MOVE IT, Car Culture, Motorsport Expo, Future Icons Selects, Kew Orchids and London Games Festival remain for next batch; no counts here. Extended entertainment and long-running exhibitions retain separate scope/representation review, rather than duplicating every calendar day indiscriminately. London Vegan Fayre date TBC and Hyper Japan return undated. No claim of complete comparator parity.
+
+Batch: 18 new dated programme identities and 70 published day entries. Cumulative 150 missing identities (109 standing, 41 dated) and 227 published missing day entries, including labelled membership/preview days but excluding extrapolated recurrences. No source-month cell promoted to C. No production changes, tests or deployment. Next: second dated-core batch, unresolved admission/date evidence, and independent primary-market checks from remaining comparator leads.
