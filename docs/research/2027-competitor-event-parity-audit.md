@@ -4591,3 +4591,43 @@ Organiser Wedding Exhibitions UK explicitly confirms date, hours, location and a
 ### Matrix checkpoint
 
 OnToday January remains P. Followed both pages of currently accessible Shopping & Markets category; one January-dated fair verified, recurring and exhibition identities dispositioned, plus targeted cross-category leads. Not a stable full January all-category inventory. One new missing core dated identity, one published programme day: cumulative 276 missing core identities (153 standing, 123 dated), 478 published programme days. Separate extended/exhibition records not included in core counts. Twelfth explicit second-pass cell (12/156), January 12/13; 0 C, 82 P, 24 R, 50 N unchanged. No production edits, tests or deployment. Next: In London Today January, final January second-pass cell.
+
+## 118. Matrix-first: In London Today January 2027 (1 December 2026)
+
+The older snapshot of https://www.inlondontoday.com/christmas/new-years-day contains 11 distinct listings (section 89). Today's newer indexed/open snapshot contains 14 distinct listings, including Trafalgar Square Christmas Market, Winter by the River and London Parade. Both snapshots inspected; all 14 latest visible titles dispositioned below. This is a New Year's Day guide, not a January-wide inventory. The separate https://www.inlondontoday.com/christmas/markets category includes December markets, exhibitions, light trails, skating and shows; targeted January carryover search performed, not a claim of complete category extraction. Annual and catalogue production blob SHAs checked unchanged from section 91; neither new market identity present in production or previous counted ledger.
+
+### New core dated identities
+
+| Ledger key | Identity | Borough | Venue | 2027 programme dates | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| trafalgar-square-christmas | Christmas in Trafalgar Square | Westminster | Trafalgar Square WC2N 5DS | 1–3 Jan season tail; daily holiday hours pending | 3 | Free according to comparator; operator page does not explicitly specify price | https://underbelly.co.uk/events/christmas-in-trafalgar-square/ |
+| winter-by-the-river | Winter by the River | Southwark | London Bridge City, Queen's Walk SE1 2DB | 1–2 Jan 11–22; 3 Jan 11–17 | 3 | Market entry price not explicitly stated in retrieved operator page; curling and other activities separate | https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026 |
+
+Underbelly confirms 6 Nov 2026–3 Jan 2027 season with market stalls; page uses retrospective prose despite current season date, so recheck daily operation before publishing. Three target-year programme-range days are counted, not three individually verified sessions. London Bridge City explicitly publishes daily hours and closure exceptions, including 3 Jan early finish. Distinct from Southbank Centre Winter Market. Do not use 2026/27 dates for 2027/28 Christmas. Both already appear as uncounted historical discovery leads in the benchmark or prior directory extracts, not in the counted missing ledger. 
+
+### New Year's Day latest guide: 14/14 crosswalk
+
+| Title | Disposition |
+|---|---|
+| Queen's House Ice Rink | Extended skating; https://www.rmg.co.uk/queens-house/attractions/queens-house-ice-rink confirms run through 3 Jan, 10–21; holiday-specific booking availability not checked |
+| Winter Palace: Christmas Beast Ball | Extended family attraction; https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace/winter-palace-faqs/ confirms through 3 Jan, included palace experience; separate from ice rink; not future winter 2027/28 |
+| Kingston Christmas Market | Existing kingston-christmas; local BID https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/ confirms season through 3 Jan; local secondary https://richmondtwickenhamfamilyhub.com/event/kingston-christmas-market/2027-01-01/ explicitly lists 1 Jan but 10–18 conflicts with comparator 10–20; keep Jan 1 daily schedule held and no additional counted day pending primary holiday hours |
+| Trafalgar Square Christmas Market | New core identity above |
+| Festive Lights at Young V&A | Free display through 4 Jan confirmed https://www.vam.ac.uk/event/p1O2wn5Vn1e/festive-lights-at-young-v-a-nov-2026-jan-2027 ; https://www.vam.ac.uk/young/visit confirms general daily opening, no separately verified bank-holiday exception; separate exhibition/display stream |
+| Hampton Court Palace Ice Rink | Extended skating; venue https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-palace-ice-rink/ confirms 20 Nov–3 Jan excluding Christmas Day; no additional core count |
+| Save the Sleigh Trail | Extended family activity; https://www.nationaltrust.org.uk/visit/london/morden-hall-park/events/5630136f-0e87-427a-8f16-3ee98cd1432a explicitly lists 1–3 Jan 10–16, £3 including gift; however https://www.nationaltrust.org.uk/visit/london/morden-hall-park/index states Garden Centre closed 1 Jan, conflicting with required trail pickup/gift location. Hold Jan 1 operational detail; no assumption of trail cancellation. |
+| Skate at Somerset House | Extended skating; https://www.somersethouse.org.uk/skate-times-tickets-faqs explicitly states Jan 1 first session 12:00, last starts 22:00, contrary to comparator 11:00–21:45 headline; through 10 Jan |
+| Southbank Centre Winter Market | Existing southbank-winter; retain primary operator closure on 1 Jan and from 3 Jan, 2 Jan only per section 96; comparator still uses conflicting alternative tourism source |
+| Winter by the River | New core identity above |
+| Skate Leicester Square | Existing leicester-square-christmas-market combined market programme, skating separate ticket/session; no duplicate |
+| London New Year's Day Parade | Existing london-parade; official indexed https://londonparade.com/ states 13:00 start, comparator 12:00 not authoritative |
+| Hyde Park Winter Wonderland | Existing hyde-park-winter-wonderland; no duplicate market component or day count |
+| Christmas at Kew | Extended light trail; https://www.kew.org/kew-gardens/whats-on/christmas/everything-you-need-to-know confirms season through 3 Jan with selected closure dates; ticket availability not independently checked |
+
+Christmas market guide also lists The Jolly Postman exhibition and a seasonal challenge through 10 Jan, but the museum's event page https://www.postalmuseum.org/event/the-jolly-postman/ was not retrieved in this pass; retain as extended exhibition lead with dates pending primary check. Ealing Christmas Food Market ends 24 Dec 2026 according to comparator; no January programme inferred. No blanket promotion of Christmas guide entries to 2027/28.
+
+### January second-pass milestone
+
+In London Today January remains P. Latest New Year's Day guide 14/14 dispositioned (3 additional visible titles versus older 11-title snapshot). Two newly counted core identities, six published programme-range days: cumulative 278 missing core identities (153 standing, 125 dated), 484 published programme days. No new counts for previously tracked parade or other existing market tails. Separate extended programmes retained without inflating core totals.
+
+All 13 January comparator cells now have explicit second-pass records (sections 107–118); 13/13 January, 13/156 overall. This is completion of a second-pass investigation milestone, not complete source reconciliation. Matrix remains 82 P, 24 R, 50 N, 0 C. January has 11 P and 2 R. Outstanding January blockers include Roam denominator/sessions, Stallday identity/date mapping and licensing restrictions, dynamic or stale source inventories, holiday exceptions, and extended/exhibition session-level representation. No production edits, tests or deployment. Next: February second pass, starting with Antiques Fair Map and London Farmers' Markets, then remaining comparators. Revisit January blockers when new evidence becomes available.
