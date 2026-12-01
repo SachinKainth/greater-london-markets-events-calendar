@@ -1745,3 +1745,36 @@ Cumulative 60 distinct titles against the reported 108 market records; arithmeti
 BST Hyde Park: the English July summary mentions 10 July, but the official event information confirms separate July headliner dates: Billie Eilish 3 July (sold out at time of check), RAYE 10 and 11 July. Keep distinct dated concerts within the festival series rather than one 10 July record; ticket availability is volatile. This corroborates/updates the existing BST research, not part of the market denominator. Source: https://www.bst-hydepark.com/info-details/general-info/ ; https://www.bst-hydepark.com/events/billie-eilish-sat-3-july/ .
 
 Matrix unchanged: 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. No production data changed.
+
+## 55. July market extraction — batch 3 (1 December 2026)
+
+French July indexed snapshot dated 20 November and Spanish July indexed excerpts explicitly expose 21 additional title strings, deduplicated against the title-only blocks in sections 53–54. English 25 November and French 20 November snapshots agree on 280 total events / 108 markets. Sources: https://roamldn.com/fr/evenements/juillet/ ; https://roamldn.com/es/eventos/julio/ ; https://roamldn.com/events/july/ .
+
+- Deal Porter Square Market
+- East Street Market
+- Enfield Market
+- Exmouth Market
+- Greenwich Market
+- Pilgrim’s Way Market
+- Portobello Road Market
+- Petticoat Lane Street Food, Wentworth Street
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Twickenham Farmers' Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Lewisham Market
+- Lower Marsh Market
+- Maida Hill Market
+- Maltby Street Market
+
+Cumulative 81 distinct title strings against 108 headline market listings; arithmetic difference 27, not verified missing unique records. July remains P. The Spanish excerpt explicitly distinguishes the Notting Hill & Portobello walking tour from the market cards; exclude the tour. Swiss Cottage and Romford searches returned other months or rolling directory rather than direct July evidence; do not count yet.
+
+- Berwick Street Market: French indexed description gives Mon–Sat 08:00–18:00, but adjacent recurrence metadata gives Thu–Sat 09:00–17:00. Westminster Council page updated 20 November 2026 confirms Mon–Sat 08:00–18:00 and temporary stall relocation from 23 November without interruption of market trading. Prefer primary schedule, not comparator metadata; no individually dated July instances verified. https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1 .
+- Maltby Street Friday trading remains seasonal; July comparator listing alone does not establish exact summer operating dates. German July index shows additional concert records but a comparable market denominator was not obtained from that snapshot.
+
+Matrix unchanged: 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. Production data unchanged.
