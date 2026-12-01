@@ -4793,3 +4793,83 @@ Hall Place confirms 7 Feb 10–14 at https://www.hallplace.org.uk/event/farmers-
 ### Matrix checkpoint
 
 Roam February remains P: 94/94 observed market title strings dispositioned, 18 arithmetic headline difference and three held identities. Two newly counted core dated identities, four published missing programme days (one January backfill plus three February days). Cumulative 280 missing identities (153 standing, 127 dated), 488 published programme days. February 3/13 explicit second-pass cells; overall 16/156, January 13/13. Matrix 82 P, 24 R, 50 N, zero C unchanged. No production edits, tests or deployment. Next: London Travel Geek February, reconcile dated core programme and extended runs.
+
+## 121. Matrix-first: London Travel Geek February 2027 (1 December 2026)
+
+Inspected the major events guide (updated 30 Nov) https://www.londontravelgeek.co.uk/whats-on/big-events/ ; monthly editorial https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-february/ ; conventions https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ ; annual exhibition guide https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ . These are bounded editorial lists, not a full rolling What's On denominator. Annual/catalogue baseline unchanged from section 91.
+
+### Major-events February heading: 36/36 scope dispositions
+
+| Date | Comparator title | Disposition |
+|---|---|---|
+| 2 Feb | A Boogie Wit Da Hoodie | Extended concert |
+| 2 Feb | John Proctor is the Villain | Extended theatre |
+| 2 Feb | The Legend of Georgia McBride | Extended theatre |
+| 4 Feb | Samira | Extended theatre |
+| 5 Feb | Nothing But Thieves | Extended concert |
+| 6–20 Feb | Chinese New Year in London | Existing chinese-new-year-london, 7 Feb organiser-announced celebration; wider seasonal dates not daily public programme |
+| 6 Feb | Nerdy Prudes Must Die | Extended theatre |
+| 8 Feb | Rowan Live | Extended theatre |
+| 8 Feb | The Felix Foundation Charity Stand-Up Gala | Extended comedy |
+| 12 Feb | Billy Elliot – The Musical | Extended theatre |
+| 12 Feb | Phantom Peak | Extended immersive attraction |
+| 13 Feb | No Man's Land | Extended theatre |
+| 13 Feb | Scouting for Girls | Extended concert |
+| 14 Feb | England v France | Extended sport |
+| 15–16 Feb | Disney Descendants, ZOMBIES & Camp Rock: Worlds Collide | Extended concert |
+| 15 Feb | Little Dancer | Extended theatre |
+| 16 Feb | Blue Man Group | Extended performance |
+| 16 Feb–25 Apr | Secret Cinema Presents Pirates of the Caribbean | Existing extended run lead; comparator dates, individual sessions not verified |
+| 18–22 Feb | London Fashion Week | Organiser dates confirmed, public programme held |
+| 18 Feb | We're Gonna Kill Billy | Extended theatre |
+| 19–20 Feb | Charli xcx | Extended concert |
+| 19 Feb | Suddenly Last Summer | Extended theatre |
+| 20 Feb | England v Italy | Extended sport |
+| 20 Feb | King John | Extended theatre |
+| 23 Feb | The Popinjay Cavalier | Extended theatre |
+| 24 Feb | Kenshi Yonezu | Extended concert |
+| 24 Feb | Role Model | Extended concert |
+| 25 Feb | Masego & Friends | Extended concert |
+| 25 Feb–27 Jun | Monet: Painting Time | Existing exhibition candidate; primary full dates unresolved |
+| 25 Feb | Mr Loverman | Extended theatre |
+| 26 Feb | Bullet for My Valentine / Pendulum / Dark Divine | Extended concert |
+| 26 Feb | Kacey Musgraves | Extended concert |
+| 27 Feb | Jamie Bower | Extended concert |
+| 27 Feb | Morgan Jay | Extended comedy |
+| 28 Feb | Clair Obscur: Expedition 33 | Extended concert |
+| 28 Feb | What's Love Got To Do With It | Extended concert |
+
+Opening dates and comparator concert dates retained as leads, not primary-confirmed individual performances. Neither extended entertainment nor exhibitions increment core totals.
+
+### New core event ledger additions
+
+| Ledger key | Identity | Borough | Venue | Published 2027 programme | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| guildhall-pancake-races | 23rd Shrove Tuesday Inter-Livery Pancake Races | City of London | Guildhall Yard | 9 Feb; Livery Committee calendar 10–17, spectator races at noon per comparator | 1 | Free spectators per comparator; final public access and race time to verify | https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/ |
+| imagine-southbank | Imagine family festival | Lambeth | Southbank Centre | 10–20 Feb | 11 | Mixed free and paid sessions; individual tariffs and times require matching | https://www.southbankcentre.co.uk/events/imagine/ |
+
+Guildhall date and venue confirmed by Livery Committee; organiser Worshipful Company of Poulters. Committee's separate older domain returned 502 when opened, indexed result confirms the date. Do not substitute broad calendar envelope for spectator race times. Lamb Tavern Leadenhall race is a separate lead, exact 2027 organiser confirmation not retrieved; don't infer from Shrove Tuesday alone. Imagine venue currently publishes programme including free The Many: Family Trail 13–19 Feb, Double You 12–14 Feb, Kolofu 13–15 Feb, A Morning with Draw with Rob 13 Feb and Who Let the Gods Out? 16–20 Feb. These are linked sessions within one festival programme, not additional core identities/day counts. Long-running SideWays sensory playscape (23 Jan–6 Jun) separate extended run lead. Eleven Imagine programme days are a published festival envelope, not 11 independently verified daily sessions.
+
+### Monthly editorial and specialist lists
+
+Monthly guide themes: Lunar New Year (existing), Pancake Day (new Guildhall; Leadenhall held), Valentine's Day (calendar theme, not event), Six Nations (extended), half term (school holiday not event; Imagine new), Fashion Week and awards (restricted/extended), exhibitions (below), ice skating (routine indoor venues), trade shows (existing), transport and practical information (not event inventory). BFC https://www.britishfashioncouncil.co.uk/Global-Platforms/LFW-Designer-Applications explicitly confirms 18–22 Feb, superseding Visit London's 19–23 Feb claim in section 86. Designer schedule and LFW Lates applications are not evidence of publicly accessible dated pop-ups. Track actual public schedule once announced, no new core day count. BAFTA guide uses 2026 example; no 2027 date inferred. WhatsOnStage Awards 28 Feb extended lead; BRIT Awards Manchester excluded.
+
+Conventions February 2/2: Motorsport Expo 26–28 Feb and Car Culture UK 27–28 Feb already counted section 99, overlapping ticket relationship retained; no new identity or dates.
+
+Evening-pick panel 20/20 visible cards (1–20 Feb only, no 21–28 panel entries): CORPSE; A Boogie Wit Da Hoodie; Academy Jazz Festival; CYD dance taster; Ion Maiden; Junior Department 100 Singers Concert; KURIOS; Felix Foundation gala; Choir! Choir! Choir!; Brixton Calling; Noises Off Supporters' Night; Baboo the Unusual Bee; Bishopsaxz Love Experience; Basketmouth; Oscar Lindsey; Blue Man Group; Ana Lua Caiano; Basement; As Everything Unfolds; Bury Tomorrow. All extended performance/workshop leads; overlapping A Boogie, Felix gala and Blue Man Group not duplicate core identities. Individual tickets not independently verified.
+
+### Exhibition openings: 5/5
+
+| Exhibition | Published run | Disposition / primary |
+|---|---|---|
+| Jacqueline Marval: When in Paris | 2 Feb–9 May | New run candidate; https://www.dulwichpicturegallery.org.uk/about-us/press/dulwich-picture-gallery-announces-2027-exhibition-programme/ confirms dates |
+| Pierre Alechinsky: In Paperland | 11 Feb–18 Apr | New run candidate; https://www.serpentinegalleries.org/about/press/exhibition-pierre-alechinsky-in-paperland/ confirms dates; free per comparator |
+| Peter Blake: Pop Art Life | 11 Feb–23 May | New run candidate; https://www.npg.org.uk/about/press/national-portrait-gallery-reveals-its-programme-of-major-exhibitions-for-2027 confirms dates |
+| Sahara Longe | 16 Feb–13 Jun | New run candidate; https://www.dulwichpicturegallery.org.uk/whats-on/sahara-longe/ confirms dates |
+| Monet: Painting Time | 25 Feb–27 Jun | Already recorded section 84; primary full run not verified; Tate shop book release not proof of exhibition dates |
+
+Four new primary-confirmed exhibition runs retained separately from core market/festival totals. Monthly guide also repeats ongoing exhibition runs; full annual carryover and session/admission reconciliation remains open. No fabricated daily opening dates.
+
+### Matrix checkpoint
+
+London Travel Geek February remains P. Major-events heading 36/36, conventions 2/2, exhibition openings 5/5, evening picks 20/20 scope-dispositioned; no complete all-site February inventory or independently verified extended performance inventory. Two newly counted core dated identities, 12 published programme days. Cumulative 282 missing core identities (153 standing, 129 dated), 500 published programme days. January 13/13 and February 4/13 explicit second-pass cells; overall 17/156; 82 P, 24 R, 50 N, zero C unchanged. No production edits, application tests or deployment. Next: Visit London February.
