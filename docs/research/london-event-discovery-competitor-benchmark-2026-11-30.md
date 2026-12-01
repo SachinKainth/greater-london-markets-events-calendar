@@ -4140,3 +4140,12 @@ Schedule corrections: Greenwich Market's Cutty Sark Street Food Market 2026 seas
 ## Baseline title-match count correction
 
 The previous running figure of 113 distinct January titles / 81 exact-title matches / 32 no-hits was overstated: Pimlico Road Farmers' Market appeared twice in the extraction tables, and some later comparisons accidentally counted titles added to the research document during the audit. Recomputed against the benchmark document as it stood before any Roam additions, the corrected figures are **112 distinct title strings, 77 exact-title matches and 35 baseline no-exact-title matches**. The Roam January headline remains 124, leaving 12 records to reconcile. The 35 baseline no-hits are listed in section 24 of the companion audit; many have since been added to this expanded research document with primary-source evidence. These are title-level counts, not unique market identity/session counts.
+
+
+## Final supplemental corrections from Roam's rolling events inventory
+
+Kingston Christmas Market is present in Roam's current rolling events page through 3 January 2027, so it is not an overall Roam omission even though the January page's accessible snippets did not expose its card. King's Cross Winter Market, Canopy Market and Bloomsbury Lunch Farmers' Market are also present in multilingual January extracts.
+
+Passey Place Market appears in Roam's current inventory, but the current Roam description says first market of each month. Royal Greenwich Council identifies it as Eltham Producers' Market and specifies second/fourth Saturdays except December, 10:00–15:00; the likely January dates would be 9 and 23, but no January card was confirmed. Cutty Sark Street Food Market's 2026 season ended 29 November; Royal Arsenal Producers Market has no January 2027 dates published; Extended Play Record Fair is confirmed only for 28 November 2026.
+
+The six Judy's January markets and Jubilee Market remain supplemental coverage gaps against Roam's current inventory, outside the 13-site comparison. The Winter Decorative Fair (19–24 January 2027, Evolution London) is an antiques/design fair already in the main inventory, not a Roam market-category entry.
