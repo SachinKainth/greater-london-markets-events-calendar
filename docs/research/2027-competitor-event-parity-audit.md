@@ -624,3 +624,54 @@ A targeted search-index query returned additional market entries from the Januar
 **Updated January indexed-title sample:** 102 distinct title strings; 74 exact-title matches and 28 title-level no-hits against the benchmark research document. This still does not reconcile the 124 headline category count: the January page's static rendering does not expose all market records, and the indexed extract remains incomplete. The title list contains both market series and sub-market/seasonal records; duplicates must be grouped by identity and date, not title alone.
 
 The 13 records above are not new discovery gaps by title. The follow-up work is to check the underlying source links, session dates, recurring schedules and borough/venue attribution in the existing research inventory.
+
+
+## 18. January weekday and Saturday market cross-check — batch 8 (1 December 2026)
+
+The January indexed extract also surfaces two recurring market records and one long-running market that were not included in the previous 102-title sample:
+
+| # | Additional January-indexed title | Exact-title match in benchmark document | Result |
+|---:|---|---|---|
+| 103 | Balham Farmers' Market | Yes | Existing exact-title match; London Farmers' Markets confirms every Saturday 09:00–13:00 at Henry Cavendish Primary School, SW12 0JA. |
+| 104 | Bloomsbury Lunch Farmers' Market | No | Candidate gap; London Farmers' Markets confirms every Wednesday and Thursday 09:00–14:00 at the south end of Woburn Square, WC1H 0AA. |
+| 105 | Canopy Market | Yes | Existing exact-title match; Roam indexes its long-running series through 14 January 2027; operator confirms the regular weekly market is year-round, with the full market Fri–Sun and street-food-only Wed–Thu. |
+
+This brings the January indexed-title sample to **105 distinct titles**, with **76 exact-title matches and 29 title-level no-hits**. The sample is still not a 124-record export.
+
+### 18.1 Recurring-directory cross-checks not surfaced in the January indexed extract
+
+The following market series are in Roam's rolling directory and have current operator/council recurrence evidence, but a direct January page record was not surfaced in the indexed extracts checked so far. They are therefore **possible Roam January omissions**, not confirmed omissions: the search-index extract is incomplete, and some may have holiday or seasonal exceptions.
+
+| Series | Primary source and normal schedule | January 2027 note |
+|---|---|---|
+| Ealing Farmers' Market | London Farmers' Markets: every Saturday 09:00–13:00; returned to Leeland Road, W13 9HH. | Recurrence supports January Saturdays; confirm first-weekend/holiday operation. Roam's rolling directory has a stale temporary-location label for The Avenue. |
+| Archway Market | Islington Council: every Saturday 10:00–17:00 at Navigator Square. | Recurrence supports January Saturdays. |
+| Crystal Palace Food Market | Operator and Croydon Council: every Saturday 10:00–15:00 at Haynes Lane, SE19 3AP. | Recurrence supports January Saturdays. |
+| Lloyd Park Market | Waltham Forest Council: Saturday 10:00–16:00, with Sunday hot-food stalls only. | Recurrence supports January Saturdays; Sunday-only food stalls are a distinct schedule. |
+| Columbia Road Flower Market | Official market site: every Sunday 08:00–15:00, year-round. | January 3, 2027 is a Sunday, but the market's current holiday note says that date is still being checked with traders. Keep 3 January unconfirmed until organiser confirmation. |
+| Swiss Cottage Farmers' Market | London Farmers' Markets: every Wednesday 10:00–15:00 at Eton Avenue, NW3 3EU, weekly rain or shine. | Recurrence supports January Wednesdays; no January page record was surfaced in the extract. |
+
+Primary sources:
+- Balham: https://www.lfm.org.uk/markets/balham/
+- Bloomsbury: https://www.lfm.org.uk/markets/bloomsbury/
+- Canopy: https://canopymarket.co.uk/about/ ; https://www.kingscross.co.uk/the-canopy-market
+- Ealing: https://www.lfm.org.uk/markets/ealing/
+- Archway: https://www.islington.gov.uk/business/markets
+- Crystal Palace: https://www.crystalpalacefoodmarket.co.uk/ ; Croydon Council: https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market
+- Lloyd Park: https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market
+- Columbia Road: https://columbiaroad.info/flower-market/
+- Swiss Cottage: https://www.lfm.org.uk/markets/swiss-cottage/
+
+### 18.2 Updated extraction totals
+
+| Measure | Current result |
+|---|---:|
+| Roam January headline market count | 124 |
+| Distinct title strings surfaced in January indexed extracts | 105 |
+| Exact-title matches in benchmark research among those 105 | 76 |
+| No exact-title matches among those 105 | 29 |
+| Rolling-directory recurring series cross-referenced separately | 23 |
+| Possible recurring-series omissions not surfaced in January index | 6 |
+| Complete enumeration of the 124 January records | Not complete |
+
+The distinction remains important: 105 is a de-duplicated title sample from the indexed January content, not 105 of 124 individually verified event records. Repeated sessions, aliases, sub-markets and duplicate winter-market entries must still be resolved against the source's 124 count.
