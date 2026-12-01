@@ -296,3 +296,71 @@ Primary source URLs:
 | Full extraction of all 124 January records | Not complete |
 
 Next: continue querying/indexing the January source for market entries not in this 47-title sample, obtain individual Roam event-detail/source links where exposed, then reconcile all 12 months of 2027 and the remaining 12 comparator sites. Do not mark Roam's January extraction complete until the 124 source records (or a documented revised total) have been enumerated and deduplicated.
+
+
+## 12. Roam LDN January market extraction — batch 2 (1 December 2026)
+
+A second set of indexed extracts exposed additional recurring market titles in the January page's day-by-day sections. This takes the distinct title sample from 47 to **68**. The additional records are:
+
+| # | Additional Roam title | Exact-title match in benchmark document | Initial result |
+|---:|---|---|---|
+| 48 | Surrey Street Market | Yes | Existing research match. |
+| 49 | Tachbrook Street Market | Yes | Existing research match. |
+| 50 | The Blue Market | Yes | Existing research match. |
+| 51 | The Grove Market | Yes | Existing research match. |
+| 52 | The Mall Wood Green Market Hall | No | Candidate gap; Haringey Council strategy documents daily trading in 2024, but current operating status needs a fresh check. |
+| 53 | Watney Market | Yes | Existing research match. |
+| 54 | Walthamstow Market | Yes | Existing research match. |
+| 55 | Lymington Avenue Market | No | Candidate gap; Roam attributes the listing to Haringey Council, but the BID's 2024 page described a proposed programme and the council strategy labelled it planned. Current recurrence requires reconciliation. |
+| 56 | North Cross Road Market | Yes | Existing research match. |
+| 57 | Notting Hill Farmers' Market | No | Candidate gap; London Farmers' Markets confirms weekly Saturday series below. |
+| 58 | South Kensington Farmers' Market | Yes | Existing research match. |
+| 59 | Stepney City Farm Farmers Market | No | Candidate gap; farm operator confirms Saturday series below; published hours conflict between its pages. |
+| 60 | Stoke Newington Farmers' Market | Yes | Existing research match. |
+| 61 | Telegraph Hill Market | Yes | Existing research match. |
+| 62 | Tufnell Park Market | Yes | Existing research match. |
+| 63 | Twickenham Farmers' Market | Yes | Existing research match. |
+| 64 | West Green Market | No | Candidate gap; operator confirms first-Saturday monthly recurrence below. |
+| 65 | West Hampstead Farmers' Market | Yes | Existing research match. |
+| 66 | Wimbledon Farmers' Market | No | Candidate gap; London Farmers' Markets confirms weekly Saturday series below. |
+| 67 | Woodgrange Market | No | Candidate gap; Newham Council source verification still required. |
+| 68 | The Latin American Market at Liverpool Grove | No | Candidate gap; Southwark Council publishes January 2027 dated sessions below. |
+
+**Updated title-level comparison:** 46 of 68 surfaced title strings match exactly in the benchmark research document; 22 do not. These counts are not unique-market coverage metrics and do not imply that every session/series detail is complete.
+
+### 12.1 Primary verification of additional candidate series
+
+| Series | Primary evidence | 2027 interpretation | Status |
+|---|---|---|---|
+| Notting Hill Farmers' Market | London Farmers' Markets: Fox Primary School, Edge Street W8 7PP; every Saturday 10:00–14:00 | Recurring Saturday series; confirm holiday exceptions before treating 2 Jan as open. | Primary series verified; add to inventory. |
+| Wimbledon Farmers' Market | London Farmers' Markets: Wimbledon Park Primary School, Havana Road, SW19 8EJ; every Saturday 09:00–13:00 | Recurring Saturday series; confirm holiday exceptions before treating 2 Jan as open. | Primary series verified; add to inventory. |
+| Stepney City Farm Farmers Market | Farm operator says every Saturday on north drive, off Stepney Green. Dedicated market page says 10:00–16:00; events schedule says 10:00–15:00. | Recurring Saturday series; hours are contradictory and must be confirmed with operator. | Series verified; hours unresolved; add with time-confidence caveat. |
+| West Green Market | Operator says first Saturday of every month at Harris Primary School Playground, West Green Road, Tottenham, N15 3QR. Its upcoming-date widget failed to load in the inspected page. | January's first Saturday is 2 Jan 2027, but retain this as a recurrence-derived candidate session, not an individually published date. | Series verified; date/session awaits direct confirmation. |
+| The Latin American Market at Liverpool Grove / Elephant Passage | Southwark Council page identifies the public weekly community market at Liverpool Grove, SE17, and lists 2, 9, 16 and 23 January 2027 at 09:55–15:55, plus 30 January in its repeated date block. | Five Saturday sessions explicitly listed for January 2027. The page's general description says Saturdays 10:00–16:00; use its individual session times as the published session times and flag the minor discrepancy. | Primary 2027 dates verified; add series and five sessions. |
+
+Primary sources:
+- Notting Hill Farmers' Market: https://www.lfm.org.uk/markets/notting-hill/
+- Wimbledon Farmers' Market: https://www.lfm.org.uk/markets/wimbledon/
+- Stepney City Farm Farmers Market: https://stepneycityfarm.org/at-the-farm/farmers-market/ ; https://stepneycityfarm.org/at-the-farm/events/
+- West Green Market: https://westgreenmarket.com/
+- The Latin American Market at Liverpool Grove: https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove
+
+### 12.2 Haringey identity and freshness cautions
+
+The Roam January extracts include The Mall Wood Green Market Hall, Holcombe Market and Lymington Avenue Market. Haringey's 2024 market strategy records The Mall Wood Green Market Hall as a daily privately operated indoor retail market and Holcombe Market as daily Monday–Saturday retail units (not technically a market under market legislation). The same strategy labels Lymington Avenue as a planned/infrequent market. A Wood Green BID page also describes the proposed Lymington Avenue programme as a 2024 feasibility initiative, while Roam's current listing attributes an active Saturday market to Haringey Council. Keep these as three distinct records and resolve their current 2027 operating status before treating them as verified market sessions.
+
+Sources:
+- Haringey market strategy (official council committee papers): https://www.minutes.haringey.gov.uk/documents/s150559/Haringey%2BMarket%2BStrategy%2B-%2BFINAL-%2B110624.pdf
+- Wood Green BID Lymington Avenue page: https://woodgreenbid.co.uk/themes/events-and-marketing/lymington-avenue-market/
+
+### 12.3 Updated Roam January pilot totals
+
+| Measure | Batch 1 | After batch 2 |
+|---|---:|---:|
+| Distinct title strings surfaced in indexed extracts | 47 | 68 |
+| Exact-title matches in benchmark document | 33 | 46 |
+| No exact-title matches | 14 | 22 |
+| Candidate series primary-verified (excluding historical-only Haringey records) | 9 | 14 |
+| Complete enumeration of Roam's 124 January market-category listings | No | No |
+
+The second batch has identified five more series supported by current operator/council pages. It has also exposed that Roam's “124 markets” headline must not be assumed to mean 124 unique market venues. The full January record set still needs enumeration, alias resolution and session-by-session matching.
