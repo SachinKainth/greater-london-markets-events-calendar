@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThan(365);
     expect(dayRows.every(day => day.querySelector(".event"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(369);
+    expect(document.querySelectorAll(".event")).toHaveLength(382);
 
     const eventLabels = Array.from(document.querySelectorAll(".event"))
       .map(event => event.textContent);
@@ -83,6 +83,12 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("Southbank Centre Winter Light"))).toHaveLength(10);
     expect(eventLabels.filter(label => label.includes("Tilda Asiana Bridal Show London"))).toHaveLength(1);
     expect(eventLabels.filter(label => label.includes("London New Year's Day Parade"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Frock Me! Chelsea"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Frock Me! Kensington"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Frock Me! Victoria"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Card Market London"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Hugglets Winter BearFest & BLYTHE & friends"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("Independent Ceramics Market"))).toHaveLength(5);
     expect(eventLabels.some(label => label.includes("Local Makers Market"))).toBe(true);
     expect(eventLabels.some(label => label.includes("Art | Chiswick High Road"))).toBe(false);
     expect(eventLabels.some(label => label.includes("W4 Art & Design Winter Fair"))).toBe(false);
