@@ -1214,7 +1214,7 @@ Indexed English, German, French and Spanish March pages explicitly expose 5 furt
 - Maida Hill Market
 - South Woodford Market
 
-Cumulative 85 distinct title strings; arithmetic gap 23 against 108 reported market listings. March remains P. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/de/veranstaltungen/maerz/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ . South Woodford appears in the indexed 21 March section; exact organiser date not separately verified in this pass.
+Cumulative 84 distinct title strings; arithmetic gap 24 against 108 reported market listings. Count validated from the four title-only bullet blocks (44 + 25 + 10 + 5); narrative bullets excluded. March remains P. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/de/veranstaltungen/maerz/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ . South Woodford appears in the indexed 21 March section; exact organiser date not separately verified in this pass.
 
 - Camden Passage: Islington Council confirms Wednesday and Saturday 08:00–approximately 17:00, three constituent market areas. Do not equate with Camden Market. https://www.islington.gov.uk/business/markets/market-information-for-customers .
 - Swiss Cottage: London Farmers' Markets confirms Wednesday 10:00–15:00, Eton Avenue NW3 3EU; Camden's market directory separately describes general street trading and Friday antiques. Preserve venue/series distinction; recurrence evidence, not independently dated March editions. https://www.lfm.org.uk/markets/swiss-cottage/ ; https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=6iqymWC-32Q .
