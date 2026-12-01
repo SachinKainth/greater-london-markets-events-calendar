@@ -4099,3 +4099,11 @@ The German and French versions of Roam's January 2027 page expose additional fir
 - **Indoor and Outdoor Winter Market, Cygnet Square:** Roam's French January listing includes it for 2 January. Stallday lists 2 January as a scheduled date but currently shows zero traders, so keep provisional pending organiser confirmation. https://stallday.co.uk/markets/indoor-and-outdoor-winter-market
 
 The indexed January title sample is now 111 (80 exact-title matches, 31 no-exact-title matches). Ealing Farmers' Market, Columbia Road Flower Market, Swiss Cottage Farmers' Market and Kingston Christmas Market remain possible omissions from Roam's January indexed records; each has separate primary-source recurrence/date evidence. Lower Stable Street is a Roam false-positive January date range, and Cygnet Square is provisional due zero traders currently listed.
+
+
+## Roam January monthly-market verification — South Woodford and Kidbrooke (batch 10)
+
+- **South Woodford Market:** Roam's French January page lists Sunday 17 January 2027. Redbridge Council and Ace Events confirm the market runs on the third Sunday each month on George Lane, E18 1AY, 10:00–16:00. This title was not found in the existing research document and is added as a primary-verified market series. https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences ; https://www.aceeventsltd.co.uk/our-markets
+- **Kidbrooke Village Sunday Market:** Roam lists Sunday 24 January 2027. Royal Greenwich Council's current directory confirms the fourth Sunday of every month except December, 10:00–15:00 at Kidbrooke Village Centre, Elford Close, SE3 9FA, run by CC Events. Older GCDA and Berkeley pages say first Sunday; treat these as superseded/historical and use the current council directory for 2027. https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_sunday_market ; https://www.theproducersmarkets.co.uk/
+
+The January indexed-title sample is now 113 (81 exact-title matches, 32 no-exact-title matches). The Roam page headline remains 124 market listings, so the final 11-record difference still needs enumeration and duplicate/alias reconciliation.
