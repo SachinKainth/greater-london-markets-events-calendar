@@ -1221,3 +1221,19 @@ Cumulative 84 distinct title strings; arithmetic gap 24 against 108 reported mar
 - Brick Lane: Tower Hamlets Council confirms Sunday market, separate from the indoor vintage market. https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx .
 - Maida Hill: current Westminster licensing page accepts temporary applications for Fridays and Saturdays, older council page says Monday–Saturday. Licensing availability is not proof of visitor trading days. https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9 ; https://www.westminster.gov.uk/maida-hill-w9 .
 - Hall Place: venue first-Sunday rule projects 7 March but no individual March date or March Roam card was obtained. Saturday rule conflict remains. https://www.hallplace.org.uk/ ; https://www.hallplace.org.uk/opening-times/ . Searches for Twickenham, Chatsworth Road, Maltby Street and Westminster Bridge on current March pages did not expose cards. Do not count these based solely on other months or rolling directory.
+
+## 39. March market extraction — batch 5 (1 December 2026)
+
+Directly indexed English, French and Spanish March calendar excerpts expose 4 additional titles, deduplicated against the title-only blocks of sections 35–38. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ .
+
+- Twickenham Farmers' Market
+- Maltby Street Market
+- Chatsworth Road Market
+- Westminster Bridge Lunch Farmers' Market
+
+Cumulative 88 distinct title strings against the 108 headline market listings; arithmetic difference 20, not verified missing identities. March remains P.
+
+- Twickenham: London Farmers' Markets confirms weekly Saturdays 09:00–13:00, Holly Road car park, TW1 4HF, Richmond upon Thames. Westminster Bridge Lunch: same operator confirms Thursdays 10:00–15:00 at St Thomas' Hospital Gardens, SE1 7EP, physically Lambeth rather than Westminster despite Roam's neighbourhood label. Recurrence evidence only, not separately dated March editions. https://www.lfm.org.uk/markets-home/ ; https://www.lfm.org.uk/markets/twickenham/ .
+- Maltby Street: Roam presents Friday evening trading without a seasonal qualifier. Operator explicitly limits Fridays 17:30–21:00 to summer months; council gives weekend-only hours. Do not generate March Friday sessions or assume summer boundary dates. https://www.maltbystreetmarket.co.uk/welcome ; https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/maltby-street .
+- Chatsworth Road: current Hackney Council visitor page confirms Sundays 10:00–17:00, Lower Clapton E5 0LH. NMTF lists Easter Sunday and post-Christmas/New Year Sunday closures; Easter Sunday is 28 March 2027, so treat as exception candidate pending current council confirmation, not an assured trading date. https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market ; https://www.nmtf.co.uk/market-near-me/chatsworth-road-market .
+- Hall Place and Queen's Square Market still lack direct March card evidence in this pass; rolling market directory evidence is insufficient to increase the March count.
