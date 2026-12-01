@@ -4873,3 +4873,55 @@ Four new primary-confirmed exhibition runs retained separately from core market/
 ### Matrix checkpoint
 
 London Travel Geek February remains P. Major-events heading 36/36, conventions 2/2, exhibition openings 5/5, evening picks 20/20 scope-dispositioned; no complete all-site February inventory or independently verified extended performance inventory. Two newly counted core dated identities, 12 published programme days. Cumulative 282 missing core identities (153 standing, 129 dated), 500 published programme days. January 13/13 and February 4/13 explicit second-pass cells; overall 17/156; 82 P, 24 R, 50 N, zero C unchanged. No production edits, application tests or deployment. Next: Visit London February.
+
+## 122. Matrix-first: Visit London February 2027 (1 December 2026)
+
+Reviewed https://www.visitlondon.com/things-to-do/london-by-month/february (updated 13 November 2026). All 21 numbered recommendations dispositioned. Followed relevant leads from https://www.visitlondon.com/things-to-do/event/45089111-february-half-term-in-london and sampled https://www.visitlondon.com/things-to-do/event/7576330-valentine-s-day-in-london ; no claim of complete linked-guide or all-site inventory. Production annual and catalogue blobs unchanged from section 91.
+
+### Main editorial guide: 21/21
+
+| Row | Topic | Disposition |
+|---:|---|---|
+| 1 | Lunar New Year | Existing chinese-new-year-london, 7 Feb; separate Docklands festival below |
+| 2 | Kew Orchid Festival | Existing 6 Feb–14 Mar; editorial heading typo Orchard |
+| 3 | February half term | School holiday, not a single event; Imagine and NMM Lunar New Year already counted, additional festivals below |
+| 4 | Warner Bros Studio Tour | Leavesden, Hertfordshire, excluded |
+| 5 | Hop-on hop-off bus tour | Routine attraction |
+| 6 | LGBTQ+ History Month | Month-long theme, not 28 independently dated events; Out at Sea below |
+| 7 | Valentine's Day | Theme, not standalone event; individual dated public programmes only |
+| 8 | Hidden London Underground tours | Extended tours, individual sessions not reconciled |
+| 9 | Stonehenge and Bath | Outside Greater London |
+| 10 | ABBA Voyage | Extended ongoing performance |
+| 11 | Billy Elliot | Extended theatre 12 Feb–31 Jul per comparator |
+| 12 | KURIOS | Existing extended run through 28 Feb |
+| 13 | London Eye | Routine attraction |
+| 14 | Thames lunch cruise | Routine commercial tour |
+| 15 | John Proctor is the Villain | Existing extended theatre lead; comparator 2 Feb–24 Apr |
+| 16 | London Fashion Week | Corrected to 18–22 Feb in section 121; public programme pending |
+| 17 | Parks and green spaces | Routine open spaces |
+| 18 | Paradox Museum | Routine attraction |
+| 19 | Matilda | Extended ongoing theatre |
+| 20 | Bustronome | Routine commercial dining tour |
+| 21 | FRAMELESS | Routine immersive gallery; separate Nikon temporary run already recorded section 115 |
+
+Guide FAQ repeats 2026 wording and gives conflicting half-term dates 16–20 Feb; main guide and dedicated half-term page give 15–19 Feb. Do not publish school holidays as one event. Lunar New Year parade date already counted separately from lunar calendar date. Linked half-term guide still marks confirmed Kew and Imagine dates TBC; primary evidence controls. No 2026 restaurant offers or routinely open attractions promoted to dated events.
+
+### New core programme identities
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission / caveat | Primary |
+|---|---|---|---|---|---:|---|---|
+| docklands-lunar-new-year | London Museum Docklands Lunar New Year festival | Tower Hamlets | No.1 Warehouse West India Quay E14 4AL | 6–7 Feb | 2 | Free; some activities advance booking, others drop-in | https://www.londonmuseum.org.uk/whats-on/lucky-charms-craft-activity/ ; https://www.londonmuseum.org.uk/whats-on/ribbon-dance/ |
+| nmm-out-at-sea | Out at Sea family festival | Greenwich | National Maritime Museum | 20 Feb | 1 | Free; detailed programme and times pending | https://www.rmg.co.uk/whats-on/national-maritime-museum/out-sea |
+| london-bookshop-crawl | London Bookshop Crawl | Multiple boroughs | Participating bookshops and venues, including Kew, Chiswick, Peckham and central London | 12–14 Feb | 3 | Mixed prices, individual guided routes and sessions separately ticketed | https://www.bookshopcrawl.co.uk/lbsc ; https://www.bookshopcrawl.co.uk/london2026 |
+
+Docklands parent festival page https://www.londonmuseum.org.uk/whats-on/lunar-new-year/ still displays 2026 in retrieved snapshot. Explicit 2027 child programme pages establish both dates and shared festival identity; four activities include lucky charms, ribbon dance, animal masks and Nian storytelling. Group under one festival, not four new identities or eight days. Ribbon dance free advance tickets release 29 Jan at 10:00; other drop-ins subject to capacity. Exact overall hours remain pending. Distinct from NMM Lunar New Year on 13 Feb and central London celebration on 7 Feb, both counted section 106.
+
+Out at Sea date and free admission confirmed by museum; linked discovery through half-term and History Month theme, not an individually named recommendation in the main 21-item guide. Bookshop Crawl is supplemental discovery from targeted February thematic research, not proven Visit London membership. Its current 2027 programme confirms three-day public festival with book swaps, quizzes, and guided routes; Saturday 13 Feb Kew and Chiswick route 13:00–16:30, £18 general / £15 member, and Feminist Library book swap 13:30–15:30 pay-as-you-feel from £1. Retain as child sessions, not separate core identity/day increments. Do not assign entire multi-borough festival to one borough. Legacy URL london2026 currently explicitly displays 2027 dates.
+
+### Follow-up scope and holds
+
+National Maritime Museum Lunar New Year 13 Feb reconfirmed https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027 ; already counted. Imagine 10–20 Feb reconfirmed https://www.southbankcentre.co.uk/events/imagine/ ; already counted. Hampton Court half-term and Cutty Sark activity leads require actual dates before inclusion. Leadenhall, Borough and Greenwich pancake races mentioned in general annual guide but no exact 2027 organiser programme obtained; retain holds rather than copy Shrove Tuesday date. Guildhall already counted. Valentine's guide includes routine dining, tours, theatre, shops and parks; no full 64-item reconciliation claimed. Additional linked pages and extended session inventory remain open.
+
+### Matrix checkpoint
+
+Visit London February P retained; 21/21 main editorial recommendations dispositioned; additional targeted thematic leads assessed, not full linked-guide inventory. Three new core identities, six published programme days (two Docklands, one Out at Sea, three Bookshop Crawl). Cumulative 285 missing identities (153 standing, 132 dated), 506 published programme days. Initial discovery remains 156/156 investigated (82 P, 24 R, 50 N); explicit second-pass records 18/156, January 13/13 and February 5/13. Zero C; full parity not established. First-pass and second-pass progress are separate views of the same underlying 156-cell matrix; neither resets earlier findings. No production edits, application tests or deployment. Next: Time Out London February.
