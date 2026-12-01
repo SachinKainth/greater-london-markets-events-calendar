@@ -3966,3 +3966,26 @@ The first parity-audit sweep surfaced public 2027 events not previously named in
 - A series page may list only one of several sessions: Labyrinth on the Thames and BST Hyde Park require series-to-session modelling.
 - Alias handling matters: London Parade is the organiser's current name for the event often described as London's New Year's Day Parade.
 - These are competitor-discovered additions, not evidence that the wider 2027 inventory is complete. Continue the month-by-month and site-by-site audit.
+
+
+## Roam LDN January 2027 market parity — primary-source verification batch 1 (1 December 2026)
+
+Roam LDN's January 2027 calendar reports 124 market-category listings (snapshot 28 November 2026). Indexed extracts surfaced 47 distinct market title strings; 33 had exact-title matches in this benchmark document and 14 did not. This is a partial extraction sample, not a completed enumeration of all 124 records. The category count must not be interpreted as 124 unique market venues because recurring market series, sub-markets and dated sessions overlap.
+
+Nine Roam-discovered series absent by exact title from this document have been verified against primary operator/council/venue sources and should be added to the research inventory as recurring series (with New Year's Day/holiday sessions kept unconfirmed until published):
+
+| Series | Verified schedule / identity | Primary source |
+|---|---|---|
+| Alfies Antique Market (Roam alias: Alfies Antiques Market) | 13–25 Church Street, Marylebone; Tue–Sat 10:00–18:00 | https://alfiesantiques.com/contact-us/ |
+| Brixton Village / Market Row | Daily; Monday 08:00–18:00, Tue–Sun 08:00–23:30; individual units vary | https://www.wearebrixtonvillage.co.uk/plan-your-visit/ |
+| Camden Passage Market | Three market areas; principal days Wed and Sat; other days variable | https://www.islington.gov.uk/business/markets ; https://www.camdenpassageislington.co.uk/markets.html |
+| Deal Porter Square Market | 21 Surrey Quays Road, SE16 7AR; daily 10:00–20:00 | https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square |
+| Kelland Road Market | Plaistow E13; Tue, Thu, Fri, Sat 09:00–18:00 | https://www.newham.gov.uk/community-parks-leisure/newham-markets/9 |
+| Shepherd's Bush Market | Uxbridge Road, W12 8DF; Mon–Sat 09:00–18:00; generally closed bank holidays | https://shepherdsbushmarket.org/visiting/ |
+| Portobello Green Market (Roam subcategory: Vintage Market) | Fri–Sun 09:00–17:00; Friday vintage, Saturday fashion, Sunday flea | https://www.portobellofashionmarket.com/ |
+| Portobello Road Antiques Market | Saturday antiques/collectables sub-series within Portobello Road Market | https://visitportobello.com/antiques |
+| Old Spitalfields Thursday Antiques Market | Every Thursday 08:00–17:00, 80+ specialist stalls | https://www.oldspitalfieldsmarket.com/events/antiques-market |
+
+Additional exact-title candidates still needing current primary confirmation: Holcombe Market, Roman Road Square Market (keep distinct from Roman Road Market), Street Food Market at St James's Piccadilly and Strutton Ground Market. “Southbank Centre Winter Market 2026” appears to be an alias/duplicate of the existing Southbank Centre Winter Market series, with a reported run to 4 January 2027; verify the January tail against the organiser.
+
+The Roam monthly page and its date-filtered map are not a complete static export in the current rendered view. The January market-only map filter returned no event records in the text snapshot, while indexed extracts expose a partial set. Full 124-record enumeration remains outstanding. See the companion audit document docs/research/2027-competitor-event-parity-audit.md, section 11, for the title-level match table, extraction limitations and source register.
