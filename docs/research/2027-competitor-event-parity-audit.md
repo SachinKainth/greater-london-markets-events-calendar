@@ -4395,3 +4395,45 @@ Current flea-market category exposes two January cards (Greenwich and Barking), 
 ### Matrix checkpoint
 
 What's Going On January remains P; 18 targeted identities dispositioned, including four new core dated identities and four published programme days. Cumulative 272 missing identities (150 standing, 122 dated), 477 published programme days. Eighth cell with explicit second-pass record (8/156); 0 C, 82 P, 24 R, 50 N unchanged. Full rolling January inventory, unverified community leads and extended-stream session reconciliation remain outstanding. No production changes, tests or deployment. Next: The LDN Directory January.
+
+## 114. Matrix-first: The LDN Directory January 2027 (1 December 2026)
+
+Direct current snapshot https://theldndirectory.com/ reports 74 events, 33 administrative areas and zero free this month, but shows a loading featured event and no individual event cards in accessible text. Search-index snapshot (page header Sunday 22 November, crawl labelled last week) reports 61 live events, 47 free this month and exposes ten named cards, including five market identities. Repeated indexed featured/map/card titles are not separate events. No new 2027-only inventory exposed by site-restricted January searches. All ten distinct visible titles dispositioned below; neither 61 nor 74 is a January denominator. Interactive filters were not executed. Do not treat inaccessible records or zero displayed free events as evidence of an empty January calendar.
+
+### Five market identities — independent primary-source crosswalk
+
+| Comparator title | Comparator schedule | Primary / current corroboration | Ledger disposition |
+|---|---|---|---|
+| Crystal Palace Food Market | Sat 10–15, free | https://www.crystalpalacefoodmarket.co.uk/getting-there/ confirms normal weekly hours and Haynes Lane / Bedwardine Road SE19 3AP | Already counted crystal-palace-food; no individual January opening checked |
+| Brockley Market | Sat 10–14, free | https://lewisham.gov.uk/inmyarea/markets/catford-markets (published 4 Nov 2026) identifies market operator, Lewisham College car park, SE4 1UT and hours; https://www.visitlondon.com/things-to-do/place/38017566-brockley-market corroborates. Operator homepage https://www.brockleymarket.com/ retrieved but hours not exposed in text | Already counted brockley; no individually confirmed January date |
+| Walthamstow Market | Mon–Sat 08–17, free | https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market last updated 17 Nov 2026 explicitly gives Tue–Fri 08–17, Sat 08–17:30; closed Mon and Sun | Already counted walthamstow-traditional; reject Monday and correct Saturday closing time; distinct Sunday programmes |
+| Herne Hill Market | Sun 10–14, free | https://www.weareccfm.com/our-markets/herne-hill/ gives Sunday 10–16; https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading lists Sunday market | Already counted section 99; retain Railton Road and physical boundary caveat; vendor schedule below not date confirmation |
+| Netil Market | Sat 11–18, free | https://eatworkart.com/netil-market gives Mon/Tue/Sun 09–18, Wed–Sat 09–22, trader hours vary; 13–23 Westgate Street E8 3RL | Already counted section 100; reject Saturday-only venue schedule; no separate Saturday pop-up confirmed |
+
+All five market identities are existing missing-series findings, not covered production events. The three corrected schedules corroborate prior evidence, not three new discoveries. The comparator's free classification is not independently verified by all five operator pages; preserve price provenance instead of asserting every trader or session is free.
+
+Herne Hill trader https://wildco.co.uk/collection-points/venue/herne-hill-market/ displays 3, 10, 17, 24 and 31 Jan 2027, but also every Sunday through 2030, including Boxing Day in multiple years. This is a recurrence-generated supplier listing, not independently verified operator holiday openings; do not increment published programme-day count. Confirm exceptions with CCFM nearer January.
+
+### Remaining five visible comparator titles
+
+| Comparator title | Disposition | Independent evidence |
+|---|---|---|
+| Brentford Art Trail | Undated weekend card; no January edition established | https://www.creativemile.org/ explicitly confirms free LOVE Art Trail 13–14 Feb 2027, 11–17, already counted creative-mile-love; do not assume the undated card is this edition |
+| Bush Theatre Sunday Matinee | Generic extended theatre card; no named recurring January programme verified | https://www.bushtheatre.co.uk/whats-on/ lists named productions instead; retain distinct runs below, do not generate Sunday sessions from card |
+| Hackney Empire Comedy Night | Generic extended comedy card; no first-Friday January recurrence verified | https://www.hackneyempire.co.uk/events/empire-nights-with-lou-sanders confirms named 29 Jan event instead; not proven same series |
+| Life Drawing: Drop-In, Brixton | Hold identity, dates and venue | https://brixtonlifedrawing.com/ and organiser ticket profile https://www.eventbrite.co.uk/o/brixton-life-drawing-28906910783 describe classes, but generic comparator title/time/price not uniquely matched |
+| Screenprint Workshop, Peckham | Hold identity, dates and venue | Targeted search returned various paid printing classes, none established as the stated first-Saturday £55 session |
+
+### Independently confirmed related extended programme leads
+
+| Identity | Published run or date | Primary evidence / admission |
+|---|---|---|
+| Global Majority | Through 16 Jan, Bush Theatre main space | https://www.bushtheatre.co.uk/event/global-majority/ ; run not a daily session schedule |
+| Ripples | 21 Jan–27 Feb, Bush Theatre studio | https://www.bushtheatre.co.uk/event/ripples/ ; individual sessions to reconcile |
+| Empire Nights with Lou Sanders | 29 Jan 20:00, Hackney Empire | https://www.hackneyempire.co.uk/events/empire-nights-with-lou-sanders ; £17.50–30 base, £1.50 booking fee online/phone and £2 restoration levy; 16+ guidance |
+
+These three venue-confirmed extended leads are not proven matches to the generic comparator cards and are not added to the core market/fair ledger or programme-day total. No assumed monthly comedy or weekly theatre schedule.
+
+### Matrix checkpoint
+
+The LDN Directory January remains P. All ten distinct visible indexed titles dispositioned (5 existing missing standing market identities, 1 undated art trail with already-counted February lead, 2 generic extended venue leads, 2 unresolved workshop leads); three separately named extended venue programmes tracked. Full dynamic card inventory and date/borough filter results remain inaccessible in this retrieval. No January denominator, no new counted core identities or days. Ninth explicit second-pass cell (9/156), January 9/13; 0 C, 82 P, 24 R, 50 N unchanged. Cumulative 272 missing core identities (150 standing, 122 dated), 477 published programme days. No production changes, tests or deployment. Next: On In London January.
