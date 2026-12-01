@@ -5088,3 +5088,45 @@ These are independent venue/organiser discoveries, not demonstrated matches to g
 ### Matrix checkpoint
 
 The LDN Directory February remains P. Ten previously observed titles reassessed at identity/scope level; source-month inventory inaccessible. One new exhibition run, related activities and four named Hackney Empire extended programmes recorded separately; existing Ripples enriched. First pass 156/156 (82 P, 24 R, 50 N), second-pass records 22/156 (January 13/13, February 9/13), zero fully reconciled cells. Cumulative 290 missing core identities (156 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: On In London February.
+
+## 127. Matrix-first: On In London February 2027 (1 December 2026)
+
+Retain the source distinction established in section 115: the matrix source is https://www.oninlondon.com/events, not the separate editorial archive https://onin.london/. Current category overview reports 5,043 events across 18 categories (previously 5,232). The Markets page still shows the identical 19 LFM cards dated 2–6 December 2026, all mapped in section 115. No February market-card denominator or newly missing standing identity found. No inference of February dates from December cards.
+
+### Direct aggregator category snapshots and February leads
+
+| Surface | Visible snapshot / disposition |
+|---|---|
+| Markets | 19/19 standing identities already mapped; December cards only |
+| Festivals | 15 visible cards, none dated February; December and March–May cards; includes misclassified December markets |
+| Art and exhibitions | 57 displayed versus 112 on category overview; no February text retrieved |
+| Seasonal | 60 displayed versus 178 on overview; no February text retrieved |
+| Community | 60 displayed; stale snapshot, no February text retrieved |
+| Food and drink | 60 displayed versus 111 overview; December–January only |
+| Family | 58 displayed; three February cards assessed below |
+| Networking | 14 displayed; Data Centre Expo Global 3 Feb and Business Revival Series 23 Feb, both trade/professional scope, not public consumer fairs |
+| Sport | 56 indexed cards; West Ham–Millwall 20 Feb extended sports fixture lead, not independently verified here; Ignite Wrestling at Furzefield Leisure Centre, Potters Bar, outside Greater London |
+
+Category pages are rolling/capped and counts vary by snapshot. Sources: https://www.oninlondon.com/events/markets ; https://www.oninlondon.com/events/festivals ; https://www.oninlondon.com/events/art-and-exhibitions ; https://www.oninlondon.com/events/seasonal ; https://www.oninlondon.com/events/community ; https://www.oninlondon.com/events/food-and-drink ; https://www.oninlondon.com/events/family ; https://www.oninlondon.com/events/networking ; https://www.oninlondon.com/events/sport .
+
+Family cards: Coram PACEY childcare conference (6 Feb) professional; Hunterian Museum school workshop (9 Feb) school-group scope; Time Travel Tots sensory storytelling (12 Feb 10:15–11:00, National Archives, Kew) public family workshop lead. Individual comparator card https://www.oninlondon.com/event/7cf028e6-c3f9-49bd-8852-efb4554b7b4d corroborated by https://www.ianvisits.co.uk/calendar/time-travel-tots-sensory-storytelling-0-2s-12-436990/ ; organiser https://www.nationalarchives.gov.uk/whats-on/events/time-travel-tots-sensory/ confirms programme and two age-specific sessions, but exact February second-session availability and date not independently exposed in retrieved primary text. Hold as extended family activity, not a newly counted core identity.
+
+### Supplemental editorial-domain verification
+
+| Programme | Disposition / primary evidence |
+|---|---|
+| Ronnie Wood: The Jimi Hendrix Portraits | Existing exhibition lead enriched: through 11 Apr 2027, included in general admission, Wed–Sun 10–17 last entry 16. Museum event page states 29 Sep 2026 opening but press release states public opening 30 Sep; retain conflict, no inferred Tuesday access. https://handelhendrix.org/events/ronnie-wood-the-jimi-hendrix-portraits ; https://handelhendrix.org/press-release/press-release-ronnie-wood |
+| Hallelujah House | Existing exhibition, through 14 Mar; reconfirmed https://handelhendrix.org/whats-on |
+| Hendrix in London | Museum permanent exhibition, not separate dated core event; https://handelhendrix.org/discover/explore-the-museum |
+| Pirates of the Caribbean immersive adventure | Existing extended programme, official Disney booking confirms 16 Feb opening; Visit Greenwich lists 18 Feb–25 Apr, and prior section 83 verified extension through 6 Jun. Do not replace extended run with stale shorter tourism listing or infer daily sessions. https://www.disneytickets.co.uk/secret-cinema-pirates-of-the-caribbean-tickets/group-enquiry ; https://www.visitgreenwich.org.uk/whats-on/secret-cinema-presents-disneys-pirates-of-the-caribbean-the-immersive-adventure-p2655181 |
+| Line of Duty: Operation Echo | Existing extended experience; official https://lineofdutyexperience.com/ confirms seven-day self-guided format, 2–8 players, 2–3 hours, minimum 16, step-free and dog-friendly options. Start location withheld; exact first available dates not exposed. Comparator dates from 26 Jan presale / 2 Feb general booking not independently session-verified. |
+| Comedy vs AI: Garrett Millerick's I, Robot | Existing lead; comparator 27 Feb 19:00, venue https://www.rigb.org/whats-on/comedy-vs-ai-garrett-millericks-i-robot confirms identity but not independently retrieved exact February date |
+| Coal Drops Inn | Temporary hospitality venue through mid-February, not independently evidenced market or standalone dated festival. https://onin.london/coal-drops-inn/ |
+| Love and Other Terrors | 9 Feb performance in Brighton; exclude outside Greater London. https://onin.london/66009-2/ |
+| Liquid Dreams Beer Festival and Eat Club Hackney | Retrieved February 2026 articles, no 2027 confirmation; do not project recurrence. https://onin.london/liquid-dreams-beer-festival-returns-to-the-mall-tavern-for-2026-featuring-over-100-beers-from-50-independent-breweries-across-the-uk-and-the-world/ ; https://onin.london/eat-club-hackney-food-festival/ |
+
+Editorial discoveries are not proven direct aggregator memberships. No new core identities or published core programme days; exhibition and extended evidence enriched, not double-counted.
+
+### Matrix checkpoint
+
+On In London February remains P. Nine category snapshots inspected, seven visible February cards dispositioned across family/networking/sport; 19 standing market cards already mapped. No complete target-month denominator or session inventory. First pass 156/156 (82 P, 24 R, 50 N); explicit second-pass records 23/156 (January 13/13, February 10/13); zero fully reconciled cells. Cumulative 290 missing core identities (156 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: AskGreaterLondon February.
