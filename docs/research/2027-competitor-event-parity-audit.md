@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | — | — | — | — | — | — | — | — | — | — | — |
+| Roam LDN | P | P | — | — | — | — | — | — | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -926,3 +926,39 @@ Source: https://antiquesfairmap.co.uk/area/london/ (10 series; all labelled not 
 | Old Spitalfields Thursday antiques and vintage | Thursdays 08–18, operator hours need reconciliation |
 
 Directory enumeration complete, actual production data and dated-session verification outstanding. Do not treat unannounced months as empty.
+
+
+## 28. Roam February — first extraction batch
+
+English rendered snapshot 19 November: 519 events, 111 markets. English indexed snapshot: 526 events, 112 markets. French dated 28 November: 668 events, 112 markets, 69 exhibitions. Use 112 as newer headline denominator, not as verified unique identities. Sources: https://roamldn.com/events/february/ and https://roamldn.com/fr/evenements/fevrier/.
+
+Indexed English text explicitly names 26 market titles in this batch, all already encountered in January (normalise curly apostrophes). This is title overlap only, not date validation.
+
+- Alfies Antiques Market
+- Borough Market
+- Chapel Market
+- East Street Market
+- Balham Farmers' Market
+- Broadway Market
+- Brockley Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Telegraph Hill Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- West Green Market
+- West Hampstead Farmers' Market
+- Wimbledon Farmers' Market
+- Woodgrange Market
+- Marylebone Farmers' Market
+- Myddleton Road Market
+- Petticoat Lane Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Ridley Road Sunday Collective
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+
+Rendered day-by-day text hides recurring cards. Indexed excerpts expose some but not all. Remaining arithmetic gap 86; not necessarily unique missing titles. Separate discovery lead: Pollock’s Toy Museum Pop-Up, Croydon, 11–16, exact February date and organiser confirmation pending. Roam February status P. Exhibition and festival extraction remains open.
