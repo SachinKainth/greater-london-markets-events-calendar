@@ -903,7 +903,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
 | Stallday | P | P | P | P | P | P | P | P | P | P | P | P |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
-| Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
+| Visit London | P | P | P | P | P | P | P | P | P | P | P | N |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
 | OnToday Greater London | P | — | — | — | — | — | — | — | — | — | — | — |
 | In London Today | N | — | — | — | — | — | — | — | — | — | — | — |
@@ -3188,3 +3188,41 @@ Sources and verification:
 Seasonal markets: Time Out Christmas market articles are 2026 editions, some extending into January 2027: Kingston and Leicester Square until 3 Jan, Southbank Winter Market until 3 Jan. Verify individual end dates and prior coverage; not evidence for winter 2027/28. https://www.timeout.com/london/news/christmas-market-opening-dates-2026-110626 ; https://www.timeout.com/london/things-to-do/leicester-square-christmas-market ; https://www.timeout.com/london/things-to-do/southbank-centre-winter-market . King's Cross article overall seasonal end 3 Jan does not imply all constituent market sessions run to that date. https://www.timeout.com/london/things-to-do/kings-cross-at-christmas .
 
 February–December Time Out cells advance to P on dated programme evidence (November/December principally long-running exhibitions, not dedicated seasonal market inventory). January remains P. This is a preliminary cross-month programme pass, not a month-by-month complete source extraction. Dedicated market, seasonal and entertainment categories plus primary and production matching remain outstanding. Overall 71 P, 24 R, 17 N, 44 pending, 0 C; 112/156 investigated to some degree. No production data changed. Next: Time Out targeted festival/market follow-up and Visit London month guides February onward.
+
+## 85. Time Out — festival and seasonal-market follow-up (1 December 2026)
+
+Time Out article https://www.timeout.com/london/news/great-exhibition-road-south-asia-arts-festival-june-2027-102126 describes the collaboration between Great Exhibition Road Festival and Serendipity Arts. Independently verified the distinct programme dates:
+- Great Exhibition Road Festival: 19–20 June 2027, South Kensington, free public programme, 12:00–18:00 daily. https://www.greatexhibitionroadfestival.co.uk/ ; https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/
+- Serendipity Arts Festival London: 19–27 June 2027, South Kensington, multi-venue cultural programme. https://serendipityarts.org/serendipity-arts-festival-london-2027 . Related but not a duplicate of the two-day Great Exhibition Road programme.
+
+Time Out Christmas market roundups https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london and https://www.timeout.com/london/news/christmas-market-opening-dates-2026-110626 remain about 2026/27 season. Do not promote their 2026 dates into November or December 2027. The planned Time Out Market Piccadilly opens in 2028 (https://www.timeout.com/london/news/time-out-market-london-piccadilly-080626), excluded from 2027. No new complete monthly market extraction; statuses unchanged.
+
+## 86. Visit London — February–December guides and primary date verification (1 December 2026)
+
+Source surfaces: https://www.visitlondon.com/things-to-do/london-by-month plus individual pages ending /february, /march, /april, /may, /june, /july, /august, /september, /october, /november, /december; https://www.visitlondon.com/things-to-do/whats-on/special-events/london-events-calendar and https://www.visitlondon.com/things-to-do/whats-on/special-events . February–October guides have 2027 headings, November/December still 2026. August's heading says 2027 but standfirst says 2026: validate each event year. Annual calendar has mixed-year entries and conflicting dates, not a single consistent 2027 dataset. Targeted extraction of dated core and extended leads, not full enumeration.
+
+| Event | 2027 dates | Verification and scope |
+|---|---|---|
+| Kew Orchid Festival | 6 Feb–14 Mar | Kew Gardens; primary https://www.kew.org/kew-gardens/whats-on/orchids ; comparator February/March |
+| Orchids After Hours | 12–13, 19–20, 26–27 Feb | Supplemental primary related programme https://www.kew.org/kew-gardens/whats-on/orchids-after-hours ; six evenings, separate tickets, not assumed comparator listing |
+| Hackney Flea Market | 3–4 Apr | Operator https://hackneyfleamarket.com/?page=2 confirms dates and hours 10–17; precise venue identity check needed before publication |
+| London Games Festival | 12–19 Apr | https://festival.games.london/ ; separate public and trade sessions, individual admission eligibility to reconcile |
+| Brick Lane Jazz Festival | 22–25 Apr | Truman Brewery and surrounding venues; https://www.bricklanejazzfestival.com/ ; extended music |
+| RHS Chelsea Flower Show | 18–22 May | Royal Hospital Chelsea; https://www.rhs.org.uk/shows-events/news/rhs-shows-2027 ; public versus members-only days still to check |
+| Pride in London | 3 Jul | Organiser https://prideinlondon.org/ and https://events.prideinlondon.org/parade2027/rta confirm date; route details subject to update |
+| London Design Festival | 18–26 Sep | Organiser https://londondesignfestival.com/ confirms anniversary edition; individual programme pending |
+| EFG London Jazz Festival | 12–21 Nov | Organiser indexed homepage https://efglondonjazzfestival.org.uk/ confirms date, direct crawling restricted; annual comparator still lists 13–22 Nov 2026. Extended music |
+
+Further comparator leads by month, awaiting individual primary-source verification (not publishable as confirmed):
+- Feb: Lunar New Year celebrations on 7 Feb per month guide, annual calendar 6–20 Feb and special-events page exact date TBC. Distinguish lunar date from parade. London Fashion Week 19–23 Feb per month guide, annual calendar TBC; Pancake Day 9 Feb, individual market races not confirmed.
+- Mar: St Patrick's Day parade date not confirmed (annual page 15 Mar without year); Tri Design Festival TBC; Easter weekend 26–29 Mar, not an individual event. Annual calendar misplaces Good Friday Passion of Jesus under April, so verify separately.
+- Apr/May: Hampton Court Tulip Festival comparator 11 Apr–5 May conflicts with organiser's predicted peak flowering 3–18 Apr (https://hrp-prd-tm.trafficmanager.net/hampton-court-palace/whats-on/tulip-festival/). Do not equate bloom forecasts with public festival operating dates; resolve. Vaisakhi 17 Apr and Eid on the Square 22 May listed in annual calendar; City Hall confirmation outstanding. St George's Day 19 Apr listed without year. Multitudes 22 Apr–2 May, London Craft Week, Cross the Tracks 30 May.
+- Jun: Trooping the Colour 12 Jun per summer guide but special-events page TBC; separate exact ceremonial dates from public tickets. Meltdown already verified. 
+- Jul: Rathayatra 24 Jul per annual calendar, organiser verification outstanding. Proms date span conflict: annual calendar 16 Jul–1 Sep, summer guide 16 Jul–11 Sep. Do not adopt either end date without organiser confirmation.
+- Aug: Notting Hill Carnival 28–30 Aug per comparator; individual day and primary confirmation outstanding; Greenwich+Docklands International Festival Aug/Sep dates pending, All Points East dates to verify.
+- Sep: Totally Thames 1–30 Sep and Black on the Square 4 Sep comparator dates; primary confirmation pending. Open House Festival, Great River Race, CelebrASIA, Fashion Week dates TBC.
+- Oct: BFI London Film Festival 6–17 Oct from updated month guide; annual guide TBC, retrieved BFI programme still 2026. Frieze London and Masters dates TBC. Diwali in Trafalgar Square 29 Oct comparator-only; do not confuse religious festival date with public square programme. Black History Month is a programme umbrella, not a single bookable event.
+- Nov: dedicated month guide and annual calendar carry 2026 Lord Mayor's Show, Remembrance and fireworks details; only the Jazz Festival edition independently advanced to 2027 here. 
+- Dec: month guide still 2026; annual calendar's Christmas tree switch-on and Chanukah Menorah dates lack explicit year, no 2027 December programme established in this pass. Do not roll forward 2026 events. Exclude Warner Bros Studio Tour in Hertfordshire even when marketed as London. Generic holiday dates, restaurants and standard attraction opening hours are not dated public events.
+
+February–November P (November based on comparator annual series lead independently updated to 2027); December N (no dated target-year inventory in inspected guide; not zero events). Visit London all 12 cells investigated to some degree. Overall 81 P, 24 R, 18 N, 33 pending, 0 C; 123/156 investigated to some degree. No production data changed; detailed per-event reconciliation and remaining source extraction outstanding. Next AskGreaterLondon, OnToday Greater London, In London Today (11 outstanding months each).
