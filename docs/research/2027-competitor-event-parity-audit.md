@@ -5779,3 +5779,175 @@ Homepage https://www.inlondontoday.com/ is daily 1 Dec snapshot. Indexed map res
 ### April parallel-batch checkpoint
 
 All 13 April cells have targeted second-pass records, not exhaustive reconciliations. January–April 13/13 each, 52/156 (33.3%), remaining 104. Initial discovery 156/156; cumulative 85 P, 24 R, 47 N, 0 C (In London Today April advances N to P). One new dated core identity, one published programme day: 301 missing core identities (157 standing, 144 dated), 555 published missing programme days, subject to production baseline recheck. Roam 99/110 observed titles, 11 arithmetic difference; restricted/dynamic inventories, unverified market dates, linked guides and extended session data remain. No production edits or application tests. Next: May batch, all 13 sources.
+
+## 156–157. Matrix-first: May Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Targeted batch, not exhaustive monthly extraction. Reopened https://antiquesfairmap.co.uk/area/london/ (10 entries) and https://www.lfm.org.uk/markets-home/ (19 entries). Reuse 28 distinct identity crosswalk (one shared Marylebone identity). No changed directory identity observed.
+
+| Antiques Fair Map identity | May disposition using prior published programme |
+|---|---|
+| Wimbledon Homes & Antiques Fair | 2 May, existing ledger; see earlier organiser checks |
+| Crook Log Antique & Collectors Fair | 9 May, existing ledger |
+| Hackney Flea Market | Recheck detailed May programme; no new date counted |
+| Giant London Flea | No May edition established in reviewed evidence |
+| Big South London Flea | No May edition established in reviewed evidence |
+| Peckham Salvage Yard | No May edition established in reviewed evidence |
+| Walthamstow Flea Market | Previously recorded July/October editions; May not independently established |
+| Marylebone Farmers' Market | Projected Sundays 2,9,16,23,30 |
+| Greenwich Market | 31 projected daily openings; exceptions not checked |
+| Old Spitalfields Thursday Antiques | Projected Thursdays 6,13,20,27 |
+
+LFM rule projections: 5 Saturdays × 9 identities = 45; 5 Sundays × 7 = 35; 4 Wednesdays × 2 = 8; 4 Thursdays × 2 = 8; total 96 projected occurrences, not published individually confirmed sessions. Bank-holiday and other exceptions pending. Both R retained; no new counts.
+
+## 158. Matrix-first: Roam LDN May 2027
+
+Spanish rendered page https://roamldn.com/es/eventos/mayo/ gives 481 total / 109 markets, updated 28 November; prior English index 353/108. Recomputed 81 titles from sections 46–48; indexed May excerpts explicitly add Woodgrange Market and Wood Street Indoor Market, both known identities. Rendered page lacks recurring cards, so indexed title evidence is distinct from live inventory. No other addition inferred from the rolling market directory.
+
+| # | Comparator title | Canonical key | Disposition |
+|---:|---|---|---|
+| 1 | Acton Market | acton-general | Existing missing ledger |
+| 2 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 3 | Borough Market | borough-market | Existing missing ledger |
+| 4 | Grand Designs Live | grand-designs-live | Existing consumer exhibition; market category mismatch |
+| 5 | Victoria Park Market | victoria-park | Existing missing ledger |
+| 6 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 7 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 8 | Brockley Market | brockley | Existing missing ledger |
+| 9 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 10 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 11 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 12 | Bromley Charter Market | bromley-charter | Existing missing ledger |
+| 13 | Camden Market | camden-market | Existing missing ledger |
+| 14 | Camden Passage Market | camden-passage | Existing missing ledger |
+| 15 | Catford Market | catford | Existing missing ledger |
+| 16 | Chapel Market | chapel | Existing missing ledger |
+| 17 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 18 | Church Street Market | church-street | Existing missing ledger |
+| 19 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 20 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 21 | Deptford Market | deptford | Existing missing ledger |
+| 22 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 23 | East Street Market | east-street | Existing missing ledger |
+| 24 | Enfield Market | enfield | Existing missing ledger |
+| 25 | Fulham Farmers' Market | fulham-farmers | Existing missing ledger |
+| 26 | Lloyd Park Saturday Market | lloyd-park | Existing missing ledger |
+| 27 | Lymington Avenue Market | HOLD | Held |
+| 28 | Maida Hill Market | maida-hill | Existing missing ledger |
+| 29 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 30 | Nag's Head Indoor Market | nags-head-indoor | Existing missing ledger |
+| 31 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 32 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 33 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 34 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 35 | Pilgrim's Way Market | pilgrims-way | Existing missing ledger |
+| 36 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 37 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 38 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 39 | Portobello Road Market | portobello-road | Existing missing ledger |
+| 40 | Queen's Market | queens-market | Existing missing ledger |
+| 41 | Queen's Square Market | queens-square | Existing missing ledger |
+| 42 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 43 | Roman Road Market | roman-road | Existing missing ledger |
+| 44 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 45 | Romford Market | romford | Existing missing ledger |
+| 46 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 47 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 48 | Shepherd's Bush Market | shepherds-bush | Existing missing ledger |
+| 49 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 50 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 51 | Stoke Newington Farmers' Market | stoke-newington-farmers | Existing missing ledger |
+| 52 | Stratford Indoor Market | stratford-indoor | Existing missing ledger |
+| 53 | Stratford Outdoor Market | stratford-outdoor | Existing missing ledger |
+| 54 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 55 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 56 | Telegraph Hill Market | telegraph-hill | Existing missing ledger |
+| 57 | The Blue Market | blue-market | Existing missing ledger |
+| 58 | The Grove Market | the-grove | Existing missing ledger |
+| 59 | The Mall Wood Green Market Hall | HOLD | Held |
+| 60 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 61 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 62 | Walthamstow Market | walthamstow-traditional | Existing missing ledger |
+| 63 | Watney Market | watney | Existing missing ledger |
+| 64 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 65 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 66 | Horniman Market | horniman | Existing missing ledger |
+| 67 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+| 68 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 69 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 70 | Queen's Sunday Market | queens-sunday | Existing missing ledger |
+| 71 | Queens Park Farmers' Market | LFM-Queens-Park | Existing missing ledger |
+| 72 | Ridley Road Sunday Collective | ridley-road-sunday | Existing missing ledger |
+| 73 | Stroud Green Market | stroud-green | Existing missing ledger |
+| 74 | Alfies Antiques Market | alfies | Existing missing ledger |
+| 75 | Archway Market | archway | Existing missing ledger |
+| 76 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 77 | Barking Market | barking | Existing missing ledger |
+| 78 | Kelland Road Market | kelland-road | Existing missing ledger |
+| 79 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 80 | West Green Market | west-green | Existing missing ledger |
+| 81 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 82 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 83 | Wood Street Indoor Market | wood-street-indoor | Existing missing ledger |
+
+83 observed title strings, 26 arithmetic difference against 109 headline listings. Not a verified unique-identity denominator. All 83 crosswalked, including aliases and existing holds. P retained. Grand Designs Live and Eid on the Square already counted. Dulwich Festival is a previously recorded lead, now promoted into counted missing ledger after refreshed primary evidence. Organiser's homepage still refers to 2026; use specifically updated Artists' Open House page.
+
+| Ledger key | Identity | Borough | Venue | Published dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| dulwich-festival | Dulwich Festival | Southwark and surrounding locations; exact venue list pending | Multi-venue | 7–16 May 2027 | 10 | Individual event prices pending | https://dulwichfestival.co.uk/artists-open-house/ |
+
+Organiser explicitly identifies four open-house dates, 8–9 and 15–16 May, 11–18. These are child programme days within the ten-day festival envelope, not four additional days. Full venue and fair listings pending. Comparator https://roamldn.com/events/dulwich-festival/ corroborates. London Craft Week 10–16 May appears in Visit London but organiser's homepage https://londoncraftweek.com/ does not establish dates in retrieved evidence; keep provisional. Future Icons Selects already counted separately.
+
+## 159. Matrix-first: London Travel Geek May 2027
+
+Dedicated https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-may/ inaccessible. Alternative https://www.londontravelgeek.co.uk/articles/london-music-festivals-2027/ identifies GALA 28–30 May, Field Day 29 May, Cross the Tracks 30 May and City Splash 31 May; extended music stream, no core increments or individual ticket verification. Conventions guide https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ identifies Ceramic Art London 6–9 May, existing counted entry (public vs preview distinction retained). No full May headline or evening panel extraction. P retained.
+
+## 160. Matrix-first: Visit London May 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/may dated 6 November. Targeted review of main recommendations and bank holiday themes, not a full linked-guide inventory. Chelsea Flower Show, Affordable Art Fair Hampstead, Grand Designs Live and Firsts rare book fair previously counted or present in production. Firsts organiser https://www.firstslondon.com/about/general-information reconfirms 20–23 May. London Craft Week held as above; Lord Mayor's balloon regatta and Open Air Theatre TBC in guide. Warner Bros tour outside Greater London; Traitors extended theatre, GALA and Cross the Tracks extended music. Half-term 31 May–4 June calendar theme rather than standalone event.
+
+Supplemental community fair search reconfirmed Richmond May Fair 8 May https://www.richmondmayfair.co.uk/ (already counted with craft fair), Wimbledon Art Fair 13–16 May https://www.wimbledonartfair.com/ (already counted), and uncovered a previously uncounted benchmark lead:
+
+| Ledger key | Identity | Borough | Venue | Published date | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| danish-fair-st-katharines | Danish Fair | Camden | Danish Church, 4 St Katharine's Precinct NW1 4HH | 22 May 2027 | 1 | Price and general opening hours pending | https://www.danskekirke.org/en/cultural-house/danish-fair |
+
+Organiser confirms date, public market stalls, handicrafts, antiques, food and family activities. Raffle draw at 16:30 does not establish general closing time. Historic England https://historicengland.org.uk/listing/the-list/list-entry/1245872 confirms borough. Supplemental primary discovery, not demonstrated direct Visit London membership. Previously in broader benchmark, not counted parity ledger. P retained.
+
+## 161. Matrix-first: Time Out London May 2027
+
+Dedicated https://www.timeout.com/london/london-events-in-may inaccessible. Targeted current articles https://www.timeout.com/london/news/field-day-2027-headliners-fakemink-overmono-tickets-prices-112426 and https://www.timeout.com/london/news/loyle-carner-cross-the-tracks-2027-tickets-prices-guide-112426 confirm comparator leads 29 and 30 May; extended music, not newly counted core events. Reuse previously recorded standing market identities, no fresh complete market-session crosswalk. P retained.
+
+## 162. Matrix-first: Stallday May 2027
+
+https://stallday.co.uk/vintage-markets retrieved; targeted May records include Decorative Antiques & Textiles Fair 11–16 May (already scheduled in production) and Adams annual schedule (existing). Recurring market cards not independently verified dated occurrences. No full May denominator, no roster copied. P retained.
+
+## 163. Matrix-first: What's Going On May 2027
+
+https://whatsgoingon.london/browse/events/may returned old crawl with all category counts zero. Snapshot is not proof no May events exist. Targeted domain-restricted fair searches did not expose new reliably dated entries. Prior crosswalk reused, no invented session dates. P retained from first pass; current evidence limitation recorded.
+
+## 164. Matrix-first: The LDN Directory May 2027
+
+https://theldndirectory.com/ shows 74 site-wide events, zero free this month and loading featured event. No month-specific card inventory extracted. No new dates from targeted query. N retained.
+
+## 165. Matrix-first: On In London May 2027
+
+https://www.oninlondon.com/events/festivals exposes Incineration Festival 8 May, organiser https://incinerationfest.com/faq and venue https://www.roundhouse.org.uk/whats-on/incineration-festival-2027/ independently confirm five Camden venues, one wristband, one-day music festival. Separate extended programme, not core market; exact ticket tariff pending. Other category and editorial inventories not exhaustively reviewed. P retained.
+
+## 166. Matrix-first: AskGreaterLondon May 2027
+
+Indexed https://www.askgreaterlondon.co.uk/events shows December current-day cards, including previously crosswalked Smithfield, Apple Market, Jubilee Market and South Harrow. Direct retrieval times out. No reliable May-specific inventory surfaced. Prior geographic and API limitations retained; API not re-tested. N retained.
+
+## 167. Matrix-first: OnToday Greater London May 2027
+
+Both https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 retrieved and searched for May 2027; no matching date text. No all-category monthly inventory. N retained.
+
+## 168. Matrix-first: In London Today May 2027
+
+Homepage https://www.inlondontoday.com/ remains December daily guide, but several exhibition records explicitly extend into May. Two primary checks:
+- Arcadia by John Akomfrah, Natural History Museum, free, until 3 May 2027, https://www.nhm.ac.uk/visit/exhibitions/arcadia.html . Start date not verified here.
+- Constantinople to Istanbul: One City, Two Empires, V&A South Kensington, existing candidate now primary-confirmed closing 9 May; weekday £25 / weekend £27, https://www.vam.ac.uk/exhibitions/constantinople-to-istanbul-one-city-two-empires . Opening date remains comparator-reported.
+Julio Le Parc through 3 May and Beyond the Streets through 5 May existing comparator leads; no new primary check. Exhibition stream only; N advances to P based on primary carryover evidence.
+
+### May batch checkpoint
+
+65/156 second-pass investigations recorded (41.7%), January–May all 13 each; 91 remaining. Initial discovery 156/156, cumulative 86 P, 24 R, 46 N, 0 C. Two newly counted core dated identities, 11 published programme days: 303 missing core identities (157 standing, 146 dated), 566 published missing programme days. Rechecked production annual and catalogue blob SHAs 53537f658d4518c32e303b178018358bdf6f0e7e and f64a4cbb62917984936c2e5a95540100c288a1fd; neither includes Dulwich Festival, Danish Fair or previous batch's London Gaming Market. No production edits, application tests or deployment. Batch depth varies; no claim of full reconciliation or autonomous parallel agents. Roam 83/109 observed titles; source denominator gap remains. Next: June, all 13 comparators.
