@@ -1237,3 +1237,19 @@ Cumulative 88 distinct title strings against the 108 headline market listings; a
 - Maltby Street: Roam presents Friday evening trading without a seasonal qualifier. Operator explicitly limits Fridays 17:30–21:00 to summer months; council gives weekend-only hours. Do not generate March Friday sessions or assume summer boundary dates. https://www.maltbystreetmarket.co.uk/welcome ; https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/maltby-street .
 - Chatsworth Road: current Hackney Council visitor page confirms Sundays 10:00–17:00, Lower Clapton E5 0LH. NMTF lists Easter Sunday and post-Christmas/New Year Sunday closures; Easter Sunday is 28 March 2027, so treat as exception candidate pending current council confirmation, not an assured trading date. https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market ; https://www.nmtf.co.uk/market-near-me/chatsworth-road-market .
 - Hall Place and Queen's Square Market still lack direct March card evidence in this pass; rolling market directory evidence is insufficient to increase the March count.
+
+## 40. March market extraction — batch 6 (1 December 2026)
+
+Directly indexed French and Spanish March calendar excerpts expose 4 additional titles, deduplicated against the title-only blocks of sections 35–39. Sources: https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ .
+
+- Ridley Road Sunday Collective
+- Petticoat Lane Street Food, Wentworth Street
+- The Grove Market
+- Queen's Square Market
+
+Cumulative 92 distinct title strings against 108 headline market listings; arithmetic difference 16, not verified missing identities. March remains P.
+
+- Ridley Road Sunday Collective: council announcement confirms Sunday extension to traditional market trading, with rotating independent businesses; retain separate programme at same venue. https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays ; https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market .
+- Petticoat Lane Street Food (Wentworth Street) is a distinct weekday format from the Middlesex Street market record; do not count these as unrelated venues or conflate days. Comparator directory describes weekday 08:00–16:00; exact March sessions not independently verified. https://roamldn.com/events/markets/ .
+- Newham Council separately lists The Grove Market, Queen's Square Market, Queen's Market and Queen's Sunday Market. Keep distinct formats/locations and do not infer public hours from pitch fee descriptions. https://www.newham.gov.uk/community-parks-leisure/newham-markets/8 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/5 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/3 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/4 .
+- Beckenham Place Park weekly Sunday Food and Farmers Market is confirmed by venue (https://www.beckenhamplacepark.com/events/food-and-farmers-market), and Roam's rolling directory calls it Greenwich despite the park's Lewisham location. March indexed excerpt references the park trust without exposing the full card title, so retain as candidate only for March count. Hall Place remains unresolved. No claim of exact dated-instance verification.
