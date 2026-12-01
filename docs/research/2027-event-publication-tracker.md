@@ -9,9 +9,10 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Original staged candidate identities | 324 |
 | Pending candidate dispositions (including proposed changes and holds) | 324 |
 | Fully verified and integrated staged candidates | 0 |
-| Verified — integration proposed in stacked PRs #61–#62 | 11 |
-| Additional identities verified — integration proposed | 1 |
-| Held pending conflicting evidence | 2 |
+| Verified — integration proposed in stacked PRs #61–#63 | 15 |
+| Partially verified — integration proposed | 1 |
+| Additional identities verified — integration proposed | 2 (one shared-ticket programme) |
+| Held pending conflicting or insufficient evidence | 4 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
@@ -54,7 +55,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | --- | --- | --- | --- | --- | --- | --- |
 | ☐ | acton-general | Acton Market | standing | 0 | Pending | — |
 | ☐ | adventure-travel-show | Adventure Travel Show / Gravel & Adventure Bike Expo | dated | 2 | Pending | — |
-| ☐ | age-exchange-book-sale | Age Exchange Monthly Book Sale | dated | 2 | Pending | — |
+| ☐ | age-exchange-book-sale | Age Exchange Monthly Book Sale | dated | 2 | Verified — awaiting integration | ageExchangeBookSale; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 2 proposed dates; PR #63 |
 | ☐ | alexandra-palace-farmers | Alexandra Palace Farmers' Market | standing | 0 | Pending | — |
 | ☐ | alfies | Alfies Antique Market | standing | 0 | Pending | — |
 | ☐ | antique-doll-bear-toy | London International Antique Doll, Bear & Toy Fair | dated | 1 | Pending | — |
@@ -128,7 +129,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | duck-pond-ruislip | Ruislip Duck Pond Market | standing | 0 | Pending | — |
 | ☐ | dulwich-beer-cider-festival | Dulwich Beer & Cider Festival | dated | 3 | Pending | — |
 | ☐ | dulwich-festival | Dulwich Festival | dated | 10 | Pending | — |
-| ☐ | ealing-record-fair | Ealing Record Fair | dated | 12 | Pending | — |
+| ☐ | ealing-record-fair | Ealing Record Fair | dated | 12 | Verified — awaiting integration | ealingRecordFair; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 12 proposed dates; PR #63 |
 | ☐ | earlham-street | Earlham Street Market | standing | 0 | Pending | — |
 | ☐ | east-colonnade-covent-garden | East Colonnade Market | standing | 0 | Pending | — |
 | ☐ | east-street | East Street Market | standing | 0 | Pending | — |
@@ -232,8 +233,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | london-bookshop-crawl | London Bookshop Crawl | dated | 3 | Pending | — |
 | ☐ | london-card-show-xl | London Card Show XL | dated | 3 | Pending | — |
 | ☐ | london-cocktail-week | London Cocktail Week | dated | 7 | Pending | — |
-| ☐ | london-coin-fair | London Coin & Banknote Fair | dated | 5 | Pending | — |
-| ☐ | london-comic-mart | London Comic Mart | dated | 7 | Pending | — |
+| ☐ | london-coin-fair | London Coin & Banknote Fair | dated | 5 | Verified — awaiting integration | londonCoinFair; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 5 proposed dates; PR #63 |
+| ☐ | london-comic-mart | London Comic Mart | dated | 7 | Verified — awaiting integration | londonComicMart; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 7 proposed dates; PR #63 |
 | ☐ | london-concours | London Concours | dated | 3 | Pending | — |
 | ☐ | london-design-festival | London Design Festival | dated | 9 | Pending | — |
 | ☐ | london-festival-architecture | London Festival of Architecture | dated | 30 | Pending | — |
@@ -352,9 +353,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | venn-street | Venn Street Market | standing | 0 | Pending | — |
 | ☐ | venue28-wedding-fair | Venue 28 Boutique Wedding Fair | dated | 1 | Pending | — |
 | ☐ | victoria-park | Victoria Park Market | standing | 0 | Pending | — |
-| ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Pending | — |
-| ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Pending | — |
-| ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Pending | — |
+| ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Partially integrated (proposed; not merged) | vipRecordRussellSquare; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 1 proposed dates; 10 October held; PR #63 |
+| ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
+| ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
 | ☐ | walthamstow-flea | Walthamstow Flea Market | dated | 2 | Pending | — |
 | ☐ | walthamstow-saturday-social | Walthamstow Saturday Social Food Market | standing | 0 | Pending | — |
 | ☐ | walthamstow-sunday-social | Walthamstow Sunday Social Market | standing | 0 | Pending | — |
@@ -390,8 +391,10 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | Identity | Status | Production ID | Evidence / PR |
 |---|---|---|---|
 | Judy's Wandsworth Market (28 February 2027) | Verified — awaiting integration | judysWandsworth | [Judy's verification](verification/2027-judys-2026-12-01.md); PR #62 |
+| London Pop & Collectibles Market (seven co-located sessions) | Verified — proposed as shared-ticket programme, not additional occurrences | londonComicMart | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
 
 ## Batch evidence index
 
 - [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) — two identities, six dates proposed; two conflicting flea-market records held. Existing baseline reconciliation remains outstanding. Integration is not counted until merge.
 - [Judy's verification](verification/2027-judys-2026-12-01.md) — nine original staged identities, one additional Wandsworth identity, 15 dates; four additional dates for original identities. PR #62 stacked on #61. No terminal integration count until merge.
+- [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md) — four fully supported original keys, one partial; 27 proposed dates, six held dates across three keys (including Russell Square October). Pop & Collectibles Market represented in the same seven Comic Mart entries rather than inflating dates. PR #63 stacked on #62.
