@@ -3,7 +3,7 @@ on:
   push:
     branches: [preview-2027-bexley]
   pull_request:
-    branches: ['data/59-bexley-verified-pilot']
+    branches: [main]
     types: [opened, synchronize, reopened, ready_for_review]
   workflow_dispatch:
 permissions:
@@ -25,13 +25,13 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Verify 2027 in a real browser
         run: |
-          git fetch origin data/59-bexley-verified-pilot data/59-judys-vintage-markets data/59-specialist-fairs-verification
+          git fetch origin data/59-january-exhibitions data/59-january-local-markets
           node scripts/preview-bexley-browser.mjs
       - name: Upload browser evidence
         if: always()
         uses: actions/upload-artifact@v7
         with:
-          name: bexley-2027-browser-preview
+          name: january-2027-browser-preview
           path: preview-evidence/
           if-no-files-found: error
           retention-days: 14
