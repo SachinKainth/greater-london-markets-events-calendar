@@ -896,7 +896,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
 | The LDN Directory | P | P | N | N | N | N | N | N | N | N | N | N |
-| London Travel Geek | P | — | — | — | — | — | — | — | — | — | — | — |
+| London Travel Geek | P | P | P | P | P | P | P | P | P | P | P | P |
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
@@ -3064,3 +3064,41 @@ Source https://theldndirectory.com/ : accessible open snapshot (crawl labelled l
 | Screenprint Workshop | First Saturday 10–14, Peckham | Extended workshop, venue/organiser identity unresolved. |
 
 No specific 2027 recurring market sessions verified. All five market identities also occur in earlier Stallday directory research; no claim of production parity. February P based on directly verified related art-trail programme; January retains previous P. March–December N (dated comparator inventory not located after separate month searches; recurring leads do exist, not zero events). These statuses reflect investigation attempts, not enumeration of the complete site. Overall matrix: 42 P, 24 R, 13 N, 77 pending, 0 C; 79/156 investigated to some degree. Production calendar unchanged. Next comparator: London Travel Geek, dated major events guide, February onward.
+
+## 80. London Travel Geek — all-month initial pass and specialist guides (1 December 2026)
+
+Major events guide https://www.londontravelgeek.co.uk/whats-on/big-events/ has explicit Jan–Dec 2027 sections; indexed snapshot updated 30 November, older opened snapshot dated 26 November. Other surfaces: https://www.londontravelgeek.co.uk/whats-on/ ; https://www.londontravelgeek.co.uk/articles/london-food-festivals-2027/ ; https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ ; https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ ; https://www.londontravelgeek.co.uk/articles/london-music-festivals-2027/ ; https://www.londontravelgeek.co.uk/articles/london-sporting-events-2027/ . Targeted extraction of core leads and sample extended records across all months, not full enumeration. Editorial guide and full What's On inventory are distinct; no total denominator established.
+
+Primary date checks:
+
+| Event | 2027 dates | Venue | Primary source / scope |
+|---|---|---|---|
+| Motorsport Expo | 26–28 Feb | ExCeL | https://www.excel.london/visitor/whats-on ; public eligibility/ticket type further check |
+| Car Culture UK | 27–28 Feb | ExCeL | https://www.excel.london/visitor/whats-on/car-culture-uk ; overlapping event, separate identity |
+| London Cocktail Week | 15–21 Mar | Various London bars | https://londoncocktailweek.com/bars/search/?filter=0%2C0%2C0%2C0%2C1&search= ; citywide tasting festival, moved from October |
+| MOVE IT | 19–21 Mar | ExCeL | https://www.excel-london.co.uk/visitor/whats-on/move-it-2027 ; public dance exhibition |
+| Ideal Home Show | 2–11 Apr | Olympia | https://www.idealhomeshow.co.uk/plan-visit/faqs ; consumer show |
+| Eat & Drink Festival | 2–11 Apr | Olympia | https://www.idealhomeshow.co.uk/show-sections/eat-drink-festival ; associated programme within Ideal Home Show |
+| Grand Designs Live | 30 Apr–3 May | ExCeL | https://www.granddesignslive.com/visit/tickets ; consumer exhibition |
+| Ceramic Art London | 6–9 May | Olympia West | https://www.ceramicartlondon.com/ ; https://www.ceramicartlondon.com/visitor-information/ ; 6 May private view 18–21 with limited tickets, regular admission from 7 May |
+| London Coffee Festival | 13–16 May | Truman Brewery | https://www.londoncoffeefestival.com/ ; public/trade day split still to verify |
+| Foodies Festival | 29–31 May | Syon Park | https://foodiesfestival.com/events/syon-park-london-2/ ; food festival |
+| Meltdown | 10–20 Jun | Southbank Centre | https://www.southbankcentre.co.uk/events/meltdown/ ; extended music/arts, programme pending |
+| Kaleidoscope Festival | 10 Jul | Alexandra Palace | https://www.alexandrapalace.com/whats-on/kaleidoscope-festival-2/ ; extended music/arts |
+
+Other comparator observations (not independently date-verified in this pass):
+
+- February: Chinese New Year season 6–20 Feb; distinguish lunar calendar from London's specific parade date, which City Hall's retrieved page only confirms for 2026. Do not treat the whole fortnight as a confirmed public festival programme.
+- March: Agentic Expo 23–24 March described as trade exhibition, public eligibility unresolved; do not add to core automatically.
+- May: MCM Comic Con 28–30 May, already primary-verified earlier in audit. October: Vegan Life Live 22–24 Oct, already verified in section 78.
+- June: Taste of London date still pending per food guide. July: music guide includes Embrace LDN and Rock N Roll Circus; separate extended programme ledger required.
+- August: major-events guide lists Tour de France Femmes London time trial (1 Aug), London T100 (21–22 Aug), and Harry Styles (three dates from 25 Aug).
+- September: The Big Half (5 Sep), Foo Fighters (9–11 Sep comparator span, concert guide specifies 9 and 11 only), ODI at Lord's (16 Sep). Meatopia 2027 dates not announced in food guide.
+- October: Andrea Bocelli (1 Oct), other concerts; David Hockney exhibition opens 7 Oct per separate art guide, primary date not retrieved. Royal Academy source retrieval blocked by robots; art-exhibition dates need direct reconciliation, not assumed from editorial guide.
+- November: comparator section contains seven entertainment entries: Billy Ocean and Powerwolf (3 Nov), Frank Turner Lost Evenings X (four dates from 4 Nov), Nanny McPhee opening (6 Nov), West Side Story opening (12 Nov), Within Temptation (13 Nov), Ricky Gervais (19 Nov).
+- December: comparator section contains five entertainment entries: The Winslow Boy opening (1 Dec; Almeida https://almeida.co.uk/whats-on/the-winslow-boy/ confirms Dec 2027–Jan 2028 but not exact day in accessible text), Bros (3 Dec), Heilung (8 Dec), Sophie Ellis-Bextor (15 Dec), Human League (19 Dec). No core seasonal market inventory located for these two late months in this pass.
+- Exclude Pub in the Park Marlow (outside Greater London). Retain unknown dates for Taste of London/Meatopia rather than repeating 2026 editions.
+
+Supplemental primary venue leads not proven comparator listings: ExCeL's https://www.excel-london.co.uk/visitor/whats-on lists London International Motor Show 26–28 Feb, Photography & Video Show 13–16 Mar, London Card Show XL 16–18 Apr. Keep distinct from Card Market London; public admission and identity reconciliation outstanding.
+
+All London Travel Geek cells now P on partial evidence, not full extraction. Overall matrix: 53 P, 24 R, 13 N, 66 pending, 0 C; 90/156 investigated to some degree. No production data changed. Next: complete targeted core exhibition and festival extraction, then On In London.
