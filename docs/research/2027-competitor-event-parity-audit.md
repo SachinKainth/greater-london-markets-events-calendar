@@ -886,3 +886,43 @@ Source: https://www.lfm.org.uk/markets-home/ (19 named series; operator states 5
 | Wimbledon | Sat 09–13 | Yes |
 
 All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain not independently located in the Roam January extract. Do not infer absence from the incomplete extract. This operator register is complete at series level, not dated-session level; Roam's 124 count remains unresolved.
+
+
+## 27. Site-month coverage control — 1 December 2026
+
+156 required combinations. P = preliminary or partial January investigation; R = annual recurring-series directory enumerated, individual dates outstanding; N = no 2027 inventory located in initial discovery; — = dedicated extraction pending. None of these statuses means complete. C will mean a fully reconciled source-month snapshot, including explicit exclusions and inaccessible or unpublished items tracked separately. Revisit rolling calendars as dates are released.
+
+| Website | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| What's Going On | P | — | — | — | — | — | — | — | — | — | — | — |
+| The LDN Directory | P | — | — | — | — | — | — | — | — | — | — | — |
+| London Travel Geek | P | — | — | — | — | — | — | — | — | — | — | — |
+| On In London | P | — | — | — | — | — | — | — | — | — | — | — |
+| Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
+| Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
+| Roam LDN | P | — | — | — | — | — | — | — | — | — | — | — |
+| Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
+| London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
+| Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
+| AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
+| OnToday Greater London | P | — | — | — | — | — | — | — | — | — | — | — |
+| In London Today | N | — | — | — | — | — | — | — | — | — | — | — |
+
+### Antiques Fair Map register
+
+Source: https://antiquesfairmap.co.uk/area/london/ (10 series; all labelled not yet confirmed).
+
+| Series | Published 2027 schedule (provisional) |
+|---|---|
+| Wimbledon Homes & Antiques Fair | 4 Apr, 2 May, 20 Jun, 18 Jul, 15 Aug, 5 Sep |
+| Crook Log Antique & Collectors Fair | 10 Jan, 7 Mar, 9 May, 3 Oct |
+| Hackney Flea Market | No 2027 dates in directory summary |
+| Giant London Flea | 3 Jan, 7 Feb, 7 Mar |
+| Big South London Flea | 16 Jan |
+| Peckham Salvage Yard | 16–17 Jan; overlap with Big South requires reconciliation |
+| Walthamstow Flea Market | No 2027 dates in directory summary |
+| Marylebone Farmers' Market | Sundays 10–14 |
+| Greenwich Market | Daily, trader-dependent |
+| Old Spitalfields Thursday antiques and vintage | Thursdays 08–18, operator hours need reconciliation |
+
+Directory enumeration complete, actual production data and dated-session verification outstanding. Do not treat unannounced months as empty.
