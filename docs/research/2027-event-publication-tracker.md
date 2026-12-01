@@ -9,7 +9,8 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Original staged candidate identities | 324 |
 | Pending candidate dispositions (including proposed changes and holds) | 324 |
 | Fully verified and integrated staged candidates | 0 |
-| Verified — integration proposed in this PR | 2 |
+| Verified — integration proposed in stacked PRs #61–#62 | 11 |
+| Additional identities verified — integration proposed | 1 |
 | Held pending conflicting evidence | 2 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
@@ -182,15 +183,15 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | inverness-street | Inverness Street Market | standing | 0 | Pending | — |
 | ☐ | islington-square-saturday | Islington Square Saturday Market (Urban Food Fest) | standing | 0 | Pending | — |
 | ☐ | jubilee-covent-garden | Jubilee Market | standing | 0 | Pending | — |
-| ☐ | judys-battersea | Judy's Battersea Market | dated | 1 | Pending | — |
-| ☐ | judys-blackheath | Judy's Blackheath Market | dated | 1 | Pending | — |
-| ☐ | judys-chelsea | Judy's Chelsea Market | dated | 1 | Pending | — |
-| ☐ | judys-crouch-end | Judy's Crouch End Market | dated | 1 | Pending | — |
-| ☐ | judys-east-london | Judy's East London | dated | 1 | Pending | — |
-| ☐ | judys-hampstead | Judy's Hampstead Market | dated | 1 | Pending | — |
-| ☐ | judys-hyde-park | Judy's Hyde Park Market | dated | 2 | Pending | — |
-| ☐ | judys-marylebone | Judy's Marylebone Market | dated | 1 | Pending | — |
-| ☐ | judys-regents-park | Judy's Regent's Park Market | dated | 1 | Pending | — |
+| ☐ | judys-battersea | Judy's Battersea Market | dated | 1 | Verified — awaiting integration | judysBattersea; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-blackheath | Judy's Blackheath Market | dated | 1 | Verified — awaiting integration | judysBlackheath; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-chelsea | Judy's Chelsea Market | dated | 1 | Verified — awaiting integration | judysChelsea; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-crouch-end | Judy's Crouch End Market | dated | 1 | Verified — awaiting integration | judysCrouchEnd; [Judy's verification](verification/2027-judys-2026-12-01.md); 2 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-east-london | Judy's East London | dated | 1 | Verified — awaiting integration | judysEastLondon; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-hampstead | Judy's Hampstead Market | dated | 1 | Verified — awaiting integration | judysHampstead; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-hyde-park | Judy's Hyde Park Market | dated | 2 | Verified — awaiting integration | judysHydePark; [Judy's verification](verification/2027-judys-2026-12-01.md); 4 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-marylebone | Judy's Marylebone Market | dated | 1 | Verified — awaiting integration | judysMarylebone; [Judy's verification](verification/2027-judys-2026-12-01.md); 2 proposed dates (including newly announced dates where applicable); PR #62 |
+| ☐ | judys-regents-park | Judy's Regent's Park Market | dated | 1 | Verified — awaiting integration | judysRegentsPark; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 proposed dates (including newly announced dates where applicable); PR #62 |
 | ☐ | kelland-road | Kelland Road Market | standing | 0 | Pending | — |
 | ☐ | kew-orchids | Kew Orchid Festival | dated | 37 | Pending | — |
 | ☐ | kew-orchids-after-hours | Kew Orchids After Hours | dated | 6 | Pending | — |
@@ -388,8 +389,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 
 | Identity | Status | Production ID | Evidence / PR |
 |---|---|---|---|
-| — | No additional identities recorded yet | — | — |
+| Judy's Wandsworth Market (28 February 2027) | Verified — awaiting integration | judysWandsworth | [Judy's verification](verification/2027-judys-2026-12-01.md); PR #62 |
 
 ## Batch evidence index
 
 - [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) — two identities, six dates proposed; two conflicting flea-market records held. Existing baseline reconciliation remains outstanding. Integration is not counted until merge.
+- [Judy's verification](verification/2027-judys-2026-12-01.md) — nine original staged identities, one additional Wandsworth identity, 15 dates; four additional dates for original identities. PR #62 stacked on #61. No terminal integration count until merge.
