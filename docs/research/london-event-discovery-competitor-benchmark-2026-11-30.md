@@ -4116,3 +4116,22 @@ The later French/Spanish/Italian January extracts show that King's Cross Winter 
 Kingston Christmas Market remains a likely Roam January omission despite its official 12 November 2026–3 January 2027 run. Lower Stable Street Market remains a false-positive Roam date range (official King's Cross dates end in December). Cygnet Square's 2 January listing remains provisional because Stallday currently shows zero traders. Southbank Centre Winter Market is one series, with the organiser's end date 3 January and closure on 1 January.
 
 The January indexed-title sample is 113 (81 exact-title matches, 32 no-exact-title matches); the 124-category count is not yet fully reconciled. Ealing Farmers' Market, Columbia Road Flower Market and Swiss Cottage Farmers' Market remain recurring-directory cross-checks not independently surfaced in the January indexed extract.
+
+
+## Supplemental January 2027 specialist-market cross-check (outside the 13-site Roam audit)
+
+Primary organiser checks identified six January London markets from Judy's that were not surfaced in Roam's January indexed page or current market inventory:
+- **judys Marylebone Market** — 16 Jan, 10:30–15:30, St Cyprian's Church, NW1 6AX.
+- **judys East London Market** — 17 Jan, 11:00–15:30, The Art Pavilion, Mile End Park, E3 4QY.
+- **judys Hampstead Market** — 23 Jan, 10:30–15:30, St Jude's on the Hill, NW11 7AH.
+- **judys Hyde Park Twilight Market** — 29 Jan, 18:00–21:30, St John's Hyde Park, W2 2QD.
+- **judys Hyde Park Market** — 30 Jan, 10:30–15:30, St John's Church, W2 2QD.
+- **judys Crouch End Market** — 31 Jan, 10:30–15:30, Hornsey Town Hall, N8 9JJ.
+
+Primary organiser calendar: https://judysvintagefair.com/calendar?filter_location=London ; individual details: https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3 ; https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037 ; https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487
+
+**Jubilee Market, Covent Garden** is a permanent covered market absent from Roam's current 107-market inventory and not surfaced by exact-title search on its January page. Its official weekly pattern is Monday antiques/collectables 05:00–17:00, Tuesday–Friday general market 10:30–19:00, Saturday–Sunday arts and crafts 10:00–18:00. Treat the three formats as sub-series under one market identity. https://jubileemarket.co.uk/ ; https://www.coventgarden.london/Shop/Markets
+
+The Decorative Fair's official Winter Fair is 19–24 January 2027 at Evolution London, Battersea Park, SW11 4NJ, with 130+ specialist dealers. This is an antiques/design fair rather than a weekly market, and is already in the main research inventory. https://decorativefair.com/plan-your-visit/ ; https://decorativefair.com/winter-fair/
+
+Schedule corrections: Greenwich Market's Cutty Sark Street Food Market 2026 season ended 29 November, so there are no January 2027 sessions. Royal Arsenal Producers Market's published 2026 dates end 28 November; do not infer 2027 dates. Royal Greenwich Council identifies Passey Place as Eltham Producers' Market and says second/fourth Saturday monthly except December (10:00–15:00), so January dates would be 9 and 23 January; Roam's current “first of month” description is wrong. Council source: https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market
