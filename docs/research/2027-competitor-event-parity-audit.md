@@ -7061,3 +7061,7 @@ The original issue #56 is a product benchmark and planning task; this PR supplie
 | Mobile/accessibility and interactive competitor tests | Follow-up evidence/testing where necessary; no end-to-end competitor parity claim |
 
 Research acceptance, production acceptance and full comparator parity are three different gates. The present snapshot is sufficient for review of the research/planning PR; subsequent publication must be independently validated, including where primary source links are stale, inaccessible or contain conflicting information.
+
+## 261. Living implementation tracking
+
+The [2027 event verification and publication tracker](2027-event-publication-tracker.md) is the living companion to this frozen research snapshot. It inventories the existing annual schedule, tracks all 324 staged identities and records new discoveries and implementation evidence. Update it with each data PR under #59; do not overwrite historical research counts. Existing code presence is not independent verification.
