@@ -5130,3 +5130,40 @@ Editorial discoveries are not proven direct aggregator memberships. No new core 
 ### Matrix checkpoint
 
 On In London February remains P. Nine category snapshots inspected, seven visible February cards dispositioned across family/networking/sport; 19 standing market cards already mapped. No complete target-month denominator or session inventory. First pass 156/156 (82 P, 24 R, 50 N); explicit second-pass records 23/156 (January 13/13, February 10/13); zero fully reconciled cells. Cumulative 290 missing core identities (156 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: AskGreaterLondon February.
+
+## 128. Matrix-first: AskGreaterLondon February 2027 (1 December 2026)
+
+### Access and geographic-quality checkpoint
+
+The fresh www event feed https://www.askgreaterlondon.co.uk/events now returns an empty result without a selected filter; earlier section 116 showed 422 pages. This is a retrieval/snapshot failure, not proof of zero events. The older non-www snapshot https://askgreaterlondon.co.uk/events shows 167 pages, 3,976 further-out cards and 10,070 footer upcoming events, dominated by November 2026 listings and locations outside Greater London (Rochester, Uckfield, Folkestone, Sevenoaks etc.). Neither snapshot supplies a February denominator. The public Markets & Fairs category remains inaccessible; /markets returns 404, sitemap retrieval times out, and /about returns 404. No bypass attempted.
+
+The newly inspected publisher's https://www.askgreaterlondon.co.uk/llms.txt explicitly advertises reuse with credit and documents https://api.askgreaterlondon.co.uk/openapi.json , https://api.askgreaterlondon.co.uk/docs and https://api.askgreaterlondon.co.uk/api/v1/stats . All three documented API resources were inaccessible in this retrieval. The publisher text itself lists Canterbury, Margate, Sandwich and Folkestone as example Greater London town hubs and several Kent cinema venues. Treat region label as untrusted; validate physical venue and administrative borough independently. Reuse permission claim does not establish rights to every underlying third-party event description or image; retain independently sourced facts and provenance.
+
+| Indexed February result | Disposition |
+|---|---|
+| Forest School Training Level 3, Gillham Wood | 23–25 Feb module in Bexhill-on-Sea, East Sussex TN39; professional training, outside scope and London. https://www.askgreaterlondon.co.uk/events/1639 |
+| Meditation & Qigong, Penenden Heath | 1, 8, 15, 22 Feb described in a November card; Maidstone ME14, Kent, outside Greater London. https://askgreaterlondon.co.uk/events/1367955 |
+
+Targeted searches for February 2027 market, fair, festival, convention and exhibition terms found no new in-scope dated comparator identities. Two distinct indexed results above excluded, not a complete source inventory.
+
+### Supplemental primary-source follow-up of January market leads
+
+| Identity | Disposition |
+|---|---|
+| Apple Market | Existing apple-market-covent-garden: estate reconfirms Monday antiques and Tue–Sun crafts; https://www.visitlondon.com/things-to-do/place/2000235-covent-garden-market attributes supplied venue description and publishes 10–18 general opening. Keep as general visitor-hours evidence, not guaranteed individual stall hours. |
+| East Colonnade Market | Previously recorded title-level lead, now counted independently as standing identity below. Estate explicitly separates it from Apple and Jubilee markets. |
+| Jubilee Market | Existing jubilee-covent-garden: estate reconfirms separate Mon antiques, Tue–Fri general and weekend craft formats; no extra identity. |
+| South Harrow Indoor Market | Existing south-harrow-indoor: trader https://rincsroadside.com/rincs-roadside-new-unit-at-south-harrow-market-now-open-at-unit-2/ confirms current market presence, but its own 11–21 Mon–Sat and 11–20 Sun service hours differ from accessibility guide site hours and Sunday closure. Footer retains old unit 10 while article states move to unit 2. Do not transfer individual trader hours to entire market; market-wide visitor timetable remains provisional. |
+| Holcombe Market | Retain hold on market-wide current schedule and classification. https://www.thompsonsseafood.co.uk/contact provides current local business evidence; council design contract https://www.minutes.haringey.gov.uk/ieDecisionDetails.aspx?Id=3087 records expansion, and licensing minutes https://www.minutes.haringey.gov.uk/mgAi.aspx?ID=74929 classify it as retail units. Indexed comparator Tuesday card https://www.askgreaterlondon.co.uk/events/642004 timed out on direct retrieval. Individual shop evidence and regeneration plans do not establish 2027 whole-market hours. |
+
+### New missing standing identity
+
+| Ledger key | Identity | Borough | Venue / rule | Admission | Primary |
+|---|---|---|---|---|---|
+| east-colonnade-covent-garden | East Colonnade Market | Westminster | Market Building towards East Piazza, Covent Garden WC2E; open daily, individual hours pending | Public space free to enter per estate FAQ; trader goods separately charged | https://www.coventgarden.london/Shop/Markets ; https://www.coventgarden.london/about/faqs |
+
+This is a supplemental estate-led verification of an earlier title-level lead, not proven February AskGreaterLondon membership. Distinct physical area and published programme from Apple and Jubilee; no recurring dates generated. Rechecked annual schedule and shared catalogue blobs: unchanged from section 91; neither contains a matching East Colonnade identity. No prior counted East Colonnade ledger key. 
+
+### Matrix checkpoint
+
+AskGreaterLondon February remains P: source access degraded; two indexed false positives excluded; earlier standing-market leads enriched, one supplemental new standing identity counted. No new dated core identities or published programme days. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 24/156 (January 13/13, February 11/13), zero fully reconciled cells. Cumulative 291 missing core identities (157 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: OnToday Greater London February.
