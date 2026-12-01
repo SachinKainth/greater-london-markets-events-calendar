@@ -6834,3 +6834,81 @@ Goldsmiths' homepage and dated exhibitor application both agree on two six-day p
 ### October batch checkpoint
 
 All 13 targeted October investigation records appended. Jan–Oct 13/13 each; 130/156 (83.3%) second-pass records, 26 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. Four additional core dated identities, 34 published programme dates/envelope days (Whisky Show 3, BFI 12, Goldsmiths 12, HALI 7), including nine September days. Cumulative 322 missing core identities (157 standing, 165 dated), 674 published missing programme days. Production annual/calendar and catalogue baseline SHAs unchanged from section 91; none of four newly counted identities present. Roam 100/108 observed titles, arithmetic gap eight; restricted and stale inventories, HALI details, Goldsmiths discrepancy and individual programme sessions remain outstanding. No production edits, application tests or deployment. Next: November, all 13 comparators.
+
+## 234–235. Matrix-first: November Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Reopened https://antiquesfairmap.co.uk/area/london/ (10 records) and https://www.lfm.org.uk/markets-home/ (19 operator identities); existing crosswalk of 28 distinct identities after Marylebone overlap reused. No fresh full dated-instance enumeration.
+
+| Identity | November disposition |
+|---|---|
+| Wimbledon Homes & Antiques Fair | No November date in published six-date programme |
+| Crook Log | No November date in published four-date programme |
+| Hackney Flea Market | 27–28 Nov, already counted; operator https://hackneyfleamarket.com/ |
+| Marylebone Farmers' Market | Sundays 7,14,21,28 projected |
+| Greenwich Market | 30 daily openings projected, festive exceptions pending |
+| Old Spitalfields Thursday Antiques | 4,11,18,25 projected |
+
+LFM has four Saturdays, Sundays, Wednesdays and Thursdays in November: 4 × (9+7+2+2) = 80 projected openings, not separately published date confirmations; holiday and operational exceptions unresolved. Both R retained.
+
+## 236. Matrix-first: Roam LDN November 2027
+
+Important rollover discovery: indexed https://roamldn.com/events/november/ now explicitly says November 2027, snapshot 1 Dec 2026, 312 listings including 108 markets, 87 tours, 30 classes/activities, 29 concerts, 18 performances, 17 comedy, 12 exhibitions, 6 classical/opera, 3 nightlife, 1 dance, 1 film. Direct open returned the older 22 Nov snapshot for November 2026 (894 total/142 markets). Do not mix the two. Targeted Acton/Borough searches yielded no unambiguous November 2027 named market cards; indexed calendar exposes aggregate day counts and non-recurring entertainment rather than those cards. Market title numerator not established. Earlier section 69 N superseded by P (target-year partial inventory now surfaced, not fully reconciled).
+
+Indexed target-month evidence includes Lost Evenings X, 4–7 Nov, OVO Arena Wembley, independently confirmed by https://www.ovoarena.co.uk/events/detail/frank-turner ; extended music festival stream, no core increment. Renaissance Festival London on 19 Nov at Hackney Church is a comparator performance lead, scope/organiser verification pending. Red Bull Dance Your Style World Final, 6 Nov at Copper Box, extended dance/sport lead pending primary verification. Other entertainment picks not counted as core events. No 2026 Christmas cards migrated.
+
+## 237. Matrix-first: London Travel Geek November 2027
+
+https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-november/ explicitly covers November 2026. Major-events guide https://www.londontravelgeek.co.uk/whats-on/big-events/ target-year section contains seven cards: Billy Ocean, Powerwolf, Lost Evenings X, Nanny McPhee, West Side Story, Within Temptation, Ricky Gervais. All seven classified extended entertainment, not seven core gaps. Lost Evenings dates independently confirmed as above. EFG London Jazz Festival organiser https://efglondonjazzfestival.org.uk/ confirms 12–21 Nov 2027, already recorded in extended stream section 87; do not count twice. Exhibition guide https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ contains continuing exhibition runs; not exhaustive session reconciliation. P retained.
+
+## 238. Matrix-first: Visit London November 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/november and https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london still show 2026 seasonal programming. Do not project Winter Wonderland, Christmas at Kew or market dates from that season. Lord Mayor's Show previous annual lead now independently confirmed for 2027 by City of London Corporation; specific parade route, timings and 2027 accessibility information pending.
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| lord-mayors-show | Lord Mayor's Show | City of London | City streets; exact route pending | 13 Nov 2027 | 1 | Public parade; 2027 viewing arrangements pending | https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/ ; https://news.cityoflondon.gov.uk/lord-mayors-show-guide-for-city-hospitality-venues/ |
+
+Official event homepage still features 2026. Corporation's explicit future date controls. One new missing core dated identity; not claimed as a target-year Visit London card. P retained.
+
+## 239. Matrix-first: Time Out London November 2027
+
+https://www.timeout.com/london/london-events-in-november inaccessible. No target-year inventory extracted in this pass; existing standing crosswalk not proof of complete coverage. P retained from earlier evidence.
+
+## 240. Matrix-first: Stallday November 2027
+
+https://stallday.co.uk/vintage-markets rolling directory and https://stallday.co.uk/markets/borough-market/on/2027-11-07 indexed dated card (110 advertised traders) surfaced. Existing Borough Market identity; roster is a platform listing, not proof each trader will attend. Handmade in Highgate 19–21 and 26–28 Nov independently announced https://hand-made-in-highgate.com/future-fairs-and-application-details/ ; already counted, no new increment. No full November denominator. P retained.
+
+## 241. Matrix-first: What's Going On November 2027
+
+https://whatsgoingon.london/browse/events/november explicitly displays November 2026. No new 2027 membership extracted from this surface. Earlier P retained.
+
+## 242. Matrix-first: The LDN Directory November 2027
+
+https://theldndirectory.com/ still displays 74 site-wide live events and loading featured card. No target-month inventory extracted. N retained.
+
+## 243. Matrix-first: On In London November 2027
+
+https://www.oninlondon.com/events/festivals retrieved general category page; no November 2027 inventory established. N retained.
+
+## 244. Matrix-first: AskGreaterLondon November 2027
+
+https://www.askgreaterlondon.co.uk/events timed out; no dated inventory extracted. API not retested. N retained.
+
+## 245. Matrix-first: OnToday Greater London November 2027
+
+https://greater-london.ontoday.uk/?category=Shopping+%26+Markets retrieved rolling category, not a November 2027 export. No target-month inventory established; N retained.
+
+## 246. Matrix-first: In London Today November 2027
+
+https://www.inlondontoday.com/ currently displays 1 Dec 2026 daily content and 2026 Christmas guides. No November 2027 inventory extracted. N retained.
+
+### Supplemental primary evidence and holds
+
+- Spirit of Christmas Fair 1–7 Nov reconfirmed https://www.spiritofchristmasfair.co.uk/ ; already present in production (section 98), no increment.
+- Co-located Luxury Travel Fair 5–7 Nov 2027 explicitly announced in https://www.spiritofchristmasfair.co.uk/exhibiting . Its own venue and visitor pages still give 2026 dates and ticket arrangements. Record dated lead; defer increment until 2027 public access and separate/grouped programme policy resolved.
+- Handmade Chelsea public 11–13 Nov confirmed https://www.handmadeinbritain.co.uk/handmade-chelsea-the-contemporary-craft-and-design-fair/ ; 10 Nov preview separate, already counted.
+- Primrose Hill Street Fair 28 Nov 2027, free entry, https://irvinleisure.co.uk/upcoming-funfairs/primrose-hill-street-fair-nov-2027-free-entry/ ; operator's directory labels future funfairs proposed, retain provisional lead pending permission/confirmation. Separate from weekly Primrose Hill Food Market.
+
+### November batch checkpoint
+
+All thirteen targeted November investigation records appended. Jan–Nov each 13/13; second-pass 143/156 (91.7%), 13 remaining. First pass 156/156. Current status distribution 87 P, 24 R, 45 N, 0 C (November Roam N upgraded to P; earlier matrix snapshot retained as historical). One additional counted core dated identity, one programme day. Cumulative 323 missing core identities (157 standing, 166 dated), 675 published missing programme days. Production baseline blobs checked unchanged from section 91 and neither contains Lord Mayor's Show. No production edits, application tests or deployment. November Roam 108 headline market listings without verified title numerator; full extraction, session verification and unannounced Christmas programmes remain unresolved. Next: December, all 13 comparators.
