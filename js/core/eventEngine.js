@@ -144,7 +144,7 @@ function validateNormalSchedules(rules, calendarData) {
   if (!Array.isArray(rules)) throw new TypeError("normalSchedules must be an array");
   const seen = new Set();
   const legacy = new Set([...calendarData.monthlyEvents, ...calendarData.weeklyEvents].map(e => e.eventId));
-  const validClock = value => typeof value === "string" && /^([01]\\d|2[0-3]):[0-5]\\d$/.test(value);
+  const validClock = value => typeof value === "string" && /^([01]\d|2[0-3]):[0-5]\d$/.test(value);
   for (const rule of rules) {
     if (!rule || typeof rule !== "object" || !Object.hasOwn(eventCatalog, rule.eventId)) {
       throw new TypeError("Unknown normal schedule event ID");
