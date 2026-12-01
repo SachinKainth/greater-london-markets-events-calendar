@@ -19,6 +19,11 @@ const datesBetween = (first, last) => {
 // every individually announced 2027 date, so an accidental omission or extra
 // date in calendar.js fails the test rather than merely changing a total.
 const expectedDatesByEventId = {
+  ealingRecordFair: ["2027-02-13","2027-03-13","2027-04-24","2027-05-15","2027-06-12","2027-07-24","2027-08-21","2027-09-18","2027-10-30","2027-11-20","2027-12-11","2027-12-18"],
+  londonCoinFair: ["2027-02-06","2027-04-03","2027-06-05","2027-09-04","2027-11-06"],
+  londonComicMart: ["2027-01-31","2027-03-21","2027-05-09","2027-06-20","2027-08-08","2027-10-24","2027-12-05"],
+  ageExchangeBookSale: ["2027-01-09","2027-02-06"],
+  vipRecordRussellSquare: ["2027-03-14"],
   judysMarylebone: ["2027-01-16","2027-04-17"],
   judysEastLondon: ["2027-01-17"],
   judysHampstead: ["2027-01-23"],
@@ -77,7 +82,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(115);
+    expect(calendarData.individualEvents).toHaveLength(142);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
@@ -147,6 +152,8 @@ describe("Greater London 2027 individually announced events", () => {
 
   test("does not invent opening hours for entries whose organisers have not published them", () => {
     const noPublishedHours = [
+      ["2027-01-09", "Age Exchange Monthly Book Sale"],
+      ["2027-02-06", "Age Exchange Monthly Book Sale"],
       ["2027-03-07", "Crook Log Antique & Collectors Fair"],
       ["2027-05-09", "Crook Log Antique & Collectors Fair"],
       ["2027-10-03", "Crook Log Antique & Collectors Fair"],
