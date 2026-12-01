@@ -5052,3 +5052,39 @@ Tudor Barn's official website links to Skiddle as ticket partner; indexed Skiddl
 ### Checkpoint
 
 What's Going On February remains P: 16 targeted identities dispositioned; newly discovered month page with 3,217 listings provides future pagination lead, not verified inventory. Two new core dated identities, seven published programme days (four February and three August). Cumulative 290 missing identities (156 standing, 134 dated), 513 published missing programme days. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 21/156 (Jan 13/13, Feb 8/13). Zero fully reconciled cells. No production edits, tests or deployment. Next: The LDN Directory February.
+
+## 126. Matrix-first: The LDN Directory February 2027 (1 December 2026)
+
+Pass 125 was already present at turn start; retained its counts. Direct https://theldndirectory.com/ still reports 74 live events and 0 free this month, but accessible page text shows loading and no individual cards. Indexed snapshot repeats the 61-event view and previously observed generic recurring cards. Site-restricted February 2027 searches yielded no dated target-month directory. The 74 and 61 totals are site-wide snapshots, not February denominators. No interactive filter execution or complete export. Reuse section 114's ten-title identity crosswalk rather than double-count it.
+
+| Previously observed title | February disposition |
+|---|---|
+| Crystal Palace Food Market | Existing missing standing identity; no individual February schedule established in this pass |
+| Brockley Market | Existing missing standing identity |
+| Walthamstow Market | Existing missing standing identity; retain council Tue–Sat schedule over comparator Mon–Sat |
+| Herne Hill Market | Existing missing standing identity; retain primary Sunday 10–16 |
+| Netil Market | Existing missing standing identity; retain seven-day estate schedule, trader hours vary |
+| Brentford Art Trail | Existing creative-mile-love; 13–14 Feb 11–17 explicitly reconfirmed https://www.creativemile.org/ ; generic comparator card remains undated, exact edition link unproven |
+| Bush Theatre Sunday Matinee | Generic card not a verified recurring programme; named Ripples run below |
+| Hackney Empire Comedy Night | Generic first-Friday card not a verified recurring programme; named venue shows below |
+| Life Drawing: Drop-In, Brixton | Identity/time/price unresolved; https://www.eventbrite.co.uk/o/brixton-life-drawing-28906910783 has Tuesday 19:30 listings rather than directory 19:00; no unique February match |
+| Screenprint Workshop, Peckham | No exact first-Saturday £55 class matched; retain hold |
+
+### Primary-confirmed supplemental exhibition and extended programmes
+
+| Programme | Date / run | Evidence and scope |
+|---|---|---|
+| Art on Your Doorstep, Brentford | 4 Sep 2026–14 Feb 2027 | https://bostonmanorhouse.org/event/art-on-your-doorstep/ and https://www.creativemile.org/art-on-your-doorstep confirm free outdoor display of 25 National Gallery reproductions. Distinct from the two-day LOVE festival; record separate exhibition run, no core day inflation. |
+| Hounslow Seniors Trust Art On Your Doorstep walk | 13 Feb 11–13 | Same Creative Mile programme page and https://www.eventbrite.co.uk/e/hounslow-seniors-trust-art-on-your-doorstep-walk-tickets-2005051315459 confirm free walk from Musical Museum; associated activity, not separate market. |
+| Art On Your Doorstep Dog Walk | 3 Jan 11–12 | Same organiser page explicitly gives Sunday 3 Jan; free, linked exhibition activity. January back-reference only; not additional core identity. |
+| Ripples, Bush Theatre | 21 Jan–27 Feb | https://www.bushtheatre.co.uk/event/ripples/ reconfirms previously recorded run, £15–25, age guidance 14+; no daily performances inferred. |
+| The Crown Prince of Reggae Musical | 5–6 Feb | https://www.hackneyempire.co.uk/whats-on?calendar-date=2019-08-20&genre=comedy%2Cdance%2Cmusic%2Cyouth-projects%2Cfamily ; named venue programme; individual sessions/admission pending. |
+| The Witch of Konotop | 10 Feb 20:00 | https://www.hackneyempire.co.uk/events/the-witch-of-konotop ; Ukrainian-language theatre, 14+, £65–145 plus stated fees. |
+| Alter Ego 2027 | 12 Feb 19:00 | https://www.hackneyempire.co.uk/events/alter-ego-2027 ; youth talent showcase, £5 advance or £8 door, venue/council partnership. Extended performance, not a market. |
+| Abi Clarke: Just tell me when it's over | 27 Feb 20:00 | https://www.hackneyempire.co.uk/events/abi-clarke-just-tell-me-when-its-over ; £20–26 plus stated fees, 14+, under-16 accompanied. |
+
+These are independent venue/organiser discoveries, not demonstrated matches to generic directory cards. The outdoor exhibition and associated walks are linked to Creative Mile but not assumed to be part of the two-day festival ticket or schedule. No new market identities or core programme days. No additional February recurrence dates inferred.
+
+### Matrix checkpoint
+
+The LDN Directory February remains P. Ten previously observed titles reassessed at identity/scope level; source-month inventory inaccessible. One new exhibition run, related activities and four named Hackney Empire extended programmes recorded separately; existing Ripples enriched. First pass 156/156 (82 P, 24 R, 50 N), second-pass records 22/156 (January 13/13, February 9/13), zero fully reconciled cells. Cumulative 290 missing core identities (156 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: On In London February.
