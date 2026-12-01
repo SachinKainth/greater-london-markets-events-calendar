@@ -1023,7 +1023,7 @@ Source https://roamldn.com/events/february/ (25 November snapshot, 112 markets).
 Cumulative 69 market titles, arithmetic gap 43. All 11 already encountered in January. Additional separately tracked candidate: Age Exchange Monthly Book Sale, The Bakehouse, 11 Blackheath Village, 6 February 2027, first Saturday except January, April, August and September. Verify with charity; do not add to market denominator until category verified. Pollock's Toy Museum Pop-Up explicitly appears on 6 February, 11–16; organiser confirmation for February pending. Extract also confirms Shepherd's Bush prose and recurrence both Mon–Sat 09–18 in this snapshot; earlier conflicting metadata should not be treated as a current confirmed discrepancy. Apparent neighbourhood labels are unreliable (e.g. Wimbledon Farmers' Market labelled Kensington and Chelsea); derive borough from actual venue. February remains partial.
 
 
-## 30. Roam February — third extraction batch
+## 31. Roam February — fourth extraction batch
 
 Source https://roamldn.com/events/february/ indexed English excerpt: 16 further titles, cumulative 74 distinct title strings from 112 headline records (38 arithmetic gap, not necessarily missing identities).
 
@@ -1045,3 +1045,25 @@ Source https://roamldn.com/events/february/ indexed English excerpt: 16 further 
 - Islington Farmers' Market
 
 Hall Place Bexley listed 7 February 10–14, primary venue confirmation pending. Ealing temporary Avenue location is stale relative to operator directory https://www.lfm.org.uk/markets-home/ (Leeland Road W13 9HH). Columbia Road listed Sundays 08–approximately 15. Queen's Market and Queen's Square require identity/format separation. February remains partial. No actual calendar data changed.
+
+
+## 32. Roam February — deduplicated bilingual reconciliation
+
+Sections 28–31 contain 85 title rows, 77 unique after apostrophe and case normalisation. Prior running total 74 was incorrect. Additional titles directly exposed by French calendar https://roamldn.com/fr/evenements/fevrier/:
+
+- Brixton Village
+- Chrisp Street Market
+- Church Street Market
+- Lower Marsh Market
+- Nag's Head Indoor Market
+- Old Spitalfields Market
+- The Blue Market
+- The Mall Wood Green Market Hall
+- Maltby Street Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- The Latin American Market at Liverpool Grove
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+
+Corrected cumulative total 91 distinct title strings, against 112 headline market records; arithmetic gap 21. Not a verified record-level denominator. French text confirms Latin American Market at Liverpool Grove but no recurrence specified. February remains partial.
