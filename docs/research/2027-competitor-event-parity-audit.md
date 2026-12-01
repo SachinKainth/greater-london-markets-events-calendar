@@ -4631,3 +4631,41 @@ Christmas market guide also lists The Jolly Postman exhibition and a seasonal ch
 In London Today January remains P. Latest New Year's Day guide 14/14 dispositioned (3 additional visible titles versus older 11-title snapshot). Two newly counted core identities, six published programme-range days: cumulative 278 missing core identities (153 standing, 125 dated), 484 published programme days. No new counts for previously tracked parade or other existing market tails. Separate extended programmes retained without inflating core totals.
 
 All 13 January comparator cells now have explicit second-pass records (sections 107–118); 13/13 January, 13/156 overall. This is completion of a second-pass investigation milestone, not complete source reconciliation. Matrix remains 82 P, 24 R, 50 N, 0 C. January has 11 P and 2 R. Outstanding January blockers include Roam denominator/sessions, Stallday identity/date mapping and licensing restrictions, dynamic or stale source inventories, holiday exceptions, and extended/exhibition session-level representation. No production edits, tests or deployment. Next: February second pass, starting with Antiques Fair Map and London Farmers' Markets, then remaining comparators. Revisit January blockers when new evidence becomes available.
+
+## 119. Matrix-first: February Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+### Antiques Fair Map — February
+
+Reopened https://antiquesfairmap.co.uk/area/london/ (10/10 identities, all labelled not yet confirmed), with direct organiser and individual ticket checks. All ten identities are already in missing ledger sections 91/93. No new source identity. Comparator status label is not equivalent to absence of a confirmed organiser date.
+
+| Series | February 2027 disposition | Primary evidence |
+|---|---|---|
+| Wimbledon Homes & Antiques Fair | No February edition in published 2027 programme | https://sentry.sunburyantiques.com/wimbledon/ ; starts April |
+| Crook Log Antique & Collectors Fair | No February edition in published four-date programme | https://www.haddonevents.co.uk/2027-dates.html ; January then March |
+| Hackney Flea Market | 13–14 Feb, 10–17, free entry | https://hackneyfleamarket.com/ ; https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899978645 confirms Abney Public Hall, 73A Stoke Newington Church St N16 0AS; comparator still gives 2026 dates |
+| Giant London Flea | 7 Feb, 10–17, £2, under-16 free | https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920 confirms 3 Lesney Avenue E15 2GZ, next to Here East; cash/contactless accepted at entry, wheelchair accessible, dog friendly; organiser explicitly describes Hackney, retain borough as organiser-reported pending spatial check |
+| Big South London Flea | No February date published in current programme | https://hackneyfleamarket.com/ ; January then April |
+| Peckham Salvage Yard | No February date published in current programme | Same operator; January then April |
+| Walthamstow Flea Market | No February date announced | Same operator; July and October |
+| Marylebone Farmers' Market | Sundays 7, 14, 21, 28 Feb expected, 10–14 | https://www.lfm.org.uk/markets/marylebone/ ; rule expansion, not individually dated sessions |
+| Greenwich Market | Stalls closed 1 and 8 Feb; reopen Mondays from 15 Feb; 26 expected stall days | https://greenwichmarket.london/visit-us/ ; 10–17:30 normal hours; surrounding businesses remain open on closed stall days |
+| Old Spitalfields Thursday Antiques | Thursdays 4, 11, 18, 25 Feb expected 08–17 | https://oldspitalfieldsmarket.com/events/antiques-market and https://oldspitalfieldsmarket.com/events ; comparator 18 closing time conflicts with operator |
+
+Two dated series, three already-counted programme days. Five selected-date series without an announced February edition; three standing series, with Greenwich explicitly dated Monday exceptions. No new dated days counted. March Giant London Flea still has malformed range 7 Mar–7 Feb on organiser homepage; do not create a continuous range or duplicate February event. February's ticket link is independently valid. Greenwich separate Cutty Sark Street Food Market page gives end 29 Nov 2026; no 2027 restart date published. Do not infer February trading or add another Greenwich stall identity.
+
+### London Farmers' Markets — February
+
+Current primary directory https://www.lfm.org.uk/markets-home/ still exposes 19/19 identities, all already counted missing in section 91. Normal weekday grouping retained. February 2027 is exactly four weeks, so rule expansion yields 80 expected market occurrences:
+
+| Normal weekday | Identities | February dates (projected) | Occurrences |
+|---|---|---|---:|
+| Saturday | Balham, Ealing, Notting Hill, Parliament Hill, Pimlico Road, South Kensington, Twickenham, West Hampstead, Wimbledon | 6, 13, 20, 27 | 36 |
+| Sunday | Blackheath, Highbury Fields, High Street Kensington, Islington, Marylebone, Queens Park, Walthamstow | 7, 14, 21, 28 | 28 |
+| Wednesday | Swiss Cottage, Bloomsbury Lunch | 3, 10, 17, 24 | 8 |
+| Thursday | Westminster Bridge Lunch, Bloomsbury Lunch | 4, 11, 18, 25 | 8 |
+
+Bloomsbury is one identity with two trading days, not two markets. Ealing Leeland Road W13 9HH reconfirmed https://www.lfm.org.uk/markets/ealing/ ; Highbury Fields Sunday 10–14 at Highbury Crescent https://www.lfm.org.uk/markets/highbury-fields/ . Marylebone overlaps Antiques Fair Map. No separately published February exceptions located in targeted operator news search. Historic producer news https://www.lfm.org.uk/producer-farmer-news/ contains mixed-year notices, including 2025 festive closures; do not import them as 2027 exceptions. Eighty rule-derived occurrences are not individually confirmed dates; no ledger programme-day increment.
+
+### Matrix checkpoint
+
+Both February cells retain R, with complete identity crosswalk of their current directories (29 source references / 28 distinct identities), but recurrence exceptions and further announced editions still need confirmation. February 2/13 explicit second-pass cells; overall 15/156, January 13/13. 82 P, 24 R, 50 N, zero C unchanged. No new missing core identities or programme days; cumulative 278 identities (153 standing, 125 dated), 484 published programme days. No production edits, tests or deployment. Next: Roam LDN February, reuse prior extraction and reconcile title-to-ledger identities before revisiting unresolved source denominator.
