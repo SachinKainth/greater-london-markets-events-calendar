@@ -5401,3 +5401,54 @@ Festival showcases disabled artists across performance and visual arts; count on
 ### Matrix checkpoint
 
 Roam March remains P, 98 distinct observed market titles / 108 headline listings, arithmetic gap 10. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 29/156 (Jan 13/13, Feb 13/13, Mar 3/13), zero fully reconciled cells. New supplemental dated identity +1, programme days +5: cumulative 295 missing core identities (157 standing, 138 dated), 535 published missing programme days. No production changes, application tests or deployment. Next: London Travel Geek March.
+
+## 133. Matrix-first: London Travel Geek March 2027 (1 December 2026)
+
+Checked https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-march/ , https://www.londontravelgeek.co.uk/whats-on/big-events/ , https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ and https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ . Bounded editorial guides, not an all-site monthly denominator.
+
+### Major-events and monthly guide scope
+
+The March major-events heading (33 cards, 1–31 March) consists entirely of extended concerts, theatre, comedy, sport and family entertainment. All 33 scoped by the published categories; no individual performance verification or new core identities. Link titles 199–231 in the retrieved snapshot form the complete heading. The monthly guide repeats ten of these cards and includes an evening-pick panel; the latter was sampled, not fully reconciled in this pass. Do not double-count recurring performances or opening/press dates. England v Wales is away, not a London fixture. Head of the River Race (20 March per comparator) is an extended sporting lead; primary date not verified in this pass. Mother's Day and Easter are calendar themes, not events. Wintershall's retrieved Passion of Jesus page concerns 2026; no 2027 performance independently confirmed. St Patrick's Festival on 14 March is already counted; City Hall https://www.london.gov.uk/events/st-patricks-day reconfirms.
+
+### Conventions and fairs
+
+| Identity | Disposition / evidence |
+|---|---|
+| MOVE IT | Existing move-it, 19–21 Mar at ExCeL; three already-counted days, comparator price from £34.65 not independently verified here |
+| Affordable Art Fair Battersea Spring | Production already covers 3–7 Mar; organiser https://affordableartfair.com/fairs/london-battersea-spring/ confirms, superseding comparator's 2026 example |
+| Agentic Expo | 23–24 Mar at Olympia confirmed https://www.olympia.co.uk/events/agentic-expo ; https://www.agenticexpo.ai/ and https://agenticexpo.ai/faq explicitly identify B2B trade scope, exclude from core consumer fairs despite paid open registration |
+| Collect | February back-reference: existing collect-fair, 26–28 Feb, previews 24–25 Feb held; https://www.craftscouncil.org.uk/collect-fair/book-tickets confirms public schedule. Collect Open is part of the fair, not a separate count. |
+| London Comic Con Spring | Comparator gives 2026 edition only; no new 2027 date verified |
+
+### Exhibition openings
+
+| Exhibition | Dates / primary evidence |
+|---|---|
+| Catharina van Hemessen: Signature Works | 4 Mar–30 May, free, National Gallery https://www.nationalgallery.org.uk/exhibitions/catharina-van-hemessen |
+| Mary Cassatt: Radical Impressionist | 11 Mar–13 Jun, National Portrait Gallery https://www.npg.org.uk/members/ ; https://www.npg.org.uk/whatson/exhibitions/2027/mary-cassatt-radical-impressionist ; members preview 10 Mar separate |
+| Punk to Pop | Existing candidate, V&A https://www.vam.ac.uk/exhibitions/punk-to-pop confirms 13 Mar public opening; member previews 11–12 Mar separate; closing 2 Jan 2028 retained as prior candidate, not reconfirmed here |
+| Matt Copson | 16 Mar–22 Aug, free, Serpentine North https://www.serpentinegalleries.org/whats-on/matt-copson/ |
+| German Expressionism: Modern Painting 1900–1918 | National Gallery current listings https://www.nationalgallery.org.uk/exhibitions confirm 18 Mar–1 Aug; older membership/press pages say 20 Mar. Prefer current listing but recheck public ticket dates before publication. |
+| Sonia Boyce | Comparator 26 Mar–22 Aug; earlier Tate press release syndicated at https://www.webwire.com/ViewPressRel.asp?aId=352053 says 24 Mar–22 Aug. Canonical https://www.tate.org.uk/whats-on/tate-britain/sonia-boyce returned 403. Retain conflicting start and hold final primary confirmation. Do not treat noncanonical Tate-branded mirror as verified primary. |
+
+Four newly recorded institution-confirmed exhibition identities, one existing opening reconfirmed, one provisional run. No core count increment.
+
+### Supplemental Easter and spring fair discovery — provisional programme
+
+Irvin Leisure https://irvinleisure.co.uk/upcoming-funfairs/?entry=207 explicitly labels its schedule proposed and subject to change. Seven target-year spring leads recorded separately, no confirmed core count or days pending operational verification. Individual pages for Shepherd's Bush and Church Street provide detailed times; retain advertised rather than unconditional confirmation.
+
+| Event | Proposed 2027 range | Notes |
+|---|---|---|
+| Hampton Court Palace Green Funfair | 25–30 Mar | KT8 9BW; physical borough to check, not assume from postal address |
+| Shepherd's Bush Green Easter Family Funfair | 26 Mar–11 Apr | W12 8AA, Hammersmith and Fulham; https://irvinleisure.co.uk/upcoming-funfairs/shepherds-bush-green-easter-family-funfair-2027/ lists all 17 days 13–21; entrance charge amount not stated, ride tokens separate |
+| Crystal Palace Park Funfair | 2–18 Apr | SE19 1UA; venue/permission and daily opening pending |
+| Clapham Common Spring Funfair | 16–25 Apr | SW4 9AN; separate spring edition, venue/permission pending |
+| Roundwood Park Funfair | 23 Apr–9 May | NW10 3SH; daily opening pending |
+| Mile End Park Funfair | 30 Apr–10 May | E3 4TU; daily opening pending |
+| Church Street Fair | 9 May | Westminster NW8 8EP; https://irvinleisure.co.uk/upcoming-funfairs/the-church-street-fair-2027-free-entry/ publishes 11–20, free entry, food stalls and community activities; separate from daily Church Street Market |
+
+Clapham Common winter funfair through 3 Jan also appears in proposed schedule; hold for January back-reference and separate seasonal-attraction scope. Do not count 2026 Primrose Hill Street Fair. These are supplemental primary leads, not demonstrated London Travel Geek memberships. Explicit proposed status and future permissions/changes require recheck. No bulk copying of descriptions or assets.
+
+### Matrix checkpoint
+
+London Travel Geek March remains P. Major-events heading 33/33 scope-classified, monthly guide themes and conventions checked, six exhibition openings dispositioned; evening-pick panel sampled only, not complete. Seven proposed spring fair leads retained; no new confirmed core identities or programme days. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 30/156 (Jan 13/13, Feb 13/13, Mar 4/13); zero fully reconciled cells. Cumulative 295 missing core identities (157 standing, 138 dated), 535 published missing programme days. No production edits, application tests or deployment. Next: Visit London March.
