@@ -897,8 +897,8 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
 | The LDN Directory | P | P | N | N | N | N | N | N | N | N | N | N |
 | London Travel Geek | P | P | P | P | P | P | P | P | P | P | P | P |
-| On In London | P | P | P | — | — | P | P | — | — | — | — | — |
-| Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
+| On In London | P | P | P | P | P | P | P | N | N | N | P | N |
+| Time Out London | P | P | P | P | P | P | P | P | P | P | P | P |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
 | Stallday | P | P | P | P | P | P | P | P | P | P | P | P |
@@ -3132,4 +3132,59 @@ https://onin.london/ is an editorial article archive with publication-month navi
 - Line of Duty: Operation Echo is announced for early 2027, no exact date in comparator; extended immersive experience. https://onin.london/line-of-duty-operation-echo/ .
 - Exclude Download Festival (Donington Park) and Victorious Festival (Portsmouth) outside Greater London; ordinary restaurant opening Kuchisabi excluded from event inventory unless separate dated public programme identified.
 
-February, March, June and July advance to P on extended entertainment evidence only. January remains P. Other months remain pending for dedicated extraction; no assertion that no events exist. Overall matrix: 57 P, 24 R, 13 N, 62 pending, 0 C; 94/156 investigated to some degree. Production unchanged. Next: On In London remaining months, then Time Out London. 
+February, March, June and July advance to P on extended entertainment evidence only. January remains P. Other months remain pending for dedicated extraction; no assertion that no events exist. Overall matrix: 57 P, 24 R, 13 N, 62 pending, 0 C; 94/156 investigated to some degree. Production unchanged. Next: On In London remaining months, then Time Out London.
+
+## 83. On In London — remaining month searches and year-error correction (1 December 2026)
+
+Separate indexed searches for April, May, August, September, October, November and December 2027 found these additional records. Editorial publication dates do not identify event months. No complete dated inventory or denominator established.
+
+| Event | Target-year dates / location | Evidence and disposition |
+|---|---|---|
+| The Hallelujah House: Inside Handel's HQ | Until 14 Mar, Handel Hendrix House, Westminster | Comparator and museum agree; opening date still to reconcile. |
+| Ronnie Wood: The Jimi Hendrix Portraits | Until 11 Apr, same museum | Comparator and museum agree; opening date still to reconcile. |
+| Pirates of the Caribbean: The Immersive Adventure | From 16 Feb; extended run through 6 Jun, Greenwich Peninsula | Original comparator announced February opening; Disney ticketing confirms extension booking period 27 Apr–6 Jun, not daily performances. Visit London heading is stale (11 Mar–25 Apr). Extended entertainment. |
+| Comedy vs AI: Garrett Millerick's I, Robot | 27 Feb, 29 May, 17 Jul at 19:00, Royal Institution, Westminster | Comparator lists all dates; venue confirms event identity, age 18+ and 19:00 time but accessible venue page lacks explicit 2027 session dates. Treat as announced comparator dates pending individual venue listings. February/May Library, July Faraday Theatre. |
+| Terry Pratchett Saved My Life | 6 Nov, Bloomsbury Theatre, Camden | Announced comparator and Chortle agree; tickets advertised on sale 4 Dec 2026. Artist site no readable text; primary date remains pending. Other UK tour dates are outside Greater London. |
+
+Sources:
+- https://onin.london/christmas-at-handel-hendrix-house/ ; https://handelhendrix.org/whats-on
+- https://onin.london/world-exclusive-secret-cinema-announces-disneys-pirates-of-the-caribbean-the-immersive-adventure-a-world-premiere-production-coming-to-london-in-february-2027/ ; https://www.disneytickets.co.uk/secret-cinema-pirates-of-the-caribbean-tickets/group-enquiry ; https://www.ticketmaster.co.uk/disneys-pirates-of-the-caribbean-the-tickets/artist/5756159
+- https://onin.london/comedy-vs-ai-garrett-millericks-i-robot/ ; https://www.rigb.org/whats-on/comedy-vs-ai-garrett-millericks-i-robot
+- https://onin.london/terry-pratchett-saved-my-life-marc-burrows-announces-new-uk-tour/ ; https://www.chortle.co.uk/comics/m/34724/marc_burrows/tour ; https://www.marcburrows.co.uk/live-dates
+
+False positives: Holy Fool review says 10 October 2027, but Park Theatre explicitly confirms 10 October 2026. Exclude wrong-year result (https://onin.london/holy-fool-at-park-theatre-review/ ; https://parktheatre.co.uk/events/holy-fool/). Other Art Fair and London Restaurant Festival articles explicitly concern October 2026; Old Spitalfields switch-on and Battersea Fireworks are November 2026; Hawk's Nest and Winter Wildfire Christmas events are December 2026. Retain recurrence leads only where separately needed, not confirmed 2027 dates. The South Africa safari, Portsmouth Victorious festival, and Warner Bros Studio Tour in Hertfordshire fall outside Greater London. September and October dates of the Pratchett tour are outside London. January follow-up: newer comparator article announces Line of Duty: Operation Echo bookings from 26 Jan 2027, superseding vague early-2027 lead; primary ticket date not inspected. https://onin.london/66066-2/ .
+
+April, May and November advance to P; August, September, October and December to N (dated in-scope inventory not located in targeted searches, not zero events). On In London all 12 cells investigated to some degree, 8 P and 4 N. Overall 60 P, 24 R, 17 N, 55 pending, 0 C; 101/156 investigated to some degree. No production changes.
+
+## 84. Time Out London — annual exhibition programmes and festival leads (1 December 2026)
+
+Source https://www.timeout.com/london/things-to-do offers rolling Today/Week/Weekend and editorial planning guides; no complete 2027 denominator established. Targeted retrieval of year-specific exhibition announcements and festival articles, not complete event extraction. All months intersect at least one dated comparator exhibition or event; long-running exhibitions are one series, not separate monthly events.
+
+| Event | Published run | Venue |
+|---|---|---|
+| Monet: Painting Time | 25 Feb–27 Jun 2027 | Tate Modern |
+| Punk to Pop | 13 Mar 2027–2 Jan 2028 | V&A South Kensington |
+| South Asia Now: Fashion. Art. Design. | 24 Apr 2027–23 Jan 2028 | V&A East Museum |
+| Sculpture in Clay | 29 May 2027–6 Feb 2028 | V&A South Kensington |
+| Chintz | 18 Sep 2027–4 Jun 2028 | V&A South Kensington |
+| Dayanita Singh | 10 Mar–23 May 2027 | Barbican, The Curve |
+| Characters of Fashion | 15 Apr–29 Aug 2027 | Barbican Art Gallery |
+| Ximena Garrido-Lecca | 6 May–1 Aug 2027 | Barbican Sculpture Court |
+| Magdalene Odundo | 2 Sep 2027–9 Jan 2028 | Barbican Lakeside Gallery |
+| Rosa Barba | 23 Sep 2027–30 Jan 2028 | Barbican foyer |
+| Alice Adams | 7 Oct 2027–6 Feb 2028 | Barbican Art Gallery |
+| Field Day | 29 May 2027 | Brockwell Park |
+| Meltdown | 10–20 Jun 2027 | Southbank Centre |
+| Labyrinth on the Thames, BICEP | 31 Jul 2027 | Old Royal Naval College |
+
+Sources and verification:
+- https://www.timeout.com/london/art/monet-painting-time ; Tate primary exhibition page https://www.tate.org.uk/whats-on/tate-modern/monet returned 403, retain comparator dates pending direct confirmation.
+- https://www.timeout.com/london/news/v-and-a-museums-london-programme-2027-071626 ; https://www.vam.ac.uk/whatson?type=exhibition confirms openings (24 April East opening as reported in comparator; closing dates need individual primary checks). https://www.vam.ac.uk/exhibitions/sculpture-in-clay ; https://www.vam.ac.uk/exhibitions/south-asia-now-fashion-art-design .
+- https://www.timeout.com/london/news/barbican-centre-2027-art-programme-091726 ; all six dates directly confirmed by venue's announcement https://www.barbican.org.uk/our-story/press-room/barbican-announces-2027-visual-arts-programme-couture-returns-to-the-concrete . Two public installations and four exhibitions, not six separate market events.
+- https://www.timeout.com/london/news/field-day-2027-headliners-fakemink-overmono-tickets-prices-112426 ; https://www.fielddayfestivals.com/ confirms 29 May. Extended music.
+- https://www.timeout.com/london/music/fka-twigs-meltdown ; https://www.southbankcentre.co.uk/events/meltdown/ (previously verified section 80).
+- https://www.timeout.com/london/music/labryinth-on-the-thames ; https://ornc.org/whats-on/labyrinth-on-the-thames/ (prior audit covers additional dates; don't add duplicate series).
+
+Seasonal markets: Time Out Christmas market articles are 2026 editions, some extending into January 2027: Kingston and Leicester Square until 3 Jan, Southbank Winter Market until 3 Jan. Verify individual end dates and prior coverage; not evidence for winter 2027/28. https://www.timeout.com/london/news/christmas-market-opening-dates-2026-110626 ; https://www.timeout.com/london/things-to-do/leicester-square-christmas-market ; https://www.timeout.com/london/things-to-do/southbank-centre-winter-market . King's Cross article overall seasonal end 3 Jan does not imply all constituent market sessions run to that date. https://www.timeout.com/london/things-to-do/kings-cross-at-christmas .
+
+February–December Time Out cells advance to P on dated programme evidence (November/December principally long-running exhibitions, not dedicated seasonal market inventory). January remains P. This is a preliminary cross-month programme pass, not a month-by-month complete source extraction. Dedicated market, seasonal and entertainment categories plus primary and production matching remain outstanding. Overall 71 P, 24 R, 17 N, 44 pending, 0 C; 112/156 investigated to some degree. No production data changed. Next: Time Out targeted festival/market follow-up and Visit London month guides February onward.
