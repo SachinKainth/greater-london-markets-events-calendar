@@ -4089,3 +4089,97 @@ Numbers 1–113 retain historical extraction numbering, with #95 omitted as dupl
 | Roam LDN Jan | P | 116/116 observed market title strings dispositioned | Headline 124/125 varies; full source inventory unavailable, four held titles, dates/exhibitions/festivals incomplete |
 
 3/156 cells with explicit second-pass records, 0/156 C; 82 P, 24 R, 50 N unchanged. Next January comparator cell: London Travel Geek (enumerate dated core events and separate extended stream), then other January sites. Revisit Roam when a reproducible complete inventory or new snapshot is available; do not repeat identical failed retrieval. No production changes, tests or deployment.
+
+## 109. Matrix-first: London Travel Geek January 2027 (1 December 2026)
+
+Annual and catalogue baseline unchanged. Comparator surfaces inspected 1 Dec: https://www.londontravelgeek.co.uk/whats-on/big-events/ (updated 30 Nov); https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-january/ (one-evening-pick panel dated 26 Nov); https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ ; https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ (updated 25 Nov); https://www.londontravelgeek.co.uk/whats-on/ . The main What's On rolling view did not expose a complete January-filtered inventory in accessible text. Distinguish exact denominators for bounded editorial sections from a full-site inventory.
+
+### Major-events calendar: complete January-heading crosswalk (18/18)
+
+| Title | Published January date / venue | Disposition |
+|---|---|---|
+| London New Year's Day Parade | 1 Jan, central London | Missing already counted, london-parade |
+| Johnstone's Paint Masters Snooker | 10–17 Jan, Alexandra Palace | Extended sport, section 9 primary verified |
+| Romeo & Juliet | 14 Jan, London Coliseum | Extended ballet, opening date only |
+| Three and a Bit | 14 Jan, Almeida | Extended theatre |
+| The Seagull | 15 Jan, Sam Wanamaker Playhouse | Extended theatre |
+| aespa LIVE TOUR | 16 Jan, O2 | Extended concert |
+| Purpose | 16 Jan, Royal Court | Extended theatre |
+| August: Osage County | 18 Jan, Noël Coward | Extended theatre |
+| The Guilty | 18 Jan, Harold Pinter | Extended theatre |
+| Winter Lights | 19–30 Jan, Canary Wharf | Missing already counted, canary-wharf-winter-lights |
+| London Art Fair | 20–24 Jan, Business Design Centre | Existing annual londonArtFair, five public dates |
+| Five Finger Death Punch | 23 Jan, O2 | Extended concert |
+| MegaCon Live London | 23–24 Jan, ExCeL | Missing already counted, megacon-live |
+| Henry V | 26 Jan, Old Vic | Extended theatre |
+| A Boogie Wit Da Hoodie | 27 Jan, O2 | Extended concert |
+| Two Door Cinema Club | 28 Jan, O2 | Extended concert |
+| Friday Night Is Music Night | From 29 Jan, Alexandra Palace, 3 dates advertised | Extended concert series, individual dates not checked |
+| Jack Whitehall: Bad Influence | 30 Jan, O2 | Extended comedy |
+
+18 rows: 4 core (3 already counted missing, 1 existing date match), 14 extended leads, not individually primary-verified except previously verified Masters. Do not equate an opening date with a full performance schedule. The convention guide's January heading has exactly two records: MegaCon (above) and Destinations Holiday & Travel Show, Olympia 28–31 Jan (already counted section 105, destinations-travel-show). Both mapped. No additional counts from these bounded sections.
+
+### January editorial guide — seasonal/festival sections
+
+| Listing | January disposition |
+|---|---|
+| New Year's Day Parade | Same as major calendar |
+| Winter Wonderland | New missing seasonal festival; organiser confirms 1–3 Jan, see below |
+| Southbank Centre Winter Market | Already counted; 2 Jan only, closed 1 Jan; comparator now agrees |
+| Christmas at Kew | Until 3 Jan, extended seasonal light-trail lead; session calendar pending |
+| Hampton Court Palace rink / Winter Palace | Until 3 Jan, linked seasonal experiences; separate admission and session check pending, extended |
+| Christmas at the Tower | Until 3 Jan, included seasonal attraction; extended lead |
+| Glide Battersea | Until 3 Jan, extended skating |
+| Leicester Square / St Martin's Lane lights | Through 6 Jan; passive display, separate from switch-on event; hold scope |
+| King's Cross Winter Market | Already counted 2–3 Jan; closed 1 Jan; free entry comparator claim |
+| Alexandra Palace Festive Skate | Until 4 Jan, extended skating |
+| Skate Somerset House | Until 10 Jan, extended skating |
+| Winter Lights | Same as major calendar |
+| London Art Fair | Same as major calendar, preview correction below |
+| MimeLondon | Extended performing arts festival 9 Jan–6 Feb; January listings TOUT/RIEN 12–16, FOOD 13–17, KIN 20–23, COLLABORATOR 19–23, ABSENCE AND PRESENCE 19–23, INHALE DELIRIUM EXHALE 23–24, The General 31; organiser https://mimelondon.com/ to verify individually |
+| Irish Film Festival London | 27–31 Jan, extended film; 1 Feb awards separate; primary check pending |
+| Destinations | Same as convention guide |
+| Leicester Square Christmas Market (major guide On now) | Comparator 1–3 Jan tail; local BID https://leicestersquare.london/updates/londons-west-end-is-set-to-sparkle-as-christmas-lights-switch-on-this-november confirms festive markets associated with Skate Leicester Square and rink through 3 Jan, not separately enumerated stall dates/entry. Hold market until operator confirms exact dates, avoid duplicate ice rink identity. |
+
+London Art Fair: comparator January editorial guide distinguishes a public paid preview evening 19 Jan 17–21 (£42.75 advance including fee / £47 door) from VIP preview earlier in day. BDC https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/ labels 19 Jan VIP; ticket partner indexed https://londonartfair.seetickets.com/content/ticket-options identifies VIP separately, but direct ticket page and https://www.londonartfair.co.uk/tickets/ return 403. Existing five public dates remain correct; hold potential missing 19 Jan public preview until full primary ticket option verified, no day count added.
+
+| Ledger key | Identity | Borough | Venue | 2027 programme dates | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | Westminster | Hyde Park | 1 Jan 11–22; 2–3 Jan 10–22 | 3 | Mandatory timed entry; season tariff displays £1 off-peak (copy says free, conflicting), £5.50 standard, £8.25 peak, fees inclusive; date/session price unknown; £25 advance transaction unlocks free admission conditionally | https://hydeparkwinterwonderland.com/tickets-guide/ ; https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0 |
+
+This core event is a new missing identity (previously described in section 82 but not counted). Do not apply 2026/27 dates to winter 2027/28. No price filter classification without date-level ticket evidence.
+
+### Long-running exhibitions — bounded guide crosswalk, representation pending
+
+The specialist annual guide has 16 entries already open and running into 2027; all intersect January and are absent as scheduled exhibition identities in the baseline. Record as candidate missing run records rather than expanding into hundreds of programme days. Comparator dates below are closing dates; full primary opening dates, holidays, availability, admission and identity verification still required unless stated.
+
+| Exhibition | Venue | Ends 2027 | Status |
+|---|---|---|---|
+| Renoir and Love | National Gallery | 31 Jan | Run candidate |
+| Korea | British Museum | 31 Jan | Run candidate |
+| Robert Ryman: The Real Thing | Barbican | 28 Feb | Run candidate |
+| Nan Goldin: You Never Did Anything Wrong | Hayward | 14 Mar | Run candidate |
+| Peggy Guggenheim in London | Royal Academy | 14 Mar | Run candidate |
+| Es Devlin: Other Worlds | Design Museum | 4 Apr | Run candidate |
+| Van Eyck: The Portraits | National Gallery | 11 Apr | Run candidate |
+| Vanessa Bell & Duncan Grant: Inside Bloomsbury | Tate Britain | 11 Apr | Run candidate |
+| Tarek Atoui: Hold | Tate Modern | 11 Apr | Run candidate |
+| Queen Elizabeth II: Her Life in Style | King's Gallery | 18 Apr | Run candidate |
+| Becoming America | Science Museum | 25 Apr | Run candidate |
+| Julio Le Parc: Light. Colour. Action. | Tate Modern | 3 May | Run candidate |
+| Constantinople to Istanbul | V&A | 9 May | Run candidate |
+| Wildlife Photographer of the Year | Natural History Museum | 11 Jul | Run candidate |
+| Bayeux Tapestry | British Museum | 11 Jul | Run candidate; comparator reports public tickets sold out through 31 Mar, primary https://www.britishmuseum.org/exhibitions/bayeux-tapestry returned 403 |
+| The Nue Black Aesthetic | Design Museum | 8 Aug | Run candidate |
+
+Additional January editorial exhibition section titles (excluding overlaps above): Frida: The Making of an Icon (3 Jan); Windrush Food Culture (3 Jan); The Music is Black (10 Jan); Rising Voices (10 Jan); LAIKA Wildwood (10 Jan); Justin Caguiat Change Ringing (10 Jan); Salman Toor Someone Like You (10 Jan); Ana Mendieta (17 Jan); Zineb Sedira (17 Jan); Freddie Mercury Splendid Things (17 Jan); Painting the French Riviera (31 Jan); Amar Kanwar (31 Jan); PLATFORM Simone Brewster (24 Jan); Yinka Shonibare and Thomas Gainsborough (7 Feb). Fourteen additional distinct candidates, one directly verified: Royal Museums Greenwich https://www.rmg.co.uk/whats-on?ev_type=67448&loc=72928 states Windrush Food Culture daily until 3 Jan, free at National Maritime Museum. Keep in long-running run ledger (30 unique candidate runs across these two sections; not added to core 257-series/day count pending consistent run representation and other primary checks). The main major guide's separate On now section and rolling feed have further exhibition leads, not exhaustively reconciled here.
+
+### Extended and non-event rows from January editorial guide
+
+Additional theatre opening Dirty Dancing 19 Jan; closing runs Nutcracker (Royal Ballet 13 Jan, ENB 10 Jan), Matthew Bourne Cinderella 17 Jan, A Christmas Carol Goes Wrong 23 Jan, Palladium Cinderella 10 Jan, Cirque Alice 3 Jan, Into the Woods 9 Jan, Jesus Christ Superstar 9 Jan, Beetlejuice 2 Jan. Extended leads only; no daily session assumptions. Darts championship through 3 Jan and FA Cup third round 9 Jan (draw pending) extended sport; Premier League table has 15 match references, not independently checked. New Year ticket sale and Glorious Madness ticket release are sales dates, not January performances. Observatory closure, transport strikes and routine attraction opening not events.
+
+January guide's one-pick-per-day panel has 20 rows (1–20 Jan only): annual souvenir programme (1, merchandise/non-event); Cheap Street (2); Sherlock Holmes and the 12 Days of Christmas (3); Ballet Introduction taster (4); Max Olesker (5); Brandee Younger (6); Bring The Laughter (7); Fleetwood Mac Rumours (8); Absolute Bowie (9); Sophie's Surprise Christmas Party (10); Touch Tour (11, accessibility session not gig); Dainis Rijkuris (12); Yarn Play (13); Transitions And Transgressions (14); Dave Hause & The Mermaid (15); Junior Department 100 (16); Cirque du Soleil Kurios (17); January Blues Festival Band of Friends (18); The King's Ransom (19); BSL Tour of Robert Ryman (20, linked exhibition access session not gig). All except the non-event, linked accessibility sessions and Yarn Play are extended leads; primary session validation outstanding. Firepit's current primary https://www.firepit.art/whats-on/ does not list 13 Jan Yarn Play; next published date 10 Feb; second-Wednesday rule alone not proof of January session. Hold stale January claim, no count.
+
+### Matrix checkpoint
+
+London Travel Geek January P retained: 18/18 major-calendar heading, 2/2 convention-guide heading, 16/16 annual exhibition carryover section, 20/20 editorial one-pick panel classified; supplementary seasonal/festival and exhibition sections mapped above. These are overlapping bounded inventories, not summed site-wide unique records. Full rolling January inventory, remaining On now entries, detailed primary extended/exhibition verification remain blockers. Fourth cell has explicit second-pass record (4/156); zero C; initial 82 P/24 R/50 N unchanged. New core addition 1 series/3 days: cumulative 258 missing identities (148 standing,110 dated), 450 published programme days. Separate 30 candidate exhibition runs not added to those totals. No production changes, tests or deployment. Next: Visit London January, then remaining January source cells; revisit full London Travel Geek inventory when accessible rather than assume editorial selection equals complete parity.
