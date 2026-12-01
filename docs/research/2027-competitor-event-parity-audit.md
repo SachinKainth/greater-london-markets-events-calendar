@@ -897,7 +897,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
 | The LDN Directory | P | P | N | N | N | N | N | N | N | N | N | N |
 | London Travel Geek | P | P | P | P | P | P | P | P | P | P | P | P |
-| On In London | P | — | — | — | — | — | — | — | — | — | — | — |
+| On In London | P | P | P | — | — | P | P | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
@@ -3102,3 +3102,34 @@ Other comparator observations (not independently date-verified in this pass):
 Supplemental primary venue leads not proven comparator listings: ExCeL's https://www.excel-london.co.uk/visitor/whats-on lists London International Motor Show 26–28 Feb, Photography & Video Show 13–16 Mar, London Card Show XL 16–18 Apr. Keep distinct from Card Market London; public admission and identity reconciliation outstanding.
 
 All London Travel Geek cells now P on partial evidence, not full extraction. Overall matrix: 53 P, 24 R, 13 N, 66 pending, 0 C; 90/156 investigated to some degree. No production data changed. Next: complete targeted core exhibition and festival extraction, then On In London.
+
+## 81. London Travel Geek — specialist guide verification (1 December 2026)
+
+Reviewed https://www.londontravelgeek.co.uk/articles/london-food-festivals-2027/ and https://www.londontravelgeek.co.uk/articles/exhibitions-conventions-london/ ; museum exhibition guide https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ contains distinct long-running dated exhibitions, still requiring individual reconciliation. Findings below are targeted primary-source updates, not proven missing production records.
+
+| Event | 2027 date / qualification | Primary evidence |
+|---|---|---|
+| Collect, Somerset House | 26–28 Feb; previews 24–25 Feb | https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session |
+| Affordable Art Fair Battersea spring | 3–7 Mar | https://affordableartfair.com/fairs/london-battersea-spring/ |
+| Affordable Art Fair Hampstead | 5–9 May | https://affordableartfair.com/fairs/ |
+| Photo London, Olympia National Hall | 12–16 May overall; secondary evidence 12 May VIP preview, regular public days 13–16 May; public ticket detail pending | https://photolondon.org/applications-2027/ ; https://photolondon.org/ |
+| London Coffee Festival, Truman Brewery | 13–16 May overall; two trade days and public weekend 15–16 May; visitor page still displays some 2026 hours | https://www.londoncoffeefestival.com/ ; https://www.londoncoffeefestival.com/visiting |
+| British Art Fair, Saatchi Gallery | 23–26 Sep | https://www.britishartfair.co.uk/fair-information |
+| Affordable Art Fair Battersea autumn | 13–17 Oct | https://affordableartfair.com/london/ |
+| London Vegan Fayre | 4 Dec, 10–18, explicitly TBC; 2027 venue not confirmed by retrieved organiser page | https://www.vegfest.co.uk/about-2/our-events/ |
+| Hyper Japan | London return announced, dates pending | https://hyperjapan.co.uk/festival/ |
+
+Supplemental MCM organiser FAQ also lists 24–26 October 2027; recheck before publication, particularly autumn date range, and do not treat as comparator-confirmed from its 2026 retrospective. https://www.mcmcomiccon.com/london/en-us/help/faqs.html . London Restaurant Festival autumn dates pending in comparator, as are Taste of London and Meatopia. Knit + Stitch 7–10 Oct lead from secondary sources still needs direct organiser confirmation. No museum exhibition full enumeration or production identity reconciliation completed. London Travel Geek statuses unchanged.
+
+## 82. On In London — editorial source initial dated follow-up (1 December 2026)
+
+https://onin.london/ is an editorial article archive with publication-month navigation, not an event-date calendar in accessible current snapshot. This differs from the earlier stale category surface; do not confuse publication date with event date. Site-restricted searches for 2027 retrieved the following dated leads; not a full denominator.
+
+- Hyde Park Winter Wonderland through 3 Jan 2027, part of the 2026/27 edition, independently confirmed by organiser and Royal Parks; not evidence of 2027/28 edition. https://onin.london/hyde-park-winter-wonderland-opens-registration-for-winter-wishes-2026-a-free-accessible-low-sensory-experience-for-all/ ; https://hydeparkwinterwonderland.com/ ; https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0 .
+- Brick Lane Music Hall adult pantomime at Silvertown, 21 Jan–6 Mar, confirmed by venue; extended theatre, discrete performance dates require matching. https://onin.london/brick-lane-music-hall-celebrates-35th-anniversary-with-new-pantomime-for-grown-ups-sleeping-beauty-and-the-little-prick/ ; https://bricklanemusichall.co.uk/whats-on/ .
+- BST Hyde Park Bon Jovi 24 June and RAYE 10 July; official festival also confirms additional RAYE date 11 July. Extended music programme, not core market coverage. https://onin.london/american-express-presents-bst-hyde-park-announces-first-headliner-for-2027-bon-jovi-thursday-24-june-2027/ ; https://www.bst-hydepark.com/info-details/general-info/ .
+- LUMINISCENCE, Westminster Cathedral: comparator and ticket partner report through 30 Jan, Visit London reports through 6 Feb; resolve conflicting extension dates before confirming final end date. https://onin.london/luminiscence-announces-christmas-show-and-extension-at-westminster-cathedral/ ; https://feverup.com/m/643072?seasonal=pd3ae5p ; https://www.visitlondon.com/things-to-do/event/51197626-luminiscence-london .
+- Line of Duty: Operation Echo is announced for early 2027, no exact date in comparator; extended immersive experience. https://onin.london/line-of-duty-operation-echo/ .
+- Exclude Download Festival (Donington Park) and Victorious Festival (Portsmouth) outside Greater London; ordinary restaurant opening Kuchisabi excluded from event inventory unless separate dated public programme identified.
+
+February, March, June and July advance to P on extended entertainment evidence only. January remains P. Other months remain pending for dedicated extraction; no assertion that no events exist. Overall matrix: 57 P, 24 R, 13 N, 62 pending, 0 C; 94/156 investigated to some degree. Production unchanged. Next: On In London remaining months, then Time Out London. 
