@@ -5492,3 +5492,51 @@ Capel Manor Gardens Easter Egg-Stravaganza, Enfield EN1 4RQ, independently locat
 ### Matrix checkpoint
 
 Visit London March remains P. Main editorial recommendations 14/14 dispositioned; three further routine suggestions scoped; targeted Easter and primary festival checks completed, not full linked-guide inventory. Two new dated core identities, 15 published programme days, plus separate seasonal and sporting records. First pass 156/156 (83 P, 24 R, 49 N); explicit second-pass investigations 31/156 (Jan 13/13, Feb 13/13, Mar 5/13); zero fully reconciled cells. Cumulative 297 missing core identities (157 standing, 140 dated), 550 published missing programme days. No production edits, application tests or deployment. Next: Time Out London March.
+
+## 135. Matrix-first: Time Out London March 2027 (1 December 2026)
+
+The dedicated https://www.timeout.com/london/london-events-in-march still explicitly covers March 2026. No date extrapolation. Targeted indexed 2027 announcements, current art guide and previously unresolved car-boot guide checked; no all-site March denominator. Reuse the 12-title standing market crosswalk in section 123; not a fresh complete March session audit.
+
+### Seven-entry car-boot guide crosswalk
+
+https://www.timeout.com/london/shopping/londons-best-car-boot-sales is dated 28 February 2024; current operator evidence controls.
+
+| Identity | Disposition |
+|---|---|
+| Princess May Car Boot | Existing princess-may-carboot; https://www.londoncarboot.com/ retains weekend 07:30–14; holiday dates not individually confirmed |
+| Battersea Car Boot | Hold reopening; https://www.findcarboot.co.uk/battersea-car-boot-sale/ reports building work and https://carbootsalesnearme.com/greater-london/london reports temporarily closed without confirmed reopening. No March schedule inferred from 2024 guide. |
+| Denham Giant Car Boot | Exclude: Denham Roundabout, UB9 5PG, Buckinghamshire, outside Greater London. https://giantcarboot.co.uk/ announces March 2027 seasonal return, not exact dates; https://giantcarboot.co.uk/contact-us/ gives location. |
+| Capital Carboot | Existing capital-carboot. https://www.capitalcarboot.com/ gives first two Saturdays, but https://www.capitalcarboot.com/about gives first and third Saturdays. Retain conflict, no Saturday projection; Easter exception applies to Sunday rule, verify 28 Mar before publishing. |
+| Peckham Car Boot | Existing peckham-carboot. https://www.peckhamcarboot.com/event-list currently exposes historical 2026 events only; no confirmed 2027 anchor. Do not generate alternate Sundays. |
+| Classic Car Boot Sale | Newly verified April edition below; no March date published. |
+| St Augustine's Car Boot | Existing st-augustine-carboot. https://www.londoncarboot.com/venues/st-augustines-school/ supports Saturday operation; individual March dates not confirmed. |
+
+All seven comparator titles dispositioned; no projected occurrences added. Time Out's later Leyton article https://www.timeout.com/london/news/peckham-car-boot-sale-leyton-081926 remains a 2026 trial lead (section 112), not 2027 evidence.
+
+### New dated core identity — April back-reference
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| classic-car-boot-kings-cross | Classic Car Boot Sale | Camden (King's Cross estate; exact edition footprint pending) | King's Cross | 24–25 Apr 2027 | 2 | Current ticket price and hours pending | https://www.classiccarbootsale.co.uk/about/ ; https://www.classiccarbootsale.co.uk/trader-applications/ |
+
+Organiser explicitly names the next King's Cross edition and both dates; no assumption of three London editions, no import of historical ticket tariff or hours. Granary Square/Coal Drops Yard are comparator's historical footprint; final edition layout pending. Core market identity absent from preceding counted ledger and unchanged production schedule/catalogue blobs (section 91). One new identity and two published days, April back-reference not March membership.
+
+### March exhibition and entertainment verification
+
+| Identity | Disposition |
+|---|---|
+| WOW London | Already counted section 134; Time Out announcement https://www.timeout.com/london/news/women-of-the-world-festival-has-announced-that-it-is-returning-to-london-in-2027-031126 supports 5–7 Mar |
+| Nan Goldin | Time Out rolling guide lists 7 Mar end, official https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/ explicitly confirms 14 Mar, superseding comparator. £19 standard, Mondays closed. Existing section 130 run. |
+| Beyond the Streets | Existing candidate now reconfirmed by Saatchi https://www.saatchigallery.com/exhibition/beyond-the-streets : 11 Nov 2026–5 May 2027. Not a core market. |
+| Art Deco: The Golden Age of Poster Design | Existing candidate, Time Out gives 1 Mar end https://www.timeout.com/london/art/art-deco-the-golden-age-of-poster-design ; other sources give spring or May. Exact primary closing date not obtained; hold. |
+| Peggy Guggenheim | Existing exhibition candidate, comparator 14 Mar end https://www.timeout.com/london/art/peggy-guggenheim-in-london ; no new primary verification. |
+| Punk to Pop | Existing exhibition; V&A https://www.vam.ac.uk/exhibitions/punk-to-pop and https://www.vam.ac.uk/articles/about-the-punk-to-pop-exhibition confirm public opening 13 Mar; closing date not independently resolved here. |
+| Caesar | Existing extended run now venue-confirmed https://www.hoxtonhall.co.uk/home : 23 Feb–21 Mar 2027; individual sessions not reconciled. |
+| Sonia Boyce | Time Out https://www.timeout.com/london/art/sonia-boyce supports 24 Mar–22 Aug; conflict with London Travel Geek 26 Mar persists pending canonical Tate confirmation. |
+| Monet | Existing candidate, comparator https://www.timeout.com/london/art/monet-painting-time repeats dates; no new canonical primary verification. |
+
+Targeted checks, not full ten-title art guide or full performance inventory. Exhibition and immersive records kept separate from core counts.
+
+### Matrix checkpoint
+
+Time Out March remains P. Seven car-boot titles dispositioned, targeted March announcements checked; old March guide is not a 2027 inventory. One new dated identity and two published April programme days. First pass 156/156 (83 P, 24 R, 49 N); second-pass records 32/156 (Jan 13/13, Feb 13/13, Mar 6/13), zero fully reconciled cells. Cumulative 298 missing core identities (157 standing, 141 dated), 552 published missing programme days. No production edits, application tests or deployment. Next: Stallday March.
