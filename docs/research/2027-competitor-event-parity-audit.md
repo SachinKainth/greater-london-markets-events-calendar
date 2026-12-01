@@ -6641,3 +6641,196 @@ Chelsea Arts Festival https://chelseaartsfestival.com/ confirms September 2027 r
 ### September batch checkpoint
 
 All 13 targeted September second-pass records appended. Jan–Sep 13/13 each; 117/156 (75%) second-pass records, 39 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. One additional dated core identity and nine published programme-envelope days: 318 missing core identities (157 standing, 161 dated), 640 published missing programme days. Annual/calendar and catalogue baseline SHAs unchanged from section 91 and neither contains Open House Festival; previous provisional lead not counted. Roam 76/108 observed titles, source restrictions, unannounced programmes and independently confirmed sessions remain outstanding. No production changes, application tests or deployment. Next: October, all 13 comparators.
+
+## 221–222. Matrix-first: October Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Targeted batch across all thirteen comparator sites. Direct https://antiquesfairmap.co.uk/area/london/ retains ten entries and https://www.lfm.org.uk/markets-home/ lists nineteen; 28 distinct identities after overlap. Existing identity crosswalk reused.
+
+| Identity | October disposition |
+|---|---|
+| Wimbledon Homes & Antiques Fair | No October date in published six-date programme |
+| Crook Log | 3 Oct, previously counted |
+| Hackney Flea Market | 16–17 Oct 10–17, reconfirmed |
+| Giant London Flea | No October date established |
+| Big South London Flea | 23 Oct 10–17, reconfirmed |
+| Peckham Salvage Yard | 24 Oct 10–17, reconfirmed |
+| Walthamstow Flea | 3 Oct 11–17, reconfirmed |
+| Marylebone Farmers' Market | Sundays 3,10,17,24,31 projected |
+| Greenwich Market | 31 daily openings projected, exceptions pending |
+| Old Spitalfields Thursday Antiques | 7,14,21,28 projected |
+
+Operator https://hackneyfleamarket.com/ explicitly confirms five October days across the four flea identities, already counted. LFM projection checked against all nineteen current operator entries: five Saturdays × 9 =45, five Sundays × 7 =35, four Wednesdays × 2 =8, four Thursdays × 2 =8, total 96 projected occurrences (Bloomsbury operates both Wed and Thu); not separately published dates. Both R retained.
+
+## 223. Matrix-first: Roam LDN October 2027
+
+Recomputed 95 titles from October list in section 64 and sections 66–68, excluding September section 65. Targeted indexed searches exposed Swiss Cottage, Ealing and Fulham Farmers' Markets, Holcombe Market and The Grove Market directly in target October pages https://roamldn.com/events/october/ ; https://roamldn.com/es/eventos/octubre/ ; https://roamldn.com/fr/evenements/octobre/ . All existing identities or aliases. English headline remains 332 events / 108 markets, Spanish older 268/108.
+
+| # | Comparator title | Canonical key | Disposition |
+|---:|---|---|---|
+| 1 | Acton Market | acton-general | Existing missing ledger |
+| 2 | Alfies Antiques Market | alfies | Existing missing ledger |
+| 3 | Barking Market | barking | Existing missing ledger |
+| 4 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 5 | Bermondsey Antiques Market | bermondsey-antiques | Existing missing ledger |
+| 6 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 7 | Borough Market | borough-market | Existing missing ledger |
+| 8 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 9 | Bromley Charter Market | bromley-charter | Existing missing ledger |
+| 10 | Lewisham Market | lewisham | Existing missing ledger |
+| 11 | Lower Marsh Market | lower-marsh | Existing missing ledger |
+| 12 | Maida Hill Market | maida-hill | Existing missing ledger |
+| 13 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 14 | Nag’s Head Indoor Market | nags-head-indoor | Existing missing ledger |
+| 15 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 16 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 17 | Deptford Market | deptford | Existing missing ledger |
+| 18 | East Street Market | east-street | Existing missing ledger |
+| 19 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 20 | Romford Market | romford | Existing missing ledger |
+| 21 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 22 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 23 | Shepherd's Bush Market | shepherds-bush | Existing missing ledger |
+| 24 | Stratford Indoor Market | stratford-indoor | Existing missing ledger |
+| 25 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 26 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 27 | Camden Market | camden-market | Existing missing ledger |
+| 28 | Catford Market | catford | Existing missing ledger |
+| 29 | Petticoat Lane Street Food, Wentworth Street | petticoat-lane-food | Existing missing ledger |
+| 30 | Pilgrim’s Way Market | pilgrims-way | Existing missing ledger |
+| 31 | Queen’s Square Market | queens-square | Existing missing ledger |
+| 32 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 33 | Archway Market | archway | Existing missing ledger |
+| 34 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 35 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 36 | Brockley Market | brockley | Existing missing ledger |
+| 37 | Camden Passage Market | camden-passage | Existing missing ledger |
+| 38 | West Green Market | west-green | Existing missing ledger |
+| 39 | West Hampstead Farmers' Market | LFM-West-Hampstead | Existing missing ledger |
+| 40 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 41 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 42 | Alexandra Palace Farmers’ Market | alexandra-palace-farmers | Existing missing ledger |
+| 43 | Blackheath Farmers' Market | LFM-Blackheath | Existing missing ledger |
+| 44 | Brick Lane Market | brick-lane-street | Existing missing ledger |
+| 45 | Chatsworth Road Market | chatsworth-road | Existing missing ledger |
+| 46 | Columbia Road Flower Market | columbia-road-flower | Existing missing ledger |
+| 47 | Food and Farmers Market at Beckenham Place Park | beckenham-place | Existing missing ledger |
+| 48 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 49 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 50 | Horniman Market | horniman | Existing missing ledger |
+| 51 | Islington Farmers' Market | LFM-Islington | Existing missing ledger |
+| 52 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+| 53 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 54 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 55 | Queen’s Sunday Market | queens-sunday | Existing missing ledger |
+| 56 | Queens Park Farmers' Market | LFM-Queens-Park | Existing missing ledger |
+| 57 | Ridley Road Sunday Collective | ridley-road-sunday | Existing missing ledger |
+| 58 | Victoria Park Market | victoria-park | Existing missing ledger |
+| 59 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 60 | Walthamstow Sunday Market | walthamstow-sunday-social | Existing missing ledger |
+| 61 | Wanstead Market | wanstead | Existing missing ledger |
+| 62 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 63 | Chapel Market | chapel | Existing missing ledger |
+| 64 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 65 | Church Street Market | church-street | Existing missing ledger |
+| 66 | Enfield Market | enfield | Existing missing ledger |
+| 67 | Exmouth Market | exmouth | Existing missing ledger |
+| 68 | Greenwich Market | greenwich | Existing missing ledger |
+| 69 | Portobello Road Market | portobello-road | Existing missing ledger |
+| 70 | Queen’s Market | queens-market | Existing missing ledger |
+| 71 | Spitalfields Vinyl Market | spitalfields-vinyl | Existing missing ledger |
+| 72 | Stratford Outdoor Market | stratford-outdoor | Existing missing ledger |
+| 73 | Street Food Market at St James’s Piccadilly | st-james-street-food | Existing missing ledger |
+| 74 | Strutton Ground Market | strutton-ground | Existing missing ledger |
+| 75 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 76 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 77 | Walthamstow Market | walthamstow-traditional | Existing missing ledger |
+| 78 | Watney Market | watney | Existing missing ledger |
+| 79 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 80 | Whitecross Street Market | whitecross | Existing missing ledger |
+| 81 | Wood Street Indoor Market | wood-street-indoor | Existing missing ledger |
+| 82 | Lloyd Park Saturday Market | lloyd-park | Existing missing ledger |
+| 83 | Lymington Avenue Market | HOLD | Held |
+| 84 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 85 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 86 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 87 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 88 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 89 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 90 | Roman Road Market | roman-road | Existing missing ledger |
+| 91 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 92 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 93 | Stoke Newington Farmers' Market | stoke-newington-farmers | Existing missing ledger |
+| 94 | Telegraph Hill Market | telegraph-hill | Existing missing ledger |
+| 95 | Stroud Green Market | stroud-green | Existing missing ledger |
+| 96 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 97 | Holcombe Market | HOLD | Held |
+| 98 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 99 | Fulham Farmers' Market | fulham-farmers | Existing missing ledger |
+| 100 | The Grove Market | the-grove | Existing missing ledger |
+
+100 observed title strings against 108 headline listings; arithmetic gap eight, not verified missing distinct records. P retained; not session-level reconciliation. Ealing temporary-address and Grove alias cautions retained. Chelsea History Festival dates explicitly usual/unconfirmed. MCM 24–26 Oct already counted; unusual Sunday–Tuesday dates require release recheck. Whisky Show, previously uncounted section 67 lead, now reconfirmed in official ticket sale.
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| whisky-show-london | Whisky Show | City of London | Old Billingsgate | 1–3 Oct 2027 | 3 | From £85, day-specific tiers and hours pending | https://whiskyshow.com/london/ ; https://www.thewhiskyexchange.com/events/16729/whisky-show |
+
+French Roam earlier comparator membership, not confirmed market-category classification. Distinct from Welcome to Whisky in February. Ticket price is advertised minimum, not all-day tariff. 
+
+## 224. Matrix-first: London Travel Geek October 2027
+
+Monthly https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-october/ updated 21 Nov but explicitly covers 2026 annual fixtures; no dates or prices extrapolated. Target-year major-event heading https://www.londontravelgeek.co.uk/whats-on/big-events/ has thirteen cards, 1–30 Oct: Andrea Bocelli, The Island, Bootleg Beatles, EPICA, Teskey Brothers, Paloma Faith, S Club, KPop Demon Hunters Golden World Tour, Mika, Texas, Laura Pausini, Meshuggah, The Humans. All extended concerts or theatre openings; no individual ticket verification or core increment. Exhibition guide https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ names Piero della Francesca, primary National Gallery https://www.nationalgallery.org.uk/exhibitions/piero-della-francesca confirms 2 Oct 2027–30 Jan 2028; separate extended exhibition, tariff pending. David Hockney opening lead 7 Oct comparator-only in this pass. Vegan Life Live co-located grouped programme reconfirmed 22–24 Oct by https://london.omyogashow.com/ ; no duplicate. London Restaurant Festival 2027 dates pending. P retained.
+
+## 225. Matrix-first: Visit London October 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/october updated 30 Nov. Targeted highlights and key dates reviewed, not all linked recommendations. BFI dates primary-confirmed below; Frieze and London Literature Festival TBC. Black History Month, Halloween, Oktoberfest and school half term are themes, not standalone dated programmes. Harry Potter studio outside Greater London; routine attractions and ongoing theatre separate. Correct guide's stale clock-change date: 31 Oct 2027, not 25 Oct.
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| bfi-london-film-festival | BFI London Film Festival | Multiple London boroughs | Participating London cinemas and venues | 6–17 Oct 2027 | 12 | Ticketed screenings and other sessions; target-year prices pending | https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners |
+
+BFI explicitly announces 71st edition dates. London programme venue list pending; national partner venues excluded from London listings. One festival identity, twelve published envelope days; no individual sessions yet verified. Distinct from BFI Flare. P retained.
+
+## 226. Matrix-first: Time Out London October 2027
+
+Dedicated https://www.timeout.com/london/london-events-in-october inaccessible. Targeted search did not return reliable newly dated October 2027 core events; older Labyrinth announcement relates to July. Standing market crosswalk reused, not a complete October inventory. P retained.
+
+## 227. Matrix-first: Stallday October 2027
+
+https://stallday.co.uk/vintage-markets retrieved rolling directory, not October denominator. Previously identified London Antique & Vintage Textile Fair 17 Oct reconfirmed by https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2 and antique doll/bear/toy fair 10 Oct by https://antiquedollbearandtoyfair.com/ ; both already counted. Doll fair page contains older 2026 text, newer explicit 2027 heading controls. No additional roster or dated card extracted. P retained.
+
+## 228. Matrix-first: What's Going On October 2027
+
+https://whatsgoingon.london/browse/events/october retrieved snapshot explicitly says October 2026, not target year. Do not use its headline as 2027 denominator. No new independently verified target-year membership from targeted search; previously recorded Mind Body Soul 22–24 Oct and Card Market 31 Oct retained. P retained, not complete.
+
+## 229. Matrix-first: The LDN Directory October 2027
+
+https://theldndirectory.com/ shows 74 live site-wide events and loading featured card. Targeted domain search did not establish October inventory. N retained.
+
+## 230. Matrix-first: On In London October 2027
+
+https://www.oninlondon.com/events/festivals retrieved; find Oct gives no match. Targeted search did not establish reliable October membership. N retained, not zero events.
+
+## 231. Matrix-first: AskGreaterLondon October 2027
+
+https://www.askgreaterlondon.co.uk/events timed out; targeted domain search did not yield target-month inventory. API not retested. N retained.
+
+## 232. Matrix-first: OnToday Greater London October 2027
+
+Both https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 retrieved, find Oct 2027 returns no match. No all-category inventory. N retained.
+
+## 233. Matrix-first: In London Today October 2027
+
+https://www.inlondontoday.com/ current daily December snapshot, find October 2027 no match; targeted domain search no reliable October membership. N retained.
+
+### Supplemental primary discoveries
+
+| Ledger key | Identity | Borough | Venue | Published dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| goldsmiths-fair | Goldsmiths' Fair | City of London | Goldsmiths' Hall | 21–26 Sep and 28 Sep–3 Oct | 12 | Ticketed, 2027 tariff not yet verified | https://www.goldsmithsfair.co.uk/ ; https://www.goldsmithsfair.co.uk/apply/ |
+| hali-london | HALI London 50th anniversary fair and programme | Multiple, precise boroughs pending | Central London multiple venues | 18–24 Oct | 7 | Exact visitor eligibility and tariff pending | https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine |
+
+Goldsmiths' homepage and dated exhibitor application both agree on two six-day periods. About page conflicts by ending first week 27 Sep; hold that extra day pending visitor schedule. Visitor page still uses 2026 tariff; don't copy. HALI organiser confirms revised 18–24 October dates and fair plus lectures/exhibitions, seven-day envelope only, actual fair opening dates and public ticket details pending. No duplicate child programme increments. Supplemental independent primary discoveries, not established comparator memberships. Knit + Stitch, Frieze, PAD and Chelsea History Festival dates remain held. Royal Docks Originals autumn 2027 month-long return announced https://www.royaldocks.london/articles/royal-docks-originals-returns-for-2027 but precise dates not published; no increment.
+
+### October batch checkpoint
+
+All 13 targeted October investigation records appended. Jan–Oct 13/13 each; 130/156 (83.3%) second-pass records, 26 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. Four additional core dated identities, 34 published programme dates/envelope days (Whisky Show 3, BFI 12, Goldsmiths 12, HALI 7), including nine September days. Cumulative 322 missing core identities (157 standing, 165 dated), 674 published missing programme days. Production annual/calendar and catalogue baseline SHAs unchanged from section 91; none of four newly counted identities present. Roam 100/108 observed titles, arithmetic gap eight; restricted and stale inventories, HALI details, Goldsmiths discrepancy and individual programme sessions remain outstanding. No production edits, application tests or deployment. Next: November, all 13 comparators.
