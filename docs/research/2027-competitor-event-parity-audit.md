@@ -3360,3 +3360,64 @@ Decisions and unresolved details:
 - Do not count LFM identities, Greenwich Market, Spitalfields Arts Market or Thursday antiques again. Full remaining Roam title extraction and alias reconciliation still needed.
 
 Batch: 21 additional missing market identities (20 standing schedules, one with 52 explicitly listed dates). Cumulative 52 missing identities: 39 primary standing schedules, 11 with published target-year dates, two awaiting recurrence verification. Prior 78 announced dated entries plus 52 newly council-published dates = 130 published day entries, with the above qualifications; no extrapolated weekly sessions included. No cells promoted to fully reconciled. No production changes. Next: remaining Newham markets and London council/operator street-market and specialist-market identities in Roam's extracted registers.
+
+## 93. Roam reconciliation — traditional and independent markets (1 December 2026)
+
+Rechecked production schedule/catalogue blobs against section 91; unchanged. Cross-referenced the earlier Roam title registers and sections 91–92 to avoid recounting identities. The following 26 additional identities are absent from both scheduled data and prior missing-series batches. Public schedules are standing rules, not guaranteed 2027 sessions; borough/location metadata must be verified at implementation, in particular Stroud Green Primary School near the borough boundary.
+
+| Ledger key | Market | Borough | Location | Standing trading pattern | Source |
+|---|---|---|---|---|---|
+| archway | Archway Market | Islington | Navigator Square | Sat 10–17 | I |
+| camden-passage | Camden Passage Market | Islington | Angel, Camden Passage | Wed/Sat 08–approx 17; other days variable | I |
+| chapel | Chapel Market | Islington | Chapel Market, Angel | Tue–Sat 09–18; Sun 08:30–16 | I |
+| exmouth | Exmouth Market | Islington | Exmouth Market, Clerkenwell | Mon–Fri 09–18 | I |
+| nags-head-indoor | Nag's Head Indoor Market | Islington | 22 Seven Sisters Road N7 6AG | Mon 08–20:30; Tue–Thu 08–21:30; Fri/Sat 08–22:30; Sun 08–20 | I |
+| stroud-green | Stroud Green Market | Haringey | Stroud Green Primary School | Sun 10–14:30 | I |
+| tufnell-park | Tufnell Park Market | Islington | Yerbury Primary School | Sat 10–14:30 | I |
+| whitecross | Whitecross Street Market | Islington | Whitecross Street | Mon–Thu 11–14; Fri 09–18 | I |
+| broadway-hackney | Broadway Market | Hackney | London Fields E8 | Sat 09–17; Sun 10–17 | H1 |
+| ridley-road | Ridley Road Market | Hackney | Ridley Road E8 2NP | Mon–Sat 09:30–16; public/bank holidays closed except Good Friday | H2 |
+| hoxton-street | Hoxton Street Market | Hackney | Hoxton Street N1 | Sat 09–16; public/bank holidays closed except Good Friday | H3 |
+| chatsworth-road | Chatsworth Road Market | Hackney | Lower Clapton E5 0LH | Sun 10–17 | H4 |
+| catford | Catford Market | Lewisham | Catford Broadway | Mon–Sat 09–17 | L |
+| deptford | Deptford Market | Lewisham | Deptford High Street / Douglas Way | Wed/Fri/Sat 09–17:30 | L |
+| lewisham | Lewisham Market | Lewisham | Lewisham Shopping Centre frontage | Mon–Sat 09–18; Sun 10–16 | L |
+| brockley | Brockley Market | Lewisham | Lewisham College car park SE4 1UT | Sat 10–14 | L |
+| telegraph-hill | Telegraph Hill Market | Lewisham | Lower Park SE14 5LS | Sat 10–15 | L |
+| beckenham-place | Food & Farmers Market at Beckenham Place Park | Lewisham | Beckenham Hill Road BR3 1SY | Sun 10–15 | L |
+| horniman | Horniman Market | Lewisham | 100 London Road SE23 3PQ | Sun 10–15 | L |
+| berwick-street | Berwick Street Market | Westminster | Soho W1 | Mon–Sat 08–18 | W1 |
+| church-street | Church Street Market | Westminster | Church Street NW8 | Mon–Sat 08–18 | W2 |
+| rupert-street | Rupert Street Market | Westminster | Soho W1 | Mon–Sat 15–22; themed trading days variable | W3 |
+| tachbrook | Tachbrook Street Market | Westminster | Pimlico SW1 | Mon–Sat 08–18 | W4 |
+| east-street | East Street Market | Southwark | Walworth Road SE17 1EL | Tue–Fri 08–17; Sat 08–18:30; Sun 08–16 | S1 |
+| blue-market | The Blue Market | Southwark | 4 Market Place SE16 3UQ | Mon–Sat 09–17 | S2 |
+| old-spitalfields-daily | Old Spitalfields Daily Market | Tower Hamlets | Old Spitalfields Market | Fri–Wed; retail stalls closed Thursday for antiques; exact daily times pending | O |
+
+Primary sources (accessed 1 Dec 2026):
+- I: https://www.islington.gov.uk/business/markets/market-information-for-customers
+- H1: https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market
+- H2: https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market
+- H3: https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market
+- H4: https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market
+- L: https://lewisham.gov.uk/inmyarea/markets/deptford-markets
+- W1: https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1
+- W2: https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/church-street-nw8
+- W3: https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1
+- W4: https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1
+- S1: https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street
+- S2: https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market
+- O: https://www.oldspitalfieldsmarket.com/events/daily-market (indexed operator snippet; direct fetch 502)
+
+### Reconciliation corrections for two previously counted identities
+
+- Greenwich Market: official operator https://greenwichmarket.london/visit-us/ confirms daily 10:00–17:30 including bank holidays except Christmas Day. Explicit stall closures on Mondays 4, 11, 18, 25 January and 1, 8 February 2027; normal Mondays resume 15 February. Surrounding shops may remain open during these closures. Arts/crafts trades Mon/Wed/Fri/weekends; antiques/collectables Tue/Thu/Fri. Represent as one market with day-specific formats unless independently bookable events justify separate identities. The separate Cutty Sark Street Food Market's page has a 2026 end date; do not infer its 2027 restart. Promote existing Greenwich identity from awaiting recurrence to standing schedule; no new identity count.
+- Old Spitalfields Thursday Antiques Market: operator indexed page https://www.oldspitalfieldsmarket.com/events/antiques-market confirms Thursday trading; official Visit London listing https://www.visitlondon.com/things-to-do/place/449058-old-spitalfields-market corroborates. Direct operator page timed out on this pass, so retain prior hours evidence from section 11 pending recheck. Promote existing identity from awaiting recurrence to standing schedule. The newly counted Daily Market is a separate operator-defined retail stall programme excluding Thursdays (not the opening hours of the entire venue); do not conflate with Spitalfields Arts Market, vinyl market or Thursday antiques.
+
+### Implementation and data-quality notes
+
+- Islington Farmers' Market already counted in the LFM batch; distinct from Chapel Market's general trading. Camden Passage umbrella has multiple areas; avoid counting them again without a genuinely independent programme. Nag's Head open-air market and Sunday car boot are separate supplemental leads not counted in this batch.
+- Lewisham council's current directory explicitly supports the Beckenham Place Park market within its own borough listing, despite BR3 postal address. Blackheath is already counted with LFM; Catford's covered market is a separate uncounted supplemental lead. Deptford High Street and Douglas Way retained under one series until distinct schedule evidence warrants splitting.
+- Westminster's Rupert Street themed days may change. Maida Hill was not counted because the retrieved council snippet does not establish current trading days. Council trading hours are published hours, not promises that every stall is present throughout.
+- Hackney's public-facing current market pages take priority over older trader licensing rules for visitor hours. Ridley Road's published holiday exceptions require implementation, not just ordinary weekly recurrence.
+- Existing counts: 52 missing identities (39 standing, 11 published dates, two unresolved). Added 26 standing identities; upgraded both unresolved identities to standing. Cumulative 78 missing identities (67 standing, 11 dated, zero awaiting basic recurrence within this counted set). The previous 130 published missing day entries remain unchanged; closure dates are not additional event days. No full source-month reconciliation completed. No production edits or tests run. Next: remaining Roam market titles, notably specialist antique/food market operators and outer borough council markets.
