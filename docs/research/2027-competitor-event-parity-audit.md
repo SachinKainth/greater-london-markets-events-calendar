@@ -3308,3 +3308,55 @@ All 19 operator directory identities in section 26 are missing from the actual a
 | Spitalfields Arts Market, Market Street | 5–7 Mar, 2–4 Apr, 7–9 May, 4–6 Jun, 2–4 Jul, 6–8 Aug, 3–5 Sep, 1–3 Oct, 5–7 Nov, 3–5 Dec | Missing, 30 announced day entries | https://www.spitalfields.co.uk/spitalfields-arts-market/ ; public hours still to verify; separate from Old Spitalfields Thursday antiques and daily traders market |
 
 Batch counts: 31 unique missing identities (19 LFM + 9 additional Antiques Fair Map identities after removing Marylebone overlap + two supplemental flea series + Spitalfields Arts Market). Of these, 19 have primary standing recurrence, 10 have at least one clearly announced 2027 date, two require primary recurrence verification. Count of clearly announced dated day entries is 78 (Crook 4 + Wimbledon 6 + Hackney 22 + Giant 2 + Big South 3 + Peckham 3 + Walthamstow 2 + Flyover 4 + Drumsheds 2 + Arts 30); additional Giant March unresolved. No individual weekly market days counted in that total. Some hours/precise boroughs remain outstanding. No source-month cell promoted to C because broader source and identity reconciliation is incomplete. No production edits, tests or deployment in this research pass. Next: reconcile Roam market series against this baseline, extend operator-primary register, then stage implementation separately.
+
+## 92. Roam market reconciliation — council/operator batch (1 December 2026)
+
+Compared against the unchanged production blobs recorded in section 91. The following 21 canonical candidate identities are absent from the actual 2027 schedule and from the 31 missing identities already counted. All have current council/operator evidence for market operation. The identifiers below are research ledger keys, not production IDs. This is a targeted Roam-led batch with council directory cross-checks, not complete Roam enumeration. Bethnal Green Market is included on council evidence as a supplemental lead if its direct Roam card cannot be established. Standing trading patterns are not independently confirmed future sessions.
+
+| Ledger key | Identity | Borough | Location | Published schedule | Source key |
+|---|---|---|---|---|---|
+| columbia-road-flower | Columbia Road Flower Market | Tower Hamlets | Columbia Road E2 | Sun 08:00–14:00 | TH |
+| petticoat-lane | Petticoat Lane Market | Tower Hamlets | Middlesex Street E1 | Sun 09:00–15:00 | TH |
+| petticoat-lane-food | Petticoat Lane Street Food | Tower Hamlets | Wentworth Street E1 | Mon–Fri 08:00–16:00 | TH |
+| whitechapel | Whitechapel Market | Tower Hamlets | Whitechapel Road E1 | Mon–Sat 08:00–18:00 | TH |
+| chrisp-street | Chrisp Street Market | Tower Hamlets | Chrisp Street E14 | Mon–Sat 08:00–18:00 | TH |
+| roman-road | Roman Road Market | Tower Hamlets | Roman Road E3 | Tue/Thu/Sat 08:00–18:00 | TH |
+| roman-road-square | Roman Road Square Market (Globe Town) | Tower Hamlets | Roman Road Square E2 0RN | Mon–Sat 08:00–18:00 | TH |
+| watney | Watney Market | Tower Hamlets | Watney Street E1 | Mon–Sat 08:30–18:00 | TH |
+| bethnal-green | Bethnal Green Market | Tower Hamlets | Bethnal Green Road E2 | Mon–Sat 08:00–18:00 | TH |
+| kelland-road | Kelland Road Market | Newham | Plaistow E13 | Tue/Thu/Fri/Sat 09:00–18:00 | N9 |
+| woodgrange | Woodgrange Market | Newham | Woodgrange Road E7 | Sat 10:00–16:00 | N9 |
+| stratford-indoor | Stratford Indoor Market | Newham | Stratford Shopping Centre E15 1NG | Mon–Sat 09:00–18:00; Sun 10:00–16:00 | N6 |
+| stratford-outdoor | Stratford Outdoor Market | Newham | The Broadway E15 1NG | Tue–Sat 09:00–18:00; casual Sunday (check hours) | N7 |
+| the-grove | The Grove Market | Newham | The Broadway E15 1NG | Tue–Sat 09:00–18:00 | N8 |
+| stepney-farm | Stepney City Farm Farmers' Market | Tower Hamlets | Stepney Green E1 3DG | Sat 10:00–15:00 operator; farm says 16:00 | ST |
+| victoria-park | Victoria Park Market | Tower Hamlets | Nightwalk E2 9JW | Sun 10:00–16:00 | VP |
+| walthamstow-sunday-social | Walthamstow Sunday Social Market | Waltham Forest | High Street E17 7JY | Sun 10:00–16:00 | WS |
+| deal-porter-square | Deal Porter Square Market | Southwark | 21 Surrey Quays Road SE16 7AR | Daily 10:00–20:00 | DP |
+| strutton-ground | Strutton Ground Market | Westminster | Strutton Ground SW1 | Mon–Fri 08:00–18:00 | SG |
+| shepherds-bush | Shepherd's Bush Market | Hammersmith and Fulham | Uxbridge Road W12 8DF | Mon–Sat 09:00–18:00; generally closed bank holidays | SB |
+| elephant-passage | Latin American Market at Liverpool Grove / Elephant Passage | Southwark | Liverpool Grove SE17 2HH | 52 council-published Saturdays, 2 Jan–25 Dec 2027; listed 09:55–15:55, description 10:00–16:00 | LA |
+
+Primary source register (rechecked in this pass):
+- TH: https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx
+- N9: https://www.newham.gov.uk/community-parks-leisure/newham-markets/9
+- N6: https://www.newham.gov.uk/community-parks-leisure/newham-markets/6
+- N7: https://www.newham.gov.uk/community-parks-leisure/newham-markets/7
+- N8: https://www.newham.gov.uk/community-parks-leisure/newham-markets/8
+- ST: https://www.weareccfm.com/our-markets/stepney/ ; https://stepneycityfarm.org/at-the-farm/farmers-market/
+- VP: https://victoriaparkmarket.com/
+- WS: https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market
+- DP: https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square
+- SG: https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1
+- SB: https://shepherdsbushmarket.org/visiting/
+- LA: https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove
+
+Decisions and unresolved details:
+- Stratford Outdoor Market and The Grove have the same broad address but separate council pages and differing trading arrangements; retain separate identities/subareas, not an automatic alias. Verify pitch boundaries and display grouping before implementation. Stratford Indoor is separately located inside the shopping centre.
+- Roman Road Square (Globe Town) and Roman Road Market have distinct locations and weekly schedules. Petticoat Lane Sunday general market and weekday street-food programme are separate trading formats. Columbia Road Flower Market is unrelated to the scheduled Chiswick Flower Market.
+- Stepney market operator lists a 15:00 close while the farm's market page says 16:00; prefer the operator for a provisional schedule, retain conflict. Walthamstow Sunday Social is distinct from the traditional Walthamstow street market, LFM farmers' market and flea market.
+- Southwark's Latin American Market page explicitly lists every Saturday from 2 January through 25 December 2027 (52 entries); the stated times differ by five minutes between description and individual listings. The final Christmas Day occurrence looks generated by the council's weekly calendar, so obtain specific holiday confirmation; 52 published dates are not 52 independently confirmed openings. Count once as a dated series, not also as a new standing-only series. 
+- Many general street markets operate most days. Include them in the agreed public-market research scope, but avoid treating ordinary shop opening hours as special events. Implementation should support weekday sets and holiday exclusions, and consider separate visual treatment for frequent/daily markets. No assumption that every bank holiday trades.
+- Do not count LFM identities, Greenwich Market, Spitalfields Arts Market or Thursday antiques again. Full remaining Roam title extraction and alias reconciliation still needed.
+
+Batch: 21 additional missing market identities (20 standing schedules, one with 52 explicitly listed dates). Cumulative 52 missing identities: 39 primary standing schedules, 11 with published target-year dates, two awaiting recurrence verification. Prior 78 announced dated entries plus 52 newly council-published dates = 130 published day entries, with the above qualifications; no extrapolated weekly sessions included. No cells promoted to fully reconciled. No production changes. Next: remaining Newham markets and London council/operator street-market and specialist-market identities in Roam's extracted registers.
