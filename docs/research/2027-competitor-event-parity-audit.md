@@ -4968,3 +4968,16 @@ Six named exhibition/display records (including the associated Pendle Witches di
 ### Matrix checkpoint
 
 Time Out February remains P. General market guide 12/12 standing identities dispositioned, targeted dated announcements assessed. Dedicated February guide stale; no complete target-year inventory established. Initial discovery 156/156 (82 P, 24 R, 50 N), second-pass investigation 19/156 (January 13/13, February 6/13). Zero fully reconciled cells. No newly counted core identities or programme days; cumulative 285 missing core identities (153 standing, 132 dated), 506 published programme days. Separate exhibition and immersive records enriched. No production edits, application tests or deployment. Next: Stallday February; reuse previously recorded leads and independent primary-source research within licensing limits.
+
+### Pass 123 supplemental verification (1 December 2026)
+
+A concurrent branch update had already added the main February Time Out reconciliation. Retain its classifications and counts; do not overwrite that work or treat this supplemental check as a further matrix cell. The following 2 additional distinct carryover exhibitions were found in targeted Time Out searches and verified against institutional sources:
+
+| Exhibition | Venue | Published run | Primary evidence |
+|---|---|---|---|
+| Childhood in War | IWM London, Lambeth | 31 Jul 2026–28 Feb 2027 | Free; official museum exhibition description https://shop.iwm.org.uk/products/childhood-in-war-1 ; comparator https://www.timeout.com/london/things-to-do/childhood-in-war |
+| Tenderness and Rage | Wellcome Collection, Camden | 29 May 2026–30 May 2027 | Official institutional announcement https://wellcomecollection.org/tenderness-and-rage-press-release ; comparator https://www.timeout.com/london/museums/wellcome-collection ; verify daily access separately |
+
+The Wellcome Collection venue listing also includes The Coming of Age, which ended 29 Nov 2026 per Time Out; exclude from February 2027 without an announced extension. Its Audrey Amiss display is already recorded above. Monet dates corroborated by https://www.theartnewspaper.com/2026/09/17/tate-modern-to-stage-its-first-monet-exhibition-next-year but canonical Tate event page remains unverified; do not treat Tate-branded noncanonical mirrors as independently verified primary evidence. Origins by Luxmuralis remains in the separate immersive programme stream per the main pass, not double-counted as nine new core event-days. 
+
+Checkpoint unchanged: 156/156 initial investigations, 19/156 second-pass records (January 13/13, February 6/13), zero fully reconciled cells; 285 missing core identities (153 standing, 132 dated), 506 published core programme days. Separate exhibition ledger enriched by 2 additional runs. No production edits or tests. Next: Stallday February.
