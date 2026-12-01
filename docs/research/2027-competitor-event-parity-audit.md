@@ -4669,3 +4669,127 @@ Bloomsbury is one identity with two trading days, not two markets. Ealing Leelan
 ### Matrix checkpoint
 
 Both February cells retain R, with complete identity crosswalk of their current directories (29 source references / 28 distinct identities), but recurrence exceptions and further announced editions still need confirmation. February 2/13 explicit second-pass cells; overall 15/156, January 13/13. 82 P, 24 R, 50 N, zero C unchanged. No new missing core identities or programme days; cumulative 278 identities (153 standing, 125 dated), 484 published programme days. No production edits, tests or deployment. Next: Roam LDN February, reuse prior extraction and reconcile title-to-ledger identities before revisiting unresolved source denominator.
+
+## 120. Matrix-first: Roam LDN February 2027 — market title crosswalk (1 December 2026)
+
+Current English and French rendered month pages https://roamldn.com/events/february/ and https://roamldn.com/fr/evenements/fevrier/ both report 668 total events / 112 markets, snapshot dated 28 November. Older English indexed snapshot dated 25 November reports 526 total / 112 markets. Headline market count stable between these snapshots, but not a verified unique-title denominator. Rendered month pages still hide many recurring cards. Recomputed the prior 91 distinct titles directly from sections 28–32 using apostrophe/case normalization. Current English indexed month text additionally names Swiss Cottage Farmers' Market and Westminster Bridge Lunch Farmers' Market. Age Exchange Monthly Book Sale appeared as a February candidate in section 30; its classification as a market is now independently confirmed in Roam's current market directory https://roamldn.com/events/markets/ and French equivalent https://roamldn.com/fr/evenements/brocantes-vide-greniers/ . This resolves the category hold; the charity directly confirms February date. Total 94 distinct observed title strings across source snapshots, not an exhaustive single snapshot.
+
+### Explicit title crosswalk
+
+Reused canonical mappings in section 108 for identical recurring titles, not assumed February instance verification. Queen's Market and Farmers Market at Hall Place matched directly to existing ledger entries in sections 94–95. Production annual and catalogue blobs unchanged from section 91. Entries mapped as existing missing ledger are absent from production, not covered on the website. 
+
+| # | Comparator title | Canonical research key / disposition | Status |
+|---:|---|---|---|
+| 1 | Alfies Antiques Market | alfies | Existing missing ledger |
+| 2 | Borough Market | borough-market | Existing missing ledger |
+| 3 | Chapel Market | chapel | Existing missing ledger |
+| 4 | East Street Market | east-street | Existing missing ledger |
+| 5 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 6 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 7 | Brockley Market | brockley | Existing missing ledger |
+| 8 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 9 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 10 | Telegraph Hill Market | telegraph-hill | Existing missing ledger |
+| 11 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 12 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 13 | West Green Market | west-green | Existing missing ledger |
+| 14 | West Hampstead Farmers' Market | LFM-West-Hampstead | Existing missing ledger |
+| 15 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 16 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 17 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+| 18 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 19 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 20 | Queen’s Sunday Market | queens-sunday | Existing missing ledger |
+| 21 | Queens Park Farmers' Market | LFM-Queens-Park | Existing missing ledger |
+| 22 | Ridley Road Sunday Collective | ridley-road-sunday | Existing missing ledger |
+| 23 | Victoria Park Market | victoria-park | Existing missing ledger |
+| 24 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 25 | Walthamstow Sunday Market | walthamstow-sunday-social | Existing missing ledger |
+| 26 | Wanstead Market | wanstead | Existing missing ledger |
+| 27 | Barking Market | barking | Existing missing ledger |
+| 28 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 29 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 30 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 31 | Exmouth Market | exmouth | Existing missing ledger |
+| 32 | Greenwich Market | greenwich | Existing missing ledger |
+| 33 | Holcombe Market | HOLD | Held |
+| 34 | Petticoat Lane Street Food, Wentworth Street | petticoat-lane-food | Existing missing ledger |
+| 35 | Pilgrim’s Way Market | pilgrims-way | Existing missing ledger |
+| 36 | Portobello Road Market | portobello-road | Existing missing ledger |
+| 37 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 38 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 39 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 40 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 41 | Shepherd's Bush Market | shepherds-bush | Existing missing ledger |
+| 42 | Watney Market | watney | Existing missing ledger |
+| 43 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 44 | Whitecross Street Market | whitecross | Existing missing ledger |
+| 45 | The Grove Market | the-grove | Existing missing ledger |
+| 46 | Acton Market | acton-general | Existing missing ledger |
+| 47 | Bloomsbury Lunch Farmers' Market | LFM-Bloomsbury-Lunch | Existing missing ledger |
+| 48 | Camden Passage Market | camden-passage | Existing missing ledger |
+| 49 | Romford Market | romford | Existing missing ledger |
+| 50 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 51 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 52 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 53 | Stoke Newington Farmers' Market | stoke-newington-farmers | Existing missing ledger |
+| 54 | Alexandra Palace Farmers’ Market | alexandra-palace-farmers | Existing missing ledger |
+| 55 | Blackheath Farmers' Market | LFM-Blackheath | Existing missing ledger |
+| 56 | Brick Lane Market | brick-lane-street | Existing missing ledger |
+| 57 | Chatsworth Road Market | chatsworth-road | Existing missing ledger |
+| 58 | South Woodford Market | south-woodford | Existing missing ledger |
+| 59 | Camden Market | camden-market | Existing missing ledger |
+| 60 | Catford Market | catford | Existing missing ledger |
+| 61 | Stratford Indoor Market | stratford-indoor | Existing missing ledger |
+| 62 | Street Food Market at St James's Piccadilly | st-james-street-food | Existing missing ledger |
+| 63 | Strutton Ground Market | strutton-ground | Existing missing ledger |
+| 64 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 65 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 66 | Archway Market | archway | Existing missing ledger |
+| 67 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 68 | Lymington Avenue Market | HOLD | Held |
+| 69 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 70 | Queen's Market | queens-market | Existing missing ledger |
+| 71 | Queen's Square Market | queens-square | Existing missing ledger |
+| 72 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 73 | Columbia Road Flower Market | columbia-road-flower | Existing missing ledger |
+| 74 | Farmers Market at Hall Place | hall-place-farmers | Existing missing ledger |
+| 75 | Food and Farmers Market at Beckenham Place Park | beckenham-place | Existing missing ledger |
+| 76 | Horniman Market | horniman | Existing missing ledger |
+| 77 | Islington Farmers' Market | LFM-Islington | Existing missing ledger |
+| 78 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 79 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 80 | Church Street Market | church-street | Existing missing ledger |
+| 81 | Lower Marsh Market | lower-marsh | Existing missing ledger |
+| 82 | Nag's Head Indoor Market | nags-head-indoor | Existing missing ledger |
+| 83 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 84 | The Blue Market | blue-market | Existing missing ledger |
+| 85 | The Mall Wood Green Market Hall | HOLD | Held |
+| 86 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 87 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 88 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 89 | The Latin American Market at Liverpool Grove | elephant-passage | Existing missing ledger |
+| 90 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 91 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 92 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 93 | Westminster Bridge Lunch Farmers' Market | LFM-Westminster-Bridge-Lunch | Existing missing ledger |
+| 94 | Age Exchange Monthly Book Sale | age-exchange-book-sale | New dated identity |
+
+94/94 title strings dispositioned: 89 direct existing-ledger matches, 1 alias/subformat, 3 held, one new dated identity. Portobello Road Antiques Market shares its parent with Portobello Road Market; do not duplicate. Three held identities: Holcombe, Lymington Avenue and The Mall Wood Green Market Hall. Arithmetic headline difference 18, not verified missing unique records. Existing Swiss Cottage LFM and Westminster Bridge Lunch identities are newly located February titles, not new annual gaps. Westminster Bridge Lunch is physically at St Thomas' Hospital, Lambeth, despite comparator Westminster neighbourhood tag. Targeted indexed searches for Lloyd Park and Fulham yielded other months, not February evidence; do not add to this source-month count. 
+
+### Newly counted core dated series
+
+| Ledger key | Identity | Borough | Venue | 2027 dates / times | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| age-exchange-book-sale | Age Exchange Monthly Book Sale | Blackheath (Greenwich/Lewisham boundary; venue borough to verify) | The Bakehouse, 11 Blackheath Village SE3 9LA | 9 Jan, 6 Feb; hours not stated | 2 | Unknown | https://www.age-exchange.org.uk/hub-cafe/book-sales/ |
+| welcome-to-whisky | Welcome to Whisky 2027 | Southwark | Glaziers Hall, 9 Montague Close SE1 9DD | 26 Feb 17:30–21:30; 27 Feb 12–17 | 2 | 18+; early bird Fri £46.80, Sat £62.40, combined £87.55 | https://www.thewhiskyexchange.com/about/events ; https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky |
+
+Age Exchange confirmed two target-year dates; section 33 already recorded evidence but never added to counted ledger. No further recurrence inferred. Both Greenwich and Lewisham council directories mention the charity; local authority boundary requires physical venue verification rather than assuming borough from comparator neighbourhood. Welcome to Whisky is independently confirmed public ticketed specialist food/drink exhibitor show (Roam February food category, not a market title); inclusion consistent with other public specialist fairs and food/drink festivals. The official show FAQ still includes 2026 dates, so use current organiser event listing and 2027 ticket schedule instead. Trade-only sessions excluded. No conflation with October Whisky Show. Further specialist drinks shows listed by the same organiser are leads for later monthly passes; not counted here.
+
+### Reconfirmation and remaining scope
+
+Hall Place confirms 7 Feb 10–14 at https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ and Myddleton Road confirms 7 Feb at https://www.myddletonroadmarket.co.uk/markets ; both already counted. Conflicting generic Hall Place Saturday recurrence remains unresolved; use explicit event dates. Roam's broader 69 exhibition, one festival, one food and other extended categories require distinct reconciliation; this pass covers observed market titles plus one independently verified food show, not all 668 listings. 
+
+### Matrix checkpoint
+
+Roam February remains P: 94/94 observed market title strings dispositioned, 18 arithmetic headline difference and three held identities. Two newly counted core dated identities, four published missing programme days (one January backfill plus three February days). Cumulative 280 missing identities (153 standing, 127 dated), 488 published programme days. February 3/13 explicit second-pass cells; overall 16/156, January 13/13. Matrix 82 P, 24 R, 50 N, zero C unchanged. No production edits, tests or deployment. Next: London Travel Geek February, reconcile dated core programme and extended runs.
