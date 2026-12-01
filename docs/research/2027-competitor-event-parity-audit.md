@@ -5167,3 +5167,28 @@ This is a supplemental estate-led verification of an earlier title-level lead, n
 ### Matrix checkpoint
 
 AskGreaterLondon February remains P: source access degraded; two indexed false positives excluded; earlier standing-market leads enriched, one supplemental new standing identity counted. No new dated core identities or published programme days. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 24/156 (January 13/13, February 11/13), zero fully reconciled cells. Cumulative 291 missing core identities (157 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: OnToday Greater London February.
+
+## 129. Matrix-first: OnToday Greater London February 2027 (1 December 2026)
+
+### Direct category reconciliation
+
+Reopened https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and its final page https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 . Page one reports 15 today and 34 upcoming; page two reports 8 today and 34 upcoming. Neither is a February denominator. Page one has no February date text; final page has precisely one explicitly February-dated fair, Tudor Barn Wedding Showcase Evening (24 Feb, 18:00, SE9 6SZ), already counted in section 125. January Hampstead and Regents Park Wedding Fair remains a prior counted identity. Other visible December market, exhibition and attraction cards reuse section 117 crosswalk. No additional February core date found. Do not equate advertisements or routine attraction cards with new event series.
+
+Inspected initial Community & Family, Food & Drink and Arts & Entertainment pages; the first two yielded no February date text, while Arts & Entertainment has a dated carryover exhibition described below. These are bounded first-page checks, not completed category pagination. Indexed Education & Learning snapshot https://greater-london.ontoday.uk/?booking=Check+If+Booking+Required&category=Education+%26+Learning provides three February event cards plus a materially incorrect festival date range. Site-restricted targeted February market/fair searches did not yield further dated core listings.
+
+### Primary-source verification and date correction
+
+| Comparator title | February disposition and evidence |
+|---|---|
+| From Barnet with Love Festival | Exclude from 2027 core events. Education snapshot gives 21 Nov 2026–21 Nov 2027; museum explicitly confirms a single day on 21 Nov 2026, 10–15:30, free. https://www.rafmuseum.org.uk/london/whats-going-on/from-barnet-with-love-festival/ |
+| From Barnet with Love Exhibition | Distinct carryover exhibition, free, all ages, Hangar 2, RAF Museum London NW9 5LL, Barnet; 30 Oct 2026–22 Feb 2027 confirmed by https://www.rafmuseum.org.uk/london/whats-going-on/from-barnet-with-love-exhibition/ . Do not apply festival hours to exhibition. |
+| Psychology of Serial Killers | Extended educational talk; 2 Feb 19:30, Queen's Theatre Hornchurch, Havering. £26.70 including stated fee, 110 min, guidance 14+. https://queens-theatre.co.uk/shows-items/psychology-of-serial-killers/ |
+| The Story of Nuwa: From Earth to Sky | Extended family storytelling; 7 Feb at artsdepot Studio Theatre, North Finchley N12 0GA, Barnet. £9.50, 45 min, recommended 4–11. Comparator 11:00 start not independently confirmed in retrieved venue text; individual sessions pending. https://www.artsdepot.co.uk/event/the-story-of-nuwa-from-earth-to-sky/ |
+| Natural History Museum Presents: Dinosaurs Live | Extended family show; 7 Feb at Queen's Theatre Hornchurch, sessions 12:30 and 15:30 (comparator only shows first). Adult/access £16.70, child £14.70, stated fee included, 60 min, age guidance 3+. https://queens-theatre.co.uk/shows-items/natural-history-museum-presents-dinosaurs-live-2/ |
+| Winter Arts & Crafts Showcase 2026 | January back-reference from Arts & Entertainment: artsdepot confirms free, 26 Nov 2026–7 Jan 2027, works by local makers displayed and sold in foyer during building hours. https://www.artsdepot.co.uk/exhibition/winter-arts-crafts-showcase-2026/ . Record as selling exhibition, not a stall-based fair; retain separate run record and no inferred holiday opening or core day count. |
+
+The six titles were absent as exact strings from the preceding parity audit; distinct festival/exhibition identities must not share the erroneous year-long duration. Three February performance/talk records and two exhibition records are supplemental to the core ledger, not five new market identities. The January selling exhibition is deliberately retained separately rather than inflating the core programme-day count. No February target-year recurrence dates generated.
+
+### Matrix checkpoint
+
+OnToday Greater London February remains P. Both visible shopping/markets pages checked; one already-counted February wedding fair, one corrected false-duration festival, three verified extended February programmes, one February carryover exhibition and a January selling exhibition. Three other category first pages and an indexed education snapshot assessed, but full all-category February inventory not established. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 25/156 (January 13/13, February 12/13), zero fully reconciled cells. Cumulative 291 missing core identities (157 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: In London Today February, final February second-pass cell.
