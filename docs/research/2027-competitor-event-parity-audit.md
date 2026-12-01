@@ -364,3 +364,81 @@ Sources:
 | Complete enumeration of Roam's 124 January market-category listings | No | No |
 
 The second batch has identified five more series supported by current operator/council pages. It has also exposed that Roam's “124 markets” headline must not be assumed to mean 124 unique market venues. The full January record set still needs enumeration, alias resolution and session-by-session matching.
+
+
+## 13. Roam LDN January market extraction — batch 3 (1 December 2026)
+
+The Sunday-first-occurrence extract and Thursday market extract surfaced another 18 title strings, taking the distinct sample to **86**. One of these (Westminster Bridge Lunch Farmers' Market) is an exact-title match already in the benchmark document; the other 17 are listed below.
+
+| # | Additional Roam title | Exact-title match in benchmark document | Initial result |
+|---:|---|---|---|
+| 69 | Bromley Charter Market | Yes | Existing research match. |
+| 70 | Camden Market | Yes | Existing research match; keep distinct from Camden Passage Market. |
+| 71 | Catford Market | Yes | Existing research match. |
+| 72 | Enfield Market | Yes | Existing research match. |
+| 73 | Exmouth Market | Yes | Existing research match. |
+| 74 | Greenwich Market | Yes | Existing research match. |
+| 75 | Marylebone Farmers' Market | Yes | Existing research match. |
+| 76 | Myddleton Road Market | Yes | Existing research match. |
+| 77 | Petticoat Lane Market | Yes | Existing research match; distinct from weekday Petticoat Lane Street Food / Wentworth Street. |
+| 78 | Queen's Sunday Market | Yes | Existing research match; casual Sunday trading at Queen's Market, not Queen's Square Market. |
+| 79 | Queens Park Farmers' Market | No | Candidate gap; London Farmers' Markets confirms Sunday series below. |
+| 80 | Ridley Road Sunday Collective | Yes | Existing research match; distinct Sunday maker/food market from weekday Ridley Road Market. |
+| 81 | Stroud Green Market | Yes | Existing research match. |
+| 82 | Victoria Park Market | No | Candidate gap; operator and Tower Hamlets concession evidence below. |
+| 83 | Walthamstow Farmers' Market | Yes | Existing research match. |
+| 84 | Walthamstow Sunday Market | No | Candidate gap; operator and Waltham Forest Council evidence below. |
+| 85 | Wanstead Market | Yes | Existing research match. |
+| 86 | Westminster Bridge Lunch Farmers' Market | Yes | Existing research match; LFM confirms Thursday series. |
+
+**Updated title-level comparison:** 61 of 86 surfaced title strings match exactly in the benchmark document; 25 do not. The 25 no-hit titles include sub-market aliases and records whose identity is already embedded in a broader market entry, so the count remains a title audit only.
+
+### 13.1 Primary verification of newly surfaced series
+
+| Series | Primary evidence | 2027 interpretation | Status |
+|---|---|---|---|
+| Queens Park Farmers' Market | London Farmers' Markets: Salusbury Primary School, Salusbury Road, NW6 6RG; every Sunday 10:00–14:00 | Recurring Sunday series; organiser says weekly, rain or shine. | Primary series verified; add to inventory. |
+| Victoria Park Market | Operator site: food market on the Nightwalk, between Bonner Gate and Gore Gate, Sundays 10:00–16:00. Tower Hamlets' 2026 concession notice specifies a Sunday market for a three-year term commencing 1 April 2026. | Recurring Sunday food market; January 2027 falls within the published concession term. | Primary series/concession verified; add to inventory. |
+| Walthamstow Sunday Market / Sunday Social | Operator: Walthamstow High Street, E17; every Sunday 10:00–16:00. Waltham Forest Council also lists it as a weekly market. | Recurring Sunday market; keep distinct from Walthamstow's Tuesday–Saturday traditional street market and Sunday farmers' market. | Primary series verified; add to inventory. |
+| Westminster Bridge Lunch Farmers' Market | London Farmers' Markets: St Thomas' Hospital Gardens, Westminster Bridge Road, SE1 7EP; every Thursday 10:00–15:00. | Existing exact-title match; recurrence and address are now primary-verified. | Existing entry strengthened. |
+
+Primary sources:
+- Queens Park Farmers' Market: https://www.lfm.org.uk/markets/queens-park/
+- Victoria Park Market: https://victoriaparkmarket.com/ ; Tower Hamlets concession notice: https://www.publicsupply.co.uk/notices/5fb6c682-0158-4323-a3a6-177c76277b09
+- Walthamstow Sunday Social: https://walthamstowsundaysocial.com/visit-us/ ; Waltham Forest Council: https://www.walthamforest.gov.uk/events/walthamstow-sunday-market
+- Westminster Bridge Lunch: https://www.lfm.org.uk/markets/westminster/
+
+### 13.2 Resolution of three previously open title gaps
+
+Three previously unresolved candidate titles now have direct local-authority evidence:
+
+| Series | Primary-source evidence | Result |
+|---|---|---|
+| Roman Road Square Market (also called Globe Town Market) | Tower Hamlets Council explicitly distinguishes it from Roman Road Market; address Roman Road Square, E2 0RN; Monday–Saturday 08:00–18:00. | Primary identity and recurrence verified; add as a separate market, not an alias of Roman Road Market. |
+| Strutton Ground Market | Westminster City Council lists the market Monday–Friday 08:00–18:00, with food, coffee, clothing, jewellery and books. | Primary identity and recurrence verified; add to inventory. |
+| Woodgrange Market | Newham Council lists the market at Woodgrange Road / corner of Sebert Road, E7, Saturdays 10:00–16:00. | Primary identity and recurrence verified; add to inventory. |
+
+Sources:
+- Roman Road Square: https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx
+- Strutton Ground: https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1
+- Woodgrange: https://www.newham.gov.uk/community-parks-leisure/newham-markets/9
+
+### 13.3 Remaining title-level no-hits requiring resolution
+
+- **Holcombe Market:** Haringey's 2024 strategy describes daily Monday–Saturday retail units at Bruce Grove, but explicitly says it is not technically a market under market legislation. Current 2027 public status and exact calendar inclusion need confirmation.
+- **The Mall Wood Green Market Hall:** Haringey's 2024 strategy describes a privately operated daily retail market hall. Confirm current operator status and whether this permanent retail cluster belongs in the calendar's agreed scope.
+- **Lymington Avenue Market:** Roam's current listing describes a Saturday craft/food market, but Haringey/Wood Green BID material found so far described the initiative as planned or under feasibility in 2024. Seek current operator/borough evidence before including.
+- **Street Food Market at St James's Piccadilly:** Roam lists a weekday lunchtime market run with StreetFoodish; primary church/operator evidence not located yet.
+- **Southbank Centre Winter Market 2026:** likely an alias/duplicate listing for the already-covered Southbank Centre Winter Market, with the 2026-named listing extending to 4 January 2027. Verify 1–4 January sessions with the organiser; do not count as a separate venue.
+
+### 13.4 Updated Roam January pilot totals
+
+| Measure | Batch 1 | Batch 2 | After batch 3 |
+|---|---:|---:|---:|
+| Distinct title strings surfaced in indexed extracts | 47 | 68 | 86 |
+| Exact-title matches in benchmark research | 33 | 46 | 61 |
+| No exact-title matches | 14 | 22 | 25 |
+| Candidate series with primary identity/recurrence evidence (excluding stale/alias cases) | 9 | 14 | 20 |
+| Complete enumeration of Roam's 124 January market-category listings | No | No | No |
+
+The January page still has not yielded a complete machine-readable market-only export. Search-index extracts now cover first-occurrence records across Friday, Saturday, Sunday and Thursday schedules, but Monday–Wednesday first-occurrence records and any one-off/seasonal market events still need a systematic check. Continue until all 124 source records (or a revised source count) are enumerated, then deduplicate series and sessions.
