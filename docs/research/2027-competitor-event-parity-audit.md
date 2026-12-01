@@ -4981,3 +4981,34 @@ A concurrent branch update had already added the main February Time Out reconcil
 The Wellcome Collection venue listing also includes The Coming of Age, which ended 29 Nov 2026 per Time Out; exclude from February 2027 without an announced extension. Its Audrey Amiss display is already recorded above. Monet dates corroborated by https://www.theartnewspaper.com/2026/09/17/tate-modern-to-stage-its-first-monet-exhibition-next-year but canonical Tate event page remains unverified; do not treat Tate-branded noncanonical mirrors as independently verified primary evidence. Origins by Luxmuralis remains in the separate immersive programme stream per the main pass, not double-counted as nine new core event-days. 
 
 Checkpoint unchanged: 156/156 initial investigations, 19/156 second-pass records (January 13/13, February 6/13), zero fully reconciled cells; 285 missing core identities (153 standing, 132 dated), 506 published core programme days. Separate exhibition ledger enriched by 2 additional runs. No production edits or tests. Next: Stallday February.
+
+## 124. Matrix-first: Stallday February 2027 (1 December 2026)
+
+The branch already contained the completed Pass 123 and its supplemental verification at start of this turn. Continued from that checkpoint rather than repeating the cell. Reused initial directory research (441 source rows, not a monthly denominator) and the access/licensing limitations in sections 76 and 112. Targeted public search snippets supplied individual leads; no further bulk extraction, API calls, trader-roster copying or directory import. Primary venue/organiser facts below are independently verified. Annual and catalogue blobs remain unchanged from section 91.
+
+### Selected February identity and date reconciliation
+
+| Identity | Disposition | Evidence |
+|---|---|---|
+| Adams Antiques Fair | Existing production adamsAntiques; 28 Feb and all eleven 2027 dates match schedule | https://www.adamsantiquesfairs.com/fair-dates ; normal 10–16:30. No August edition. Current ticket tariff is attached to December 2026; don't assume 2027 tariff. Comparator individual 28 Feb card has no listed traders, but organiser confirms fair. |
+| Frock Me! Chelsea | Existing missing frock-me-chelsea, 7 Feb | https://www.frockmevintagefashion.com/fair-dates ; April and May previously recorded, no extra count |
+| Judy's Blackheath, Battersea and Chelsea | Three existing missing venue identities, 13, 14, 21 Feb | https://judysvintagefair.com/calendar?filter_location=London ; primary organiser reconfirmation, not new Stallday source membership |
+| So Last Century Catford | Existing slc-catford, February lead held | https://www.solastcenturyfair.co.uk/traders lists October 16–17 but no February edition. Trader website advertises 13–14 Feb 2027 at St Dunstan's, described as Deptford; operator's public archive contains earlier February editions. https://vintageharbour66.co.uk/events/ ; do not add two dates until organiser confirms. |
+| Spitalfields Arts Market | Existing missing series; no February date in previously verified operator programme | Section 76; first 2027 edition March |
+| Cygnet Square winter market | Held, 6 Feb comparator date | https://stallday.co.uk/markets/indoor-and-outdoor-winter-market ; https://www.thamesmeadnow.org.uk/whats-on/community/cygnet-square-market-1-february/ confirms historical first-Saturday format, but Saturday 1 February is 2025, not 2027. No current 2027 primary notice retrieved. Do not extrapolate first-Saturday recurrence or count Jan/Feb as confirmed. |
+| Hampstead Community Market | New standing identity | Operator confirms daily outdoor market; individual stall hours vary. Comparator Sunday 11–16 is not a site-wide rule. |
+| Grays Antique Market | New standing identity | Operator confirms weekday schedule plus specific winter closure/reopening. |
+
+### New missing standing identities
+
+| Key | Identity | Borough | Venue and schedule | Admission | Primary |
+|---|---|---|---|---|---|
+| hampstead-community-outdoor | Hampstead Community Market | Camden | 78 Hampstead High Street NW3 1RE; daily outdoor market, individual trader hours vary | Unknown | https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market |
+| hampstead-saturday-indoor | Hampstead Saturday Indoor Market | Camden | Same address, indoor hall; Saturdays 10–17 | Unknown | https://www.hampsteadcommunitycentre.co.uk/saturday-market |
+| grays-antiques | Grays Antique Market | Westminster | 58 Davies Street W1K 5LP; Mon–Fri 10–18, closed weekends and bank holidays except announced specials | Unknown | https://www.graysantiques.com/contact |
+
+The indoor Saturday programme is independently discovered from the community centre's own navigation, not proven separate Stallday membership. Its dedicated hall and weekly rotating stall programme are distinct from the outdoor daily traders. Group visits by shared venue; do not conflate with Judy's Hampstead at St Jude's or the separate council-listed Sunday artisan market (held pending current operator confirmation). Grays explicitly states reopening 4 Jan 10:00 after festive closure; preserve holiday exception, not a separate market identity or individually dated event. No rule-generated days counted. All three absent from the annual schedule/catalogue and prior counted ledger; comparator title discovery alone does not establish an identity or date.
+
+### Matrix checkpoint
+
+Stallday February remains P. Targeted identity and date checks completed, not full monthly source extraction; annual 441-row inventory is not a February denominator. Three new standing identities, no additional published programme days. Cumulative 288 missing core identities (156 standing, 132 dated), 506 published missing programme days. First-pass investigations 156/156 (82 P, 24 R, 50 N); explicit second-pass records 20/156 (January 13/13, February 7/13); zero fully reconciled cells. Licensing and incomplete monthly identity/session evidence remain blockers. No production changes, application tests or deployment. Next: What's Going On February.
