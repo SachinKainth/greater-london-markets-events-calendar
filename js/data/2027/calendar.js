@@ -14,10 +14,24 @@ const individualEvents = [
     "eventId": "ageExchangeBookSale"
   },
   {
+    "date": "2027-01-09",
+    "eventId": "adventureTravelShow",
+    "overrides": {
+      "time": "09:30–17:30"
+    }
+  },
+  {
     "date": "2027-01-10",
     "eventId": "crookLogAntiques",
     "overrides": {
       "time": "10:00–16:00"
+    }
+  },
+  {
+    "date": "2027-01-10",
+    "eventId": "adventureTravelShow",
+    "overrides": {
+      "time": "09:30–16:00"
     }
   },
   {
@@ -45,6 +59,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-19",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-20",
     "eventId": "londonArtFair",
     "overrides": {
@@ -60,6 +78,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-20",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-21",
     "eventId": "londonArtFair",
     "overrides": {
@@ -75,6 +97,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-21",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-22",
     "eventId": "londonArtFair",
     "overrides": {
@@ -88,6 +114,10 @@ const individualEvents = [
       "name": "The Decorative Fair – Winter",
       "time": "11:00–19:00"
     }
+  },
+  {
+    "date": "2027-01-22",
+    "eventId": "canaryWharfWinterLights"
   },
   {
     "date": "2027-01-23",
@@ -113,6 +143,17 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-23",
+    "eventId": "megaConLiveLondon",
+    "overrides": {
+      "time": "09:00–18:00 (standard entry from 11:00)"
+    }
+  },
+  {
+    "date": "2027-01-23",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-24",
     "eventId": "londonArtFair",
     "overrides": {
@@ -132,6 +173,48 @@ const individualEvents = [
     "eventId": "adamsAntiques"
   },
   {
+    "date": "2027-01-24",
+    "eventId": "londonFilmFair",
+    "overrides": {
+      "time": "08:00–16:00 (standard entry from 10:00)",
+      "link": "https://londonfilmconvention.co.uk/event/january-2027/"
+    }
+  },
+  {
+    "date": "2027-01-24",
+    "eventId": "megaConLiveLondon",
+    "overrides": {
+      "time": "10:00–17:00 (standard entry from 11:00)"
+    }
+  },
+  {
+    "date": "2027-01-24",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
+    "date": "2027-01-25",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
+    "date": "2027-01-26",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
+    "date": "2027-01-27",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
+    "date": "2027-01-28",
+    "eventId": "destinationsTravelShow",
+    "overrides": {
+      "time": "10:00–17:30"
+    }
+  },
+  {
+    "date": "2027-01-28",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-29",
     "eventId": "judysHydePark",
     "overrides": {
@@ -141,12 +224,55 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-29",
+    "eventId": "destinationsTravelShow",
+    "overrides": {
+      "time": "10:00–17:30"
+    }
+  },
+  {
+    "date": "2027-01-29",
+    "eventId": "freshArtFair",
+    "overrides": {
+      "time": "11:00–19:00"
+    }
+  },
+  {
+    "date": "2027-01-29",
+    "eventId": "canaryWharfWinterLights"
+  },
+  {
     "date": "2027-01-30",
     "eventId": "judysHydePark",
     "overrides": {
       "time": "10:30–15:30",
       "link": "https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743"
     }
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "destinationsTravelShow",
+    "overrides": {
+      "time": "10:00–17:30"
+    }
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "freshArtFair",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "thamesmeadModelRailway",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "canaryWharfWinterLights"
   },
   {
     "date": "2027-01-31",
@@ -159,6 +285,27 @@ const individualEvents = [
   {
     "date": "2027-01-31",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "destinationsTravelShow",
+    "overrides": {
+      "time": "10:00–17:30"
+    }
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "freshArtFair",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "thamesmeadModelRailway",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
   },
   {
     "date": "2027-02-04",
@@ -378,6 +525,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-04",
+    "eventId": "londonFilmFair",
+    "overrides": {
+      "time": "08:00–16:00 (standard entry from 10:00)",
+      "link": "https://londonfilmconvention.co.uk/event/april-2027/"
+    }
+  },
+  {
     "date": "2027-04-11",
     "eventId": "judysCrouchEnd",
     "overrides": {
@@ -552,6 +707,14 @@ const individualEvents = [
     "eventId": "londonCoinFair"
   },
   {
+    "date": "2027-06-06",
+    "eventId": "londonFilmFair",
+    "overrides": {
+      "time": "08:00–16:00 (standard entry from 10:00)",
+      "link": "https://londonfilmconvention.co.uk/event/june-2027/"
+    }
+  },
+  {
     "date": "2027-06-12",
     "eventId": "ealingRecordFair"
   },
@@ -657,6 +820,14 @@ const individualEvents = [
     "eventId": "londonCoinFair",
     "overrides": {
       "link": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/"
+    }
+  },
+  {
+    "date": "2027-09-05",
+    "eventId": "londonFilmFair",
+    "overrides": {
+      "time": "08:00–16:00",
+      "link": "https://londonfilmconvention.co.uk/event/september-2027/"
     }
   },
   {
@@ -819,6 +990,14 @@ const individualEvents = [
   {
     "date": "2027-11-07",
     "eventId": "spiritOfChristmas"
+  },
+  {
+    "date": "2027-11-07",
+    "eventId": "londonFilmFair",
+    "overrides": {
+      "time": "08:00–16:00",
+      "link": "https://londonfilmconvention.co.uk/event/november-2027/"
+    }
   },
   {
     "date": "2027-11-20",
