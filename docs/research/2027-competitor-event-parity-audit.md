@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | P | P | P | P | — | P | P | P | P | P | — |
+| Stallday | P | P | P | P | P | R | P | P | P | P | P | P |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2841,172 +2841,150 @@ Primary and secondary verification:
 
 Cumulative directory rows 311/441, arithmetic gap 130. Next area Alexandra Palace / Muswell Hill. No new monthly cells advanced: Richmond May already P. Matrix unchanged: 27 P, 24 R, 3 N, 102 pending, 0 C; 54/156 investigated to some degree. Production calendar unchanged.
 
-## 74. Stallday directory extraction — batch 6 (1 December 2026)
-
-Direct directory snapshot https://stallday.co.uk/markets lines 348–520: 64 records across 32 area groups. Directory headline 441 across 230 areas. Names transcribed in source order; separate area listings of similarly named markets are retained for identity review. 
-
-### Leyton
-
-- Leyton Carboot
-- New Spitalfields Market
-
-### Lisson Grove
-
-- Alfies Antique Market
-- Church Street Market
-
-### London Bridge
-
-- Borough Market
-- Vinegar Yard
-
-### London Fields
-
-- Broadway Market
-- Netil Market
-
-### Mile End
-
-- The East London Vintage Furniture & Flea Market
-- Urban Makers Christmas Market
-
-### Morden
-
-- Abbotsbury Road Market
-- Young Makers' Christmas Market
-
-### Muswell Hill
-
-- Muswell Hill Creatives Fairs
-- Muswell Hill Market
-
-### Nine Elms
-
-- New Covent Garden Flower Market
-- Nine Elms Market and Boot Sale
-
-### Orpington
-
-- Orpington Market
-- Walnuts Craft Market
-
-### Paddington
-
-- Market Halls Paddington
-- Merchant Square Food Market
-
-### Primrose Hill
-
-- Primrose Hill Food Market
-- The Camden Vintage Furniture & Flea Market
-
-### Queen's Park
-
-- Queens Park Farmers' Market
-- Salusbury Sunday Market
-
-### Raynes Park
-
-- Antique Fair
-- Raynes Park Car Boot Sale
-
-### Richmond
-
-- Richmond Craft Fair
-- Richmond Duck Pond Market
-
-### Romford
-
-- Romford Market
-- Romford Shopping Hall
-
-### Rotherhithe
-
-- Joulumyyjäiset // Christmas Fair (Finnish Church in London)
-- Julebasar (Norwegian Church in London)
-
-### Seven Dials
-
-- Earlham Street Market
-- Seven Dials Market
-
-### Soho
-
-- Berwick Street Market
-- Rupert Street Market
-
-### Swiss Cottage
-
-- Swiss Cottage Farmers' Market
-- Swiss Cottage Market
-
-### Sydenham
-
-- Sydenham Car Boot Sale
-- Sydenham Night Market
-
-### Tottenham
-
-- Tottenham Car Boot Sale
-- Tottenham Green Market
-
-### Trafalgar Square
-
-- Christmas in Trafalgar Square
-- St Martin in the Fields Market
-
-### Uxbridge
-
-- Pavilions Market Square, Uxbridge
-- Uxbridge Markets
-
-### Vauxhall
-
-- Market Place Vauxhall
-- Metropolis Vauxhall
-
-### Wanstead
-
-- STAAR Market
-- Wanstead Market
-
-### Wapping
-
-- Go East Vintage Flea at Wapping Power Station
-- Wapping Market
-
-### Waterloo
-
-- Lower Marsh Market
-- Westminster Bridge Lunch Farmers' Market
-
-### West Green / Tottenham
-
-- No Car Boot Sale
-- West Green Market
-
-### West Hampstead
-
-- West Hampstead Christmas Market
-- West Hampstead Farmers' Market
-
-### White City
-
-- KERB White City
-- Wood Lane Food Market
-
-### Wimbledon Village
-
-- Christmas in the Village
-- Wimbledon Village farmers market
-
-### Wood Green
-
-- The Mall Wood Green Market Hall
-- Wood Green Saturday Market
-
-Benchmark substring check: 31 matches, 33 no-hits. Candidate gaps: Leyton Carboot; Vinegar Yard; The East London Vintage Furniture & Flea Market; Urban Makers Christmas Market; Young Makers' Christmas Market; Muswell Hill Creatives Fairs; New Covent Garden Flower Market; Walnuts Craft Market; Market Halls Paddington; Merchant Square Food Market; The Camden Vintage Furniture & Flea Market; Antique Fair; Romford Shopping Hall; Joulumyyjäiset // Christmas Fair (Finnish Church in London); Julebasar (Norwegian Church in London); Earlham Street Market; Seven Dials Market; Sydenham Night Market; Tottenham Car Boot Sale; Christmas in Trafalgar Square; St Martin in the Fields Market; Pavilions Market Square, Uxbridge; Market Place Vauxhall; Metropolis Vauxhall; STAAR Market; Go East Vintage Flea at Wapping Power Station; Wapping Market; No Car Boot Sale; West Hampstead Christmas Market; KERB White City; Christmas in the Village; Wimbledon Village farmers market; Wood Green Saturday Market. These are title-level leads only. In particular distinguish wholesale New Spitalfields/New Covent Garden, permanent food halls and separate event programmes. 'No Car Boot Sale' is the literal directory title, not evidence of cancellation; verify operator before classifying. Richmond Craft Fair organiser confirms 8 May 2027 (previously researched): https://www.richmondcraftfair.co.uk/about . Muswell Hill Creatives' fair page still shows 2026 dates only, so no 2027 dates inferred: https://www.muswellhillcreatives.com/fairs.html .
-
 Supplemental check of upcoming Battersea Park directory record: Stallday https://stallday.co.uk/markets/the-decorative-antiques-textiles-fair explicitly lists 19–24 January and 11–16 May 2027. Organiser additionally confirms 28 September–3 October 2027 at Evolution London: https://decorativefair.com/ ; https://decorativefair.com/autumn-fair/ . LARTA is an associated specialist fair on the mezzanine during 19–24 January, independently confirmed: https://larta.net/visitor-info/ . Keep parent/child event relationship. September advances to P because dated evidence is linked to a directory series; no individual recurring sessions established.
 
-Cumulative 311/441 directory records, arithmetic gap 130. Next group Alexandra Palace / Muswell Hill. Matrix 28 P, 24 R, 3 N, 101 pending, 0 C (55/156 investigated to some degree). Production data unchanged.
+## 75. Stallday directory extraction — batch 7 and inventory checkpoint (1 December 2026)
+
+Source: https://stallday.co.uk/markets, retrieved 1 December, lines 522–1256. The remaining 130 single-entry area groups are enumerated below in directory order. Directory header: 441 markets across 230 areas. Prior batch 6 appeared twice in the audit because of interrupted turns; removed the duplicate list, retaining both sets of verification findings. These are directory records, not independently confirmed 2027 events.
+
+| Area | Directory record |
+|---|---|
+| Alexandra Palace / Muswell Hill | Alexandra Palace Farmers' Market |
+| Archway | Archway Market |
+| Barnes | Barnes Farmers Market |
+| Battersea Park | The Decorative Antiques & Textiles Fair |
+| Bayswater | Bayswater Road exhibition site |
+| Beckenham | Market On The Green |
+| Bexley Village | Bexley Country Market |
+| Blackheath | Blackheath Farmers' Market |
+| Borough | Flat Iron Square |
+| Bow | Roman Road Market |
+| Bowes Park | Myddleton Road Market |
+| Brent Cross | District |
+| Brentford | Brentford Market |
+| Brockley | Brockley Market |
+| Bromley | Needful Things Antique & Collectors Fair |
+| Bromley town centre | Bromley Charter Market |
+| Brook Green | Brook Green Market |
+| Bruce Grove / Tottenham | Holcombe Market |
+| Camberwell | Camberwell Green Market |
+| Canning Town | Rathbone Market |
+| Carshalton | Carshalton Frost Fair |
+| Chadwell Heath | Bonzer Bootsales |
+| Chelsfield | Tripes Farm Car Boot Sales |
+| Chingford | Chingford Saturday Social |
+| Chislehurst | Chislehurst Farmers Market |
+| Church End, Willesden | Willesden Market |
+| Clerkenwell | Exmouth Market |
+| Colindale | Bang Bang Oriental Foodhall |
+| Crystal Palace Park | Crystal Palace Car Boot Sale |
+| De Beauvoir Town | De Beauvoir Christmas Fair |
+| Dulwich | So Last Century Vintage Market at the Gallery |
+| East Croydon | BOXPARK Croydon |
+| East Dulwich | North Cross Road Market |
+| East Finchley | Christmas Courtyard Market at The Engine Rooms |
+| East Ham | Pilgrim’s Way Market |
+| East Sheen | East Sheen Saturday Garden Market |
+| Edmonton | Edmonton Green Market |
+| Elephant and Castle | Mercato Metropolitano Elephant & Castle |
+| Eltham | Eltham Producers' Market |
+| Enfield (Southbury) | Kingsmead Car Boot Sale |
+| Falconwood | Bexley Mum2mum Nearly New Market |
+| Fitzrovia | Goodge Place Market |
+| Forest Gate | Woodgrange Market |
+| Forest Hill | Horniman Market |
+| Forty Hill | Forty Hall Farmers' Market |
+| Globe Town | Roman Road Square Market |
+| Green Park | Green Park exhibition site |
+| Greenwich Peninsula | Canteen Food Hall & Bar |
+| Guildhall | Guildhall Christmas Market |
+| Gunnersbury | Duck Pond Market at Gunnersbury Park |
+| Hackney Central | Hackney Homemade Market |
+| Ham | Ham Parade Market |
+| Hampstead | Hampstead Community Market |
+| Hampton Court | Hampton Court Palace Festive Fayre |
+| Hanwell | Drayton Manor High School PTA Car Boot Sale |
+| Harrow town centre | Harrow Street Market |
+| Hayes | Hayes Street Farm Boot Fairs |
+| Headstone | Artisans at Headstone Museum, Harrow |
+| High Barnet | Barnet Market |
+| Highbury | Highbury Fields Farmers' Market |
+| Holborn | Leather Lane Market |
+| Homerton | Well Street Market |
+| Hounslow | Hounslow Market |
+| Hounslow Heath | Hounslow Heath Car Boot Sale |
+| Hounslow West | Hounslow West Market and Car Boot |
+| Hoxton | Hoxton Street Market |
+| Hyde Park | Hyde Park Winter Wonderland |
+| Hyde Park Estate | The Hyde Park Vintage Furniture & Flea Market |
+| Isleworth | Old Isleworth Market |
+| Kew | Kew Village Market |
+| Kilburn | St Augustine's School Car Boot Sale |
+| Ladbroke Grove | Portobello Green Market |
+| Lambeth | Beautiful & Useful at the Garden Museum |
+| Liverpool Street | BOXHALL City |
+| Lower Clapton | Chatsworth Road Market |
+| Maida Hill | Maida Hill Market |
+| Mitcham | Mitcham Market |
+| New Addington | New Addington Market |
+| New Cross | So Last Century Vintage Fair, New Cross |
+| North Harrow | Harrow Gateway Saturday Market |
+| North Kensington | Golborne Road Market |
+| Northwood | Northwood Craft Market |
+| Olympia | Spirit of Christmas Fair |
+| Oval | Oval Farmers' Market |
+| Oxford Street | Market Halls Oxford Street |
+| Palmers Green | Devonshire Square Market |
+| Parsons Green | Fulham Farmers' Market |
+| Penge | Maple Road Market |
+| Piccadilly | StreetFoodish Market |
+| Plaistow | Kelland Road Market |
+| Rainham | Willow Farm Car Boot Sale |
+| Roehampton | Queen Mary's Hospital Car Boot Sale |
+| Ruislip | Ruislip Duck Pond Market |
+| Shadwell | Watney Market |
+| Shepherd's Bush | Shepherd's Bush Market |
+| Shooters Hill | Severndroog Castle Producers Market |
+| Sidcup | Honeydale Boot Sale |
+| Smithfield | Smithfield Market |
+| Somers Town | Chalton Street Market |
+| South Bank | SoLo Craft Fair South Bank Christmas Market |
+| South Harrow | South Harrow Market |
+| South Kensington | South Kensington Farmers' Market |
+| South Norwood | Clocktower Market |
+| South Woodford | South Woodford Market |
+| Southall (Western International Market) | Western International Sunday Market |
+| St Helier | Sutton Car Boot Sale |
+| St Luke's | Whitecross Street Market |
+| Stepney | Stepney City Farm Farmers' Market |
+| Strand | Crafty Fox Christmas Market at the RSA House |
+| Streatham | Streatham Village Market |
+| Stroud Green | Stroud Green Market |
+| Surbiton | Surbiton Farmers' Market |
+| Telegraph Hill | Telegraph Hill Market |
+| Thamesmead | Indoor and Outdoor Winter Market |
+| Tooting | Broadway Market |
+| Tottenham (Lordship Rec) | Lordship Hub Annual Festive Fair |
+| Tufnell Park | Tufnell Park Market |
+| Twickenham | Twickenham Farmers' Market |
+| Upminster | 1st Upminster Scouts Indoor Boot Sale |
+| Upper Norwood | Crystal Palace Food Market |
+| Victoria Park | Victoria Park Market |
+| Wallington | Wallington Farmers’ Market |
+| Walworth | East Street Market |
+| Wandsworth | St Anne's Christmas Makers Market |
+| Welling | Welling Sparkle |
+| West Ealing | Ealing Farmers' Market |
+| West Harrow | Oneforty Christmas Markets |
+| Whitechapel | Whitechapel Market |
+| Wimbledon Park | Wimbledon Farmers' Market |
+| World's End, Chelsea | Chelsea Riverside Community Market |
+
+Benchmark substring check: 72 matches and 58 no-hits. Candidate title-level gaps: Barnes Farmers Market (Barnes); Bayswater Road exhibition site (Bayswater); Market On The Green (Beckenham); Bexley Country Market (Bexley Village); Flat Iron Square (Borough); Brook Green Market (Brook Green); Camberwell Green Market (Camberwell); Rathbone Market (Canning Town); Bonzer Bootsales (Chadwell Heath); Tripes Farm Car Boot Sales (Chelsfield); Chingford Saturday Social (Chingford); Willesden Market (Church End, Willesden); Bang Bang Oriental Foodhall (Colindale); Crystal Palace Car Boot Sale (Crystal Palace Park); De Beauvoir Christmas Fair (De Beauvoir Town); So Last Century Vintage Market at the Gallery (Dulwich); BOXPARK Croydon (East Croydon); Christmas Courtyard Market at The Engine Rooms (East Finchley); East Sheen Saturday Garden Market (East Sheen); Mercato Metropolitano Elephant & Castle (Elephant and Castle); Kingsmead Car Boot Sale (Enfield (Southbury)); Bexley Mum2mum Nearly New Market (Falconwood); Goodge Place Market (Fitzrovia); Forty Hall Farmers' Market (Forty Hill); Green Park exhibition site (Green Park); Canteen Food Hall & Bar (Greenwich Peninsula); Duck Pond Market at Gunnersbury Park (Gunnersbury); Hackney Homemade Market (Hackney Central); Ham Parade Market (Ham); Hampstead Community Market (Hampstead); Hampton Court Palace Festive Fayre (Hampton Court); Drayton Manor High School PTA Car Boot Sale (Hanwell); Harrow Street Market (Harrow town centre); Artisans at Headstone Museum, Harrow (Headstone); Leather Lane Market (Holborn); Hounslow Market (Hounslow); Hounslow West Market and Car Boot (Hounslow West); Hyde Park Winter Wonderland (Hyde Park); The Hyde Park Vintage Furniture & Flea Market (Hyde Park Estate); Old Isleworth Market (Isleworth); Beautiful & Useful at the Garden Museum (Lambeth); BOXHALL City (Liverpool Street); So Last Century Vintage Fair, New Cross (New Cross); Spirit of Christmas Fair (Olympia); Oval Farmers' Market (Oval); Market Halls Oxford Street (Oxford Street); Devonshire Square Market (Palmers Green); Honeydale Boot Sale (Sidcup); SoLo Craft Fair South Bank Christmas Market (South Bank); South Harrow Market (South Harrow); Western International Sunday Market (Southall (Western International Market)); Crafty Fox Christmas Market at the RSA House (Strand); Streatham Village Market (Streatham); Surbiton Farmers' Market (Surbiton); Lordship Hub Annual Festive Fair (Tottenham (Lordship Rec)); St Anne's Christmas Makers Market (Wandsworth); Welling Sparkle (Welling); Oneforty Christmas Markets (West Harrow). Retain area and venue identity, especially Broadway Market (Tooting versus Hackney), and avoid automatically publishing permanent food halls or wholesale markets as dated public events.
+
+Primary verification:
+- Spirit of Christmas Fair: official organiser confirms 1–7 November 2027, Olympia. The visitor information still includes 2026 details, so 2027 daily opening hours are not assumed. https://www.spiritofchristmasfair.co.uk/ ; https://www.spiritofchristmasfair.co.uk/plan-your-visit .
+- Historic Royal Palaces' 2027 trade programme confirms Hampton Court Palace Festive Fayre 3–5 and 10–12 December 2027; separate Food Festival 28–30 August 2027; separate Winter Palace experience 27 November 2027–3 January 2028. Festive Fayre is directly tied to the Stallday listing. The visitor event page still focuses on 2026. No daily 2027 hours inferred. https://www.hrp.org.uk/travel-trade/fanfare-newsletter/ ; https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-palace-festive-fayre/ .
+- Drayton Manor High School PTA Car Boot Sale, Hanwell: official PTA page announces suspension while recruiting a new manager, but notice does not clearly identify year; no dated 2027 restart confirmed. Keep suspended/return-unverified status rather than active recurrence. https://www.draytonmanorhighschool.co.uk/pta.html .
+
+Cumulative 441/441 directory rows; 0 arithmetic difference. All accessible area groups enumerated; verify prior transcription and identity matching before claiming full reconciliation. Exact-title counts are preliminary. All Stallday months have now been considered against the annual directory, June remains recurring-inventory-only, December P from confirmed Hampton Court dates. No complete monthly event reconciliation or production-data changes. Matrix: 29 P, 25 R, 3 N, 99 pending, 0 C; 57/156 investigated to some degree.
