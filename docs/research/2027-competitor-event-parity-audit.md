@@ -4542,3 +4542,52 @@ Targeted January 2027 searches yielded Prague Christmas trip (https://www.askgre
 ### Matrix checkpoint
 
 AskGreaterLondon January remains P, with explicit second-pass source limitations; 10/10 visible market cards dispositioned (December standing-series sample), four indexed January false positives excluded. No January denominator and no full category extraction. Three new missing standing identities, zero additional confirmed programme days: cumulative 275 missing core identities (153 standing, 122 dated), 477 published programme days. Eleventh explicit second-pass cell (11/156), January 11/13; 0 C, 82 P, 24 R, 50 N unchanged. Public API documentation outage and category rate limit remain blockers. No production edits, tests or deployment. Next: OnToday Greater London January.
+
+## 117. Matrix-first: OnToday Greater London January 2027 (1 December 2026)
+
+Opened https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and followed its public Next Page link to https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 (final page has Previous Page only). Page-one summary showed 16 today and 33 upcoming; page-two summary 8 today and 34 upcoming, indicating live snapshot drift. These counts mix attractions, dated cards and repeated exhibition sessions, not a January denominator. No explicit month filter established. Reached end of visible category pagination; one explicitly dated January card located, plus a February wedding showcase and two exhibition runs extending into January. Targeted indexed searches of other categories yielded supplementary leads below. Regional feed summary 432 today and 3,401 upcoming is not a 2027 count.
+
+### New dated core identity
+
+| Ledger key | Identity | Borough | Venue | Published 2027 date | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| hampstead-regents-wedding-fair | Hampstead and Regents Park Wedding Fair | Camden | London Marriott Hotel Regents Park, 128 King Henry's Road NW3 3ST | 31 Jan 11–15 | 1 | Free admission and parking; one free ticket covers bridal party | https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014 |
+
+Organiser Wedding Exhibitions UK explicitly confirms date, hours, location and admission. Distinct from Judy's Hampstead vintage market and the Asiana bridal show at the Savoy on the same date. Annual schedule and catalogue blob SHAs unchanged from section 91; no matching wedding-fair identity in prior ledger. February lead Tudor Barn Wedding Showcase Evening, Greenwich, 24 Feb 18:00, appears on page two and in What's Going On; official venue https://www.tudorbarneltham.com/viewings links to https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/ for showcases. Indexed ticket listing gives 24 Feb, but directly opened ticket venue page does not expose the individual card; retain for February confirmation, do not count yet.
+
+### Standing market and category-quality crosswalk
+
+| Visible market or programme | Ledger disposition / evidence |
+|---|---|
+| Camden Lock Market | Existing camden-market umbrella; retain physical submarket metadata, not additional date |
+| Netil Market | Existing section 100, standing venue |
+| Kingston Christmas Market | Existing kingston-christmas; dated January tail already counted, comparator standing description omits January |
+| Walthamstow Market | Existing walthamstow-traditional |
+| Tooting Market | Existing standing identity, distinct from Broadway Market |
+| New Covent Garden Market | Wholesale/access-restricted scope review; operator https://newcoventgardenmarket.com/visit-the-market/ confirms flower market Mon–Fri 04–10, Sat 04–09, Sun closed, and fruit/vegetable sector has separate overnight delivery/customer hours; under-16s and dogs (except assistance dogs) not permitted. Public visitor eligibility nuanced: https://newcoventgardenmarket.com/contact-us/ welcomes prospective buyers; do not treat as unrestricted family retail market or count as core. |
+| Acton Market | Existing acton-general; https://www.actonmarket.co.uk/market-closures-and-bad-weather says closes after last pre-Christmas trading day and reopens in third week of January, homepage says late January; exact 2027 first day pending. No early January recurrence generated. |
+| Romford Market | Existing romford; December next-open card not 2027 confirmation |
+| Ealing Farmers' Market | Existing LFM-Ealing; comparator W13 8PH temporary address stale, use Leeland Road W13 9HH per https://www.lfm.org.uk/markets/ealing/ |
+| Surbiton Farmers' Market | Existing surbiton-farmers; comparator next open 5 Dec conflicts with its own third-Saturday rule; confirmed 16 Jan date already counted in section 112. https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/ |
+| Brockley Market | Existing brockley |
+| Queen's Park Farmers' Market | Existing LFM-Queens-Park |
+| Mega Mega: Romford's Suburban Sound Revolution | Exhibition, not market; ends 20 Dec 2026 per https://haveringlondon.com/mega-mega-faq/, exclude January |
+| Retro Show Trading Card and Collectibles Show | 19 Dec 2026 only in observed card; future edition monitoring lead, not confirmed 2027 |
+| Hampton Court Festive Fayre | Observed card 4–6 Dec 2026, distinct from already-counted 2027 December dates in section 96 |
+| Hogwarts in the Snow | Leavesden, Hertfordshire, exclude; routine commercial sightseeing/quest ads not core events |
+
+### Separate extended and exhibition programme records
+
+| Identity | Target-year timing | Primary evidence and disposition |
+|---|---|---|
+| Private Lives (Alison Jackson) | 25 Nov 2026–30 Jan 2027 | https://criscontinicontemporary.com/exhibitions/85-private-lives-alison-jackson/ confirms run; not a market despite comparator category; admission not verified from primary page |
+| History in the Making | 12 Nov 2026–17 Jan 2027 advertised run | https://www.almasartfoundation.org/ confirms free entry, Mon–Sat 11–18 except bank holidays. Closing date 17 Jan is Sunday; secondary/booking partner advertises 16 Jan. Record run end and normal opening rule separately; verify exceptional Sunday opening, do not assume. |
+| The Crimes of Pete | 4–9 Jan | https://riversidestudios.co.uk/whats-on/u4v-the-crimes-of-pete/ confirms run at Riverside Studios; extended theatre, no inferred daily sessions |
+| Intuitive Activations with Laura Day | 29 Jan 14:30–17:30, £60 | https://homewellness.uk/book-workshop-and-courses/ confirms venue-local times; guest's own calendar labels EST incorrectly for London, prefer venue. Workshop lead, not market. |
+| Mitchell the Bear Holiday Trail | 2–3 Jan target-year opening days | https://www.rafmuseum.org.uk/london/whats-going-on/mitchell-the-bear-holiday-trail/ confirms free family trail 5 Dec–3 Jan; https://www.rafmuseum.org.uk/london/plan-your-day/opening-times/ confirms closure 1 Jan. Supplemental family activity discovered through closure card, not a direct comparator dated trail listing. Retain in separate seasonal attraction/activity stream pending consistent scope policy. |
+| Museum Closed New Year's Day | 1 Jan | https://www.rafmuseum.org.uk/london/whats-going-on/museum-closed-new-years-day/ is closure, not event; store exception, never a public event |
+| Outer Limits Q&A with Steven Atkinson | 26 Jan comparator | Primary event identity/date not located; extended talk held |
+
+### Matrix checkpoint
+
+OnToday January remains P. Followed both pages of currently accessible Shopping & Markets category; one January-dated fair verified, recurring and exhibition identities dispositioned, plus targeted cross-category leads. Not a stable full January all-category inventory. One new missing core dated identity, one published programme day: cumulative 276 missing core identities (153 standing, 123 dated), 478 published programme days. Separate extended/exhibition records not included in core counts. Twelfth explicit second-pass cell (12/156), January 12/13; 0 C, 82 P, 24 R, 50 N unchanged. No production edits, tests or deployment. Next: In London Today January, final January second-pass cell.
