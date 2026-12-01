@@ -138,6 +138,68 @@ export function getRecurringEvents(date, calendarData) {
   return monthlyEvents.concat(weeklyEvents);
 }
 
+// Normal operating patterns are not individual confirmed editions. Keep them
+// separate from legacy recurring rules and explicit dated occurrences.
+function validateNormalSchedules(rules, calendarData) {
+  if (!Array.isArray(rules)) throw new TypeError("normalSchedules must be an array");
+  const seen = new Set();
+  const legacy = new Set([...calendarData.monthlyEvents, ...calendarData.weeklyEvents].map(e => e.eventId));
+  const validClock = value => typeof value === "string" && /^([01]\\d|2[0-3]):[0-5]\\d$/.test(value);
+  for (const rule of rules) {
+    if (!rule || typeof rule !== "object" || !Object.hasOwn(eventCatalog, rule.eventId)) {
+      throw new TypeError("Unknown normal schedule event ID");
+    }
+    if (seen.has(rule.eventId) || legacy.has(rule.eventId)) {
+      throw new TypeError("Duplicate normal schedule event ID: " + rule.eventId);
+    }
+    seen.add(rule.eventId);
+    validateExclusions(rule);
+    for (const key of ["from", "until"]) {
+      if (rule[key] !== undefined && (!isValidDateKey(rule[key]) || !rule[key].startsWith(calendarData.year + "-"))) {
+        throw new TypeError("Normal schedule " + key + " must be a date within the calendar year");
+      }
+    }
+    if (rule.from && rule.until && rule.from > rule.until) throw new RangeError("Normal schedule date range reversed");
+    if (rule.ordinal !== undefined && (!Number.isInteger(rule.ordinal) || rule.ordinal < 1 || rule.ordinal > 5)) {
+      throw new RangeError("Normal schedule ordinal must be 1–5");
+    }
+    if (!rule.days || typeof rule.days !== "object" || Array.isArray(rule.days) || Object.keys(rule.days).length === 0) {
+      throw new TypeError("Normal schedule days must be a nonempty weekday map");
+    }
+    for (const [weekday, hours] of Object.entries(rule.days)) {
+      if (!/^[0-6]$/.test(weekday)) throw new RangeError("Normal schedule weekday must be 0–6");
+      if (hours === null) continue;
+      if (!hours || !validClock(hours.opens) || !validClock(hours.closes) || hours.opens >= hours.closes ||
+          (hours.approximate !== undefined && typeof hours.approximate !== "boolean")) {
+        throw new TypeError("Invalid normal schedule hours");
+      }
+    }
+  }
+}
+
+export function getNormalScheduleEvents(date, calendarData) {
+  if (date.getFullYear() !== calendarData.year) return [];
+  const rules = calendarData.normalSchedules === undefined ? [] : calendarData.normalSchedules;
+  validateNormalSchedules(rules, calendarData);
+  const dateKey = dateUtils.formatDate(date);
+  const weekday = date.getDay();
+  const explicit = new Set(calendarData.individualEvents.filter(e => e.date === dateKey).map(e => e.eventId));
+  return rules.filter(rule =>
+    Object.hasOwn(rule.days, weekday) &&
+    (!rule.from || dateKey >= rule.from) &&
+    (!rule.until || dateKey <= rule.until) &&
+    (rule.ordinal === undefined || Math.ceil(date.getDate() / 7) === rule.ordinal) &&
+    !isExcluded(rule, date.getMonth() + 1, dateKey) &&
+    !explicit.has(rule.eventId)
+  ).map(rule => {
+    const event = resolveEvent(rule, date);
+    const hours = rule.days[weekday];
+    if (hours === null) delete event.time;
+    else event.time = hours.opens + "–" + hours.closes + (hours.approximate ? " (approximate)" : "");
+    return { ...event, scheduleStatus: "normal" };
+  });
+}
+
 export function getEventsForDate(date, calendarData) {
   if (date.getFullYear() !== calendarData.year) return [];
 
@@ -146,5 +208,5 @@ export function getEventsForDate(date, calendarData) {
     .filter(event => event.date === dateUtils.formatDate(date))
     .map(event => resolveEvent(event, date));
 
-  return recurringEvents.concat(individualEvents);
+  return recurringEvents.concat(individualEvents, getNormalScheduleEvents(date, calendarData));
 }
