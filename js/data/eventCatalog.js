@@ -215,5 +215,11 @@ export const eventCatalog = {
   southbankWinterMarket: {"name":"Southbank Centre Winter Market","location":"Queen's Walk under Hungerford Bridge, London SE1","area":"london","category":"markets","class":"winterfair","link":"https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"},
   southbankWinterLight: {"name":"Southbank Centre Winter Light","location":"Riverside Terrace, Southbank Centre, London SE1 8XX","area":"london","category":"exhibitions","class":"exhibition","link":"https://www.southbankcentre.co.uk/whats-on/winter-light/"},
   asianaBridalShow: {"name":"Tilda Asiana Bridal Show London","location":"The Savoy, Strand, London WC2R 0BP","area":"london","category":"fairs","class":"fair","link":"https://asianabridalshow.co.uk/"},
-  londonParade: {"name":"London New Year's Day Parade","location":"Central London, Westminster","area":"london","category":"fairs","class":"fair","link":"https://londonparade.com/"}
+  londonParade: {"name":"London New Year's Day Parade","location":"Central London, Westminster","area":"london","category":"fairs","class":"fair","link":"https://londonparade.com/"},
+  frockMeChelsea: {"name":"Frock Me! Chelsea","location":"Chelsea Old Town Hall, King's Road, London SW3 5EE","area":"london","category":"markets","class":"antiques","link":"https://frockmevintagefair.squarespace.com/fair-dates"},
+  frockMeKensington: {"name":"Frock Me! Kensington","location":"Kensington Town Hall, Hornton Street, London W8 7NX","area":"london","category":"markets","class":"antiques","link":"https://frockmevintagefair.squarespace.com/fair-dates"},
+  frockMeVictoria: {"name":"Frock Me! Victoria","location":"Lindley Hall, Elverton Street, London SW1P 2PB","area":"london","category":"markets","class":"antiques","link":"https://frockmevintagefair.squarespace.com/fair-dates"},
+  cardMarketLondon: {"name":"Card Market London","location":"Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG","area":"london","category":"fairs","class":"fair","link":"https://cardmarketevents.com/event/london-3/"},
+  huggletsBearFest: {"name":"Hugglets Winter BearFest & BLYTHE & friends","location":"Kensington Town Hall, Hornton Street, London W8 7NX","area":"london","category":"fairs","class":"fair","link":"https://hugglets.com/festivals/wbf27-2/"},
+  independentCeramicsPeckham: {"name":"Independent Ceramics Market","location":"Unit 8, Copeland Park, London SE15 3SN","area":"london","category":"makers-artisan","class":"makers","link":"https://independentceramicsmarket.com/"}
 };
