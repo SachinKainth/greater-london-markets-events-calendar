@@ -4027,3 +4027,20 @@ Three previous candidate gaps have also been resolved from direct local-authorit
 Westminster Bridge Lunch Farmers' Market is already in the inventory; London Farmers' Markets confirms its Thursday 10:00–15:00 schedule at St Thomas' Hospital Gardens, SE1 7EP: https://www.lfm.org.uk/markets/westminster/
 
 Five title-level no-hits remain unresolved or require a scope/alias decision: Holcombe Market (Haringey describes it as retail units rather than technically a market), The Mall Wood Green Market Hall (permanent private retail market; current status/scope), Lymington Avenue Market (current listing conflicts with older “planned” material), Street Food Market at St James's Piccadilly (primary operator source not located), and Southbank Centre Winter Market 2026 (likely duplicate title/alias of the existing Winter Market, with a 1–4 January 2027 tail to confirm).
+
+
+## Roam LDN rolling market directory cross-reference — verification batch 4
+
+Roam's separate Markets and Flea Markets directory reports 186 market listings in its 20 November–19 December 2026 rolling window, including 120 entries under “On more than one day”. The recurring section is a useful source for additional market-series discovery, but it is not the January 2027 export and must not be added wholesale to the January 124 count.
+
+A cross-reference surfaced 23 additional title strings not in the first 86-title January sample. Seventeen exact-title matches already exist in the benchmark document; six are title-level no-hits. All six no-hit series have primary recurrence evidence:
+- **Alexandra Palace Farmers' Market:** every Sunday 10:00–15:00; Alexandra Palace Park or Campsbourne School according to weekly location notice. https://www.alexandrapalace.com/things-to-do/farmers-market/
+- **Blackheath Farmers' Market:** every Sunday 10:00–14:00; closes only between Christmas and New Year. https://www.lfm.org.uk/markets/blackheath/
+- **Food and Farmers Market at Beckenham Place Park:** weekly Sunday 10:00–15:00; park operator's recurring event listing runs through 1 January 2028. https://www.beckenhamplacepark.com/events/food-and-farmers-market
+- **Highbury Fields Farmers' Market:** every Sunday 10:00–14:00, from 26 July 2026; closes only between Christmas and New Year. https://www.lfm.org.uk/markets/highbury-fields/
+- **Bloomsbury Lunch Farmers' Market:** every Wednesday and Thursday 09:00–14:00 at the south end of Woburn Square, WC1H 0AA. https://www.lfm.org.uk/markets/bloomsbury/
+- **Swiss Cottage Farmers' Market:** every Wednesday 10:00–15:00 at Eton Avenue, NW3 3EU. https://www.lfm.org.uk/markets/swiss-cottage/
+
+Alexandra Palace and Highbury Fields also appear in the January page's indexed Sunday extract. The other four are verified recurring series and January recurrence leads, but their individual records were not separately surfaced in the January page text extraction. Do not count those four as directly extracted January records until a January-filtered Roam record is obtained.
+
+The January page's directly surfaced title sample is now 88 (61 exact-title matches and 27 no-exact-title matches). This remains a partial extraction; the full 124-record enumeration is outstanding. See the companion audit document, section 14, for the title-level comparison, source URLs and the distinction between the January page and the rolling directory.
