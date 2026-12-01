@@ -1203,3 +1203,21 @@ Cumulative 79 distinct market title strings across batches 35–37, arithmetic d
 
 - Fulham Farmers' Market: current organiser homepage confirms Saturdays 09:30–15:00 at New Kings Road School (formerly Thomas's Academy), SW6 4LY, Hammersmith and Fulham. Roam's rolling directory identifies relaunch on 31 October 2026. Older organiser At The Market page indexed with Sunday wording; prioritise current homepage, retain historical discrepancy. No exact March 2027 dated instances confirmed by organiser; recurrence evidence only. Sources: https://www.fulhamfarmersmarket.com/ ; https://www.fulhamfarmersmarket.com/at-the-market ; https://roamldn.com/events/markets/ .
 - Camden Passage and Brick Lane Market remain additional directory-supported recurrence leads, but this pass did not independently surface their cards in the March indexed snapshot; do not include them in March extracted-title count until direct evidence. Same for Hall Place's March edition.
+
+## 38. March market extraction — batch 4 (1 December 2026)
+
+Indexed English, German, French and Spanish March pages explicitly expose 5 further market titles:
+
+- Camden Passage Market
+- Brick Lane Market
+- Swiss Cottage Farmers' Market
+- Maida Hill Market
+- South Woodford Market
+
+Cumulative 85 distinct title strings; arithmetic gap 23 against 108 reported market listings. March remains P. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/de/veranstaltungen/maerz/ ; https://roamldn.com/fr/evenements/mars/ ; https://roamldn.com/es/eventos/marzo/ . South Woodford appears in the indexed 21 March section; exact organiser date not separately verified in this pass.
+
+- Camden Passage: Islington Council confirms Wednesday and Saturday 08:00–approximately 17:00, three constituent market areas. Do not equate with Camden Market. https://www.islington.gov.uk/business/markets/market-information-for-customers .
+- Swiss Cottage: London Farmers' Markets confirms Wednesday 10:00–15:00, Eton Avenue NW3 3EU; Camden's market directory separately describes general street trading and Friday antiques. Preserve venue/series distinction; recurrence evidence, not independently dated March editions. https://www.lfm.org.uk/markets/swiss-cottage/ ; https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=6iqymWC-32Q .
+- Brick Lane: Tower Hamlets Council confirms Sunday market, separate from the indoor vintage market. https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx .
+- Maida Hill: current Westminster licensing page accepts temporary applications for Fridays and Saturdays, older council page says Monday–Saturday. Licensing availability is not proof of visitor trading days. https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9 ; https://www.westminster.gov.uk/maida-hill-w9 .
+- Hall Place: venue first-Sunday rule projects 7 March but no individual March date or March Roam card was obtained. Saturday rule conflict remains. https://www.hallplace.org.uk/ ; https://www.hallplace.org.uk/opening-times/ . Searches for Twickenham, Chatsworth Road, Maltby Street and Westminster Bridge on current March pages did not expose cards. Do not count these based solely on other months or rolling directory.
