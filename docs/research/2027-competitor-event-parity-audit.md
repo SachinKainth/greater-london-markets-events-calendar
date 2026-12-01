@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | P | P | — | — | — | — | — |
+| Roam LDN | P | P | P | P | P | P | P | P | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1778,3 +1778,46 @@ Cumulative 81 distinct title strings against 108 headline market listings; arith
 - Maltby Street Friday trading remains seasonal; July comparator listing alone does not establish exact summer operating dates. German July index shows additional concert records but a comparable market denominator was not obtained from that snapshot.
 
 Matrix unchanged: 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. Production data unchanged.
+
+## 56. July checkpoint (1 December 2026)
+
+The indexed English July result explicitly exposes 2 further distinct titles, deduplicated against sections 53–55: https://roamldn.com/events/july/ .
+
+- Holcombe Market
+- Romford Market
+
+July cumulative 83/108 distinct title strings; arithmetic difference 25, not verified missing records. The French indexed excerpt describes vinyl stalls, but the exact title was not exposed in that excerpt and the live page search returned no match, so it is not counted. Swiss Cottage likewise remains unverified for July. July P, revisit later.
+
+## 57. August market extraction — batch 1 (1 December 2026)
+
+English snapshot dated 25 November reports 278 events / 108 markets; Spanish snapshot dated 28 November reports 319 events / 108 markets. Indexed English, Spanish and French monthly results explicitly expose the following 23 title strings: https://roamldn.com/events/august/ ; https://roamldn.com/es/eventos/agosto/ ; https://roamldn.com/fr/evenements/aout/ .
+
+- Romford Market
+- Nag’s Head Indoor Market
+- Acton Market
+- Barking Market
+- Ealing Farmers' Market
+- Stepney City Farm Farmers Market
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Lewisham Market
+- Maltby Street Market
+- Marylebone Farmers' Market
+- Portobello Green Vintage Market
+- Queen’s Square Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- West Green Market
+- Borough Market
+- Walthamstow Farmers' Market
+- Woodgrange Market
+
+August P, 23/108 distinct titles, arithmetic difference 85. The live accessible calendar omits recurring cards. No individual August market dates independently confirmed. Retain previously documented Ealing location and Maltby Street seasonal-hour corrections.
+
+Notting Hill Carnival: official organiser confirms ticketed Panorama steel band competition Saturday 28 August, free family day Sunday 29 August and free adult parade Monday 30 August 2027. Roam headline festival range is 29–30 August; model the Saturday competition as an associated separate ticketed event. Primary https://nhcarnival.org/carnival-info ; comparator https://roamldn.com/notting-hill-carnival/ . Do not count these festivals in market-title totals. Spanish monthly snapshot also lists Greenwich+Docklands International Festival with usual dates 21 August–6 September explicitly unconfirmed; retain as lead, not fixed dates.
+
+Matrix now 17 P, 24 R, 1 N, 114 pending, 0 C; 42/156 investigated to some degree. No production data changed.
