@@ -2,13 +2,13 @@
 
 **Research date:** 30 November 2026  
 **Issue:** [#56 — Benchmark London-wide event discovery sites and define feature parity roadmap](https://github.com/SachinKainth/greater-london-markets-events-calendar/issues/56)  
-**Status:** Initial live-site benchmark; further interaction, mobile and accessibility testing remains outstanding.
+**Status:** Research snapshot finalised 1 December 2026 for PR #57; see [final conclusions and handoff](#final-conclusions-and-handoff--1-december-2026), [2027 parity audit](2027-competitor-event-parity-audit.md#260-final-research-handoff--1-december-2026) and [reconciled staging register](2027-event-staging-register.json). Interactive, mobile and accessibility testing remains follow-up work.
 
 > This is a point-in-time product benchmark, not a complete audit of competitor data quality or technical implementation. Features are labelled as directly observed, explicitly claimed by the operator, or not verified. A feature not found during this review is not proof that it does not exist.
 
 ## 1. Executive summary
 
-The five sites occupy different positions:
+The five generalist sites within the wider 13-site benchmark occupy different positions:
 
 - **What's Going On** is the closest broad functional benchmark for map-led discovery and advanced geographic filters. Its public pages describe event, artist, venue, area and postcode search; borough and ward filtering; date and price filters; bookmarks and saved searches. Its dedicated markets page exposes market subcategories and borough counts.
 - **The LDN Directory** is the closest neighbourhood-first comparator. Its public interface is organised around the 33 boroughs, with inner/outer browsing, date shortcuts, a category filter, saved/bookmarked events and a submission form that describes automatic checks plus manual review for new areas or exceptions.
@@ -1023,7 +1023,7 @@ Sources: [Haringey scrutiny update — market at Seven Sisters](https://www.minu
 
 
 
-## 16. Borough research pass: Hounslow, Hammersmith & Fulham, Kensington & Chelsea, Westminster and Camden
+## 16a. Borough research pass: Hounslow, Hammersmith & Fulham, Kensington & Chelsea, Westminster and Camden
 
 Research checked 30 November 2026. This pass prioritises council/operator evidence and records licensing documents separately from proof that a market is currently operating. A licence application or pending application is a discovery lead, not confirmation of a live recurring event.
 
@@ -4149,3 +4149,37 @@ Kingston Christmas Market is present in Roam's current rolling events page throu
 Passey Place Market appears in Roam's current inventory, but the current Roam description says first market of each month. Royal Greenwich Council identifies it as Eltham Producers' Market and specifies second/fourth Saturdays except December, 10:00–15:00; the likely January dates would be 9 and 23, but no January card was confirmed. Cutty Sark Street Food Market's 2026 season ended 29 November; Royal Arsenal Producers Market has no January 2027 dates published; Extended Play Record Fair is confirmed only for 28 November 2026.
 
 The six Judy's January markets and Jubilee Market remain supplemental coverage gaps against Roam's current inventory, outside the 13-site comparison. The Winter Decorative Fair (19–24 January 2027, Evolution London) is an antiques/design fair already in the main inventory, not a Roam market-category entry.
+
+## Final conclusions and handoff — 1 December 2026
+
+### Executive conclusion
+
+The original research and product-planning objective of issue #56 is satisfied for review: a point-in-time feature benchmark across 13 comparator/reference websites, 39 comparison dimensions, representative cross-site date checks, and dedicated research for all 32 London boroughs plus the City of London. Two targeted investigation passes covered each of the 156 source-month combinations for 2027. Neither exhaustive event discovery nor end-to-end feature parity has been demonstrated.
+
+The companion [audit's closing checkpoint](2027-competitor-event-parity-audit.md#260-final-research-handoff--1-december-2026) supersedes earlier running figures. The [canonical staging register](2027-event-staging-register.json) now contains **324 distinct missing research identities**, of which 157 are standing series and 167 dated programme identities, with 680 published programme days. The prior 325/681 figure double-counted the Hampstead and Regent's Park Wedding Fair; both evidence references remain preserved. All dated programmes have ISO 8601 date arrays, and 68 simple weekly rules are represented as provisional recurrence candidates. No calendar-data changes are made by this PR.
+
+### Product priorities
+
+| Priority | Recommended outcome | Existing issue / handoff |
+|---|---|---|
+| P0 — correctness | Provenance, precise venues, boroughs, date precision, recurrence exceptions, access and admission evidence; distinguish unknown from free | #43 event data integrity; staged data work under borough research |
+| P0 — findability | One consistent filtering model for date ranges, categories, price/free status, multiple boroughs and postcode radius | #31 search and filtering |
+| P0 — geography | Reuse filters in map/list view; validated coordinates and location precision | #45 map discovery |
+| P1 — coverage | Publish validated staged identities in bounded batches; monitor organiser announcements and unresolved comparator inventories | #42 borough research; separate data and parity follow-up |
+| P1 — retention | Calendar export, subscription and sharing with correct dated/recurring semantics | #44 |
+| P1 — discoverability | SEO and accessible, responsive presentation; event pages where suitable | #46 |
+| P1 — feedback | Correction/submission process with provenance, review and moderation | #50 |
+| P2 — differentiation | Participant rosters, route planning and further personalised tools only where useful and supported by reliable data | Later research and implementation decisions |
+
+The minimum useful visitor experience remains accurate public-market/fair discovery by time and geography, clear pricing and source links, responsive navigation and accessible interaction. Generic entertainment listings are not a prerequisite for specialist parity. Retain extended entertainment as a separate scope decision.
+
+### Limitations and merge boundary
+
+- 87 site-month cells have partial evidence, 24 recurring-series evidence and 45 no usable target-month inventory; zero cells are fully reconciled under the stricter parity criteria. All 156 cells nevertheless have two recorded investigation passes. The source-level limitations remain open.
+- 181 staged identities have no extracted admission evidence; 273 require admission review including caveats/unknowns. One borough is unassigned and some venue labels are provisional.
+- Programme envelopes do not guarantee a separately bookable public session each day; no inferred recurring day is counted as a published date.
+- Many late-2027 dates, holiday exceptions and seasonal programmes are not yet announced. Recheck on publication rather than carrying forward 2026 dates.
+- Research has not independently tested all live interactive features, mobile behaviour, accessibility or performance. Observed and documented claims remain distinguished.
+- Do not conflate a successful research merge with production readiness or full competitor parity. Move validated data additions, outstanding source reconciliation and feature delivery into follow-up issues/PRs.
+
+Historical sections retain their original dated checkpoints, source URLs and evidence lines; current totals are authoritative only in the staging register and the closing audit checkpoint. This closes the research deliverable for review, not all subsequent implementation or evidence work.
