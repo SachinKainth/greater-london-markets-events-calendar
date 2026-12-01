@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "purpose": "Research staging only; not production-ready or a full comparator inventory. Raw schedules and source notes retained; normalized dates, admission, boundaries and exceptions require review. Published programme days include range/envelope days and are not independently confirmed daily sessions.",
+  "purpose": "Research staging only; not production-ready or a full comparator inventory. Raw schedules and source notes retained; normalized dates, admission, boundaries and exceptions require review. Published programme days include range/envelope days and are not independently confirmed daily sessions. Venue labels inferred from documented event names or locations are explicitly provisional; no exact address or boundary is implied.",
   "snapshotDate": "2026-12-01",
   "auditBlob": "42d0661c87aae43e892a1cf37b5c7471c8669213",
   "benchmarkBlob": "d6dfacd6de83ddc1812ad96666b30bf4c81ff037",
@@ -1863,7 +1863,8 @@
       "evidenceNote": "Same operator; Jan ticket https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063 confirms 10–17 (operator erroneously says 05:00 end); March ticket link returned 404, hold March pending",
       "excludedDates": [
         "2027-03-07"
-      ]
+      ],
+      "boroughPrecision": "unresolved; Olympic Park spans boroughs"
     },
     {
       "key": "go-east-vintage",
@@ -2084,7 +2085,7 @@
       "name": "Hall Place Farmers' Market",
       "kind": "dated",
       "borough": "Bexley",
-      "venue": null,
+      "venue": "Hall Place and Gardens, Bexley",
       "publishedSchedule": "3 Jan, 7 Feb",
       "publishedProgrammeDays": 2,
       "admissionEvidence": null,
@@ -2098,7 +2099,8 @@
         "line": 3493
       },
       "readiness": "research-review-required",
-      "visitorHours": "10:00–14:00"
+      "visitorHours": "10:00–14:00",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "ham-fair",
@@ -2222,7 +2224,7 @@
       "name": "Hampton Court Palace Festive Fayre",
       "kind": "dated",
       "borough": "Richmond upon Thames",
-      "venue": null,
+      "venue": "Hampton Court Palace",
       "publishedSchedule": "3–5 and 10–12 Dec, daily times pending",
       "publishedProgrammeDays": 6,
       "admissionEvidence": null,
@@ -2234,14 +2236,15 @@
         "section": 96,
         "line": 3535
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "hampton-court-food",
       "name": "Hampton Court Palace Food Festival",
       "kind": "dated",
       "borough": "Richmond upon Thames",
-      "venue": null,
+      "venue": "Hampton Court Palace",
       "publishedSchedule": "28–30 Aug, daily times pending",
       "publishedProgrammeDays": 3,
       "admissionEvidence": null,
@@ -2253,7 +2256,8 @@
         "section": 96,
         "line": 3534
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "handmade-chelsea",
@@ -2625,7 +2629,7 @@
       "name": "Judy's Crouch End Market",
       "kind": "dated",
       "borough": "Haringey",
-      "venue": null,
+      "venue": "Hornsey Town Hall N8 9JJ",
       "publishedSchedule": "31 Jan 10:30–15:30, Hornsey Town Hall N8 9JJ",
       "publishedProgrammeDays": 1,
       "admissionEvidence": null,
@@ -2637,14 +2641,15 @@
         "section": 96,
         "line": 3533
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "judys-east-london",
       "name": "Judy's East London",
       "kind": "dated",
       "borough": "Tower Hamlets",
-      "venue": null,
+      "venue": "Art Pavilion, Mile End Park E3 4QY",
       "publishedSchedule": "17 Jan 11–15:30, Art Pavilion, Mile End Park E3 4QY",
       "publishedProgrammeDays": 1,
       "admissionEvidence": null,
@@ -2656,14 +2661,15 @@
         "section": 96,
         "line": 3530
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "judys-hampstead",
       "name": "Judy's Hampstead Market",
       "kind": "dated",
       "borough": "Barnet",
-      "venue": null,
+      "venue": "St Jude's on the Hill NW11 7AH",
       "publishedSchedule": "23 Jan 10:30–15:30, St Jude's on the Hill NW11 7AH",
       "publishedProgrammeDays": 1,
       "admissionEvidence": null,
@@ -2675,14 +2681,15 @@
         "section": 96,
         "line": 3531
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "judys-hyde-park",
       "name": "Judy's Hyde Park Market",
       "kind": "dated",
       "borough": "Westminster",
-      "venue": null,
+      "venue": "St John's Church W2 2QD",
       "publishedSchedule": "29 Jan Twilight 18–21:30; 30 Jan regular 10:30–15:30, St John's Church W2 2QD",
       "publishedProgrammeDays": 2,
       "admissionEvidence": null,
@@ -2695,14 +2702,15 @@
         "section": 96,
         "line": 3532
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "judys-marylebone",
       "name": "Judy's Marylebone Market",
       "kind": "dated",
       "borough": "Westminster",
-      "venue": null,
+      "venue": "St Cyprian's Church NW1 6AX",
       "publishedSchedule": "16 Jan 10:30–15:30, St Cyprian's Church NW1 6AX",
       "publishedProgrammeDays": 1,
       "admissionEvidence": null,
@@ -2714,7 +2722,8 @@
         "section": 96,
         "line": 3529
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "judys-regents-park",
@@ -2836,7 +2845,7 @@
       "name": "King's Cross Winter Market",
       "kind": "dated",
       "borough": "Camden",
-      "venue": null,
+      "venue": "King's Cross estate; precise seasonal footprint pending",
       "publishedSchedule": "2–3 Jan, 11–22; closed 1 Jan",
       "publishedProgrammeDays": 2,
       "admissionEvidence": null,
@@ -2848,14 +2857,15 @@
         "section": 96,
         "line": 3526
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "kingston-christmas",
       "name": "Kingston Christmas Market",
       "kind": "dated",
       "borough": "Kingston upon Thames",
-      "venue": null,
+      "venue": "Kingston town centre, market area; exact footprint pending",
       "publishedSchedule": "Published season through 3 Jan; 2–3 Jan counted as range days, 1 Jan held pending daily closure check; hours pending",
       "publishedProgrammeDays": 2,
       "admissionEvidence": null,
@@ -2868,7 +2878,8 @@
         "section": 96,
         "line": 3528
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "leadenhall-lunch",
@@ -2974,7 +2985,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3587
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Blackheath",
@@ -3002,7 +3014,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3588
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Bloomsbury-Lunch",
@@ -3030,7 +3043,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3589
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Ealing",
@@ -3058,7 +3072,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3590
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-High-Street-Kensington",
@@ -3086,7 +3101,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3592
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Highbury-Fields",
@@ -3114,7 +3130,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3591
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Islington",
@@ -3142,7 +3159,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3593
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Marylebone",
@@ -3170,7 +3188,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3594
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Notting-Hill",
@@ -3198,7 +3217,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3595
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Parliament-Hill",
@@ -3226,7 +3246,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3596
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Pimlico-Road",
@@ -3254,7 +3275,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3597
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Queens-Park",
@@ -3282,7 +3304,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3598
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-South-Kensington",
@@ -3310,7 +3333,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3599
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Swiss-Cottage",
@@ -3338,7 +3362,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3600
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Twickenham",
@@ -3366,7 +3391,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3601
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Walthamstow",
@@ -3394,7 +3420,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3602
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-West-Hampstead",
@@ -3422,7 +3449,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3603
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Westminster-Bridge-Lunch",
@@ -3450,7 +3478,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3604
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "LFM-Wimbledon",
@@ -3478,7 +3507,8 @@
       "venueEvidence": {
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3605
-      }
+      },
+      "boroughPrecision": "provisional venue attribution; boundary verification pending"
     },
     {
       "key": "listed-property",
@@ -4121,7 +4151,7 @@
       "name": "Myddleton Road Market",
       "kind": "dated",
       "borough": "Haringey",
-      "venue": null,
+      "venue": "Myddleton Road, Haringey",
       "publishedSchedule": "2 Jan (Saturday), 7 Feb, 7 Mar, 4 Apr, 2 May",
       "publishedProgrammeDays": 5,
       "admissionEvidence": null,
@@ -4134,7 +4164,8 @@
         "line": 3492
       },
       "readiness": "research-review-required",
-      "visitorHours": "11:00–16:00"
+      "visitorHours": "11:00–16:00",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "nags-head-indoor",
@@ -4411,7 +4442,7 @@
       "key": "open-house-festival",
       "name": "Open House Festival",
       "kind": "dated",
-      "borough": "All 33 London boroughs",
+      "borough": "Greater London, multiple boroughs and City of London",
       "venue": "Participating buildings and sites",
       "publishedSchedule": "11–19 Sep 2027",
       "publishedProgrammeDays": 9,
@@ -5337,7 +5368,7 @@
       "name": "Southbank Centre Winter Market",
       "kind": "dated",
       "borough": "Lambeth",
-      "venue": null,
+      "venue": "Southbank Centre, riverside market",
       "publishedSchedule": "2 Jan only, stalls 11–22; bars until 23",
       "publishedProgrammeDays": 1,
       "admissionEvidence": null,
@@ -5349,7 +5380,8 @@
         "section": 96,
         "line": 3527
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "venuePrecision": "research-derived; exact address/footprint to validate"
     },
     {
       "key": "southbank-winter-light",
