@@ -4503,3 +4503,42 @@ Two primary-confirmed exhibition runs (Nikon and Handel) and one primary-confirm
 ### Matrix checkpoint
 
 On In London January remains P: 19/19 current market cards mapped, but these are December standing-series cards, not January dated inventory. Six family and two sport January cards assessed at scope level; other categories are stale/capped. Full January snapshot not established. Tenth explicit second-pass cell (10/156), January 10/13; 0 C, 82 P, 24 R, 50 N unchanged. No newly counted core identities or days: cumulative 272 missing core identities (150 standing, 122 dated), 477 published programme days. Editorial source identity correction retained for future audit. No production changes, tests or deployment. Next: AskGreaterLondon January.
+
+## 116. Matrix-first: AskGreaterLondon January 2027 (1 December 2026)
+
+Fresh direct https://www.askgreaterlondon.co.uk/events now shows a 422-page rolling feed, 10,083 further-out entries and a footer claiming 18,159 upcoming events. These are different displayed counting units, not January denominators. The first page contains 24 cards, ten classified Markets & Fairs, all labelled today (1 December 2026). The previously stale snapshot has refreshed, but January filtering is not established. The public category link https://www.askgreaterlondon.co.uk/events?category=Markets+%26+Fairs&town= still returns 429, linked https://www.askgreaterlondon.co.uk/markets returns 404, and advertised public API documentation https://api.askgreaterlondon.co.uk/docs returns 502. No undocumented endpoints or rate-limit circumvention attempted; revisit documented public API when available.
+
+### Ten visible market cards: identity-level disposition
+
+| Identity | Disposition | Independent evidence and caveat |
+|---|---|---|
+| Smithfield Market | Wholesale, public buying permitted; separate scope review | Tenants' Association https://smithfieldmarket.com/vistiting-buying/ explicitly permits public purchases and visits; City https://www.cityoflondon.gov.uk/supporting-businesses/wholesale-markets/smithfield-market/how-to-find-smithfield-market describes trade hours. Correct prior blanket trade-only description; retain distinct wholesale classification, no new core count. |
+| Apple Market, Covent Garden | New standing identity | Estate https://www.coventgarden.london/Shop/Markets confirms Mon antiques, Tue–Sun handmade goods; exact market hours not stated there. Distinct from Jubilee Market. Comparator Tuesday 05:00 start unverified. |
+| Jubilee Market | Existing jubilee-covent-garden | Same estate source confirms Mon antiques 05–17, Tue–Fri general 10:30–19:30, weekends arts and crafts 10–18. Comparator Tue 05:00 is incorrect. |
+| South Harrow Indoor Market | New standing identity, schedule provisional | NMTF https://www.nmtf.co.uk/market-near-me/south-harrow-indoor-market confirms Mon–Sat; council-partner accessibility guide https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market gives 07:30–19:30, Sun closed. Operator site inaccessible; confirm hours before release. |
+| Holcombe Market | Hold dated operation and classification | Council engagement https://engage.zencity.io/london-borough-of-haringey/en-GB/projects/yourbrucegrove/updates/help-shape-the-future-of-bruce-grove identifies market expansion plans; https://www.minutes.haringey.gov.uk/mgAi.aspx?ID=74929 describes retail-unit classification. No current visitor schedule independently established. |
+| Rye Lane Traders (Peckham Street Market) | Hold as umbrella, not a single scheduled event | Council https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/peckham-trading identifies five satellite pitches, not one unified timed market. Separate indoor market below. |
+| Golborne Road Market | Existing Portobello/Golborne grouping; retain segment metadata | https://visitportobello.com/where confirms joint management; https://consult.rbkc.gov.uk/communities/sunday-trading-26/ identifies distinct streets and consultation on Sunday operation, not proof of new implemented Sunday rule. No extra identity counted. |
+| Berwick Street Market | Existing berwick-street | Council schedule already recorded section 93. No individual January session inferred. |
+| Bethnal Green Market | Existing bethnal-green | Council schedule already recorded section 92. No individual January session inferred. |
+| Nag's Head Indoor Market | Existing nags-head-indoor | Council schedule recorded section 93; separate from open-air and Sunday boot sale. |
+
+First page has ten market cards (links 32–34, 37, 39, 41–45). All ten dispositioned. No calendar days added for generated weekday cards. The remaining 14 cards are today-only entertainment, community, business, health, education or nightlife leads, outside the January target window. One is in Chafford Hundred, outside Greater London. No category-wide January enumeration claimed.
+
+### New standing ledger additions
+
+| Ledger key | Identity | Borough | Venue and schedule | Admission | Evidence |
+|---|---|---|---|---|---|
+| apple-market-covent-garden | Apple Market | Westminster | Market Building, Covent Garden; Mon antiques, Tue–Sun crafts; hours pending | Unknown | https://www.coventgarden.london/Shop/Markets |
+| south-harrow-indoor | South Harrow Indoor Market | Harrow | Northolt Road HA2 0EU; Mon–Sat 07:30–19:30 per accessibility guide, confirm with operator | Unknown | https://www.nmtf.co.uk/market-near-me/south-harrow-indoor-market ; https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market |
+| rye-lane-indoor | Rye Lane Market (indoor) | Southwark | 48 Rye Lane SE15 5BY; Mon–Sat 09:30–20:00, Sun 11–17 | Unknown | https://ryelanemarket.com/visit |
+
+Rye Lane indoor market is a supplemental operator-confirmed discovery, not proven same identity as comparator's council street-trading umbrella. Operator confirms separate indoor venue and trader hours; do not merge council satellite pitches with it. All three absent from production baseline and previous counted identities. Annual/catalogue blobs unchanged from section 91. No exact January openings inferred.
+
+### January indexed search exclusions
+
+Targeted January 2027 searches yielded Prague Christmas trip (https://www.askgreaterlondon.co.uk/events/858926; Nov/Dec 2026 trip overseas), Tunbridge Wells employment law seminar (https://askgreaterlondon.co.uk/events/633614; October 2026, January 2027 mentioned as legislation date), Northfleet school open day (https://askgreaterlondon.co.uk/events/612004; Jan 7 session outside London), Northfleet leadership course (https://askgreaterlondon.co.uk/events/901519; Jan 15 session outside London). All excluded. No genuine January core dated records recovered in this targeted pass.
+
+### Matrix checkpoint
+
+AskGreaterLondon January remains P, with explicit second-pass source limitations; 10/10 visible market cards dispositioned (December standing-series sample), four indexed January false positives excluded. No January denominator and no full category extraction. Three new missing standing identities, zero additional confirmed programme days: cumulative 275 missing core identities (153 standing, 122 dated), 477 published programme days. Eleventh explicit second-pass cell (11/156), January 11/13; 0 C, 82 P, 24 R, 50 N unchanged. Public API documentation outage and category rate limit remain blockers. No production edits, tests or deployment. Next: OnToday Greater London January.
