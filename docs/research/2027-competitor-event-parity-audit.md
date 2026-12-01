@@ -4355,3 +4355,43 @@ Discovered via independent nearly-new-market organiser research, distinct from M
 ### Matrix checkpoint
 
 Stallday January remains P; 12 targeted dispositions plus one supplemental dated event. Existing directory 441/441 rows enumerated in initial pass, not a completed identity/session crosswalk. No claim of January denominator or full second-pass parity. Seventh explicit second-pass cell (7/156); 0 C, 82 P, 24 R, 50 N unchanged. Three new core identities (two standing, one dated), two additional published missing programme days (Surbiton existing series plus Enfield new series): cumulative 268 missing identities (150 standing, 118 dated), 473 published programme days. No extrapolated recurring dates added. Ham Parade excluded from January; conditional free admission at Decorative Fair recorded rather than labelling the entire event free. Next: What's Going On January or another outstanding January comparator. Continue independent primary verification, respecting Stallday access/licensing constraints. Documentation only; no application changes, tests or deployment.
+
+## 113. Matrix-first: What's Going On January 2027 (1 December 2026)
+
+Inspected the rolling https://whatsgoingon.london/browse/events/markets and targeted category, borough and individual event pages. The all-London snapshot reports 192 events, heavily weighted toward December, including repeated cards and incorrectly classified events; this is not a January denominator. The January heading could not be located in a subsequent rolling-page fetch. Reconcile targeted observed January records rather than claim complete extraction. Production annual/catalogue blobs unchanged from section 91; canonical additions below checked against prior missing ledger.
+
+### New dated core identities
+
+| Ledger key | Identity | Borough | Venue | 2027 dates and times | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | Barking and Dagenham | Barking Learning Centre, 2 Town Square IG11 7NB | 9 Jan 11:30–15:30; swapping from 12:00, last drop 15:00 | 1 | Free per comparator; token exchange requires bringing qualifying items, up to five; ticket availability pending | https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526 |
+| old-marylebone-wedding-showcase | New Year Wedding Showcase | Westminster | Old Marylebone Town Hall | 16 Jan 11–15 | 1 | Free per comparator; organiser ticket price not independently exposed | https://www.eventbrite.co.uk/e/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-tickets-2003706745815 |
+| asiana-bridal-show-london | Tilda Asiana Bridal Show London | Westminster | The Savoy | 31 Jan 10–19 | 1 | Free registration confirmed by organiser | https://asiana.tv/asiana-events/ ; https://asianabridalshow.co.uk/ |
+| myddelton-house-snowdrop-sale | Ultimate Snowdrop Sale | Enfield | Myddelton House Gardens | 30 Jan 10:30; end time pending | 1 | £6.50 | https://www.visitleevalley.org.uk/post/love-winter26 ; https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale |
+
+LOANHOOD organiser ticket link now successfully retrieved, resolving repeated hold in sections 99/100; date header is explicit 2027 despite recycled Halloween body wording. Preserve date caveat for final release check. Correct comparator Town Quay address to organiser Town Square. New Year Wedding Showcase organiser-owned ticket index confirms date/time, though direct ticket fetch disabled; free classification remains secondary-only. Asiana primary programme opened and confirms free registration, date and hours; separate organiser venue search result identifies Savoy, direct domain timed out. Snowdrop sale hold in section 105 resolved by newly published late-November winter programme: £6.50, starts 10:30, distinct from Myddleton Road Market. No assumed annual recurrence.
+
+### Other January records and dispositions
+
+| Identity | Disposition | Evidence |
+|---|---|---|
+| Go East Vintage & Creatives Market | Existing missing identity, no duplicate | https://whatsgoingon.london/events/s/8895c96c 23 Jan 14–19, free, section 97 |
+| Calthorpe's Flea Market | Existing missing standing identity; 17 Jan comparator date not primary-confirmed | https://whatsgoingon.london/events/s/0654f0f2 ; £15 is seller pitch, not visitor price |
+| LARTA | Already covered parent decorativeFair; named child enhancement | https://whatsgoingon.london/events/s/54caa0aa ; 19–24 Jan, no duplicate days |
+| Walthamstow Farmers' Market | Existing LFM identity; comparator 3 Jan date not independently checked | https://whatsgoingon.london/events/s/0de1e8d8 |
+| Twickenham Farmers' Market | Existing LFM identity; comparator 2,9,16,23,30 Jan, no new primary-confirmed dates | https://whatsgoingon.london/events/s/6201f9b6 |
+| Islington Farmers' Market | Existing LFM identity; comparator venue is Islington Townhouse but description says Chapel Market; prefer primary market site | https://whatsgoingon.london/events/s/6c300d36 |
+| Clothes Swap, University of Greenwich | Hold access and primary date; comparator marks sold out | https://whatsgoingon.london/browse/events/flea-market/greenwich ; 5 Jan 11:00; university public eligibility unresolved |
+| St Mark's Unwanted Christmas Presents Sale and Cake Sale | Hold; church date not independently verified | https://whatsgoingon.london/events/s/673a6153 ; 14 Jan, South Norwood |
+| Loraine Estate Farmers' Market | Resident-restricted according to comparator; exclude general public pending primary eligibility | https://whatsgoingon.london/events/s/d8c0897b ; 28 Jan; free does not imply public |
+| Creative Gifts Shop | Routine retail lead; no separate January event established | https://whatsgoingon.london/events/s/48e42516 |
+| Seed Swap & Garden Volunteers' Day | Hold primary venue and participation eligibility | https://whatsgoingon.london/events/s/02c81f9c ; 26 Jan 13:00 |
+| Toy Fair | Exclude trade-only, despite comparator free craft-market label | https://www.toyfair.co.uk/visit/ ; 19–21 Jan explicitly not public |
+| AEPC Buyer Seller Meet | Trade lead, exclude unless public eligibility established | https://whatsgoingon.london/events/s/e8880c5d ; 25–26 Jan |
+| Brewery Market Burns Night | Extended food/poetry programme, two distinct sessions primary verified | https://brewerymarket.co.uk/ confirms 23 Jan 19:00 tasting/supper and 25 Jan 19–21 poetry open mic. Comparator duplicate 23 Jan cards are one session; retain separate from ceilidhs, not new core days pending extended-stream policy. |
+
+Current flea-market category exposes two January cards (Greenwich and Barking), but separately indexed Calthorpe is absent from the category snapshot; this is a visibility/rolling-index limitation, not a contradiction in event existence. Westminster craft-market page has two January cards, both wedding fairs reconciled above; Croydon page has one January card, held pending primary confirmation. Separate LFM series and search results mean these bounded counts cannot be summed into a site-wide denominator.
+
+### Matrix checkpoint
+
+What's Going On January remains P; 18 targeted identities dispositioned, including four new core dated identities and four published programme days. Cumulative 272 missing identities (150 standing, 122 dated), 477 published programme days. Eighth cell with explicit second-pass record (8/156); 0 C, 82 P, 24 R, 50 N unchanged. Full rolling January inventory, unverified community leads and extended-stream session reconciliation remain outstanding. No production changes, tests or deployment. Next: The LDN Directory January.
