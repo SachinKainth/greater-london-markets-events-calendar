@@ -442,3 +442,82 @@ Sources:
 | Complete enumeration of Roam's 124 January market-category listings | No | No | No |
 
 The January page still has not yielded a complete machine-readable market-only export. Search-index extracts now cover first-occurrence records across Friday, Saturday, Sunday and Thursday schedules, but Monday–Wednesday first-occurrence records and any one-off/seasonal market events still need a systematic check. Continue until all 124 source records (or a revised source count) are enumerated, then deduplicate series and sessions.
+
+
+## 14. Roam's rolling market directory cross-reference — batch 4 (1 December 2026)
+
+A full text extraction of Roam's separate Markets and Flea Markets directory exposes a current rolling window (20 November–19 December 2026), with 186 total market listings and 120 entries under “On more than one day”. This is a much richer recurring-series cross-reference than the January page's static rendered text. It is **not** the January 2027 export: dates, active windows and recurring schedules differ, so these records must not be added wholesale to the January 124 count.
+
+The page states that its listings come from organisers' and venues' own pages and that the list is rebuilt daily. Its visible recurring section includes daily/weekly market series, specialist sub-markets and seasonal listings. The map URL exposes the exact filter parameters (checkin, checkout, etype=market, show=events), but the January date-filtered map URL was not retrievable through the web renderer. The static map snapshot reports no events even when the rolling page's market filter is populated.
+
+Sources:
+- Rolling directory: https://roamldn.com/events/markets/
+- Example map URL with verified parameter names, for the rolling window: https://roamldn.com/map/?checkin=2026-11-20&checkout=2026-12-19&etype=market&show=events
+- January calendar: https://roamldn.com/events/january/
+
+### 14.1 Additional titles from the rolling directory
+
+The following 23 distinct title strings were surfaced from the rolling directory's recurring-market section. Seventeen are exact-title matches in the benchmark research document; six are not. This is a cross-reference against the existing research inventory, not a claim that all 23 appear in the January 2027 page.
+
+| # | Rolling-directory title | Exact-title match in benchmark document | Initial result |
+|---:|---|---|---|
+| 1 | Whitechapel Market | Yes | Existing research match. |
+| 2 | Chapel Market | Yes | Existing research match. |
+| 3 | Wood Street Indoor Market | Yes | Existing research match. |
+| 4 | Whitecross Street Market | Yes | Existing research match. |
+| 5 | Balham Farmers' Market | Yes | Existing research match. |
+| 6 | Ealing Farmers' Market | Yes | Existing research match. |
+| 7 | Hoxton Street Market | Yes | Existing research match. |
+| 8 | Fulham Farmers' Market | Yes | Existing research match; newly relaunched series. |
+| 9 | Archway Market | Yes | Existing research match. |
+| 10 | Crystal Palace Food Market | Yes | Existing research match. |
+| 11 | Lloyd Park Saturday Market | Yes | Existing research match. |
+| 12 | Columbia Road Flower Market | Yes | Existing research match. |
+| 13 | Alexandra Palace Farmers' Market | No | Candidate gap; also surfaced in January's indexed Sunday extract; primary series verified below. |
+| 14 | Blackheath Farmers' Market | No | Candidate gap; rolling-directory series and primary recurrence verified; January page record not independently surfaced in this extraction. |
+| 15 | Brick Lane Market | Yes | Existing research match. |
+| 16 | Chatsworth Road Market | Yes | Existing research match. |
+| 17 | Food and Farmers Market at Beckenham Place Park | No | Candidate gap; rolling-directory series and park operator's weekly event page verified; January page record not independently surfaced. |
+| 18 | High Street Kensington Farmers' Market | Yes | Existing research match. |
+| 19 | Highbury Fields Farmers' Market | No | Candidate gap; also surfaced in January's indexed Sunday extract; primary series verified below. |
+| 20 | Horniman Market | Yes | Existing research match; operator page confirms weekly Sunday market. |
+| 21 | Islington Farmers' Market | Yes | Existing research match; London Farmers' Markets confirms weekly Sunday series. |
+| 22 | Bloomsbury Lunch Farmers' Market | No | Candidate gap; primary Wednesday/Thursday series verified; January page record not independently surfaced in this extraction. |
+| 23 | Swiss Cottage Farmers' Market | No | Candidate gap; primary Wednesday series verified; January page record not independently surfaced in this extraction. |
+
+### 14.2 Primary verification of six title-level gaps
+
+| Series | Primary source and schedule | January 2027 status |
+|---|---|---|
+| Alexandra Palace Farmers' Market | Alexandra Palace and City & Country Farmers' Markets: every Sunday, 10:00–15:00, at Alexandra Palace Park or nearby Campsbourne School depending on the published location schedule. | Present in Roam January indexed Sunday extract; recurring series verified. Check the operator's weekly location notice for each date. |
+| Blackheath Farmers' Market | London Farmers' Markets: Blackheath Station car park; every Sunday 10:00–14:00; operator says it closes only between Christmas and New Year. | Recurrence supports January Sundays after New Year; not separately surfaced in the January page's accessible text. |
+| Food and Farmers Market at Beckenham Place Park | Beckenham Place Park operator: weekly Sunday market, 10:00–15:00, operated by The Food Market Company. Its event page currently carries the recurring listing through 1 January 2028. | Primary recurring series spans January 2027; Roam January page record not separately surfaced in the indexed extract. |
+| Highbury Fields Farmers' Market | London Farmers' Markets: every Sunday from 26 July 2026, 10:00–14:00, Highbury Crescent N5 1RR; only closes between Christmas and New Year. | Present in Roam January indexed Sunday extract; recurrence supports January Sundays after New Year. |
+| Bloomsbury Lunch Farmers' Market | London Farmers' Markets: south end of Woburn Square behind SOAS, WC1H 0AA; every Wednesday and Thursday 09:00–14:00. | Primary recurrence supports January Wednesdays/Thursdays; Roam January page record not separately surfaced in the accessible extract. |
+| Swiss Cottage Farmers' Market | London Farmers' Markets: Eton Avenue, NW3 3EU; every Wednesday 10:00–15:00, weekly rain or shine. | Primary recurrence supports January Wednesdays; Roam January page record not separately surfaced in the accessible extract. |
+
+Primary sources:
+- Alexandra Palace: https://www.alexandrapalace.com/things-to-do/farmers-market/ and https://www.weareccfm.com/our-markets/alexandra-palace/
+- Blackheath: https://www.lfm.org.uk/markets/blackheath/
+- Beckenham Place Park: https://www.beckenhamplacepark.com/events/food-and-farmers-market
+- Highbury Fields: https://www.lfm.org.uk/markets/highbury-fields/
+- Bloomsbury: https://www.lfm.org.uk/markets/bloomsbury/
+- Swiss Cottage: https://www.lfm.org.uk/markets/swiss-cottage/
+
+### 14.3 Revised January extraction accounting
+
+The January page's accessible indexed extracts now provide **88 distinct title strings** (the prior 86 plus Alexandra Palace Farmers' Market and Highbury Fields Farmers' Market). The title-level benchmark comparison is 61 exact-title matches and 27 no-exact-title matches. Four of the six new rolling-directory no-hit titles are not independently surfaced in the January page text extraction; the primary weekly recurrence means they are valid market-series leads for January, but they remain separate from the 88 directly surfaced January titles until a January-filtered record is obtained.
+
+| Measure | Current result |
+|---|---:|
+| Roam January headline category count | 124 |
+| Distinct title strings directly surfaced in January indexed extracts | 88 |
+| Exact-title matches in benchmark research among those 88 | 61 |
+| No exact-title matches among those 88 | 27 |
+| Additional recurring-directory title strings cross-referenced | 23 |
+| Exact-title matches among those 23 | 17 |
+| No exact-title matches among those 23 | 6 |
+| Primary-verified recurring series among the six cross-reference gaps | 6 |
+| Complete enumeration of the January 124 | Not complete |
+
+The 124 headline count, the 120 recurring records on the rolling market page, the 88 directly surfaced January titles and the 23 cross-reference titles are four different measures. Do not combine them or imply one is a complete export of another. Continue searching the January-filtered source for the remaining records and verify individual session dates.
