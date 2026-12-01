@@ -1636,3 +1636,30 @@ Cumulative 77 distinct title strings against headline 108; arithmetic difference
 - Whitechapel Market: indexed English comparator attaches Wednesday 19:00 metadata to the market; Tower Hamlets Council explicitly confirms Monday–Saturday 08:00–18:00 visitor schedule. Its November 2026 proposed trading-hour changes are a separate regulatory issue; no implementation assumed. Source: https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx .
 - Maltby Street's Friday trading remains summer-only; no exact seasonal start established. Fulham's relaunch and Saturday schedule previously verified; no separately dated June sessions confirmed. Seven Sisters description/metadata adjacency to unrelated pub quiz in indexed excerpt is a further reason not to ingest extracted recurrence fields blindly.
 - Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 C; 40/156 investigated to some degree. Production data unchanged.
+
+## 52. June market extraction — batch 4 (1 December 2026)
+
+The French and Spanish indexed June calendar excerpts directly expose 18 additional titles, deduplicated against the title-only blocks of sections 49–51. Sources: https://roamldn.com/fr/evenements/juin/ (20 November snapshot, 291 total events / 108 markets); https://roamldn.com/es/eventos/junio/ .
+
+- Old Spitalfields Market
+- Pilgrim’s Way Market
+- Portobello Road Market
+- Queen’s Market
+- Queen’s Square Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- Whitecross Street Market
+- Wood Street Indoor Market
+- Alexandra Palace Farmers’ Market
+- Blackheath Farmers' Market
+- Brick Lane Market
+- Chatsworth Road Market
+- Columbia Road Flower Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+- Spitalfields Vinyl Market
+
+Cumulative 95 distinct title strings against 108 headline market listings; arithmetic difference 13. June remains P; the title count does not establish category-level identity or dated instance completeness. The French excerpt confirms Whitechapel Monday–Saturday 08:00–18:00, consistent with council evidence already recorded in section 51, unlike the earlier English metadata. It also explicitly identifies Spitalfields Vinyl Market as first/third Friday, preserving the earlier operator-source conflict. Greenwich Market's French metadata gives unusually long daily hours; do not copy these into public stall schedules. Walthamstow street, Sunday and farmers' markets remain distinct formats. No new individual June dates independently confirmed in this pass.
+
+Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 C; 40/156 investigated to some degree. Production data unchanged.
