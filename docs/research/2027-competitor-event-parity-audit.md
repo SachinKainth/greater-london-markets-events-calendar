@@ -2666,3 +2666,177 @@ Primary checks:
 - Supplemental discoveries (not established Stallday records, separate organiser): Vegan Events UK confirms Walthamstow 4 April 2027 12:00–18:00, Big Penny Social, E17 6AL, and Kingston 18 September 2027 10:30–16:30, Tolworth Recreation Centre, KT6 7LQ. Vegan Society's Walthamstow hours conflict (10:30–16:30); prefer organiser visitor page, retain discrepancy. These events are distinct from Vegan Market Co's Enfield series. https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow ; https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston ; https://www.vegansociety.com/news/events/london-walthamstow-vegan-festival .
 
 Directory cumulative 247/441; arithmetic gap 194. Next area Leyton. March, May, July and August Stallday cells advance to P on directory-linked So Last Century planned dates, not fully verified sessions. September vegan festival is supplemental and does not change Stallday cell status. Matrix: 27 P, 24 R, 3 N, 102 pending, 0 C; 54/156 investigated to some degree. Production calendar unchanged.
+
+## 74. Stallday directory extraction — batch 6 (1 December 2026)
+
+Directory https://stallday.co.uk/markets, accessible snapshot lines 348–520, reports 441 records / 230 areas. Extracted 64 directory rows across 32 area groups in displayed order. This counts directory rows, including repeated identities from earlier areas; not unique market series or confirmed event instances.
+
+### Leyton
+
+- Leyton Carboot
+- New Spitalfields Market
+
+### Lisson Grove
+
+- Alfies Antique Market
+- Church Street Market
+
+### London Bridge
+
+- Borough Market
+- Vinegar Yard
+
+### London Fields
+
+- Broadway Market
+- Netil Market
+
+### Mile End
+
+- The East London Vintage Furniture & Flea Market
+- Urban Makers Christmas Market
+
+### Morden
+
+- Abbotsbury Road Market
+- Young Makers' Christmas Market
+
+### Muswell Hill
+
+- Muswell Hill Creatives Fairs
+- Muswell Hill Market
+
+### Nine Elms
+
+- New Covent Garden Flower Market
+- Nine Elms Market and Boot Sale
+
+### Orpington
+
+- Orpington Market
+- Walnuts Craft Market
+
+### Paddington
+
+- Market Halls Paddington
+- Merchant Square Food Market
+
+### Primrose Hill
+
+- Primrose Hill Food Market
+- The Camden Vintage Furniture & Flea Market
+
+### Queen's Park
+
+- Queens Park Farmers' Market
+- Salusbury Sunday Market
+
+### Raynes Park
+
+- Antique Fair
+- Raynes Park Car Boot Sale
+
+### Richmond
+
+- Richmond Craft Fair
+- Richmond Duck Pond Market
+
+### Romford
+
+- Romford Market
+- Romford Shopping Hall
+
+### Rotherhithe
+
+- Joulumyyjäiset // Christmas Fair (Finnish Church in London)
+- Julebasar (Norwegian Church in London)
+
+### Seven Dials
+
+- Earlham Street Market
+- Seven Dials Market
+
+### Soho
+
+- Berwick Street Market
+- Rupert Street Market
+
+### Swiss Cottage
+
+- Swiss Cottage Farmers' Market
+- Swiss Cottage Market
+
+### Sydenham
+
+- Sydenham Car Boot Sale
+- Sydenham Night Market
+
+### Tottenham
+
+- Tottenham Car Boot Sale
+- Tottenham Green Market
+
+### Trafalgar Square
+
+- Christmas in Trafalgar Square
+- St Martin in the Fields Market
+
+### Uxbridge
+
+- Pavilions Market Square, Uxbridge
+- Uxbridge Markets
+
+### Vauxhall
+
+- Market Place Vauxhall
+- Metropolis Vauxhall
+
+### Wanstead
+
+- STAAR Market
+- Wanstead Market
+
+### Wapping
+
+- Go East Vintage Flea at Wapping Power Station
+- Wapping Market
+
+### Waterloo
+
+- Lower Marsh Market
+- Westminster Bridge Lunch Farmers' Market
+
+### West Green / Tottenham
+
+- No Car Boot Sale
+- West Green Market
+
+### West Hampstead
+
+- West Hampstead Christmas Market
+- West Hampstead Farmers' Market
+
+### White City
+
+- KERB White City
+- Wood Lane Food Market
+
+### Wimbledon Village
+
+- Christmas in the Village
+- Wimbledon Village farmers market
+
+### Wood Green
+
+- The Mall Wood Green Market Hall
+- Wood Green Saturday Market
+
+Benchmark substring check: 31 matches, 33 no-hits. Candidate gaps: Leyton Carboot; Vinegar Yard; The East London Vintage Furniture & Flea Market; Urban Makers Christmas Market; Young Makers' Christmas Market; Muswell Hill Creatives Fairs; New Covent Garden Flower Market; Walnuts Craft Market; Market Halls Paddington; Merchant Square Food Market; The Camden Vintage Furniture & Flea Market; Antique Fair; Romford Shopping Hall; Joulumyyjäiset // Christmas Fair (Finnish Church in London); Julebasar (Norwegian Church in London); Earlham Street Market; Seven Dials Market; Sydenham Night Market; Tottenham Car Boot Sale; Christmas in Trafalgar Square; St Martin in the Fields Market; Pavilions Market Square, Uxbridge; Market Place Vauxhall; Metropolis Vauxhall; STAAR Market; Go East Vintage Flea at Wapping Power Station; Wapping Market; No Car Boot Sale; West Hampstead Christmas Market; KERB White City; Christmas in the Village; Wimbledon Village farmers market; Wood Green Saturday Market. Generic titles (e.g. Antique Fair) can produce false matches; aliases can produce false misses. Berwick Street and Borough Market are repeated directory identities from earlier comparators/areas; deduplicate by market identity before production import. No Car Boot Sale is the literal directory title, not a closure notification inferred by the audit. Wholesale and permanent food-hall entries require scope review.
+
+Primary and secondary verification:
+- Richmond Craft Fair: organiser confirms 8 May 2027, 10:00–17:00, Grand Marquee on Richmond Green; explicitly part of Richmond May Fair, which runs concurrently. Previously documented dates corroborated. Model parent event and associated craft programme, avoid double counting. https://www.richmondcraftfair.co.uk/about ; https://www.richmondcraftfair.co.uk/contact ; https://www.richmondmayfair.co.uk/ .
+- Leyton Carboot: Stallday says future dates unannounced. Time Out and MATO describe 2026 trial at George Mitchell School, three autumn dates. No 2027 confirmation found; do not extrapolate first-Sunday recurrence. https://stallday.co.uk/markets/leyton-carboot ; https://www.timeout.com/london/news/peckham-car-boot-sale-leyton-081926 ; https://ma.to/event/leyton-carboot-01-nov-2026 .
+- Muswell Hill Creatives: organiser's dedicated fairs page lists 2026 dates; 2027 fair sessions not independently confirmed. https://www.muswellhillcreatives.com/fairs.html .
+- Go East Vintage: Wapping Power Station festive weekend remains a 2026 edition (5–6 December); the organiser has other 2027 announcements but do not assume they are Wapping editions. https://www.goeast.uk/ ; https://towerhamletsslice.co.uk/events/go-east-vintage-festive-weekender-at-wapping-powerhouse/ .
+
+Cumulative directory rows 311/441, arithmetic gap 130. Next area Alexandra Palace / Muswell Hill. No new monthly cells advanced: Richmond May already P. Matrix unchanged: 27 P, 24 R, 3 N, 102 pending, 0 C; 54/156 investigated to some degree. Production calendar unchanged.
