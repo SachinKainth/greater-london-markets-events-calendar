@@ -962,3 +962,43 @@ Indexed English text explicitly names 26 market titles in this batch, all alread
 - Wanstead Market
 
 Rendered day-by-day text hides recurring cards. Indexed excerpts expose some but not all. Remaining arithmetic gap 86; not necessarily unique missing titles. Separate discovery lead: Pollock’s Toy Museum Pop-Up, Croydon, 11–16, exact February date and organiser confirmation pending. Roam February status P. Exhibition and festival extraction remains open.
+
+
+## 29. Roam February — second extraction batch (1 December)
+
+Source: https://roamldn.com/events/february/ indexed English snapshot (526 events, 112 markets). 32 additional distinct market titles directly surfaced, none duplicates of section 28 after apostrophe normalisation. Cumulative 58 titles; headline difference 54, not necessarily missing unique identities.
+
+- Barking Market
+- Beresford Square Market
+- Berwick Street Market
+- Deal Porter Square Market
+- Exmouth Market
+- Greenwich Market
+- Holcombe Market
+- Petticoat Lane Street Food, Wentworth Street
+- Pilgrim’s Way Market
+- Portobello Road Market
+- Ridley Road Market
+- Roman Road Square Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Watney Market
+- Whitechapel Market
+- Whitecross Street Market
+- The Grove Market
+- Acton Market
+- Bloomsbury Lunch Farmers' Market
+- Camden Passage Market
+- Romford Market
+- Portobello Road Antiques Market
+- South Kensington Farmers' Market
+- Stepney City Farm Farmers Market
+- Stoke Newington Farmers' Market
+- Alexandra Palace Farmers’ Market
+- Blackheath Farmers' Market
+- Brick Lane Market
+- Chatsworth Road Market
+- South Woodford Market
+
+All 32 already encountered in January. Comparator prose can be inconsistent with recurrence metadata: Shepherd's Bush Market described Mon–Sat 09–18 but metadata says Monday 11:00; do not ingest automatically. Pollock's Toy Museum Pop-Up January Saturdays 2, 9, 16, 23, 30, 11–16, free, corroborated by https://croydonbid.com/whats-on/category/family/2027-01/?hide_subsequent_recurrences=1 ; February exact sessions still need confirmation. February remains P.
