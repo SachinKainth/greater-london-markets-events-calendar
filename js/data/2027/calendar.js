@@ -17,6 +17,22 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-16",
+    "eventId": "judysMarylebone",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3"
+    }
+  },
+  {
+    "date": "2027-01-17",
+    "eventId": "judysEastLondon",
+    "overrides": {
+      "time": "11:00–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891"
+    }
+  },
+  {
     "date": "2027-01-19",
     "eventId": "decorativeFair",
     "overrides": {
@@ -85,6 +101,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-23",
+    "eventId": "judysHampstead",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037"
+    }
+  },
+  {
     "date": "2027-01-24",
     "eventId": "londonArtFair",
     "overrides": {
@@ -102,6 +126,31 @@ const individualEvents = [
   {
     "date": "2027-01-24",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-01-29",
+    "eventId": "judysHydePark",
+    "overrides": {
+      "time": "18:00–21:30",
+      "link": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+      "name": "Judy's Hyde Park Twilight Market"
+    }
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "judysHydePark",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743"
+    }
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "judysCrouchEnd",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-crouch-end-2027-01-31-b2e516c8"
+    }
   },
   {
     "date": "2027-02-04",
@@ -151,8 +200,40 @@ const individualEvents = [
     "eventId": "openArtShow"
   },
   {
+    "date": "2027-02-13",
+    "eventId": "judysBlackheath",
+    "overrides": {
+      "time": "11:00–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0"
+    }
+  },
+  {
+    "date": "2027-02-14",
+    "eventId": "judysBattersea",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec"
+    }
+  },
+  {
+    "date": "2027-02-21",
+    "eventId": "judysChelsea",
+    "overrides": {
+      "time": "11:00–16:00",
+      "link": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db"
+    }
+  },
+  {
     "date": "2027-02-28",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-02-28",
+    "eventId": "judysWandsworth",
+    "overrides": {
+      "time": "11:00–16:00",
+      "link": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346"
+    }
   },
   {
     "date": "2027-03-03",
@@ -184,6 +265,14 @@ const individualEvents = [
     "overrides": {
       "name": "Affordable Art Fair – Battersea Spring",
       "location": "Evolution London, Battersea Park, London"
+    }
+  },
+  {
+    "date": "2027-03-06",
+    "eventId": "judysRegentsPark",
+    "overrides": {
+      "time": "10:30–16:00",
+      "link": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98"
     }
   },
   {
@@ -220,6 +309,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-20",
+    "eventId": "judysHydePark",
+    "overrides": {
+      "time": "10:30–16:00",
+      "link": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-03-20-9acd52ae"
+    }
+  },
+  {
     "date": "2027-03-21",
     "eventId": "adamsAntiques"
   },
@@ -236,6 +333,22 @@ const individualEvents = [
     "overrides": {
       "location": "Corner Corner, Canada Water, London",
       "time": "11:00–16:00"
+    }
+  },
+  {
+    "date": "2027-04-11",
+    "eventId": "judysCrouchEnd",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a"
+    }
+  },
+  {
+    "date": "2027-04-17",
+    "eventId": "judysMarylebone",
+    "overrides": {
+      "time": "10:30–15:30",
+      "link": "https://judysvintagefair.com/markets/judys-marylebone-market-2027-04-17-e2995870"
     }
   },
   {
@@ -280,6 +393,14 @@ const individualEvents = [
     "overrides": {
       "name": "Affordable Art Fair – Hampstead",
       "location": "Lower Fairground Site, Hampstead Heath, London NW3 1TH"
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "eventId": "judysHydePark",
+    "overrides": {
+      "time": "10:30–16:00",
+      "link": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-05-08-d901dd44"
     }
   },
   {
