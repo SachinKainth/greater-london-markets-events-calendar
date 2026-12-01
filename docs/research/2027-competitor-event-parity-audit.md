@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | P | P | P | P | — | — | — |
+| Roam LDN | P | P | P | P | P | P | P | P | P | P | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1992,3 +1992,31 @@ French indexed monthly page dated 18 November explicitly names the first five ti
 Cumulative 62 distinct title strings / 108 reported market records; arithmetic difference 46. September remains P. This is not a verified count of missing unique records or independently confirmed dated market sessions. The French index places Friday 19:30 metadata beneath Wood Street Indoor Market, despite the prose identifying daytime Tue–Sat trading; Deptford Market similarly has Mon/Wed/Fri 11:00 metadata that conflicts with previously verified Wed/Fri/Sat recurrence. These may be displaced adjacent event metadata; preserve primary-source schedule decisions from sections 42 and 47 rather than interpreting the fields as definitive comparator schedules. Spanish excerpts do not expose exact recurrence hours for these entries. No additional primary schedule verification performed in this batch.
 
 Matrix unchanged: 18 P, 24 R, 1 N, 113 pending, 0 C. 43/156 cells investigated to some degree. No production data changed.
+
+## 64. September checkpoint and October extraction — batch 1 (1 December 2026)
+
+September retains 62 recorded distinct titles against 108 headline market listings (46 arithmetic difference). Rechecked English monthly page dated 24 November (275 events / 108 markets) and Spanish page dated 28 November (328 events / 108 markets). The accessible day-by-day sections omit recurring cards; targeted searches for Walthamstow, Watney, Whitechapel, Greenwich and Holcombe returned other-month or rolling-directory evidence rather than additional September title membership. No increment and no claim of complete reconciliation. Sources: https://roamldn.com/events/september/ ; https://roamldn.com/es/eventos/septiembre/ .
+
+The newer Spanish September snapshot explicitly lists D&D Fan Expo opening night and main show. The O2 and organiser confirm rescheduling from 2026 to 4–5 September 2027. Opening night at indigo at The O2 on 4 September at 19:00 and main show at The O2 on 5 September at 18:30 are separate ticketed sessions, confirmed by the official ticket partner. Classify as fan convention/entertainment, not market; do not count in market extraction. Sources: https://www.theo2.co.uk/events/detail/dd-fan-expo-london-opening-night ; https://www.dndfanexpo.com/ ; https://www.axs.com/uk/series/31758/dungeons-dragons-fan-expo-london-tickets .
+
+October English indexed snapshot reports 332 total events / 108 markets; older Spanish snapshot reports 268 total events / 108 markets. Direct named cards in English, French and Spanish monthly search extracts expose the following 15 distinct market titles. Sources: https://roamldn.com/events/october/ ; https://roamldn.com/fr/evenements/octobre/ ; https://roamldn.com/es/eventos/octubre/ .
+
+- Acton Market
+- Alfies Antiques Market
+- Barking Market
+- Beresford Square Market
+- Bermondsey Antiques Market
+- Berwick Street Market
+- Borough Market
+- Brixton Village
+- Bromley Charter Market
+- Lewisham Market
+- Lower Marsh Market
+- Maida Hill Market
+- Maltby Street Market
+- Nag’s Head Indoor Market
+- Old Spitalfields Market
+
+October P at 15/108 title strings, arithmetic difference 93. No individual October dates independently verified. Chelsea History Festival comparator card explicitly labels 1–4 October 2027 as usual dates derived from 2026; retain provisional lead, not confirmed date: https://roamldn.com/events/chelsea-history-festival/ .
+
+Matrix now 19 P, 24 R, 1 N, 112 pending, 0 C; 44/156 investigated to some degree. Production data unchanged.
