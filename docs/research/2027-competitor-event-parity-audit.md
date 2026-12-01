@@ -6319,3 +6319,167 @@ Barnes Community Association publishes 2027 date and describes approximately 300
 ### July batch checkpoint
 
 All 13 July targeted second-pass records appended, January–July 13/13 each; 91/156 (58.3%) second-pass records, 65 remaining. First pass 156/156; cumulative status unchanged 86 P, 24 R, 46 N, 0 C. Two new dated identities and four published programme days (one July, three May); 313 missing core identities (157 standing, 156 dated), 620 published missing programme days. One additional provisional two-day July festival recorded without increment. Rechecked production annual/calendar and catalogue blobs unchanged (section 91); neither new identity present and no prior counted ledger title. Roam 84/108 observed titles, remaining gap and other source restrictions explicit. No production changes, application tests or deployment. Next: August, all 13 comparators.
+
+## 195–196. Matrix-first: August Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Targeted batch across 13 sources; not exhaustive monthly reconciliation. https://antiquesfairmap.co.uk/area/london/ and https://www.lfm.org.uk/markets-home/ retain ten and nineteen listed identities, respectively (28 distinct after Marylebone overlap). Reuse prior crosswalk.
+
+| Identity | August disposition |
+|---|---|
+| Wimbledon Homes & Antiques Fair | 15 Aug, 09:30–14, already-counted annual programme |
+| Crook Log | No August in four-date programme |
+| Hackney Flea Market | 28–29 Aug 10–17, reconfirmed https://hackneyfleamarket.com/ |
+| Giant London Flea | No August date established |
+| Big South London Flea | No August in retrieved operator programme |
+| Peckham Salvage Yard | No August in retrieved operator programme |
+| Walthamstow Flea Market | July and October editions, no August listed |
+| Marylebone Farmers' Market | Sundays 1,8,15,22,29 projected |
+| Greenwich Market | 31 daily openings projected; exceptions not independently verified |
+| Old Spitalfields Thursday Antiques | Thursdays 5,12,19,26 projected |
+
+Under The Flyover Flea 7 Aug 10–17 reconfirmed, already counted. LFM projections: four Saturdays × 9 = 36; five Sundays × 7 = 35; four Wednesdays × 2 = 8; four Thursdays × 2 = 8; total 87 projected occurrences. Holiday exceptions remain pending; not independently published dates. Both R retained.
+
+## 197. Matrix-first: Roam LDN August 2027
+
+Recomputed 75 titles from sections 57–60. Indexed https://roamldn.com/events/august/ (278 events, 108 markets) explicitly exposes Watney Market and Swiss Cottage Farmers' Market, previously unverified for August. Spanish https://roamldn.com/es/eventos/agosto/ also exposes Watney. Both known identities. No other title extrapolated.
+
+| # | Comparator title | Canonical key | Disposition |
+|---:|---|---|---|
+| 1 | Romford Market | romford | Existing missing ledger |
+| 2 | Nag’s Head Indoor Market | nags-head-indoor | Existing missing ledger |
+| 3 | Acton Market | acton-general | Existing missing ledger |
+| 4 | Barking Market | barking | Existing missing ledger |
+| 5 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 6 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 7 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 8 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 9 | Horniman Market | horniman | Existing missing ledger |
+| 10 | Islington Farmers' Market | LFM-Islington | Existing missing ledger |
+| 11 | Lewisham Market | lewisham | Existing missing ledger |
+| 12 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 13 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+| 14 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 15 | Queen’s Square Market | queens-square | Existing missing ledger |
+| 16 | Queen’s Sunday Market | queens-sunday | Existing missing ledger |
+| 17 | Queens Park Farmers' Market | LFM-Queens-Park | Existing missing ledger |
+| 18 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 19 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 20 | West Green Market | west-green | Existing missing ledger |
+| 21 | Borough Market | borough-market | Existing missing ledger |
+| 22 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 23 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 24 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 25 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 26 | Pilgrim’s Way Market | pilgrims-way | Existing missing ledger |
+| 27 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 28 | Street Food Market at St James’s Piccadilly | st-james-street-food | Existing missing ledger |
+| 29 | Strutton Ground Market | strutton-ground | Existing missing ledger |
+| 30 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 31 | The Blue Market | blue-market | Existing missing ledger |
+| 32 | Alexandra Palace Farmers’ Market | alexandra-palace-farmers | Existing missing ledger |
+| 33 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 34 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 35 | Camden Market | camden-market | Existing missing ledger |
+| 36 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 37 | Archway Market | archway | Existing missing ledger |
+| 38 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 39 | Brockley Market | brockley | Existing missing ledger |
+| 40 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 41 | Fulham Farmers' Market | fulham-farmers | Existing missing ledger |
+| 42 | Hoxton Street Market | hoxton-street | Existing missing ledger |
+| 43 | Lloyd Park Saturday Market | lloyd-park | Existing missing ledger |
+| 44 | Columbia Road Flower Market | columbia-road-flower | Existing missing ledger |
+| 45 | East Street Market | east-street | Existing missing ledger |
+| 46 | Food and Farmers Market at Beckenham Place Park | beckenham-place | Existing missing ledger |
+| 47 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 48 | Blackheath Farmers' Market | LFM-Blackheath | Existing missing ledger |
+| 49 | Brick Lane Market | brick-lane-street | Existing missing ledger |
+| 50 | Chapel Market | chapel | Existing missing ledger |
+| 51 | Chatsworth Road Market | chatsworth-road | Existing missing ledger |
+| 52 | Greenwich Market | greenwich | Existing missing ledger |
+| 53 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 54 | Ridley Road Sunday Collective | ridley-road-sunday | Existing missing ledger |
+| 55 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 56 | Church Street Market | church-street | Existing missing ledger |
+| 57 | Exmouth Market | exmouth | Existing missing ledger |
+| 58 | Holcombe Market | HOLD | Held |
+| 59 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 60 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 61 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 62 | Shepherd's Bush Market | shepherds-bush | Existing missing ledger |
+| 63 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 64 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 65 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 66 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 67 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 68 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 69 | West Hampstead Farmers' Market | LFM-West-Hampstead | Existing missing ledger |
+| 70 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 71 | Catford Market | catford | Existing missing ledger |
+| 72 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 73 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 74 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 75 | Spitalfields Vinyl Market | spitalfields-vinyl | Existing missing ledger |
+| 76 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 77 | Watney Market | watney | Existing missing ledger |
+
+77/108 observed titles, arithmetic gap 31, not verified missing unique identities. All observed titles crosswalked, individual dates not verified. Carnival's three-day programme already counted as one grouped identity; https://nhcarnival.org/carnival-info reconfirms ticket-only Panorama 28 Aug and free public carnival 29–30 Aug. No increment. Greenwich+Docklands International Festival provisional: https://festival.org/gdif-2026/ confirms intended 2027 return but not dates; URL /gdif-2027/ carries explicitly 2025 text, not reliable target-year schedule. Camden Fringe's 2026 range must not be extrapolated. P retained.
+
+## 198. Matrix-first: London Travel Geek August 2027
+
+Dedicated https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-august/ inaccessible. Alternatives https://www.londontravelgeek.co.uk/articles/london-music-festivals-2027/ and https://www.londontravelgeek.co.uk/articles/london-food-festivals-2027/ checked via current index. Reading, Boomtown and other out-of-London festivals excluded. Food guide reports London Vegan Fayre 4 Dec; primary https://www.vegfest.co.uk/about-2/our-events/ marks it TBC. Retain provisional December lead. No confirmed increment from that guide. P retained; no complete August major-event or evening panel extraction.
+
+## 199. Matrix-first: Visit London August 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/august target-year editorial, targeted highlights review, not full linked inventory. Carnival dates 28–30 Aug correct but blanket free admission incorrect for Saturday Panorama; primary schedule controls. All Points East extended music, Royal Academy exhibition and summer theatre separate extended records; Buckingham Palace seasonal attraction and routine tours not core dates. Hampton Court Palace Food Festival target-year header at https://www.hrpfestivals.com/hampton-court-palace/ confirms planned August return, describes bank holiday weekend but contains stale 2026 body text; exact days TBC in Visit London. Hold, no daily dates inferred. P retained.
+
+## 200. Matrix-first: Time Out August 2027
+
+Dedicated https://www.timeout.com/london/london-events-in-august inaccessible. Fresh announcements https://www.timeout.com/london/news/chemical-brothers-all-points-east-festival-tickets-prices-guide-113026 and https://www.timeout.com/london/music/all-points-east : All Points East confirmed headline dates 20 and 27 Aug via https://www.allpointseastfestival.com/events/the-chemical-brothers-fri-20-aug/ and https://www.allpointseastfestival.com/events/phoebe-bridgers-fri-27-aug/ ; don't assume uninterrupted eight-day programme. RALLY 28 Aug confirmed via https://rallyrallyrally.co.uk/page/information ; associated Body Movements 29 Aug at https://rallyrallyrally.co.uk/page/community . Both separate extended music programmes, no core increment. P retained.
+
+## 201. Matrix-first: Stallday August 2027
+
+https://stallday.co.uk/vintage-markets retrieved; no complete target-month denominator. Targeted search did not expose new reliable August dated core membership. Existing So Last Century and annual organiser dates retained, no fresh independent session confirmation claimed. No trader data copied. P retained.
+
+## 202. Matrix-first: What's Going On August 2027
+
+https://whatsgoingon.london/browse/events/august displays Markets 0, Food & Drink 2, Community 5, Arts & Culture 13, and other categories. Zero in current snapshot not proof of no August markets. No additional dated core membership established from targeted search; no all-category crosswalk. P retained.
+
+## 203. Matrix-first: The LDN Directory August 2027
+
+https://theldndirectory.com/ current 74 live events site-wide, featured event loading. No August inventory returned by targeted domain search; N retained.
+
+## 204. Matrix-first: On In London August 2027
+
+https://www.oninlondon.com/events/festivals retrieved, no Aug text match. No reliable new August title from targeted domain query. N retained (no August inventory in first pass); not a claim of no events.
+
+## 205. Matrix-first: AskGreaterLondon August 2027
+
+https://www.askgreaterlondon.co.uk/events timed out; indexed page live event feed not month-specific. No reliable August inventory located, API not re-tested. N retained.
+
+## 206. Matrix-first: OnToday Greater London August 2027
+
+Both https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 retrieved, neither matches Aug 2027. No complete all-category inventory. N retained.
+
+## 207. Matrix-first: In London Today August 2027
+
+https://www.inlondontoday.com/ 1 Dec daily snapshot, no August 2027 text match; targeted domain query did not identify reliable month-specific membership. N retained. No inferred exhibition membership.
+
+### Supplemental primary discoveries
+
+Independent targeted research, not proven comparator membership. Four new dated core ledger identities, eleven published dates. Two vegan festivals previously identified as supplemental leads in initial directory research, now promoted after primary recheck; no matching counted ledger keys or title in production.
+
+| Ledger key | Identity | Borough | Venue | Dates / hours | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| london-comic-mart | London Comic Mart | Camden | Royal National Hotel, 38–51 Bedford Way | 31 Jan, 21 Mar, 9 May, 20 Jun, 8 Aug, 24 Oct, 5 Dec; 11–16 | 7 | Exact visitor tariffs pending | https://londoncomicmart.co.uk/events/ |
+| london-film-comic-con | London Film & Comic Con | Hammersmith and Fulham | Olympia London | 14 Aug 09–19; 15 Aug 09–18 | 2 | Ticketed, price pending | https://londonfilmandcomiccon.com/ |
+| vegan-festival-walthamstow | London Vegan Festival Walthamstow | Waltham Forest | Big Penny Social, 1 Priestley Way E17 6AL | 4 Apr 12–18 | 1 | £6.50 standard, under 16 free, £17 VIP | https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow |
+| vegan-festival-kingston | London Vegan Festival Kingston | Kingston upon Thames | Tolworth Recreation Centre, Fullers Way N KT6 7LQ | 18 Sep 10:30–16:30 | 1 | £5.50 standard, under 16 free, £16 VIP | https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston |
+
+Comic Mart separate from London Gaming Market and London Film Fair despite venue overlap. Film & Comic Con separate from MCM and Anime & Gaming Con. Vegan Events UK editions independently ticketed at two distinct locations; separate from Vegan Market Co and provisional London Vegan Fayre. Both vegan venue pages say indoor, disabled access, service dogs only. Walthamstow uses organiser visitor hours over prior conflicting secondary listing.
+
+TRIBE Festival of Hope provisional: https://tribefestival.org/ current homepage and /faq both announce 7–8 Aug 2027; older indexed FAQ/homepage said 6–8 Aug. https://www.proudevents.co.uk/tribe-festival-consultation describes proposed Tulse Hill site, community programme, stalls, workshops, two-day festival and licensing application. Current licence outcome not established; retain provisional dates 7–8 Aug, not 6 Aug, no confirmed increment. No inference of venue permission from consultation.
+
+### August batch checkpoint
+
+All 13 targeted August investigations recorded. Jan–Aug 13/13 each, 104/156 (66.7%) second-pass records, 52 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. Four additional dated core identities, eleven published dates (three in August and eight outside August). Cumulative 317 missing core identities (157 standing, 160 dated), 631 published missing programme days. Production annual and catalogue baseline SHAs 53537f658d4518c32e303b178018358bdf6f0e7e and f64a4cbb62917984936c2e5a95540100c288a1fd unchanged and no matching titles for new counted records. No production changes, application tests or deployment. Roam 77/108 observed titles; restricted inventories, provisional events and session-level checks remain. Next: September, all 13 comparators.
