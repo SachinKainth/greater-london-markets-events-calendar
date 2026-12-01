@@ -3,7 +3,7 @@
 **Started:** 1 December 2026  
 **Working branch:** `research/56-london-discovery-benchmark`  
 **Parent research:** `docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md`  
-**Status:** Initial live-source reconnaissance; event-by-event matching is in progress. This document is deliberately not a declaration of parity.
+**Status:** Research snapshot finalised 1 December 2026 for PR #57; two investigation passes completed (312 cells investigated), but full parity remains unresolved. Current reconciled totals and matrix: [section 260](#260-final-research-handoff--1-december-2026); canonical records: [staging register](2027-event-staging-register.json).
 
 ## 1. Purpose and completion criteria
 
@@ -1069,7 +1069,7 @@ Sections 28–31 contain 85 title rows, 77 unique after apostrophe and case norm
 Corrected cumulative total 91 distinct title strings, against 112 headline market records; arithmetic gap 21. Not a verified record-level denominator. French text confirms Latin American Market at Liverpool Grove but no recurrence specified. February remains partial.
 
 
-## 31. February deduplication and French source cross-check
+## 31a. February deduplication and French source cross-check
 
 Mechanically deduplicated bullet-title entries in sections 28 onward (apostrophe and case normalisation). Previous batches overlapped: actual prior unique count 91. French source https://roamldn.com/fr/evenements/fevrier/ directly exposes the following additional titles:
 
@@ -6996,3 +6996,68 @@ Two additional counted core dated identities, six published days (one February D
 ### Recommended next phase
 
 Freeze the second-pass checkpoint; generate a deduplicated machine-readable staging register from all counted ledger sections with source, dates, precision, borough, venue, admission, recurrence and exception status. Validate the aggregate counts against unique keys, cross-references and date ranges before implementing. Retain incomplete source extraction as a separate reconciliation backlog (including Roam month-title deficits and restricted inventories); schedule later announcement checks rather than repeatedly treating unannounced 2027 programmes as discoverable now. Do not claim full competitor parity until the stated completion criteria are met.
+
+## 260. Final research handoff — 1 December 2026
+
+This is the authoritative closing checkpoint for PR #57, not a claim that the 2027 source universe is completely reconciled. All earlier running totals and matrices are retained as dated research evidence, superseded by this section and the canonical [2027 event staging register](2027-event-staging-register.json). The original evidence lines have been preserved so the register's line references remain meaningful. The register's audit and benchmark blob references deliberately identify the immutable extraction snapshots, not these subsequent editorial versions.
+
+### Reconciled results
+
+| Measure | Final result |
+|---|---:|
+| Comparator sites | 13 |
+| Borough research areas | 32 boroughs plus City of London |
+| First-pass site-month investigations | 156 / 156 |
+| Targeted second-pass site-month investigations | 156 / 156 |
+| Distinct missing research identities | 324 |
+| Standing series | 157 |
+| Dated programme identities | 167 |
+| Published programme days, including one additional dated standing-series occurrence | 680 |
+| Dated programmes with ISO 8601 date arrays | 167 / 167 |
+| Simple weekly recurrence candidates | 68 |
+| Records with source URL(s) and venue label | 324 / 324 |
+| Records with no extracted admission evidence | 181 |
+| Records requiring admission review (including absent, unknown or caveated evidence) | 273 |
+| Unassigned borough | 1 |
+
+The preceding 325 identities / 681 days included a duplicate wedding fair. Sections 104 and 117 both counted the same Hampstead and Regent's Park Wedding Fair (31 January 2027, London Marriott Hotel Regents Park, same organiser ticket URL). Retain `hampstead-regents-wedding-fair`, retire `hampstead-wedding-fair` as an alias and preserve both evidence references. Correct the old totals by one dated identity and one day. Two mis-extracted schedule fields were corrected and closure/preview dates were explicitly excluded. The register was read back and its counts reconciled. This is not a fresh live-source re-verification of every record.
+
+The 680 days are the sum of dated programme days and one additional published standing-series date, not 680 unique calendar dates, independently confirmed sessions or unrestricted general-public openings. They include date-range envelopes, some restricted/member sessions and council-generated dates requiring holiday checks. Standing recurrence projections are excluded. The 68 weekly candidates must not be expanded automatically without holiday and schedule review. No source or research record is automatically production-ready.
+
+### Final site-month investigation matrix
+
+P = partial target-year evidence; R = standing recurrence/series evidence, not independently confirmed dates; N = no usable target-month inventory established; C = complete reconciliation. Both investigation passes were recorded for every cell. The matrix describes evidence, not calendar completeness.
+
+| Website | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
+| The LDN Directory | P | P | N | N | N | N | N | N | N | N | N | N |
+| London Travel Geek | P | P | P | P | P | P | P | P | P | P | P | P |
+| On In London | P | P | P | P | P | P | P | N | N | N | P | N |
+| Time Out London | P | P | P | P | P | P | P | P | P | P | P | P |
+| Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
+| Roam LDN | P | P | P | P | P | P | P | P | P | P | P | N |
+| Stallday | P | P | P | P | P | P | P | P | P | P | P | P |
+| London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
+| Visit London | P | P | P | P | P | P | P | P | P | P | P | N |
+| AskGreaterLondon | P | N | N | N | N | N | N | N | N | N | N | N |
+| OnToday Greater London | P | N | N | N | N | N | N | N | N | N | N | N |
+| In London Today | P | P | P | P | P | N | N | N | N | N | N | N |
+
+Totals: **87 P, 24 R, 45 N, 0 C** (156 cells). The five changes from the first-pass snapshot are In London Today February–May (carryover evidence) and Roam November (indexed 2027 rollover). Roam's November direct-page and indexed years differ; December remains unavailable for the target year. Preserve partial/blocked statuses even after investigations are complete.
+
+### Scope of closure and follow-up
+
+The original issue #56 is a product benchmark and planning task; this PR supplies the research and does not implement new application features or calendar data. The more ambitious parity completion criteria in section 1 remain open as follow-up research, not silently relaxed. Maintain the distinction between source discovery, source inventory extraction, identity/session matching, and verified publication.
+
+| Remaining work | Disposition / owner |
+|---|---|
+| Add staged standing and dated events, by bounded batches | Separate data implementation PRs under borough research / data integrity workstreams; validate primary dates, venue/borough, admission, exceptions, public eligibility and grouping before release |
+| Unresolved comparator inventories and Roam title/headline gaps | Separate event reconciliation workstream; revisit on target-year source rollover, improved access or new published data |
+| Unannounced late-2027 and holiday programmes | Scheduled/periodic date verification; do not extrapolate 2026 schedules |
+| Extended entertainment and long-running exhibitions | Scope decision before inclusion; do not inflate core counts |
+| Price, location, date and recurrence schema | Coordinate #31 and #43; unknown price is not free, provisional rule is not a confirmed dated instance |
+| Visitor discovery features | Existing #31, #45, #44, #46 and #50; sequence in benchmark |
+| Mobile/accessibility and interactive competitor tests | Follow-up evidence/testing where necessary; no end-to-end competitor parity claim |
+
+Research acceptance, production acceptance and full comparator parity are three different gates. The present snapshot is sufficient for review of the research/planning PR; subsequent publication must be independently validated, including where primary source links are stale, inaccessible or contain conflicting information.
