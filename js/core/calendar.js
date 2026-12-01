@@ -32,7 +32,9 @@ export function buildCalendar(calendarData, today = new Date()) {
 
       const weekday = date.getDay();
       const dayDiv = createDay(date, weekday, today);
-      const eventsDiv = renderEvents(dayEvents);
+      const normal = dayEvents.filter(event => event.scheduleStatus === "normal");
+      const eventsDiv = renderEvents(dayEvents.filter(event => event.scheduleStatus !== "normal"));
+      if (normal.length) eventsDiv.appendChild(renderNormalSchedules(normal));
 
       dayDiv.appendChild(eventsDiv);
       monthDiv.appendChild(dayDiv);
@@ -72,6 +74,25 @@ function createDay(date, weekday, today) {
   return dayDiv;
 }
 
+// Avoid building thousands of market cards up front as the directory grows.
+function renderNormalSchedules(events) {
+  const details = document.createElement("details");
+  details.className = "normal-schedules";
+  details.dataset.count = String(events.length);
+  const summary = document.createElement("summary");
+  summary.textContent = "Regular markets (" + events.length + ") — check before travel";
+  details.appendChild(summary);
+  details.addEventListener("toggle", () => {
+    if (!details.open || details.children.length > 1) return;
+    const note = document.createElement("p");
+    note.className = "normal-schedule-note";
+    note.textContent = "Usual opening pattern, not a confirmed opening for this date. Holiday, weather and trader exceptions may apply.";
+    details.appendChild(note);
+    details.appendChild(renderEvents(events));
+  });
+  return details;
+}
+
 function renderEvents(dayEvents) {
   const eventsDiv = document.createElement("div");
   eventsDiv.className = "events";
@@ -80,6 +101,7 @@ function renderEvents(dayEvents) {
     const event = document.createElement("div");
     event.className = "event " + eventData.class;
     if (eventData.category) event.dataset.category = eventData.category;
+    if (eventData.scheduleStatus) event.dataset.scheduleStatus = eventData.scheduleStatus;
     const details = [eventData.location, eventData.time].filter(Boolean).join(" | ");
     const category = eventData.category && categoryLabels[eventData.category]
       ? '<span class="event-category">' + categoryLabels[eventData.category] + "</span> " : "";
