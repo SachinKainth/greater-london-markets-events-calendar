@@ -4238,3 +4238,78 @@ Do not generate a fictitious citywide 25 January event or copy 2026 venue dinner
 ### Matrix checkpoint
 
 Visit London January P retained; 20/20 editorial recommendations dispositioned, plus light-festival guide follow-up. Full rolling listings, other linked category guides, individual Burns Night venue claims and extended session matching still outstanding. Fifth cell with explicit second-pass record (5/156); 0 C, 82 P, 24 R, 50 N unchanged. Six newly counted core identities, 18 programme days: cumulative 264 missing identities (148 standing, 116 dated), 468 published programme days. Separate exhibition/extended runs not included. Next: remaining January comparators (Time Out and other generalist/directories without explicit second-pass crosswalks); preserve full-source blockers rather than treating editorial pages as complete. Documentation only, no production changes, tests or deployment.
+
+## 111. Matrix-first: Time Out London January 2027 (1 December 2026)
+
+The dedicated month page https://www.timeout.com/london/london-events-in-january is dated 14 January 2026 and explicitly covers January 2026. It even contains a residual 2025 Lunar New Year reference. No target-year event date can be copied from this guide. Condo London is a monitoring lead only: https://www.condocomplex.org/london/ still publishes 17 January–14 February 2026. The rolling Today/Week pages are December snapshots, not a complete January 2027 inventory. Instead, reconcile bounded current editorial guides carrying target-year evidence.
+
+### Christmas market guide (27/27 numbered recommendations)
+
+Source https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london (retrieved 1 December). Dates below refer to 2026 except explicitly labelled January 2027. The guide is not a complete London market directory.
+
+| No. | Listing | January 2027 disposition |
+|---|---|---|
+| 1 | Christmas Independent Ceramics Market | 13 Dec only; monitor future edition |
+| 2 | DIY Christmas Art Market | 12 Dec only |
+| 3 | Greenwich Market at Christmas | Standing Greenwich identity already counted; festive start 18 Nov, no separate January event confirmed |
+| 4 | Christmas at Leadenhall Market | Decoration/card end 5 Jan; separate craft markets 14 Nov and 12 Dec only; no January craft edition established |
+| 5 | Southbank Centre Winter Market | Existing southbank-winter; retain primary 2 Jan only, not comparator's 3 Jan end |
+| 6 | North London Makers' Market | 21–22 Nov and 12–13 Dec; no January edition evidenced |
+| 7 | Finnish Church Christmas Fair | 27–29 Nov and 4–6 Dec |
+| 8 | Covent Garden Christmas | Card ends 1 Jan, body says 5 Jan; conflicting seasonal dates; ordinary markets not separate Christmas market |
+| 9 | Satanic Flea Market Anti Christmas Fayre | 13 Dec only |
+| 10 | Old Spitalfields Market | Christmas programming 12 Nov–24 Dec; existing ordinary market identities separate |
+| 11 | King's Cross at Christmas | Existing kings-cross-winter 2–3 Jan; no inference for other constituent markets |
+| 12 | Leicester Square Christmas Market | New verified core ledger addition below |
+| 13 | Christmas at Borough Market | 1–31 Dec; ordinary Borough Market separate |
+| 14 | Choose Love Winter Shop | 4 Nov–24 Dec; commercial/charity pop-up, no January date |
+| 15 | Hawk's Nest Christmas Market | 13 Dec only |
+| 16 | Kingston Christmas Market | Already counted kingston-christmas; through 3 Jan |
+| 17 | Wick Wonderland at Barge East | 5–20 Dec only |
+| 18 | Hyde Park Winter Wonderland | Already counted hyde-park-winter-wonderland; market component not duplicate identity |
+| 19 | Monocle Christmas Market | 12–13 Dec only |
+| 20 | Yokimono Japanese Christmas Market | 5–6 Dec only |
+| 21 | Urban Makers Christmas Market | December only; comparator card/body date inconsistency, no January claim |
+| 22 | Turning Earth Winter Ceramics Market | 5–6 Dec only |
+| 23 | Black Culture Market Christmas Market | 5–6 Dec only |
+| 24 | Evening of Cheese | 9 Dec only |
+| 25 | Cafe OTO Winter Fair | 6 Dec only |
+| 26 | Third Man Xmas Fair | 6 Dec only |
+| 27 | Rio Cinema Winter Fayre | 6 Dec only |
+
+Covent Garden primary estate programme https://www.coventgarden.london/experience/christmas-in-covent-garden describes seasonal decorations, separately dated pop-ups and activities. Do not count the entire decorated retail district as a newly confirmed distinct market; its Wallace & Gromit toastie shop until 3 Jan is a commercial pop-up, not a new market. Leadenhall and Greenwich likewise distinguish ordinary trading from dated special programmes. All 27 rows dispositioned; December 2026 rows are monitoring leads only for a possible later 2027 edition.
+
+### New core ledger addition and resolved hold
+
+| Ledger key | Identity | Borough | Venue | 2027 programme dates | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| leicester-square-christmas-market | Leicester Square Christmas Market / Skate Leicester Square festive market | Westminster | Leicester Square, WC2H 7LU | 1–3 Jan | 3 | Visit London identifies market as free; paid skating separate; stall-level hours not published | https://skateleicestersquare.co.uk/ ; https://holba.london/news/underbelly-announces-skate-leicester-square ; https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london |
+
+Underbelly's current official site confirms the combined seasonal operation 31 Oct 2026–3 Jan 2027, including gift/food stalls; the BID describes the pop-up market as part of the same programme. This resolves section 109's held market identity; neither the benchmark nor audit previously counted it. The organiser states site/rink hours 12:00–22:00 on 1 Jan and 10:00–22:00 on 2–3 Jan; do not assert each stall follows those hours. BID announcement notes necessary approvals; current operating-season operator page supports published programme dates. Comparator's separate ice rink page gives 4 Jan; prefer organiser's 3 Jan closure. Count the market/combined festive programme once, not each skate session or a second identity for the same complex. Market admission free per secondary tourism source; price evidence provenance retained.
+
+### Top ten art exhibitions (10/10 crosswalk)
+
+Source https://www.timeout.com/london/art/top-10-art-exhibitions-in-london (current snapshot, not comprehensive gallery calendar).
+
+| No. | Exhibition | Comparator end | Disposition |
+|---|---|---|---|
+| 1 | Bayeux Tapestry | 31 Jul 2027 | Existing run candidate; section 109 says 11 Jul, primary end/date access unresolved, do not silently overwrite |
+| 2 | Van Eyck: The Portraits | 11 Apr 2027 | Existing run candidate |
+| 3 | Salman Toor: Someone Like You | 10 Jan 2027 | Existing run candidate |
+| 4 | Ana Mendieta | 17 Jan 2027 | Existing run candidate |
+| 5 | William Eggleston: All That Goes Unnoticed | 21 Feb 2027 | New exhibition-run candidate, primary dates confirmed |
+| 6 | Robert Ryman: The Real Thing | 28 Feb 2027 | Existing run candidate |
+| 7 | Beyond the Streets | 5 May 2027 | New exhibition-run candidate, primary dates confirmed |
+| 8 | Peggy Guggenheim in London | 14 Mar 2027 | Existing run candidate |
+| 9 | Frida: The Making of an Icon | 3 Jan 2027 | Existing run candidate |
+| 10 | Art Deco: The Golden Age of Poster Design | 1 Mar 2027 | New exhibition-run candidate; exact closing date held, secondary spring 2027 and May claims conflict |
+
+- The Photographers' Gallery, Westminster: https://thephotographersgallery.org.uk/whats-on/william-eggleston-all-goes-unnoticed confirms 14 Oct 2026–21 Feb 2027; online £12 and in-person £14 including £2 donation, concessions separate, day ticket covers all exhibitions. First-Friday free-after-17:00 policy exists but only December next session explicitly advertised at retrieval; do not infer a New Year's Day free session. Separate February 4 and 11 exhibition tours (the latter BSL) listed at 18:30; retain as linked extended-session leads, not additional core series.
+- Saatchi Gallery, Kensington and Chelsea: https://www.saatchigallery.com/exhibition/beyond-the-streets confirms 11 Nov 2026–5 May 2027, paid with concessions/family tickets and members free. Do not assume free general entry or daily session availability. Distinguish from 2023 edition.
+- London Transport Museum, Westminster: https://www.visitlondon.com/blog/london-transport-poster-exhibition states opening 21 Nov 2025 and spring 2027 end; Time Out says 1 Mar 2027, https://find.london/museums/london-transport-museum/art-deco-the-golden-age-of-poster-design/ reports 31 May. Museum's booking page https://bookings.ltmuseum.co.uk/events/01a0c87e-266b-891b-8c8f-6c623ef9017d concerns a curator talk, not full exhibition closing evidence. Hold exact end date until direct exhibition source confirmed.
+
+Three new distinct exhibition-run candidates, two with verified primary date ranges, are tracked separately from core event identities and programme-day counts (section 109 run representation policy). The seven overlaps are not new gaps. No fabricated daily exhibition sessions.
+
+### Matrix checkpoint
+
+Time Out January remains P. Dedicated January guide stale, 27/27 Christmas market guide rows and 10/10 current art guide rows dispositioned; full rolling inventory, other editorial categories and full primary extended/exhibition matching outstanding. Sixth explicit second-pass record (6/156); 0 C, 82 P, 24 R, 50 N unchanged. One new counted core identity / three days: cumulative 265 missing identities (148 standing, 117 dated), 471 published programme days. Separate exhibition-run candidates not added to core totals. Next January comparator: Stallday, or another remaining January cell with an accessible bounded inventory. No production calendar edits, tests or deployment.
