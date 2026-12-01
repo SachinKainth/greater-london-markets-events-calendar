@@ -1,0 +1,137 @@
+# 2027 competitor event-parity audit
+
+**Started:** 1 December 2026  
+**Working branch:** `research/56-london-discovery-benchmark`  
+**Parent research:** `docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md`  
+**Status:** Initial live-source reconnaissance; event-by-event matching is in progress. This document is deliberately not a declaration of parity.
+
+## 1. Purpose and completion criteria
+
+Audit the 13 comparator/reference sites identified in the November 2026 benchmark and determine whether the Greater London calendar's research inventory contains every relevant public 2027 event they publish.
+
+The audit is complete only when:
+
+1. Each of the 13 sites has a defined 2027 source surface and an explicit extraction result (including an explanation where no 2027 event inventory is publicly available).
+2. Every identifiable in-scope 2027 listing is normalised to an event series/instance record.
+3. Each listing is matched against the existing research inventory by identity, date, venue and borough, not title alone.
+4. Every record receives one status: **covered**, **partially covered**, **candidate missing**, **date unconfirmed**, **out of scope**, or **unresolved/source inaccessible**.
+5. Candidate gaps are checked against organiser/venue/council primary sources before being promoted to confirmed calendar additions.
+6. Duplicates, recurring series, season spans, cancelled events, multi-day sessions and listings with no published date are treated consistently.
+7. A final summary reports per-site extraction counts, in-scope counts, matches, partial matches, confirmed gaps, unresolved records and exclusions. No competitor's headline count is treated as a quality score.
+
+## 2. Scope and matching rules
+
+### 2.1 Core calendar scope
+
+Include public-facing Greater London events with an identifiable date or source-backed recurrence, including:
+
+- street, farmers', food, craft, makers', vintage, antiques, flea and specialist markets;
+- car boots, collectors' fairs, record fairs, book fairs, craft fairs and community shopping events;
+- public festivals, cultural celebrations, community days, parades and neighbourhood fairs;
+- food/drink festivals, public tastings, seasonal markets and pop-ups;
+- public exhibitions, open studios, conventions and visitor events where they are relevant to the calendar's agreed event-discovery remit.
+
+### 2.2 Extended entertainment scope
+
+Some comparators are broad entertainment calendars. To avoid silently excluding their content, also record concerts, sport, theatre, comedy, film, talks and other ticketed entertainment in a separate **extended entertainment** stream. These records count towards broad event parity only if the product scope is confirmed to include them; they must not be mixed into market/fair coverage statistics.
+
+### 2.3 Exclusions and safeguards
+
+- Exclude events outside Greater London, private/invitation-only events, trade-only sessions without public access, and standard venue opening hours with no event-specific programme.
+- A public exhibition/show run that spans dates is one event series with a dated run, not one new event per day.
+- A recurring market is represented as a series plus supported recurrence/dated sessions; do not create hundreds of duplicate daily events.
+- Do not infer 2027 dates from a 2026 occurrence. Recurrence can be retained separately as an unconfirmed rule.
+- A competitor listing is a discovery lead, not proof of the event's date, venue, borough, hours or public eligibility. Verify primary sources before confirming a missing event.
+- A title match alone is insufficient: compare event identity, date/session, venue and borough. Preserve aliases and duplicate listings from different platforms.
+- Record the competitor's own source timestamp/snapshot where available. A stale page is not evidence of a current 2027 inventory.
+
+## 3. Status definitions
+
+| Status | Meaning |
+|---|---|
+| Covered | Existing inventory contains the same event/series and the relevant 2027 date/session with sufficiently matching venue/location. |
+| Partially covered | The series/event is present, but a material detail or dated 2027 instance is missing or less precise. |
+| Candidate missing | Competitor lists a plausible in-scope 2027 event not found in the existing research document; primary-source confirmation and full match still required. |
+| Date unconfirmed | Competitor or organiser identifies the event/series but has not confirmed the exact 2027 date. |
+| Out of scope | Outside Greater London, non-public, not an event, or outside the agreed product scope; retain reason. |
+| Unresolved/source inaccessible | The public source cannot be extracted reliably, is stale/contradictory, or does not expose enough information to classify. |
+
+## 4. Thirteen-site audit register
+
+The first pass below records what could be established from live public pages on 1 December 2026. “Not extracted” is not equivalent to “no events”.
+
+| # | Comparator/reference site | Relevant source surface found | Initial 2027 evidence | Extraction state | Next audit action |
+|---:|---|---|---|---|---|
+| 1 | What's Going On | Markets browse page and general browse/calendar | Current market page exposes a rolling “new this week” list. Search result surfaced a Wedding Fayre on 5 Feb and LOANHOOD clothes swap on 13 Mar (2027 year needs direct page confirmation). | Partial reconnaissance; no full 2027 export | Test month/date filters and extract all market/fair/community listings for 2027; inspect event detail pages and duplicates. |
+| 2 | The LDN Directory | Public borough-led browse page and map | Live page reports 74 events and 33 boroughs, but rendered snapshot does not expose a stable 2027-only event list. | Dynamic inventory not yet extracted | Exercise month/date and borough filters; capture all 2027 records, including recurrence patterns. |
+| 3 | London Travel Geek | What's On page, major-events guide, concerts/sport guides | Major-events guide updated 30 Nov 2026 and spans Jan–Dec 2027. It includes sport, concerts, theatre openings and exhibitions. Examples include Johnstone's Paint Masters Snooker (10–17 Jan, Alexandra Palace), MCM Comic Con (28–30 May, ExCeL), Labyrinth on the Thames/BICEP (31 Jul, Old Royal Naval College) and BST Hyde Park dates. | Partial extraction; broad entertainment stream required | Extract all 2027 entries month by month; separate market/festival/public events from concerts, sport, theatre and exhibitions; verify event series/date ranges. |
+| 4 | On In London | All Events and Markets category pages | Markets category currently reports 19 events in the category overview, but the separately fetched Markets page rendered 18 entries dated 23–28 May 2026. This is a stale/inconsistent snapshot, not a usable 2027 event inventory. | Unresolved freshness; no 2027 extraction | Revisit date/category filters, inspect indexed 2027 results and confirm whether live pages expose future listings. Do not treat May 2026 records as current. |
+| 5 | Time Out London | Annual events calendar, weekly guide, individual event pages and sitemap | The annual calendar page currently remains titled “London events calendar for 2026”; it is an editorial selection. Separate 2027 event pages exist, e.g. Labyrinth on the Thames (31 Jul 2027), and 2027 concert listings such as BST Hyde Park. | Partial extraction; editorial/event pages only | Search 2027 event pages and month guides systematically; extract only London-dated public events and record editorial selection limits. |
+| 6 | Antiques Fair Map | London fairs/markets directory and individual sale pages | London guide lists 10 sales. It shows 2027 dates for Crook Log (10 Jan, 7 Mar, 9 May, 3 Oct) and Wimbledon Homes & Antiques Fair (4 Apr, 2 May, 20 Jun, 18 Jul, 15 Aug, 5 Sep), but both are labelled “Not yet confirmed” in the directory. | Inventory located; dates require source-status reconciliation | Extract all 10 London records and individual pages; reconcile each 2027 date against organiser sources; preserve “unconfirmed” status where appropriate. |
+| 7 | Roam LDN | Monthly event pages and dedicated Markets & Flea Markets page | January 2027 page reports 860 events, including 124 markets, 118 exhibitions, 91 tours, 38 sports events and other categories; listings snapshot dated 28 Nov 2026. The market category is a high-volume, date-specific comparison set. | High-priority bulk extraction in progress | Apply/locate market-only January filter and extract all 124 market records; repeat month by month for 2027; separately capture all other in-scope categories and extended entertainment. |
+| 8 | Stallday | London markets directory, day-specific pages, seasonal markets | London page reports 441 market records and day-level trader rosters. Spitalfields Arts Market has a page listing 33 dates from 4 Dec 2026 to 5 Dec 2027, with individual 2027 sessions. | Series inventory found; full dated 2027 extraction outstanding | Extract all date-limited seasonal markets first, then recurring market series and 2027 session pages; compare trader rosters only as optional detail, not event identity. |
+| 9 | London Farmers' Markets | Operator's 19-market directory and individual market pages | Operator lists 19 named London market series, with regular weekly schedules and says it operates 51 weeks/year. This is recurrence data, not a list of individually confirmed 2027 dates. | Series inventory found; schedule exceptions/date sessions outstanding | Match all 19 series to our inventory; verify 2027 holiday closures and venue/date exceptions before generating sessions. |
+| 10 | Visit London | Monthly “things to do” guides and editorial market guide | January 2027 guide published 27 Nov lists New Year's Day Parade (1 Jan), Canary Wharf Winter Lights (19–30 Jan), London Short Film Festival (22–31 Jan), London Art Fair (20–24 Jan) and Cirque du Soleil at Royal Albert Hall (13 Jan–28 Feb), among other recommendations. | January 2027 editorial candidates extracted | Extract each month guide as published; separate in-scope festivals/public events and exhibitions from broader attractions; confirm candidates against primary sources. |
+| 11 | AskGreaterLondon | Greater London live event feed and Markets & Fairs category | Feed exposes keyword, town and category filters, but current rendered page carries a stale 16 Nov 2026 summary despite a 1 Dec review and reports thousands of further listings. No 2027-filtered list extracted yet. | Unresolved date/filter extraction | Find date-range controls or public API parameters; extract 2027 records and assess geographic precision, recurring schedules and stale records. |
+| 12 | OnToday — Greater London | Regional event feed and Shopping & Markets category | Regional page exposes date/category/location filters and a Shopping & Markets view; at inspection it showed 33 upcoming events/attractions overall and current records beginning 1 Dec 2026. Historical total is not a 2027 count. | Dynamic inventory not yet extracted | Exercise future-date/month filters and extract 2027 records; distinguish actual markets from the site's broader Shopping & Markets classification. |
+| 13 | In London Today | Seasonal Christmas/markets collection and individual event pages | The inspected seasonal collection was a 2026 Christmas guide; no dedicated 2027 event inventory was surfaced in the first pass. | No 2027 source inventory surfaced yet | Search other 2027 guides and individual event pages; record explicitly when the site has not published 2027 dates rather than projecting 2026 entries. |
+
+## 5. First-pass candidate gaps
+
+The following are present in the inspected comparator sources but were not found by exact title search in the current 3,941-line benchmark research document. They are **candidate gaps only** until the event is verified with a primary organiser/venue source and checked for aliases or an existing broader entry.
+
+| Candidate event | 2027 date(s) / run | Venue / area | Comparator source | Initial classification | Next verification |
+|---|---|---|---|---|---|
+| London New Year's Day Parade | 1 Jan 2027 | Piccadilly to Parliament Square, Westminster | London Travel Geek; Visit London | Core public parade | Organiser/Mayor primary page; check current calendar inventory under aliases. |
+| Canary Wharf Winter Lights | 19–30 Jan 2027 | Canary Wharf, Tower Hamlets | Visit London | Core public festival/illuminations | Canary Wharf official programme and visitor details. |
+| London Short Film Festival | 22–31 Jan 2027 | Multiple London venues | Visit London | Extended film festival; possible core public cultural event | Festival official dates/venues; confirm Greater London venue list. |
+| London Art Fair | 20–24 Jan 2027 | Business Design Centre, Islington | Visit London | Public art fair/exhibition | Organiser official dates and public access sessions. |
+| Cirque du Soleil: Kurios | 13 Jan–28 Feb 2027 | Royal Albert Hall, Kensington and Chelsea | Visit London; Roam LDN | Extended ticketed performance/event run | Venue/organiser official date range and public sessions. |
+| Johnstone's Paint Masters Snooker 2027 | 10–17 Jan 2027 | Alexandra Palace, Haringey | London Travel Geek | Extended sport event | Official tournament and venue pages. |
+| MCM Comic Con London | 28–30 May 2027 | ExCeL London, Newham | London Travel Geek | Public convention/exhibition | MCM official 2027 dates and ticket/public days. |
+| Labyrinth on the Thames — BICEP LIVE | 31 Jul 2027 | Old Royal Naval College, Greenwich | London Travel Geek; Time Out | Extended live music/festival event | Promoter and venue confirmation; distinguish one date from the wider 2027 series. |
+| BST Hyde Park 2027 | Multiple dates from 24 Jun 2027 | Hyde Park, Westminster | London Travel Geek; Time Out | Extended music festival/concert series | Official BST 2027 programme and each dated show. |
+| Spitalfields Arts Market | 33 sessions, 4 Dec 2026–5 Dec 2027 | Market Street, Spitalfields, Tower Hamlets | Stallday | Core recurring/seasonal arts market | Extract every published 2027 session and verify with Old Spitalfields/market organiser. |
+| Wedding Fayre | 5 Feb (year to verify) | Graeae Theatre Company, London | What's Going On | Candidate public fair | Open event detail and confirm year, public access and exact venue. |
+| LOANHOOD — Newham Clothes Swap | 13 Mar (year to verify) | East Ham Library, Newham | What's Going On | Candidate community clothes-swap event | Open event detail and verify date/year, public eligibility and organiser. |
+
+**Important:** Exact-title absence was checked against the current competitor-benchmark research document, not against a separate production event database. The current repository branch contains research documentation rather than a canonical event dataset, so these statuses must not be represented as a completed production-data comparison.
+
+## 6. First-pass findings and risks
+
+1. **Roam LDN is the largest immediately quantifiable event-parity workload found so far:** its January 2027 page alone reports 860 total events and 124 markets. A one-month market-only extraction should be our first repeatable pilot.
+2. **London Travel Geek and Visit London extend beyond the calendar's existing market/fair emphasis.** Their 2027 guides expose major sport, concerts, theatre, exhibitions and festivals. Keep a separate extended-entertainment ledger so we can make an explicit product-scope decision without losing competitor leads.
+3. **The operator/directories do not all publish dated 2027 instances.** London Farmers' Markets gives recurring series; Stallday exposes date sessions; Antiques Fair Map sometimes shows dates with an unconfirmed status. These are different evidence types.
+4. **Live page extraction is not always reliable.** On In London's Markets page rendered May 2026 entries; AskGreaterLondon's event summary appeared stale; the LDN Directory and OnToday require interaction with dynamic filters. Mark such rows unresolved, not empty.
+5. **Competitor taxonomies are not equivalent.** OnToday's Shopping & Markets includes attractions; Roam separates market events from broader events; Time Out and Visit London curate editorial selections. Preserve the original competitor category and our normalised category.
+6. **One competitor event can represent a multi-day run, recurring series or one session.** Normalise event identity and sessions before calculating coverage to avoid inflated or misleading counts.
+
+## 7. Repeatable extraction workflow
+
+For each site and month:
+
+1. Record the exact page URL, date window, category filters, page snapshot/update time and extraction time.
+2. Extract all visible event records and follow pagination/load-more/date navigation until the full result set is exhausted or the site limitation is documented.
+3. Capture original title, competitor category, date or recurrence, venue/address, borough/area, hours, admission, organiser/source URL, and any status such as cancelled/sold out/TBC.
+4. Normalise to series + dated instance/session; retain raw title and source wording.
+5. Match against the existing research inventory using aliases, venue and date; record match rationale and confidence.
+6. For candidate gaps, locate primary organiser/venue/council confirmation and add to the research inventory only after verification.
+7. Report per-site counts with scope labels and do not sum duplicate cross-site listings into a purported number of unique London events.
+
+## 8. Source register — first live reconnaissance
+
+All pages below were inspected or surfaced on 1 December 2026. Snapshots are volatile; re-check before final parity sign-off.
+
+- What's Going On — https://whatsgoingon.london/browse/events/markets
+- The LDN Directory — https://theldndirectory.com/
+- London Travel Geek — https://www.londontravelgeek.co.uk/whats-on/big-events/
+- On In London — https://www.oninlondon.com/events ; https://www.oninlondon.com/events/markets
+- Time Out London — https://www.timeout.com/london/things-to-do/london-events-calendar ; https://www.timeout.com/london/music/labryinth-on-the-thames
+- Antiques Fair Map — https://antiquesfairmap.co.uk/area/london/
+- Roam LDN — https://roamldn.com/events/january/ ; https://roamldn.com/events/markets/
+- Stallday — https://stallday.co.uk/london-markets ; https://stallday.co.uk/markets/spitalfields-arts-market
+- London Farmers' Markets — https://www.lfm.org.uk/markets-home/
+- Visit London — https://www.visitlondon.com/things-to-do/london-by-month/january
+- AskGreaterLondon — https://www.askgreaterlondon.co.uk/events
+- OnToday — https://greater-london.ontoday.uk/ ; https://greater-london.ontoday.uk/?category=Shopping+%26+Markets
+- In London Today — https://www.inlondontoday.com/christmas/markets
