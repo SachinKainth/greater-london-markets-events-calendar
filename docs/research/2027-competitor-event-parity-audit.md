@@ -1021,3 +1021,27 @@ Source https://roamldn.com/events/february/ (25 November snapshot, 112 markets).
 - North Cross Road Market
 
 Cumulative 69 market titles, arithmetic gap 43. All 11 already encountered in January. Additional separately tracked candidate: Age Exchange Monthly Book Sale, The Bakehouse, 11 Blackheath Village, 6 February 2027, first Saturday except January, April, August and September. Verify with charity; do not add to market denominator until category verified. Pollock's Toy Museum Pop-Up explicitly appears on 6 February, 11–16; organiser confirmation for February pending. Extract also confirms Shepherd's Bush prose and recurrence both Mon–Sat 09–18 in this snapshot; earlier conflicting metadata should not be treated as a current confirmed discrepancy. Apparent neighbourhood labels are unreliable (e.g. Wimbledon Farmers' Market labelled Kensington and Chelsea); derive borough from actual venue. February remains partial.
+
+
+## 30. Roam February — third extraction batch
+
+Source https://roamldn.com/events/february/ indexed English excerpt: 16 further titles, cumulative 74 distinct title strings from 112 headline records (38 arithmetic gap, not necessarily missing identities).
+
+- Stratford Indoor Market
+- Street Food Market at St James's Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- Queen's Market
+- Queen's Square Market
+- Crystal Palace Food Market
+- Ealing Farmers' Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Columbia Road Flower Market
+- Farmers Market at Hall Place
+- Food and Farmers Market at Beckenham Place Park
+- Horniman Market
+- Islington Farmers' Market
+
+Hall Place Bexley listed 7 February 10–14, primary venue confirmation pending. Ealing temporary Avenue location is stale relative to operator directory https://www.lfm.org.uk/markets-home/ (Leeland Road W13 9HH). Columbia Road listed Sundays 08–approximately 15. Queen's Market and Queen's Square require identity/format separation. February remains partial. No actual calendar data changed.
