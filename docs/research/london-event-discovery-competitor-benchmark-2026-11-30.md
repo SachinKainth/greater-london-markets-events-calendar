@@ -4072,3 +4072,17 @@ The January page's directly surfaced title sample is now 88 (61 exact-title matc
 A targeted indexed search of Roam's January 2027 page surfaced 13 further market titles beyond the earlier 89-title sample. All 13 have exact-title matches in the existing research document: Whitechapel Market, Wood Street Indoor Market, Whitecross Street Market, Hoxton Street Market, Fulham Farmers' Market, Pimlico Road Farmers' Market, Brick Lane Market, Chatsworth Road Market, High Street Kensington Farmers' Market, Horniman Market, Islington Farmers' Market, Blackheath Farmers' Market and Food and Farmers Market at Beckenham Place Park.
 
 The January indexed-title sample is now 102 (74 exact-title matches, 28 no-exact-title matches). These are title-level matches only; each source's schedule, date-specific sessions, holiday exceptions and location attribution still require row-level verification. The complete 124-category enumeration remains outstanding. See section 17 of the companion parity audit.
+
+
+## Roam January market follow-up — weekday and Saturday series (batch 8)
+
+The January indexed extract also surfaces:
+- **Balham Farmers' Market:** London Farmers' Markets confirms every Saturday 09:00–13:00 at Henry Cavendish Primary School, SW12 0JA. https://www.lfm.org.uk/markets/balham/
+- **Bloomsbury Lunch Farmers' Market:** London Farmers' Markets confirms every Wednesday and Thursday 09:00–14:00 at the south end of Woburn Square, WC1H 0AA. This exact title was not found in the earlier research inventory and is added as a verified series. https://www.lfm.org.uk/markets/bloomsbury/
+- **Canopy Market:** operator confirms year-round weekly trading, full market Friday–Sunday and street-food-only Wednesday–Thursday; keep distinct from the Christmas Under the Canopy seasonal programme. https://canopymarket.co.uk/about/
+
+Further cross-checks from Roam's rolling market directory and current primary sources indicate several recurring markets not surfaced in the January indexed extract: Ealing Farmers' Market (LFM, Saturday 09:00–13:00, returned to Leeland Road), Archway Market (Islington Council, Saturday 10:00–17:00), Crystal Palace Food Market (operator/Croydon Council, Saturday 10:00–15:00), Lloyd Park Market (Waltham Forest Council, Saturday 10:00–16:00; Sunday hot-food-only), Columbia Road Flower Market (official site, Sunday 08:00–15:00, with 3 January 2027 still being checked with traders), and Swiss Cottage Farmers' Market (LFM, Wednesday 10:00–15:00). These are possible competitor omissions, not confirmed omissions, until the January-filtered record set is available.
+
+Primary sources: https://www.lfm.org.uk/markets/ealing/ ; https://www.islington.gov.uk/business/markets ; https://www.crystalpalacefoodmarket.co.uk/ ; https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market ; https://columbiaroad.info/flower-market/ ; https://www.lfm.org.uk/markets/swiss-cottage/
+
+The January indexed-title sample is now 105 (76 exact-title matches, 29 no-exact-title matches). It remains short of a full 124-record enumeration; repeated sessions, aliases, sub-markets and duplicate winter listings still need to be reconciled.
