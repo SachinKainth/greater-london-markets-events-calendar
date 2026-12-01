@@ -599,3 +599,28 @@ Sources:
 | Complete enumeration of the 124 January records | Not complete |
 
 **Important extraction caveat:** the ordinary rendered January page exposes the 124 category count and calendar counts, but not the market-only record set. The search-indexed page extract exposes a partial first-occurrence/long-run sample, and the rolling market directory exposes a separate current-date window. These cannot be treated as a complete export of the 124 January market records. Continue to record this limitation rather than manufacturing a 124-row list.
+
+
+## 17. Expanded January indexed-market title sample — batch 7 (1 December 2026)
+
+A targeted search-index query returned additional market entries from the January page's daily first-occurrence text. Thirteen titles not included in the earlier 89-title sample were visible in the indexed January extract. All 13 have exact-title matches in the benchmark research document, although exact-title presence alone does not establish that all recurrence, hours, address and January holiday details are complete.
+
+| # | Additional January-indexed title | Exact-title match in benchmark document | Matching research record |
+|---:|---|---|---|
+| 90 | Whitechapel Market | Yes | Tower Hamlets market inventory. |
+| 91 | Wood Street Indoor Market | Yes | Waltham Forest indoor market inventory. |
+| 92 | Whitecross Street Market | Yes | Islington street-market inventory. |
+| 93 | Hoxton Street Market | Yes | Hackney council market inventory. |
+| 94 | Fulham Farmers' Market | Yes | Hammersmith & Fulham farmers' market inventory; relaunch noted 31 Oct 2026. |
+| 95 | Pimlico Road Farmers' Market | Yes | London Farmers' Markets / Westminster inventory. |
+| 96 | Brick Lane Market | Yes | Tower Hamlets market inventory. |
+| 97 | Chatsworth Road Market | Yes | Hackney council market inventory. |
+| 98 | High Street Kensington Farmers' Market | Yes | London Farmers' Markets / Kensington and Chelsea inventory. |
+| 99 | Horniman Market | Yes | Horniman Museum market inventory. |
+| 100 | Islington Farmers' Market | Yes | London Farmers' Markets / Islington inventory. |
+| 101 | Blackheath Farmers' Market | Yes | London Farmers' Markets / Greenwich inventory. |
+| 102 | Food and Farmers Market at Beckenham Place Park | Yes | Beckenham Place Park / Bromley inventory. |
+
+**Updated January indexed-title sample:** 102 distinct title strings; 74 exact-title matches and 28 title-level no-hits against the benchmark research document. This still does not reconcile the 124 headline category count: the January page's static rendering does not expose all market records, and the indexed extract remains incomplete. The title list contains both market series and sub-market/seasonal records; duplicates must be grouped by identity and date, not title alone.
+
+The 13 records above are not new discovery gaps by title. The follow-up work is to check the underlying source links, session dates, recurring schedules and borough/venue attribution in the existing research inventory.
