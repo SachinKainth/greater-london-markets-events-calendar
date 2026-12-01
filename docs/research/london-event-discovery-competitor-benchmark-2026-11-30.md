@@ -4008,3 +4008,22 @@ Five additional candidate series have been verified from primary sources:
 Haringey's 2024 council market strategy also documents The Mall Wood Green Market Hall (daily, privately operated) and Holcombe Market (daily Monday–Saturday retail units, explicitly described as not technically a market under market legislation). It labels Lymington Avenue Market as planned/infrequent, while Roam's current neighbourhood listing attributes an active Saturday listing to Haringey Council. Treat all three as unresolved for 2027 until current operating evidence is reconciled. Sources: https://www.minutes.haringey.gov.uk/documents/s150559/Haringey%2BMarket%2BStrategy%2B-%2BFINAL-%2B110624.pdf ; https://woodgreenbid.co.uk/themes/events-and-marketing/lymington-avenue-market/
 
 The companion audit document, section 12, contains the additional title-level matching table, source details, date and hours caveats, and updated pilot totals.
+
+
+## Roam LDN January 2027 market parity — verification batch 3
+
+Further indexed extracts surfaced 18 additional title strings, taking the distinct January market sample to 86. Seventeen were new title strings; one (Westminster Bridge Lunch Farmers' Market) is already present in the research inventory. The combined sample now has 61 exact-title matches and 25 title-level no-hits. This remains a partial extraction, not a complete reconciliation of the 124 source-reported category listings.
+
+Three additional series with no exact-title match have now been verified against primary sources:
+- **Queens Park Farmers' Market:** every Sunday 10:00–14:00 at Salusbury Primary School, NW6 6RG. https://www.lfm.org.uk/markets/queens-park/
+- **Victoria Park Market:** Sunday food market on the Nightwalk, 10:00–16:00; Tower Hamlets' concession notice specifies a three-year term beginning 1 April 2026. https://victoriaparkmarket.com/ ; https://www.publicsupply.co.uk/notices/5fb6c682-0158-4323-a3a6-177c76277b09
+- **Walthamstow Sunday Market / Sunday Social:** every Sunday 10:00–16:00 on Walthamstow High Street, E17; keep distinct from the traditional Tuesday–Saturday street market and Sunday farmers' market. https://walthamstowsundaysocial.com/visit-us/ ; https://www.walthamforest.gov.uk/events/walthamstow-sunday-market
+
+Three previous candidate gaps have also been resolved from direct local-authority sources:
+- **Roman Road Square Market (Globe Town Market):** Tower Hamlets Council confirms Monday–Saturday 08:00–18:00 and explicitly distinguishes it from Roman Road Market. https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx
+- **Strutton Ground Market:** Westminster City Council confirms Monday–Friday 08:00–18:00. https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1
+- **Woodgrange Market:** Newham Council confirms Saturday 10:00–16:00 at Woodgrange Road / Sebert Road, E7. https://www.newham.gov.uk/community-parks-leisure/newham-markets/9
+
+Westminster Bridge Lunch Farmers' Market is already in the inventory; London Farmers' Markets confirms its Thursday 10:00–15:00 schedule at St Thomas' Hospital Gardens, SE1 7EP: https://www.lfm.org.uk/markets/westminster/
+
+Five title-level no-hits remain unresolved or require a scope/alias decision: Holcombe Market (Haringey describes it as retail units rather than technically a market), The Mall Wood Green Market Hall (permanent private retail market; current status/scope), Lymington Avenue Market (current listing conflicts with older “planned” material), Street Food Market at St James's Piccadilly (primary operator source not located), and Southbank Centre Winter Market 2026 (likely duplicate title/alias of the existing Winter Market, with a 1–4 January 2027 tail to confirm).
