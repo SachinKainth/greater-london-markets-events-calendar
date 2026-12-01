@@ -5540,3 +5540,65 @@ Targeted checks, not full ten-title art guide or full performance inventory. Exh
 ### Matrix checkpoint
 
 Time Out March remains P. Seven car-boot titles dispositioned, targeted March announcements checked; old March guide is not a 2027 inventory. One new dated identity and two published April programme days. First pass 156/156 (83 P, 24 R, 49 N); second-pass records 32/156 (Jan 13/13, Feb 13/13, Mar 6/13), zero fully reconciled cells. Cumulative 298 missing core identities (157 standing, 141 dated), 552 published missing programme days. No production edits, application tests or deployment. Next: Stallday March.
+
+## 136. Matrix-first: Stallday March 2027 (1 December 2026) — parallel batch
+
+Seven remaining March source cells investigated as a batched targeted second pass (sections 136–142). Searches/retrievals grouped in parallel, findings consolidated in one sequential file update to avoid conflicting writes. Depth varies by accessible source; no independent autonomous agents or full monthly crawl claimed.
+
+Stallday's indexed March dated cards for Borough Market (6 and 7 Mar), Greenwich (7 Mar), Hawley Wharf (7 Mar), Camden Market (23 Mar) and Seven Dials (27 Mar) located by targeted search. Sources include https://stallday.co.uk/markets/borough-market/on/2027-03-07 ; https://stallday.co.uk/markets/greenwich-market/on/2027-03-07 ; https://stallday.co.uk/markets/hawley-wharf/on/2027-03-07 ; https://stallday.co.uk/markets/camden-market/on/2027-03-23 ; https://stallday.co.uk/markets/seven-dials-market/on/2027-03-27 . Five named venues, no new standalone identity asserted. Hawley Wharf stays grouped with Camden estate; Seven Dials food hall retains scope distinction. Generated trader/session cards do not independently confirm dated openings. No trader data copied.
+
+Current vintage directory https://stallday.co.uk/vintage-markets surfaces Chiswick Car Boot 7 Mar, Adams 2027 annual dates and standing antique markets, all previously investigated. Chiswick's existing schedule and prior organiser evidence retained; no new counted dates. No exhaustive vintage category extraction or March denominator. Existing licensing/access cautions from sections 76/112/124 apply. P retained; no increment.
+
+## 137. Matrix-first: What's Going On March 2027 (1 December 2026)
+
+Direct month route https://whatsgoingon.london/browse/events/march shows 2,256 events and category counts including 10 Markets. This is a March-specific displayed count, not deduplicated identities. Followed public Markets category link /browse/events/march?category=markets but retrieval was restricted. No bypass. Global markets category and Southwark craft subset checked; stale indexed flea category does not reliably establish March membership.
+
+| Identity | Disposition / evidence |
+|---|---|
+| Crown & Greyhound Dulwich Boutique Wedding Fair | 21 Mar 11–14, 73 Dulwich Village SE21 7BJ; already counted crown-greyhound-wedding-fair. https://whatsgoingon.london/browse/events/craft-market/southwark ; organiser LK Wedding Fayres https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580 confirms date and hours. Comparator says free; exact booking tariff remains to check. |
+| Venue 28 Boutique Wedding Fair | 14 Mar 11–14, Beckenham; existing venue28-wedding-fair. https://whatsgoingon.london/browse/events/markets/bromley ; https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594 confirms date and times; venue https://www.venue28.com/ corroborates location. |
+| Walthamstow, Islington, Twickenham and Bloomsbury Lunch | Four existing LFM identities; indexed individual cards mention March as related heading, not proof of exact March membership. Reuse prior primary rules. |
+| Loraine Estate Farmers' Market | Resident-restricted, excluded as before. |
+| Calthorpe's Flea Market | Existing standing identity; indexed January card has March heading, not individually verified March date. |
+
+Two directly located March fair titles already counted; six other targeted identity leads dispositioned. Not a 10/10 March inventory; category restriction remains. P retained, no new counts.
+
+## 138. Matrix-first: The LDN Directory March 2027 (1 December 2026)
+
+Direct https://theldndirectory.com/ shows 74 live events and zero free this month; featured event remains loading in retrieved text. These are site-wide counts, not March counts. Targeted domain-restricted March searches did not return a month-specific inventory. Prior ten-title crosswalk in sections 114/126 retained, no March dates extrapolated. Dynamic filter results not accessible; N retained. Explicit targeted second-pass investigation, not complete extraction; no new count.
+
+## 139. Matrix-first: On In London March 2027 (1 December 2026)
+
+Direct aggregator https://www.oninlondon.com/events/markets lists 19 upcoming cards dated 2–6 December, all already mapped in section 115. https://www.oninlondon.com/events/festivals shows 15 cards, one dated March (Wine Tribe), and https://www.oninlondon.com/events/family shows 58 cards, one dated March (Independent Schools Show). Other cards not a March denominator; no claim of all-category pagination. Separate editorial domain https://onin.london/ indexed Handel Hallelujah House and Brick Lane Music Hall pantomime already tracked. Distinguish editorial and aggregator provenance.
+
+| Ledger key | New core identity | Borough | Venue | Date / time | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| independent-schools-show-spring | Independent Schools Show Spring | Westminster | RHS Lindley Hall, Elverton Street SW1P 2QW | 4 Mar 09:15–15:30 | 1 | Free registration advertised by organiser; verify ticket tiers | https://schoolsshow.co.uk/ ; https://www.eventbrite.co.uk/e/independent-schools-show-spring-2027-tickets-1991777179160 |
+| wine-tribe-africa-centre | Wine Tribe Festival: African Wine Exhibition | Southwark | The Africa Centre, 66 Great Suffolk Street SE1 0BL | 27 Mar 12–18 | 1 | Ticketed; price and age conditions not independently verified | https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313 |
+
+Independent Schools Show is explicitly a public parent-facing consumer exhibition, not a professional education conference. Organiser site gives Lindley Hall; ticket listing uses combined Royal Horticultural Halls venue name and Vincent Square address, check entrance before release. Wine Tribe organiser Manya confirms date, times, venue and public exhibition; linked Hall Party and wine tastings are related sessions, not additional core identities/days. Both absent from prior counted ledger and unchanged annual/catalogue blobs in section 91. Two new core dated identities and two programme days. P retained.
+
+## 140. Matrix-first: AskGreaterLondon March 2027 (1 December 2026)
+
+Direct https://www.askgreaterlondon.co.uk/events timed out. Targeted domain-restricted March searches returned no reliable in-scope dated March cards. Prior section 128's geographic classification and API access issues remain; not re-tested all API endpoints in this batch. No March denominator, no assertion of zero events. N retained; no new count.
+
+## 141. Matrix-first: OnToday Greater London March 2027 (1 December 2026)
+
+Reopened https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 . Page one exposes Next Page; searched both retrieved texts for March 2027, no matching date text. Targeted domain searches likewise did not expose an unambiguous March event in this batch. Prior standing-series and January/February identity dispositions in sections 117/129 retained. No all-category inventory, no inference from other months; N retained. No new count.
+
+## 142. Matrix-first: In London Today March 2027 (1 December 2026) — milestone
+
+Direct homepage https://www.inlondontoday.com/ remains a 1 December daily snapshot with Christmas/New Year links. Targeted indexed March results expose carryover exhibitions; not a March-wide event calendar.
+
+| Exhibition | Dates / disposition |
+|---|---|
+| Multiplied Wonders: Italian Renaissance Woodcuts | 8 Oct 2026–21 Mar 2027, British Museum, Camden. Comparator https://www.inlondontoday.com/event/8F2ECA/multiplied-wonders-italian-renaissance-woodcuts-the-british-museum ; research partner https://www.cini.it/en/eventi/multiplied-wonders-italian-renaissance-woodcuts/ confirms run. Free per comparator, individual museum access pending. |
+| Earthly Paradise: Radical Living in the UK | William Morris Gallery, Waltham Forest, through 28 Mar 2027 confirmed https://wmgallery.org.uk/event/earthly-paradise/ ; borough newsletter https://content.govdelivery.com/accounts/UKWALTHAM/bulletins/411d746 gives 3 Oct 2026 start. Comparator https://www.inlondontoday.com/event/D2D695/earthly-paradise-radical-living-in-the-uk-william-morris-gallery . |
+| Nan Goldin | Existing primary-confirmed run to 14 Mar, no duplicate. |
+| Peggy Guggenheim | Existing comparator candidate to 14 Mar, primary date not newly verified. |
+
+Two separately tracked exhibition runs enriched; no core count. March N advances to P on dated carryover evidence.
+
+### March parallel-batch checkpoint
+
+All seven remaining March cells now have explicit targeted second-pass investigation records. January 13/13, February 13/13, March 13/13; 39/156 (25%) second-pass investigations, 117 remaining. First-pass 156/156, cumulative status 84 P, 24 R, 48 N, 0 C (In London Today March N to P; other statuses retained). Two newly counted dated core identities and two published programme days; cumulative 300 missing core identities (157 standing, 143 dated), 554 published missing programme days. Both wedding fairs already counted, not additions. These seven batched targeted investigations are not seven exhaustive reconciliations; Stallday restricted inventory, What's Going On category restriction, LDN dynamic cards, AskGreaterLondon timeout, OnToday rolling inventory and extended-session evidence remain explicit blockers. No production edits, application tests or deployment. Next: April second pass, starting with Antiques Fair Map and London Farmers' Markets; batch independent source investigations where feasible.
