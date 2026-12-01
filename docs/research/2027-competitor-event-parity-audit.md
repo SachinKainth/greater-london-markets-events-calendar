@@ -1253,3 +1253,17 @@ Cumulative 92 distinct title strings against 108 headline market listings; arith
 - Petticoat Lane Street Food (Wentworth Street) is a distinct weekday format from the Middlesex Street market record; do not count these as unrelated venues or conflate days. Comparator directory describes weekday 08:00–16:00; exact March sessions not independently verified. https://roamldn.com/events/markets/ .
 - Newham Council separately lists The Grove Market, Queen's Square Market, Queen's Market and Queen's Sunday Market. Keep distinct formats/locations and do not infer public hours from pitch fee descriptions. https://www.newham.gov.uk/community-parks-leisure/newham-markets/8 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/5 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/3 ; https://www.newham.gov.uk/community-parks-leisure/newham-markets/4 .
 - Beckenham Place Park weekly Sunday Food and Farmers Market is confirmed by venue (https://www.beckenhamplacepark.com/events/food-and-farmers-market), and Roam's rolling directory calls it Greenwich despite the park's Lewisham location. March indexed excerpt references the park trust without exposing the full card title, so retain as candidate only for March count. Hall Place remains unresolved. No claim of exact dated-instance verification.
+
+## 41. March market extraction — batch 7 (1 December 2026)
+
+English and Spanish indexed March snapshots explicitly expose 3 further titles, deduplicated against the title-only blocks of sections 35–40. Sources: https://roamldn.com/events/march/ ; https://roamldn.com/es/eventos/marzo/ .
+
+- Bermondsey Antiques Market
+- Spitalfields Thursday Antiques Market
+- Spitalfields Vinyl Market
+
+Cumulative 95 distinct market title strings against the 108 headline listings; arithmetic difference 13, not a verified count of missing unique identities. March remains P.
+
+- Bermondsey: operator public homepage and council visitor page agree Fridays 06:00–14:00; operator stall-booking page gives 07:00–14:00. Prefer visitor-facing schedule, preserve discrepancy; Good Friday 26 March remains an exception requiring dated confirmation. Sources: https://bermondseyantiquemarket.co.uk/ ; https://bermondseyantiquemarket.co.uk/book-a-stall/ ; https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/bermondsey .
+- Spitalfields Thursday Antiques and Vinyl Market are separate programmes sharing Old Spitalfields Market. Comparator explicitly lists Thursday 08:00–18:00 and vinyl first/third Fridays 10:00–17:00; retain operator recurrence discrepancy described in section 35. Exact March instances not independently verified.
+- Hall Place and Beckenham Place Park searches returned February or rolling directory cards rather than direct March cards; do not increment March count. Roman Road Market and Queen's Market likewise not directly exposed by the current March excerpts, despite independently documented series. Remaining arithmetic gap retained for later reconciliation.
