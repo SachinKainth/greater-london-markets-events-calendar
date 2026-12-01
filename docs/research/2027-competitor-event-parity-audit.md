@@ -5192,3 +5192,34 @@ The six titles were absent as exact strings from the preceding parity audit; dis
 ### Matrix checkpoint
 
 OnToday Greater London February remains P. Both visible shopping/markets pages checked; one already-counted February wedding fair, one corrected false-duration festival, three verified extended February programmes, one February carryover exhibition and a January selling exhibition. Three other category first pages and an indexed education snapshot assessed, but full all-category February inventory not established. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 25/156 (January 13/13, February 12/13), zero fully reconciled cells. Cumulative 291 missing core identities (157 standing, 134 dated), 513 published missing programme days. No production edits, application tests or deployment. Next: In London Today February, final February second-pass cell.
+
+## 130. Matrix-first: In London Today February 2027 (1 December 2026)
+
+Fresh https://www.inlondontoday.com/ is a 1 December daily snapshot; public navigation exposes Today, Tomorrow, Next Weekend and Christmas guides, not a February-wide date inventory in retrieved text. Indexed February 2027 queries now return carryover exhibitions and rolling map snapshots, unlike the earlier initial-discovery N outcome in section 89. Three visible standing market cards (Portobello, Old Spitalfields and Borough) match existing identities. December-only market entries do not prove individual February sessions. The indexed Westminster area result includes V&A South Kensington and Southwark venues; physical venue and borough must override page tag. https://inlondontoday.com/areas/westminster . No citywide February denominator.
+
+### Primary-source exhibition crosswalk
+
+| Identity | Published dates and admission | Evidence / disposition |
+|---|---|---|
+| Through Our Eyes: Sámi Art and Culture | 6 Nov 2026–7 Feb 2027, free | New separate run; Somerset House, Westminster. https://www.somersethouse.org.uk/whats-on/through-our-eyes ; Sun–Wed 10–18, Thu–Fri 12–20, Sat 10–20. Venue holiday labels have weekday/date conflicts; do not inherit them without checking. |
+| Charlie Mackesy: The Boy, the Mole, the Fox, the Horse...and You | 3 Nov 2026–7 Feb 2027; included with gallery admission | New separate run; Dulwich Picture Gallery, Southwark. https://www.dulwichpicturegallery.org.uk/whats-on/charlie-mackesy-the-boy-the-fox-the-mole-the-horse-and-you/ ; normal Tue–Sun 09:30–17, named January extended openings separate. |
+| Yinka Shonibare and Thomas Gainsborough: A Conversation | Until 7 Feb 2027, free | Existing candidate now primary-verified; National Gallery Room 1, Westminster. https://www.nationalgallery.org.uk/exhibitions/yinka-shonibare-and-thomas-gainsborough-a-conversation ; October 2026 opening month, exact start not exposed. |
+| Becoming America: How Science Shaped a Nation | Until 25 Apr 2027; free ticket required | Existing candidate now verified; Science Museum, Kensington and Chelsea. https://www.sciencemuseum.org.uk/see-and-do/becoming-america ; recommended 11+, general daily 10–18; second-Wednesday curator tours 15:15 are separate recurring activities, not dated sessions independently confirmed. |
+| Nan Goldin: You Never Did Anything Wrong | 24 Nov 2026–14 Mar 2027, £19, members free | Existing candidate now verified; Hayward Gallery, Lambeth. https://www.southbankcentre.co.uk/whats-on/nan-goldin-you-never-did-anything-wrong/ ; Tue–Fri/Sun 10–18, Sat 10–20, Mon closed; 12+ guidance. |
+| WONDER: Why We Believe in Magic | 4 Feb–18 Apr 2027 | Existing section 123 exhibition alias; https://www.somersethouse.org.uk/whats-on/wonder confirms £19.50 adult, under-16 free, Monday closures except 15 Feb and 29 Mar. Independent linked venue follow-up, not proof of comparator membership. |
+| Peggy Guggenheim in London | 21 Nov 2026–14 Mar 2027 per comparator | Existing candidate; Royal Academy direct page restricted in this retrieval. Keep dates provisional, no primary confirmation claimed. |
+| Julio Le Parc, Robert Ryman, Van Eyck, Tarek Atoui, Constantinople to Istanbul | Previously identified extended exhibition candidates | Current comparator titles/ranges support follow-up, no further primary verification in this pass. |
+
+Two new exhibition identities and three previously provisional exhibition records now have primary date evidence; existing WONDER enriched. None counted as core programme days.
+
+### Supplemental new core cultural event
+
+| Ledger key | Identity | Borough | Venue | 2027 date | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| somerset-house-sami-national-day | Sámi National Day | Westminster | Somerset House, Strand WC2R 1LA | 6 Feb 12–18:30 | 1 | Mixed individual activity booking; overall admission not stated | https://www.somersethouse.org.uk/whats-on/sami-national-day |
+
+Official venue publishes a named one-day cultural celebration with craft workshops, curator tour and film screenings. Count one public cultural programme, not separate events for each workshop/session. This supplemental primary discovery arises from the comparator's Through Our Eyes exhibition link; direct comparator membership not demonstrated. Distinct dated programme from exhibition run. No previous matching ledger key; annual/calendar and shared catalogue blobs unchanged from section 91 and neither contains matching identity. Retain mixed admission until individual activity tariffs checked.
+
+### February second-pass milestone
+
+In London Today February advances N to P on verified carryover evidence (not full inventory). All 13 February and 13 January comparator cells now have explicit second-pass investigations. First pass 156/156 (83 P, 24 R, 49 N, 0 C); second-pass records 26/156 (16.7%), remaining 130. One additional dated core identity and one programme day: cumulative 292 missing core identities (157 standing, 135 dated), 514 published missing programme days. Zero fully reconciled cells. Outstanding source denominators, scope/session representation, dynamic inventories, access/licensing limitations and date conflicts remain. No production edits, application tests or deployment. Next: March second pass starting with Antiques Fair Map and London Farmers' Markets.
