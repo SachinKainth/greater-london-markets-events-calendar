@@ -895,7 +895,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Website | Jan | Feb | Mar | Apr | May | Jun | Jul | Aug | Sep | Oct | Nov | Dec |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | What's Going On | P | P | P | P | P | P | P | P | P | P | P | P |
-| The LDN Directory | P | — | — | — | — | — | — | — | — | — | — | — |
+| The LDN Directory | P | P | N | N | N | N | N | N | N | N | N | N |
 | London Travel Geek | P | — | — | — | — | — | — | — | — | — | — | — |
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -3045,3 +3045,22 @@ October's Mind Body Soul Experience is linked to two separately branded co-locat
 Exclusion/uncertainty: September Trade Drinks Expo, F&B Retail Expo, Street Food Business Expo and Hospitality Tech Expo comparator listings describe B2B shows (28–29 Sep); KBX describes a trade show (15–17 Sep). Exclude from public-market inventory unless public eligibility separately demonstrated. https://whatsgoingon.london/events/s/0fd83846 ; https://whatsgoingon.london/events/s/232fd71b ; https://whatsgoingon.london/events/s/a4c053fe ; https://whatsgoingon.london/events/s/f985e729 ; https://whatsgoingon.london/events/s/ee9a2623 . Search hit for Sutton Big Purple Psychic & Holistic Fair references Sunday 22 November (2026, not 2027); a 2027 calendar heading is insufficient evidence of a target-year edition. https://whatsgoingon.london/events/s/38ab2bc3 . No late-year market-only full inventory located. August, November and December are partial on extended entertainment evidence only in this pass; September and October have core leads. No exact-title comparison or production matching attempted here; all records require identity/date/location reconciliation.
 
 All 12 What's Going On cells now P. Overall 41 P, 24 R, 3 N, 88 pending, 0 C; 68/156 investigated to some degree. No production event data changed. Next: The LDN Directory, inspect its accessible listing and date/borough surfaces.
+
+## 79. The LDN Directory — visible inventory and month-specific retrieval (1 December 2026)
+
+Source https://theldndirectory.com/ : accessible open snapshot (crawl labelled last month) reports 74 live events, 33 boroughs, and no individual event cards; indexed snapshot (crawl labelled last week, page header Sunday 22 November) reports 61 live events and exposes ten named cards. The controls are All, Today, Week, Month, Free, category and borough. No explicit target-year/date-range control exposed in accessible text; interactive filters were not executed. Site-restricted searches for 2027 and each month March through December returned no results for the target year. No stable denominator for 2027 established. Ten titles observed, not 10/61 proven 2027 events.
+
+| Directory listing | Comparator schedule | Independent evidence / disposition |
+|---|---|---|
+| Crystal Palace Food Market | Saturday 10–15 | Operator agrees; https://www.crystalpalacefoodmarket.co.uk/getting-there/ |
+| Brockley Market | Saturday 10–14 | Visit London and trader corroborate; operator site located, hours not exposed in retrieved snippet. https://www.brockleymarket.com/ ; https://www.visitlondon.com/things-to-do/place/38017566-brockley-market ; https://myolivebranch.co.uk/about/brockley-market/ |
+| Walthamstow Market | Monday–Saturday 08–17 | Incorrect: council confirms Tue–Fri 08–17, Sat 08–17:30, Monday closed. https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market |
+| Herne Hill Market | Sunday 10–14 | Operator confirms Sunday 10–16. https://www.weareccfm.com/our-markets/herne-hill/ |
+| Netil Market | Saturday 11–18 | Operator confirms venue identity but retrieved text does not establish hours; Visit London reports daily operation with different hours. Distinguish venue opening from specific trader or event schedule. https://eatworkart.com/netil-market ; https://www.visitlondon.com/things-to-do/place/44017602-netil-market |
+| Brentford Art Trail | Weekend 11–17, undated | Creative Mile organiser explicitly announces LOVE Art Trail 13–14 February 2027, 11–17; related dated edition, not proof of the directory's undated card referring to this edition. https://www.creativemile.org/ |
+| Bush Theatre Sunday Matinee | Sunday 15:00 | Extended theatre lead, named programme and individual dates unverified. |
+| Hackney Empire Comedy Night | First Friday 20:00 | Extended comedy lead, individual dates unverified. |
+| Life Drawing: Drop-In | Tuesday 19–21, Brixton | Extended workshop, venue/organiser identity unresolved. |
+| Screenprint Workshop | First Saturday 10–14, Peckham | Extended workshop, venue/organiser identity unresolved. |
+
+No specific 2027 recurring market sessions verified. All five market identities also occur in earlier Stallday directory research; no claim of production parity. February P based on directly verified related art-trail programme; January retains previous P. March–December N (dated comparator inventory not located after separate month searches; recurring leads do exist, not zero events). These statuses reflect investigation attempts, not enumeration of the complete site. Overall matrix: 42 P, 24 R, 13 N, 77 pending, 0 C; 79/156 investigated to some degree. Production calendar unchanged. Next comparator: London Travel Geek, dated major events guide, February onward.
