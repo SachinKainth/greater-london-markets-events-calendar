@@ -5223,3 +5223,52 @@ Official venue publishes a named one-day cultural celebration with craft worksho
 ### February second-pass milestone
 
 In London Today February advances N to P on verified carryover evidence (not full inventory). All 13 February and 13 January comparator cells now have explicit second-pass investigations. First pass 156/156 (83 P, 24 R, 49 N, 0 C); second-pass records 26/156 (16.7%), remaining 130. One additional dated core identity and one programme day: cumulative 292 missing core identities (157 standing, 135 dated), 514 published missing programme days. Zero fully reconciled cells. Outstanding source denominators, scope/session representation, dynamic inventories, access/licensing limitations and date conflicts remain. No production edits, application tests or deployment. Next: March second pass starting with Antiques Fair Map and London Farmers' Markets.
+
+## 131. Matrix-first: March Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+### Antiques Fair Map — March
+
+Current https://antiquesfairmap.co.uk/area/london/ still lists ten identities, all with the generic not-yet-confirmed status. All ten already mapped in section 119; compare primary schedules, not the generic status.
+
+| Series | March 2027 disposition | Primary / source evidence |
+|---|---|---|
+| Wimbledon Homes & Antiques Fair | Explicitly no March edition | https://sentry.sunburyantiques.com/wimbledon/ shows blank March, first date 4 Apr |
+| Crook Log Antique & Collectors Fair | 7 Mar, already counted | https://www.haddonevents.co.uk/20262027-dates.html indexed primary confirms date and venue. Previously working /2027-dates.html inaccessible today; use current indexed source. March-specific hours not stated, January hours not automatically confirmed. |
+| Hackney Flea Market | 13–14 Mar 10–17, already counted | https://hackneyfleamarket.com/ ; linked ticket https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998900597496 returns 429; organiser calendar sufficient for date, not ticket terms |
+| Giant London Flea | 7 Mar candidate held | Organiser calendar still has reversed range 7 Mar–7 Feb; March ticket https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796460126 returns 404; comparator https://antiquesfairmap.co.uk/sale/the-giant-london-flea/ and https://happeningnext.com/event/the-giant-london-flea-eid3a0e3bnuko support candidate but do not resolve primary conflict |
+| Big South London Flea | No March edition published | https://hackneyfleamarket.com/ ; Jan then 10 Apr |
+| Peckham Salvage Yard | No March edition published | Same organiser; Jan then 11 Apr |
+| Walthamstow Flea Market | No March edition published | Same organiser; July/October previously recorded |
+| Marylebone Farmers' Market | Sundays 7, 14, 21, 28 Mar expected | https://www.lfm.org.uk/markets-home/ ; 10–14; rule-derived, holiday exceptions pending |
+| Greenwich Market | Daily expected, 31 days | https://greenwichmarket.london/visit-us/ confirms Monday stalls resumed 15 Feb; 10–17:30 normal hours, special hours pending; Cutty Sark separate 2026 season not projected |
+| Old Spitalfields Thursday Antiques | 4, 11, 18, 25 Mar expected | https://oldspitalfieldsmarket.com/events/antiques-market confirms Thursdays 08–17 |
+
+Three previously counted dated programme days reconfirmed; Giant London Flea March remains held. No new day counted from recurring rules. Separate Flea London at Hackney Bridge operator/park source https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge confirms winter season until 28 March; not Giant London Flea.
+
+### London Farmers' Markets — March
+
+The operator directory https://www.lfm.org.uk/markets-home/ retains 19 identities. March weekday expansion is as follows, subject to holiday and venue exceptions.
+
+| Weekday | Identities | March projected dates | Occurrences |
+|---|---:|---|---:|
+| Saturday | 9 | 6, 13, 20, 27 | 36 |
+| Sunday | 7 | 7, 14, 21, 28 | 28 |
+| Wednesday | 2 | 3, 10, 17, 24, 31 | 10 |
+| Thursday | 2 | 4, 11, 18, 25 | 8 |
+
+82 projected occurrences, not individually verified dates. Bloomsbury is one two-day series. Easter weekend exceptions not independently located. Operator producer news https://www.lfm.org.uk/producer-farmer-news/ contains mixed-year entries, including Marylebone temporary works and old reopening forecasts; avoid treating undated or historic notes as March 2027 changes. Three legacy indexed operator pages explicitly say their markets are closed: https://www.lfm.org.uk/markets/pinner/ ; https://www.lfm.org.uk/markets/broadgate/ ; https://www.lfm.org.uk/markets/riverside-market-se1/ . Exclude these from active LFM count; historical schedules do not imply operation.
+
+### Supplemental operator discovery — Good Apples
+
+Indexed organiser page https://www.goodapples.london/markets publishes visitor-facing dates and times through July; direct rendered extraction has no readable lines, so retain indexed primary provenance and recheck before release. Two distinct venue programmes, neither in the unchanged production annual/catalogue blobs or prior counted ledger. Distinguish Brentford Project at Bradshaw Yard/Workhouse Dock from the previously held Brentford Voice Market Place licensing lead. Boston Manor Walled Garden is in Hounslow, corroborated by https://www.hounslow.gov.uk/BostonManorPark and https://www.goodapples.london/about-the-walled-garden .
+
+| Ledger key | Identity | Borough / venue | Published 2027 dates | Days | Hours / admission |
+|---|---|---|---|---:|---|
+| boston-manor-farmers | Boston Manor Farmers Market | Hounslow, Walled Garden Boston Manor Park TW8 9JX | 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul | 5 | 09:30–14:30; admission not stated |
+| brentford-project-market | The Brentford Project Market | Hounslow, Bradshaw Yard and Workhouse Dock, Brentford | 27 Feb; 13, 27 Mar; 10, 24 Apr; 8, 22 May; 12, 26 Jun; 10, 24 Jul | 11 | 09:30–15:00; admission not stated |
+
+Both are counted in the dated-programme identity category for consistency with other organiser-published selected-date programmes; no duplicate standing identity counted. Operator states second/fourth Saturday for Brentford Project, but February only fourth Saturday explicitly published and no August onward dates published; do not extrapolate. Boston Manor Arts & Crafts programme announced without dates; hold separate series until dates are published. December 2026 Christmas editions not counted for 2027. Independent discovery from targeted farmer-market searches, not proven membership of either comparator. Of 16 new published dates, three are in March, one is a February back-reference and 12 are April–July.
+
+### Matrix checkpoint
+
+March Antiques Fair Map and LFM retain R; 29 source references, 28 distinct identities mapped. No fully reconciled cells. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 28/156 (Jan 13/13, Feb 13/13, Mar 2/13). New supplemental dated identities +2 and published programme days +16; cumulative 294 missing core identities (157 standing, 137 dated), 530 published missing programme days. No production changes, tests or deployment. Next: Roam LDN March title crosswalk and denominator reconciliation.
