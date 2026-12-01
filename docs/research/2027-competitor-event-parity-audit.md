@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | — | — | — | — | — | — | — | — |
+| Roam LDN | P | P | P | P | P | — | — | — | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1395,3 +1395,35 @@ Cumulative 92 distinct title strings against latest observed 110 headline market
 - Barking Market: comparator, NMTF and AccessAble agree Mon/Tue/Thu/Fri/Sat; Redbridge Council directory says Mon–Sat 09:00–17:00. Wednesday remains disputed; prefer direct current operating authority when available, no individual April dates confirmed. https://www.nmtf.co.uk/market-near-me/barking-outdoor-market ; https://www.accessable.co.uk/london-borough-of-barking-dagenham/london-borough-of-barking-dagenham/access-guides/barking-market ; https://www.redbridge.gov.uk/discover/directory/barking-market/ .
 - LFM operator directory confirms Highbury Fields Sunday 10:00–14:00, Islington Sunday 10:00–14:00 and South Kensington Saturday 09:00–14:00, as recurring schedules rather than individually confirmed April dates. https://www.lfm.org.uk/markets-home/ .
 - Matrix status unchanged: 13 P, 24 R, 1 N, 118 pending, 0 fully reconciled out of 156. No production data updated.
+
+## 45. April market extraction — batch 4 and checkpoint (1 December 2026)
+
+Indexed French and German April results explicitly expose 5 more titles: https://roamldn.com/fr/evenements/avril/ ; https://roamldn.com/de/veranstaltungen/april/ .
+
+- Lewisham Market
+- Lower Marsh Market
+- Fulham Farmers' Market
+- Hoxton Street Market
+- Food and Farmers Market at Beckenham Place Park
+
+Cumulative 97 distinct title strings / 110 latest headline markets; arithmetic gap 13. April stays P. Live German and French accessible page text does not expose all indexed recurring cards (including Beckenham); retain indexed evidence, not a record-level reconciliation. The French excerpt describes vinyl stalls but did not expose a full distinct title in this pass; do not count. Other searches for Victoria Park, Swiss Cottage and Walthamstow Farmers' Market returned other months or rolling directory only. Carry April gap forward.
+
+- Hoxton Street Market: council describes weekday street-food trading and full Saturday market (Saturday 09:00–16:00). Distinguish format rather than treating every weekday as a full market. Sources: https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market ; https://consultation.hackney.gov.uk/parking-markets/fees-and-charges-2026/ .
+- Beckenham Place Park: venue confirms weekly Sunday Food and Farmers Market, and Lewisham Council lists 10:00–15:00; not Greenwich as Roam labels it. No individual April dates confirmed. Sources: https://www.beckenhamplacepark.com/events/food-and-farmers-market ; https://lewisham.gov.uk/inmyarea/markets/deptford-markets .
+
+## 46. May market extraction — batch 1 (1 December 2026)
+
+English indexed snapshot: 353 total events / 108 markets; newer Spanish snapshot: 481 total / 109 markets. Sources: https://roamldn.com/events/may/ ; https://roamldn.com/es/eventos/mayo/ ; https://roamldn.com/fr/evenements/mai/ . Explicitly exposed initial May titles:
+
+- Acton Market
+- Berwick Street Market
+- Borough Market
+- Grand Designs Live
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Swiss Cottage Farmers' Market
+- Brockley Market
+
+May P at 8 distinct titles / 109 latest observed headline listings; arithmetic difference 101. Grand Designs Live spans April and May (one event identity, two month memberships), classified as a consumer exhibition in our proposed calendar but comparator market category. RHS Chelsea Flower Show 18–22 May 2027 confirmed by organiser at Royal Hospital Chelsea, with separate member/public admission days and street food/trade stands. Treat as horticultural show, not counted in comparator market denominator without explicit market category evidence. Sources: https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show ; https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit .
+
+Matrix now 14 P, 24 R, 1 N, 117 pending, 0 fully reconciled (39/156 investigated to some degree). No production calendar data updated.
