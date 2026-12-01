@@ -1370,3 +1370,28 @@ Cumulative 79 distinct title strings; arithmetic gap 31 against latest headline.
 
 - Walthamstow Market council visitor schedule is Tue–Fri 08:00–17:00, Sat 08:00–17:30, closed Mon and Sun. Separate Sunday Social and farmers' market programmes are independently listed; don't transfer their operating days to traditional market. Sources: https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market ; https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-farmers-market . No exact April instances verified in this pass.
 - Stroud Green Market has a council directory entry and Sunday recurrence in comparator, but exact 2027 dates remain to be confirmed. https://www.islington.gov.uk/business/markets/market-information-for-customers .
+
+## 44. April market extraction — batch 3 (1 December 2026)
+
+Direct indexed Spanish and French April calendar excerpts expose 13 further titles, deduplicated against title-only blocks in sections 42–43. Sources: https://roamldn.com/es/eventos/abril/ ; https://roamldn.com/fr/evenements/avril/ .
+
+- Barking Market
+- Church Street Market
+- Holcombe Market
+- Watney Market
+- Portobello Road Antiques Market
+- South Kensington Farmers' Market
+- Stepney City Farm Farmers Market
+- Stoke Newington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Ealing Farmers' Market
+- Telegraph Hill Market
+
+Cumulative 92 distinct title strings against latest observed 110 headline market listings; arithmetic difference 18, not verified missing unique records. April remains P. The live accessible page find function did not expose the recurring Horniman card, but the indexed Spanish excerpt explicitly did; note difference between indexed and live accessible snapshots. Searches for Beckenham Place Park and Walthamstow Farmers' Market did not establish direct April cards in this batch.
+
+- Ealing Farmers' Market: official individual operator page explicitly confirms return to Leeland Road, Saturdays 09:00–13:00, W13 9HH; supersedes comparator's temporary Avenue address. https://www.lfm.org.uk/markets/ealing/ .
+- Barking Market: comparator, NMTF and AccessAble agree Mon/Tue/Thu/Fri/Sat; Redbridge Council directory says Mon–Sat 09:00–17:00. Wednesday remains disputed; prefer direct current operating authority when available, no individual April dates confirmed. https://www.nmtf.co.uk/market-near-me/barking-outdoor-market ; https://www.accessable.co.uk/london-borough-of-barking-dagenham/london-borough-of-barking-dagenham/access-guides/barking-market ; https://www.redbridge.gov.uk/discover/directory/barking-market/ .
+- LFM operator directory confirms Highbury Fields Sunday 10:00–14:00, Islington Sunday 10:00–14:00 and South Kensington Saturday 09:00–14:00, as recurring schedules rather than individually confirmed April dates. https://www.lfm.org.uk/markets-home/ .
+- Matrix status unchanged: 13 P, 24 R, 1 N, 118 pending, 0 fully reconciled out of 156. No production data updated.
