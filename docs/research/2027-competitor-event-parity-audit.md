@@ -1002,3 +1002,22 @@ Source: https://roamldn.com/events/february/ indexed English snapshot (526 event
 - South Woodford Market
 
 All 32 already encountered in January. Comparator prose can be inconsistent with recurrence metadata: Shepherd's Bush Market described Mon–Sat 09–18 but metadata says Monday 11:00; do not ingest automatically. Pollock's Toy Museum Pop-Up January Saturdays 2, 9, 16, 23, 30, 11–16, free, corroborated by https://croydonbid.com/whats-on/category/family/2027-01/?hide_subsequent_recurrences=1 ; February exact sessions still need confirmation. February remains P.
+
+
+## 30. Roam February — third indexed extraction
+
+Source https://roamldn.com/events/february/ (25 November snapshot, 112 markets). Additional explicitly named titles absent from batches 28–29:
+
+- Camden Market
+- Catford Market
+- Stratford Indoor Market
+- Street Food Market at St James's Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- Archway Market
+- Crystal Palace Food Market
+- Lymington Avenue Market
+- North Cross Road Market
+
+Cumulative 69 market titles, arithmetic gap 43. All 11 already encountered in January. Additional separately tracked candidate: Age Exchange Monthly Book Sale, The Bakehouse, 11 Blackheath Village, 6 February 2027, first Saturday except January, April, August and September. Verify with charity; do not add to market denominator until category verified. Pollock's Toy Museum Pop-Up explicitly appears on 6 February, 11–16; organiser confirmation for February pending. Extract also confirms Shepherd's Bush prose and recurrence both Mon–Sat 09–18 in this snapshot; earlier conflicting metadata should not be treated as a current confirmed discrepancy. Apparent neighbourhood labels are unreliable (e.g. Wimbledon Farmers' Market labelled Kensington and Chelsea); derive borough from actual venue. February remains partial.
