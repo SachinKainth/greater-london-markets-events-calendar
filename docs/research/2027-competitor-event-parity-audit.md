@@ -3898,3 +3898,48 @@ Annual and catalogue blobs checked unchanged against section 91. Eight additiona
 - No further Stallday bulk extraction. ExCeL venue calendar reviewed: many trade-only and professional listings remain excluded; previously counted consumer events not duplicated. Long-running Balloon Museum installation remains separate exhibition representation review, not added as hundreds of individual days.
 
 Batch: 8 additional dated identities, 17 published programme-day entries (including provisional programme envelopes and participant-announced Garden Museum). Cumulative 257 missing identities (148 standing, 109 dated), 447 published programme-day entries. No extrapolated recurrence counted. No matrix cells promoted C; production unchanged; no tests/deployment. Next: structured staging ledger design and remaining independently verified organiser schedules, with explicit evidence/readiness flags.
+
+## 107. Return to matrix-first reconciliation: January Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+User requested return to systematic 13 × 12 source-month reconciliation. Section 27 and 90 matrix remains authoritative for discovery statuses (82 P, 24 R, 50 N, zero C); additionally track second-pass cell-level identity denominator, dispositions, date blockers and revisit trigger rather than conflate newly discovered identities with completion. Source snapshot date 1 Dec 2026. A cell can be C only when its complete accessible dated inventory and every relevant record are reconciled; unresolved dates, insufficient source inventory or evidence conflicts prevent C. An R cell with every directory identity mapped is valuable but not C. Existing research counts and production baseline unchanged.
+
+### January — Antiques Fair Map
+
+Reopened https://antiquesfairmap.co.uk/area/london/ : 10 listed series, all labelled not yet confirmed. Reconciled all 10 with sections 91 and 93 and LFM section 26; all absent from actual annual schedule, already counted as missing identities. The directory has no separate January exhaustive dated inventory.
+
+| Comparator record | January disposition | Research ledger / evidence |
+|---|---|---|
+| Wimbledon Homes & Antiques Fair | Explicitly no January edition | Section 91; full organiser 2027 calendar https://sentry.sunburyantiques.com/wimbledon/ gives first date 4 Apr, £3 cash adult, under-16 free |
+| Crook Log Antique & Collectors Fair | 10 Jan 10–16; early trade 09 | Section 91; https://www.haddonevents.co.uk/2027-dates.html; paid at door, exact fee not established by specific Crook Log entry |
+| Hackney Flea Market | 9–10 Jan 10–17; comparator still lists 2026 | Section 91; https://hackneyfleamarket.com/?page=2 |
+| Giant London Flea | 3 Jan 10–17 | Section 91; https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063 corrects 5am typo |
+| Big South London Flea | 16 Jan 10–17; £2 | Section 91; https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568 |
+| Peckham Salvage Yard | 17 Jan 10–17; £2; comparator and organiser calendar incorrectly overlap 16 Jan | Section 91; linked organiser ticket https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639 confirms Sunday; Saturday already Big South, no extra entry |
+| Walthamstow Flea Market | No January date announced; not proven absence of future addition | Section 91; organiser calendar has July/October |
+| Marylebone Farmers' Market | Sundays 10–14; Jan 3/10/17/24/31 expected, holiday exceptions pending | Section 26 and 91; https://www.lfm.org.uk/markets/marylebone/ |
+| Greenwich Market | 27 expected stall days, excluding Jan 4/11/18/25; explicitly closed on those Mondays | Section 93; https://greenwichmarket.london/visit-us/ confirms 10–17:30 including bank holidays, Monday restart 15 Feb |
+| Old Spitalfields Thursday Antiques | Jan 7/14/21/28 expected 08–17, not comparator 08–18 | Section 91 and 93; https://oldspitalfieldsmarket.com/events/antiques-market ; https://oldspitalfieldsmarket.com/journal/our-christmas-2026-new-year-opening-times states normal hours resume after Jan 2 (body has incorrect year labels but heading and weekday sequence are 2026/27) |
+
+Cell result: 10/10 directory identities mapped; six already-counted individual January flea/fair days (Crook 1 + Hackney 2 + Giant 1 + Big South 1 + Peckham 1), two no-January/undated dispositions, three recurring identities. One explicit no-January season (Wimbledon), Walthamstow date unannounced. Recurrence holiday exceptions remain pending for Marylebone. Do not count recurrence expansion in published-day total or claim all dates verified. Retain R; second-pass state identity-reconciled/date-blocked. Revisit on operator holiday announcement, and near January opening for newly announced dates. Pricing and time corrections do not increment ledger totals.
+
+### January — London Farmers' Markets
+
+Reopened current operator directory https://www.lfm.org.uk/markets-home/ : exactly 19 identities still present. Cross-match complete against section 26 and missing ledger section 91. The year-specific holiday notice returned by search (https://www.lfm.org.uk/news/market-opening-times-over-christmas-new-year/) refers to December 2025, confirmed by weekday/date combinations; do not apply it to 2026/27. Other December News refers to January 2025. No 2026/27 holiday programme located in current searches.
+
+| Normal January rule | Matched identities | Candidate Jan dates (not individually confirmed) | Candidate occurrence count |
+|---|---|---|---:|
+| Saturday | Balham, Ealing, Notting Hill, Parliament Hill, Pimlico Road, South Kensington, Twickenham, West Hampstead, Wimbledon | 2, 9, 16, 23, 30 | 45 |
+| Sunday | Blackheath, Highbury Fields, High Street Kensington, Islington, Marylebone, Queens Park, Walthamstow | 3, 10, 17, 24, 31 | 35 |
+| Wednesday | Swiss Cottage, Bloomsbury Lunch | 6, 13, 20, 27 | 8 |
+| Thursday | Westminster Bridge Lunch, Bloomsbury Lunch | 7, 14, 21, 28 | 8 |
+
+19/19 identities mapped (Bloomsbury occurs in two weekday groups); 96 projected rule occurrences before holiday exclusions. These are arithmetic candidates only, not announced events or published-day additions. Ealing current main directory gives Leeland Road W13 9HH; some old producer-page navigation gives The Avenue, so use current operator market location and verify before staging. No price presumed from market category. Cell R retained, second-pass state identity-reconciled/date-blocked. Revisit when operator publishes festive reopening schedule. Do not recount Marylebone across both sources.
+
+### Matrix-first tracking
+
+| Cell | Discovery status | Second-pass source identity mapping | Blocker | Next |
+|---|---|---|---|---|
+| Antiques Fair Map Jan | R | 10/10 | Recurring holiday schedule, unannounced editions | Recheck holiday and newly announced dates |
+| London Farmers' Markets Jan | R | 19/19 | 2026/27 holiday/reopening schedule not located | Recheck operator festive notice |
+
+2/156 cells have explicit second-pass identity reconciliation records; 29 source identity references, 28 distinct identities after Marylebone overlap. 0/156 C. Continue January Roam LDN (112 distinct titles vs 124 headline, denominator discrepancy) and other January comparator cells, with source-specific denominators and explicit blocked states. No new identities or published days: cumulative 257 (148 standing,109 dated), 447 published programme days. No production changes, tests or deployment.
