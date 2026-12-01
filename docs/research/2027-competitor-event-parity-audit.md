@@ -812,3 +812,25 @@ Primary sources:
 ### 22.4 Scope of this supplemental pass
 
 The Judy's six events and Jubilee Market are additional market coverage leads, not part of the 13-site competitor count and not included in the 113-title Roam January sample. The Decorative Fair is an antiques fair, not a market; it remains a separate fair-type event. The Eltham Producers' Market recurrence is primary-verified, but Roam's “first of month” description conflicts with the council's second/fourth-Saturday schedule and needs correction.
+
+
+## 24. Baseline title-match count correction (1 December 2026)
+
+The earlier running totals (113 titles / 81 exact matches / 32 no-hits) were overstated because the same title, **Pimlico Road Farmers' Market**, appeared twice in the extraction tables, and later research additions were inadvertently included when some exact-title comparisons were repeated. The baseline comparison must be made against the benchmark document as it stood before the Roam audit additions, not against the now-expanded document.
+
+After de-duplicating title strings and comparing them against that frozen baseline:
+
+| Measure | Corrected result |
+|---|---:|
+| Distinct Roam January title strings surfaced in indexed extracts | 112 |
+| Exact-title matches in the pre-audit benchmark document | 77 |
+| No exact-title matches in the pre-audit benchmark document | 35 |
+| Roam January headline category count | 124 |
+| Unreconciled difference between headline count and distinct title sample | 12 |
+
+The 35 baseline no-hit titles are:
+Alfies Antiques Market; Brixton Village; Camden Passage Market; Deal Porter Square Market; Holcombe Market; Kelland Road Market; Roman Road Square Market; Shepherd's Bush Market; Southbank Centre Winter Market 2026; Street Food Market at St James's Piccadilly; Strutton Ground Market; Portobello Green Vintage Market; Portobello Road Antiques Market; Spitalfields Thursday Antiques Market; Petticoat Lane Street Food, Wentworth Street; The Mall Wood Green Market Hall; Lymington Avenue Market; Notting Hill Farmers' Market; Stepney City Farm Farmers Market; West Green Market; Wimbledon Farmers' Market; Woodgrange Market; The Latin American Market at Liverpool Grove; Queens Park Farmers' Market; Victoria Park Market; Walthamstow Sunday Market; Alexandra Palace Farmers' Market; Highbury Fields Farmers' Market; Lower Stable Street Market; Blackheath Farmers' Market; Food and Farmers Market at Beckenham Place Park; Bloomsbury Lunch Farmers' Market; King's Cross Winter Market; Indoor and Outdoor Winter Market (Cygnet Square / Thamesmead); South Woodford Market.
+
+Important: many of these baseline no-hits have since been added to the expanded research document with primary-source evidence. That is the intended outcome of the gap audit; it does not change the baseline match calculation. Some are aliases/sub-markets rather than wholly new venues (for example the Southbank 2026-suffixed listing), and Lower Stable Street is a false-positive January range. The 112 count is title-level de-duplicated; it is not 112 fully verified market identities or sessions.
+
+The 12-record difference from Roam's 124 headline remains unresolved. It must be closed by identifying the remaining records or explaining the source's counting unit; do not assume all 12 are missing unique market titles.
