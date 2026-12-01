@@ -3,8 +3,85 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-01",
+    "eventId": "hydeParkWinterWonderland",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "eventId": "leicesterSquareChristmasMarket"
+  },
+  {
+    "date": "2027-01-01",
+    "eventId": "trafalgarChristmasMarket"
+  },
+  {
+    "date": "2027-01-01",
+    "eventId": "winterByRiver",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-01",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-01",
+    "eventId": "londonParade",
+    "overrides": {
+      "time": "From 13:00"
+    }
+  },
+  {
     "date": "2027-01-02",
     "eventId": "myddletonRoadMarket"
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "hydeParkWinterWonderland",
+    "overrides": {
+      "time": "10:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "kingsCrossWinterMarket",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "kingstonChristmasMarket"
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "leicesterSquareChristmasMarket"
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "trafalgarChristmasMarket"
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "winterByRiver",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "southbankWinterMarket",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-02",
+    "eventId": "southbankWinterLight"
   },
   {
     "date": "2027-01-03",
@@ -12,6 +89,63 @@ const individualEvents = [
     "overrides": {
       "link": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
     }
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "hydeParkWinterWonderland",
+    "overrides": {
+      "time": "10:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "kingsCrossWinterMarket",
+    "overrides": {
+      "time": "11:00–22:00"
+    }
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "kingstonChristmasMarket"
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "leicesterSquareChristmasMarket"
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "trafalgarChristmasMarket"
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "winterByRiver",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-01-03",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-04",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-05",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-06",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-07",
+    "eventId": "southbankWinterLight"
+  },
+  {
+    "date": "2027-01-08",
+    "eventId": "southbankWinterLight"
   },
   {
     "date": "2027-01-09",
@@ -23,6 +157,17 @@ const individualEvents = [
     "overrides": {
       "time": "09:30–17:30"
     }
+  },
+  {
+    "date": "2027-01-09",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-01-09",
+    "eventId": "southbankWinterLight"
   },
   {
     "date": "2027-01-10",
@@ -39,6 +184,17 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-10",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-01-10",
+    "eventId": "southbankWinterLight"
+  },
+  {
     "date": "2027-01-16",
     "eventId": "judysMarylebone",
     "overrides": {
@@ -51,11 +207,25 @@ const individualEvents = [
     "eventId": "oldMaryleboneWeddingShowcase"
   },
   {
+    "date": "2027-01-16",
+    "eventId": "bigSouthLondonFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-01-17",
     "eventId": "judysEastLondon",
     "overrides": {
       "time": "11:00–15:30",
       "link": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891"
+    }
+  },
+  {
+    "date": "2027-01-17",
+    "eventId": "peckhamSalvageYard",
+    "overrides": {
+      "time": "10:00–17:00"
     }
   },
   {
@@ -340,6 +510,13 @@ const individualEvents = [
     "eventId": "hampsteadRegentsWeddingFair"
   },
   {
+    "date": "2027-01-31",
+    "eventId": "asianaBridalShow",
+    "overrides": {
+      "time": "10:00–19:00"
+    }
+  },
+  {
     "date": "2027-02-04",
     "eventId": "openArtShow"
   },
@@ -414,11 +591,25 @@ const individualEvents = [
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-02-13",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-02-14",
     "eventId": "judysBattersea",
     "overrides": {
       "time": "10:30–15:30",
       "link": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec"
+    }
+  },
+  {
+    "date": "2027-02-14",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
     }
   },
   {
@@ -502,8 +693,22 @@ const individualEvents = [
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-03-13",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-03-14",
     "eventId": "vipRecordRussellSquare"
+  },
+  {
+    "date": "2027-03-14",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-03-18",
@@ -565,6 +770,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-03",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-04-04",
     "eventId": "londonFilmFair",
     "overrides": {
@@ -577,11 +789,32 @@ const individualEvents = [
     "eventId": "myddletonRoadMarket"
   },
   {
+    "date": "2027-04-04",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-10",
+    "eventId": "bigSouthLondonFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-04-11",
     "eventId": "judysCrouchEnd",
     "overrides": {
       "time": "10:30–15:30",
       "link": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a"
+    }
+  },
+  {
+    "date": "2027-04-11",
+    "eventId": "peckhamSalvageYard",
+    "overrides": {
+      "time": "10:00–17:00"
     }
   },
   {
@@ -606,6 +839,13 @@ const individualEvents = [
     "overrides": {
       "location": "Corner Corner, Canada Water, London",
       "time": "11:00–16:00"
+    }
+  },
+  {
+    "date": "2027-05-01",
+    "eventId": "underFlyoverFlea",
+    "overrides": {
+      "time": "10:00–17:00"
     }
   },
   {
@@ -653,6 +893,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-08",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-05-09",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -667,6 +914,13 @@ const individualEvents = [
   {
     "date": "2027-05-09",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-05-09",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-05-11",
@@ -763,12 +1017,40 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-06",
+    "eventId": "drumshedsFlea",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
+  },
+  {
     "date": "2027-06-12",
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-06-12",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-06-13",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-06-13",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-06-19",
+    "eventId": "underFlyoverFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-06-20",
@@ -836,6 +1118,27 @@ const individualEvents = [
     "eventId": "adamsAntiques"
   },
   {
+    "date": "2027-07-10",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-07-11",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-07-18",
+    "eventId": "walthamstowFlea",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-07-24",
     "eventId": "ealingRecordFair"
   },
@@ -848,12 +1151,33 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-07",
+    "eventId": "underFlyoverFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-08-08",
     "eventId": "londonComicMart"
   },
   {
     "date": "2027-08-21",
     "eventId": "ealingRecordFair"
+  },
+  {
+    "date": "2027-08-28",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-08-29",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-09-04",
@@ -879,12 +1203,33 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-11",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-09-12",
     "eventId": "adamsAntiques"
   },
   {
+    "date": "2027-09-12",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-09-18",
     "eventId": "ealingRecordFair"
+  },
+  {
+    "date": "2027-09-18",
+    "eventId": "underFlyoverFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-09-23",
@@ -901,6 +1246,13 @@ const individualEvents = [
   {
     "date": "2027-09-26",
     "eventId": "britishArtFair"
+  },
+  {
+    "date": "2027-09-26",
+    "eventId": "drumshedsFlea",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
   },
   {
     "date": "2027-09-28",
@@ -953,6 +1305,13 @@ const individualEvents = [
     "eventId": "crookLogAntiques"
   },
   {
+    "date": "2027-10-03",
+    "eventId": "walthamstowFlea",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-10-13",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -985,6 +1344,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-16",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-10-17",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -993,8 +1359,29 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-17",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-10-23",
+    "eventId": "bigSouthLondonFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-10-24",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-10-24",
+    "eventId": "peckhamSalvageYard",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-10-30",
@@ -1072,6 +1459,20 @@ const individualEvents = [
     "eventId": "localMakers",
     "overrides": {
       "location": "Christchurch Hall, Wanstead, London"
+    }
+  },
+  {
+    "date": "2027-11-27",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-11-28",
+    "eventId": "hackneyFlea",
+    "overrides": {
+      "time": "10:00–17:00"
     }
   },
   {

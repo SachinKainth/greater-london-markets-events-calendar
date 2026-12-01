@@ -19,6 +19,22 @@ const datesBetween = (first, last) => {
 // every individually announced 2027 date, so an accidental omission or extra
 // date in calendar.js fails the test rather than merely changing a total.
 const expectedDatesByEventId = {
+  hackneyFlea: ["2027-01-09","2027-01-10","2027-02-13","2027-02-14","2027-03-13","2027-03-14","2027-04-03","2027-04-04","2027-05-08","2027-05-09","2027-06-12","2027-06-13","2027-07-10","2027-07-11","2027-08-28","2027-08-29","2027-09-11","2027-09-12","2027-10-16","2027-10-17","2027-11-27","2027-11-28"],
+  bigSouthLondonFlea: ["2027-01-16","2027-04-10","2027-10-23"],
+  peckhamSalvageYard: ["2027-01-17","2027-04-11","2027-10-24"],
+  drumshedsFlea: ["2027-06-06","2027-09-26"],
+  underFlyoverFlea: ["2027-05-01","2027-06-19","2027-08-07","2027-09-18"],
+  walthamstowFlea: ["2027-07-18","2027-10-03"],
+  hydeParkWinterWonderland: ["2027-01-01","2027-01-02","2027-01-03"],
+  kingsCrossWinterMarket: ["2027-01-02","2027-01-03"],
+  kingstonChristmasMarket: ["2027-01-02","2027-01-03"],
+  leicesterSquareChristmasMarket: ["2027-01-01","2027-01-02","2027-01-03"],
+  trafalgarChristmasMarket: ["2027-01-01","2027-01-02","2027-01-03"],
+  winterByRiver: ["2027-01-01","2027-01-02","2027-01-03"],
+  southbankWinterMarket: ["2027-01-02"],
+  southbankWinterLight: ["2027-01-01","2027-01-02","2027-01-03","2027-01-04","2027-01-05","2027-01-06","2027-01-07","2027-01-08","2027-01-09","2027-01-10"],
+  asianaBridalShow: ["2027-01-31"],
+  londonParade: ["2027-01-01"],
   goEastVintage: ["2027-01-23"],
   myddletonRoadMarket: ["2027-01-02","2027-02-07","2027-03-07","2027-04-04","2027-05-02"],
   saladDaysSampleSale: ["2027-01-30","2027-01-31"],
@@ -96,7 +112,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(184);
+    expect(calendarData.individualEvents).toHaveLength(249);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
