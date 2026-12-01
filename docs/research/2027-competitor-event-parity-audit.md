@@ -5012,3 +5012,43 @@ The indoor Saturday programme is independently discovered from the community cen
 ### Matrix checkpoint
 
 Stallday February remains P. Targeted identity and date checks completed, not full monthly source extraction; annual 441-row inventory is not a February denominator. Three new standing identities, no additional published programme days. Cumulative 288 missing core identities (156 standing, 132 dated), 506 published missing programme days. First-pass investigations 156/156 (82 P, 24 R, 50 N); explicit second-pass records 20/156 (January 13/13, February 7/13); zero fully reconciled cells. Licensing and incomplete monthly identity/session evidence remain blockers. No production changes, application tests or deployment. Next: What's Going On February.
+
+## 125. Matrix-first: What's Going On February 2027 (1 December 2026)
+
+Newly located public month-specific route https://whatsgoingon.london/browse/events/february reports 3,217 events across 65 pages, with first page mixing recurring shows, tours, activities, talks and market misclassifications. This resolves the earlier absence of a month route, not a full extraction. Counts are snapshot-specific source listings, not distinct event identities. The all-date markets category https://whatsgoingon.london/browse/events/markets now reports 180 events (previously 192), and still exposes only short-range date controls and a rolling December-heavy sample. Do not conflate those two denominators. Targeted indexed category and individual event searches completed; direct search of event path encountered robots restriction. No bypass attempted.
+
+### Targeted identity crosswalk
+
+| Comparator title | February disposition | Evidence |
+|---|---|---|
+| Listed Property Show | Existing listed-property, 5–6 Feb | Section 78/97, venue https://www.olympia.co.uk/events/the-listed-property-show |
+| Groundwork Flower Market | Existing groundwork-flower, 13–14 Feb | Organiser https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872 ; comparator https://whatsgoingon.london/events/s/ea554aa0 |
+| Calthorpe's Flea Market | Existing standing series, 21 Feb comparator date | https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market confirms third Sunday rule; specific date not independently published in retrieved primary text; £15 is seller pitch, not entry |
+| Islington Farmers' Market | Existing LFM identity | https://whatsgoingon.london/events/s/6c300d36 ; previous venue discrepancy retained |
+| Walthamstow Farmers' Market | Existing LFM identity | https://whatsgoingon.london/events/s/0de1e8d8 |
+| Twickenham Farmers' Market | Existing LFM identity | https://whatsgoingon.london/events/s/6201f9b6 |
+| Bloomsbury Lunch Market | Existing LFM identity | https://whatsgoingon.london/events/s/366bdfcf ; two weekday formats, no duplicate identity |
+| Loraine Estate Farmers' Market | Resident-restricted; excluded from general-public scope | https://whatsgoingon.london/events/s/d8c0897b |
+| Aspen Winter Village | Seasonal hotel dining offer, not independently evidenced public market | https://whatsgoingon.london/events/s/9dc05cb6 ; ends 15 Feb per comparator |
+| Wedding Fayre | Extended musical, not market | https://whatsgoingon.london/events/s/ee25152d ; actual Hornchurch run per section 76 |
+| Aakash Mehta: The Wedding Show | Extended comedy, not wedding fair | https://whatsgoingon.london/events/s/525e748d ; 19 Feb comparator |
+| Staines Card Market | Outside Greater London | https://whatsgoingon.london/events/s/6f3daa41 ; Eclipse Leisure Centre, Staines, Surrey |
+| Bridal Trunk Show | Outside Greater London | https://whatsgoingon.london/events/s/07bb6bda ; Fairmont Windsor Park |
+| The Big Bet: Prediction Markets and the Future of Democracy | Talk, not craft market | February month page, 1 Feb |
+| Tudor Barn Wedding Showcase Evening | Newly counted dated core identity, 24 Feb | https://whatsgoingon.london/events/s/6c9d8e97 ; venue directs visitors to Skiddle, indexed primary ticket listing now corroborates date and times |
+| London Anime & Gaming Con | Newly counted annual specialist convention identity | https://whatsgoingon.london/events/s/e238803e ; organiser dates below |
+
+Greenwich craft-market borough page https://whatsgoingon.london/browse/events/craft-market/greenwich currently exposes three entries, two December and one February (Tudor Barn); all three dispositioned for February. This is a bounded snapshot, not citywide category coverage. The older indexed Royal Blackheath Golf Club wedding fair is absent in current snapshot; no February date inferred.
+
+### New core dated ledger identities
+
+| Ledger key | Identity | Borough | Venue | 2027 dates | Days | Admission evidence | Primary |
+|---|---|---|---|---|---:|---|---|
+| tudor-barn-eltham-showcase | Tudor Barn Wedding Showcase Evening | Greenwich | Tudor Barn Eltham, Well Hall Road SE9 6SZ | 24 Feb 18–21 | 1 | 18+; comparator 10p differs from secondary £1.10 including fee; exact all-in ticket price held | https://www.tudorbarneltham.com/viewings ; https://www.skiddle.com/exhibitions/London/ |
+| london-anime-gaming-con | London Anime & Gaming Con | Hammersmith and Fulham | Novotel London West, Shortlands W6 8DR | 19–21 Feb and 27–29 Aug | 6 | Winter Friday/Sunday from £20, Saturday £27, three-day £45; early entry +£6, VIP +£15; accompanied under-16s; child free-entry boundary conflicting on ticket page, confirm age eight eligibility | https://winter.londonanimecon.com/tickets ; https://summer.londonanimecon.com/tickets ; https://www.animeleague.com/our-events/ |
+
+Tudor Barn's official website links to Skiddle as ticket partner; indexed Skiddle exhibitions page explicitly publishes 24 February 2027, 18–21, with venue and suppliers. Direct ticket venue page still omits individual card; retain indexed primary ticket provenance and final ticket-price check. Distinct from similarly named venues outside London. London Anime & Gaming Con is consistent with existing public consumer convention scope (MegaCon, MCM). Same organiser and same venue, two seasonal editions of one annual identity. August dates independently verified as a supplemental annual gap, not proof of February comparator membership for August. Winter standard entry 12:30 Friday, 11:30 Sat/Sun per ticket-type detail; summary's 11:30PM is inconsistent, do not copy. Exact daily closing times and summer tariff need session check. Nearby WestSide Card Con at Hazelwood Centre, Sunbury-on-Thames, 6 Feb is outside Greater London (https://www.eventbrite.com/e/westside-card-con-6th-february-2027-tickets-2004703280477); exclude. 
+
+### Checkpoint
+
+What's Going On February remains P: 16 targeted identities dispositioned; newly discovered month page with 3,217 listings provides future pagination lead, not verified inventory. Two new core dated identities, seven published programme days (four February and three August). Cumulative 290 missing identities (156 standing, 134 dated), 513 published missing programme days. First pass 156/156 (82 P, 24 R, 50 N), explicit second-pass records 21/156 (Jan 13/13, Feb 8/13). Zero fully reconciled cells. No production edits, tests or deployment. Next: The LDN Directory February.
