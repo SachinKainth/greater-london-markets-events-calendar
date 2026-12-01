@@ -3503,3 +3503,39 @@ Rechecked annual and catalogue blobs; unchanged from section 91. Compared identi
 - Supplemental operator leads: Severndroog Castle, Lesnes Abbey, Danson House from https://www.theproducersmarkets.co.uk/events ; 2026 dates only, not counted in this batch. Epping Eats is outside Greater London.
 
 Batch: 21 additional missing identities (19 standing/provisional schedules, two dated series), seven published target-year days. Cumulative 116 missing identities (103 standing, 13 dated), 137 published missing day entries, excluding extrapolated recurrences. Counts are identity-ledger totals, not complete Roam parity. No source-month cells promoted to C, no production changes or tests. Next: reconcile remaining Roam title aliases, unresolved Haringey and seasonal January tails, then the independently confirmed dated fair/festival candidates against the actual schedule.
+
+## 96. Remaining market identities, January seasonal tails and dated specialist fairs (1 December 2026)
+
+Compared actual 2027 annual and catalogue blobs with section 91 (unchanged). Deduplicated against counted identities in sections 91–95. Six additional standing market identities:
+
+| Ledger key | Identity | Borough | Location and standing schedule | Primary |
+|---|---|---|---|---|
+| camden-market | Camden Market | Camden | Camden Lock Place NW1 8AF; daily 10–19 estate hours, individual trader hours vary | https://camdenmarket.com/visit-us ; https://camdenmarket.com/faqs/when-are-you-open |
+| brick-lane-street | Brick Lane Sunday Market | Tower Hamlets | Brick Lane E1; Sun 10–15 | https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx |
+| ridley-road-sunday | Ridley Road Sunday Collective | Hackney | Ridley Road; Sun 10–16 | https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays |
+| seven-sisters | Seven Sisters Market | Haringey | 245–253 High Road N15 5BT; Mon–Sat 09–20; Sun/bank holidays 10–16 | https://sevensisters.market/visit-us/ |
+| maida-hill | Maida Hill Market | Westminster | Maida Hill W9; Fri/Sat 08–18 according to 1 May 2026 council page; redevelopment context, check actual trader participation | https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9 |
+| jubilee-covent-garden | Jubilee Market | Westminster | Jubilee Hall, Covent Garden; Mon antiques 05–17, Tue–Fri general 10:30–19, Sat/Sun arts and crafts 10–18 | https://jubileemarket.co.uk/ |
+
+Jubilee is a supplementary primary lead (not proven Roam January membership). Seven Sisters operator explicitly groups two connected indoor/outdoor areas as one market; distinguish current operation from historic closed market building. Camden estate hours differ from most individual stall hours (FAQ 10–18); do not count Hawley Wharf or its food hall automatically as independent Roam events. Brick Lane street market is distinct from Truman Brewery's indoor vintage and food markets. Ridley Sunday Collective is an explicitly named programme distinct from Mon–Sat Ridley previously counted. Maida Hill's latest council page explicitly identifies operating days, not just licensing application days; older Mon–Sat evidence is superseded provisionally. Holcombe and Wood Green indoor market current visitor schedule not established in this pass; Lymington Avenue 2027 restart remains unconfirmed. Keep these uncounted unresolved leads. Lower Stable Street January range not supported by operator; no January sessions added.
+
+### Ten additional dated market/fair identities
+
+| Ledger key | Identity | Borough | Published 2027 dates / hours | Source |
+|---|---|---|---|---|
+| kings-cross-winter | King's Cross Winter Market | Camden | 2–3 Jan, 11–22; closed 1 Jan | https://www.kingscross.co.uk/event/kings-cross-winter-market |
+| southbank-winter | Southbank Centre Winter Market | Lambeth | 2 Jan only, stalls 11–22; bars until 23 | https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047 |
+| kingston-christmas | Kingston Christmas Market | Kingston upon Thames | Published season through 3 Jan; 2–3 Jan counted as range days, 1 Jan held pending daily closure check; hours pending | https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/ ; https://kingstonuponthames.info/christmas |
+| judys-marylebone | Judy's Marylebone Market | Westminster | 16 Jan 10:30–15:30, St Cyprian's Church NW1 6AX | https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3 |
+| judys-east-london | Judy's East London | Tower Hamlets | 17 Jan 11–15:30, Art Pavilion, Mile End Park E3 4QY | https://judysvintagefair.com/calendar?filter_location=London |
+| judys-hampstead | Judy's Hampstead Market | Barnet | 23 Jan 10:30–15:30, St Jude's on the Hill NW11 7AH | https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037 |
+| judys-hyde-park | Judy's Hyde Park Market | Westminster | 29 Jan Twilight 18–21:30; 30 Jan regular 10:30–15:30, St John's Church W2 2QD | https://judysvintagefair.com/venues/st-johns-church-hyde-park ; https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743 |
+| judys-crouch-end | Judy's Crouch End Market | Haringey | 31 Jan 10:30–15:30, Hornsey Town Hall N8 9JJ | https://judysvintagefair.com/calendar?filter_location=London |
+| hampton-court-food | Hampton Court Palace Food Festival | Richmond upon Thames | 28–30 Aug, daily times pending | https://www.hrp.org.uk/travel-trade/fanfare-newsletter/ |
+| hampton-court-festive | Hampton Court Palace Festive Fayre | Richmond upon Thames | 3–5 and 10–12 Dec, daily times pending | https://www.hrp.org.uk/travel-trade/fanfare-newsletter/ |
+
+Southbank detailed closure notice explicitly states closed 1 Jan and from 3 Jan onwards, overriding headline season and older sections 15–16 which inferred 3 Jan trading. Kingston seasonal range is established but Jan 1 closure/individual hours not confirmed; the All Saints Church extension ended 24 Dec 2026, not part of January tail. Judy's Hampstead individual live detail and ticket link are present despite its omission from the current summary calendar; recheck before release. Hyde Park Twilight and daytime event are grouped as one series with separate session formats and tickets; six Judy's days across five venue series. Outside-London Bristol/Brighton editions excluded; filter_location=London page still includes these. HRP trade newsletter explicitly announces 2027 dates; public ticket details and opening hours pending, do not reuse 2026 visitor page. Palace proper is within Richmond upon Thames; postal address East Molesey is not sufficient alone for borough metadata.
+
+### Counts and next steps
+
+Six additional standing identities and ten dated identities: 16 added, cumulative 132 missing identities (109 standing, 23 dated). Published missing day entries: previous 137 plus 20 (winter market tails 5 including two Kingston range days, Judy's 6, Hampton Court fairs 9) = 157. This is a published-day ledger, not 157 independently verified daily openings. No extrapolated weekly days included. Some entries require final admission/hour/session checks. No production changes or tests, no source-month cell promoted to C. Next: compare prior primary-confirmed core fairs and festivals from sections 77–86 with actual data, distinguish existing covered series from missing and partial, then undertake remaining Stallday-led independent verification within licensing limits.
