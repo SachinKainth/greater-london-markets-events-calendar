@@ -5452,3 +5452,43 @@ Clapham Common winter funfair through 3 Jan also appears in proposed schedule; h
 ### Matrix checkpoint
 
 London Travel Geek March remains P. Major-events heading 33/33 scope-classified, monthly guide themes and conventions checked, six exhibition openings dispositioned; evening-pick panel sampled only, not complete. Seven proposed spring fair leads retained; no new confirmed core identities or programme days. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 30/156 (Jan 13/13, Feb 13/13, Mar 4/13); zero fully reconciled cells. Cumulative 295 missing core identities (157 standing, 138 dated), 535 published missing programme days. No production edits, application tests or deployment. Next: Visit London March.
+
+## 134. Matrix-first: Visit London March 2027 (1 December 2026)
+
+Reviewed the 14 main recommendations of https://www.visitlondon.com/things-to-do/london-by-month/march (dated 29 October 2026), the special-events calendar and targeted Easter follow-up. This is a bounded editorial guide, not an all-site March denominator.
+
+| # | Recommendation | Disposition |
+|---:|---|---|
+| 1 | The Notebook | Extended theatre, comparator run 10 Mar–11 Dec; individual performances unverified |
+| 2 | Mother's Day afternoon tea bus | Routine commercial tour; Mother's Day is a calendar theme |
+| 3 | Pirates of the Caribbean | Existing extended programme; comparator 11 Mar–25 Apr stale relative to primary evidence in section 127 |
+| 4 | Easter weekend | Calendar theme; 26–29 Mar inclusive, not 26–28 Mar as the guide's introductory bullet claims. Individual programme below |
+| 5 | Legally Blonde | Extended theatre, comparator 22 Mar–22 May; individual performances unverified |
+| 6 | Kew Gardens and Orchid Festival | Routine garden visit separate from existing orchid festival through 14 Mar |
+| 7 | St Patrick's Day | Existing festival identity, 14 Mar; distinguish from actual calendar holiday 17 Mar |
+| 8 | Stonehenge | Outside Greater London |
+| 9 | Hop-on hop-off bus | Routine tour |
+| 10 | International Women's Day | Calendar theme; WOW festival newly counted below |
+| 11 | Affordable Art Fair Battersea | Existing production 3–7 Mar; guide still says TBC, organiser evidence in section 133 supersedes it |
+| 12 | BFI Flare | Newly counted festival; guide says dates TBC, primary confirms below |
+| 13 | Parks and green spaces | Routine attractions; individual dated programmes separate |
+| 14 | Alexandra Palace roof walk | Routine ticketed attraction |
+
+Three additional suggestions (Paddington Bear Experience, FRAMELESS and London Transport Museum) are routine attractions rather than new dated core identities. Head of the River Race date now verified by https://www.horr.co.uk/wordpress/ : Saturday 20 Mar 2027 at 14:45; separate extended sporting event, not a core festival/market count. Do not import the invitation-only December 2026 centenary race information as March details.
+
+### New core dated identities
+
+| Ledger key | Identity | Borough | Venue | Published dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| wow-london-festival | WOW London Festival (Women of the World) | Lambeth | Southbank Centre, Belvedere Road SE1 8XX | 5–7 Mar | 3 | Mixed free and ticketed; individual tariffs pending | https://www.southbankcentre.co.uk/events/wow-london-festival/ ; https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/ |
+| bfi-flare | BFI Flare: London LGBTQIA+ Film Festival | Lambeth | BFI Southbank, Belvedere Road | 17–28 Mar | 12 | Ticketed screenings, 2027 ticket prices and detailed programme pending | https://www.bfi.org.uk/bfi-festivals ; https://whatson.bfi.org.uk/flare/Online/ |
+
+Both direct comparator leads, absent from the counted ledger and unchanged 2027 annual schedule/catalogue blobs (section 91). WOW venue currently lists day passes starting 10:00 each day, individual talks and workshops, and a free Friday evening performance; count one festival and three days, not separate child event identities. BFI's newer official festival page and booking page body explicitly confirm 2027 dates despite old 2026 page title and older submissions announcement saying TBC; do not import 2026 screenings, ticket tariffs or eligibility as 2027 programme. Count published festival envelope rather than independently verified individual screenings.
+
+### Supplemental Easter family programme
+
+Capel Manor Gardens Easter Egg-Stravaganza, Enfield EN1 4RQ, independently located through targeted Easter research: venue https://www.capelmanorgardens.co.uk/event/easter-egg-stravaganza-2/ confirms 26–29 Mar 2027, 10–16 daily, last admission 14:00, seasonal trail and family activities. Tickets coming soon, price and full activity schedule pending. Retain as separate extended seasonal attraction/activity record for consistency with previous attraction trails; not a new core festival count and not established as named Visit London membership. The linked Easter guide has a stale 2026 headline alongside 2027 holiday dates; no assumption that each historical hunt or attraction offer recurs. Full linked guide and individual Easter programmes not reconciled.
+
+### Matrix checkpoint
+
+Visit London March remains P. Main editorial recommendations 14/14 dispositioned; three further routine suggestions scoped; targeted Easter and primary festival checks completed, not full linked-guide inventory. Two new dated core identities, 15 published programme days, plus separate seasonal and sporting records. First pass 156/156 (83 P, 24 R, 49 N); explicit second-pass investigations 31/156 (Jan 13/13, Feb 13/13, Mar 5/13); zero fully reconciled cells. Cumulative 297 missing core identities (157 standing, 140 dated), 550 published missing programme days. No production edits, application tests or deployment. Next: Time Out London March.
