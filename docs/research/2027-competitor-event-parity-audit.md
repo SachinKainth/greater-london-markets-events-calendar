@@ -2020,3 +2020,50 @@ October English indexed snapshot reports 332 total events / 108 markets; older S
 October P at 15/108 title strings, arithmetic difference 93. No individual October dates independently verified. Chelsea History Festival comparator card explicitly labels 1–4 October 2027 as usual dates derived from 2026; retain provisional lead, not confirmed date: https://roamldn.com/events/chelsea-history-festival/ .
 
 Matrix now 19 P, 24 R, 1 N, 112 pending, 0 C; 44/156 investigated to some degree. Production data unchanged.
+
+## 64. September market extraction — batch 4 and checkpoint (1 December 2026)
+
+The French indexed September page explicitly exposes Brick Lane, Columbia Road, Alexandra Palace and Blackheath; Spanish indexed excerpts expose Tufnell Park, Twickenham, West Green and West Hampstead; English indexed excerpts expose Bermondsey Antiques and The Blue Market. Sources: https://roamldn.com/fr/evenements/septembre/ ; https://roamldn.com/es/eventos/septiembre/ ; https://roamldn.com/events/september/ . Deduplicated against sections 61–63.
+
+- Brick Lane Market
+- Columbia Road Flower Market
+- Alexandra Palace Farmers’ Market
+- Blackheath Farmers' Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+- West Green Market
+- West Hampstead Farmers' Market
+- The Blue Market
+
+Cumulative 78/108 title strings, arithmetic difference 30. September remains P. The French live snapshot dated 28 November now reports 328 events / 108 markets / 6 festivals, versus the older English 24 November snapshot of 275 events / 108 markets / 2 festivals. The live accessible day-by-day text omits recurring cards even though older indexed excerpts expose them. Targeted searches for Barking, Lower Marsh, Stratford and Old Spitalfields did not return direct September cards in this pass; retain the gap, not a finding of omission. No individual September market sessions independently confirmed. Other categories remain incompletely audited.
+
+## 65. October market extraction — batch 1 (1 December 2026)
+
+English indexed monthly snapshot dated 28 November reports 332 total events / 108 markets / 3 festivals. Direct named cards in the English indexed results and Spanish October excerpts expose the following 22 title strings (the final three from Spanish): https://roamldn.com/events/october/ ; https://roamldn.com/es/eventos/octubre/ .
+
+- Acton Market
+- Alfies Antiques Market
+- Barking Market
+- Beresford Square Market
+- Bermondsey Antiques Market
+- Berwick Street Market
+- Borough Market
+- Brixton Village
+- Deal Porter Square Market
+- Deptford Market
+- East Street Market
+- Lewisham Market
+- Lower Marsh Market
+- Maida Hill Market
+- Roman Road Square Market
+- Romford Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Stratford Indoor Market
+- Tufnell Park Market
+- Twickenham Farmers' Market
+
+October P at 22/108 title strings; arithmetic difference 86, not verified missing identities. The accessible opened English page still gives the headline count but omits recurring market cards. Chelsea History Festival is shown as 1–4 October with usual dates, not confirmed; retain as provisional. MCM London Comic Con appears in the day grid 24–26 October, requiring reconciliation against existing organiser-backed research before importing. Do not infer dates from the day grid alone. No exact recurring sessions independently verified in this batch.
+
+Matrix now 19 P, 24 R, 1 N, 112 pending, 0 C; 44/156 investigated to some degree. Production event data unchanged.
