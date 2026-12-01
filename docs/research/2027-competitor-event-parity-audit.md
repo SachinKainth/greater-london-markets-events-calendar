@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | — | — | — | — | — | — | — |
+| Roam LDN | P | P | P | P | P | P | — | — | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1507,3 +1507,46 @@ Festival and scope verification:
 - London Wine Fair: Roam's provisional 18–20 May dates conflict with organiser-confirmed 17–19 May 2027 at Olympia. Trade-focused exhibition; exclude from default public-facing scope, retain discrepancy as competitor quality finding. https://roamldn.com/events/london-wine-fair/ ; https://londonwinefair.com/ ; https://londonwinefair.com/faqs/ .
 
 Matrix unchanged: 14 P, 24 R, 1 N, 117 pending, 0 fully reconciled. No production event data changed.
+
+## 48. May market extraction — batch 3 (1 December 2026)
+
+Indexed Spanish, French and English May calendar excerpts directly expose 8 additional titles, deduplicated against the title-only blocks in sections 46–47. Sources: https://roamldn.com/es/eventos/mayo/ ; https://roamldn.com/fr/evenements/mai/ ; https://roamldn.com/events/may/ .
+
+- Alfies Antiques Market
+- Archway Market
+- Balham Farmers' Market
+- Barking Market
+- Kelland Road Market
+- Whitechapel Market
+- West Green Market
+- Wimbledon Farmers' Market
+
+Cumulative 81 distinct title strings against the 109 headline market listings; arithmetic difference 28, not verified missing unique records. Live French page FAQ also reports 481/109, agreeing with newer Spanish headline. Live page find for Wimbledon, Whitecross Street, Beckenham food market and Spitalfields Vinyl does not expose recurring cards; indexed search explicitly supports Wimbledon but not the other three in this pass. May remains P.
+
+- Kelland Road Market, Plaistow E13: Newham Council explicitly confirms Tue/Thu/Fri/Sat 09:00–18:00, eight pitches. The older council risk assessment described six trading days; current market directory takes precedence. Same page confirms Woodgrange Saturday 10:00–16:00, but no direct May card was established for Woodgrange in this batch. https://www.newham.gov.uk/community-parks-leisure/newham-markets/9 .
+- London Craft Week: Roam lists usual mid-May timing; organiser homepage accessed on this date does not display exact 2027 festival dates. Do not treat secondary provisional 10–16 May dates as primary-confirmed. https://londoncraftweek.com/ .
+- Supplemental specialist event: Future Icons Selects Art & Craft Fair, Shoreditch Tab Centre, 3 Godfrey Place, London E2, 12–15 May 2027. Organiser explicitly announces dates and plans for at least 40 artisans; public visitor hours/admission details pending. The organiser's announcement has one stray 2026 reference but heading and key dates explicitly say 2027. Crafts Council corroborates. Do not count as Roam market title without comparator card. https://www.futureicons.co.uk/blog-1/future-icons-selects-2027 ; https://www.craftscouncil.org.uk/sector-support/opportunities/future-icons-selects-at-london-craft-week-2027 .
+
+## 49. June market extraction — batch 1 (1 December 2026)
+
+Spanish indexed 18 November snapshot reports 291 events / 108 markets. The following 17 market titles are directly exposed by that snapshot: https://roamldn.com/es/eventos/junio/ . English indexed result also reports 291 total events: https://roamldn.com/events/june/ .
+
+- Borough Market
+- Brixton Village
+- Camden Market
+- Catford Market
+- Chapel Market
+- Chrisp Street Market
+- Church Street Market
+- Deal Porter Square Market
+- East Street Market
+- Exmouth Market
+- Greenwich Market
+- Holcombe Market
+- Kelland Road Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Ridley Road Sunday Collective
+- Stroud Green Market
+
+June P at 17 distinct title strings against 108 headline listings; arithmetic difference 91. Snapshot is older than May's newer index; seek newer June denominators before comparing. Recurrence metadata displayed generically as recurring events, so June dates require independent schedule validation. Matrix now 15 P, 24 R, 1 N, 116 pending, 0 fully reconciled: 40/156 investigated to some degree. No production data changed.
