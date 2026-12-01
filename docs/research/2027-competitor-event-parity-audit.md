@@ -6483,3 +6483,161 @@ TRIBE Festival of Hope provisional: https://tribefestival.org/ current homepage 
 ### August batch checkpoint
 
 All 13 targeted August investigations recorded. Jan–Aug 13/13 each, 104/156 (66.7%) second-pass records, 52 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. Four additional dated core identities, eleven published dates (three in August and eight outside August). Cumulative 317 missing core identities (157 standing, 160 dated), 631 published missing programme days. Production annual and catalogue baseline SHAs 53537f658d4518c32e303b178018358bdf6f0e7e and f64a4cbb62917984936c2e5a95540100c288a1fd unchanged and no matching titles for new counted records. No production changes, application tests or deployment. Roam 77/108 observed titles; restricted inventories, provisional events and session-level checks remain. Next: September, all 13 comparators.
+
+## 208–209. Matrix-first: September Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Targeted September batch across all 13 comparators. Current https://antiquesfairmap.co.uk/area/london/ lists the same ten series, and https://www.lfm.org.uk/markets-home/ lists 19; 28 distinct after Marylebone overlap. Reuse established crosswalk.
+
+| Identity | September disposition |
+|---|---|
+| Wimbledon Homes & Antiques Fair | 5 Sep 09:30–14, previously counted annual programme |
+| Crook Log | No September in published four-date programme |
+| Hackney Flea Market | 11–12 Sep 10–17, reconfirmed https://hackneyfleamarket.com/ |
+| Giant London Flea | No September date established |
+| Big South London Flea | September schedule not newly confirmed |
+| Peckham Salvage Yard | September schedule not newly confirmed |
+| Walthamstow Flea | July and October editions, no September date established |
+| Marylebone Farmers' Market | Sundays 5,12,19,26 projected |
+| Greenwich Market | 30 daily openings projected, exceptions unverified |
+| Old Spitalfields Thursday Antiques | 2,9,16,23,30 projected |
+
+Operator reconfirms Under The Flyover Flea 18 Sep 10–17 and Drumsheds Summer Flea 26 Sep 10–16; already counted. LFM projections: four Saturdays × 9 = 36; four Sundays × 7 = 28; five Wednesdays × 2 = 10; five Thursdays × 2 = 10; 84 projected occurrences, not independently published session dates. Both R retained.
+
+## 210. Matrix-first: Roam LDN September 2027
+
+Recomputed 72 prior titles from sections 61–63 and 65, excluding section 64's October list. Indexed https://roamldn.com/events/september/ explicitly exposes Old Spitalfields, Barking, Lower Marsh and Marylebone Farmers' Market; Spanish https://roamldn.com/es/eventos/septiembre/ corroborates Lower Marsh. Older English snapshot 275 total / 108 markets; prior newer Spanish/French 328 total / 108 markets. Four newly exposed titles are existing ledger identities.
+
+| # | Comparator title | Canonical key | Disposition |
+|---:|---|---|---|
+| 1 | Acton Market | acton-general | Existing missing ledger |
+| 2 | Alfies Antiques Market | alfies | Existing missing ledger |
+| 3 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 4 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 5 | Bloomsbury Lunch Farmers' Market | LFM-Bloomsbury-Lunch | Existing missing ledger |
+| 6 | Borough Market | borough-market | Existing missing ledger |
+| 7 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 8 | Camden Market | camden-market | Existing missing ledger |
+| 9 | Camden Passage Market | camden-passage | Existing missing ledger |
+| 10 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 11 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 12 | Romford Market | romford | Existing missing ledger |
+| 13 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 14 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 15 | Archway Market | archway | Existing missing ledger |
+| 16 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 17 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 18 | Brockley Market | brockley | Existing missing ledger |
+| 19 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 20 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 21 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 22 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 23 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 24 | Spitalfields Vinyl Market | spitalfields-vinyl | Existing missing ledger |
+| 25 | Catford Market | catford | Existing missing ledger |
+| 26 | Maida Hill Market | maida-hill | Existing missing ledger |
+| 27 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 28 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 29 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 30 | Queen’s Sunday Market | queens-sunday | Existing missing ledger |
+| 31 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 32 | Church Street Market | church-street | Existing missing ledger |
+| 33 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 34 | Deptford Market | deptford | Existing missing ledger |
+| 35 | East Street Market | east-street | Existing missing ledger |
+| 36 | Exmouth Market | exmouth | Existing missing ledger |
+| 37 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 38 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 39 | Fulham Farmers' Market | fulham-farmers | Existing missing ledger |
+| 40 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 41 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 42 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 43 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 44 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 45 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 46 | Horniman Market | horniman | Existing missing ledger |
+| 47 | Islington Farmers' Market | LFM-Islington | Existing missing ledger |
+| 48 | Victoria Park Market | victoria-park | Existing missing ledger |
+| 49 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 50 | Walthamstow Sunday Market | walthamstow-sunday-social | Existing missing ledger |
+| 51 | Wanstead Market | wanstead | Existing missing ledger |
+| 52 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 53 | Walthamstow Market | walthamstow-traditional | Existing missing ledger |
+| 54 | Watney Market | watney | Existing missing ledger |
+| 55 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 56 | Whitecross Street Market | whitecross | Existing missing ledger |
+| 57 | Wood Street Indoor Market | wood-street-indoor | Existing missing ledger |
+| 58 | Greenwich Market | greenwich | Existing missing ledger |
+| 59 | Holcombe Market | HOLD | Held |
+| 60 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 61 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 62 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 63 | Brick Lane Market | brick-lane-street | Existing missing ledger |
+| 64 | Columbia Road Flower Market | columbia-road-flower | Existing missing ledger |
+| 65 | Alexandra Palace Farmers’ Market | alexandra-palace-farmers | Existing missing ledger |
+| 66 | Blackheath Farmers' Market | LFM-Blackheath | Existing missing ledger |
+| 67 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 68 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 69 | West Green Market | west-green | Existing missing ledger |
+| 70 | West Hampstead Farmers' Market | LFM-West-Hampstead | Existing missing ledger |
+| 71 | The Blue Market | blue-market | Existing missing ledger |
+| 72 | Bermondsey Antiques Market | bermondsey-antiques | Existing missing ledger |
+| 73 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 74 | Barking Market | barking | Existing missing ledger |
+| 75 | Lower Marsh Market | lower-marsh | Existing missing ledger |
+| 76 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+
+76/108 observed titles, arithmetic difference 32, not a verified missing-record count. P retained. London Design Festival 18–26 Sep reconfirmed https://londondesignfestival.com/ ; Black on the Square previously counted. D&D Fan Expo remains separate extended entertainment. Open House provisional date superseded by primary evidence below; Totally Thames exact event dates remain unannounced. 
+
+## 211. Matrix-first: London Travel Geek September 2027
+
+https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-september/ indexed current snippet identifies Heritage Open Days 10–19 Sep, Great River Race 18 Sep and London Design Festival 18–26 Sep; opened snapshot still has 2026 title and text. Do not import previous year's programme. Great River Race organiser https://greatriverrace.org.uk/ explicitly confirms 18 Sep 2027; separate sporting event, no core increment. National Heritage Open Days https://www.heritageopendays.org.uk/ confirms 10–19 Sep national programme; specific Greater London venues/dates not yet established in this pass, no blanket ten-day London programme count. Specialist food guide https://www.londontravelgeek.co.uk/articles/london-food-festivals-2027/ says Meatopia 2027 dates unannounced; no September dates inferred. P retained; no complete month inventory.
+
+## 212. Matrix-first: Visit London September 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/september dated 4 November 2026. Targeted highlights and key dates review, not full linked programme. Black on the Square and LDF already counted. Great River Race now primary-confirmed as above; sporting stream. Totally Thames advertised 1–30 September but organiser https://thamesfestivaltrust.org/artistic-programme/totally-thames/ confirms annual September season and 2027 return without dated sessions; keep provisional exact range. Open House marked TBC by comparator, now confirmed by organiser:
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| open-house-festival | Open House Festival | All 33 London boroughs | Participating buildings and sites | 11–19 Sep 2027 | 9 | Free public programme, some activities require advance booking | https://open-city.org.uk/open-house-festival |
+
+Organiser explicitly confirms dates, programme release early summer and bookings mid-July. One festival identity and nine published envelope days, not nine independently verified sessions or 33 borough-level festival duplicates. Roam's earlier 12–20 Sep provisional window superseded. P retained.
+
+## 213. Matrix-first: Time Out London September 2027
+
+Dedicated https://www.timeout.com/london/london-events-in-september inaccessible. Targeted domain query returned other-month Labyrinth coverage rather than reliable new September core membership. Existing standing and car-boot crosswalks retained. No complete monthly or session inventory. P retained.
+
+## 214. Matrix-first: Stallday September 2027
+
+https://stallday.co.uk/vintage-markets snapshot dated 28 November lists 84 vintage/antiques/flea markets and 42 within the next seven days; not September denominator. Indexed https://stallday.co.uk/london-markets lists Spitalfields Arts Market dates extending to Dec 2027, existing programme; no fresh independent September session verification. No trader data copied. P retained.
+
+## 215. Matrix-first: What's Going On September 2027
+
+https://whatsgoingon.london/browse/events/september displays 282 total records including Markets 1, Community 6, Arts & Culture 17 and Food & Drink 5. Public category filter /browse/events/september?category=markets restricted. No attempt to bypass. Open House prior card https://whatsgoingon.london/events/s/e9c5dab4 still shows last 2026 edition and no announced date, despite new primary schedule. Do not identify it as the single market listing. P retained; no duplicate increment.
+
+## 216. Matrix-first: The LDN Directory September 2027
+
+https://theldndirectory.com/ still displays 74 site-wide live events and loading featured card. Targeted domain search did not return target-month inventory. N retained, not zero events.
+
+## 217. Matrix-first: On In London September 2027
+
+https://www.oninlondon.com/events/festivals retrieved; no Sep text match. Targeted search did not establish a dated September core listing. N retained, no exhaustive all-category search claimed.
+
+## 218. Matrix-first: AskGreaterLondon September 2027
+
+https://www.askgreaterlondon.co.uk/events direct retrieval timed out; indexed result shows current-day December live feed. No September-specific evidence, API not retested. N retained.
+
+## 219. Matrix-first: OnToday Greater London September 2027
+
+Both https://greater-london.ontoday.uk/?category=Shopping+%26+Markets and https://greater-london.ontoday.uk/?category=Shopping+%26+Markets&page=2 retrieved, no Sep 2027 text match. No full month or all-category inventory. N retained.
+
+## 220. Matrix-first: In London Today September 2027
+
+https://www.inlondontoday.com/ December daily snapshot; find September 2027 returns no match. Targeted domain search did not establish September membership. N retained; do not infer from unrelated exhibition sources.
+
+### Supplemental primary checks
+
+Chelsea Arts Festival https://chelseaartsfestival.com/ confirms September 2027 return but no specific dates; hold, no day increment. Decorative Fair https://decorativefair.com/autumn-fair/ reconfirms 28 Sep–3 Oct, already production-covered; Tribal Art London co-located and individual 2027 access not independently verified, no extra count. London Card Show XL https://londoncardshow.co.uk/lcs-xl-info/ and ExCeL confirm 16–18 Apr, already counted section 98; no increment.
+
+### September batch checkpoint
+
+All 13 targeted September second-pass records appended. Jan–Sep 13/13 each; 117/156 (75%) second-pass records, 39 remaining. First pass 156/156; cumulative 86 P, 24 R, 46 N, 0 C unchanged. One additional dated core identity and nine published programme-envelope days: 318 missing core identities (157 standing, 161 dated), 640 published missing programme days. Annual/calendar and catalogue baseline SHAs unchanged from section 91 and neither contains Open House Festival; previous provisional lead not counted. Roam 76/108 observed titles, source restrictions, unannounced programmes and independently confirmed sessions remain outstanding. No production changes, application tests or deployment. Next: October, all 13 comparators.
