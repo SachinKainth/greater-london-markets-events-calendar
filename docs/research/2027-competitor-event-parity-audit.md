@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | — | — | P | — | — | — | — | — | P | P | — |
+| Stallday | P | P | — | P | — | — | — | — | — | P | P | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2359,3 +2359,185 @@ Benchmark substring check: 19 matches, 22 no-hits. Candidate gaps: Black Culture
 - Further identity/schedule checks pending for remaining records. No new exact 2027 dates inferred from generic recurrence.
 
 Cumulative Stallday directory 117/441 records, arithmetic gap 324. Next area Holloway. Stallday January, April, October and November P; other cells pending. Matrix: 22 P, 24 R, 3 N, 107 pending, 0 C; 49/156 investigated to some degree. No production event data changed.
+
+## 72. Stallday directory extraction — batch 4 (1 December 2026)
+
+Direct directory snapshot https://stallday.co.uk/markets lines 93–227, 441 records across 230 areas, lists 86 further directory records across 27 area groups. Record order verified by consecutive listing link numbers 144–255 (including area links); no claim of event-date completeness. Names only for audit comparison. 
+
+### Holloway
+
+- Nags Head Indoor Market
+- Nag's Head Open-Air Weekend Market
+- Nag's Head Open-Air Weekend Market (Sunday car boot)
+- The Junction Market
+
+### Marylebone
+
+- 55 Baker Street Food Market
+- Marylebone Farmers' Market
+- Summer in the Square
+- Swedish Church Christmas Fair
+
+### Pimlico
+
+- Capital Antique Market Pimlico
+- Capital Carboot Sale Pimlico
+- Pimlico Road Farmers' Market
+- Tachbrook Street Market
+
+### Poplar
+
+- Aberfeldy Village Market
+- Billingsgate Market
+- Chrisp Street Market
+- Cotall Street Market
+
+### Stoke Newington
+
+- Princess May Car Boot Sale
+- Stoke Newington Farmers' Market
+- Stoke Newington Makers Market
+- The Assembly Market
+
+### Balham
+
+- Balham Car Boot Sale
+- Balham Farmers' Market
+- Hildreth Street Market
+
+### Battersea
+
+- Battersea Boot
+- Battersea High Street Market
+- Northcote Road Market
+
+### Bloomsbury
+
+- Bloomsbury Lunch Farmers' Market
+- Card Market London
+- Clerkenwell Vintage Fashion Fair
+
+### Canada Water
+
+- Corner Corner
+- Deal Porter Square
+- Salad Days Market at Corner Corner
+
+### Canary Wharf
+
+- Canary Wharf Lunch Market
+- Market Halls Canary Wharf
+- Mercato Metropolitano Wood Wharf
+
+### Colliers Wood
+
+- Abbey Mills Market
+- Merton Abbey Mills Night Market
+- Vintage Market
+
+### Dalston
+
+- Kingsland Market
+- Ridley Road Market
+- Ridley Road Sunday Collective
+
+### Gospel Oak
+
+- Bootyfull Car Boot
+- Parliament Hill Farmers' Market
+- Queen's Crescent Market
+
+### Greenwich
+
+- Cutty Sark Street Food Market
+- Greenwich Market
+- Greenwich Market Antiques & Collectables Market
+
+### Hackney Wick
+
+- Hackney Bridge Kitchens
+- Weekend Flea Market (Hackney Bridge)
+- Wick Wonderland
+
+### Leadenhall
+
+- SoLo Craft Fair at Leadenhall Market
+- The Vintage Furniture & Flea Market at Leadenhall
+- T&T Street Food Market at The Leadenhall Building
+
+### Mayfair
+
+- Grays Antique Market
+- Mayfair Christmas Market
+- Mercato Mayfair
+
+### Notting Hill
+
+- Notting Hill Farmers' Market
+- Open Art Market (Portobello)
+- Portobello Road Market
+
+### Shoreditch
+
+- A TOAST Festive Market
+- BOXPARK Shoreditch
+- Shoreditch Street Food Market (Urban Food Fest)
+
+### St Paul's
+
+- International Food Market Paternoster Square
+- Market Place St Pauls
+- Paternoster Square Christmas Market
+
+### Stratford
+
+- Stratford Indoor Market
+- Stratford Outdoor Market
+- The Grove Market
+
+### Sutton
+
+- Sutton Craft and Farmers Market
+- Sutton Market
+- The Northend Market
+
+### Upton Park
+
+- Queen’s Market
+- Queens Square Market
+- Queen’s Sunday Market
+
+### Wandsworth Town
+
+- Ram Quarter Farmers' Market
+- Southside Shopping Centre market
+- Wandsworth New Acres Duck Pond Market
+
+### Wembley Park
+
+- BOXPARK Wembley
+- London Antiques & Vintage Market at Wembley Park
+- Wembley Park Market
+
+### Wimbledon
+
+- Hartfield Market
+- Monthly Market On The Piazza
+- Wimbledon Christmas Market
+
+### Woolwich
+
+- Beresford Square Market
+- Dial Arch Street Food Pop-ups
+- Royal Arsenal Producers Market
+
+Benchmark substring check: 41 matches, 45 no-hits. Candidate gaps: Nags Head Indoor Market; Nag's Head Open-Air Weekend Market; Nag's Head Open-Air Weekend Market (Sunday car boot); The Junction Market; 55 Baker Street Food Market; Summer in the Square; Capital Antique Market Pimlico; Aberfeldy Village Market; Cotall Street Market; Stoke Newington Makers Market; The Assembly Market; Balham Car Boot Sale; Card Market London; Clerkenwell Vintage Fashion Fair; Salad Days Market at Corner Corner; Canary Wharf Lunch Market; Market Halls Canary Wharf; Mercato Metropolitano Wood Wharf; Abbey Mills Market; Merton Abbey Mills Night Market; Greenwich Market Antiques & Collectables Market; Hackney Bridge Kitchens; Weekend Flea Market (Hackney Bridge); Wick Wonderland; SoLo Craft Fair at Leadenhall Market; The Vintage Furniture & Flea Market at Leadenhall; T&T Street Food Market at The Leadenhall Building; Grays Antique Market; Mayfair Christmas Market; Mercato Mayfair; Open Art Market (Portobello); A TOAST Festive Market; BOXPARK Shoreditch; Shoreditch Street Food Market (Urban Food Fest); International Food Market Paternoster Square; Market Place St Pauls; Paternoster Square Christmas Market; Sutton Craft and Farmers Market; The Northend Market; Southside Shopping Centre market; Wandsworth New Acres Duck Pond Market; London Antiques & Vintage Market at Wembley Park; Hartfield Market; Monthly Market On The Piazza; Wimbledon Christmas Market. These are title-level leads, not verified missing production events. Generic titles can give false hits; aliases can give false misses.
+
+Primary-source checks:
+- Card Market London: organiser's calendar explicitly lists 21 February and 31 October 2027 at Royal National Hotel, Bloomsbury, Camden, both starting 10:00. February ticket listing states 10:00–16:00; October closing time not independently checked. Trading-card collectors' fair; distinct from other card-show brands. Organiser's calendar also lists non-London locations; July 10 is Loughborough, not London. https://cardmarketevents.com/ ; https://cardmarketevents.com/page/2/ ; https://cardmarketevents.com/event/london-4/ ; https://www.eventbrite.co.uk/e/london-card-market-february-2027-tickets-2005147926425 . Stallday currently displays next 6 December 2026; 2027 editions sourced directly from organiser.
+- Wembley Park Antiques & Vintage Market: organiser confirms 4 April 2027, corroborating existing benchmark and Stallday's dated record. Venue page confirms Canada Lane off First Way, Brent; Stallday lists Atlantic Crescent, off First Way, so preserve entrance/address distinction. https://wembleyantiquesmarket.com/ ; https://wembleypark.com/whats-on/wembley-park-antiques-vintage-market/ ; https://stallday.co.uk/markets/london-antiques-vintage-market-at-wembley-park .
+- Salad Days Sample Sale at Corner Corner, 30–31 January 2027: organiser and Stallday agree; previously recorded, not a new event. https://saladdaysmarket.co.uk/events-salad-days-market-south-london ; https://stallday.co.uk/markets/salad-days-market-at-corner-corner .
+- Capital Antique Market Pimlico: operator publishes first and third Saturdays 10:00–15:00 (free visitor entry), but upcoming dates section is empty. Keep separate from Capital Carboot's second-hand sale, with projected dates not confirmed. https://www.capitalantiquemarket.com/ ; https://www.capitalcarboot.com/about .
+- Separate food halls, parent venues and individual fair editions; Stratford Outdoor Market and The Grove Market share a location and remain possible aliases; Billingsgate is trade-access rather than ordinary public retail. Remaining recurrence/status verification outstanding.
+
+Directory cumulative 203/441 records, arithmetic gap 238. Next area Abbey Wood. February advances to P based on directly verified Card Market edition linked to directory series. Matrix: 23 P, 24 R, 3 N, 106 pending, 0 C; 50/156 investigated to some degree. Production calendar unchanged.
