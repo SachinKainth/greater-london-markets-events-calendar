@@ -1,14 +1,14 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "purpose": "Research staging only; not production-ready or a full comparator inventory. Raw schedules and source notes retained; normalized dates, admission, boundaries and exceptions require review. Published programme days include range/envelope days and are not independently confirmed daily sessions. Venue labels inferred from documented event names or locations are explicitly provisional; no exact address or boundary is implied.",
   "snapshotDate": "2026-12-01",
   "auditBlob": "42d0661c87aae43e892a1cf37b5c7471c8669213",
   "benchmarkBlob": "d6dfacd6de83ddc1812ad96666b30bf4c81ff037",
   "totals": {
-    "identities": 325,
+    "identities": 324,
     "standing": 157,
-    "dated": 168,
-    "publishedProgrammeDays": 681
+    "dated": 167,
+    "publishedProgrammeDays": 680
   },
   "records": [
     {
@@ -28,7 +28,9 @@
         "section": 95,
         "line": 3468
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "adventure-travel-show",
@@ -48,7 +50,13 @@
         "section": 105,
         "line": 3861
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "age-exchange-book-sale",
@@ -67,7 +75,13 @@
         "section": 120,
         "line": 4784
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "alexandra-palace-farmers",
@@ -86,7 +100,9 @@
         "section": 94,
         "line": 3434
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "alfies",
@@ -105,7 +121,9 @@
         "section": 94,
         "line": 3443
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "antique-doll-bear-toy",
@@ -124,7 +142,12 @@
         "section": 102,
         "line": 3783
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-10"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "apple-market-covent-garden",
@@ -143,7 +166,9 @@
         "section": 116,
         "line": 4532
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "archway",
@@ -162,7 +187,18 @@
         "section": 93,
         "line": 3370
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "artists-at-home",
@@ -181,7 +217,14 @@
         "section": 105,
         "line": 3857
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "asiana-bridal-show-london",
@@ -201,7 +244,12 @@
         "section": 113,
         "line": 4369
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "baby-show-london",
@@ -220,7 +268,17 @@
         "section": 105,
         "line": 3863
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "balham-carboot",
@@ -240,7 +298,9 @@
         "section": 101,
         "line": 3714
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "barking",
@@ -260,7 +320,9 @@
         "section": 95,
         "line": 3472
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "barnes-fair",
@@ -279,7 +341,12 @@
         "section": 194,
         "line": 6315
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-07-10"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "barnes-farmers",
@@ -298,7 +365,18 @@
         "section": 100,
         "line": 3681
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "08:30",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "beckenham-place",
@@ -317,7 +395,18 @@
         "section": 93,
         "line": 3387
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "beresford-square",
@@ -336,7 +425,9 @@
         "section": 95,
         "line": 3477
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "bermondsey-antiques",
@@ -355,7 +446,18 @@
         "section": 94,
         "line": 3431
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Fri"
+        ],
+        "startTime": "06:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "berwick-street",
@@ -374,7 +476,23 @@
         "section": 93,
         "line": 3389
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "bethnal-green",
@@ -393,7 +511,23 @@
         "section": 92,
         "line": 3326
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "bfi-flare",
@@ -413,7 +547,23 @@
         "section": 134,
         "line": 5484
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-17",
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21",
+        "2027-03-22",
+        "2027-03-23",
+        "2027-03-24",
+        "2027-03-25",
+        "2027-03-26",
+        "2027-03-27",
+        "2027-03-28"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "bfi-london-film-festival",
@@ -432,7 +582,23 @@
         "section": 225,
         "line": 6789
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-06",
+        "2027-10-07",
+        "2027-10-08",
+        "2027-10-09",
+        "2027-10-10",
+        "2027-10-11",
+        "2027-10-12",
+        "2027-10-13",
+        "2027-10-14",
+        "2027-10-15",
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "big-south-london-flea",
@@ -453,7 +619,14 @@
         "line": 3300
       },
       "readiness": "research-review-required",
-      "evidenceNote": "Operator and January ticket https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568 confirm Jan 16 10–17"
+      "evidenceNote": "Operator and January ticket https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568 confirm Jan 16 10–17",
+      "programmeDates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "black-on-square",
@@ -472,7 +645,12 @@
         "section": 99,
         "line": 3638
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-04"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "blue-market",
@@ -491,7 +669,23 @@
         "section": 93,
         "line": 3394
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "borough-market",
@@ -511,7 +705,9 @@
         "section": 94,
         "line": 3440
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "boston-manor-farmers",
@@ -530,7 +726,16 @@
         "section": 131,
         "line": 5267
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-06",
+        "2027-04-03",
+        "2027-05-01",
+        "2027-06-05",
+        "2027-07-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brentford-project-market",
@@ -549,7 +754,22 @@
         "section": 131,
         "line": 5268
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-27",
+        "2027-03-13",
+        "2027-03-27",
+        "2027-04-10",
+        "2027-04-24",
+        "2027-05-08",
+        "2027-05-22",
+        "2027-06-12",
+        "2027-06-26",
+        "2027-07-10",
+        "2027-07-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brentham-street-food",
@@ -568,7 +788,9 @@
         "section": 102,
         "line": 3775
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brick-lane-street",
@@ -587,7 +809,9 @@
         "section": 96,
         "line": 3514
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brixton-village-market-row",
@@ -606,7 +830,9 @@
         "section": 94,
         "line": 3442
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "broadway-hackney",
@@ -625,7 +851,9 @@
         "section": 93,
         "line": 3378
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brockley",
@@ -644,7 +872,18 @@
         "section": 93,
         "line": 3385
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "bromley-charter",
@@ -663,7 +902,9 @@
         "section": 95,
         "line": 3471
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "brook-green",
@@ -682,7 +923,18 @@
         "section": 100,
         "line": 3677
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:30",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "calthorpe-flea",
@@ -704,7 +956,9 @@
         "line": 3610
       },
       "readiness": "research-review-required",
-      "evidenceNote": "- Calthorpe's Flea Market, Calthorpe Community Garden, 258–274 Gray's Inn Road, Camden WC1X 8LH: third Sunday monthly 10–14. Venue https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market-1-9kw4c-2b8cz-cmt2a and organiser ticket page https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284 establish recurrence. Comparator https://whatsgoingon.london/events/s/0654f0f2 lists seven 2027 dates through July; primary page does not independently enumerate them, so count as standing only, no seven days added. Seller pitch fee is not public entry price."
+      "evidenceNote": "- Calthorpe's Flea Market, Calthorpe Community Garden, 258–274 Gray's Inn Road, Camden WC1X 8LH: third Sunday monthly 10–14. Venue https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market-1-9kw4c-2b8cz-cmt2a and organiser ticket page https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284 establish recurrence. Comparator https://whatsgoingon.london/events/s/0654f0f2 lists seven 2027 dates through July; primary page does not independently enumerate them, so count as standing only, no seven days added. Seller pitch fee is not public entry price.",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "camberwell-green",
@@ -723,7 +977,18 @@
         "section": 100,
         "line": 3678
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "camden-market",
@@ -743,7 +1008,9 @@
         "section": 96,
         "line": 3513
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "camden-passage",
@@ -762,7 +1029,9 @@
         "section": 93,
         "line": 3371
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "canary-wharf-winter-lights",
@@ -781,7 +1050,23 @@
         "section": 99,
         "line": 3633
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "canopy",
@@ -800,7 +1085,9 @@
         "section": 94,
         "line": 3441
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "capital-antique-pimlico",
@@ -819,7 +1106,9 @@
         "section": 101,
         "line": 3712
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "capital-carboot",
@@ -838,7 +1127,9 @@
         "section": 101,
         "line": 3713
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "car-culture-uk",
@@ -857,7 +1148,13 @@
         "section": 98,
         "line": 3603
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "card-market-london",
@@ -877,7 +1174,13 @@
         "section": 101,
         "line": 3724
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-21",
+        "2027-10-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "catford",
@@ -896,7 +1199,23 @@
         "section": 93,
         "line": 3382
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ceilidh-club-burns-porchester",
@@ -916,7 +1235,13 @@
         "section": 110,
         "line": 4223
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-22",
+        "2027-01-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "ceramic-art-london",
@@ -935,7 +1260,15 @@
         "section": 97,
         "line": 3558
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chalton-street",
@@ -954,7 +1287,9 @@
         "section": 101,
         "line": 3704
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chapel",
@@ -973,7 +1308,9 @@
         "section": 93,
         "line": 3372
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chatsworth-road",
@@ -992,7 +1329,18 @@
         "section": 93,
         "line": 3381
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chelsea-rare-book-fair",
@@ -1011,7 +1359,13 @@
         "section": 104,
         "line": 3831
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-29",
+        "2027-10-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chinese-new-year-london",
@@ -1031,7 +1385,12 @@
         "section": 106,
         "line": 3888
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chingford-saturday",
@@ -1051,7 +1410,9 @@
         "section": 103,
         "line": 3800
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "chrisp-street",
@@ -1070,7 +1431,23 @@
         "section": 92,
         "line": 3322
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "church-street",
@@ -1089,7 +1466,23 @@
         "section": 93,
         "line": 3390
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "classic-car-boot-kings-cross",
@@ -1109,7 +1502,13 @@
         "section": 135,
         "line": 5520
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "collect-fair",
@@ -1128,7 +1527,18 @@
         "section": 97,
         "line": 3553
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "excludedDates": [
+        "2027-02-24",
+        "2027-02-25"
+      ],
+      "programmeDates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "columbia-road-flower",
@@ -1147,7 +1557,18 @@
         "section": 92,
         "line": 3318
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "08:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "creative-mile-love",
@@ -1166,7 +1587,13 @@
         "section": 97,
         "line": 3552
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "crook-log",
@@ -1186,7 +1613,15 @@
         "line": 3296
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://www.haddonevents.co.uk/2027-dates.html confirms all four, DA7 4HH; public 10–16 shown for January, later hours to check; old /20262027-dates.html now 404"
+      "evidenceNote": "https://www.haddonevents.co.uk/2027-dates.html confirms all four, DA7 4HH; public 10–16 shown for January, later hours to check; old /20262027-dates.html now 404",
+      "programmeDates": [
+        "2027-01-10",
+        "2027-03-07",
+        "2027-05-09",
+        "2027-10-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "crouch-end-open-studios",
@@ -1205,7 +1640,13 @@
         "section": 105,
         "line": 3858
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "crown-greyhound-wedding-fair",
@@ -1224,7 +1665,12 @@
         "section": 99,
         "line": 3646
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-21"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "crystal-palace-carboot",
@@ -1244,7 +1690,9 @@
         "section": 102,
         "line": 3777
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "crystal-palace-food",
@@ -1263,7 +1711,18 @@
         "section": 94,
         "line": 3435
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "danish-fair-st-katharines",
@@ -1282,7 +1741,12 @@
         "section": 160,
         "line": 5912
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-22"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "deal-porter-square",
@@ -1301,7 +1765,9 @@
         "section": 92,
         "line": 3335
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "deptford",
@@ -1320,7 +1786,20 @@
         "section": 93,
         "line": 3383
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Wed",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "17:30",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "destinations-travel-show",
@@ -1340,7 +1819,15 @@
         "section": 105,
         "line": 3862
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "diy-art-market-peckham",
@@ -1359,7 +1846,12 @@
         "section": 259,
         "line": 6984
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "docklands-lunar-new-year",
@@ -1379,7 +1871,13 @@
         "section": 122,
         "line": 4913
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-06",
+        "2027-02-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "drumsheds-flea",
@@ -1399,7 +1897,13 @@
         "line": 3307
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://hackneyfleamarket.com/?page=2 ; 10–16, N18 3HF; both editions share series"
+      "evidenceNote": "https://hackneyfleamarket.com/?page=2 ; 10–16, N18 3HF; both editions share series",
+      "programmeDates": [
+        "2027-06-06",
+        "2027-09-26"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "duck-pond-richmond",
@@ -1418,7 +1922,9 @@
         "section": 100,
         "line": 3683
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "duck-pond-ruislip",
@@ -1437,7 +1943,9 @@
         "section": 100,
         "line": 3682
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "dulwich-beer-cider-festival",
@@ -1457,7 +1965,14 @@
         "section": 185,
         "line": 6271
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "dulwich-festival",
@@ -1476,7 +1991,21 @@
         "section": 158,
         "line": 5896
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-10",
+        "2027-05-11",
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ealing-record-fair",
@@ -1495,7 +2024,23 @@
         "section": 105,
         "line": 3853
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13",
+        "2027-03-13",
+        "2027-04-24",
+        "2027-05-15",
+        "2027-06-12",
+        "2027-07-24",
+        "2027-08-21",
+        "2027-09-18",
+        "2027-10-30",
+        "2027-11-20",
+        "2027-12-11",
+        "2027-12-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "earlham-street",
@@ -1514,7 +2059,9 @@
         "section": 101,
         "line": 3705
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "east-colonnade-covent-garden",
@@ -1534,7 +2081,9 @@
         "section": 128,
         "line": 5163
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "east-street",
@@ -1553,7 +2102,9 @@
         "section": 93,
         "line": 3393
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "eid-square",
@@ -1572,7 +2123,12 @@
         "section": 99,
         "line": 3636
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-22"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "elephant-passage",
@@ -1591,7 +2147,66 @@
         "section": 92,
         "line": 3338
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "council-published generated weekly dates; Christmas opening unverified",
+      "heldDates": [
+        "2027-12-25"
+      ],
+      "programmeDates": [
+        "2027-01-02",
+        "2027-01-09",
+        "2027-01-16",
+        "2027-01-23",
+        "2027-01-30",
+        "2027-02-06",
+        "2027-02-13",
+        "2027-02-20",
+        "2027-02-27",
+        "2027-03-06",
+        "2027-03-13",
+        "2027-03-20",
+        "2027-03-27",
+        "2027-04-03",
+        "2027-04-10",
+        "2027-04-17",
+        "2027-04-24",
+        "2027-05-01",
+        "2027-05-08",
+        "2027-05-15",
+        "2027-05-22",
+        "2027-05-29",
+        "2027-06-05",
+        "2027-06-12",
+        "2027-06-19",
+        "2027-06-26",
+        "2027-07-03",
+        "2027-07-10",
+        "2027-07-17",
+        "2027-07-24",
+        "2027-07-31",
+        "2027-08-07",
+        "2027-08-14",
+        "2027-08-21",
+        "2027-08-28",
+        "2027-09-04",
+        "2027-09-11",
+        "2027-09-18",
+        "2027-09-25",
+        "2027-10-02",
+        "2027-10-09",
+        "2027-10-16",
+        "2027-10-23",
+        "2027-10-30",
+        "2027-11-06",
+        "2027-11-13",
+        "2027-11-20",
+        "2027-11-27",
+        "2027-12-04",
+        "2027-12-11",
+        "2027-12-18",
+        "2027-12-25"
+      ],
+      "admissionStatus": "review-required"
     },
     {
       "key": "eltham-producers",
@@ -1610,7 +2225,9 @@
         "section": 95,
         "line": 3478
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "enfield",
@@ -1629,7 +2246,20 @@
         "section": 95,
         "line": 3470
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "16:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "exmouth",
@@ -1648,7 +2278,22 @@
         "section": 93,
         "line": 3373
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "firsts-london",
@@ -1667,7 +2312,15 @@
         "section": 104,
         "line": 3828
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "flea-hackney-bridge",
@@ -1687,7 +2340,9 @@
         "section": 102,
         "line": 3752
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "free-from-festival-london",
@@ -1706,7 +2361,13 @@
         "section": 105,
         "line": 3860
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-29",
+        "2027-05-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "fresh-art-fair",
@@ -1725,7 +2386,14 @@
         "section": 106,
         "line": 3882
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "frock-me-chelsea",
@@ -1744,7 +2412,14 @@
         "section": 99,
         "line": 3639
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "frock-me-kensington",
@@ -1763,7 +2438,12 @@
         "section": 99,
         "line": 3640
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "frock-me-victoria",
@@ -1782,7 +2462,12 @@
         "section": 99,
         "line": 3641
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "fulham-farmers",
@@ -1801,7 +2486,18 @@
         "section": 94,
         "line": 3433
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:30",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "future-icons-selects",
@@ -1820,7 +2516,15 @@
         "section": 98,
         "line": 3600
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "garden-museum-plant-fair",
@@ -1839,7 +2543,12 @@
         "section": 106,
         "line": 3886
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-11"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "giant-london-flea",
@@ -1864,7 +2573,13 @@
       "excludedDates": [
         "2027-03-07"
       ],
-      "boroughPrecision": "unresolved; Olympic Park spans boroughs"
+      "boroughPrecision": "unresolved; Olympic Park spans boroughs",
+      "programmeDates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "go-east-vintage",
@@ -1883,7 +2598,12 @@
         "section": 97,
         "line": 3549
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "goldsmiths-fair",
@@ -1903,7 +2623,23 @@
         "section": 233,
         "line": 6829
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "goodge-place",
@@ -1922,7 +2658,9 @@
         "section": 101,
         "line": 3706
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "grand-designs",
@@ -1941,7 +2679,15 @@
         "section": 97,
         "line": 3557
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-30",
+        "2027-05-01",
+        "2027-05-02",
+        "2027-05-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "grays-antiques",
@@ -1960,7 +2706,9 @@
         "section": 124,
         "line": 5008
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "great-exhibition-road",
@@ -1979,7 +2727,13 @@
         "section": 97,
         "line": 3562
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "greenwich",
@@ -2000,7 +2754,9 @@
       },
       "readiness": "research-review-required",
       "evidenceNote": "Primary recurrence and hours still to reconcile",
-      "correctionSection": 93
+      "correctionSection": 93,
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "groundwork-flower",
@@ -2019,7 +2775,13 @@
         "section": 97,
         "line": 3551
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "guildhall-pancake-races",
@@ -2038,7 +2800,12 @@
         "section": 121,
         "line": 4848
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-09"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "hackney-flea",
@@ -2059,7 +2826,33 @@
         "line": 3298
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://hackneyfleamarket.com/?page=2 and https://hackneyfleamarket.com/ ; 10–17, N16 0AS; not Local Makers Market despite overlapping venue"
+      "evidenceNote": "https://hackneyfleamarket.com/?page=2 and https://hackneyfleamarket.com/ ; 10–17, N16 0AS; not Local Makers Market despite overlapping venue",
+      "programmeDates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hali-london",
@@ -2078,7 +2871,18 @@
         "section": 233,
         "line": 6830
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-18",
+        "2027-10-19",
+        "2027-10-20",
+        "2027-10-21",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hall-place-farmers",
@@ -2100,7 +2904,13 @@
       },
       "readiness": "research-review-required",
       "visitorHours": "10:00–14:00",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ham-fair",
@@ -2119,7 +2929,12 @@
         "section": 181,
         "line": 6140
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-12"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ham-parade-market",
@@ -2140,7 +2955,9 @@
         "section": 112,
         "line": 4343
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hampstead-community-outdoor",
@@ -2159,7 +2976,9 @@
         "section": 124,
         "line": 5006
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hampstead-regents-wedding-fair",
@@ -2167,18 +2986,37 @@
       "kind": "dated",
       "borough": "Camden",
       "venue": "London Marriott Hotel Regents Park, 128 King Henry's Road NW3 3ST",
-      "publishedSchedule": "London Marriott Hotel Regents Park, 128 King Henry's Road NW3 3ST",
+      "publishedSchedule": "31 Jan 11–15",
       "publishedProgrammeDays": 1,
       "admissionEvidence": "Free admission and parking; one free ticket covers bridal party",
       "sourceUrls": [
-        "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014"
+        "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+        "https://www.wedding-exhibitions-uk.co.uk/venues.asp"
       ],
       "evidence": {
         "file": "docs/research/2027-competitor-event-parity-audit.md",
         "section": 117,
         "line": 4554
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "aliases": [
+        "Hampstead and Regent's Park Wedding Fair"
+      ],
+      "previousLedgerKeys": [
+        "hampstead-wedding-fair"
+      ],
+      "additionalEvidence": [
+        {
+          "file": "docs/research/2027-competitor-event-parity-audit.md",
+          "section": 104,
+          "line": 3824
+        }
+      ],
+      "programmeDates": [
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "hampstead-saturday-indoor",
@@ -2197,27 +3035,9 @@
         "section": 124,
         "line": 5007
       },
-      "readiness": "research-review-required"
-    },
-    {
-      "key": "hampstead-wedding-fair",
-      "name": "Hampstead and Regent's Park Wedding Fair",
-      "kind": "dated",
-      "borough": "Camden",
-      "venue": "London Marriott Hotel Regents Park",
-      "publishedSchedule": "31 Jan 11–15",
-      "publishedProgrammeDays": 1,
-      "admissionEvidence": "Free; registration terms to check",
-      "sourceUrls": [
-        "https://www.wedding-exhibitions-uk.co.uk/venues.asp",
-        "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014"
-      ],
-      "evidence": {
-        "file": "docs/research/2027-competitor-event-parity-audit.md",
-        "section": 104,
-        "line": 3824
-      },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hampton-court-festive",
@@ -2237,7 +3057,17 @@
         "line": 3535
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05",
+        "2027-12-10",
+        "2027-12-11",
+        "2027-12-12"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hampton-court-food",
@@ -2257,7 +3087,14 @@
         "line": 3534
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "handmade-chelsea",
@@ -2276,7 +3113,17 @@
         "section": 102,
         "line": 3745
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "excludedDates": [
+        "2027-11-10"
+      ],
+      "programmeDates": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "handmade-highgate",
@@ -2295,7 +3142,20 @@
         "section": 102,
         "line": 3744
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-23",
+        "2027-04-24",
+        "2027-04-25",
+        "2027-11-19",
+        "2027-11-20",
+        "2027-11-21",
+        "2027-11-26",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "herne-hill",
@@ -2315,7 +3175,9 @@
         "line": 3611
       },
       "readiness": "research-review-required",
-      "evidenceNote": "- Herne Hill Market, Railton Road by Herne Hill station, Lambeth/Southwark boundary: operator https://www.weareccfm.com/our-markets/herne-hill/ confirms every Sunday 10–16. Exact pitch borough and holiday exceptions pending. No individual 2027 dates counted."
+      "evidenceNote": "- Herne Hill Market, Railton Road by Herne Hill station, Lambeth/Southwark boundary: operator https://www.weareccfm.com/our-markets/herne-hill/ confirms every Sunday 10–16. Exact pitch borough and holiday exceptions pending. No individual 2027 dates counted.",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "highgate-plant-fair",
@@ -2334,7 +3196,12 @@
         "section": 106,
         "line": 3887
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "horniman",
@@ -2353,7 +3220,18 @@
         "section": 93,
         "line": 3388
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hounslow-west-market-boot",
@@ -2372,7 +3250,9 @@
         "section": 103,
         "line": 3802
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hoxton-street",
@@ -2391,7 +3271,9 @@
         "section": 93,
         "line": 3380
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hugglets-bearfest",
@@ -2410,7 +3292,12 @@
         "section": 102,
         "line": 3782
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "hyde-park-winter-wonderland",
@@ -2430,7 +3317,14 @@
         "section": 109,
         "line": 4148
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ideal-home",
@@ -2449,7 +3343,21 @@
         "section": 97,
         "line": 3555
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-04-05",
+        "2027-04-06",
+        "2027-04-07",
+        "2027-04-08",
+        "2027-04-09",
+        "2027-04-10",
+        "2027-04-11"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "imagine-southbank",
@@ -2468,7 +3376,22 @@
         "section": 121,
         "line": 4849
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "independent-ceramics-market-peckham",
@@ -2487,7 +3410,16 @@
         "section": 253,
         "line": 6952
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-14",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "independent-schools-show-spring",
@@ -2507,7 +3439,12 @@
         "section": 139,
         "line": 5576
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-04"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "inverness-street",
@@ -2526,7 +3463,9 @@
         "section": 101,
         "line": 3707
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "islington-square-saturday",
@@ -2546,7 +3485,9 @@
         "section": 112,
         "line": 4342
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "jubilee-covent-garden",
@@ -2565,7 +3506,9 @@
         "section": 96,
         "line": 3518
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-battersea",
@@ -2584,7 +3527,12 @@
         "section": 99,
         "line": 3643
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-blackheath",
@@ -2603,7 +3551,12 @@
         "section": 99,
         "line": 3642
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-chelsea",
@@ -2622,7 +3575,12 @@
         "section": 99,
         "line": 3644
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-21"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-crouch-end",
@@ -2642,7 +3600,12 @@
         "line": 3533
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-east-london",
@@ -2662,7 +3625,12 @@
         "line": 3530
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-17"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-hampstead",
@@ -2682,7 +3650,12 @@
         "line": 3531
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-hyde-park",
@@ -2703,7 +3676,13 @@
         "line": 3532
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-marylebone",
@@ -2723,7 +3702,12 @@
         "line": 3529
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "judys-regents-park",
@@ -2742,7 +3726,12 @@
         "section": 104,
         "line": 3826
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "kelland-road",
@@ -2761,7 +3750,21 @@
         "section": 92,
         "line": 3327
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kew-orchids",
@@ -2780,7 +3783,48 @@
         "section": 98,
         "line": 3596
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08",
+        "2027-02-09",
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-02-22",
+        "2027-02-23",
+        "2027-02-24",
+        "2027-02-25",
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28",
+        "2027-03-01",
+        "2027-03-02",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kew-orchids-after-hours",
@@ -2799,7 +3843,17 @@
         "section": 98,
         "line": 3597
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kew-village",
@@ -2819,7 +3873,9 @@
         "section": 100,
         "line": 3686
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kidbrooke-village",
@@ -2838,7 +3894,9 @@
         "section": 95,
         "line": 3479
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kings-cross-winter",
@@ -2858,7 +3916,16 @@
         "line": 3526
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "excludedDates": [
+        "2027-01-01"
+      ],
+      "programmeDates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "kingston-christmas",
@@ -2879,7 +3946,16 @@
         "line": 3528
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "excludedDates": [
+        "2027-01-01"
+      ],
+      "programmeDates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "leadenhall-lunch",
@@ -2898,7 +3974,9 @@
         "section": 102,
         "line": 3776
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "leather-lane",
@@ -2917,7 +3995,9 @@
         "section": 101,
         "line": 3708
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "leicester-square-christmas-market",
@@ -2938,7 +4018,14 @@
         "section": 111,
         "line": 4286
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "lewisham",
@@ -2957,7 +4044,9 @@
         "section": 93,
         "line": 3384
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Balham",
@@ -2986,7 +4075,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3587
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Blackheath",
@@ -3015,7 +4115,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3588
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Bloomsbury-Lunch",
@@ -3044,7 +4155,19 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3589
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Wed",
+          "Thu"
+        ],
+        "startTime": "09:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Ealing",
@@ -3073,7 +4196,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3590
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-High-Street-Kensington",
@@ -3102,7 +4236,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3592
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Highbury-Fields",
@@ -3131,7 +4276,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3591
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Islington",
@@ -3160,7 +4316,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3593
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Marylebone",
@@ -3189,7 +4356,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3594
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Notting-Hill",
@@ -3218,7 +4396,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3595
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Parliament-Hill",
@@ -3247,7 +4436,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3596
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Pimlico-Road",
@@ -3276,7 +4476,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3597
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Queens-Park",
@@ -3305,7 +4516,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3598
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-South-Kensington",
@@ -3334,7 +4556,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3599
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Swiss-Cottage",
@@ -3363,7 +4596,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3600
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Wed"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Twickenham",
@@ -3392,7 +4636,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3601
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Walthamstow",
@@ -3421,7 +4676,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3602
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-West-Hampstead",
@@ -3450,7 +4716,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3603
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Westminster-Bridge-Lunch",
@@ -3479,7 +4756,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3604
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Thu"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "LFM-Wimbledon",
@@ -3508,7 +4796,18 @@
         "file": "docs/research/london-event-discovery-competitor-benchmark-2026-11-30.md",
         "line": 3605
       },
-      "boroughPrecision": "provisional venue attribution; boundary verification pending"
+      "boroughPrecision": "provisional venue attribution; boundary verification pending",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "13:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "listed-property",
@@ -3527,7 +4826,13 @@
         "section": 97,
         "line": 3550
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-05",
+        "2027-02-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "little-childrens-market-enfield",
@@ -3535,7 +4840,7 @@
       "kind": "dated",
       "borough": "Enfield",
       "venue": "Enfield Grammar (Upper) School",
-      "publishedSchedule": "Enfield Grammar (Upper) School",
+      "publishedSchedule": "23 Jan, starts 10:30; end time pending",
       "publishedProgrammeDays": 1,
       "admissionEvidence": "Unknown, do not use seller booking fee",
       "sourceUrls": [
@@ -3547,7 +4852,12 @@
         "section": 112,
         "line": 4351
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "lloyd-park",
@@ -3566,7 +4876,9 @@
         "section": 95,
         "line": 3475
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "loanhood-barking",
@@ -3585,7 +4897,12 @@
         "section": 113,
         "line": 4367
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-09"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "loanhood-newham",
@@ -3604,7 +4921,12 @@
         "section": 97,
         "line": 3554
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-anime-gaming-con",
@@ -3625,7 +4947,17 @@
         "section": 125,
         "line": 5048
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-antique-textile",
@@ -3644,7 +4976,12 @@
         "section": 102,
         "line": 3748
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-17"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-bookshop-crawl",
@@ -3664,7 +5001,14 @@
         "section": 122,
         "line": 4915
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "london-card-show-xl",
@@ -3683,7 +5027,14 @@
         "section": 98,
         "line": 3607
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-16",
+        "2027-04-17",
+        "2027-04-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-cocktail-week",
@@ -3702,7 +5053,18 @@
         "section": 98,
         "line": 3602
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-15",
+        "2027-03-16",
+        "2027-03-17",
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-coin-fair",
@@ -3721,7 +5083,16 @@
         "section": 104,
         "line": 3825
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "london-comic-mart",
@@ -3740,7 +5111,18 @@
         "section": 207,
         "line": 6474
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-31",
+        "2027-03-21",
+        "2027-05-09",
+        "2027-06-20",
+        "2027-08-08",
+        "2027-10-24",
+        "2027-12-05"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-concours",
@@ -3759,7 +5141,14 @@
         "section": 171,
         "line": 6082
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-08",
+        "2027-06-09",
+        "2027-06-10"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "london-design-festival",
@@ -3778,7 +5167,20 @@
         "section": 97,
         "line": 3565
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-18",
+        "2027-09-19",
+        "2027-09-20",
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-festival-architecture",
@@ -3797,7 +5199,41 @@
         "section": 181,
         "line": 6142
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-01",
+        "2027-06-02",
+        "2027-06-03",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-06-07",
+        "2027-06-08",
+        "2027-06-09",
+        "2027-06-10",
+        "2027-06-11",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-06-14",
+        "2027-06-15",
+        "2027-06-16",
+        "2027-06-17",
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20",
+        "2027-06-21",
+        "2027-06-22",
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29",
+        "2027-06-30"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-festival-railway-modelling",
@@ -3817,7 +5253,13 @@
         "section": 104,
         "line": 3827
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-film-comic-con",
@@ -3836,7 +5278,13 @@
         "section": 207,
         "line": 6475
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-08-14",
+        "2027-08-15"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-film-fair",
@@ -3855,7 +5303,16 @@
         "section": 181,
         "line": 6143
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-24",
+        "2027-04-04",
+        "2027-06-06",
+        "2027-09-05",
+        "2027-11-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-gallery-weekend",
@@ -3874,7 +5331,14 @@
         "section": 173,
         "line": 6096
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "london-games-festival",
@@ -3893,7 +5357,19 @@
         "section": 98,
         "line": 3598
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-12",
+        "2027-04-13",
+        "2027-04-14",
+        "2027-04-15",
+        "2027-04-16",
+        "2027-04-17",
+        "2027-04-18",
+        "2027-04-19"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-gaming-market",
@@ -3913,7 +5389,12 @@
         "section": 150,
         "line": 5755
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "london-open-gardens",
@@ -3932,7 +5413,13 @@
         "section": 173,
         "line": 6097
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "london-parade",
@@ -3952,7 +5439,12 @@
         "section": 99,
         "line": 3632
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "lord-mayors-show",
@@ -3972,7 +5464,12 @@
         "section": 238,
         "line": 6869
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-11-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "lower-marsh",
@@ -3991,7 +5488,9 @@
         "section": 94,
         "line": 3438
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "maida-hill",
@@ -4010,7 +5509,9 @@
         "section": 96,
         "line": 3517
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "maltby-street",
@@ -4029,7 +5530,9 @@
         "section": 94,
         "line": 3432
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "mcm-comic-con",
@@ -4048,7 +5551,17 @@
         "section": 97,
         "line": 3561
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-28",
+        "2027-05-29",
+        "2027-05-30",
+        "2027-10-24",
+        "2027-10-25",
+        "2027-10-26"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "megacon-live",
@@ -4067,7 +5580,13 @@
         "section": 98,
         "line": 3606
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "mind-body-soul",
@@ -4086,7 +5605,14 @@
         "section": 97,
         "line": 3566
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "motorsport-expo",
@@ -4105,7 +5631,14 @@
         "section": 98,
         "line": 3604
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "move-it",
@@ -4124,7 +5657,14 @@
         "section": 98,
         "line": 3599
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "myddelton-house-snowdrop-sale",
@@ -4144,7 +5684,12 @@
         "section": 113,
         "line": 4370
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "myddleton-road",
@@ -4165,7 +5710,16 @@
       },
       "readiness": "research-review-required",
       "visitorHours": "11:00–16:00",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "nags-head-indoor",
@@ -4184,7 +5738,9 @@
         "section": 93,
         "line": 3374
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "national-wedding",
@@ -4203,7 +5759,13 @@
         "section": 97,
         "line": 3556
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-10",
+        "2027-04-11"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "nest-burns-ceilidh",
@@ -4223,7 +5785,14 @@
         "section": 110,
         "line": 4224
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "nest-burns-family-ceilidh",
@@ -4242,7 +5811,12 @@
         "section": 110,
         "line": 4225
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "netil-market",
@@ -4262,7 +5836,9 @@
         "line": 3651
       },
       "readiness": "research-review-required",
-      "evidenceNote": "- Netil Market, 13–23 Westgate Street, Hackney E8 3RL: operator https://eatworkart.com/netil-market gives Mon/Tue/Sun 09–18 and Wed–Sat 09–22, with individual trader variations. Standing public market identity, not a separately confirmed Saturday event. Operator page carries older publication metadata but current accessible hours; recheck before publication. This resolves the standing opening schedule question from sections 79 and 98, not any individual 2027 special market date."
+      "evidenceNote": "- Netil Market, 13–23 Westgate Street, Hackney E8 3RL: operator https://eatworkart.com/netil-market gives Mon/Tue/Sun 09–18 and Wed–Sat 09–22, with individual trader variations. Standing public market identity, not a separately confirmed Saturday event. Operator page carries older publication metadata but current accessible hours; recheck before publication. This resolves the standing opening schedule question from sections 79 and 98, not any individual 2027 special market date.",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "new-addington-market",
@@ -4281,7 +5857,19 @@
         "section": 103,
         "line": 3804
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Fri"
+        ],
+        "startTime": "07:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "nmm-lunar-new-year",
@@ -4300,7 +5888,12 @@
         "section": 106,
         "line": 3889
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-13"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "nmm-out-at-sea",
@@ -4319,7 +5912,12 @@
         "section": 122,
         "line": 4914
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-20"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "north-cross-road",
@@ -4338,7 +5936,18 @@
         "section": 94,
         "line": 3436
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "north-end-road",
@@ -4357,7 +5966,9 @@
         "section": 101,
         "line": 3716
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "notting-hill-carnival",
@@ -4376,7 +5987,14 @@
         "section": 99,
         "line": 3637
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "old-marylebone-wedding-showcase",
@@ -4395,7 +6013,12 @@
         "section": 113,
         "line": 4368
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "old-spitalfields-antiques",
@@ -4417,7 +6040,9 @@
       },
       "readiness": "research-review-required",
       "evidenceNote": "Primary recurrence and hours still to reconcile",
-      "correctionSection": 93
+      "correctionSection": 93,
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "old-spitalfields-daily",
@@ -4436,7 +6061,9 @@
         "section": 93,
         "line": 3395
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "open-house-festival",
@@ -4455,7 +6082,20 @@
         "section": 212,
         "line": 6601
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-11",
+        "2027-09-12",
+        "2027-09-13",
+        "2027-09-14",
+        "2027-09-15",
+        "2027-09-16",
+        "2027-09-17",
+        "2027-09-18",
+        "2027-09-19"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "other-art-fair",
@@ -4475,7 +6115,15 @@
         "section": 106,
         "line": 3883
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-11",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "oval-farmers",
@@ -4495,7 +6143,18 @@
         "line": 3650
       },
       "readiness": "research-review-required",
-      "evidenceNote": "- Oval Farmers' Market, St Mark's Church grounds, Kennington Park Road, Lambeth SE11 4PW: every Saturday 10–15, official operator https://www.weareccfm.com/our-markets/oval/. Distinct from other CCFM markets already counted."
+      "evidenceNote": "- Oval Farmers' Market, St Mark's Church grounds, Kennington Park Road, Lambeth SE11 4PW: every Saturday 10–15, official operator https://www.weareccfm.com/our-markets/oval/. Distinct from other CCFM markets already counted.",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "parched",
@@ -4514,7 +6173,12 @@
         "section": 98,
         "line": 3601
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-29"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "pbfa-london-rare-book",
@@ -4533,7 +6197,13 @@
         "section": 104,
         "line": 3829
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "peckham-carboot",
@@ -4553,7 +6223,9 @@
         "section": 101,
         "line": 3715
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "peckham-salvage-yard",
@@ -4574,7 +6246,14 @@
         "line": 3301
       },
       "readiness": "research-review-required",
-      "evidenceNote": "January separate ticket https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639 confirms Sunday 17 Jan only; do not duplicate Jan 16 based on broader operator range. Related weekend with Big South London Flea."
+      "evidenceNote": "January separate ticket https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639 confirms Sunday 17 Jan only; do not duplicate Jan 16 based on broader operator range. Related weekend with Big South London Flea.",
+      "programmeDates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "petticoat-lane",
@@ -4593,7 +6272,18 @@
         "section": 92,
         "line": 3319
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "petticoat-lane-food",
@@ -4612,7 +6302,22 @@
         "section": 92,
         "line": 3320
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "startTime": "08:00",
+        "endTime": "16:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "photo-london",
@@ -4631,7 +6336,18 @@
         "section": 97,
         "line": 3559
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "excludedDates": [
+        "2027-05-12"
+      ],
+      "programmeDates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "photography-video-show",
@@ -4650,7 +6366,15 @@
         "section": 98,
         "line": 3605
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-13",
+        "2027-03-14",
+        "2027-03-15",
+        "2027-03-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "pilgrims-way",
@@ -4669,7 +6393,9 @@
         "section": 95,
         "line": 3484
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "plender-street",
@@ -4688,7 +6414,9 @@
         "section": 101,
         "line": 3709
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "portobello-green",
@@ -4707,7 +6435,9 @@
         "section": 94,
         "line": 3445
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "portobello-road",
@@ -4727,7 +6457,9 @@
         "section": 94,
         "line": 3446
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "pride-london",
@@ -4746,7 +6478,12 @@
         "section": 97,
         "line": 3564
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-07-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "primrose-hill-food",
@@ -4765,7 +6502,18 @@
         "section": 100,
         "line": 3676
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "09:30",
+        "endTime": "14:30",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "princess-may-carboot",
@@ -4784,7 +6532,19 @@
         "section": 102,
         "line": 3753
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat",
+          "Sun"
+        ],
+        "startTime": "07:30",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "queens-crescent",
@@ -4803,7 +6563,9 @@
         "section": 101,
         "line": 3710
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "queens-market",
@@ -4822,7 +6584,21 @@
         "section": 95,
         "line": 3481
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "queens-square",
@@ -4841,7 +6617,9 @@
         "section": 95,
         "line": 3483
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "queens-sunday",
@@ -4860,7 +6638,9 @@
         "section": 95,
         "line": 3482
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "rathbone",
@@ -4880,7 +6660,21 @@
         "section": 100,
         "line": 3679
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "reel-thing-burns-ceilidh",
@@ -4899,7 +6693,12 @@
         "section": 110,
         "line": 4226
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-28"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "rhs-chelsea",
@@ -4918,7 +6717,16 @@
         "section": 97,
         "line": 3560
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "richmond-may-craft",
@@ -4938,7 +6746,12 @@
         "section": 102,
         "line": 3747
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-08"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "ridley-road",
@@ -4957,7 +6770,9 @@
         "section": 93,
         "line": 3379
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "ridley-road-sunday",
@@ -4976,7 +6791,9 @@
         "section": 96,
         "line": 3515
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "roman-road",
@@ -4995,7 +6812,20 @@
         "section": 92,
         "line": 3323
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Thu",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "roman-road-square",
@@ -5014,7 +6844,23 @@
         "section": 92,
         "line": 3324
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "romford",
@@ -5034,7 +6880,9 @@
         "section": 95,
         "line": 3469
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "royal-arsenal",
@@ -5054,7 +6902,9 @@
         "section": 95,
         "line": 3480
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "rscds-burns-ceilidh",
@@ -5073,7 +6923,12 @@
         "section": 110,
         "line": 4227
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "rupert-street",
@@ -5092,7 +6947,9 @@
         "section": 93,
         "line": 3391
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "rye-lane-indoor",
@@ -5111,7 +6968,9 @@
         "section": 116,
         "line": 4534
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "salad-days-sample-sale",
@@ -5130,7 +6989,13 @@
         "section": 102,
         "line": 3781
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "second-floor-deptford",
@@ -5149,7 +7014,13 @@
         "section": 105,
         "line": 3859
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "serendipity-arts",
@@ -5168,7 +7039,20 @@
         "section": 97,
         "line": 3563
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-19",
+        "2027-06-20",
+        "2027-06-21",
+        "2027-06-22",
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "seven-sisters",
@@ -5187,7 +7071,9 @@
         "section": 96,
         "line": 3516
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "shepherds-bush",
@@ -5206,7 +7092,9 @@
         "section": 92,
         "line": 3337
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "slc-catford",
@@ -5225,7 +7113,13 @@
         "section": 101,
         "line": 3723
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "slc-dulwich",
@@ -5244,7 +7138,12 @@
         "section": 101,
         "line": 3722
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-20"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "slc-mansion",
@@ -5263,7 +7162,16 @@
         "section": 101,
         "line": 3721
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "slc-new-cross",
@@ -5282,7 +7190,12 @@
         "section": 101,
         "line": 3720
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-07"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "somerset-house-sami-national-day",
@@ -5301,7 +7214,12 @@
         "section": 130,
         "line": 5219
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "south-harrow-indoor",
@@ -5321,7 +7239,9 @@
         "section": 116,
         "line": 4533
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "south-woodford",
@@ -5341,7 +7261,9 @@
         "section": 95,
         "line": 3486
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "southbank-unlimited",
@@ -5361,7 +7283,16 @@
         "section": 132,
         "line": 5397
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-17",
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "southbank-winter",
@@ -5381,7 +7312,12 @@
         "line": 3527
       },
       "readiness": "research-review-required",
-      "venuePrecision": "research-derived; exact address/footprint to validate"
+      "venuePrecision": "research-derived; exact address/footprint to validate",
+      "programmeDates": [
+        "2027-01-02"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "southbank-winter-light",
@@ -5400,7 +7336,21 @@
         "section": 110,
         "line": 4222
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "spitalfields-arts-market",
@@ -5420,7 +7370,41 @@
         "line": 3308
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://www.spitalfields.co.uk/spitalfields-arts-market/ ; public hours still to verify; separate from Old Spitalfields Thursday antiques and daily traders market"
+      "evidenceNote": "https://www.spitalfields.co.uk/spitalfields-arts-market/ ; public hours still to verify; separate from Old Spitalfields Thursday antiques and daily traders market",
+      "programmeDates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "spitalfields-vinyl",
@@ -5440,7 +7424,9 @@
         "section": 94,
         "line": 3447
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "st-augustine-carboot",
@@ -5459,7 +7445,18 @@
         "section": 102,
         "line": 3754
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "07:30",
+        "endTime": "14:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "st-james-street-food",
@@ -5478,7 +7475,9 @@
         "section": 94,
         "line": 3439
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "st-patricks-festival",
@@ -5497,7 +7496,12 @@
         "section": 99,
         "line": 3634
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stampex-international",
@@ -5517,7 +7521,15 @@
         "section": 104,
         "line": 3830
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-20",
+        "2027-10-21",
+        "2027-10-22",
+        "2027-10-23"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stepney-farm",
@@ -5537,7 +7549,9 @@
         "section": 92,
         "line": 3332
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stoke-newington-farmers",
@@ -5556,7 +7570,18 @@
         "section": 94,
         "line": 3444
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:30",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stratford-indoor",
@@ -5575,7 +7600,9 @@
         "section": 92,
         "line": 3329
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stratford-outdoor",
@@ -5594,7 +7621,9 @@
         "section": 92,
         "line": 3330
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "stroud-green",
@@ -5613,7 +7642,18 @@
         "section": 93,
         "line": 3375
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:30",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "strutton-ground",
@@ -5632,7 +7672,22 @@
         "section": 92,
         "line": 3336
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "surbiton-farmers",
@@ -5659,7 +7714,9 @@
       "additionalDateEvidence": {
         "section": 112,
         "sourceUrl": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
-      }
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "surrey-street",
@@ -5678,7 +7735,9 @@
         "section": 95,
         "line": 3476
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "swiss-cottage-general",
@@ -5697,7 +7756,9 @@
         "section": 101,
         "line": 3711
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "tachbrook",
@@ -5716,7 +7777,23 @@
         "section": 93,
         "line": 3392
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "telegraph-hill",
@@ -5735,7 +7812,18 @@
         "section": 93,
         "line": 3386
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "thames-side-woolwich",
@@ -5754,7 +7842,13 @@
         "section": 106,
         "line": 3885
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "thamesmead-model-railway",
@@ -5773,7 +7867,13 @@
         "section": 104,
         "line": 3823
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "the-grove",
@@ -5792,7 +7892,22 @@
         "section": 92,
         "line": 3331
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "09:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "trafalgar-square-christmas",
@@ -5811,7 +7926,14 @@
         "section": 118,
         "line": 4603
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "trooping-colour",
@@ -5830,7 +7952,12 @@
         "section": 173,
         "line": 6098
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-12"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "tudor-barn-eltham-showcase",
@@ -5850,7 +7977,12 @@
         "section": 125,
         "line": 5047
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-24"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "tufnell-park",
@@ -5869,7 +8001,18 @@
         "section": 93,
         "line": 3376
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "14:30",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "under-the-flyover-flea",
@@ -5889,7 +8032,15 @@
         "line": 3306
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://hackneyfleamarket.com/?page=2 ; 10–17, W6 9PJ; exact pitch location to verify"
+      "evidenceNote": "https://hackneyfleamarket.com/?page=2 ; 10–17, W6 9PJ; exact pitch location to verify",
+      "programmeDates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "urban-makers-spitalfields",
@@ -5909,7 +8060,9 @@
         "section": 100,
         "line": 3680
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "vaisakhi-square",
@@ -5928,7 +8081,12 @@
         "section": 99,
         "line": 3635
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-17"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "vegan-festival-kingston",
@@ -5947,7 +8105,12 @@
         "section": 207,
         "line": 6477
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-09-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "vegan-festival-walthamstow",
@@ -5966,7 +8129,12 @@
         "section": 207,
         "line": 6476
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-04"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "venn-street",
@@ -5986,7 +8154,18 @@
         "section": 100,
         "line": 3684
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "venue28-wedding-fair",
@@ -6005,7 +8184,12 @@
         "section": 99,
         "line": 3645
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-14"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "victoria-park",
@@ -6024,7 +8208,18 @@
         "section": 92,
         "line": 3333
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "16:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "vip-record-russell-square",
@@ -6044,7 +8239,13 @@
         "section": 105,
         "line": 3855
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-14",
+        "2027-10-10"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "vip-record-victoria",
@@ -6064,7 +8265,15 @@
         "section": 105,
         "line": 3854
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-30",
+        "2027-04-10",
+        "2027-09-04",
+        "2027-11-27"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "vip-record-wembley",
@@ -6083,7 +8292,12 @@
         "section": 105,
         "line": 3856
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-18"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "walthamstow-flea",
@@ -6103,7 +8317,13 @@
         "line": 3302
       },
       "readiness": "research-review-required",
-      "evidenceNote": "Operator, 11–17, E17 6AL"
+      "evidenceNote": "Operator, 11–17, E17 6AL",
+      "programmeDates": [
+        "2027-07-18",
+        "2027-10-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "walthamstow-saturday-social",
@@ -6122,7 +8342,18 @@
         "section": 103,
         "line": 3801
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "11:00",
+        "endTime": "17:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "walthamstow-sunday-social",
@@ -6141,7 +8372,18 @@
         "section": 92,
         "line": 3334
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "10:00",
+        "endTime": "16:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "walthamstow-traditional",
@@ -6160,7 +8402,9 @@
         "section": 95,
         "line": 3473
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "wandsworth-arts-fringe",
@@ -6179,7 +8423,16 @@
         "section": 181,
         "line": 6141
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-06-09",
+        "2027-06-10",
+        "2027-06-11",
+        "2027-06-12",
+        "2027-06-13"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     },
     {
       "key": "wanstead",
@@ -6199,7 +8452,9 @@
         "section": 95,
         "line": 3485
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "watney",
@@ -6218,7 +8473,23 @@
         "section": 92,
         "line": 3325
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:30",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "welcome-to-whisky",
@@ -6238,7 +8509,13 @@
         "section": 120,
         "line": 4785
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "wembley-antiques",
@@ -6258,7 +8535,12 @@
         "section": 102,
         "line": 3746
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-04-04"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "west-green",
@@ -6277,7 +8559,9 @@
         "section": 94,
         "line": 3437
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "western-international-sunday",
@@ -6296,7 +8580,18 @@
         "section": 103,
         "line": 3803
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sun"
+        ],
+        "startTime": "08:30",
+        "endTime": "15:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "whisky-show-london",
@@ -6316,7 +8611,14 @@
         "section": 223,
         "line": 6775
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "whitechapel",
@@ -6335,7 +8637,23 @@
         "section": 92,
         "line": 3321
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Mon",
+          "Tue",
+          "Wed",
+          "Thu",
+          "Fri",
+          "Sat"
+        ],
+        "startTime": "08:00",
+        "endTime": "18:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "whitecross",
@@ -6354,7 +8672,9 @@
         "section": 93,
         "line": 3377
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "wimbledon-art-fair",
@@ -6373,7 +8693,15 @@
         "section": 106,
         "line": 3884
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "wimbledon-homes-antiques",
@@ -6393,7 +8721,17 @@
         "line": 3297
       },
       "readiness": "research-review-required",
-      "evidenceNote": "https://sentry.sunburyantiques.com/wimbledon/ confirms full schedule, SW20 8TE, 09:30–14:00"
+      "evidenceNote": "https://sentry.sunburyantiques.com/wimbledon/ confirms full schedule, SW20 8TE, 09:30–14:00",
+      "programmeDates": [
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-20",
+        "2027-07-18",
+        "2027-08-15",
+        "2027-09-05"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "wine-tribe-africa-centre",
@@ -6412,7 +8750,12 @@
         "section": 139,
         "line": 5577
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-27"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "review-required"
     },
     {
       "key": "winter-by-the-river",
@@ -6431,7 +8774,14 @@
         "section": 118,
         "line": 4604
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "datePrecision": "published dated programme; public access and hours require review",
+      "admissionStatus": "evidence-recorded-review-required"
     },
     {
       "key": "wood-street-indoor",
@@ -6450,7 +8800,9 @@
         "section": 95,
         "line": 3474
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "woodgrange",
@@ -6469,7 +8821,18 @@
         "section": 92,
         "line": 3328
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "recurrenceCandidate": {
+        "frequency": "weekly",
+        "weekdays": [
+          "Sat"
+        ],
+        "startTime": "10:00",
+        "endTime": "16:00",
+        "holidayExceptions": "unverified; do not expand automatically"
+      },
+      "datePrecision": "standing recurrence only; no inferred 2027 instances",
+      "admissionStatus": "review-required"
     },
     {
       "key": "wow-london-festival",
@@ -6489,7 +8852,33 @@
         "section": 134,
         "line": 5483
       },
-      "readiness": "research-review-required"
+      "readiness": "research-review-required",
+      "programmeDates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
+      ],
+      "datePrecision": "published programme envelope; individual sessions not assured",
+      "admissionStatus": "review-required"
     }
-  ]
+  ],
+  "previousReportedTotals": {
+    "identities": 325,
+    "standing": 157,
+    "dated": 168,
+    "publishedProgrammeDays": 681
+  },
+  "reconciliation": {
+    "date": "2026-12-01",
+    "mergedDuplicates": [
+      {
+        "kept": "hampstead-regents-wedding-fair",
+        "retired": "hampstead-wedding-fair",
+        "reason": "same name, date, venue and identical organiser ticket URL"
+      }
+    ],
+    "normalizedDates": "ISO 8601 calendar days; range days retain precision warning; not session confirmations",
+    "readiness": "research-only; no live re-verification or production changes",
+    "recurrenceCandidates": 68
+  }
 }
