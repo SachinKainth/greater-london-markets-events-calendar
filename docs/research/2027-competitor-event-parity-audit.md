@@ -857,3 +857,32 @@ Sources:
 - Judy's London calendar: https://judysvintagefair.com/calendar?filter_location=London
 - Jubilee Market: https://jubileemarket.co.uk/
 - Winter Decorative Fair: https://decorativefair.com/winter-fair/
+
+
+## 26. London Farmers' Markets — complete operator register cross-check (1 December 2026)
+
+Source: https://www.lfm.org.uk/markets-home/ (19 named series; operator states 51 weeks per year). Normal recurrence only; holiday dates not individually confirmed. Exact-title checks against the expanded research document are not production calendar parity.
+
+| Operator market | Normal weekly hours | Exact expanded-document title match |
+|---|---|---|
+| Balham | Sat 09–13 | Yes |
+| Blackheath | Sun 10–14 | Yes |
+| Bloomsbury Lunch | Wed/Thu 09–14 | Yes |
+| Ealing | Sat 09–13 | Yes |
+| Highbury Fields | Sun 10–14 | Yes |
+| High Street Kensington | Sun 10–14 | Yes |
+| Islington | Sun 10–14 | Yes |
+| Marylebone | Sun 10–14 | Yes |
+| Notting Hill | Sat 10–14 | Yes |
+| Parliament Hill | Sat 10–14 | Yes |
+| Pimlico Road | Sat 09–14 | Yes |
+| Queens Park | Sun 10–14 | Yes |
+| South Kensington | Sat 09–14 | Yes |
+| Swiss Cottage | Wed 10–15 | Yes |
+| Twickenham | Sat 09–13 | Yes |
+| Walthamstow | Sun 10–14 | Yes |
+| West Hampstead | Sat 10–14 | Yes |
+| Westminster Bridge Lunch | Thu 10–15 | Yes |
+| Wimbledon | Sat 09–13 | Yes |
+
+All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain not independently located in the Roam January extract. Do not infer absence from the incomplete extract. This operator register is complete at series level, not dated-session level; Roam's 124 count remains unresolved.
