@@ -9,11 +9,12 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Original staged candidate identities | 324 |
 | Pending candidate dispositions (including partial and holds) | 295 |
 | Fully verified and integrated staged candidates | 29 |
-| Verified — awaiting integration | 0 |
-| Not yet investigated in implementation passes | 289 |
+| Verified — awaiting integration | 14 |
+| Partial integration proposed | 2 |
+| Not yet investigated in implementation passes | 274 |
 | Partially integrated | 1 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting or insufficient evidence | 5 |
+| Held pending conflicting or insufficient evidence | 4 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
@@ -21,6 +22,7 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Current explicit dated entries on main | 184 |
 | Current scheduled production IDs on main | 51 |
 | New explicit dated entries merged | 90 |
+| New dated entries proposed in PR #68 | 65 |
 
 Existing means present in the 2027 dataset, not independently verified today or already live on the active 2026 site. IDs are not physical event identities: some span multiple venues or editions. Catalogue-only definitions are not scheduled coverage. Baseline source blobs: calendar `53537f658d4518c32e303b178018358bdf6f0e7e`, catalogue `f64a4cbb62917984936c2e5a95540100c288a1fd`, register `1a6fe214841282210a48d033878fcbec72404e9b`. The baseline was extracted directly from code; source links below are existing catalogue links, not a new live-source review.
 
@@ -66,7 +68,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | apple-market-covent-garden | Apple Market | standing | 0 | Pending | — |
 | ☐ | archway | Archway Market | standing | 0 | Pending | — |
 | ☐ | artists-at-home | Artists At Home Open Studios | dated | 3 | Pending | — |
-| ☐ | asiana-bridal-show-london | Tilda Asiana Bridal Show London | dated | 1 | Pending | — |
+| ☐ | asiana-bridal-show-london | Tilda Asiana Bridal Show London | dated | 1 | Verified — awaiting integration | asianaBridalShow; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 1 proposed dates; PR #68 |
 | ☐ | baby-show-london | The Baby Show London | dated | 6 | Pending | — |
 | ☐ | balham-carboot | Balham Car Boot | standing | 0 | Pending | — |
 | ☐ | barking | Barking Market | standing | 0 | Pending | — |
@@ -79,7 +81,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | bethnal-green | Bethnal Green Market | standing | 0 | Pending | — |
 | ☐ | bfi-flare | BFI Flare: London LGBTQIA+ Film Festival | dated | 12 | Pending | — |
 | ☐ | bfi-london-film-festival | BFI London Film Festival | dated | 12 | Pending | — |
-| ☐ | big-south-london-flea | Big South London Flea | dated | 3 | Pending | — |
+| ☐ | big-south-london-flea | Big South London Flea | dated | 3 | Verified — awaiting integration | bigSouthLondonFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; PR #68 |
 | ☐ | black-on-square | Black on the Square | dated | 1 | Pending | — |
 | ☐ | blue-market | The Blue Market | standing | 0 | Pending | — |
 | ☐ | borough-market | Borough Market | standing | 0 | Pending | — |
@@ -128,7 +130,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | destinations-travel-show | Destinations: Holiday & Travel Show | dated | 4 | Integrated — verified | destinationsTravelShow; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 4 merged dates; PR #64; reconciled 1 December 2026 |
 | ☐ | diy-art-market-peckham | DIY Art Market | dated | 1 | Pending | — |
 | ☐ | docklands-lunar-new-year | London Museum Docklands Lunar New Year festival | dated | 2 | Pending | — |
-| ☐ | drumsheds-flea | Drumsheds Flea | dated | 2 | Pending | — |
+| ☐ | drumsheds-flea | Drumsheds Flea | dated | 2 | Verified — awaiting integration | drumshedsFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 proposed dates; PR #68 |
 | ☐ | duck-pond-richmond | Richmond Duck Pond Market | standing | 0 | Pending | — |
 | ☐ | duck-pond-ruislip | Ruislip Duck Pond Market | standing | 0 | Pending | — |
 | ☐ | dulwich-beer-cider-festival | Dulwich Beer & Cider Festival | dated | 3 | Pending | — |
@@ -152,7 +154,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Pending | — |
 | ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Pending | — |
 | ☐ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Pending | — |
-| ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
+| ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); rechecked, still held |
 | ☑ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Integrated — verified | goEastVintage; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 merged dates; PR #65; reconciled 1 December 2026 |
 | ☐ | goldsmiths-fair | Goldsmiths' Fair | dated | 12 | Pending | — |
 | ☐ | goodge-place | Goodge Place Market | standing | 0 | Pending | — |
@@ -162,7 +164,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | greenwich | Greenwich Market | standing | 0 | Pending | — |
 | ☐ | groundwork-flower | Groundwork Flower Market | dated | 2 | Pending | — |
 | ☐ | guildhall-pancake-races | 23rd Shrove Tuesday Inter-Livery Pancake Races | dated | 1 | Pending | — |
-| ☐ | hackney-flea | Hackney Flea Market | dated | 22 | Pending | — |
+| ☐ | hackney-flea | Hackney Flea Market | dated | 22 | Verified — awaiting integration | hackneyFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 22 proposed dates; PR #68 |
 | ☐ | hali-london | HALI London 50th anniversary fair and programme | dated | 7 | Pending | — |
 | ☑ | hall-place-farmers | Hall Place Farmers' Market | dated | 2 | Integrated — verified | hallPlaceFarmers; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); PR #61; reconciled 1 December 2026 |
 | ☐ | ham-fair | Ham Fair | dated | 1 | Pending | — |
@@ -180,7 +182,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | hounslow-west-market-boot | Hounslow West Market and Car Boot | standing | 0 | Pending | — |
 | ☐ | hoxton-street | Hoxton Street Market | standing | 0 | Pending | — |
 | ☐ | hugglets-bearfest | Hugglets Winter BearFest / BLYTHE & friends | dated | 1 | Pending | — |
-| ☐ | hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | dated | 3 | Pending | — |
+| ☐ | hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | dated | 3 | Verified — awaiting integration | hydeParkWinterWonderland; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; PR #68 |
 | ☐ | ideal-home | Ideal Home Show | dated | 10 | Pending | — |
 | ☐ | imagine-southbank | Imagine family festival | dated | 11 | Pending | — |
 | ☐ | independent-ceramics-market-peckham | Independent Ceramics Market | dated | 5 | Pending | — |
@@ -202,11 +204,11 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | kew-orchids-after-hours | Kew Orchids After Hours | dated | 6 | Pending | — |
 | ☐ | kew-village | Kew Village Market | standing | 0 | Pending | — |
 | ☐ | kidbrooke-village | Kidbrooke Village Sunday Market | standing | 0 | Pending | — |
-| ☐ | kings-cross-winter | King's Cross Winter Market | dated | 2 | Pending | — |
-| ☐ | kingston-christmas | Kingston Christmas Market | dated | 2 | Pending | — |
+| ☐ | kings-cross-winter | King's Cross Winter Market | dated | 2 | Verified — awaiting integration | kingsCrossWinterMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 proposed dates; PR #68 |
+| ☐ | kingston-christmas | Kingston Christmas Market | dated | 2 | Partially integrated (proposed; not merged) | kingstonChristmasMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 proposed dates; additional date or programme question remains held; PR #68 |
 | ☐ | leadenhall-lunch | Trash & Treasure Street Food Lunchtimes | standing | 0 | Pending | — |
 | ☐ | leather-lane | Leather Lane Market | standing | 0 | Pending | — |
-| ☐ | leicester-square-christmas-market | Leicester Square Christmas Market / Skate Leicester Square festive market | dated | 3 | Pending | — |
+| ☐ | leicester-square-christmas-market | Leicester Square Christmas Market / Skate Leicester Square festive market | dated | 3 | Verified — awaiting integration | leicesterSquareChristmasMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; PR #68 |
 | ☐ | lewisham | Lewisham Market | standing | 0 | Pending | — |
 | ☐ | LFM-Balham | Balham Farmers' Market | standing | 0 | Pending | — |
 | ☐ | LFM-Blackheath | Blackheath Farmers' Market | standing | 0 | Pending | — |
@@ -249,7 +251,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | london-games-festival | London Games Festival | dated | 8 | Pending | — |
 | ☐ | london-gaming-market | London Gaming Market | dated | 1 | Pending | — |
 | ☐ | london-open-gardens | London Open Gardens | dated | 2 | Pending | — |
-| ☐ | london-parade | London Parade | dated | 1 | Pending | — |
+| ☐ | london-parade | London Parade | dated | 1 | Verified — awaiting integration | londonParade; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 1 proposed dates; PR #68 |
 | ☐ | lord-mayors-show | Lord Mayor's Show | dated | 1 | Pending | — |
 | ☐ | lower-marsh | Lower Marsh Market | standing | 0 | Pending | — |
 | ☐ | maida-hill | Maida Hill Market | standing | 0 | Pending | — |
@@ -281,7 +283,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | parched | Parched | dated | 1 | Pending | — |
 | ☐ | pbfa-london-rare-book | London Rare & Antiquarian Book Fair | dated | 2 | Pending | — |
 | ☐ | peckham-carboot | Peckham Car Boot | standing | 0 | Pending | — |
-| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md) |
+| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Partially integrated (proposed; not merged) | peckhamSalvageYard; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; additional date or programme question remains held; PR #68 |
 | ☐ | petticoat-lane | Petticoat Lane Market | standing | 0 | Pending | — |
 | ☐ | petticoat-lane-food | Petticoat Lane Street Food | standing | 0 | Pending | — |
 | ☐ | photo-london | Photo London | dated | 4 | Pending | — |
@@ -323,8 +325,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | south-harrow-indoor | South Harrow Indoor Market | standing | 0 | Pending | — |
 | ☐ | south-woodford | South Woodford Market | standing | 0 | Pending | — |
 | ☐ | southbank-unlimited | Unlimited Festival | dated | 5 | Pending | — |
-| ☐ | southbank-winter | Southbank Centre Winter Market | dated | 1 | Pending | — |
-| ☐ | southbank-winter-light | Southbank Centre Winter Light | dated | 10 | Pending | — |
+| ☐ | southbank-winter | Southbank Centre Winter Market | dated | 1 | Verified — awaiting integration | southbankWinterMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 1 proposed dates; PR #68 |
+| ☐ | southbank-winter-light | Southbank Centre Winter Light | dated | 10 | Verified — awaiting integration | southbankWinterLight; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 10 proposed dates; PR #68 |
 | ☐ | spitalfields-arts-market | Spitalfields Arts Market | dated | 30 | Pending | — |
 | ☐ | spitalfields-vinyl | Old Spitalfields Vinyl Market | standing | 0 | Pending | — |
 | ☐ | st-augustine-carboot | St Augustine's School Car Boot | standing | 0 | Pending | — |
@@ -345,11 +347,11 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | thames-side-woolwich | Thames-Side Studios Woolwich Open Studios | dated | 2 | Pending | — |
 | ☑ | thamesmead-model-railway | Thamesmead Model Railway Exhibition | dated | 2 | Integrated — verified | thamesmeadModelRailway; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 2 merged dates; PR #64; reconciled 1 December 2026 |
 | ☐ | the-grove | The Grove Market | standing | 0 | Pending | — |
-| ☐ | trafalgar-square-christmas | Christmas in Trafalgar Square | dated | 3 | Pending | — |
+| ☐ | trafalgar-square-christmas | Christmas in Trafalgar Square | dated | 3 | Verified — awaiting integration | trafalgarChristmasMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; PR #68 |
 | ☐ | trooping-colour | Trooping the Colour | dated | 1 | Pending | — |
 | ☐ | tudor-barn-eltham-showcase | Tudor Barn Wedding Showcase Evening | dated | 1 | Pending | — |
 | ☐ | tufnell-park | Tufnell Park Market | standing | 0 | Pending | — |
-| ☐ | under-the-flyover-flea | Under The Flyover Flea | dated | 4 | Pending | — |
+| ☐ | under-the-flyover-flea | Under The Flyover Flea | dated | 4 | Verified — awaiting integration | underFlyoverFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 4 proposed dates; PR #68 |
 | ☐ | urban-makers-spitalfields | Urban Makers at Old Spitalfields Market | standing | 0 | Pending | — |
 | ☐ | vaisakhi-square | Vaisakhi on the Square | dated | 1 | Pending | — |
 | ☐ | vegan-festival-kingston | London Vegan Festival Kingston | dated | 1 | Pending | — |
@@ -360,7 +362,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Partially integrated | vipRecordRussellSquare; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 1 merged date; 10 October held; PR #63; reconciled 1 December 2026 |
 | ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
 | ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
-| ☐ | walthamstow-flea | Walthamstow Flea Market | dated | 2 | Pending | — |
+| ☐ | walthamstow-flea | Walthamstow Flea Market | dated | 2 | Verified — awaiting integration | walthamstowFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 proposed dates; PR #68 |
 | ☐ | walthamstow-saturday-social | Walthamstow Saturday Social Food Market | standing | 0 | Pending | — |
 | ☐ | walthamstow-sunday-social | Walthamstow Sunday Social Market | standing | 0 | Pending | — |
 | ☐ | walthamstow-traditional | Walthamstow Market | standing | 0 | Pending | — |
@@ -377,7 +379,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | wimbledon-art-fair | Wimbledon Art Fair | dated | 4 | Pending | — |
 | ☐ | wimbledon-homes-antiques | Wimbledon Homes & Antiques Fair | dated | 6 | Pending | — |
 | ☐ | wine-tribe-africa-centre | Wine Tribe Festival: African Wine Exhibition | dated | 1 | Pending | — |
-| ☐ | winter-by-the-river | Winter by the River | dated | 3 | Pending | — |
+| ☐ | winter-by-the-river | Winter by the River | dated | 3 | Verified — awaiting integration | winterByRiver; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 proposed dates; PR #68 |
 | ☐ | wood-street-indoor | Wood Street Indoor Market | standing | 0 | Pending | — |
 | ☐ | woodgrange | Woodgrange Market | standing | 0 | Pending | — |
 | ☐ | wow-london-festival | WOW London Festival (Women of the World) | dated | 3 | Pending | — |
@@ -408,3 +410,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 ## First tranche merged and reconciled — 1 December 2026
 
 All five data PRs #61–#65 merged into main. Reconciliation performed against commit `1689ee2d6abc89dad58c63800ed2345ab60a6101`, matching exact date/production ID pairs to all five batch evidence files, and the frozen staging register. 90 additional explicit dated entries, including 89 under original keys and one additional Wandsworth date. The additional Pop & Collectibles Market name shares seven Comic Mart occurrences; do not count these twice. No duplicate date/ID pairs; 29 original identities complete, one partial (Russell Square October held), five held, 289 pending; 295 nonterminal. The original 20 scheduled IDs still need independent review. Baseline 94 explicit entries / seven recurrence rules; current 184 explicit entries / seven recurrence rules. 304 rendered occurrences in automated Chromium preview. ACTIVE_YEAR remains 2026. Browser checks passed at desktop/mobile in [first run](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/46764531549) and [second run](https://github.com/SachinKainth/greater-london-markets-events-calendar/actions/runs/46765301552); hosted Cloudflare preview remains outstanding (#37), screenshots generated but not visually reviewed. This reconciliation checks integration against saved evidence, not a fresh source re-verification. Historical batch descriptions above retain their original proposal wording.
+
+## Second tranche — proposed flea and winter additions
+
+[Flea and winter verification](verification/2027-flea-winter-2026-12-01.md) — 16 programme identities, 65 dated entries proposed; 14 complete at core-fact level, 2 partial and Giant remains held. Main remains at 184 until merge. Source observations retain retrieval outcomes, competing values and decisions. Hosted preview deferred per user instruction, CI mandatory.
