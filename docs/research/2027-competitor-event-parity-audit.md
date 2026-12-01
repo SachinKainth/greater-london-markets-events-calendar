@@ -1686,3 +1686,62 @@ July English indexed snapshot (25 November) and accessible page (19 November) bo
 July status P, 12/108 distinct titles, arithmetic difference 96. Not an exact missing-record count. Ealing temporary location and Brockley geographic tag are previously documented discrepancies. No exact market sessions independently confirmed in this batch. Pride in London organiser explicitly confirms 3 July 2027; detailed route and stage programme remain pending. Sources: https://prideinlondon.org/ ; https://events.prideinlondon.org/parade2027/rta . Classify as festival, not market.
 
 Matrix now 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. Production data unchanged.
+
+## 54. July market extraction — batch 2 (1 December 2026)
+
+English, Spanish and French indexed July excerpts expose 48 additional market title strings, deduplicated against the title-only block of section 53. English headline remains 280 events / 108 markets, snapshot dated 25 November. Sources: https://roamldn.com/events/july/ ; https://roamldn.com/es/eventos/julio/ ; https://roamldn.com/fr/evenements/juillet/ .
+
+- Berwick Street Market
+- Bloomsbury Lunch Farmers' Market
+- Borough Market
+- Brixton Village
+- Bromley Charter Market
+- Camden Market
+- Catford Market
+- Chapel Market
+- Chrisp Street Market
+- Church Street Market
+- Queen’s Market
+- Queen’s Square Market
+- Ridley Road Market
+- Roman Road Market
+- Roman Road Square Market
+- Rupert Street Market
+- Seven Sisters Market
+- Shepherd's Bush Market
+- Street Food Market at St James’s Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- The Blue Market
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Walthamstow Market
+- Watney Market
+- Westminster Bridge Lunch Farmers' Market
+- Whitechapel Market
+- Whitecross Street Market
+- Wood Street Indoor Market
+- Queen’s Sunday Market
+- Queens Park Farmers' Market
+- Ridley Road Sunday Collective
+- Stroud Green Market
+- Victoria Park Market
+- Walthamstow Farmers' Market
+- Walthamstow Sunday Market
+- Wanstead Market
+- Columbia Road Flower Market
+- Food and Farmers Market at Beckenham Place Park
+- High Street Kensington Farmers' Market
+- Highbury Fields Farmers' Market
+- Horniman Market
+- Islington Farmers' Market
+- Stepney City Farm Farmers Market
+- Old Spitalfields Market
+
+Cumulative 60 distinct titles against the reported 108 market records; arithmetic difference 48, not a verified count of missing unique identities. July remains P. Exclude walking tours, workshops and pub events. Indexed excerpts contain displaced recurrence fields near event boundaries; do not automatically attach adjacent metadata to titles. Beckenham Place Park and Walthamstow borough corrections already documented. No independent July dates confirmed for these recurring markets in this pass.
+
+BST Hyde Park: the English July summary mentions 10 July, but the official event information confirms separate July headliner dates: Billie Eilish 3 July (sold out at time of check), RAYE 10 and 11 July. Keep distinct dated concerts within the festival series rather than one 10 July record; ticket availability is volatile. This corroborates/updates the existing BST research, not part of the market denominator. Source: https://www.bst-hydepark.com/info-details/general-info/ ; https://www.bst-hydepark.com/events/billie-eilish-sat-3-july/ .
+
+Matrix unchanged: 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. No production data changed.
