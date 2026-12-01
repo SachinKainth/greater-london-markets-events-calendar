@@ -557,3 +557,45 @@ Primary source: https://www.sjp.org.uk/visit-us/
 - **Southbank Centre Winter Market 2026:** resolved as a duplicate title/alias, not a separate market. Use the official Southbank Centre end date and closure dates above.
 - **Lower Stable Street Market:** Roam's Jan-range listing conflicts with King's Cross official dates; treat as a source discrepancy and do not create January sessions.
 
+
+
+## 16. Roam January index: year-crossing market omissions and false-positive (1 December 2026)
+
+A further pass over the January page's search-indexed text surfaced the Lower Stable Street Market as a long-running January listing, with a reported 16 October 2026–14 January 2027 range. This is a **false-positive date range** against King's Cross's official calendar: Lower Stable Street's 2026 Christmas market dates are 26–29 November and 10–13 December only, while its regular weekend market is described by its operator as running from Easter. Do not create January sessions.
+
+The title-level January sample therefore increases from 88 to **89 distinct title strings** by adding Lower Stable Street Market as a Roam-indexed record. The comparison becomes 61 exact-title matches and 28 title-level no-hits. The no-hit is not a candidate event addition; it is a competitor date-quality defect.
+
+The same source cross-check identifies three real January market series that are confirmed by their own organisers/official local destination pages but were not found in the accessible January indexed extract:
+
+| Market | Primary source dates/schedule | Roam January audit result |
+|---|---|---|
+| King's Cross Winter Market, Granary Square | 26 Nov 2026–3 Jan 2027; closed 1 Jan; open 2–3 Jan, 11:00–22:00; free | Not surfaced in Roam January indexed search extract. Competitor omission candidate; add to our inventory if not already represented. |
+| Kingston Christmas Market, Ancient Market Place | 12 Nov 2026–3 Jan 2027; council planning record confirms opening dates and break from 4 Jan | Not surfaced in Roam January indexed search extract. Competitor omission candidate; the main benchmark already contains Kingston Christmas Market. Confirm New Year's Day trading hours separately. |
+| Canopy Market, West Handyside Canopy | Regular market is year-round: full market Fri–Sun; street-food-only edition Wed–Thu. Separate Christmas Under the Canopy event ends 23 Dec. | Not surfaced in Roam January indexed search extract. Competitor omission candidate; the main benchmark already contains Canopy Market. Confirm exact holiday restart dates with operator. |
+
+The Southbank Centre Winter Market is present in Roam's indexed January content under multiple near-duplicate titles. Southbank Centre's official activity page confirms one market series, 2 November 2026–3 January 2027, closed 25 December, 31 December and 1 January; therefore 2–3 January are the only January sessions. The 2026-suffixed Roam entries are aliases/duplicates, and the Roam 4 January end date is not supported by the Centre's current page.
+
+Sources:
+- King's Cross official Christmas markets: https://www.kingscross.co.uk/christmas/markets
+- Kingston First: https://kingstonuponthames.info/christmas
+- Kingston council planning record: https://www.planningapp.org/committee-appraisals/ifoorkckhd9mnre6oiq
+- Canopy Market operator: https://canopymarket.co.uk/about/
+- King's Cross Canopy Market: https://www.kingscross.co.uk/the-canopy-market
+- Lower Stable Street market season: https://www.kingscross.co.uk/christmas/markets ; https://localstalls.com/uk/event/london/lower-stable-street-market
+- Southbank Centre: https://www.southbankcentre.co.uk/activity/winter-market/
+
+### 16.1 January extraction status after batch 6
+
+| Measure | Current result |
+|---|---:|
+| Roam January headline category count | 124 |
+| Distinct title strings surfaced in January indexed extracts | 89 |
+| Exact-title matches in benchmark research among those 89 | 61 |
+| No exact-title matches among those 89 | 28 |
+| Additional rolling-directory cross-reference title strings | 23 |
+| Primary-verified no-hit recurring series in rolling cross-reference | 6 |
+| Independently verified January series absent from Roam's January extract | 3 |
+| Roam January false-positive date-range lead | 1 (Lower Stable Street Market) |
+| Complete enumeration of the 124 January records | Not complete |
+
+**Important extraction caveat:** the ordinary rendered January page exposes the 124 category count and calendar counts, but not the market-only record set. The search-indexed page extract exposes a partial first-occurrence/long-run sample, and the rolling market directory exposes a separate current-date window. These cannot be treated as a complete export of the 124 January market records. Continue to record this limitation rather than manufacturing a 124-row list.
