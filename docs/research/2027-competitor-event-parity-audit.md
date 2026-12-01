@@ -4437,3 +4437,69 @@ These three venue-confirmed extended leads are not proven matches to the generic
 ### Matrix checkpoint
 
 The LDN Directory January remains P. All ten distinct visible indexed titles dispositioned (5 existing missing standing market identities, 1 undated art trail with already-counted February lead, 2 generic extended venue leads, 2 unresolved workshop leads); three separately named extended venue programmes tracked. Full dynamic card inventory and date/borough filter results remain inaccessible in this retrieval. No January denominator, no new counted core identities or days. Ninth explicit second-pass cell (9/156), January 9/13; 0 C, 82 P, 24 R, 50 N unchanged. Cumulative 272 missing core identities (150 standing, 122 dated), 477 published programme days. No production changes, tests or deployment. Next: On In London January.
+
+## 115. Matrix-first: On In London January 2027 (1 December 2026)
+
+### Source identity and snapshot correction
+
+The matrix comparator originally specified https://www.oninlondon.com/events (aggregator). The similarly named https://onin.london/ is a separate domain and editorial article archive. No shared ownership or common event inventory established by this audit; prior sections 82–83 used the editorial domain as supplemental evidence, not proof of aggregator parity. Keep the original 13-site matrix denominator and track editorial discoveries separately until source relationship is verified. The aggregator's https://www.oninlondon.com/about describes automated ingestion from 30+ sources (operator claim). Its current category overview reports 5,232 events across 18 categories, including 19 Markets, but this is not a January denominator. Category snapshots vary by crawl.
+
+### Markets category: complete current visible card identity crosswalk
+
+https://www.oninlondon.com/events/markets now exposes 19 upcoming cards dated 2–6 December 2026; a separate retrieval of the same URL still returned the older 18-card May snapshot. Current 19/19 mapped below to previously counted LFM identities; all are missing from the production baseline, none is newly missing. Primary directory https://www.lfm.org.uk/markets-home/ independently lists the same 19 markets. This is a bounded category snapshot, not the January inventory.
+
+| Card group | Normal operating day(s) per LFM | Existing ledger identities |
+|---|---|---|
+| Swiss Cottage | Wednesday | LFM-Swiss-Cottage |
+| Bloomsbury Lunch | Wednesday and Thursday | LFM-Bloomsbury-Lunch |
+| Westminster Bridge Lunch | Thursday | LFM-Westminster-Bridge-Lunch |
+| Twickenham | Saturday | LFM-Twickenham |
+| West Hampstead | Saturday | LFM-West-Hampstead |
+| Wimbledon | Saturday | LFM-Wimbledon |
+| Ealing | Saturday | LFM-Ealing |
+| Balham | Saturday | LFM-Balham |
+| Parliament Hill | Saturday | LFM-Parliament-Hill |
+| Notting Hill | Saturday | LFM-Notting-Hill |
+| Pimlico Road | Saturday | LFM-Pimlico-Road |
+| South Kensington | Saturday | LFM-South-Kensington |
+| Queens Park | Sunday | LFM-Queens-Park |
+| Walthamstow | Sunday | LFM-Walthamstow |
+| Marylebone | Sunday | LFM-Marylebone |
+| Islington | Sunday | LFM-Islington |
+| Blackheath | Sunday | LFM-Blackheath |
+| High Street Kensington | Sunday | LFM-High-Street-Kensington |
+| Highbury Fields | Sunday | LFM-Highbury-Fields |
+
+Highbury Fields is the additional identity relative to the May snapshot; primary https://www.lfm.org.uk/markets/highbury-fields/ confirms Sunday opening since 26 July 2026. Bloomsbury's Wednesday-only comparator card underrepresents its Wed/Thu operator schedule. LFM states 51 trading weeks and Christmas/New Year closure, but no current 2026/27 dated holiday notice was retrieved; indexed notices refer to prior years. Do not generate 2/3 January as independently confirmed sessions, or assume a missed Thursday is a separate market identity.
+
+### Other aggregator surfaces
+
+- https://www.oninlondon.com/events/festivals accessible snapshot 18 cards, mainly October/November 2026, one April lead; no January card in this snapshot, not evidence of no January festivals. Category overview separately reports 15.
+- https://www.oninlondon.com/events/art-and-exhibitions accessible snapshot capped at 60, mostly October 2026; includes health clinics and exercise classes misclassified as exhibitions. Current overview reports 131, so do not equate capped snapshot with complete inventory.
+- https://www.oninlondon.com/events/seasonal accessible snapshot capped at 60 and stale; 178 in current overview. No January denominator.
+- https://www.oninlondon.com/events/family current indexed snapshot has six January cards: Newham early-years conference (4 Jan), IncludEd school conference (16 Jan), Shakespeare's Globe teaching workshop (19 Jan), Sidcup parent pub quiz (20 Jan), Battersea/Clapham parent pub quiz (25 Jan), HEP Inclusion/SEND conference (28 Jan). Professional conferences/workshop are out of core public-market scope; two parent social events are extended leads, primary dates not verified.
+- https://www.oninlondon.com/events/sport indexed January cards: Masters Snooker 17 Jan (already tracked extended programme), Padel Play Dates 29 Jan (extended lead, not primary verified). No full session extraction.
+
+### Supplemental editorial-domain January follow-up (not direct aggregator matches)
+
+| Identity | Target-year evidence | Disposition and source |
+|---|---|---|
+| Hyde Park Winter Wonderland | Through 3 Jan | Already counted section 109; editorial https://onin.london/hyde-park-winter-wonderland-opens-registration-for-winter-wishes-2026-a-free-accessible-low-sensory-experience-for-all/ |
+| LUMINISCENCE | Christmas version through 2 Jan, regular run reported through 30 Jan vs Visit London 6 Feb | Extended immersive performance; https://luminiscence.com/london/ confirms festive end; https://westminstercathedral.org.uk/volunteers-needed/ says late January, https://westminstercathedral.org.uk/luminiscence-availability/ lists 2 Jan; final regular end and full performance schedule held |
+| Nikon Comedy Wildlife Awards immersive exhibition | Through 8 Feb | Newly verified exhibition-run lead; current venue https://frameless.com/exhibitions/comedy-wildlife-awards/ supersedes editorial January-only end https://onin.london/comedy-wildlife-photography-awards-opens-immersive-residency-at-frameless/; included with paid FRAMELESS ticket, not free |
+| The Hallelujah House: Inside Handel's HQ | 17 Sep 2026–14 Mar 2027 | Primary https://handelhendrix.org/events/the-hallelujah-house-inside-handels-hq confirms exhibition included with general admission; Wed–Sun 10–17, last entry 16, holidays separate |
+| Christmas at the Paddington Bear Experience | 10 Nov 2026–4 Jan 2027 | Primary https://paddingtonbearexperience.com/christmas/ confirms seasonal overlay, not a separate market; extended family attraction |
+| Monopoly Lifesized | Closing 3 Jan | Editorial and secondary Time Out corroborate closure; primary end not located; routine attraction/extended closing notice, no new core days |
+| Brick Lane Music Hall adult pantomime | 21 Jan–6 Mar | Previously verified extended theatre run section 82, no duplicate |
+| Line of Duty: Operation Echo | Advertised booking dates from 26 Jan | Extended immersive lead, primary session inventory outstanding; duplicate editorial articles https://onin.london/66066-2/ and https://onin.london/line-of-duty-operation-echo/ |
+| Speculations | Through 3 Jan per editorial | Theatre run candidate, primary production page https://www.marylebonetheatre.com/productions/speculations located, exact closing date not independently exposed in retrieved result |
+| Homo Alone 2 | Through 3 Jan per editorial | Extended theatre candidate, primary date not checked |
+| Hogwarts in the Snow | Through 17 Jan | Leavesden, Hertfordshire, outside Greater London; exclude |
+| Kuchisabi residency | Opens 8 Jan | Restaurant opening, not a public market; individual future community events to monitor only |
+| Market Halls festive menu | Through 3 Jan | Routine restaurant seasonal offer, no separate market identity |
+
+Two primary-confirmed exhibition runs (Nikon and Handel) and one primary-confirmed seasonal attraction overlay (Paddington) are retained in separate run/extended records; no daily session inflation. Existing editorial references do not establish direct aggregator membership.
+
+### Matrix checkpoint
+
+On In London January remains P: 19/19 current market cards mapped, but these are December standing-series cards, not January dated inventory. Six family and two sport January cards assessed at scope level; other categories are stale/capped. Full January snapshot not established. Tenth explicit second-pass cell (10/156), January 10/13; 0 C, 82 P, 24 R, 50 N unchanged. No newly counted core identities or days: cumulative 272 missing core identities (150 standing, 122 dated), 477 published programme days. Editorial source identity correction retained for future audit. No production changes, tests or deployment. Next: AskGreaterLondon January.
