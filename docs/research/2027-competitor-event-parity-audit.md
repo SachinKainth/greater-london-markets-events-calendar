@@ -900,7 +900,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | On In London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
-| Roam LDN | P | P | P | P | P | P | — | — | — | — | — | — |
+| Roam LDN | P | P | P | P | P | P | P | — | — | — | — | — |
 | Stallday | P | — | — | — | — | — | — | — | — | — | — | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -1663,3 +1663,26 @@ The French and Spanish indexed June calendar excerpts directly expose 18 additio
 Cumulative 95 distinct title strings against 108 headline market listings; arithmetic difference 13. June remains P; the title count does not establish category-level identity or dated instance completeness. The French excerpt confirms Whitechapel Monday–Saturday 08:00–18:00, consistent with council evidence already recorded in section 51, unlike the earlier English metadata. It also explicitly identifies Spitalfields Vinyl Market as first/third Friday, preserving the earlier operator-source conflict. Greenwich Market's French metadata gives unusually long daily hours; do not copy these into public stall schedules. Walthamstow street, Sunday and farmers' markets remain distinct formats. No new individual June dates independently confirmed in this pass.
 
 Matrix unchanged: 15 P, 24 R, 1 N, 116 pending, 0 C; 40/156 investigated to some degree. Production data unchanged.
+
+## 53. June checkpoint and July extraction — batch 1 (1 December 2026)
+
+June retains 95 distinct titles / 108 headline records, arithmetic gap 13. Current accessible English June and French June text searches did not expose Bermondsey Antiques Market or Hall Place respectively. This is a retrieval limitation, not proof of omission. Sources: https://roamldn.com/events/june/ ; https://roamldn.com/fr/evenements/juin/ . June stays P.
+
+July English indexed snapshot (25 November) and accessible page (19 November) both report 280 total events / 108 markets; the rolling best-time guide now reports 343 events, but does not provide a comparable market denominator. Sources: https://roamldn.com/events/july/ ; https://roamldn.com/es/eventos/julio/ ; https://roamldn.com/best-time-to-visit-london/ . The English 1 July and Spanish 3 July indexed excerpts explicitly expose these 12 distinct market titles:
+
+- Acton Market
+- Alfies Antiques Market
+- Barking Market
+- Beresford Square Market
+- Archway Market
+- Balham Farmers' Market
+- Broadway Market
+- Brockley Market
+- Camden Passage Market
+- Crystal Palace Food Market
+- Ealing Farmers' Market
+- Fulham Farmers' Market
+
+July status P, 12/108 distinct titles, arithmetic difference 96. Not an exact missing-record count. Ealing temporary location and Brockley geographic tag are previously documented discrepancies. No exact market sessions independently confirmed in this batch. Pride in London organiser explicitly confirms 3 July 2027; detailed route and stage programme remain pending. Sources: https://prideinlondon.org/ ; https://events.prideinlondon.org/parade2027/rta . Classify as festival, not market.
+
+Matrix now 16 P, 24 R, 1 N, 115 pending, 0 C; 41/156 investigated to some degree. Production data unchanged.
