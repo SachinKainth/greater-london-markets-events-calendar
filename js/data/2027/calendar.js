@@ -571,6 +571,14 @@ const individualEvents = [
     "eventId": "myddletonRoadMarket"
   },
   {
+    "date": "2027-02-07",
+    "eventId": "frockMeChelsea",
+    "overrides": {
+      "link": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "time": "11:00–17:30"
+    }
+  },
+  {
     "date": "2027-02-08",
     "eventId": "openArtShow"
   },
@@ -613,11 +621,27 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-14",
+    "eventId": "independentCeramicsPeckham",
+    "overrides": {
+      "link": "https://independentceramicsmarket.com/",
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-02-21",
     "eventId": "judysChelsea",
     "overrides": {
       "time": "11:00–16:00",
       "link": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db"
+    }
+  },
+  {
+    "date": "2027-02-21",
+    "eventId": "cardMarketLondon",
+    "overrides": {
+      "link": "https://cardmarketevents.com/event/london-3/",
+      "time": "10:00–16:00 (standard entry from 10:30)"
     }
   },
   {
@@ -630,6 +654,14 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–16:00",
       "link": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346"
+    }
+  },
+  {
+    "date": "2027-02-28",
+    "eventId": "huggletsBearFest",
+    "overrides": {
+      "link": "https://hugglets.com/festivals/wbf27-2/",
+      "time": "11:00–16:00"
     }
   },
   {
@@ -708,6 +740,14 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-03-14",
+    "eventId": "frockMeKensington",
+    "overrides": {
+      "link": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "time": "11:00–17:30"
     }
   },
   {
@@ -818,6 +858,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-11",
+    "eventId": "frockMeChelsea",
+    "overrides": {
+      "link": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "time": "11:00–17:30"
+    }
+  },
+  {
     "date": "2027-04-17",
     "eventId": "judysMarylebone",
     "overrides": {
@@ -923,6 +971,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-09",
+    "eventId": "frockMeChelsea",
+    "overrides": {
+      "link": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "time": "11:00–17:30"
+    }
+  },
+  {
     "date": "2027-05-11",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1021,6 +1077,14 @@ const individualEvents = [
     "eventId": "drumshedsFlea",
     "overrides": {
       "time": "10:00–16:00"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "frockMeVictoria",
+    "overrides": {
+      "link": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "time": "11:00–17:30"
     }
   },
   {
@@ -1210,6 +1274,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-11",
+    "eventId": "independentCeramicsPeckham",
+    "overrides": {
+      "link": "https://independentceramicsmarket.com/",
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-09-12",
     "eventId": "adamsAntiques"
   },
@@ -1218,6 +1290,14 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-09-12",
+    "eventId": "independentCeramicsPeckham",
+    "overrides": {
+      "link": "https://independentceramicsmarket.com/",
+      "time": "11:00–17:00"
     }
   },
   {
@@ -1388,6 +1468,14 @@ const individualEvents = [
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-10-31",
+    "eventId": "cardMarketLondon",
+    "overrides": {
+      "link": "https://cardmarketevents.com/event/london-4/",
+      "time": "10:00–16:00 (standard entry from 10:30)"
+    }
+  },
+  {
     "date": "2027-11-01",
     "eventId": "spiritOfChristmas"
   },
@@ -1476,8 +1564,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-12-04",
+    "eventId": "independentCeramicsPeckham",
+    "overrides": {
+      "link": "https://independentceramicsmarket.com/",
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-12-05",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-12-05",
+    "eventId": "independentCeramicsPeckham",
+    "overrides": {
+      "link": "https://independentceramicsmarket.com/",
+      "time": "11:00–17:00"
+    }
   },
   {
     "date": "2027-12-11",
