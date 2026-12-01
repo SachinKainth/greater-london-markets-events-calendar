@@ -901,7 +901,7 @@ All 19 operator directory entries enumerated. Ealing and Swiss Cottage remain no
 | Time Out London | P | — | — | — | — | — | — | — | — | — | — | — |
 | Antiques Fair Map | R | R | R | R | R | R | R | R | R | R | R | R |
 | Roam LDN | P | P | P | P | P | P | P | P | P | P | N | N |
-| Stallday | P | P | P | P | P | — | P | P | — | P | P | — |
+| Stallday | P | P | P | P | P | — | P | P | P | P | P | — |
 | London Farmers' Markets | R | R | R | R | R | R | R | R | R | R | R | R |
 | Visit London | P | — | — | — | — | — | — | — | — | — | — | — |
 | AskGreaterLondon | P | — | — | — | — | — | — | — | — | — | — | — |
@@ -2840,3 +2840,173 @@ Primary and secondary verification:
 - Go East Vintage: Wapping Power Station festive weekend remains a 2026 edition (5–6 December); the organiser has other 2027 announcements but do not assume they are Wapping editions. https://www.goeast.uk/ ; https://towerhamletsslice.co.uk/events/go-east-vintage-festive-weekender-at-wapping-powerhouse/ .
 
 Cumulative directory rows 311/441, arithmetic gap 130. Next area Alexandra Palace / Muswell Hill. No new monthly cells advanced: Richmond May already P. Matrix unchanged: 27 P, 24 R, 3 N, 102 pending, 0 C; 54/156 investigated to some degree. Production calendar unchanged.
+
+## 74. Stallday directory extraction — batch 6 (1 December 2026)
+
+Direct directory snapshot https://stallday.co.uk/markets lines 348–520: 64 records across 32 area groups. Directory headline 441 across 230 areas. Names transcribed in source order; separate area listings of similarly named markets are retained for identity review. 
+
+### Leyton
+
+- Leyton Carboot
+- New Spitalfields Market
+
+### Lisson Grove
+
+- Alfies Antique Market
+- Church Street Market
+
+### London Bridge
+
+- Borough Market
+- Vinegar Yard
+
+### London Fields
+
+- Broadway Market
+- Netil Market
+
+### Mile End
+
+- The East London Vintage Furniture & Flea Market
+- Urban Makers Christmas Market
+
+### Morden
+
+- Abbotsbury Road Market
+- Young Makers' Christmas Market
+
+### Muswell Hill
+
+- Muswell Hill Creatives Fairs
+- Muswell Hill Market
+
+### Nine Elms
+
+- New Covent Garden Flower Market
+- Nine Elms Market and Boot Sale
+
+### Orpington
+
+- Orpington Market
+- Walnuts Craft Market
+
+### Paddington
+
+- Market Halls Paddington
+- Merchant Square Food Market
+
+### Primrose Hill
+
+- Primrose Hill Food Market
+- The Camden Vintage Furniture & Flea Market
+
+### Queen's Park
+
+- Queens Park Farmers' Market
+- Salusbury Sunday Market
+
+### Raynes Park
+
+- Antique Fair
+- Raynes Park Car Boot Sale
+
+### Richmond
+
+- Richmond Craft Fair
+- Richmond Duck Pond Market
+
+### Romford
+
+- Romford Market
+- Romford Shopping Hall
+
+### Rotherhithe
+
+- Joulumyyjäiset // Christmas Fair (Finnish Church in London)
+- Julebasar (Norwegian Church in London)
+
+### Seven Dials
+
+- Earlham Street Market
+- Seven Dials Market
+
+### Soho
+
+- Berwick Street Market
+- Rupert Street Market
+
+### Swiss Cottage
+
+- Swiss Cottage Farmers' Market
+- Swiss Cottage Market
+
+### Sydenham
+
+- Sydenham Car Boot Sale
+- Sydenham Night Market
+
+### Tottenham
+
+- Tottenham Car Boot Sale
+- Tottenham Green Market
+
+### Trafalgar Square
+
+- Christmas in Trafalgar Square
+- St Martin in the Fields Market
+
+### Uxbridge
+
+- Pavilions Market Square, Uxbridge
+- Uxbridge Markets
+
+### Vauxhall
+
+- Market Place Vauxhall
+- Metropolis Vauxhall
+
+### Wanstead
+
+- STAAR Market
+- Wanstead Market
+
+### Wapping
+
+- Go East Vintage Flea at Wapping Power Station
+- Wapping Market
+
+### Waterloo
+
+- Lower Marsh Market
+- Westminster Bridge Lunch Farmers' Market
+
+### West Green / Tottenham
+
+- No Car Boot Sale
+- West Green Market
+
+### West Hampstead
+
+- West Hampstead Christmas Market
+- West Hampstead Farmers' Market
+
+### White City
+
+- KERB White City
+- Wood Lane Food Market
+
+### Wimbledon Village
+
+- Christmas in the Village
+- Wimbledon Village farmers market
+
+### Wood Green
+
+- The Mall Wood Green Market Hall
+- Wood Green Saturday Market
+
+Benchmark substring check: 31 matches, 33 no-hits. Candidate gaps: Leyton Carboot; Vinegar Yard; The East London Vintage Furniture & Flea Market; Urban Makers Christmas Market; Young Makers' Christmas Market; Muswell Hill Creatives Fairs; New Covent Garden Flower Market; Walnuts Craft Market; Market Halls Paddington; Merchant Square Food Market; The Camden Vintage Furniture & Flea Market; Antique Fair; Romford Shopping Hall; Joulumyyjäiset // Christmas Fair (Finnish Church in London); Julebasar (Norwegian Church in London); Earlham Street Market; Seven Dials Market; Sydenham Night Market; Tottenham Car Boot Sale; Christmas in Trafalgar Square; St Martin in the Fields Market; Pavilions Market Square, Uxbridge; Market Place Vauxhall; Metropolis Vauxhall; STAAR Market; Go East Vintage Flea at Wapping Power Station; Wapping Market; No Car Boot Sale; West Hampstead Christmas Market; KERB White City; Christmas in the Village; Wimbledon Village farmers market; Wood Green Saturday Market. These are title-level leads only. In particular distinguish wholesale New Spitalfields/New Covent Garden, permanent food halls and separate event programmes. 'No Car Boot Sale' is the literal directory title, not evidence of cancellation; verify operator before classifying. Richmond Craft Fair organiser confirms 8 May 2027 (previously researched): https://www.richmondcraftfair.co.uk/about . Muswell Hill Creatives' fair page still shows 2026 dates only, so no 2027 dates inferred: https://www.muswellhillcreatives.com/fairs.html .
+
+Supplemental check of upcoming Battersea Park directory record: Stallday https://stallday.co.uk/markets/the-decorative-antiques-textiles-fair explicitly lists 19–24 January and 11–16 May 2027. Organiser additionally confirms 28 September–3 October 2027 at Evolution London: https://decorativefair.com/ ; https://decorativefair.com/autumn-fair/ . LARTA is an associated specialist fair on the mezzanine during 19–24 January, independently confirmed: https://larta.net/visitor-info/ . Keep parent/child event relationship. September advances to P because dated evidence is linked to a directory series; no individual recurring sessions established.
+
+Cumulative 311/441 directory records, arithmetic gap 130. Next group Alexandra Palace / Muswell Hill. Matrix 28 P, 24 R, 3 N, 101 pending, 0 C (55/156 investigated to some degree). Production data unchanged.
