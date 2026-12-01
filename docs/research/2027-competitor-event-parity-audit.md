@@ -6912,3 +6912,87 @@ https://www.inlondontoday.com/ currently displays 1 Dec 2026 daily content and 2
 ### November batch checkpoint
 
 All thirteen targeted November investigation records appended. Jan–Nov each 13/13; second-pass 143/156 (91.7%), 13 remaining. First pass 156/156. Current status distribution 87 P, 24 R, 45 N, 0 C (November Roam N upgraded to P; earlier matrix snapshot retained as historical). One additional counted core dated identity, one programme day. Cumulative 323 missing core identities (157 standing, 166 dated), 675 published missing programme days. Production baseline blobs checked unchanged from section 91 and neither contains Lord Mayor's Show. No production edits, application tests or deployment. November Roam 108 headline market listings without verified title numerator; full extraction, session verification and unannounced Christmas programmes remain unresolved. Next: December, all 13 comparators.
+
+## 247–248. Matrix-first: December Antiques Fair Map and London Farmers' Markets (1 December 2026)
+
+Reopened https://antiquesfairmap.co.uk/area/london/ (10 records) and https://www.lfm.org.uk/markets-home/ (19 operator locations). Existing 28-identity crosswalk retained. Crook Log and Wimbledon have no December edition in their published 2027 programmes. Marylebone Sunday pattern would yield 5, 12, 19, 26 Dec; Old Spitalfields Thursday antiques pattern 2, 9, 16, 23, 30 Dec; Greenwich daily pattern requires festive exceptions. No newly announced December dates established from these two directories.
+
+LFM nominal projection: four Saturdays × 9, four Sundays × 7, five Wednesdays × 2 and five Thursdays × 2 = 84 possible openings before exceptions. Christmas Day falls on Saturday, Boxing Day on Sunday; no assumption these markets will operate. Operator's 51-week claim does not identify exact Christmas closures. Both R retained.
+
+## 249. Matrix-first: Roam LDN December 2027
+
+Direct https://roamldn.com/events/december/ and French/Spanish equivalents https://roamldn.com/fr/evenements/decembre/ and https://roamldn.com/es/eventos/diciembre/ explicitly describe December 2026. Spanish indexed 1293 total is not a target-year denominator. Seasonal https://roamldn.com/london-christmas-markets-and-winter-events/ is 2026–27, not 2027–28. Targeted year searches did not establish December 2027 market membership. N retained. No extrapolation from November rollover, and no assumption of zero events.
+
+## 250. Matrix-first: London Travel Geek December 2027
+
+https://www.londontravelgeek.co.uk/whats-on/big-events/ (updated 30 Nov) contains five target-month cards: The Winslow Boy (1 Dec), Bros (3 Dec), Heilung (8 Dec), Sophie Ellis-Bextor (15 Dec), Human League (19 Dec). All extended entertainment, not individually ticket-verified here. Dedicated https://www.londontravelgeek.co.uk/articles/things-to-do-in-london-in-december/ is explicitly 2026. Food guide https://www.londontravelgeek.co.uk/articles/london-food-festivals-2027/ gives London Vegan Fayre 4 Dec; organiser https://www.vegfest.co.uk/about-2/our-events/ explicitly marks 4 Dec 10–18 TBC. Do not promote to confirmed or assume 2026 venue. Exhibition guide https://www.londontravelgeek.co.uk/articles/london-exhibitions-2027/ names ongoing exhibitions including Simone Leigh through 12 Dec, separately tracked extended exhibitions. P retained.
+
+## 251. Matrix-first: Visit London December 2027
+
+https://www.visitlondon.com/things-to-do/london-by-month/december and https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london explicitly cover December 2026/January 2027. No direct late-2027 comparator inventory established. The Christmas Independent Ceramics Market in the latter guide refers to 2026; its future editions now verified independently in section 253. N retained for target-year comparator inventory, not an assertion of no events. Historic Royal Palaces' own 2027 newsletter confirms the following separate seasonal programmes; recorded as extended family/heritage experiences pending product scope decision, not additional core market identities.
+
+| Programme | Venue / borough | Published run | Status |
+|---|---|---|---|
+| Christmas at the Tower of London | Tower of London, Tower Hamlets | 27 Nov 2027–3 Jan 2028 | Announced envelope; individual openings/prices pending |
+| Winter Palace: A Christmas Beast Ball | Hampton Court Palace, Richmond upon Thames | 27 Nov 2027–3 Jan 2028 | Announced envelope, distinct from Festive Fayre and ice rink |
+| Christmas at Kensington Palace | Kensington Palace, Kensington and Chelsea | 27 Nov 2027–3 Jan 2028 | Announced envelope; programme and prices pending |
+
+Primary https://www.hrp.org.uk/travel-trade/fanfare-newsletter/ ; https://www.hrp.org.uk/hampton-court-palace/whats-on/winter-palace/ visitor page still describes 2026/27 edition, explicitly says return in 2027. No daily opening assumptions or import of existing year's admission/accessibility details. Hillsborough Castle outside London.
+
+## 252. Matrix-first: Time Out London December 2027
+
+https://www.timeout.com/london/shopping/christmas-markets-and-fairs-in-london and https://www.timeout.com/london/news/christmas-market-opening-dates-2026-110626 refer to 2026 Christmas season; no 2027 late-season market opening dates independently established through these pages. P retained based on earlier extended exhibition/standing coverage; not a complete target-month extraction.
+
+## 253. Matrix-first: Stallday December 2027 and ceramics market year schedule
+
+https://stallday.co.uk/christmas-markets current rolling season is primarily December 2026. Several entries lack next announced dates; neither 2026 market dates nor generic return claims imported as 2027. https://stallday.co.uk/markets/spitalfields-arts-market and official https://www.spitalfields.co.uk/spitalfields-arts-market/ support existing 3–5 Dec 2027 edition; no duplicate count. Hampton Court Palace Festive Fayre 3–5 and 10–12 Dec 2027 reconfirmed in HRP newsletter, already counted in section 96. https://stallday.co.uk/markets/independent-ceramics-market lists Feb 14 2027; independent organiser calendar exposes the full five-day 2027 programme below. December membership on Stallday itself not demonstrated.
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| independent-ceramics-market-peckham | Independent Ceramics Market | Southwark | Unit 8, Copeland Park, 133 Copeland Road SE15 3SN | 14 Feb, 11–12 Sep, 4–5 Dec 2027 | 5 | Advertised £2 entry; advance fees may differ | https://independentceramicsmarket.com/ |
+
+Organiser website lists 11–17 for all five dates; linked date-specific ticket pages establish target year: https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588 ; https://www.eventbrite.co.uk/e/independent-ceramics-market-tickets-2003501139842 ; https://www.eventbrite.co.uk/e/independent-ceramics-market-tickets-2003501537030 ; https://www.eventbrite.co.uk/e/christmas-independent-ceramics-market-tickets-2003501961299 ; https://www.eventbrite.co.uk/e/christmas-independent-ceramics-market-tickets-2003502416661 . 4 Dec ticket header 11–13 conflicts with general 11–17 visitor programme; treat as possible timed-entry slot, recheck before publication. Distinguish Christmas and Valentine's editions from separate market identities; one series, five published days. No existing production ID or previously counted ledger identity. Stallday P retained; no full December roster extraction.
+
+## 254. Matrix-first: What's Going On December 2027
+
+https://whatsgoingon.london/browse/events/december is 2026, but indexed individual detail pages have explicit December 2027 sessions. https://whatsgoingon.london/events/s/15bad432 Aladdin at Lyric Hammersmith, official https://lyric.co.uk/shows/aladdin-2027/ confirms 7 Dec 2027–9 Jan 2028 with more dates to be announced, extended theatre. https://whatsgoingon.london/events/s/c7cb4385 Art of Christmas independent National Gallery tour shows 3,10,17 Dec; organiser tickets not independently verified, extended tour. https://whatsgoingon.london/events/s/7e661df8 Funk of Chaka Khan 10 Dec is extended music, primary date pending. https://whatsgoingon.london/events/s/c7417fd9 professional paediatric life support course and https://whatsgoingon.london/events/s/55c7bf13 professional driver training excluded as occupational courses, not public discovery events. Other indexed networking, workshops and gallery lates require independent verification; no exhaustive inventory. P retained.
+
+## 255. Matrix-first: The LDN Directory December 2027
+
+https://theldndirectory.com/ still reports 74 site-wide live events, featured event loading. No December-specific target-year cards exposed. N retained.
+
+## 256. Matrix-first: On In London December 2027
+
+https://www.oninlondon.com/events/festivals retrieved rolling category; indexed December 2027 search did not establish reliable core membership. Existing 2026 Christmas articles remain 2026. N retained.
+
+## 257. Matrix-first: AskGreaterLondon December 2027
+
+https://www.askgreaterlondon.co.uk/events timed out; target-month search did not yield reliable inventory. N retained; no API tested in this batch.
+
+## 258. Matrix-first: OnToday Greater London December 2027
+
+https://greater-london.ontoday.uk/?category=Shopping+%26+Markets retrieved; find for Dec 2027 returned no match. Targeted domain search did not establish target-year listings. Not an all-category extraction. N retained.
+
+## 259. Matrix-first: In London Today December 2027
+
+https://www.inlondontoday.com/ explicitly shows Christmas, Boxing Day and New Year's Eve 2026, with New Year's Day 2027 only. No December 2027 listing set located. N retained.
+
+### Supplemental dated discovery and seasonal hold
+
+| Ledger key | Identity | Borough | Venue | Dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| diy-art-market-peckham | DIY Art Market | Southwark | Unit 8, Copeland Park | 13 Feb 2027, 11–17 | 1 | Ticket terms not independently extracted | https://www.eventbrite.co.uk/e/diy-art-market-valentines-edition-tickets-1997326648773 |
+
+Organiser-authored ticket listing confirms the Valentine's edition; distinct art market from ceramics market at same venue. Direct https://www.diyartmarket.com/ inaccessible in this pass. No December DIY Art Market date confirmed, and no previous ledger/production matching identity. Count as supplemental February discovery, not December comparator membership.
+
+GLOW at Christmas https://glowatchristmas.com/ announces Holland Park light-art exhibition in November and December 2027, no precise dates. Kensington and Chelsea; record date-pending lead, not a counted dated gap. The major Christmas markets, light trails, local festive fairs and New Year's Eve fireworks require 2027/28-specific organiser announcements; current 2026/27 pages are not evidence.
+
+### Final second-pass checkpoint
+
+All thirteen December investigation records appended; Jan–Dec 13/13 each. First pass 156/156; targeted second pass 156/156 (100%). Latest aggregate status 87 P, 24 R, 45 N, 0 C, unchanged from section 246; earlier matrix was a historical snapshot. P = partial target evidence, R = standing recurrence evidence, N = no usable target-month inventory located, C = fully reconciled. Completion of investigation attempts does not imply comparator completeness, verified recurring sessions or production parity.
+
+Two additional counted core dated identities, six published days (one February DIY Art Market, one February ceramics, two September ceramics, two December ceramics). Cumulative 325 missing core identities (157 standing, 168 dated), 681 published missing programme days; programme days not necessarily individually verified sessions, and projections excluded. Production baseline annual/calendar and catalogue blobs unchanged from section 91, no matching ceramics/art market identity in those files. No production changes, application tests or deployment.
+
+### Recommended next phase
+
+Freeze the second-pass checkpoint; generate a deduplicated machine-readable staging register from all counted ledger sections with source, dates, precision, borough, venue, admission, recurrence and exception status. Validate the aggregate counts against unique keys, cross-references and date ranges before implementing. Retain incomplete source extraction as a separate reconciliation backlog (including Roam month-title deficits and restricted inventories); schedule later announcement checks rather than repeatedly treating unannounced 2027 programmes as discoverable now. Do not claim full competitor parity until the stated completion criteria are met.
