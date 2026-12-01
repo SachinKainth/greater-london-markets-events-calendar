@@ -2106,3 +2106,45 @@ Cumulative 62 distinct title strings / 108 headline market listings; arithmetic 
 - November and December 2027 preliminary retrieval: direct monthly URLs https://roamldn.com/events/november/ and https://roamldn.com/events/december/ currently explicitly identify 2026, with snapshots dated 22 and 28 November respectively. No 2027 denominator inferred. Mark both N (no target-year inventory located via standard monthly URL), not complete or zero events. Further targeted search for year-specific routes and dated events remains necessary.
 
 Matrix now 19 P, 24 R, 3 N, 110 pending, 0 C; 46/156 investigated to some degree. Production data unchanged.
+
+## 68. October market extraction — batch 4 and winter retrieval follow-up (1 December 2026)
+
+Spanish indexed October snapshot explicitly dated 18 November 2026 reports 268 total events and 108 markets for October 2027. Its 1–3 October day-by-day results directly name the following 33 additional titles after deduplication against October title blocks in sections 64, 66 and 67. Source: https://roamldn.com/es/eventos/octubre/ . The newer English snapshot still reports 332 total events and the same 108 market denominator: https://roamldn.com/events/october/ .
+
+- Chapel Market
+- Chrisp Street Market
+- Church Street Market
+- Enfield Market
+- Exmouth Market
+- Greenwich Market
+- Portobello Road Market
+- Queen’s Market
+- Spitalfields Vinyl Market
+- Stratford Outdoor Market
+- Street Food Market at St James’s Piccadilly
+- Strutton Ground Market
+- Surrey Street Market
+- Tachbrook Street Market
+- Walthamstow Market
+- Watney Market
+- Whitechapel Market
+- Whitecross Street Market
+- Wood Street Indoor Market
+- Lloyd Park Saturday Market
+- Lymington Avenue Market
+- North Cross Road Market
+- Notting Hill Farmers' Market
+- Parliament Hill Farmers' Market
+- Pimlico Road Farmers' Market
+- Portobello Green Vintage Market
+- Portobello Road Antiques Market
+- Roman Road Market
+- South Kensington Farmers' Market
+- Stepney City Farm Farmers Market
+- Stoke Newington Farmers' Market
+- Telegraph Hill Market
+- Stroud Green Market
+
+Cumulative 95 distinct title strings / 108 headline market listings; arithmetic difference 13. October P. The older Spanish snapshot labels these as recurring events; no individually dated market sessions independently verified. Exclude the Notting Hill & Portobello Market walking tour. Stratford Outdoor Market/The Grove Market potential alias remains unresolved. The indexed French excerpt corroborates some recurring trading information but no additional distinct titles were extracted from it in this pass: https://roamldn.com/fr/evenements/octobre/ .
+
+November/December retrieval follow-up: exact-target-year site searches for market listings in November 2027 and December 2027 returned no results. Attempts to access https://roamldn.com/events/november/?year=2027 and https://roamldn.com/events/december/?year=2027 failed in the accessible web retrieval tool; these are attempted parameter variants, not verified supported routes. Spanish November page explicitly displays November 2026: https://roamldn.com/es/eventos/noviembre/ . The comparator's seasonal Christmas guide explicitly covers 2026–27 winter, not the late-2027 Christmas season: https://roamldn.com/london-christmas-markets-and-winter-events/ . Retain N for both months, no 2027 denominator or absence of events inferred. Do not migrate 2026 Christmas listings into 2027. All 12 Roam month cells have now received investigation, none fully reconciled. Matrix unchanged: 19 P, 24 R, 3 N, 110 pending, 0 C; 46/156 investigated to some degree. No production data changed.
