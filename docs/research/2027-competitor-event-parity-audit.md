@@ -5272,3 +5272,132 @@ Both are counted in the dated-programme identity category for consistency with o
 ### Matrix checkpoint
 
 March Antiques Fair Map and LFM retain R; 29 source references, 28 distinct identities mapped. No fully reconciled cells. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 28/156 (Jan 13/13, Feb 13/13, Mar 2/13). New supplemental dated identities +2 and published programme days +16; cumulative 294 missing core identities (157 standing, 137 dated), 530 published missing programme days. No production changes, tests or deployment. Next: Roam LDN March title crosswalk and denominator reconciliation.
+
+## 132. Matrix-first: Roam LDN March 2027 — explicit market crosswalk (1 December 2026)
+
+The live English page https://roamldn.com/events/march/ reports 591 events, 108 markets, snapshot 28 November. Older indexed English snapshot reports 413 total, Spanish 414, both 108 markets. The headline is a listing count, not demonstrably a count of unique series. The live rendered page still omits recurring cards from its accessible day list. Recomputed 95 distinct market title strings in sections 35–41, then located three additional title strings in month-specific indexed English/Spanish excerpts (not merely rolling directory): Food and Farmers Market at Beckenham Place Park (Spanish March), Bromley Charter Market and Enfield Market (English March). All three already in counted missing ledger. Targeted Hall Place, Queen's Market, Roman Road Market and Wood Street searches returned adjacent months/rolling results rather than unambiguous March card evidence. No increment for these.
+
+### Title-level crosswalk (98 observed titles)
+
+Canonical mappings reused from sections 108 and 120. These are existing research identities, not production coverage. Apostrophe and case normalised. All 98/98 mapped at identity or explicit hold level; no new market identity count.
+
+| # | Comparator title | Canonical key | Disposition |
+|---:|---|---|---|
+| 1 | Barking Market | barking | Existing missing ledger |
+| 2 | Beresford Square Market | beresford-square | Existing missing ledger |
+| 3 | Berwick Street Market | berwick-street | Existing missing ledger |
+| 4 | Brixton Village | brixton-village-market-row | Existing missing ledger |
+| 5 | Camden Market | camden-market | Existing missing ledger |
+| 6 | Catford Market | catford | Existing missing ledger |
+| 7 | Chrisp Street Market | chrisp-street | Existing missing ledger |
+| 8 | Church Street Market | church-street | Existing missing ledger |
+| 9 | Deal Porter Square Market | deal-porter-square | Existing missing ledger |
+| 10 | Exmouth Market | exmouth | Existing missing ledger |
+| 11 | Greenwich Market | greenwich | Existing missing ledger |
+| 12 | Portobello Road Market | portobello-road | Existing missing ledger |
+| 13 | Ridley Road Market | ridley-road | Existing missing ledger |
+| 14 | Roman Road Square Market | roman-road-square | Existing missing ledger |
+| 15 | Rupert Street Market | rupert-street | Existing missing ledger |
+| 16 | Seven Sisters Market | seven-sisters | Existing missing ledger |
+| 17 | Shepherd's Bush Market | shepherds-bush | Existing missing ledger |
+| 18 | Stratford Indoor Market | stratford-indoor | Existing missing ledger |
+| 19 | Street Food Market at St James's Piccadilly | st-james-street-food | Existing missing ledger |
+| 20 | Strutton Ground Market | strutton-ground | Existing missing ledger |
+| 21 | Surrey Street Market | surrey-street | Existing missing ledger |
+| 22 | Tachbrook Street Market | tachbrook | Existing missing ledger |
+| 23 | The Blue Market | blue-market | Existing missing ledger |
+| 24 | The Mall Wood Green Market Hall | HOLD | Held |
+| 25 | Watney Market | watney | Existing missing ledger |
+| 26 | Whitechapel Market | whitechapel | Existing missing ledger |
+| 27 | Whitecross Street Market | whitecross | Existing missing ledger |
+| 28 | Alfies Antiques Market | alfies | Existing missing ledger |
+| 29 | Borough Market | borough-market | Existing missing ledger |
+| 30 | Chapel Market | chapel | Existing missing ledger |
+| 31 | East Street Market | east-street | Existing missing ledger |
+| 32 | Lloyd Park Saturday Market | lloyd-park | Existing missing ledger |
+| 33 | Lymington Avenue Market | HOLD | Held |
+| 34 | North Cross Road Market | north-cross-road | Existing missing ledger |
+| 35 | Notting Hill Farmers' Market | LFM-Notting-Hill | Existing missing ledger |
+| 36 | Parliament Hill Farmers' Market | LFM-Parliament-Hill | Existing missing ledger |
+| 37 | Pimlico Road Farmers' Market | LFM-Pimlico-Road | Existing missing ledger |
+| 38 | Portobello Green Vintage Market | portobello-green | Existing missing ledger |
+| 39 | Portobello Road Antiques Market | portobello-road | Alias/subformat |
+| 40 | Marylebone Farmers' Market | LFM-Marylebone | Existing missing ledger |
+| 41 | Myddleton Road Market | myddleton-road | Existing missing ledger |
+| 42 | Petticoat Lane Market | petticoat-lane | Existing missing ledger |
+| 43 | Queen's Sunday Market | queens-sunday | Existing missing ledger |
+| 44 | Queens Park Farmers' Market | LFM-Queens-Park | Existing missing ledger |
+| 45 | Holcombe Market | HOLD | Held |
+| 46 | Lewisham Market | lewisham | Existing missing ledger |
+| 47 | Lower Marsh Market | lower-marsh | Existing missing ledger |
+| 48 | Nag's Head Indoor Market | nags-head-indoor | Existing missing ledger |
+| 49 | Old Spitalfields Market | old-spitalfields-daily | Existing missing ledger |
+| 50 | Pilgrim’s Way Market | pilgrims-way | Existing missing ledger |
+| 51 | Ealing Farmers' Market | LFM-Ealing | Existing missing ledger |
+| 52 | Victoria Park Market | victoria-park | Existing missing ledger |
+| 53 | Walthamstow Farmers' Market | LFM-Walthamstow | Existing missing ledger |
+| 54 | Walthamstow Sunday Market | walthamstow-sunday-social | Existing missing ledger |
+| 55 | Wanstead Market | wanstead | Existing missing ledger |
+| 56 | Stepney City Farm Farmers Market | stepney-farm | Existing missing ledger |
+| 57 | Acton Market | acton-general | Existing missing ledger |
+| 58 | Brockley Market | brockley | Existing missing ledger |
+| 59 | Romford Market | romford | Existing missing ledger |
+| 60 | Columbia Road Flower Market | columbia-road-flower | Existing missing ledger |
+| 61 | Archway Market | archway | Existing missing ledger |
+| 62 | Balham Farmers' Market | LFM-Balham | Existing missing ledger |
+| 63 | Broadway Market | broadway-hackney | Existing missing ledger |
+| 64 | Crystal Palace Food Market | crystal-palace-food | Existing missing ledger |
+| 65 | West Green Market | west-green | Existing missing ledger |
+| 66 | West Hampstead Farmers' Market | LFM-West-Hampstead | Existing missing ledger |
+| 67 | Wimbledon Farmers' Market | LFM-Wimbledon | Existing missing ledger |
+| 68 | Woodgrange Market | woodgrange | Existing missing ledger |
+| 69 | Blackheath Farmers' Market | LFM-Blackheath | Existing missing ledger |
+| 70 | Fulham Farmers' Market | fulham-farmers | Existing missing ledger |
+| 71 | South Kensington Farmers' Market | LFM-South-Kensington | Existing missing ledger |
+| 72 | Stoke Newington Farmers' Market | stoke-newington-farmers | Existing missing ledger |
+| 73 | Telegraph Hill Market | telegraph-hill | Existing missing ledger |
+| 74 | Tufnell Park Market | tufnell-park | Existing missing ledger |
+| 75 | High Street Kensington Farmers' Market | LFM-High-Street-Kensington | Existing missing ledger |
+| 76 | Highbury Fields Farmers' Market | LFM-Highbury-Fields | Existing missing ledger |
+| 77 | Horniman Market | horniman | Existing missing ledger |
+| 78 | Islington Farmers' Market | LFM-Islington | Existing missing ledger |
+| 79 | Bloomsbury Lunch Farmers' Market | LFM-Bloomsbury-Lunch | Existing missing ledger |
+| 80 | Camden Passage Market | camden-passage | Existing missing ledger |
+| 81 | Brick Lane Market | brick-lane-street | Existing missing ledger |
+| 82 | Swiss Cottage Farmers' Market | LFM-Swiss-Cottage | Existing missing ledger |
+| 83 | Maida Hill Market | maida-hill | Existing missing ledger |
+| 84 | South Woodford Market | south-woodford | Existing missing ledger |
+| 85 | Twickenham Farmers' Market | LFM-Twickenham | Existing missing ledger |
+| 86 | Maltby Street Market | maltby-street | Existing missing ledger |
+| 87 | Chatsworth Road Market | chatsworth-road | Existing missing ledger |
+| 88 | Westminster Bridge Lunch Farmers' Market | LFM-Westminster-Bridge-Lunch | Existing missing ledger |
+| 89 | Ridley Road Sunday Collective | ridley-road-sunday | Existing missing ledger |
+| 90 | Petticoat Lane Street Food, Wentworth Street | petticoat-lane-food | Existing missing ledger |
+| 91 | The Grove Market | the-grove | Existing missing ledger |
+| 92 | Queen's Square Market | queens-square | Existing missing ledger |
+| 93 | Bermondsey Antiques Market | bermondsey-antiques | Existing missing ledger |
+| 94 | Spitalfields Thursday Antiques Market | spitalfields-antiques | Existing missing ledger |
+| 95 | Spitalfields Vinyl Market | spitalfields-vinyl | Existing missing ledger |
+| 96 | Food and Farmers Market at Beckenham Place Park | beckenham-place | Existing missing ledger |
+| 97 | Bromley Charter Market | bromley-charter | Existing missing ledger |
+| 98 | Enfield Market | enfield | Existing missing ledger |
+
+Counts: 94 direct existing missing identities, 1 alias/subformat, 3 held. Difference against headline 108 is 10, not verified missing distinct identities. Keep Holcombe, Lymington Avenue and The Mall Wood Green Market Hall on hold for current operation. No full monthly denominator established.
+
+### Fresh primary checks and festival follow-up
+
+- Beckenham Place Park https://www.beckenhamplacepark.com/events/food-and-farmers-market confirms weekly Sunday food/farmers market at BR3 1SY in Lewisham, operated by The Food Market Company. The page's 2022–2028 date span represents a recurring programme rather than continuous daily opening. Easter Sunday 28 March exception not confirmed.
+- Bromley Council https://www.bromley.gov.uk/markets/bromley-charter-market now explicitly gives regular Thu–Sat 09–17; supersedes earlier exact-hours hold. December 2026 festive extension does not apply to March. Good Friday exception unknown.
+- Enfield https://enfieldmarket.co.uk/visit/ confirms Thu–Sat 09–16, Church Street EN2 6LN. No individual March dates independently confirmed. Retain prior Easter exception candidates from sections 39 and 41.
+- Roam's two festival titles are St Patrick's (already counted) and NAYA (19–20 Mar; https://roamldn.com/events/naya-music-radio-arts-culture-fest-london/). The prior section 34 primary evidence is retained, but organiser https://nayaglobalfest.com/uk could not be retrieved on this pass. Keep NAYA and associated Sunday Gospel programme as held dated leads until primary evidence is refreshed; no new count.
+- Supplemental discovery from festival searches: Southbank Centre's Unlimited Festival, official announcement published 24 November 2026, confirmed below. Not established as a Roam March member.
+
+| Ledger key | Identity | Borough | Venue | Published 2027 dates | Days | Admission | Primary |
+|---|---|---|---|---|---:|---|---|
+| southbank-unlimited | Unlimited Festival | Lambeth | Southbank Centre, Belvedere Road SE1 8XX | 17–21 Mar | 5 | Mixed free/ticketed programme, individual tariffs pending | https://www.southbankcentre.co.uk/events/unlimited/ ; https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/ |
+
+Festival showcases disabled artists across performance and visual arts; count one cultural festival with five programme days, not each individual show. Venue publishes day-by-day programme, individual session pricing/access details not exhaustively reconciled. Neither production annual/calendar nor catalogue contains Unlimited; both blob SHAs unchanged from section 91, and no prior Unlimited Festival ledger match.
+
+### Matrix checkpoint
+
+Roam March remains P, 98 distinct observed market titles / 108 headline listings, arithmetic gap 10. First pass 156/156 (83 P, 24 R, 49 N); second-pass investigations 29/156 (Jan 13/13, Feb 13/13, Mar 3/13), zero fully reconciled cells. New supplemental dated identity +1, programme days +5: cumulative 295 missing core identities (157 standing, 138 dated), 535 published missing programme days. No production changes, application tests or deployment. Next: London Travel Geek March.
