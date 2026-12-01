@@ -3,6 +3,10 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-02",
+    "eventId": "myddletonRoadMarket"
+  },
+  {
     "date": "2027-01-03",
     "eventId": "hallPlaceFarmers",
     "overrides": {
@@ -41,6 +45,10 @@ const individualEvents = [
       "time": "10:30–15:30",
       "link": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3"
     }
+  },
+  {
+    "date": "2027-01-16",
+    "eventId": "oldMaryleboneWeddingShowcase"
   },
   {
     "date": "2027-01-17",
@@ -152,6 +160,14 @@ const individualEvents = [
   {
     "date": "2027-01-23",
     "eventId": "canaryWharfWinterLights"
+  },
+  {
+    "date": "2027-01-23",
+    "eventId": "goEastVintage"
+  },
+  {
+    "date": "2027-01-23",
+    "eventId": "littleChildrensMarketEnfield"
   },
   {
     "date": "2027-01-24",
@@ -275,6 +291,14 @@ const individualEvents = [
     "eventId": "canaryWharfWinterLights"
   },
   {
+    "date": "2027-01-30",
+    "eventId": "saladDaysSampleSale"
+  },
+  {
+    "date": "2027-01-30",
+    "eventId": "ultimateSnowdropSale"
+  },
+  {
     "date": "2027-01-31",
     "eventId": "judysCrouchEnd",
     "overrides": {
@@ -306,6 +330,14 @@ const individualEvents = [
     "overrides": {
       "time": "10:00–16:00"
     }
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "saladDaysSampleSale"
+  },
+  {
+    "date": "2027-01-31",
+    "eventId": "hampsteadRegentsWeddingFair"
   },
   {
     "date": "2027-02-04",
@@ -356,6 +388,10 @@ const individualEvents = [
     "overrides": {
       "link": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
     }
+  },
+  {
+    "date": "2027-02-07",
+    "eventId": "myddletonRoadMarket"
   },
   {
     "date": "2027-02-08",
@@ -458,6 +494,10 @@ const individualEvents = [
     "eventId": "crookLogAntiques"
   },
   {
+    "date": "2027-03-07",
+    "eventId": "myddletonRoadMarket"
+  },
+  {
     "date": "2027-03-13",
     "eventId": "ealingRecordFair"
   },
@@ -533,6 +573,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-04",
+    "eventId": "myddletonRoadMarket"
+  },
+  {
     "date": "2027-04-11",
     "eventId": "judysCrouchEnd",
     "overrides": {
@@ -563,6 +607,10 @@ const individualEvents = [
       "location": "Corner Corner, Canada Water, London",
       "time": "11:00–16:00"
     }
+  },
+  {
+    "date": "2027-05-02",
+    "eventId": "myddletonRoadMarket"
   },
   {
     "date": "2027-05-05",
