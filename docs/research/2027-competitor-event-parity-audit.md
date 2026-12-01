@@ -176,3 +176,123 @@ Eight competitor-discovered 2027 events/series have now been checked against pri
 | Full cross-site match and deduplication | Not yet complete |
 
 This is a first reconnaissance and verification batch, not a parity-completion claim. The highest-value next work is to extract Roam LDN's January 2027 market filter (124 entries) and compare those individual market/session records against the existing market research, then repeat by month and by competitor.
+
+
+## 11. Roam LDN January 2027 market extraction — batch 1 (1 December 2026)
+
+### 11.1 What the source actually exposes
+
+The January page reports **860 events, including 124 market-category listings**, with its own snapshot dated 28 November 2026. The ordinary rendered HTML exposes the category total and the month calendar, but does not render a complete market-only export. The map page exposes event-type filters (including Market) and the January date range, but the public text snapshot returned no event records from that interactive view. Search-indexed extracts of the January page do expose recurring market records and descriptions, including records grouped under the first day of the month and weekend/weekly schedules.
+
+Accordingly, this is a **partial indexed extraction**, not a completed extraction of all 124 records. The unit behind the headline “124 markets” is not sufficiently clear to call it 124 unique market venues: the page includes recurring weekly markets, date-specific sessions and overlapping market sub-series. Do not use 124 as a unique-market count.
+
+Source surfaces:
+- January 2027 calendar: https://roamldn.com/events/january/
+- January date-filtered map: https://roamldn.com/map/?checkin=2027-01-01&checkout=2027-01-31&show=events
+- Roam's rolling market directory (useful for recurrence and source leads, but its current window is November–December 2026, not January 2027): https://roamldn.com/events/markets/
+
+### 11.2 Distinct market titles surfaced so far
+
+The accessible January search-index extracts surfaced the following **47 distinct title strings**. The list is a discovery sample from the rendered/indexed content, not proof that every one of the 124 counted market listings has been extracted.
+
+| # | Roam title | Exact-title match in benchmark document | Initial result |
+|---:|---|---|---|
+| 1 | Acton Market | Yes | Existing research match; recurrence/location detail still needs parity check. |
+| 2 | Alfies Antiques Market | No | Candidate title gap; primary series verified below. |
+| 3 | Barking Market | Yes | Existing research match. |
+| 4 | Beresford Square Market | Yes | Existing research match. |
+| 5 | Bermondsey Antiques Market | Yes | Existing research match. |
+| 6 | Berwick Street Market | Yes | Existing research match. |
+| 7 | Borough Market | Yes | Existing research match. |
+| 8 | Brixton Village | No | Candidate title gap; primary series verified below. |
+| 9 | Broadway Market | Yes | Existing research match. |
+| 10 | Brockley Market | Yes | Existing research match. |
+| 11 | Camden Passage Market | No | Candidate title gap; primary series verified below. |
+| 12 | Church Street Market | Yes | Existing research match. |
+| 13 | Deal Porter Square Market | No | Candidate title gap; primary series verified below. |
+| 14 | Deptford Market | Yes | Existing research match. |
+| 15 | East Street Market | Yes | Existing research match. |
+| 16 | Holcombe Market | No | Candidate title gap; current schedule requires further verification. |
+| 17 | Kelland Road Market | No | Candidate title gap; primary series verified below. |
+| 18 | Lewisham Market | Yes | Existing research match. |
+| 19 | Lower Marsh Market | Yes | Existing research match. |
+| 20 | Maida Hill Market | Yes | Existing research match. |
+| 21 | Maltby Street Market | Yes | Existing research match. |
+| 22 | Nag's Head Indoor Market | Yes | Existing research match. |
+| 23 | Old Spitalfields Market | Yes | Existing research match; keep daily market, antiques and vinyl sub-series distinct. |
+| 24 | Queen's Square Market | Yes | Existing research match. |
+| 25 | Ridley Road Market | Yes | Existing research match. |
+| 26 | Roman Road Square Market | No | Candidate title gap; check whether this is distinct from Roman Road Market. |
+| 27 | Romford Market | Yes | Existing research match. |
+| 28 | Rupert Street Market | Yes | Existing research match. |
+| 29 | Seven Sisters Market | Yes | Existing research match. |
+| 30 | Shepherd's Bush Market | No | Candidate title gap; primary series verified below. |
+| 31 | Southbank Centre Winter Market | Yes | Existing research match; compare dates and aliases. |
+| 32 | Southbank Centre Winter Market 2026 | No | Likely duplicate/alias of Southbank Centre Winter Market, not a new venue; 2026 title retained by Roam into January 2027. |
+| 33 | Spitalfields Vinyl Market | Yes | Existing research match; verify first/third-Friday recurrence. |
+| 34 | Stratford Indoor Market | Yes | Existing research match. |
+| 35 | Stratford Outdoor Market | Yes | Existing research match. |
+| 36 | Street Food Market at St James's Piccadilly | No | Candidate title gap; primary confirmation outstanding. |
+| 37 | Strutton Ground Market | No | Candidate title gap; primary confirmation outstanding. |
+| 38 | Portobello Green Vintage Market | No | Candidate title gap; primary series verified below (operator calls it Portobello Green Market). |
+| 39 | Portobello Road Antiques Market | No | Candidate title gap; primary series verified below. |
+| 40 | Roman Road Market | Yes | Existing research match; do not conflate with Roman Road Square Market. |
+| 41 | Spitalfields Thursday Antiques Market | No | Candidate title gap; primary series verified below. |
+| 42 | Chrisp Street Market | Yes | Existing research match. |
+| 43 | Petticoat Lane Street Food, Wentworth Street | Yes | Existing research match under the Petticoat Lane/Wentworth Street market entry. |
+| 44 | Pilgrim's Way Market | Yes | Existing research match. |
+| 45 | Portobello Road Market | Yes | Existing research match; sub-market/antiques entries remain separate. |
+| 46 | Parliament Hill Farmers' Market | Yes | Existing research match. |
+| 47 | Pimlico Road Farmers' Market | Yes | Existing research match. |
+
+**Title-level comparison:** 33 of the 47 surfaced title strings have exact-title matches in the benchmark research document; 14 do not. These are document-text matches only, not a definitive production-data comparison. A no-hit can be an alias or sub-market within a broader existing entry; a hit does not prove that recurrence, January sessions, address or opening hours are complete.
+
+### 11.3 Primary-source verification of candidate title gaps
+
+The following nine recurring market series have primary operator, council or venue evidence for their identity and normal trading pattern. This confirms the market series, not every January 2027 holiday exception. Add them to the research inventory as series-level records and retain date-specific holiday sessions as unconfirmed until the relevant operator publishes them.
+
+| Roam title | Canonical/alias treatment | Primary-source schedule evidence | Status |
+|---|---|---|---|
+| Alfies Antiques Market | Canonical: Alfies Antique Market; retain Roam spelling as alias | 13–25 Church Street, Marylebone; Tuesday–Saturday, 10:00–18:00; free entry | Primary series verified; add to inventory. |
+| Brixton Village | Canonical: Brixton Village / Market Row | Official visitor page gives daily opening; Monday 08:00–18:00, Tuesday–Sunday 08:00–23:30 (individual units vary) | Primary series verified; add to inventory. |
+| Camden Passage Market | Keep Camden Passage as umbrella with distinct market areas; do not collapse into unrelated Camden Market | Islington Council and operator identify three outdoor market areas; principal days Wednesday and Saturday, approximately 08:00/09:00–17:00/18:00; other days variable | Primary series verified; add/normalise. |
+| Deal Porter Square Market | Canonical: Deal Porter Square Market | Southwark Council: 21 Surrey Quays Road, SE16 7AR; daily 10:00–20:00 | Primary series verified; add to inventory. |
+| Kelland Road Market | Canonical: Kelland Road Market | Newham Council: Plaistow E13; Tuesday, Thursday, Friday and Saturday, 09:00–18:00 | Primary series verified; add to inventory. |
+| Shepherd's Bush Market | Canonical: Shepherd's Bush Market | Operator: Uxbridge Road, W12 8DF; Monday–Saturday, 09:00–18:00; generally closed bank holidays | Primary series verified; add to inventory. |
+| Portobello Green Vintage Market | Canonical: Portobello Green Market; Roam title retained as alias/subcategory | Operator: Friday–Sunday, 09:00–17:00; Friday vintage, Saturday fashion and Sunday flea market | Primary series verified; add as distinct sub-market. |
+| Portobello Road Antiques Market | Canonical: Portobello Road antiques/collectables market; distinct Saturday antiques sub-series | Portobello Road's official market site describes Saturday as the main antiques day and the arcades as antiques/collectables stalls | Primary series verified; add as distinct sub-series. |
+| Spitalfields Thursday Antiques Market | Canonical: Old Spitalfields Market — Thursday Antiques Market | Old Spitalfields operator: every Thursday, 08:00–17:00; 80+ specialist stalls | Primary series verified; add as distinct sub-series within Old Spitalfields. |
+
+Primary source URLs:
+- Alfies: https://alfiesantiques.com/contact-us/ and https://alfiesantiques.com/faqs/
+- Brixton Village: https://www.wearebrixtonvillage.co.uk/plan-your-visit/
+- Camden Passage: https://www.islington.gov.uk/business/markets and https://www.camdenpassageislington.co.uk/markets.html
+- Deal Porter Square: https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square
+- Kelland Road: https://www.newham.gov.uk/community-parks-leisure/newham-markets/9
+- Shepherd's Bush: https://shepherdsbushmarket.org/visiting/
+- Portobello Green: https://www.portobellofashionmarket.com/
+- Portobello Road antiques: https://visitportobello.com/antiques
+- Spitalfields antiques: https://www.oldspitalfieldsmarket.com/events/antiques-market
+
+### 11.4 Outstanding candidate gaps and ambiguity
+
+- **Holcombe Market:** Roam describes a Tottenham market near Bruce Grove. Historic Haringey Council material confirms the market's existence, but a current council market page/schedule was not located in this batch. Do not promote to a confirmed current 2027 series yet.
+- **Roman Road Square Market:** Roam describes a separate weekday market at Roman Road Square, while Roman Road Market has a different Tuesday/Thursday/Saturday schedule. Keep them as separate candidates pending direct Tower Hamlets confirmation; do not merge based on similar names.
+- **Street Food Market at St James's Piccadilly:** Roam gives a weekday lunchtime schedule, but a primary church/operator source was not located in this batch.
+- **Strutton Ground Market:** Roam gives a weekday market description; primary confirmation and a current 2027 schedule remain outstanding.
+- **Southbank Centre Winter Market 2026:** treat as a likely duplicate title/alias of the existing Southbank Centre Winter Market series. Roam's listing says the run continues to 4 January 2027; confirm the exact 1–4 January public dates against Southbank Centre before recording the January tail.
+- **January public-holiday exceptions:** normal weekly recurrence is not enough to assert opening on 1 January. Confirm New Year's Day and any special closure dates before creating dated sessions.
+
+### 11.5 Batch 1 result and next extraction step
+
+| Measure | Result |
+|---|---:|
+| Roam January headline market count | 124 (source-reported; not independently enumerated) |
+| Distinct market title strings surfaced in indexed extracts | 47 |
+| Exact-title matches in benchmark research | 33 |
+| No exact-title matches | 14 |
+| Candidate gap series primary-verified in this batch | 9 |
+| Candidate gaps still awaiting primary verification | 5, including alias/duplicate and identity questions |
+| Full extraction of all 124 January records | Not complete |
+
+Next: continue querying/indexing the January source for market entries not in this 47-title sample, obtain individual Roam event-detail/source links where exposed, then reconcile all 12 months of 2027 and the remaining 12 comparator sites. Do not mark Roam's January extraction complete until the 124 source records (or a documented revised total) have been enumerated and deduplicated.
