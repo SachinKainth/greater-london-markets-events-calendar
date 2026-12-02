@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "observations": [
+    {
+      "key": "apple-market-covent-garden",
+      "url": "https://www.coventgarden.london/about/faqs",
+      "publisher": "Covent Garden",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "opens": "10:00",
+        "closes": "18:00",
+        "location": "Market Building, Covent Garden, London",
+        "note": "Daily market, Monday antiques and Tuesday–Sunday crafts. Generic market identity retained; day-dependent category not implemented."
+      }
+    },
+    {
+      "key": "east-colonnade-covent-garden",
+      "url": "https://www.coventgarden.london/about/faqs",
+      "publisher": "Covent Garden",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "opens": "10:30",
+        "closes": "19:00",
+        "location": "East Colonnade, Covent Garden, London",
+        "note": "Distinct daily market, not a duplicate of Apple or Jubilee."
+      }
+    },
+    {
+      "key": "duck-pond-richmond",
+      "url": "https://duckpondmarket.com/richmond",
+      "publisher": "Duck Pond Market",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          0,
+          6
+        ],
+        "opens": "10:30",
+        "closes": "16:00",
+        "location": "Heron Square, Richmond TW9 1EP",
+        "note": "Operator states every weekend; six upcoming December 2026 editions have identical hours. Hours marked approximate as no 2027 edition listed."
+      }
+    },
+    {
+      "key": "islington-square-saturday",
+      "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+      "publisher": "Islington Square",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          6
+        ],
+        "opens": "11:00",
+        "closes": "17:00",
+        "location": "The Boulevard, 116 Upper Street, London N1 1AB",
+        "note": "Recurring prose 11:00–17:00, free entry; 5 December 2026 metadata 11:00–12:00 conflicts, use recurring prose only, not dated metadata."
+      }
+    },
+    {
+      "key": "leadenhall-lunch",
+      "url": "https://www.tandtmarkets.com/leadenhallbuilding",
+      "publisher": "Trash & Treasure",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          2,
+          3,
+          4
+        ],
+        "opens": "11:30",
+        "closes": "14:30",
+        "location": "The Leadenhall Building, City of London",
+        "note": "Operator explicitly specifies Tuesday, Wednesday, Thursday, 11:30–14:30; not Leadenhall Market's general retail opening hours."
+      }
+    },
+    {
+      "key": "flea-hackney-bridge",
+      "url": "https://hackneybridge.org/em_event/weekend-flea-market/",
+      "publisher": "Hackney Bridge",
+      "type": "operator/venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "days": [
+          0,
+          6
+        ],
+        "opens": "11:00",
+        "closes": "17:00",
+        "location": "Hackney Bridge, Queen Elizabeth Olympic Park, London",
+        "note": "Venue specifies Saturday/Sunday 11:00–17:00; current park page bounds series through 28 March 2027; older query-string cached copy displayed April–August 2026, canonical current page preferred. No inferred dates after March.",
+        "until": "2027-03-28"
+      }
+    },
+    {
+      "key": "flea-hackney-bridge",
+      "url": "https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge",
+      "publisher": "Queen Elizabeth Olympic Park",
+      "type": "venue",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "from": "2026-11-01",
+        "until": "2027-03-28",
+        "days": [
+          0,
+          6
+        ]
+      }
+    },
+    {
+      "key": "apple-market-covent-garden",
+      "url": "https://www.coventgarden.london/Shop/markets",
+      "publisher": "Covent Garden",
+      "type": "operator",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOrUpdatedOn": null,
+      "outcome": "retrieved",
+      "facts": {
+        "note": "Separate named Apple and East Colonnade markets; Apple antiques on Monday and crafts on other days."
+      }
+    }
+  ],
+  "dispositions": [
+    {
+      "key": "apple-market-covent-garden",
+      "productionId": "coventGardenAppleMarket",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 362,
+      "normalPattern": true
+    },
+    {
+      "key": "east-colonnade-covent-garden",
+      "productionId": "coventGardenEastColonnadeMarket",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 362,
+      "normalPattern": true
+    },
+    {
+      "key": "duck-pond-richmond",
+      "productionId": "richmondDuckPondMarket",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 102,
+      "normalPattern": true
+    },
+    {
+      "key": "islington-square-saturday",
+      "productionId": "islingtonSquareSaturdayMarket",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 51,
+      "normalPattern": true
+    },
+    {
+      "key": "leadenhall-lunch",
+      "productionId": "leadenhallStreetFoodLunch",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 156,
+      "normalPattern": true
+    },
+    {
+      "key": "flea-hackney-bridge",
+      "productionId": "fleaLondonHackneyBridge",
+      "status": "verified-awaiting-integration",
+      "potentialMatches": 26,
+      "normalPattern": true
+    }
+  ],
+  "policy": "Normal patterns only; not confirmed 2027 editions. Conservative holiday exclusions are not verified closures. Explicit dated edition takes precedence. No dates added to individualEvents."
+}
