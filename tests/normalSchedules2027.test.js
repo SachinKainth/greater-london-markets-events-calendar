@@ -2,6 +2,12 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "elthamProducersMarket": 22,
+  "royalArsenalProducersMarket": 22,
+  "kidbrookeVillageMarket": 11,
+  "hamParadeMarket": 11,
+  "kewVillageMarket": 11,
+  "surbitonFarmersMarket": 11,
   "princessMayCarBoot": 102,
   "stAugustinesCarBoot": 51,
   "crystalPalaceCarBoot": 52,
@@ -116,6 +122,12 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "elthamProducersMarket": "Eltham Producers' Market",
+  "royalArsenalProducersMarket": "Royal Arsenal Producers Market",
+  "kidbrookeVillageMarket": "Kidbrooke Village Sunday Market",
+  "hamParadeMarket": "Ham Parade Market",
+  "kewVillageMarket": "Kew Village Market",
+  "surbitonFarmersMarket": "Surbiton Farmers' Market",
   "princessMayCarBoot": "Princess May School Car Boot",
   "stAugustinesCarBoot": "St Augustine's School Car Boot",
   "crystalPalaceCarBoot": "Crystal Palace Car Boot Sale",
@@ -352,6 +364,41 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Romford Market").time).toBe("09:00–17:00");
     expect(find(date(2,7),"Alexandra Palace Farmers' Market").location).toContain("check venue");
     expect(find(date(2,6),"Capital Antique Market")).toBeUndefined();
+  });
+  test("monthly ordinals, month exclusions and explicit edition precedence", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    for(const name of ["Eltham Producers' Market","Royal Arsenal Producers Market"]) {
+      expect(find(date(2,13),name).time).toBe("10:00–15:00");
+      expect(find(date(2,27),name)).toBeDefined();
+      expect(find(date(2,6),name)).toBeUndefined();
+      expect(find(date(12,11),name)).toBeUndefined();
+    }
+    expect(find(date(2,28),"Kidbrooke Village Sunday Market")).toBeDefined();
+    expect(find(date(12,26),"Kidbrooke Village Sunday Market")).toBeUndefined();
+    expect(find(date(1,2),"Ham Parade Market")).toBeUndefined();
+    expect(find(date(2,6),"Ham Parade Market").time).toBe("10:00–14:00");
+    expect(find(date(1,3),"Kew Village Market")).toBeUndefined();
+    expect(find(date(2,7),"Kew Village Market").time).toBe("10:00–14:00");
+    expect(find(date(1,16),"Surbiton Farmers' Market")).toBeUndefined();
+    const surbiton = getEventsForDate(date(1,16),calendarData).filter(e=>e.name==="Surbiton Farmers' Market");
+    expect(surbiton).toHaveLength(1);
+    expect(surbiton[0]).not.toHaveProperty("scheduleStatus");
+    expect(surbiton[0].link).toBe("https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/");
+    expect(find(date(2,20),"Surbiton Farmers' Market")).toBeDefined();
+  });
+  test("fortnightly anchor uses calendar dates across DST and never backfills", () => {
+    const fortnightly={...rule,fortnightlyAnchor:"2027-03-20"};
+    for(const d of [date(3,20),date(4,3),date(4,17),date(10,30),date(11,13)]) expect(getNormalScheduleEvents(d,data([fortnightly]))).toHaveLength(1);
+    for(const d of [date(3,6),date(3,27),date(4,10),date(11,6)]) expect(getNormalScheduleEvents(d,data([fortnightly]))).toEqual([]);
+    expect(getNormalScheduleEvents(date(4,3),data([{...fortnightly,exclude:{dates:["2027-04-03"]}}]))).toEqual([]);
+  });
+  test.each([
+    {ordinals:null},{ordinals:[]},{ordinals:[0]},{ordinals:[6]},{ordinals:[1.5]},{ordinals:[1,1]},{ordinals:[1,3],ordinal:1},
+    {fortnightlyAnchor:null},{fortnightlyAnchor:"2027-02-30"},{fortnightlyAnchor:"2026-12-26"},
+    {fortnightlyAnchor:"2027-03-20",ordinal:1},{fortnightlyAnchor:"2027-03-20",ordinals:[1]},
+    {fortnightlyAnchor:"2027-03-21"},{fortnightlyAnchor:"2027-03-20",days:{0:null,6:null}}
+  ])("rejects invalid extended recurrence %#", fields => {
+    expect(()=>getNormalScheduleEvents(date(2,6),data([{...rule,...fields}]))).toThrow();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
