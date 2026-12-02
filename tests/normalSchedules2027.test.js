@@ -2,6 +2,26 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "lfmBalham": 51,
+  "lfmBlackheath": 51,
+  "lfmBloomsburyLunch": 104,
+  "lfmEaling": 51,
+  "lfmHighburyFields": 51,
+  "lfmHighStreetKensington": 51,
+  "lfmIslington": 51,
+  "lfmMarylebone": 51,
+  "lfmNottingHill": 51,
+  "lfmParliamentHill": 51,
+  "lfmPimlicoRoad": 51,
+  "lfmQueensPark": 51,
+  "lfmSouthKensington": 51,
+  "lfmSwissCottage": 52,
+  "lfmTwickenham": 51,
+  "lfmWalthamstow": 51,
+  "lfmWestHampstead": 51,
+  "lfmWestminsterBridgeLunch": 52,
+  "lfmWimbledon": 51,
+  "fulhamFarmersMarket": 51,
   "barnesFarmers": 51,
   "brookGreenFarmers": 51,
   "bermondseyAntiqueMarket": 52,
@@ -40,6 +60,26 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "lfmBalham": "Balham Farmers' Market",
+  "lfmBlackheath": "Blackheath Farmers' Market",
+  "lfmBloomsburyLunch": "Bloomsbury Lunch Farmers' Market",
+  "lfmEaling": "Ealing Farmers' Market",
+  "lfmHighburyFields": "Highbury Fields Farmers' Market",
+  "lfmHighStreetKensington": "High Street Kensington Farmers' Market",
+  "lfmIslington": "Islington Farmers' Market",
+  "lfmMarylebone": "Marylebone Farmers' Market",
+  "lfmNottingHill": "Notting Hill Farmers' Market",
+  "lfmParliamentHill": "Parliament Hill Farmers' Market",
+  "lfmPimlicoRoad": "Pimlico Road Farmers' Market",
+  "lfmQueensPark": "Queens Park Farmers' Market",
+  "lfmSouthKensington": "South Kensington Farmers' Market",
+  "lfmSwissCottage": "Swiss Cottage Farmers' Market",
+  "lfmTwickenham": "Twickenham Farmers' Market",
+  "lfmWalthamstow": "Walthamstow Farmers' Market",
+  "lfmWestHampstead": "West Hampstead Farmers' Market",
+  "lfmWestminsterBridgeLunch": "Westminster Bridge Lunch Farmers' Market",
+  "lfmWimbledon": "Wimbledon Farmers' Market",
+  "fulhamFarmersMarket": "Fulham Farmers' Market",
   "barnesFarmers": "Barnes Farmers Market",
   "brookGreenFarmers": "Brook Green Farmers Market",
   "bermondseyAntiqueMarket": "Bermondsey Antique Market",
@@ -121,6 +161,18 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Church Street Market").time).toBe("08:00–18:00");
     expect(find(date(2,6),"Alfies Antique Market")).toBeDefined();
     expect(find(date(2,2),"Camden Market").time).toBe("10:00–19:00");
+  });
+  test("operator batch resolves distinct markets and correct hours", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,6),"Ealing Farmers' Market")).toMatchObject({time:"09:00–13:00",location:"Leeland Road, W13 9HH"});
+    expect(find(date(2,6),"Fulham Farmers' Market").time).toBe("09:30–15:00");
+    expect(find(date(2,7),"Fulham Farmers' Market")).toBeUndefined();
+    expect(find(date(2,7),"Islington Farmers' Market").time).toBe("10:00–14:00");
+    expect(find(date(2,7),"Chapel Market")).toBeDefined();
+    expect(find(date(2,3),"Bloomsbury Lunch Farmers' Market").time).toBe("09:00–14:00");
+    expect(find(date(2,4),"Bloomsbury Lunch Farmers' Market")).toBeDefined();
+    expect(find(date(2,5),"Bloomsbury Lunch Farmers' Market")).toBeUndefined();
+    expect(find(date(2,4),"Westminster Bridge Lunch Farmers' Market").time).toBe("10:00–15:00");
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
