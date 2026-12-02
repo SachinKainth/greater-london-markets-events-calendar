@@ -2,6 +2,12 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "coventGardenAppleMarket": 362,
+  "coventGardenEastColonnadeMarket": 362,
+  "richmondDuckPondMarket": 102,
+  "islingtonSquareSaturdayMarket": 51,
+  "leadenhallStreetFoodLunch": 156,
+  "fleaLondonHackneyBridge": 26,
   "elthamProducersMarket": 22,
   "royalArsenalProducersMarket": 22,
   "kidbrookeVillageMarket": 11,
@@ -122,6 +128,12 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "coventGardenAppleMarket": "Apple Market (Covent Garden)",
+  "coventGardenEastColonnadeMarket": "East Colonnade Market (Covent Garden)",
+  "richmondDuckPondMarket": "Richmond Duck Pond Market",
+  "islingtonSquareSaturdayMarket": "Islington Square Saturday Market",
+  "leadenhallStreetFoodLunch": "Trash & Treasure Street Food Lunchtimes",
+  "fleaLondonHackneyBridge": "Flea London at Hackney Bridge",
   "elthamProducersMarket": "Eltham Producers' Market",
   "royalArsenalProducersMarket": "Royal Arsenal Producers Market",
   "kidbrookeVillageMarket": "Kidbrooke Village Sunday Market",
@@ -399,6 +411,18 @@ describe("normal schedules: validation and independent publication assertions", 
     {fortnightlyAnchor:"2027-03-21"},{fortnightlyAnchor:"2027-03-20",days:{0:null,6:null}}
   ])("rejects invalid extended recurrence %#", fields => {
     expect(()=>getNormalScheduleEvents(date(2,6),data([{...rule,...fields}]))).toThrow();
+  });
+  test("venue batch retains separate Covent Garden markets, approximate hours and bounded flea series", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,1),"Apple Market (Covent Garden)").time).toBe("10:00–18:00");
+    expect(find(date(2,1),"East Colonnade Market (Covent Garden)").time).toBe("10:30–19:00");
+    expect(find(date(2,6),"Richmond Duck Pond Market").time).toBe("10:30–16:00 (approximate)");
+    expect(find(date(2,5),"Richmond Duck Pond Market")).toBeUndefined();
+    expect(find(date(2,6),"Islington Square Saturday Market").time).toBe("11:00–17:00");
+    expect(find(date(2,2),"Trash & Treasure Street Food Lunchtimes").time).toBe("11:30–14:30");
+    expect(find(date(2,5),"Trash & Treasure Street Food Lunchtimes")).toBeUndefined();
+    expect(find(date(3,28),"Flea London at Hackney Bridge").time).toBe("11:00–17:00");
+    expect(find(date(4,3),"Flea London at Hackney Bridge")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
