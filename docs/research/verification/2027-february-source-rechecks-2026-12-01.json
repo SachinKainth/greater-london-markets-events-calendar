@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Evidence-only independent rechecks for #59; no production or tracker disposition changes; reconcile against current main before publication. Consulted dates are date precision; search snippets distinguished from retrieved pages.",
+  "observations": [
+    {
+      "key": "listed-property",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "publisher": "Olympia",
+      "type": "venue",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "2027-02-05 and 06, public event West Hall; both days 09:00–17:00; tickets from £25",
+      "fields": "date, venue, public eligibility, hours, admission"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "publisher": "Listed Property Owners’ Club",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+      "fields": "date, venue, public eligibility; contradicts Saturday closing; stale header"
+    },
+    {
+      "key": "creative-mile-love",
+      "url": "https://www.creativemile.org/",
+      "publisher": "Creative Mile CIC",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+      "fields": "date, hours, admission, locality, public eligibility"
+    },
+    {
+      "key": "collect-fair",
+      "url": "https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session",
+      "publisher": "Crafts Council",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "403",
+      "facts": "Direct retrieval forbidden; indexed result supports 26–28 February, previews 24–25",
+      "fields": "date indexed only"
+    },
+    {
+      "key": "collect-fair",
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "type": "organiser application portal",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "Somerset House, 26–28 February 2027; previews 24–25 February; exhibitor fees not visitor prices",
+      "fields": "date, venue, preview distinction"
+    },
+    {
+      "key": "collect-fair",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "403; indexed result readable",
+      "facts": "Tickets coming soon; indexed Friday 11:00–20:00 and Sunday 11:00–17:00; incomplete Saturday details",
+      "fields": "public ticket intent, incomplete hours; not directly verified"
+    },
+    {
+      "key": "london-bookshop-crawl",
+      "url": "https://www.bookshopcrawl.co.uk/lbsc",
+      "publisher": "Bookshop Crawl",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "12–14 February 2027; London-wide routes, guided sessions separately priced; Friday Bunk Off & Book Shop £13/£18 general; Saturday sessions including Kew/Chiswick £18 general; Sunday Bloomsbury £13 general",
+      "fields": "dates, public eligibility, variable admission; multi-venue programme"
+    },
+    {
+      "key": "guildhall-pancake-races",
+      "url": "https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "publisher": "Livery Committee",
+      "type": "organiser network",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "9 February 2027, Guildhall, 10:00–17:00; Poulters organiser; check with organiser",
+      "fields": "date and event envelope; spectator times/eligibility unknown"
+    },
+    {
+      "key": "guildhall-pancake-races",
+      "url": "https://liverycompanies.info/livery-committee/pancake-races.html",
+      "publisher": "Livery Companies of the City of London",
+      "type": "organiser network",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "indexed only",
+      "facts": "Guildhall Yard, 9 February 2027",
+      "fields": "date, venue; spectator eligibility not verified"
+    },
+    {
+      "key": "guildhall-pancake-races",
+      "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "publisher": "London Travel Geek",
+      "type": "secondary",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "indexed only",
+      "facts": "Races from noon, spectators welcome, source check reported 24 November 2026",
+      "fields": "spectator eligibility and hours lead; not primary"
+    },
+    {
+      "key": "boston-manor-farmers",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "empty direct; indexed only",
+      "facts": "Indexed text includes 6 March, 3 April and 3 July 2027; separate market pattern second/fourth Saturday not safely attributable",
+      "fields": "partial date evidence; hold"
+    },
+    {
+      "key": "boston-manor-farmers",
+      "url": "https://www.goodapples.london/about-the-walled-garden",
+      "publisher": "Good Apples",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "indexed only",
+      "facts": "Walled Garden in Boston Manor Park hosts public markets and community activity",
+      "fields": "venue and scope lead"
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+      "fields": "dates, venue, hours, admission, age and public eligibility; accessibility paragraph references 2026, do not reuse"
+    },
+    {
+      "key": "kew-orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved",
+      "facts": "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+      "fields": "dates, venue, start; closing and admission not verified in inspected excerpt"
+    },
+    {
+      "key": "imagine-southbank",
+      "url": "https://www.southbankcentre.co.uk/events/imagine/",
+      "publisher": "Southbank Centre",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "timeout; indexed result readable",
+      "facts": "10–20 February 2027 family festival",
+      "fields": "programme envelope only"
+    },
+    {
+      "key": "imagine-southbank",
+      "url": "https://www.southbankcentre.co.uk/press/celebrating-25-years-of-southbank-centres-imagine/",
+      "publisher": "Southbank Centre",
+      "type": "organiser press release",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "indexed only",
+      "facts": "25th edition for children 0–11 and adults; separate individual performances",
+      "fields": "programme audience, session distinction; not fully inspected"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "publisher": "Olympia",
+      "type": "venue",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "5–6 February 2027, West Hall, public event, 09:00–17:00 both days, admission from £25.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "publisher": "Listed Property Owners’ Club",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "creative-mile-love",
+      "url": "https://www.creativemile.org/",
+      "publisher": "Creative Mile CIC",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "kew-orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "publisher": "Olympia",
+      "type": "venue",
+      "outcome": "retrieved",
+      "facts": "5–6 February 2027, public, West Hall, both days 09–17, from £25; conflicts with organiser Saturday closing.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "publisher": "LPOC",
+      "type": "organiser",
+      "outcome": "retrieved",
+      "facts": "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "creative-mile-love",
+      "url": "https://www.creativemile.org/",
+      "publisher": "Creative Mile CIC",
+      "type": "organiser",
+      "outcome": "retrieved",
+      "facts": "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "kew-orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "RBG Kew",
+      "type": "organiser/venue",
+      "outcome": "retrieved",
+      "facts": "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "RBG Kew",
+      "type": "organiser/venue",
+      "outcome": "retrieved",
+      "facts": "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "london-bookshop-crawl",
+      "url": "https://www.bookshopcrawl.co.uk/lbsc",
+      "publisher": "Bookshop Crawl",
+      "type": "organiser",
+      "outcome": "retrieved",
+      "facts": "12–14 February 2027; self-guided resources and individually ticketed group routes, quiz, book swaps; different prices/venues and times.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "collect-fair",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "type": "organiser",
+      "outcome": "403 forbidden",
+      "facts": "No fresh visitor evidence available.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "guildhall-pancake-races",
+      "url": "https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "publisher": "Livery Committee",
+      "type": "organiser network",
+      "outcome": "retrieved",
+      "facts": "Last updated 13 September 2026; 9 February 2027 event 10–17, organised by Poulters; spectator access and race schedule not specified.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": "2026-09-13 (last updated)",
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "boston-manor-farmers",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "type": "organiser",
+      "outcome": "no readable text",
+      "facts": "No dates/hours retrievable.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    },
+    {
+      "key": "imagine-southbank",
+      "url": "https://www.southbankcentre.co.uk/events/imagine/",
+      "publisher": "Southbank Centre",
+      "type": "organiser/venue",
+      "outcome": "retrieved",
+      "facts": "10–20 February 2027; mixed free and paid public family performances, workshops and trails at multiple Southbank venues. Individual session details differ; prior timeout resolved.",
+      "consultedOn": "2026-12-02",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "fields": "date, venue, public access, hours, admission, scope and conflicts where available"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "listed-property",
+      "status": "ready for integration review",
+      "reason": "2 dates; choose organiser's Saturday 16:00 over venue 17:00, flag conflict and retain £25 venue starting price; no stale 2026 header used"
+    },
+    {
+      "key": "creative-mile-love",
+      "status": "ready for integration review",
+      "reason": "2 dates, free, 11–17; use multi-venue locality, no single venue/address or invented coordinates"
+    },
+    {
+      "key": "collect-fair",
+      "status": "hold",
+      "reason": "3 public programme dates and previews distinguished, direct visitor ticket page blocked; seek accessible public source, hours and admission unknown"
+    },
+    {
+      "key": "london-bookshop-crawl",
+      "status": "ready for programme-level integration review",
+      "reason": "3 programme days; public individually ticketed routes on all three days; no blanket hours, tariff or single venue; verify how model represents multi-venue programme"
+    },
+    {
+      "key": "guildhall-pancake-races",
+      "status": "hold",
+      "reason": "spectator access and race times not primary verified; do not publish 10–17 as public race hours"
+    },
+    {
+      "key": "boston-manor-farmers",
+      "status": "hold",
+      "reason": "source empty on direct retrieval, indexed evidence incomplete; recheck all five staged dates and hours"
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "status": "ready for integration review",
+      "reason": "6 dates, timed entry and 22:00 finish, distinct paid adult-only event; record restriction, do not assume daytime ticket valid"
+    },
+    {
+      "key": "kew-orchids",
+      "status": "ready for integration review",
+      "reason": "37 daily dates explicit, 10:30 start; do not use garden last entry as closing; verify admission details before asserting"
+    },
+    {
+      "key": "imagine-southbank",
+      "status": "hold",
+      "reason": "programme dates indexed, direct timeout; map individual sessions before publishing, no blanket price/hours"
+    }
+  ],
+  "recheckDecisions": [
+    {
+      "key": "kew-orchids",
+      "decision": "Daytime admission included in paid garden entry, timed booking required. No exact visitor tariff asserted. All 37 days remain supported; hold blanket hours on five Mondays due to quiet-session contradiction; opening hours elsewhere start 10:30, closing unknown."
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "decision": "Retain separate ticketed adult-only event; timed entries and finish."
+    },
+    {
+      "key": "listed-property",
+      "decision": "Retain both Saturday closing values, use organiser event-specific 16:00; venue lists 17:00."
+    },
+    {
+      "key": "creative-mile-love",
+      "decision": "Retain free multi-venue programme, optional donations."
+    }
+  ],
+  "integrationReview": {
+    "reviewDate": "2026-12-02",
+    "proposed": [
+      {
+        "key": "listed-property",
+        "id": "listedPropertyShow",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ],
+        "decision": "Organiser gives Saturday 16:00, venue 17:00; prefer edition-specific organiser hours. Venue from £25; not guaranteed tariff."
+      },
+      {
+        "key": "creative-mile-love",
+        "id": "creativeMileLove",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ],
+        "decision": "Free public art trail, optional donations; programme-wide hours, individual venues may vary; no single address."
+      },
+      {
+        "key": "kew-orchids",
+        "id": "kewOrchids",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ],
+        "decision": "Daily public exhibition; included with garden admission; timed slot required. General opening 10:30 conflicts with Monday quiet sessions described as before public opening. Withhold opening on those five Mondays. Garden last-entry is not festival closing."
+      },
+      {
+        "key": "kew-orchids-after-hours",
+        "id": "kewOrchidsAfterHours",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ],
+        "decision": "Separate adult-only ticket; entry slots 18:30, 19:15, 20:15, ends 22:00. Early bird £20 adult, £16 member. No daytime entry entitlement. Stale 2026 accessibility text excluded."
+      }
+    ],
+    "held": [
+      {
+        "key": "collect-fair",
+        "reason": "Visitor ticket page still returns 403; retain public-date lead and preview distinction; seek accessible visitor evidence."
+      },
+      {
+        "key": "guildhall-pancake-races",
+        "reason": "2027 event confirmed by Livery Committee, but spectator access and public race times not stated; hold."
+      },
+      {
+        "key": "boston-manor-farmers",
+        "reason": "Direct organiser page still has no readable text; dates and hours not verified."
+      },
+      {
+        "key": "imagine-southbank",
+        "reason": "Source now readable; festival dates 10–20 February and mixed free/paid family sessions confirmed. Hold for scope and individual-session model; not a single market/fair/exhibition."
+      },
+      {
+        "key": "london-bookshop-crawl",
+        "reason": "Dates and public sessions confirmed on organiser page; hold for scope and programme/session model (multi-venue literary activities, no appropriate current category or single tariff)."
+      }
+    ],
+    "quietSessionDates": [
+      "2027-02-08",
+      "2027-02-15",
+      "2027-02-22",
+      "2027-03-01",
+      "2027-03-08"
+    ],
+    "explicitDateCount": 47,
+    "limitations": "Price and borough evidence recorded here, not exposed as structured production fields. No assumed closing time or full-day access."
+  }
+}
