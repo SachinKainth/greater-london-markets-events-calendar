@@ -5288,6 +5288,147 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "calthorpeFleaMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "ordinal": 3,
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "chingfordSaturdayMarket",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "ordinal": 2,
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "westGreenMarket",
+    "days": {
+      "6": null
+    },
+    "ordinal": 1,
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "walthamstowSaturdaySocial",
+    "days": {
+      "6": {
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "southWoodfordMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      }
+    },
+    "ordinal": 3,
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "wansteadMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    },
+    "ordinal": 1,
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "months": [
+        9
+      ]
+    }
+  },
+  {
+    "eventId": "ruislipDuckPondMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "ordinals": [
+      1,
+      3
+    ],
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ],
+      "months": [
+        1
+      ]
+    }
+  },
+  {
+    "eventId": "urbanMakersSpitalfields",
+    "days": {
+      "3": {
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [

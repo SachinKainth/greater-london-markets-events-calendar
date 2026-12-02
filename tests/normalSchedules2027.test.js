@@ -2,6 +2,14 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "calthorpeFleaMarket": 12,
+  "chingfordSaturdayMarket": 12,
+  "westGreenMarket": 12,
+  "walthamstowSaturdaySocial": 51,
+  "southWoodfordMarket": 12,
+  "wansteadMarket": 11,
+  "ruislipDuckPondMarket": 22,
+  "urbanMakersSpitalfields": 52,
   "greenwichMarket": 356,
   "oldSpitalfieldsDailyMarket": 310,
   "oldSpitalfieldsAntiquesMarket": 52,
@@ -136,6 +144,14 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "calthorpeFleaMarket": "Calthorpe's Flea Market",
+  "chingfordSaturdayMarket": "North Chingford Village Market",
+  "westGreenMarket": "West Green Market",
+  "walthamstowSaturdaySocial": "Walthamstow Saturday Social Food Market",
+  "southWoodfordMarket": "South Woodford Market",
+  "wansteadMarket": "Wanstead Market",
+  "ruislipDuckPondMarket": "Ruislip Duck Pond Market",
+  "urbanMakersSpitalfields": "Urban Makers at Old Spitalfields Market",
   "greenwichMarket": "Greenwich Market",
   "oldSpitalfieldsDailyMarket": "Old Spitalfields Daily Market",
   "oldSpitalfieldsAntiquesMarket": "Old Spitalfields Antiques Market",
@@ -461,6 +477,27 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,7),"Maltby Street Market").time).toBe("11:00–16:00");
     expect(find(date(7,2),"Maltby Street Market")).toBeUndefined();
     expect(find(date(2,6),"Seven Sisters Market")).toBeUndefined();
+  });
+  test("community markets: monthly patterns, incomplete seasonal dates and unknown hours", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,21),"Calthorpe's Flea Market").time).toBe("10:00–14:00");
+    expect(find(date(2,14),"Calthorpe's Flea Market")).toBeUndefined();
+    expect(find(date(2,13),"North Chingford Village Market").time).toBe("09:00–17:00");
+    expect(find(date(2,6),"North Chingford Village Market")).toBeUndefined();
+    expect(find(date(2,6),"West Green Market")).not.toHaveProperty("time");
+    expect(find(date(2,13),"West Green Market")).toBeUndefined();
+    expect(find(date(2,6),"Walthamstow Saturday Social Food Market").time).toBe("11:00–17:00");
+    expect(find(date(2,21),"South Woodford Market").time).toBe("10:00–16:00 (approximate)");
+    expect(find(date(9,5),"Wanstead Market")).toBeUndefined();
+    expect(find(date(10,3),"Wanstead Market").time).toBe("10:00–16:00");
+    expect(find(date(1,17),"Ruislip Duck Pond Market")).toBeUndefined();
+    expect(find(date(2,7),"Ruislip Duck Pond Market").time).toBe("10:00–15:00");
+    expect(find(date(2,21),"Ruislip Duck Pond Market")).toBeDefined();
+    expect(find(date(2,14),"Ruislip Duck Pond Market")).toBeUndefined();
+    expect(find(date(2,3),"Urban Makers at Old Spitalfields Market").time).toBe("11:00–17:00");
+    expect(find(date(2,27),"Urban Makers at Old Spitalfields Market")).toBeUndefined();
+    expect(find(date(2,21),"Balham Car Boot")).toBeUndefined();
+    expect(find(date(2,21),"Peckham Car Boot")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
