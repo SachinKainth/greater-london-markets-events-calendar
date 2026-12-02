@@ -4532,6 +4532,233 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "princessMayCarBoot",
+    "days": {
+      "0": {
+        "opens": "07:30",
+        "closes": "14:00"
+      },
+      "6": {
+        "opens": "07:30",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "stAugustinesCarBoot",
+    "days": {
+      "6": {
+        "opens": "07:30",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "crystalPalaceCarBoot",
+    "days": {
+      "3": {
+        "opens": "07:30",
+        "closes": "12:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "hampsteadSaturdayIndoorMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "hampsteadCommunityMarket",
+    "days": {
+      "0": null,
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null,
+      "6": null
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "netilMarket",
+    "days": {
+      "0": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "1": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "22:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "22:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "22:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "22:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "rupertStreetMarket",
+    "days": {
+      "1": {
+        "opens": "15:00",
+        "closes": "22:00"
+      },
+      "2": {
+        "opens": "15:00",
+        "closes": "22:00"
+      },
+      "3": {
+        "opens": "15:00",
+        "closes": "22:00"
+      },
+      "4": {
+        "opens": "15:00",
+        "closes": "22:00"
+      },
+      "5": {
+        "opens": "15:00",
+        "closes": "22:00"
+      },
+      "6": {
+        "opens": "15:00",
+        "closes": "22:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "portobelloGreenMarket",
+    "days": {
+      "0": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "romfordMarket",
+    "days": {
+      "3": {
+        "opens": "09:00",
+        "closes": "16:30"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "16:30"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "alexandraPalaceFarmersMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
