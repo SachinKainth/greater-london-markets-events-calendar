@@ -525,6 +525,13 @@ const individualEvents = [
     "eventId": "openArtShow"
   },
   {
+    "date": "2027-02-05",
+    "eventId": "listedPropertyShow",
+    "overrides": {
+      "time": "09:00–17:00"
+    }
+  },
+  {
     "date": "2027-02-06",
     "eventId": "openArtShow"
   },
@@ -546,6 +553,20 @@ const individualEvents = [
   {
     "date": "2027-02-06",
     "eventId": "ageExchangeBookSale"
+  },
+  {
+    "date": "2027-02-06",
+    "eventId": "listedPropertyShow",
+    "overrides": {
+      "time": "09:00–16:00 (check organiser)"
+    }
+  },
+  {
+    "date": "2027-02-06",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
   },
   {
     "date": "2027-02-07",
@@ -579,12 +600,61 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-07",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
     "date": "2027-02-08",
     "eventId": "openArtShow"
   },
   {
+    "date": "2027-02-08",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "Timed booking required; check opening time"
+    }
+  },
+  {
     "date": "2027-02-09",
     "eventId": "openArtShow"
+  },
+  {
+    "date": "2027-02-09",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-10",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-11",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-12",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-12",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+    }
   },
   {
     "date": "2027-02-13",
@@ -603,6 +673,27 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-02-13",
+    "eventId": "creativeMileLove",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-02-13",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-13",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
     }
   },
   {
@@ -629,6 +720,76 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-14",
+    "eventId": "creativeMileLove",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-02-14",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-15",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "Timed booking required; check opening time"
+    }
+  },
+  {
+    "date": "2027-02-16",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-17",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-18",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-19",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-19",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+    }
+  },
+  {
+    "date": "2027-02-20",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-20",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+    }
+  },
+  {
     "date": "2027-02-21",
     "eventId": "judysChelsea",
     "overrides": {
@@ -642,6 +803,69 @@ const individualEvents = [
     "overrides": {
       "link": "https://cardmarketevents.com/event/london-3/",
       "time": "10:00–16:00 (standard entry from 10:30)"
+    }
+  },
+  {
+    "date": "2027-02-21",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-22",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "Timed booking required; check opening time"
+    }
+  },
+  {
+    "date": "2027-02-23",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-24",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-25",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-26",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-26",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+    }
+  },
+  {
+    "date": "2027-02-27",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-27",
+    "eventId": "kewOrchidsAfterHours",
+    "overrides": {
+      "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
     }
   },
   {
@@ -665,11 +889,39 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-28",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-01",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "Timed booking required; check opening time"
+    }
+  },
+  {
+    "date": "2027-03-02",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
     "date": "2027-03-03",
     "eventId": "affordableArtFair",
     "overrides": {
       "name": "Affordable Art Fair – Battersea Spring",
       "location": "Evolution London, Battersea Park, London"
+    }
+  },
+  {
+    "date": "2027-03-03",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
     }
   },
   {
@@ -681,11 +933,25 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-04",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
     "date": "2027-03-05",
     "eventId": "affordableArtFair",
     "overrides": {
       "name": "Affordable Art Fair – Battersea Spring",
       "location": "Evolution London, Battersea Park, London"
+    }
+  },
+  {
+    "date": "2027-03-05",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
     }
   },
   {
@@ -705,6 +971,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-06",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
     "date": "2027-03-07",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -721,6 +994,48 @@ const individualEvents = [
     "eventId": "myddletonRoadMarket"
   },
   {
+    "date": "2027-03-07",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-08",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "Timed booking required; check opening time"
+    }
+  },
+  {
+    "date": "2027-03-09",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-10",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-11",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-12",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
     "date": "2027-03-13",
     "eventId": "ealingRecordFair"
   },
@@ -729,6 +1044,13 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-03-13",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
     }
   },
   {
@@ -748,6 +1070,13 @@ const individualEvents = [
     "overrides": {
       "link": "https://frockmevintagefair.squarespace.com/fair-dates",
       "time": "11:00–17:30"
+    }
+  },
+  {
+    "date": "2027-03-14",
+    "eventId": "kewOrchids",
+    "overrides": {
+      "time": "From 10:30 (timed booking required)"
     }
   },
   {

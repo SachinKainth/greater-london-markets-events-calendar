@@ -19,6 +19,10 @@ const datesBetween = (first, last) => {
 // every individually announced 2027 date, so an accidental omission or extra
 // date in calendar.js fails the test rather than merely changing a total.
 const expectedDatesByEventId = {
+  listedPropertyShow: ["2027-02-05","2027-02-06"],
+  creativeMileLove: ["2027-02-13","2027-02-14"],
+  kewOrchids: datesBetween("2027-02-06","2027-03-14"),
+  kewOrchidsAfterHours: ["2027-02-12","2027-02-13","2027-02-19","2027-02-20","2027-02-26","2027-02-27"],
   frockMeChelsea: ["2027-02-07","2027-04-11","2027-05-09"],
   frockMeKensington: ["2027-03-14"],
   frockMeVictoria: ["2027-06-06"],
@@ -118,7 +122,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(262);
+    expect(calendarData.individualEvents).toHaveLength(309);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
