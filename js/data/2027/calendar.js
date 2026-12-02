@@ -2204,6 +2204,346 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "catfordMarket",
+    "days": {
+      "1": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "deptfordMarket",
+    "days": {
+      "3": {
+        "opens": "09:00",
+        "closes": "17:30"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:30"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "brockleyMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "beckenhamPlaceFarmers",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "eastStreetMarket",
+    "days": {
+      "0": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "camberwellGreenMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "churchStreetMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "chatsworthRoadMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "bromleyCharterMarket",
+    "days": {
+      "4": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "enfieldMarket",
+    "days": {
+      "4": {
+        "opens": "09:00",
+        "closes": "16:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "16:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "crystalPalaceFoodMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "beresfordSquareMarket",
+    "days": {
+      "0": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "1": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "camdenMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "1": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "19:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "19:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
