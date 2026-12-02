@@ -24,7 +24,20 @@ const expected = {
   "romanRoadMarket": 155,
   "romanRoadSquareMarket": 311,
   "watneyMarket": 311,
-  "bethnalGreenMarket": 311
+  "bethnalGreenMarket": 311,
+  "catfordMarket": 311,
+  "deptfordMarket": 155,
+  "brockleyMarket": 51,
+  "beckenhamPlaceFarmers": 51,
+  "eastStreetMarket": 310,
+  "camberwellGreenMarket": 51,
+  "churchStreetMarket": 311,
+  "chatsworthRoadMarket": 51,
+  "bromleyCharterMarket": 155,
+  "enfieldMarket": 155,
+  "crystalPalaceFoodMarket": 51,
+  "beresfordSquareMarket": 362,
+  "camdenMarket": 362
 };
 const names = {
   "barnesFarmers": "Barnes Farmers Market",
@@ -49,7 +62,20 @@ const names = {
   "romanRoadMarket": "Roman Road Market",
   "romanRoadSquareMarket": "Roman Road Square Market",
   "watneyMarket": "Watney Market",
-  "bethnalGreenMarket": "Bethnal Green Market"
+  "bethnalGreenMarket": "Bethnal Green Market",
+  "catfordMarket": "Catford Market",
+  "deptfordMarket": "Deptford Market",
+  "brockleyMarket": "Brockley Market",
+  "beckenhamPlaceFarmers": "Food & Farmers Market at Beckenham Place Park",
+  "eastStreetMarket": "East Street Market",
+  "camberwellGreenMarket": "Camberwell Green Market",
+  "churchStreetMarket": "Church Street Market",
+  "chatsworthRoadMarket": "Chatsworth Road Market",
+  "bromleyCharterMarket": "Bromley Charter Market",
+  "enfieldMarket": "Enfield Market",
+  "crystalPalaceFoodMarket": "Crystal Palace Food Market",
+  "beresfordSquareMarket": "Beresford Square Market",
+  "camdenMarket": "Camden Market"
 };
 const date = (m,d) => new Date(2027,m-1,d);
 const rule = { eventId: "barnesFarmers", days: {6:{opens:"08:30",closes:"14:00"}} };
@@ -79,6 +105,22 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,5),"Nag's Head Indoor Market").time).toBe("08:00–22:30");
     expect(find(date(2,7),"Nag's Head Indoor Market").time).toBe("08:00–20:00");
     for(const d of [date(1,1),date(12,25),date(12,26)]) expect(getNormalScheduleEvents(d,calendarData)).toEqual([]);
+  });
+  test("batch two preserves weekday-specific hours and distinct neighbouring markets", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,6),"East Street Market").time).toBe("08:00–18:30");
+    expect(find(date(2,7),"East Street Market").time).toBe("08:00–16:00");
+    expect(find(date(2,1),"East Street Market")).toBeUndefined();
+    expect(find(date(2,3),"Deptford Market").time).toBe("09:00–17:30");
+    expect(find(date(2,4),"Deptford Market")).toBeUndefined();
+    expect(find(date(2,4),"Bromley Charter Market").time).toBe("09:00–17:00");
+    expect(find(date(2,4),"Enfield Market").time).toBe("09:00–16:00");
+    expect(find(date(2,2),"Bromley Charter Market")).toBeUndefined();
+    expect(find(date(2,7),"Food & Farmers Market at Beckenham Place Park").time).toBe("10:00–15:00");
+    expect(find(date(2,6),"Brockley Market").time).toBe("10:00–14:00");
+    expect(find(date(2,6),"Church Street Market").time).toBe("08:00–18:00");
+    expect(find(date(2,6),"Alfies Antique Market")).toBeDefined();
+    expect(find(date(2,2),"Camden Market").time).toBe("10:00–19:00");
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
