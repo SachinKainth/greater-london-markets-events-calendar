@@ -2,6 +2,16 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "princessMayCarBoot": 102,
+  "stAugustinesCarBoot": 51,
+  "crystalPalaceCarBoot": 52,
+  "hampsteadSaturdayIndoorMarket": 51,
+  "hampsteadCommunityMarket": 362,
+  "netilMarket": 362,
+  "rupertStreetMarket": 311,
+  "portobelloGreenMarket": 154,
+  "romfordMarket": 155,
+  "alexandraPalaceFarmersMarket": 51,
   "westernInternationalSundayMarket": 51,
   "hounslowWestMarketCarBoot": 102,
   "vennStreetMarket": 51,
@@ -106,6 +116,16 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "princessMayCarBoot": "Princess May School Car Boot",
+  "stAugustinesCarBoot": "St Augustine's School Car Boot",
+  "crystalPalaceCarBoot": "Crystal Palace Car Boot Sale",
+  "hampsteadSaturdayIndoorMarket": "Hampstead Saturday Indoor Market",
+  "hampsteadCommunityMarket": "Hampstead Community Market",
+  "netilMarket": "Netil Market",
+  "rupertStreetMarket": "Rupert Street Market",
+  "portobelloGreenMarket": "Portobello Green Market",
+  "romfordMarket": "Romford Market",
+  "alexandraPalaceFarmersMarket": "Alexandra Palace Farmers' Market",
   "westernInternationalSundayMarket": "Western International Sunday Market",
   "hounslowWestMarketCarBoot": "Hounslow West Market and Car Boot",
   "vennStreetMarket": "Venn Street Market",
@@ -315,6 +335,23 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,7),"Rye Lane Market (indoor)").time).toBe("11:00–17:00");
     expect(find(date(2,1),"Wood Street Indoor Market")).toBeUndefined();
     expect(find(date(2,6),"Stoke Newington Farmers' Market")).toBeUndefined();
+  });
+  test("independent markets: distinct locations, variable hours and public admission", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,6),"Princess May School Car Boot").time).toBe("07:30–14:00");
+    expect(find(date(2,7),"Princess May School Car Boot")).toBeDefined();
+    expect(find(date(2,7),"St Augustine's School Car Boot")).toBeUndefined();
+    expect(find(date(2,3),"Crystal Palace Car Boot Sale").time).toBe("07:30–12:00");
+    expect(find(date(2,6),"Hampstead Saturday Indoor Market").time).toBe("10:00–17:00");
+    expect(find(date(2,6),"Hampstead Community Market")).not.toHaveProperty("time");
+    expect(find(date(2,1),"Netil Market").time).toBe("09:00–18:00");
+    expect(find(date(2,3),"Netil Market").time).toBe("09:00–22:00");
+    expect(find(date(2,6),"Rupert Street Market").time).toBe("15:00–22:00");
+    expect(find(date(2,5),"Portobello Green Market").time).toBe("09:00–17:00");
+    expect(find(date(2,3),"Romford Market").time).toBe("09:00–16:30");
+    expect(find(date(2,6),"Romford Market").time).toBe("09:00–17:00");
+    expect(find(date(2,7),"Alexandra Palace Farmers' Market").location).toContain("check venue");
+    expect(find(date(2,6),"Capital Antique Market")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);

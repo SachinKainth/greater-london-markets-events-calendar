@@ -7,22 +7,22 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 183 |
-| Fully verified and integrated staged candidates | 141 (53 dated, 88 normal patterns) |
-| Verified — awaiting integration | 14 |
-| Not yet investigated in implementation passes | 141 |
+| Pending candidate dispositions (including partial and holds) | 169 |
+| Fully verified and integrated staged candidates | 155 (53 dated, 102 normal patterns) |
+| Verified — awaiting integration | 10 |
+| Not yet investigated in implementation passes | 128 |
 | Partially integrated | 3 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 25 |
+| Held pending conflicting, insufficient or scope evidence | 28 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 3 (one additional partial) |
 | Current explicit dated entries on main | 309 |
-| Current scheduled production IDs on main | 165 (77 dated/legacy, 88 normal patterns) |
+| Current scheduled production IDs on main | 179 (77 dated/legacy, 102 normal patterns) |
 | New explicit dated entries merged | 215 |
-| Normal operating patterns merged in PRs #70, #73, #76, #77 and #78 | 88 |
-| Normal-pattern date matches on main (not confirmed editions) | 14141 |
+| Normal operating patterns merged in PRs #70, #73, #76, #77, #78 and #79 | 102 |
+| Normal-pattern date matches on main (not confirmed editions) | 17085 |
 
 Existing means present in the 2027 dataset, not independently verified today or already live on the active 2026 site. IDs are not physical event identities: some span multiple venues or editions. Catalogue-only definitions are not scheduled coverage. Baseline source blobs: calendar `53537f658d4518c32e303b178018358bdf6f0e7e`, catalogue `f64a4cbb62917984936c2e5a95540100c288a1fd`, register `1a6fe214841282210a48d033878fcbec72404e9b`. The baseline was extracted directly from code; source links below are existing catalogue links, not a new live-source review.
 
@@ -62,7 +62,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | acton-general | Acton Market | standing | 0 | Held | [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); Hold conflicting hours and exact winter closure/reopening; seek organiser update. |
 | ☑ | adventure-travel-show | Adventure Travel Show / Gravel & Adventure Bike Expo | dated | 2 | Integrated — verified | adventureTravelShow; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 2 merged dates; PR #64; reconciled 1 December 2026 |
 | ☑ | age-exchange-book-sale | Age Exchange Monthly Book Sale | dated | 2 | Integrated — verified | ageExchangeBookSale; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 2 merged dates; PR #63; reconciled 1 December 2026 |
-| ☐ | alexandra-palace-farmers | Alexandra Palace Farmers' Market | standing | 0 | Pending | — |
+| ☐ | alexandra-palace-farmers | Alexandra Palace Farmers' Market | standing | 0 | Verified — awaiting integration | alexandraPalaceFarmersMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☑ | alfies | Alfies Antique Market | standing | 0 | Integrated — verified | alfiesAntiques; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☐ | antique-doll-bear-toy | London International Antique Doll, Bear & Toy Fair | dated | 1 | Pending | — |
 | ☐ | apple-market-covent-garden | Apple Market | standing | 0 | Pending | — |
@@ -100,8 +100,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | camden-passage | Camden Passage Market | standing | 0 | Integrated — verified | camdenPassageMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | canary-wharf-winter-lights | Canary Wharf Winter Lights | dated | 12 | Integrated — verified | canaryWharfWinterLights; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 12 merged dates; PR #64; reconciled 1 December 2026 |
 | ☐ | canopy | Canopy Market | standing | 0 | Held | [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Wed/Thu food-only vs Fri–Sun full market, plus bank holiday Mondays; current single weekly record cannot accurately express distinct edition content and additional holiday dates. |
-| ☐ | capital-antique-pimlico | Capital Antique Market | standing | 0 | Pending | — |
-| ☐ | capital-carboot | Capital Carboot Sale | standing | 0 | Pending | — |
+| ☐ | capital-antique-pimlico | Capital Antique Market | standing | 0 | Held | [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); First/third Saturdays published but no upcoming dates; conflicts with overlapping Capital Carboot Saturday statements. Multiple monthly ordinals unsupported. |
+| ☐ | capital-carboot | Capital Carboot Sale | standing | 0 | Held | [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); Operator homepage first/second Saturdays conflicts with About first/third Saturdays; Sunday pattern verified but expansion and holiday exceptions need resolution. |
 | ☐ | car-culture-uk | Car Culture UK | dated | 2 | Pending | — |
 | ☑ | card-market-london | Card Market London | dated | 2 | Integrated — verified | cardMarketLondon; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 2 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | catford | Catford Market | standing | 0 | Integrated — verified | catfordMarket; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
@@ -122,7 +122,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Integrated — verified | crookLogAntiques; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); PR #61; reconciled 1 December 2026 |
 | ☐ | crouch-end-open-studios | Crouch End Open Studios | dated | 2 | Pending | — |
 | ☐ | crown-greyhound-wedding-fair | Crown & Greyhound Dulwich Boutique Wedding Fair | dated | 1 | Pending | — |
-| ☐ | crystal-palace-carboot | Crystal Palace Car Boot Sale | standing | 0 | Pending | — |
+| ☐ | crystal-palace-carboot | Crystal Palace Car Boot Sale | standing | 0 | Verified — awaiting integration | crystalPalaceCarBoot; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☑ | crystal-palace-food | Crystal Palace Food Market | standing | 0 | Integrated — verified | crystalPalaceFoodMarket; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
 | ☐ | danish-fair-st-katharines | Danish Fair | dated | 1 | Pending | — |
 | ☑ | deal-porter-square | Deal Porter Square Market | standing | 0 | Integrated — verified | dealPorterSquareMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
@@ -169,9 +169,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | hall-place-farmers | Hall Place Farmers' Market | dated | 2 | Integrated — verified | hallPlaceFarmers; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); PR #61; reconciled 1 December 2026 |
 | ☐ | ham-fair | Ham Fair | dated | 1 | Pending | — |
 | ☐ | ham-parade-market | Ham Parade Market | standing | 0 | Pending | — |
-| ☐ | hampstead-community-outdoor | Hampstead Community Market | standing | 0 | Pending | — |
+| ☐ | hampstead-community-outdoor | Hampstead Community Market | standing | 0 | Verified — awaiting integration | hampsteadCommunityMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☑ | hampstead-regents-wedding-fair | Hampstead and Regents Park Wedding Fair | dated | 1 | Integrated — verified | hampsteadRegentsWeddingFair; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 merged dates; PR #65; reconciled 1 December 2026 |
-| ☐ | hampstead-saturday-indoor | Hampstead Saturday Indoor Market | standing | 0 | Pending | — |
+| ☐ | hampstead-saturday-indoor | Hampstead Saturday Indoor Market | standing | 0 | Verified — awaiting integration | hampsteadSaturdayIndoorMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☐ | hampton-court-festive | Hampton Court Palace Festive Fayre | dated | 6 | Pending | — |
 | ☐ | hampton-court-food | Hampton Court Palace Food Festival | dated | 3 | Pending | — |
 | ☐ | handmade-chelsea | Handmade Chelsea | dated | 3 | Pending | — |
@@ -179,7 +179,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | herne-hill | Herne Hill Market | standing | 0 | Integrated — verified | herneHillMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
 | ☐ | highgate-plant-fair | Plant Heritage Highgate April Plant Fair | dated | 1 | Pending | — |
 | ☑ | horniman | Horniman Market | standing | 0 | Integrated — verified | hornimanMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
-| ☐ | hounslow-west-market-boot | Hounslow West Market and Car Boot | standing | 0 | Verified — awaiting integration | hounslowWestMarketCarBoot; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | hounslow-west-market-boot | Hounslow West Market and Car Boot | standing | 0 | Integrated — verified | hounslowWestMarketCarBoot; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☑ | hoxton-street | Hoxton Street Market | standing | 0 | Integrated — verified | hoxtonStreetMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
 | ☑ | hugglets-bearfest | Hugglets Winter BearFest / BLYTHE & friends | dated | 1 | Integrated — verified | huggletsBearFest; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | dated | 3 | Integrated — verified | hydeParkWinterWonderland; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; PR #68; reconciled 2026-12-01 |
@@ -253,8 +253,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | london-open-gardens | London Open Gardens | dated | 2 | Pending | — |
 | ☑ | london-parade | London Parade | dated | 1 | Integrated — verified | londonParade; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 1 merged dates; PR #68; reconciled 2026-12-01 |
 | ☐ | lord-mayors-show | Lord Mayor's Show | dated | 1 | Pending | — |
-| ☐ | lower-marsh | Lower Marsh Market | standing | 0 | Verified — awaiting integration | lowerMarshMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
-| ☐ | maida-hill | Maida Hill Market | standing | 0 | Pending | — |
+| ☑ | lower-marsh | Lower Marsh Market | standing | 0 | Integrated — verified | lowerMarshMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
+| ☐ | maida-hill | Maida Hill Market | standing | 0 | Held | [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); Council advertises Fri/Sat 08–18 but describes redevelopment and temporary licences; active public trading needs corroboration. |
 | ☐ | maltby-street | Maltby Street Market | standing | 0 | Pending | — |
 | ☐ | mcm-comic-con | MCM London Comic Con | dated | 6 | Pending | — |
 | ☑ | megacon-live | MegaCon Live London | dated | 2 | Integrated — verified | megaConLiveLondon; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 2 merged dates; PR #64; reconciled 1 December 2026 |
@@ -267,7 +267,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | national-wedding | National Wedding Show | dated | 2 | Pending | — |
 | ☐ | nest-burns-ceilidh | Nest Collective Burns Night Ceilidh | dated | 3 | Held | [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); Hold for scope decision: verified ticketed music/dance or supper session, not a market/fair/exhibition. Preserve in extended-entertainment research; do not permanently exclude seasonal cultural events without scope agreement. |
 | ☐ | nest-burns-family-ceilidh | Nest Collective Family Burns Ceilidh | dated | 1 | Held | [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); Hold for scope decision: verified ticketed music/dance or supper session, not a market/fair/exhibition. Preserve in extended-entertainment research; do not permanently exclude seasonal cultural events without scope agreement. |
-| ☐ | netil-market | Netil Market | standing | 0 | Pending | — |
+| ☐ | netil-market | Netil Market | standing | 0 | Verified — awaiting integration | netilMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☑ | new-addington-market | New Addington Market | standing | 0 | Integrated — verified | newAddingtonMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
 | ☐ | nmm-lunar-new-year | National Maritime Museum Lunar New Year | dated | 1 | Pending | — |
 | ☐ | nmm-out-at-sea | Out at Sea family festival | dated | 1 | Pending | — |
@@ -290,11 +290,11 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | photography-video-show | Photography & Video Show | dated | 4 | Pending | — |
 | ☑ | pilgrims-way | Pilgrim's Way Market | standing | 0 | Integrated — verified | pilgrimsWayMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
 | ☑ | plender-street | Plender Street Market | standing | 0 | Integrated — verified | plenderStreetMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
-| ☐ | portobello-green | Portobello Green Market | standing | 0 | Pending | — |
+| ☐ | portobello-green | Portobello Green Market | standing | 0 | Verified — awaiting integration | portobelloGreenMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☐ | portobello-road | Portobello Road Market | standing | 0 | Pending | — |
 | ☐ | pride-london | Pride in London parade | dated | 1 | Pending | — |
 | ☑ | primrose-hill-food | Primrose Hill Food Market | standing | 0 | Integrated — verified | primroseHillFoodMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
-| ☐ | princess-may-carboot | Princess May School Car Boot | standing | 0 | Pending | — |
+| ☐ | princess-may-carboot | Princess May School Car Boot | standing | 0 | Verified — awaiting integration | princessMayCarBoot; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☑ | queens-crescent | Queen's Crescent Market | standing | 0 | Integrated — verified | queensCrescentMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; seasonal hours withheld; merged PR #78; reconciled 2026-12-02 |
 | ☑ | queens-market | Queen's Market | standing | 0 | Integrated — verified | queensMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
 | ☑ | queens-square | Queens Square Market | standing | 0 | Integrated — verified | queensSquareMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
@@ -307,16 +307,16 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | ridley-road-sunday | Ridley Road Sunday Collective | standing | 0 | Integrated — verified | ridleyRoadSundayCollective; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
 | ☑ | roman-road | Roman Road Market | standing | 0 | Integrated — verified | romanRoadMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | roman-road-square | Roman Road Square Market (Globe Town) | standing | 0 | Integrated — verified | romanRoadSquareMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
-| ☐ | romford | Romford Market | standing | 0 | Pending | — |
+| ☐ | romford | Romford Market | standing | 0 | Verified — awaiting integration | romfordMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
 | ☐ | royal-arsenal | Royal Arsenal Producers Market | standing | 0 | Pending | — |
 | ☐ | rscds-burns-ceilidh | RSCDS London Burns Ceilidh and Supper | dated | 1 | Held | [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); Hold for scope decision: verified ticketed music/dance or supper session, not a market/fair/exhibition. Preserve in extended-entertainment research; do not permanently exclude seasonal cultural events without scope agreement. |
-| ☐ | rupert-street | Rupert Street Market | standing | 0 | Pending | — |
-| ☐ | rye-lane-indoor | Rye Lane Market (indoor) | standing | 0 | Verified — awaiting integration | ryeLaneIndoorMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☐ | rupert-street | Rupert Street Market | standing | 0 | Verified — awaiting integration | rupertStreetMarket; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
+| ☑ | rye-lane-indoor | Rye Lane Market (indoor) | standing | 0 | Integrated — verified | ryeLaneIndoorMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☑ | salad-days-sample-sale | Salad Days Small Business Sample Sale | dated | 2 | Integrated — verified | saladDaysSampleSale; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 2 merged dates; PR #65; reconciled 1 December 2026 |
 | ☐ | second-floor-deptford | Second Floor Studios & Arts Deptford Open Studios | dated | 2 | Pending | — |
 | ☐ | serendipity-arts | Serendipity Arts Festival London | dated | 9 | Pending | — |
 | ☐ | seven-sisters | Seven Sisters Market | standing | 0 | Pending | — |
-| ☐ | shepherds-bush | Shepherd's Bush Market | standing | 0 | Verified — awaiting integration | shepherdsBushMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | shepherds-bush | Shepherd's Bush Market | standing | 0 | Integrated — verified | shepherdsBushMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | slc-catford | So Last Century Vintage Fair — Catford | dated | 2 | Pending | — |
 | ☐ | slc-dulwich | So Last Century Summer Vintage Market — Dulwich | dated | 1 | Pending | — |
 | ☐ | slc-mansion | So Last Century Vintage Market at the Mansion | dated | 5 | Pending | — |
@@ -329,8 +329,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | southbank-winter-light | Southbank Centre Winter Light | dated | 10 | Integrated — verified | southbankWinterLight; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 10 merged dates; PR #68; reconciled 2026-12-01 |
 | ☐ | spitalfields-arts-market | Spitalfields Arts Market | dated | 30 | Pending | — |
 | ☐ | spitalfields-vinyl | Old Spitalfields Vinyl Market | standing | 0 | Pending | — |
-| ☐ | st-augustine-carboot | St Augustine's School Car Boot | standing | 0 | Pending | — |
-| ☐ | st-james-street-food | St James's Piccadilly Street Food Market | standing | 0 | Verified — awaiting integration | stJamesStreetFoodMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☐ | st-augustine-carboot | St Augustine's School Car Boot | standing | 0 | Verified — awaiting integration | stAugustinesCarBoot; [Independent market evidence](verification/2027-independent-market-batch-2026-12-02.json); normal operating pattern only |
+| ☑ | st-james-street-food | St James's Piccadilly Street Food Market | standing | 0 | Integrated — verified | stJamesStreetFoodMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | st-patricks-festival | St Patrick's Festival | dated | 1 | Pending | — |
 | ☐ | stampex-international | Stampex International | dated | 4 | Pending | — |
 | ☐ | stepney-farm | Stepney City Farm Farmers' Market | standing | 0 | Held | [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); operator 15:00 vs host 16:00 closing conflict |
@@ -338,12 +338,12 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | stratford-indoor | Stratford Indoor Market | standing | 0 | Integrated — verified | stratfordIndoorMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
 | ☑ | stratford-outdoor | Stratford Outdoor Market | standing | 0 | Integrated — verified | stratfordOutdoorMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; Sunday hours withheld; merged PR #78; reconciled 2026-12-02 |
 | ☑ | stroud-green | Stroud Green Market | standing | 0 | Integrated — verified | stroudGreenMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
-| ☐ | strutton-ground | Strutton Ground Market | standing | 0 | Verified — awaiting integration | struttonGroundMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | strutton-ground | Strutton Ground Market | standing | 0 | Integrated — verified | struttonGroundMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | surbiton-farmers | Surbiton Farmers' Market | standing | 1 | Pending | — |
-| ☐ | surrey-street | Surrey Street Market | standing | 0 | Verified — awaiting integration | surreyStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | surrey-street | Surrey Street Market | standing | 0 | Integrated — verified | surreyStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☑ | swiss-cottage-general | Swiss Cottage Market | standing | 0 | Integrated — verified | swissCottageMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
-| ☐ | tachbrook | Tachbrook Street Market | standing | 0 | Verified — awaiting integration | tachbrookStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
-| ☐ | telegraph-hill | Telegraph Hill Market | standing | 0 | Verified — awaiting integration | telegraphHillMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | tachbrook | Tachbrook Street Market | standing | 0 | Integrated — verified | tachbrookStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
+| ☑ | telegraph-hill | Telegraph Hill Market | standing | 0 | Integrated — verified | telegraphHillMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | thames-side-woolwich | Thames-Side Studios Woolwich Open Studios | dated | 2 | Pending | — |
 | ☑ | thamesmead-model-railway | Thamesmead Model Railway Exhibition | dated | 2 | Integrated — verified | thamesmeadModelRailway; [January exhibitions verification](verification/2027-january-exhibitions-2026-12-01.md); 2 merged dates; PR #64; reconciled 1 December 2026 |
 | ☑ | the-grove | The Grove Market | standing | 0 | Integrated — verified | theGroveMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
@@ -356,9 +356,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | vaisakhi-square | Vaisakhi on the Square | dated | 1 | Pending | — |
 | ☐ | vegan-festival-kingston | London Vegan Festival Kingston | dated | 1 | Pending | — |
 | ☐ | vegan-festival-walthamstow | London Vegan Festival Walthamstow | dated | 1 | Pending | — |
-| ☐ | venn-street | Venn Street Market | standing | 0 | Verified — awaiting integration | vennStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | venn-street | Venn Street Market | standing | 0 | Integrated — verified | vennStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | venue28-wedding-fair | Venue 28 Boutique Wedding Fair | dated | 1 | Pending | — |
-| ☐ | victoria-park | Victoria Park Market | standing | 0 | Verified — awaiting integration | victoriaParkMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | victoria-park | Victoria Park Market | standing | 0 | Integrated — verified | victoriaParkMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Partially integrated | vipRecordRussellSquare; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 1 merged date; 10 October held; PR #63; reconciled 1 December 2026 |
 | ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
 | ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
@@ -372,15 +372,15 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | welcome-to-whisky | Welcome to Whisky 2027 | dated | 2 | Pending | — |
 | ☐ | wembley-antiques | Wembley Park Antiques & Vintage Market | dated | 1 | Pending | — |
 | ☐ | west-green | West Green Market | standing | 0 | Pending | — |
-| ☐ | western-international-sunday | Western International Sunday Market | standing | 0 | Verified — awaiting integration | westernInternationalSundayMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | western-international-sunday | Western International Sunday Market | standing | 0 | Integrated — verified | westernInternationalSundayMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | whisky-show-london | Whisky Show | dated | 3 | Pending | — |
 | ☑ | whitechapel | Whitechapel Market | standing | 0 | Integrated — verified | whitechapelMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
-| ☐ | whitecross | Whitecross Street Market | standing | 0 | Verified — awaiting integration | whitecrossStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | whitecross | Whitecross Street Market | standing | 0 | Integrated — verified | whitecrossStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☐ | wimbledon-art-fair | Wimbledon Art Fair | dated | 4 | Pending | — |
 | ☐ | wimbledon-homes-antiques | Wimbledon Homes & Antiques Fair | dated | 6 | Pending | — |
 | ☐ | wine-tribe-africa-centre | Wine Tribe Festival: African Wine Exhibition | dated | 1 | Pending | — |
 | ☑ | winter-by-the-river | Winter by the River | dated | 3 | Integrated — verified | winterByRiver; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; PR #68; reconciled 2026-12-01 |
-| ☐ | wood-street-indoor | Wood Street Indoor Market | standing | 0 | Verified — awaiting integration | woodStreetIndoorMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only |
+| ☑ | wood-street-indoor | Wood Street Indoor Market | standing | 0 | Integrated — verified | woodStreetIndoorMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☑ | woodgrange | Woodgrange Market | standing | 0 | Integrated — verified | woodgrangeMarket; [Council/community evidence](verification/2027-council-community-market-batch-2026-12-02.json); normal operating pattern only; merged PR #77; reconciled 2026-12-02 |
 | ☐ | wow-london-festival | WOW London Festival (Women of the World) | dated | 3 | Pending | — |
 
@@ -450,3 +450,7 @@ PR #77 merged at 1b0deedbcbf5f00788b84105327817a791272c7a; reconciled all 16 IDs
 ## Weekly market batch three — 2 December 2026
 
 All 16 #78 IDs reconciled against merged main at 09f3010ebbb76a7d26a491869fbd421c6dc6f4ac. 141/324 integrated; 88 patterns, 14,141 possible matches. Proposed 14 additional weekly patterns (+2944 possible matches; 17085 total). Stoke Newington held; postcode uncertainty retained for Hounslow West, which has a clear station car park venue. Shepherd's Bush general bank holiday policy applied conservatively. 21 observations retained, including failed retrievals. No new confirmed dates or active-year changes.
+
+## Independent market batch — 2 December 2026
+
+Reconciled all 14 #79 IDs against merged main 604b423d8f4185a0cbc2c7bbb05acd380f20a721; 155/324 integrated, 102 patterns, 17,085 possible matches. Proposed 10 additional normal patterns (+1651 potential matches; 18736 total). Three held for contradictory Saturday programmes or unresolved active trading. Public buyer hours exclude dealer-only time at Crystal Palace; variable venue and trader hours explicit. 19 source observations retained. No active-year change.
