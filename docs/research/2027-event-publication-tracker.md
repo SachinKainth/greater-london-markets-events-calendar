@@ -7,20 +7,20 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 239 |
-| Fully verified and integrated staged candidates | 85 (49 dated, 36 normal patterns) |
-| Verified — awaiting integration | 4 |
-| Not yet investigated in implementation passes | 209 |
+| Pending candidate dispositions (including partial and holds) | 235 |
+| Fully verified and integrated staged candidates | 89 (53 dated, 36 normal patterns) |
+| Verified — awaiting integration | 20 |
+| Not yet investigated in implementation passes | 189 |
 | Partially integrated | 3 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
 | Held pending conflicting, insufficient or scope evidence | 23 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
-| Baseline IDs newly verified in this tracker | 0 |
-| Current explicit dated entries on main | 262 |
-| Current scheduled production IDs on main | 109 (73 dated/legacy, 36 normal patterns) |
-| New explicit dated entries merged | 168 |
+| Baseline IDs newly verified in this tracker | 3 (one additional partial) |
+| Current explicit dated entries on main | 309 |
+| Current scheduled production IDs on main | 113 (77 dated/legacy, 36 normal patterns) |
+| New explicit dated entries merged | 215 |
 | Normal operating patterns merged in PRs #70 and #73 | 36 |
 | Normal-pattern date matches on main (not confirmed editions) | 6564 |
 
@@ -30,10 +30,10 @@ Existing means present in the 2027 dataset, not independently verified today or 
 
 | Production ID | Name | Venue(s) | Explicit dates or recurrence rule | Existing catalogue source | Verification status |
 | --- | --- | --- | --- | --- | --- |
-| decorativeFair | The Decorative Fair | Evolution London, Battersea Park, London SW11 4NJ | 2027-01-19, 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24, 2027-05-11, 2027-05-12, 2027-05-13, 2027-05-14, 2027-05-15, 2027-05-16, 2027-09-28, 2027-09-29, 2027-09-30, 2027-10-01, 2027-10-02, 2027-10-03 | https://decorativefair.com/ | Existing — live verification pending |
-| londonArtFair | London Art Fair | Business Design Centre, 52 Upper Street, London N1 0QH | 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24 | https://www.londonartfair.co.uk/ | Existing — live verification pending |
-| adamsAntiques | Adams Antiques Fair | Royal Horticultural Halls, Elverton Street, London SW1 2PB | 2027-01-24, 2027-02-28, 2027-03-21, 2027-04-18, 2027-05-16, 2027-06-13, 2027-07-04, 2027-09-12, 2027-10-03, 2027-11-07, 2027-12-12 | https://www.adamsantiquesfairs.com/fair-dates | Existing — live verification pending |
-| openArtShow | Open Art Show | JM Gallery, 230 Portobello Road, London W11 1LJ | 2027-02-04, 2027-02-05, 2027-02-06, 2027-02-07, 2027-02-08, 2027-02-09 | https://www.openartspaces.co.uk/show | Existing — live verification pending |
+| decorativeFair | The Decorative Fair | Evolution London, Battersea Park, London SW11 4NJ | 2027-01-19, 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24, 2027-05-11, 2027-05-12, 2027-05-13, 2027-05-14, 2027-05-15, 2027-05-16, 2027-09-28, 2027-09-29, 2027-09-30, 2027-10-01, 2027-10-02, 2027-10-03 | https://decorativefair.com/ | Verified — dates and published hours match; [baseline evidence](verification/2027-baseline-fairs-recheck-2026-12-02.json) |
+| londonArtFair | London Art Fair | Business Design Centre, 52 Upper Street, London N1 0QH | 2027-01-20, 2027-01-21, 2027-01-22, 2027-01-23, 2027-01-24 | https://www.londonartfair.co.uk/ | Verified — dates and published hours match; [baseline evidence](verification/2027-baseline-fairs-recheck-2026-12-02.json) |
+| adamsAntiques | Adams Antiques Fair | Royal Horticultural Halls, Elverton Street, London SW1 2PB | 2027-01-24, 2027-02-28, 2027-03-21, 2027-04-18, 2027-05-16, 2027-06-13, 2027-07-04, 2027-09-12, 2027-10-03, 2027-11-07, 2027-12-12 | https://www.adamsantiquesfairs.com/fair-dates | Verified — dates and published hours match; [baseline evidence](verification/2027-baseline-fairs-recheck-2026-12-02.json) |
+| openArtShow | Open Art Show | JM Gallery, 230 Portobello Road, London W11 1LJ | 2027-02-04, 2027-02-05, 2027-02-06, 2027-02-07, 2027-02-08, 2027-02-09 | https://www.openartspaces.co.uk/show | Partial — exhibition envelope matches; public session details pending; [baseline evidence](verification/2027-baseline-fairs-recheck-2026-12-02.json) |
 | localMakers | Local Makers Market | Abney Public Hall, Stoke Newington, London; Corner Corner, Canada Water, London; Christchurch Hall, Wanstead, London | 2027-02-06, 2027-02-07, 2027-04-03, 2027-05-01, 2027-06-05, 2027-07-03, 2027-08-07, 2027-09-04, 2027-11-20, 2027-11-21, 2027-11-27 | https://localmakers.uk/markets | Existing — live verification pending |
 | affordableArtFair | Affordable Art Fair | Evolution London, Battersea Park, London; Lower Fairground Site, Hampstead Heath, London NW3 1TH | 2027-03-03, 2027-03-04, 2027-03-05, 2027-03-06, 2027-03-07, 2027-05-05, 2027-05-06, 2027-05-07, 2027-05-08, 2027-05-09, 2027-10-13, 2027-10-14, 2027-10-15, 2027-10-16, 2027-10-17 | https://affordableartfair.com/london/ | Existing — live verification pending |
 | cadaFair | CADA Art & Antiques Fair | Chelsea Old Town Hall, King's Road, London SW3 5EE | 2027-03-18, 2027-03-19, 2027-03-20, 2027-03-21 | https://www.cotswolds-antiques-art.com/cada-fairs | Existing — live verification pending |
@@ -118,7 +118,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | classic-car-boot-kings-cross | Classic Car Boot Sale | dated | 2 | Pending | — |
 | ☐ | collect-fair | Collect contemporary craft fair | dated | 3 | Held | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Visitor ticket page still returns 403; retain public-date lead and preview distinction; seek accessible visitor evidence. |
 | ☑ | columbia-road-flower | Columbia Road Flower Market | standing | 0 | Integrated — verified | columbiaRoadFlowerMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
-| ☐ | creative-mile-love | LOVE Art Trail | dated | 2 | Verified — awaiting integration | creativeMileLove; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 supported dates proposed |
+| ☑ | creative-mile-love | LOVE Art Trail | dated | 2 | Integrated — verified | creativeMileLove; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 merged dates; PR #74; reconciled 2026-12-02 |
 | ☑ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Integrated — verified | crookLogAntiques; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); PR #61; reconciled 1 December 2026 |
 | ☐ | crouch-end-open-studios | Crouch End Open Studios | dated | 2 | Pending | — |
 | ☐ | crown-greyhound-wedding-fair | Crown & Greyhound Dulwich Boutique Wedding Fair | dated | 1 | Pending | — |
@@ -151,7 +151,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | frock-me-chelsea | Frock Me! Chelsea | dated | 3 | Integrated — verified | frockMeChelsea; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 3 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | frock-me-kensington | Frock Me! Kensington | dated | 1 | Integrated — verified | frockMeKensington; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | frock-me-victoria | Frock Me! Victoria | dated | 1 | Integrated — verified | frockMeVictoria; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
-| ☐ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Pending | — |
+| ☐ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Verified — awaiting integration | fulhamFarmersMarket; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
 | ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Pending | — |
 | ☐ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Pending | — |
 | ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); rechecked, still held |
@@ -200,8 +200,8 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | judys-marylebone | Judy's Marylebone Market | dated | 1 | Integrated — verified | judysMarylebone; [Judy's verification](verification/2027-judys-2026-12-01.md); 2 merged dates (including newly announced dates where applicable); PR #62; reconciled 1 December 2026 |
 | ☑ | judys-regents-park | Judy's Regent's Park Market | dated | 1 | Integrated — verified | judysRegentsPark; [Judy's verification](verification/2027-judys-2026-12-01.md); 1 merged dates (including newly announced dates where applicable); PR #62; reconciled 1 December 2026 |
 | ☐ | kelland-road | Kelland Road Market | standing | 0 | Pending | — |
-| ☐ | kew-orchids | Kew Orchid Festival | dated | 37 | Verified — awaiting integration | kewOrchids; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 37 supported dates proposed |
-| ☐ | kew-orchids-after-hours | Kew Orchids After Hours | dated | 6 | Verified — awaiting integration | kewOrchidsAfterHours; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 6 supported dates proposed |
+| ☑ | kew-orchids | Kew Orchid Festival | dated | 37 | Integrated — verified | kewOrchids; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 37 merged dates; PR #74; reconciled 2026-12-02 |
+| ☑ | kew-orchids-after-hours | Kew Orchids After Hours | dated | 6 | Integrated — verified | kewOrchidsAfterHours; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 6 merged dates; PR #74; reconciled 2026-12-02 |
 | ☐ | kew-village | Kew Village Market | standing | 0 | Pending | — |
 | ☐ | kidbrooke-village | Kidbrooke Village Sunday Market | standing | 0 | Pending | — |
 | ☑ | kings-cross-winter | King's Cross Winter Market | dated | 2 | Integrated — verified | kingsCrossWinterMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 merged dates; PR #68; reconciled 2026-12-01 |
@@ -210,26 +210,26 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☐ | leather-lane | Leather Lane Market | standing | 0 | Pending | — |
 | ☑ | leicester-square-christmas-market | Leicester Square Christmas Market / Skate Leicester Square festive market | dated | 3 | Integrated — verified | leicesterSquareChristmasMarket; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; PR #68; reconciled 2026-12-01 |
 | ☐ | lewisham | Lewisham Market | standing | 0 | Pending | — |
-| ☐ | LFM-Balham | Balham Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Blackheath | Blackheath Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Bloomsbury-Lunch | Bloomsbury Lunch Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Ealing | Ealing Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-High-Street-Kensington | High Street Kensington Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Highbury-Fields | Highbury Fields Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Islington | Islington Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Marylebone | Marylebone Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Notting-Hill | Notting Hill Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Parliament-Hill | Parliament Hill Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Pimlico-Road | Pimlico Road Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Queens-Park | Queens Park Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-South-Kensington | South Kensington Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Swiss-Cottage | Swiss Cottage Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Twickenham | Twickenham Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Walthamstow | Walthamstow Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-West-Hampstead | West Hampstead Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Westminster-Bridge-Lunch | Westminster Bridge Lunch Farmers' Market | standing | 0 | Pending | — |
-| ☐ | LFM-Wimbledon | Wimbledon Farmers' Market | standing | 0 | Pending | — |
-| ☐ | listed-property | Listed Property Show | dated | 2 | Verified — awaiting integration | listedPropertyShow; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 supported dates proposed |
+| ☐ | LFM-Balham | Balham Farmers' Market | standing | 0 | Verified — awaiting integration | lfmBalham; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Blackheath | Blackheath Farmers' Market | standing | 0 | Verified — awaiting integration | lfmBlackheath; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Bloomsbury-Lunch | Bloomsbury Lunch Farmers' Market | standing | 0 | Verified — awaiting integration | lfmBloomsburyLunch; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Ealing | Ealing Farmers' Market | standing | 0 | Verified — awaiting integration | lfmEaling; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-High-Street-Kensington | High Street Kensington Farmers' Market | standing | 0 | Verified — awaiting integration | lfmHighStreetKensington; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Highbury-Fields | Highbury Fields Farmers' Market | standing | 0 | Verified — awaiting integration | lfmHighburyFields; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Islington | Islington Farmers' Market | standing | 0 | Verified — awaiting integration | lfmIslington; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Marylebone | Marylebone Farmers' Market | standing | 0 | Verified — awaiting integration | lfmMarylebone; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Notting-Hill | Notting Hill Farmers' Market | standing | 0 | Verified — awaiting integration | lfmNottingHill; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Parliament-Hill | Parliament Hill Farmers' Market | standing | 0 | Verified — awaiting integration | lfmParliamentHill; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Pimlico-Road | Pimlico Road Farmers' Market | standing | 0 | Verified — awaiting integration | lfmPimlicoRoad; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Queens-Park | Queens Park Farmers' Market | standing | 0 | Verified — awaiting integration | lfmQueensPark; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-South-Kensington | South Kensington Farmers' Market | standing | 0 | Verified — awaiting integration | lfmSouthKensington; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Swiss-Cottage | Swiss Cottage Farmers' Market | standing | 0 | Verified — awaiting integration | lfmSwissCottage; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Twickenham | Twickenham Farmers' Market | standing | 0 | Verified — awaiting integration | lfmTwickenham; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Walthamstow | Walthamstow Farmers' Market | standing | 0 | Verified — awaiting integration | lfmWalthamstow; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-West-Hampstead | West Hampstead Farmers' Market | standing | 0 | Verified — awaiting integration | lfmWestHampstead; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Westminster-Bridge-Lunch | Westminster Bridge Lunch Farmers' Market | standing | 0 | Verified — awaiting integration | lfmWestminsterBridgeLunch; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☐ | LFM-Wimbledon | Wimbledon Farmers' Market | standing | 0 | Verified — awaiting integration | lfmWimbledon; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only |
+| ☑ | listed-property | Listed Property Show | dated | 2 | Integrated — verified | listedPropertyShow; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 merged dates; PR #74; reconciled 2026-12-02 |
 | ☑ | little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | dated | 1 | Integrated — verified | littleChildrensMarketEnfield; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 merged dates; PR #65; reconciled 1 December 2026 |
 | ☐ | lloyd-park | Lloyd Park Market | standing | 0 | Pending | — |
 | ☐ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Held | [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); direct primary ticket inaccessible; PR #65 |
@@ -434,3 +434,7 @@ PR #70 merged at `b61059c1e84db4d835922bba112bfe7400399aa6`. Initial CI failed d
 ## Normal-schedule batch two merged; February programmes proposed — 2 December 2026
 
 PR #73 merged at `27ac2c32ad413aa0626f350ad7b86ced9b41cc98`; CI 298/298 tests, 18 suites, 100% reported core coverage. Reconciled all 13 pending IDs against actual main, independently counted 6,564 possible dates over 36 rules. 85 integrated / 324. February proposal adds four identities and 47 explicitly supported dates; five other candidates held (including two multi-session programmes for scope/model decisions). Prior #71 observations retained and appended, no historic evidence overwritten. No active-year changes. Hosted preview deferred.
+
+## February reconciliation and operator batch — 2 December 2026
+
+All 47 date/ID pairs from #74 match actual merged main at 3d2d1282273b8488055cd9f4a111fbcf192db63e; 89/324 integrated. Three baseline IDs now verified against current dates and hours; Open Art Show public access remains partial. Preserve #75 evidence and append rechecks. Propose 20 further normal operating schedules (1075 additional potential day matches, 7639 after merge); no new individually confirmed dates. Operator annual break dates not verified; festive withholding is conservative only. Ealing return to Leeland Road and distinct Islington farmers market verified. Evidence-only #71 and #75 superseded once their observations are incorporated in merged main. Hosted preview deferred.
