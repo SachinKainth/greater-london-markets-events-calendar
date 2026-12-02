@@ -193,6 +193,66 @@
       "outcome": "indexed only",
       "facts": "25th edition for children 0–11 and adults; separate individual performances",
       "fields": "programme audience, session distinction; not fully inspected"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "publisher": "Olympia",
+      "type": "venue",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "5–6 February 2027, West Hall, public event, 09:00–17:00 both days, admission from £25.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "listed-property",
+      "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "publisher": "Listed Property Owners’ Club",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "creative-mile-love",
+      "url": "https://www.creativemile.org/",
+      "publisher": "Creative Mile CIC",
+      "type": "organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "kew-orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "consultedOn": "2026-12-01",
+      "timePrecision": "date",
+      "pagePublishedOn": null,
+      "outcome": "retrieved; independent recheck",
+      "facts": "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+      "fields": "dates, access, hours, admission and conflicts where applicable"
     }
   ],
   "decisions": [
@@ -240,6 +300,24 @@
       "key": "imagine-southbank",
       "status": "hold",
       "reason": "programme dates indexed, direct timeout; map individual sessions before publishing, no blanket price/hours"
+    }
+  ],
+  "recheckDecisions": [
+    {
+      "key": "kew-orchids",
+      "decision": "Daytime admission included in paid garden entry, timed booking required. No exact visitor tariff asserted. All 37 days remain supported; hold blanket hours on five Mondays due to quiet-session contradiction; opening hours elsewhere start 10:30, closing unknown."
+    },
+    {
+      "key": "kew-orchids-after-hours",
+      "decision": "Retain separate ticketed adult-only event; timed entries and finish."
+    },
+    {
+      "key": "listed-property",
+      "decision": "Retain both Saturday closing values, use organiser event-specific 16:00; venue lists 17:00."
+    },
+    {
+      "key": "creative-mile-love",
+      "decision": "Retain free multi-venue programme, optional donations."
     }
   ]
 }
