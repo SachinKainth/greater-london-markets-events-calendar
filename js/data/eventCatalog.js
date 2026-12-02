@@ -257,5 +257,9 @@ export const eventCatalog = {
   enfieldMarket: {"name":"Enfield Market","location":"Church Street, Enfield EN2 6LN","category":"markets","area":"london","class":"foodmarket","link":"https://enfieldmarket.co.uk/visit/"},
   crystalPalaceFoodMarket: {"name":"Crystal Palace Food Market","location":"Haynes Lane / Bedwardine Road, London SE19 3AP","category":"markets","area":"london","class":"foodmarket","link":"https://www.crystalpalacefoodmarket.co.uk/getting-there/"},
   beresfordSquareMarket: {"name":"Beresford Square Market","location":"Beresford Square, Woolwich SE18 6AY","category":"markets","area":"london","class":"foodmarket","link":"https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market"},
-  camdenMarket: {"name":"Camden Market","location":"Camden Lock Place, London NW1 8AF","category":"markets","area":"london","class":"foodmarket","link":"https://camdenmarket.com/visit-us"}
+  camdenMarket: {"name":"Camden Market","location":"Camden Lock Place, London NW1 8AF","category":"markets","area":"london","class":"foodmarket","link":"https://camdenmarket.com/visit-us"},
+  listedPropertyShow: {"name":"The Listed Property Show","location":"West Hall, Olympia, Blythe Road, London W14 0JQ","category":"fairs","class":"fair","link":"https://www.lpoc.co.uk/the-listed-property-show-london/","area":"london"},
+  creativeMileLove: {"name":"LOVE Art Trail","location":"Multiple venues in Brentford, London","category":"exhibitions","class":"exhibition","link":"https://www.creativemile.org/","area":"london"},
+  kewOrchids: {"name":"Kew Orchid Festival","location":"Princess of Wales Conservatory, Kew Gardens, Richmond","category":"exhibitions","class":"exhibition","link":"https://www.kew.org/kew-gardens/whats-on/orchids","area":"london"},
+  kewOrchidsAfterHours: {"name":"Kew Orchids After Hours (18+)","location":"Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate","category":"exhibitions","class":"exhibition","link":"https://www.kew.org/kew-gardens/whats-on/orchids-after-hours","area":"london"}
 };
