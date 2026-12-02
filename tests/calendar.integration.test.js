@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(430);
+    expect(document.querySelectorAll(".event")).toHaveLength(460);
     const groups = [...document.querySelectorAll(".normal-schedules")];
     expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(21688);
     expect(groups.every(group => !group.open)).toBe(true);
@@ -95,7 +95,7 @@ describe("Calendar integration", () => {
     expect(eventLabels.some(label => label.includes("Local Makers Market"))).toBe(true);
     expect(eventLabels.some(label => label.includes("Art | Chiswick High Road"))).toBe(false);
     expect(eventLabels.some(label => label.includes("W4 Art & Design Winter Fair"))).toBe(false);
-    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(75);
+    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(77);
     expect(eventLabels.filter(label => label.includes("Open Art Show"))).toHaveLength(6);
   });
 
