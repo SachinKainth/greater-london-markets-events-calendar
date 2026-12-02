@@ -4891,6 +4891,169 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "coventGardenAppleMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "1": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "coventGardenEastColonnadeMarket",
+    "days": {
+      "0": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "1": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "2": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "3": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "4": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "5": {
+        "opens": "10:30",
+        "closes": "19:00"
+      },
+      "6": {
+        "opens": "10:30",
+        "closes": "19:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "richmondDuckPondMarket",
+    "days": {
+      "0": {
+        "opens": "10:30",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "10:30",
+        "closes": "16:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "islingtonSquareSaturdayMarket",
+    "days": {
+      "6": {
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "leadenhallStreetFoodLunch",
+    "days": {
+      "2": {
+        "opens": "11:30",
+        "closes": "14:30"
+      },
+      "3": {
+        "opens": "11:30",
+        "closes": "14:30"
+      },
+      "4": {
+        "opens": "11:30",
+        "closes": "14:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "fleaLondonHackneyBridge",
+    "days": {
+      "0": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "11:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    },
+    "until": "2027-03-28"
   }
 ],
   monthlyEvents: [
