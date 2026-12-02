@@ -2,6 +2,22 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "earlhamStreetMarket": 311,
+  "goodgePlaceMarket": 260,
+  "invernessStreetMarket": 362,
+  "leatherLaneMarket": 260,
+  "plenderStreetMarket": 311,
+  "queensCrescentMarket": 103,
+  "swissCottageMarket": 259,
+  "ridleyRoadMarket": 305,
+  "hoxtonStreetMarket": 51,
+  "ridleyRoadSundayCollective": 51,
+  "stratfordIndoorMarket": 362,
+  "stratfordOutdoorMarket": 310,
+  "theGroveMarket": 259,
+  "walthamstowMarket": 259,
+  "walthamstowSundaySocialMarket": 51,
+  "lloydParkMarket": 102,
   "dealPorterSquareMarket": 362,
   "northCrossRoadMarket": 51,
   "lewishamMarket": 362,
@@ -76,6 +92,22 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "earlhamStreetMarket": "Earlham Street Market",
+  "goodgePlaceMarket": "Goodge Place Market",
+  "invernessStreetMarket": "Inverness Street Market",
+  "leatherLaneMarket": "Leather Lane Market",
+  "plenderStreetMarket": "Plender Street Market",
+  "queensCrescentMarket": "Queen's Crescent Market",
+  "swissCottageMarket": "Swiss Cottage Market",
+  "ridleyRoadMarket": "Ridley Road Market",
+  "hoxtonStreetMarket": "Hoxton Street Market",
+  "ridleyRoadSundayCollective": "Ridley Road Sunday Collective",
+  "stratfordIndoorMarket": "Stratford Indoor Market",
+  "stratfordOutdoorMarket": "Stratford Outdoor Market",
+  "theGroveMarket": "The Grove Market",
+  "walthamstowMarket": "Walthamstow Market",
+  "walthamstowSundaySocialMarket": "Walthamstow Sunday Social Market",
+  "lloydParkMarket": "Lloyd Park Market",
   "dealPorterSquareMarket": "Deal Porter Square Market",
   "northCrossRoadMarket": "North Cross Road Market",
   "lewishamMarket": "Lewisham Market",
@@ -222,6 +254,23 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Grays Antique Market")).toBeUndefined();
     expect(find(date(2,7),"Lewisham Market").time).toBe("10:00–16:00");
     expect(find(date(2,6),"Stepney City Farm Farmers' Market")).toBeUndefined();
+  });
+  test("four boroughs: approximate hours, holiday exceptions and distinct markets", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,1),"Goodge Place Market").time).toBe("10:00–15:00 (approximate)");
+    expect(find(date(2,4),"Queen's Crescent Market")).not.toHaveProperty("time");
+    expect(find(date(2,3),"Swiss Cottage Market").time).toBe("10:00–17:00 (approximate)");
+    expect(find(date(2,3),"Swiss Cottage Farmers' Market").time).toBe("10:00–15:00");
+    expect(find(date(3,26),"Ridley Road Market").time).toBe("09:30–16:00");
+    expect(find(date(3,29),"Ridley Road Market")).toBeUndefined();
+    expect(find(date(2,7),"Ridley Road Market")).toBeUndefined();
+    expect(find(date(2,7),"Ridley Road Sunday Collective").time).toBe("10:00–16:00");
+    expect(find(date(2,7),"Stratford Outdoor Market")).not.toHaveProperty("time");
+    expect(find(date(2,7),"Stratford Indoor Market").time).toBe("10:00–16:00");
+    expect(find(date(2,7),"The Grove Market")).toBeUndefined();
+    expect(find(date(2,6),"Walthamstow Market").time).toBe("08:00–17:30");
+    expect(find(date(2,7),"Walthamstow Sunday Social Market").time).toBe("10:00–16:00");
+    expect(find(date(2,7),"Walthamstow Market")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);

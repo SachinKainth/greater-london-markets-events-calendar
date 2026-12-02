@@ -3620,6 +3620,515 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "earlhamStreetMarket",
+    "days": {
+      "1": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "19:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "goodgePlaceMarket",
+    "days": {
+      "1": {
+        "opens": "10:00",
+        "closes": "15:00",
+        "approximate": true
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "15:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "15:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "15:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "15:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "invernessStreetMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "1": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "18:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "leatherLaneMarket",
+    "days": {
+      "1": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "plenderStreetMarket",
+    "days": {
+      "1": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "queensCrescentMarket",
+    "days": {
+      "4": null,
+      "6": null
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "swissCottageMarket",
+    "days": {
+      "2": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "approximate": true
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "ridleyRoadMarket",
+    "days": {
+      "1": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "3": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "4": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "5": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "6": {
+        "opens": "09:30",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-08-30",
+        "2027-12-25",
+        "2027-12-26",
+        "2027-12-27",
+        "2027-12-28"
+      ]
+    }
+  },
+  {
+    "eventId": "hoxtonStreetMarket",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-08-30",
+        "2027-12-25",
+        "2027-12-26",
+        "2027-12-27",
+        "2027-12-28"
+      ]
+    }
+  },
+  {
+    "eventId": "ridleyRoadSundayCollective",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "stratfordIndoorMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "1": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "stratfordOutdoorMarket",
+    "days": {
+      "0": null,
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "theGroveMarket",
+    "days": {
+      "2": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "walthamstowMarket",
+    "days": {
+      "2": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "17:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "walthamstowSundaySocialMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lloydParkMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
