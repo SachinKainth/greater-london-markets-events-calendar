@@ -1203,6 +1203,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-11",
+    "eventId": "gardenMuseumPlantFair",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
+  },
+  {
     "date": "2027-04-17",
     "eventId": "judysMarylebone",
     "overrides": {
@@ -1215,8 +1222,36 @@ const individualEvents = [
     "eventId": "adamsAntiques"
   },
   {
+    "date": "2027-04-23",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "17:00–20:00"
+    }
+  },
+  {
     "date": "2027-04-24",
     "eventId": "ealingRecordFair"
+  },
+  {
+    "date": "2027-04-24",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-04-24",
+    "eventId": "highgatePlantFair",
+    "overrides": {
+      "time": "09:30–14:00"
+    }
+  },
+  {
+    "date": "2027-04-25",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
   },
   {
     "date": "2027-05-01",
@@ -1254,11 +1289,25 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-06",
+    "eventId": "ceramicArtLondon",
+    "overrides": {
+      "time": "18:00–21:00 (limited private-view tickets)"
+    }
+  },
+  {
     "date": "2027-05-07",
     "eventId": "affordableArtFair",
     "overrides": {
       "name": "Affordable Art Fair – Hampstead",
       "location": "Lower Fairground Site, Hampstead Heath, London NW3 1TH"
+    }
+  },
+  {
+    "date": "2027-05-07",
+    "eventId": "ceramicArtLondon",
+    "overrides": {
+      "time": "10:00–18:00 (timed entry)"
     }
   },
   {
@@ -1282,6 +1331,13 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-05-08",
+    "eventId": "ceramicArtLondon",
+    "overrides": {
+      "time": "10:00–18:00 (timed entry)"
     }
   },
   {
@@ -1316,6 +1372,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-09",
+    "eventId": "ceramicArtLondon",
+    "overrides": {
+      "time": "10:00–17:00 (timed entry)"
+    }
+  },
+  {
     "date": "2027-05-11",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1337,10 +1400,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-13",
+    "eventId": "wimbledonArtFair",
+    "overrides": {
+      "time": "14:00–21:00"
+    }
+  },
+  {
     "date": "2027-05-14",
     "eventId": "decorativeFair",
     "overrides": {
       "name": "The Decorative Fair – Spring"
+    }
+  },
+  {
+    "date": "2027-05-14",
+    "eventId": "wimbledonArtFair",
+    "overrides": {
+      "time": "11:00–18:00"
     }
   },
   {
@@ -1359,6 +1436,13 @@ const individualEvents = [
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-05-15",
+    "eventId": "wimbledonArtFair",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
     "date": "2027-05-16",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1372,6 +1456,55 @@ const individualEvents = [
   {
     "date": "2027-05-16",
     "eventId": "londonCoffeeFestival"
+  },
+  {
+    "date": "2027-05-16",
+    "eventId": "wimbledonArtFair",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-05-20",
+    "eventId": "firstsLondon",
+    "overrides": {
+      "time": "17:00–21:00 (ticketed preview)"
+    }
+  },
+  {
+    "date": "2027-05-21",
+    "eventId": "firstsLondon",
+    "overrides": {
+      "time": "11:00–20:00"
+    }
+  },
+  {
+    "date": "2027-05-22",
+    "eventId": "firstsLondon",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-05-22",
+    "eventId": "pbfaLondonRareBook",
+    "overrides": {
+      "time": "13:00–19:00"
+    }
+  },
+  {
+    "date": "2027-05-23",
+    "eventId": "firstsLondon",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-05-23",
+    "eventId": "pbfaLondonRareBook",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
   },
   {
     "date": "2027-05-29",
@@ -1402,6 +1535,13 @@ const individualEvents = [
     "eventId": "londonCoinFair"
   },
   {
+    "date": "2027-06-05",
+    "eventId": "thamesSideWoolwich",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-06-06",
     "eventId": "londonFilmFair",
     "overrides": {
@@ -1422,6 +1562,13 @@ const individualEvents = [
     "overrides": {
       "link": "https://frockmevintagefair.squarespace.com/fair-dates",
       "time": "11:00–17:30"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "thamesSideWoolwich",
+    "overrides": {
+      "time": "11:00–17:00"
     }
   },
   {
@@ -1447,6 +1594,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-18",
+    "eventId": "artistsAtHome",
+    "overrides": {
+      "time": "18:00–21:00"
+    }
+  },
+  {
     "date": "2027-06-19",
     "eventId": "underFlyoverFlea",
     "overrides": {
@@ -1454,8 +1608,22 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-19",
+    "eventId": "artistsAtHome",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
     "date": "2027-06-20",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-06-20",
+    "eventId": "artistsAtHome",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
   },
   {
     "date": "2027-06-23",
@@ -1860,6 +2028,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-11-19",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "17:00–20:00"
+    }
+  },
+  {
     "date": "2027-11-20",
     "eventId": "localMakers",
     "overrides": {
@@ -1872,11 +2047,32 @@ const individualEvents = [
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-11-20",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
     "date": "2027-11-21",
     "eventId": "localMakers",
     "overrides": {
       "location": "Abney Public Hall, Stoke Newington, London",
       "time": "11:00–16:00"
+    }
+  },
+  {
+    "date": "2027-11-21",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-11-26",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "17:00–20:00"
     }
   },
   {
@@ -1894,10 +2090,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-11-27",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
     "date": "2027-11-28",
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-11-28",
+    "eventId": "handmadeHighgate",
+    "overrides": {
+      "time": "11:00–17:00"
     }
   },
   {
