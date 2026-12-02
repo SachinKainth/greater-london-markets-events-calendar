@@ -2,6 +2,20 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "westernInternationalSundayMarket": 51,
+  "hounslowWestMarketCarBoot": 102,
+  "vennStreetMarket": 51,
+  "victoriaParkMarket": 51,
+  "woodStreetIndoorMarket": 259,
+  "surreyStreetMarket": 362,
+  "tachbrookStreetMarket": 311,
+  "struttonGroundMarket": 260,
+  "whitecrossStreetMarket": 260,
+  "lowerMarshMarket": 260,
+  "stJamesStreetFoodMarket": 260,
+  "shepherdsBushMarket": 304,
+  "ryeLaneIndoorMarket": 362,
+  "telegraphHillMarket": 51,
   "earlhamStreetMarket": 311,
   "goodgePlaceMarket": 260,
   "invernessStreetMarket": 362,
@@ -92,6 +106,20 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "westernInternationalSundayMarket": "Western International Sunday Market",
+  "hounslowWestMarketCarBoot": "Hounslow West Market and Car Boot",
+  "vennStreetMarket": "Venn Street Market",
+  "victoriaParkMarket": "Victoria Park Market",
+  "woodStreetIndoorMarket": "Wood Street Indoor Market",
+  "surreyStreetMarket": "Surrey Street Market",
+  "tachbrookStreetMarket": "Tachbrook Street Market",
+  "struttonGroundMarket": "Strutton Ground Market",
+  "whitecrossStreetMarket": "Whitecross Street Market",
+  "lowerMarshMarket": "Lower Marsh Market",
+  "stJamesStreetFoodMarket": "St James's Piccadilly Street Food Market",
+  "shepherdsBushMarket": "Shepherd's Bush Market",
+  "ryeLaneIndoorMarket": "Rye Lane Market (indoor)",
+  "telegraphHillMarket": "Telegraph Hill Market",
   "earlhamStreetMarket": "Earlham Street Market",
   "goodgePlaceMarket": "Goodge Place Market",
   "invernessStreetMarket": "Inverness Street Market",
@@ -271,6 +299,22 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Walthamstow Market").time).toBe("08:00–17:30");
     expect(find(date(2,7),"Walthamstow Sunday Social Market").time).toBe("10:00–16:00");
     expect(find(date(2,7),"Walthamstow Market")).toBeUndefined();
+  });
+  test("weekly batch: Sunday hours, bank holidays and uncertain postcodes", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,6),"Hounslow West Market and Car Boot")).toMatchObject({time:"06:00–15:00",location:"Hounslow West Underground Station car park, Bath Road, Hounslow"});
+    expect(find(date(2,7),"Western International Sunday Market").time).toBe("08:30–15:00");
+    expect(find(date(2,6),"Venn Street Market").time).toBe("10:00–15:00");
+    expect(find(date(2,7),"Venn Street Market")).toBeUndefined();
+    expect(find(date(2,7),"Surrey Street Market").time).toBe("10:30–17:00");
+    expect(find(date(2,6),"Surrey Street Market").time).toBe("06:00–18:00");
+    expect(find(date(2,1),"Whitecross Street Market").time).toBe("11:00–14:00");
+    expect(find(date(2,5),"Whitecross Street Market").time).toBe("09:00–18:00");
+    expect(find(date(3,26),"Shepherd's Bush Market")).toBeUndefined();
+    expect(find(date(2,6),"Shepherd's Bush Market").time).toBe("09:00–18:00");
+    expect(find(date(2,7),"Rye Lane Market (indoor)").time).toBe("11:00–17:00");
+    expect(find(date(2,1),"Wood Street Indoor Market")).toBeUndefined();
+    expect(find(date(2,6),"Stoke Newington Farmers' Market")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
