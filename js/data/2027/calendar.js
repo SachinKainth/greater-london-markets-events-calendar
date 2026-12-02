@@ -2873,6 +2873,330 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "lfmBalham",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmBlackheath",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmBloomsburyLunch",
+    "days": {
+      "3": {
+        "opens": "09:00",
+        "closes": "14:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmEaling",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmHighburyFields",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmHighStreetKensington",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmIslington",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmMarylebone",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmNottingHill",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmParliamentHill",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmPimlicoRoad",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmQueensPark",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmSouthKensington",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmSwissCottage",
+    "days": {
+      "3": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmTwickenham",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmWalthamstow",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmWestHampstead",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmWestminsterBridgeLunch",
+    "days": {
+      "4": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "lfmWimbledon",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "fulhamFarmersMarket",
+    "days": {
+      "6": {
+        "opens": "09:30",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
