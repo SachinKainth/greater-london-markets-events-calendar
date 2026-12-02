@@ -163,8 +163,22 @@ function validateNormalSchedules(rules, calendarData) {
     if (rule.ordinal !== undefined && (!Number.isInteger(rule.ordinal) || rule.ordinal < 1 || rule.ordinal > 5)) {
       throw new RangeError("Normal schedule ordinal must be 1–5");
     }
+    if (rule.ordinals !== undefined && (!Array.isArray(rule.ordinals) || rule.ordinals.length === 0 ||
+        rule.ordinals.some(n => !Number.isInteger(n) || n < 1 || n > 5) ||
+        new Set(rule.ordinals).size !== rule.ordinals.length || rule.ordinal !== undefined)) {
+      throw new RangeError("Normal schedule ordinals must be unique integers 1–5 and cannot accompany ordinal");
+    }
+    if (rule.fortnightlyAnchor !== undefined && (!isValidDateKey(rule.fortnightlyAnchor) ||
+        !rule.fortnightlyAnchor.startsWith(calendarData.year + "-") ||
+        rule.ordinal !== undefined || rule.ordinals !== undefined)) {
+      throw new TypeError("Fortnightly anchor must be a date in the calendar year without monthly ordinals");
+    }
     if (!rule.days || typeof rule.days !== "object" || Array.isArray(rule.days) || Object.keys(rule.days).length === 0) {
       throw new TypeError("Normal schedule days must be a nonempty weekday map");
+    }
+    if (rule.fortnightlyAnchor !== undefined && (Object.keys(rule.days).length !== 1 ||
+        !Object.hasOwn(rule.days, new Date(rule.fortnightlyAnchor + "T00:00:00Z").getUTCDay()))) {
+      throw new RangeError("Fortnightly anchor must match the single scheduled weekday");
     }
     for (const [weekday, hours] of Object.entries(rule.days)) {
       if (!/^[0-6]$/.test(weekday)) throw new RangeError("Normal schedule weekday must be 0–6");
@@ -189,6 +203,9 @@ export function getNormalScheduleEvents(date, calendarData) {
     (!rule.from || dateKey >= rule.from) &&
     (!rule.until || dateKey <= rule.until) &&
     (rule.ordinal === undefined || Math.ceil(date.getDate() / 7) === rule.ordinal) &&
+    (rule.ordinals === undefined || rule.ordinals.includes(Math.ceil(date.getDate() / 7))) &&
+    (rule.fortnightlyAnchor === undefined || (dateKey >= rule.fortnightlyAnchor &&
+      (Date.parse(dateKey) - Date.parse(rule.fortnightlyAnchor)) % 1209600000 === 0)) &&
     !isExcluded(rule, date.getMonth() + 1, dateKey) &&
     !explicit.has(rule.eventId)
   ).map(rule => {

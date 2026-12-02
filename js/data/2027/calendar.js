@@ -214,6 +214,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-01-16",
+    "eventId": "surbitonFarmersMarket",
+    "overrides": {
+      "time": "09:00–13:00",
+      "link": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+    }
+  },
+  {
     "date": "2027-01-17",
     "eventId": "judysEastLondon",
     "overrides": {
@@ -4753,6 +4761,130 @@ export const calendarData = {
       }
     },
     "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "elthamProducersMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "ordinals": [
+      2,
+      4
+    ],
+    "exclude": {
+      "months": [
+        12
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "royalArsenalProducersMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "ordinals": [
+      2,
+      4
+    ],
+    "exclude": {
+      "months": [
+        12
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "kidbrookeVillageMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "ordinal": 4,
+    "exclude": {
+      "months": [
+        12
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "hamParadeMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "ordinal": 1,
+    "exclude": {
+      "months": [
+        1
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "kewVillageMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "ordinal": 1,
+    "exclude": {
+      "months": [
+        1
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "surbitonFarmersMarket",
+    "days": {
+      "6": {
+        "opens": "09:00",
+        "closes": "13:00"
+      }
+    },
+    "ordinal": 3,
+    "exclude": {
+      "months": [],
       "dates": [
         "2027-01-01",
         "2027-12-25",
