@@ -2,6 +2,22 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "dealPorterSquareMarket": 362,
+  "northCrossRoadMarket": 51,
+  "lewishamMarket": 362,
+  "hornimanMarket": 51,
+  "herneHillMarket": 51,
+  "ovalFarmersMarket": 51,
+  "primroseHillFoodMarket": 51,
+  "newAddingtonMarket": 104,
+  "graysAntiqueMarket": 253,
+  "jubileeMarket": 362,
+  "queensMarket": 207,
+  "queensSquareMarket": 310,
+  "queensSundayMarket": 51,
+  "pilgrimsWayMarket": 362,
+  "kellandRoadMarket": 207,
+  "woodgrangeMarket": 51,
   "lfmBalham": 51,
   "lfmBlackheath": 51,
   "lfmBloomsburyLunch": 104,
@@ -60,6 +76,22 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "dealPorterSquareMarket": "Deal Porter Square Market",
+  "northCrossRoadMarket": "North Cross Road Market",
+  "lewishamMarket": "Lewisham Market",
+  "hornimanMarket": "Horniman Market",
+  "herneHillMarket": "Herne Hill Market",
+  "ovalFarmersMarket": "Oval Farmers' Market",
+  "primroseHillFoodMarket": "Primrose Hill Food Market",
+  "newAddingtonMarket": "New Addington Market",
+  "graysAntiqueMarket": "Grays Antique Market",
+  "jubileeMarket": "Jubilee Market",
+  "queensMarket": "Queen's Market",
+  "queensSquareMarket": "Queens Square Market",
+  "queensSundayMarket": "Queen's Sunday Market",
+  "pilgrimsWayMarket": "Pilgrim's Way Market",
+  "kellandRoadMarket": "Kelland Road Market",
+  "woodgrangeMarket": "Woodgrange Market",
   "lfmBalham": "Balham Farmers' Market",
   "lfmBlackheath": "Blackheath Farmers' Market",
   "lfmBloomsburyLunch": "Bloomsbury Lunch Farmers' Market",
@@ -173,6 +205,23 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,4),"Bloomsbury Lunch Farmers' Market")).toBeDefined();
     expect(find(date(2,5),"Bloomsbury Lunch Farmers' Market")).toBeUndefined();
     expect(find(date(2,4),"Westminster Bridge Lunch Farmers' Market").time).toBe("10:00–15:00");
+  });
+  test("council and community market batch: distinct programmes and bank holidays", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    expect(find(date(2,2),"Queen's Market").time).toBe("09:00–18:00");
+    expect(find(date(2,2),"Queens Square Market")).toBeDefined();
+    expect(find(date(2,7),"Queen's Market")).toBeUndefined();
+    expect(find(date(2,7),"Queen's Sunday Market").time).toBe("10:00–16:00");
+    expect(find(date(2,7),"Queens Square Market").time).toBe("10:00–16:00");
+    expect(find(date(2,1),"Jubilee Market").time).toBe("05:00–17:00");
+    expect(find(date(2,2),"Jubilee Market").time).toBe("10:30–19:00");
+    expect(find(date(2,6),"Jubilee Market").time).toBe("10:00–18:00");
+    expect(find(date(3,26),"Grays Antique Market")).toBeUndefined();
+    expect(find(date(12,27),"Grays Antique Market")).toBeUndefined();
+    expect(find(date(2,1),"Grays Antique Market").time).toBe("10:00–18:00");
+    expect(find(date(2,6),"Grays Antique Market")).toBeUndefined();
+    expect(find(date(2,7),"Lewisham Market").time).toBe("10:00–16:00");
+    expect(find(date(2,6),"Stepney City Farm Farmers' Market")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);
