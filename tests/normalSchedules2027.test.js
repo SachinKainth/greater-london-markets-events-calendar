@@ -2,6 +2,14 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "greenwichMarket": 356,
+  "oldSpitalfieldsDailyMarket": 310,
+  "oldSpitalfieldsAntiquesMarket": 52,
+  "oldSpitalfieldsVinylMarket": 23,
+  "petticoatLaneStreetFood": 260,
+  "northEndRoadMarket": 311,
+  "rathboneMarket": 207,
+  "maltbyStreetMarket": 102,
   "coventGardenAppleMarket": 362,
   "coventGardenEastColonnadeMarket": 362,
   "richmondDuckPondMarket": 102,
@@ -128,6 +136,14 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "greenwichMarket": "Greenwich Market",
+  "oldSpitalfieldsDailyMarket": "Old Spitalfields Daily Market",
+  "oldSpitalfieldsAntiquesMarket": "Old Spitalfields Antiques Market",
+  "oldSpitalfieldsVinylMarket": "Old Spitalfields Vinyl Market",
+  "petticoatLaneStreetFood": "Petticoat Lane Street Food",
+  "northEndRoadMarket": "North End Road Outdoor Market",
+  "rathboneMarket": "Rathbone Market",
+  "maltbyStreetMarket": "Maltby Street Market",
   "coventGardenAppleMarket": "Apple Market (Covent Garden)",
   "coventGardenEastColonnadeMarket": "East Colonnade Market (Covent Garden)",
   "richmondDuckPondMarket": "Richmond Duck Pond Market",
@@ -423,6 +439,28 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,5),"Trash & Treasure Street Food Lunchtimes")).toBeUndefined();
     expect(find(date(3,28),"Flea London at Hackney Bridge").time).toBe("11:00–17:00");
     expect(find(date(4,3),"Flea London at Hackney Bridge")).toBeUndefined();
+  });
+  test("specialist schedules, published closures and unresolved summer Fridays", () => {
+    const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
+    for(const d of [date(1,4),date(1,11),date(1,18),date(1,25),date(2,1),date(2,8)]) expect(find(d,"Greenwich Market")).toBeUndefined();
+    expect(find(date(2,15),"Greenwich Market").time).toBe("10:00–17:30");
+    expect(find(date(2,7),"Greenwich Market").time).toBe("10:00–17:30");
+    expect(find(date(2,4),"Old Spitalfields Daily Market")).toBeUndefined();
+    expect(find(date(2,4),"Old Spitalfields Antiques Market").time).toBe("08:00–17:00");
+    expect(find(date(2,6),"Old Spitalfields Daily Market").time).toBe("10:00–18:00");
+    expect(find(date(2,5),"Old Spitalfields Vinyl Market").time).toBe("10:00–17:00");
+    expect(find(date(2,19),"Old Spitalfields Vinyl Market")).toBeDefined();
+    expect(find(date(2,12),"Old Spitalfields Vinyl Market")).toBeUndefined();
+    expect(find(date(2,5),"Old Spitalfields Daily Market")).toBeDefined();
+    expect(find(date(2,1),"Petticoat Lane Street Food").time).toBe("08:00–16:00");
+    expect(find(date(2,7),"Petticoat Lane Street Food")).toBeUndefined();
+    expect(find(date(2,6),"North End Road Outdoor Market").time).toBe("08:00–18:00");
+    expect(find(date(2,3),"Rathbone Market")).toBeUndefined();
+    expect(find(date(2,4),"Rathbone Market").time).toBe("09:00–17:00");
+    expect(find(date(2,6),"Maltby Street Market").time).toBe("10:00–17:00");
+    expect(find(date(2,7),"Maltby Street Market").time).toBe("11:00–16:00");
+    expect(find(date(7,2),"Maltby Street Market")).toBeUndefined();
+    expect(find(date(2,6),"Seven Sisters Market")).toBeUndefined();
   });
   test("absence, other year, explicit date precedence, null hours, bounds, ordinal and exclusions", () => {
     expect(getNormalScheduleEvents(date(2,6),data(undefined))).toEqual([]);

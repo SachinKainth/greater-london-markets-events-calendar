@@ -5054,6 +5054,240 @@ export const calendarData = {
       ]
     },
     "until": "2027-03-28"
+  },
+  {
+    "eventId": "greenwichMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "1": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "17:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-01-04",
+        "2027-01-11",
+        "2027-01-18",
+        "2027-01-25",
+        "2027-02-01",
+        "2027-02-08",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "oldSpitalfieldsDailyMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "1": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "oldSpitalfieldsAntiquesMarket",
+    "days": {
+      "4": {
+        "opens": "08:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "oldSpitalfieldsVinylMarket",
+    "days": {
+      "5": {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "ordinals": [
+      1,
+      3
+    ],
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "petticoatLaneStreetFood",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "northEndRoadMarket",
+    "days": {
+      "1": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "2": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "rathboneMarket",
+    "days": {
+      "2": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "maltbyStreetMarket",
+    "days": {
+      "0": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "6": {
+        "opens": "10:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
