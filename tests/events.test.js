@@ -78,7 +78,7 @@ describe("getRecurringEvents", () => {
   });
 
   test("skips The Food Market on Easter Sunday 2027 under the organiser policy", () => {
-    const result = eventEngine.getRecurringEvents(new Date(2027, 2, 28), calendar2027);
+    const result = eventEngine.getEventsForDate(new Date(2027, 2, 28), calendar2027);
     expect(result.some(event => event.name === "The Food Market")).toBe(false);
   });
 
@@ -89,7 +89,7 @@ describe("getRecurringEvents", () => {
     ];
 
     closures.forEach(([date, calendar]) => {
-      const result = eventEngine.getRecurringEvents(date, calendar);
+      const result = eventEngine.getEventsForDate(date, calendar);
       expect(result.some(event => event.name === "The Food Market")).toBe(false);
     });
 
@@ -98,7 +98,7 @@ describe("getRecurringEvents", () => {
       [new Date(2027, 11, 19), calendar2027]
     ];
     previousSundays.forEach(([date, calendar]) => {
-      const result = eventEngine.getRecurringEvents(date, calendar);
+      const result = eventEngine.getEventsForDate(date, calendar);
       expect(result.some(event => event.name === "The Food Market")).toBe(true);
     });
   });
