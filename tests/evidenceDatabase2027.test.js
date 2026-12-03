@@ -5,7 +5,7 @@ import { resolve } from "node:path";
 import { calendarData } from "../js/data/2027/calendar.js";
 import { eventCatalog } from "../js/data/eventCatalog.js";
 import { migrateLegacyManifest } from "../scripts/evidence/legacyImport.js";
-import { readEvidenceDatabase, evidenceSources, evidenceCoverage, databaseSummary, eventHistory, exportEvidence, toCsv } from "../scripts/evidence/database.js";
+import { readEvidenceDatabase, evidenceSources, evidenceCoverage, databaseSummary, eventHistory, exportEvidence, toCsv, occurrenceEvidenceCoverage, normalRuleEvidenceCoverage } from "../scripts/evidence/database.js";
 
 const root=process.cwd();
 const db=readEvidenceDatabase(root);
@@ -127,6 +127,56 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(pilot.decisions.some(d=>d.candidateKey==="seven-sisters"&&d.status==="held"&&d.selectedValue===null)).toBe(true);
     expect(pilot.accessAttempts.find(a=>a.candidateKey==="crook-log").sourceId).toBeNull();
   });
+  test("all curated batches preserve valid references, distinct IDs and explicit scope",()=>{
+    unique(db.curated.flatMap(b=>b.claims.map(c=>c.id)));
+    unique(db.curated.flatMap(b=>b.decisions.map(d=>d.id)));
+    const docs=new Map();
+    const archived=path=>{
+      if(!docs.has(path)) docs.set(path,path.endsWith(".json")?json(path):load(path).split("\n"));
+      return docs.get(path);
+    };
+    for(const batch of db.curated){
+      const claims=new Map(batch.claims.map(c=>[c.id,c]));
+      const sources=new Set(batch.sources.map(s=>s.id));
+      for(const event of batch.events){
+        expect(productionIds.has(event.productionId)).toBe(true);
+        expect(event.candidateKey===null||candidateKeys.has(event.candidateKey)).toBe(true);
+        expect(batch.venues.some(v=>v.id===event.venueId)).toBe(true);
+        expect(event.organiserId===null||batch.organisations.some(o=>o.id===event.organiserId)).toBe(true);
+      }
+      for(const item of [...batch.claims,...batch.accessAttempts]){
+        for(const ref of item.evidenceRefs){
+          expect(archivePaths.has(ref.path)).toBe(true);
+          expect(ref.sourceIds.every(id=>sources.has(id))).toBe(true);
+          if(ref.pointer!==undefined) expect(pointer(archived(ref.path),ref.pointer)).not.toBeUndefined();
+          else expect(ref.lineStart>=1&&ref.lineEnd>=ref.lineStart&&ref.lineEnd<=archived(ref.path).length).toBe(true);
+        }
+      }
+      for(const d of batch.decisions){
+        expect(d.claimIds.length).toBeGreaterThan(0);
+        expect(d.claimIds.every(id=>claims.has(id))).toBe(true);
+        expect(d.scope.year).toBe(2027);
+        if(d.status==="selected"){
+          expect(d.claimIds.some(id=>claims.get(id).relation==="supports")).toBe(true);
+          const p=db.inventory.production.find(p=>p.id===d.productionId);
+          if(d.field==="dates"&&Array.isArray(d.selectedValue)) expect(d.selectedValue.every(date=>p.explicitOccurrences.some(e=>e.date===date))).toBe(true);
+          if(d.field==="recurrence") expect(d.selectedValue).toEqual(p.normalRule.days);
+        }
+      }
+    }
+  });
+  test("date and rule coverage reports show gaps rather than treating linked archives as reviewed facts",()=>{
+    const occurrences=occurrenceEvidenceCoverage(db), rules=normalRuleEvidenceCoverage(db);
+    expect(occurrences).toHaveLength(622);
+    expect(rules).toHaveLength(161);
+    expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(77);
+    expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(23);
+    expect(occurrences.find(c=>c.productionId==="ageExchangeBookSale").hours).toBe("unknown");
+    expect(rules.find(c=>c.productionId==="barnesFarmers").admission).toBe("unknown");
+    expect(occurrences.some(c=>c.missingFields.length>0)).toBe(true);
+    expect(exportEvidence(db,"occurrences")).toEqual(occurrences);
+    expect(exportEvidence(db,"rules")).toEqual(rules);
+  });
   test("generated reports distinguish archive links from reviewed claims",()=>{
     const summary=databaseSummary(db), coverage=evidenceCoverage(db), sources=evidenceSources(db);
     expect(summary.migratedVerificationManifests).toBe(51);
@@ -135,9 +185,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(summary.historical.claims).toBe(1484);
     expect(summary.historical.decisions).toBe(457);
     expect(summary.historical.unclassifiedClaims).toBe(1103);
-    expect(summary.curatedClaims).toBe(34);
-    expect(summary.curatedDecisions).toBe(27);
-    expect(summary.curatedCandidateKeys).toBe(5);
+    expect(summary.curatedClaims).toBe(309);
+    expect(summary.curatedDecisions).toBe(301);
+    expect(summary.curatedCandidateKeys).toBe(46);
+    expect(summary.curatedProductionIds).toBe(47);
     expect(summary.productionWithArchiveLink).toBe(328);
     expect(summary.candidatesWithArchiveLink).toBe(324);
     expect(coverage).toHaveLength(652);
