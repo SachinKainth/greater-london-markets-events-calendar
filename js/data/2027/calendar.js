@@ -719,6 +719,20 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-13",
+    "eventId": "diyArtMarketPeckham",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-02-13",
+    "eventId": "groundworkFlowerMarket",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
     "date": "2027-02-14",
     "eventId": "judysBattersea",
     "overrides": {
@@ -753,6 +767,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-14",
+    "eventId": "groundworkFlowerMarket",
+    "overrides": {
+      "time": "10:00–16:00"
     }
   },
   {
@@ -878,6 +899,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-24",
+    "eventId": "tudorBarnWeddingShowcase",
+    "overrides": {
+      "time": "18:00–21:00"
     }
   },
   {
@@ -1012,6 +1040,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-04",
+    "eventId": "independentSchoolsShowSpring",
+    "overrides": {
+      "time": "09:15–15:30 (ticket schedule; homepage lists 10:00 opening)"
     }
   },
   {
@@ -1161,6 +1196,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-13",
+    "eventId": "loanhoodNewhamClothesSwap",
+    "overrides": {
+      "time": "11:30–15:30 (drop-off from 11:30; swap from 12:00)"
+    }
+  },
+  {
     "date": "2027-03-14",
     "eventId": "vipRecordRussellSquare"
   },
@@ -1198,6 +1240,13 @@ const individualEvents = [
     "eventId": "stPatricksFestival",
     "overrides": {
       "time": "12:00–18:00"
+    }
+  },
+  {
+    "date": "2027-03-14",
+    "eventId": "venue28WeddingFair",
+    "overrides": {
+      "time": "11:00–14:00"
     }
   },
   {
@@ -1286,6 +1335,20 @@ const individualEvents = [
   {
     "date": "2027-03-21",
     "eventId": "londonFestivalRailwayModelling"
+  },
+  {
+    "date": "2027-03-21",
+    "eventId": "crownGreyhoundWeddingFair",
+    "overrides": {
+      "time": "11:00–14:00"
+    }
+  },
+  {
+    "date": "2027-03-27",
+    "eventId": "wineTribeAfricanWineExhibition",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
   },
   {
     "date": "2027-03-29",
@@ -2502,6 +2565,13 @@ const individualEvents = [
   {
     "date": "2027-09-29",
     "eventId": "goldsmithsFair"
+  },
+  {
+    "date": "2027-09-29",
+    "eventId": "parched",
+    "overrides": {
+      "time": "18:00–20:30 (consumer session)"
+    }
   },
   {
     "date": "2027-09-30",
