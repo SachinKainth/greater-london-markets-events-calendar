@@ -11,16 +11,16 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Fully verified and integrated staged candidates | 286 (146 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
-| Partially integrated | 16 |
+| Partially integrated | 17 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 22 |
+| Held pending conflicting, insufficient or scope evidence | 21 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 11 (9 additional partial; all investigated; Local Makers correction merged in PR #107) |
-| Current explicit dated entries (after this PR) | 600 |
-| Current scheduled production IDs | 323 unique (161 normal rules; car boot also has explicit dates) |
-| Additional explicit dated entries over original baseline (after this PR) | 506 |
+| Current explicit dated entries (after this PR) | 601 |
+| Current scheduled production IDs | 324 unique (161 normal rules; car boot also has explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 507 |
 | Normal operating patterns (after this PR) | 161 |
 | Normal-pattern date matches (after this PR; not confirmed editions) | 24372 |
 
@@ -236,7 +236,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | loanhood-newham | LOANHOOD Newham Clothes Swap | dated | 1 | Integrated — verified | loanhoodNewhamClothesSwap; [Independent event evidence](verification/2027-independent-spring-events-2026-12-03.json); 1 explicit dates proposed; merged PR #93; reconciled 2026-12-03 |
 | ☑ | london-anime-gaming-con | London Anime & Gaming Con | dated | 6 | Integrated — verified | londonAnimeGamingCon; [Hobbies and motoring evidence](verification/2027-hobbies-motoring-wellbeing-2026-12-03.json); 6 explicit public dates proposed; merged PR #92; reconciled 2026-12-03 |
 | ☑ | london-antique-textile | London Antique & Vintage Textile Fair | dated | 1 | Integrated — verified | londonAntiqueTextile; [Vintage and collectors evidence](verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json); 1 explicit dates proposed; merged PR #88; reconciled 2026-12-03 |
-| ☐ | london-bookshop-crawl | London Bookshop Crawl | dated | 3 | Held | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Dates and public sessions confirmed on organiser page; hold for scope and programme/session model (multi-venue literary activities, no appropriate current category or single tariff). |
+| ☐ | london-bookshop-crawl | London Bookshop Crawl | dated | 3 | Partially integrated | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Dates and public sessions confirmed on organiser page; hold for scope and programme/session model (multi-venue literary activities, no appropriate current category or single tariff).; [Book swap and follow-up recheck](verification/2027-book-swap-and-followup-recheck-2026-12-03.json): confirmed in-scope book swap 13 February 13:30–15:30; other programme sessions require scope review; conflicting admission language retained; proposed in this PR |
 | ☑ | london-card-show-xl | London Card Show XL | dated | 3 | Integrated — verified | londonCardShowXL; [Consumer/collecting evidence](verification/2027-spring-consumer-collecting-shows-2026-12-03.json); 3 explicit dates proposed; merged PR #87; reconciled 2026-12-03 |
 | ☐ | london-cocktail-week | London Cocktail Week | dated | 7 | Held | [Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 15–21 March 2027; Festival dates confirmed twice in header; bar/event result area displays empty/loading template. No individual 2027 venues, hours or access terms verified; not seven all-day listings. |
 | ☑ | london-coin-fair | London Coin & Banknote Fair | dated | 5 | Integrated — verified | londonCoinFair; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 5 merged dates; PR #63; reconciled 1 December 2026 |
@@ -562,3 +562,7 @@ PR #109 merged at `486399a60ca2c41af53edf42c7d2fba1dd4e682d` following successfu
 ## Source recovery and review triggers — 3 December 2026
 
 Based on corrected PR #110 head `e7cbed9e3f6d4f570390fd7a24467fe62fb6ed8a`; initial CI 47105550651 had one stale exhibition-count assertion (564/565 passed). [Spitalfields, pancake races and review-trigger evidence](verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json) contains 28 directly retrieved or explicitly labelled indexed/failed source observations. The Spitalfields operator's previously inaccessible primary Arts Market page now directly returns all 30 original staged dates; general market hours are explicitly separate, so Arts Market hours and admission remain unknown. Livery Committee confirms 9 February; OneCity explicitly confirms spectator access and a noon start. Publish as a public civic event under fairs, consistently with the existing parade. No unverified finish or price. New Game Plus organiser schedule and venue independently corroborated; conflicting venue hours and stale ticket weekday labels retained. LFA selected programme preview 13 April and full launch 4 May 2027 explicitly announced. Acton, Canopy, Ruislip, Wanstead, Dulwich and LOANHOOD rechecked; remaining claims withheld for concrete future triggers. #48 must audit historical provenance; stored retrieval claims alone do not verify facts. After both PRs merge: 286 complete, 16 partial, 22 held; 600 explicit entries, 161 normal rules, 24,372 projected matches and 323 IDs. No 2026 or active-year changes.
+
+## Book swap and follow-up queue — 3 December 2026
+
+PR #111 merged at `7eeb9866fc905ca683cb5a00fa9ccb776b6cabfc` following CI 47109174653. Directly retrieved Spitalfields operator calendar and OneCity spectator listing corroborate all 31 additions. [Book swap and follow-up recheck](verification/2027-book-swap-and-followup-recheck-2026-12-03.json) records actual returned source text, indexed excerpts and access failures; the London Bookshop Crawl now includes an individually specified book swap on 13 February 2027, 13:30–15:30 at The Feminist Library. Add that session only, provisionally under pop-ups, retain conflicting ticket admission terms, and do not infer availability from generic template text. Balham/Peckham anchors, Brentham season boundaries, Acton winter dates, Borough festive changes, Canopy holiday exceptions, Other Art Fair public-day split and LOANHOOD primary access remain unresolved. British Art Fair conflicting dates independently confirmed. VIP indexed diary corroborates date additions; Collect portal corroborates non-preview dates but not all hours; Future Icons headline confirms dates/venue but not public-day split in this pass. Historical provenance limitations remain explicit. [First-pass follow-up queue](2027-first-pass-followup-queue.json) consolidates all 38 outstanding identities and nine baseline gaps from the tracker with specific review triggers and ownership; it is a derived planning aid, not a fresh verification of all underlying claims. After merge: 286 complete, 17 partial, 21 held; 601 dated entries, 161 normal rules, 24,372 projected matches and 324 production IDs. No 2026/active-year changes.
