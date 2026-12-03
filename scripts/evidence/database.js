@@ -85,6 +85,41 @@ export function eventHistory(db,key) {
     reviewRequired:true};
 }
 
+// Each dated occurrence is audited independently. An archival URL alone
+// cannot satisfy a field; unknown and held decisions remain distinct.
+export function occurrenceEvidenceCoverage(db) {
+  const decisions=db.curated.flatMap(m=>m.decisions);
+  const fields=["dates","hours","venue","borough","publicEligibility","admission"];
+  return db.inventory.production.flatMap(p=>p.explicitOccurrences.map(e=>{
+    const scoped=decisions.filter(d=>d.productionId===p.id&&d.scope.year===2027&&
+      (d.scope.date===e.date||(Array.isArray(d.scope.dates)&&d.scope.dates.includes(e.date))));
+    const statuses=Object.fromEntries(fields.map(field=>{
+      const matches=scoped.filter(d=>d.field===field);
+      const states=[...new Set(matches.map(d=>d.status))];
+      return [field,states.length===0?"missing":states.length===1?states[0]:"mixed-review"];
+    }));
+    return {productionId:p.id,date:e.date,...statuses,
+      missingFields:fields.filter(f=>statuses[f]==="missing"),
+      decisionIds:scoped.map(d=>d.id),reviewRequired:true};
+  }));
+}
+
+export function normalRuleEvidenceCoverage(db) {
+  const decisions=db.curated.flatMap(m=>m.decisions);
+  const fields=["recurrence","hours","venue","borough","publicEligibility","admission","exceptions"];
+  return db.inventory.production.filter(p=>p.normalRule).map(p=>{
+    const scoped=decisions.filter(d=>d.productionId===p.id&&d.scope.year===2027&&
+      (d.scope.kind==="normal-series"||d.scope.kind==="exception"));
+    const statuses=Object.fromEntries(fields.map(field=>{
+      const matches=scoped.filter(d=>d.field===field);
+      const states=[...new Set(matches.map(d=>d.status))];
+      return [field,states.length===0?"missing":states.length===1?states[0]:"mixed-review"];
+    }));
+    return {productionId:p.id,...statuses,missingFields:fields.filter(f=>statuses[f]==="missing"),
+      decisionIds:scoped.map(d=>d.id),reviewRequired:true};
+  });
+}
+
 export function databaseSummary(db) {
   const totals=db.manifests.reduce((a,m)=>{for(const [k,v] of Object.entries(m.counts))a[k]=(a[k]??0)+v;return a;},{});
   const coverage=evidenceCoverage(db);
@@ -93,6 +128,9 @@ export function databaseSummary(db) {
     historical:totals,curatedClaims:db.curated.reduce((n,m)=>n+m.claims.length,0),
     curatedDecisions:db.curated.reduce((n,m)=>n+m.decisions.length,0),
     curatedCandidateKeys:coverage.filter(c=>c.kind==="candidate"&&c.curatedClaims>0).length,
+    curatedProductionIds:coverage.filter(c=>c.kind==="production"&&c.curatedClaims>0).length,
+    explicitOccurrencesWithDateDecision:occurrenceEvidenceCoverage(db).filter(c=>c.dates==="selected").length,
+    normalRulesWithRecurrenceDecision:normalRuleEvidenceCoverage(db).filter(c=>c.recurrence==="selected").length,
     productionWithArchiveLink:db.inventory.production.filter(p=>p.evidencePaths.length>0).length,
     candidatesWithArchiveLink:db.inventory.candidates.filter(c=>c.evidencePaths.length>0).length,
     reviewRequired:true};
@@ -109,6 +147,8 @@ export function toCsv(rows) {
 
 export function exportEvidence(db,kind) {
   if(kind==="coverage") return evidenceCoverage(db);
+  if(kind==="occurrences") return occurrenceEvidenceCoverage(db);
+  if(kind==="rules") return normalRuleEvidenceCoverage(db);
   if(kind==="sources") return evidenceSources(db);
   if(kind==="observations") return db.manifests.flatMap(m=>m.observations.map(o=>({archive:m.archive.path,...o})));
   if(kind==="claims") return [...db.manifests.flatMap(m=>m.claims.map(c=>({archive:m.archive.path,...c}))),...db.curated.flatMap(m=>m.claims)];

@@ -9,4 +9,4 @@ else if (flag==="--event" && arg) {
   if(!result) { console.error("Unknown event or candidate: "+arg);process.exitCode=1; }
   else console.log(JSON.stringify(result,null,2));
 } else if (flag==="--csv" && arg) process.stdout.write(toCsv(exportEvidence(db,arg)));
-else { console.error("Usage: node scripts/evidence/report.js [--event KEY | --csv coverage|sources|observations|claims|decisions]");process.exitCode=1; }
+else { console.error("Usage: node scripts/evidence/report.js [--event KEY | --csv coverage|occurrences|rules|sources|observations|claims|decisions]");process.exitCode=1; }
