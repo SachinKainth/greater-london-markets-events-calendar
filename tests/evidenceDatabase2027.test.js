@@ -169,8 +169,9 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     const occurrences=occurrenceEvidenceCoverage(db), rules=normalRuleEvidenceCoverage(db);
     expect(occurrences).toHaveLength(622);
     expect(rules).toHaveLength(161);
-    expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(77);
-    expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(107);
+    expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(82);
+    expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(160);
+    expect(rules.find(c=>c.productionId==="foodSt").recurrence).toBe("held");
     expect(occurrences.find(c=>c.productionId==="ageExchangeBookSale").hours).toBe("unknown");
     expect(rules.find(c=>c.productionId==="barnesFarmers").admission).toBe("unknown");
     expect(occurrences.some(c=>c.missingFields.length>0)).toBe(true);
@@ -178,7 +179,7 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(exportEvidence(db,"rules")).toEqual(rules);
   });
   test("six recurring market groups preserve source-specific conflict and unknowns",()=>{
-    const groups=db.curated.filter(b=>b.batch?.startsWith("2027-")&&b.batch.endsWith("-2026-12-02"));
+    const groups=db.curated.filter(b=>["independent-market-batch","four-borough-street-market-batch","weekly-market-batch-three","monthly-community-market-batch","farmers-market-operator-batch","council-community-market-batch"].some(n=>b.batch==="2027-"+n+"-2026-12-02"));
     expect(groups).toHaveLength(6);
     expect(groups.flatMap(g=>g.events)).toHaveLength(84);
     unique(groups.flatMap(g=>g.events.map(e=>e.productionId)));
@@ -196,6 +197,19 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(decisions.filter(d=>d.field==="exceptions").every(d=>d.status==="held")).toBe(true);
     expect(decisions.filter(d=>d.field==="borough").every(d=>d.status==="unknown")).toBe(true);
   });
+  test("remaining recurring rules retain all corrections and cautious historical selections",()=>{
+    const rules=normalRuleEvidenceCoverage(db);
+    expect(rules.every(r=>r.recurrence==="selected"||r.recurrence==="held")).toBe(true);
+    const claims=db.curated.flatMap(b=>b.claims),decisions=db.curated.flatMap(b=>b.decisions);
+    expect(decisions.find(d=>d.id==="decision:actonGeneralMarket:limits:v2").selectedValue.from).toBe("2027-01-27");
+    expect(decisions.find(d=>d.id==="decision:brixtonVillageMarketRow:hours:v2").selectedValue[0].closes).toBe("24:00");
+    expect(claims.find(c=>c.id==="claim:brixtonVillageMarketRow:trader-close:v2").normalizedValue.closes).toBe("23:30");
+    expect(Object.keys(decisions.find(d=>d.id==="decision:seven-sisters-rule:limits:v2").selectedValue.hoursByDate)).toHaveLength(5);
+    expect(decisions.find(d=>d.id==="decision:foodSt:recurrence:v2").status).toBe("held");
+    expect(decisions.find(d=>d.id==="decision:carBoot:explicit-dates:v2").selectedValue).toEqual(["2027-02-07","2027-03-07","2027-04-04"]);
+    expect(decisions.find(d=>d.id==="decision:maltbyStreetMarket:explicit-hours:v2").status).toBe("unknown");
+    expect(decisions.find(d=>d.id==="decision:surbiton-farmers:explicit-dates:v2").selectedValue).toEqual(["2027-01-16"]);
+  });
   test("generated reports distinguish archive links from reviewed claims",()=>{
     const summary=databaseSummary(db), coverage=evidenceCoverage(db), sources=evidenceSources(db);
     expect(summary.migratedVerificationManifests).toBe(51);
@@ -204,10 +218,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(summary.historical.claims).toBe(1484);
     expect(summary.historical.decisions).toBe(457);
     expect(summary.historical.unclassifiedClaims).toBe(1103);
-    expect(summary.curatedClaims).toBe(853);
-    expect(summary.curatedDecisions).toBe(815);
-    expect(summary.curatedCandidateKeys).toBe(130);
-    expect(summary.curatedProductionIds).toBe(131);
+    expect(summary.curatedClaims).toBe(1294);
+    expect(summary.curatedDecisions).toBe(1212);
+    expect(summary.curatedCandidateKeys).toBe(176);
+    expect(summary.curatedProductionIds).toBe(184);
     expect(summary.productionWithArchiveLink).toBe(328);
     expect(summary.candidatesWithArchiveLink).toBe(324);
     expect(coverage).toHaveLength(652);
