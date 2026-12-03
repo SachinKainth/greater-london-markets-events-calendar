@@ -963,6 +963,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-05",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:00"
+    }
+  },
+  {
     "date": "2027-03-06",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -986,6 +993,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-06",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:30"
+    }
+  },
+  {
     "date": "2027-03-07",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -1006,6 +1020,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:00"
     }
   },
   {
@@ -1062,6 +1083,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-13",
+    "eventId": "photographyVideoShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-03-14",
     "eventId": "vipRecordRussellSquare"
   },
@@ -1088,6 +1116,27 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-14",
+    "eventId": "photographyVideoShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-03-15",
+    "eventId": "photographyVideoShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-03-16",
+    "eventId": "photographyVideoShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-03-18",
     "eventId": "cadaFair",
     "overrides": {
@@ -1099,6 +1148,13 @@ const individualEvents = [
     "eventId": "cadaFair",
     "overrides": {
       "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-03-19",
+    "eventId": "moveIt",
+    "overrides": {
+      "time": "10:00–18:15"
     }
   },
   {
@@ -1117,6 +1173,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-20",
+    "eventId": "moveIt",
+    "overrides": {
+      "time": "10:00–18:15"
+    }
+  },
+  {
     "date": "2027-03-21",
     "eventId": "adamsAntiques"
   },
@@ -1130,6 +1193,20 @@ const individualEvents = [
   {
     "date": "2027-03-21",
     "eventId": "londonComicMart"
+  },
+  {
+    "date": "2027-03-21",
+    "eventId": "moveIt",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-02",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-04-03",
@@ -1154,6 +1231,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-03",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
     "date": "2027-04-04",
     "eventId": "londonFilmFair",
     "overrides": {
@@ -1173,10 +1257,66 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-04",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-04-05",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-06",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-07",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-08",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-09",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-04-10",
     "eventId": "bigSouthLondonFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-10",
+    "eventId": "nationalWeddingShow",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-04-10",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–18:00"
     }
   },
   {
@@ -1210,6 +1350,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-11",
+    "eventId": "nationalWeddingShow",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
+  },
+  {
+    "date": "2027-04-11",
+    "eventId": "idealHomeShow",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-04-16",
+    "eventId": "londonCardShowXL"
+  },
+  {
     "date": "2027-04-17",
     "eventId": "judysMarylebone",
     "overrides": {
@@ -1218,8 +1376,23 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-17",
+    "eventId": "londonCardShowXL"
+  },
+  {
     "date": "2027-04-18",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-04-18",
+    "eventId": "londonCardShowXL"
+  },
+  {
+    "date": "2027-04-18",
+    "eventId": "londonGamingMarket",
+    "overrides": {
+      "time": "10:30–16:30 (staggered ticketed entry)"
+    }
   },
   {
     "date": "2027-04-23",
@@ -1254,6 +1427,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-30",
+    "eventId": "grandDesignsLive",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-05-01",
     "eventId": "localMakers",
     "overrides": {
@@ -1269,8 +1449,29 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-01",
+    "eventId": "grandDesignsLive",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
     "date": "2027-05-02",
     "eventId": "myddletonRoadMarket"
+  },
+  {
+    "date": "2027-05-02",
+    "eventId": "grandDesignsLive",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-05-03",
+    "eventId": "grandDesignsLive",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-05-05",
@@ -1951,10 +2152,28 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-22",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:00",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "link": "https://www.thebabyshow.co.uk/olympia"
+    }
+  },
+  {
     "date": "2027-10-23",
     "eventId": "bigSouthLondonFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-10-23",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:30",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "link": "https://www.thebabyshow.co.uk/olympia"
     }
   },
   {
@@ -1966,6 +2185,15 @@ const individualEvents = [
     "eventId": "peckhamSalvageYard",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-10-24",
+    "eventId": "babyShowLondon",
+    "overrides": {
+      "time": "09:30–17:00",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "link": "https://www.thebabyshow.co.uk/olympia"
     }
   },
   {
