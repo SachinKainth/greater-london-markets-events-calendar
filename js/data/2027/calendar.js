@@ -577,6 +577,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-06",
+    "eventId": "samiNationalDay",
+    "overrides": {
+      "time": "12:00–18:30 (programme; check individual sessions)"
+    }
+  },
+  {
     "date": "2027-02-07",
     "eventId": "openArtShow"
   },
@@ -705,6 +712,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-13",
+    "eventId": "nmmLunarNewYear",
+    "overrides": {
+      "time": "10:00–16:00"
+    }
+  },
+  {
     "date": "2027-02-14",
     "eventId": "judysBattersea",
     "overrides": {
@@ -796,6 +810,10 @@ const individualEvents = [
     "overrides": {
       "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
     }
+  },
+  {
+    "date": "2027-02-20",
+    "eventId": "nmmOutAtSea"
   },
   {
     "date": "2027-02-21",
@@ -1127,6 +1145,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-14",
+    "eventId": "stPatricksFestival",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
+  },
+  {
     "date": "2027-03-15",
     "eventId": "photographyVideoShow",
     "overrides": {
@@ -1402,6 +1427,13 @@ const individualEvents = [
     "eventId": "londonCardShowXL"
   },
   {
+    "date": "2027-04-17",
+    "eventId": "vaisakhiSquare",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
+  },
+  {
     "date": "2027-04-18",
     "eventId": "adamsAntiques"
   },
@@ -1580,6 +1612,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-08",
+    "eventId": "richmondMayCraftFair",
+    "overrides": {
+      "time": "10:00–17:00 (craft fair)"
+    }
+  },
+  {
     "date": "2027-05-09",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -1732,6 +1771,17 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-22",
+    "eventId": "eidSquare",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
+  },
+  {
+    "date": "2027-05-22",
+    "eventId": "danishFair"
+  },
+  {
     "date": "2027-05-23",
     "eventId": "firstsLondon",
     "overrides": {
@@ -1826,6 +1876,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-12",
+    "eventId": "hamFair"
+  },
+  {
     "date": "2027-06-13",
     "eventId": "adamsAntiques"
   },
@@ -1858,6 +1912,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-19",
+    "eventId": "greatExhibitionRoadFestival",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
+  },
+  {
     "date": "2027-06-20",
     "eventId": "londonComicMart"
   },
@@ -1875,6 +1936,13 @@ const individualEvents = [
   {
     "date": "2027-06-20",
     "eventId": "wimbledonHomesAntiques"
+  },
+  {
+    "date": "2027-06-20",
+    "eventId": "greatExhibitionRoadFestival",
+    "overrides": {
+      "time": "12:00–18:00"
+    }
   },
   {
     "date": "2027-06-23",
@@ -1943,6 +2011,10 @@ const individualEvents = [
     "overrides": {
       "time": "10:00–17:00"
     }
+  },
+  {
+    "date": "2027-07-10",
+    "eventId": "barnesFair"
   },
   {
     "date": "2027-07-11",
@@ -2028,6 +2100,13 @@ const individualEvents = [
     "eventId": "londonCoinFair",
     "overrides": {
       "link": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/"
+    }
+  },
+  {
+    "date": "2027-09-04",
+    "eventId": "blackOnSquare",
+    "overrides": {
+      "time": "12:00–18:00"
     }
   },
   {
