@@ -170,12 +170,31 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(occurrences).toHaveLength(622);
     expect(rules).toHaveLength(161);
     expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(77);
-    expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(23);
+    expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(107);
     expect(occurrences.find(c=>c.productionId==="ageExchangeBookSale").hours).toBe("unknown");
     expect(rules.find(c=>c.productionId==="barnesFarmers").admission).toBe("unknown");
     expect(occurrences.some(c=>c.missingFields.length>0)).toBe(true);
     expect(exportEvidence(db,"occurrences")).toEqual(occurrences);
     expect(exportEvidence(db,"rules")).toEqual(rules);
+  });
+  test("six recurring market groups preserve source-specific conflict and unknowns",()=>{
+    const groups=db.curated.filter(b=>b.batch?.startsWith("2027-")&&b.batch.endsWith("-2026-12-02"));
+    expect(groups).toHaveLength(6);
+    expect(groups.flatMap(g=>g.events)).toHaveLength(84);
+    unique(groups.flatMap(g=>g.events.map(e=>e.productionId)));
+    const claims=groups.flatMap(g=>g.claims),decisions=groups.flatMap(g=>g.decisions);
+    expect(claims).toHaveLength(544);
+    expect(decisions).toHaveLength(514);
+    expect(claims.find(c=>c.candidateKey==="LFM-Ealing"&&c.relation==="contradicts").normalizedValue).toBe("The Avenue W13 8PH");
+    expect(decisions.find(d=>d.candidateKey==="LFM-Ealing"&&d.field==="venue").selectedValue).toBe("Leeland Road, W13 9HH");
+    expect(claims.some(c=>c.candidateKey==="south-woodford"&&c.relation==="contradicts")).toBe(true);
+    expect(claims.some(c=>c.candidateKey==="walthamstow-saturday-social"&&c.relation==="contradicts")).toBe(true);
+    expect(decisions.find(d=>d.candidateKey==="crystal-palace-carboot"&&d.field==="admission").selectedValue.excludedTradeOption.eligibility).toBe("dealer VIP only");
+    expect(decisions.find(d=>d.candidateKey==="calthorpe-flea"&&d.field==="recurrenceOrdinal").selectedValue).toBe(3);
+    expect(decisions.find(d=>d.candidateKey==="calthorpe-flea"&&d.field==="admission").status).toBe("unknown");
+    expect(decisions.find(d=>d.candidateKey==="queens-crescent"&&d.field==="hours").status).toBe("unknown");
+    expect(decisions.filter(d=>d.field==="exceptions").every(d=>d.status==="held")).toBe(true);
+    expect(decisions.filter(d=>d.field==="borough").every(d=>d.status==="unknown")).toBe(true);
   });
   test("generated reports distinguish archive links from reviewed claims",()=>{
     const summary=databaseSummary(db), coverage=evidenceCoverage(db), sources=evidenceSources(db);
@@ -185,10 +204,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(summary.historical.claims).toBe(1484);
     expect(summary.historical.decisions).toBe(457);
     expect(summary.historical.unclassifiedClaims).toBe(1103);
-    expect(summary.curatedClaims).toBe(309);
-    expect(summary.curatedDecisions).toBe(301);
-    expect(summary.curatedCandidateKeys).toBe(46);
-    expect(summary.curatedProductionIds).toBe(47);
+    expect(summary.curatedClaims).toBe(853);
+    expect(summary.curatedDecisions).toBe(815);
+    expect(summary.curatedCandidateKeys).toBe(130);
+    expect(summary.curatedProductionIds).toBe(131);
     expect(summary.productionWithArchiveLink).toBe(328);
     expect(summary.candidatesWithArchiveLink).toBe(324);
     expect(coverage).toHaveLength(652);
