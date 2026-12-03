@@ -169,7 +169,7 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     const occurrences=occurrenceEvidenceCoverage(db), rules=normalRuleEvidenceCoverage(db);
     expect(occurrences).toHaveLength(622);
     expect(rules).toHaveLength(161);
-    expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(77);
+    expect(occurrences.filter(c=>c.dates==="selected")).toHaveLength(246);
     expect(rules.filter(c=>c.recurrence==="selected")).toHaveLength(107);
     expect(occurrences.find(c=>c.productionId==="ageExchangeBookSale").hours).toBe("unknown");
     expect(rules.find(c=>c.productionId==="barnesFarmers").admission).toBe("unknown");
@@ -196,6 +196,30 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(decisions.filter(d=>d.field==="exceptions").every(d=>d.status==="held")).toBe(true);
     expect(decisions.filter(d=>d.field==="borough").every(d=>d.status==="unknown")).toBe(true);
   });
+  test("eight dated event batches preserve programme boundaries and edition-specific qualifications",()=>{
+    const names=["autumn-fairs-open-studios","civic-celebrations-gallery-gardens","community-cultural-festivals","food-drink-garden-shows","hobbies-motoring-wellbeing","independent-spring-events","spring-consumer-collecting-shows","vintage-antiques-collectors-fairs"];
+    const groups=db.curated.filter(b=>names.includes(b.batch));
+    expect(groups).toHaveLength(8);
+    expect(groups.flatMap(g=>g.events)).toHaveLength(70);
+    expect(new Set(groups.flatMap(g=>g.events.map(e=>e.productionId))).size).toBe(69);
+    const claims=groups.flatMap(g=>g.claims),decisions=groups.flatMap(g=>g.decisions);
+    expect(claims).toHaveLength(691);
+    expect(decisions).toHaveLength(550);
+    expect(new Set(decisions.filter(d=>d.field==="dates"&&d.status==="selected").flatMap(d=>d.selectedValue.map(date=>d.productionId+"|"+date))).size).toBe(169);
+    const find=(key,slug)=>decisions.find(d=>d.id==="decision:"+key+":"+slug+":v1");
+    expect(find("rhs-chelsea","members-access").selectedValue).toBe("RHS members only");
+    expect(find("notting-hill-carnival","panorama-admission").status).toBe("unknown");
+    expect(find("notting-hill-carnival","street-admission").selectedValue.amount).toBe(0);
+    expect(find("wimbledon-homes-antiques","later-admission").status).toBe("unknown");
+    expect(find("london-open-gardens","2027-06-05-hours").status).toBe("unknown");
+    expect(find("baby-show-london","venue").scope.dates).toEqual(["2027-03-05","2027-03-06","2027-03-07"]);
+    expect(find("baby-show-london","2027-10-22-venue").selectedValue).toContain("Olympia");
+    expect(claims.find(c=>c.id==="claim:dulwich-beer-cider-festival:conflict-0:v1").rawValue).toContain("11:00 metadata");
+    expect(claims.find(c=>c.id==="claim:goldsmiths-fair:conflict-0:v1").normalizedValue).toEqual(["2027-09-27"]);
+    expect(find("goldsmiths-fair","dates").selectedValue).not.toContain("2027-09-27");
+    expect(find("london-gaming-market","admission").selectedValue.options.some(o=>o.amount===0&&o.eligibility.includes("13:30"))).toBe(true);
+    expect(find("wembley-antiques","admission").status).toBe("unknown");
+  });
   test("generated reports distinguish archive links from reviewed claims",()=>{
     const summary=databaseSummary(db), coverage=evidenceCoverage(db), sources=evidenceSources(db);
     expect(summary.migratedVerificationManifests).toBe(51);
@@ -204,10 +228,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(summary.historical.claims).toBe(1484);
     expect(summary.historical.decisions).toBe(457);
     expect(summary.historical.unclassifiedClaims).toBe(1103);
-    expect(summary.curatedClaims).toBe(853);
-    expect(summary.curatedDecisions).toBe(815);
-    expect(summary.curatedCandidateKeys).toBe(130);
-    expect(summary.curatedProductionIds).toBe(131);
+    expect(summary.curatedClaims).toBe(1544);
+    expect(summary.curatedDecisions).toBe(1365);
+    expect(summary.curatedCandidateKeys).toBe(200);
+    expect(summary.curatedProductionIds).toBe(200);
     expect(summary.productionWithArchiveLink).toBe(328);
     expect(summary.candidatesWithArchiveLink).toBe(324);
     expect(coverage).toHaveLength(652);
