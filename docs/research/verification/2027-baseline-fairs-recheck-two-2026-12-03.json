@@ -1,0 +1,197 @@
+{
+  "checkedDate": "2026-12-03",
+  "checkedAgainstMain": "a8cfd28cc1028894e38d2b7e6b377f9b03ce98f2",
+  "scope": "Four existing baseline IDs; compare explicit calendar entries and catalogue to six distinct organiser pages. Evidence-only; production unchanged.",
+  "observations": [
+    {
+      "id": "coffee-home",
+      "url": "https://www.londoncoffeefestival.com/",
+      "publisher": "London Coffee Festival",
+      "facts": [
+        "13–16 May 2027, Truman Brewery",
+        "Two trade days followed by consumer weekend"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "eligibility"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    },
+    {
+      "id": "coffee-visit",
+      "url": "https://www.londoncoffeefestival.com/visiting",
+      "publisher": "London Coffee Festival",
+      "facts": [
+        "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+        "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+        "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "eligibility",
+        "hours",
+        "admission"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    },
+    {
+      "id": "treasure-visit",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "publisher": "Treasure House Fair",
+      "facts": [
+        "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+        "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+        "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+        "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "eligibility",
+        "hours",
+        "admission",
+        "conflict"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    },
+    {
+      "id": "british-visit",
+      "url": "https://www.britishartfair.co.uk/fair-information",
+      "publisher": "British Art Fair",
+      "facts": [
+        "23–26 September 2027, Saatchi Gallery SW3 4RY",
+        "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "eligibility",
+        "hours",
+        "admission"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    },
+    {
+      "id": "spirit-home",
+      "url": "https://www.spiritofchristmasfair.co.uk/",
+      "publisher": "Spirit of Christmas Fair",
+      "facts": [
+        "1–7 November 2027 at Olympia London, seven visitor days",
+        "Page title still 2026; explicit 2027 header and return announcement supersede title"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "eligibility",
+        "conflict"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    },
+    {
+      "id": "spirit-visit",
+      "url": "https://www.spiritofchristmasfair.co.uk/plan-your-visit",
+      "publisher": "Spirit of Christmas Fair",
+      "facts": [
+        "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+        "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+      ],
+      "fields": [
+        "dates",
+        "venue",
+        "hours",
+        "admission"
+      ],
+      "sourceType": "primary organiser",
+      "consultedDate": "2026-12-03",
+      "consultedTimePrecision": "date",
+      "retrievalOutcome": "readable indexed page",
+      "publicationOrUpdateDate": null
+    }
+  ],
+  "decisions": [
+    {
+      "productionId": "londonCoffeeFestival",
+      "existingDates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "verified core facts",
+      "sources": [
+        "coffee-home",
+        "coffee-visit"
+      ],
+      "decision": "Both public days and venue match; retain. Do not add two industry days. Hours and consumer tariff unknown; no new claims."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "existingDates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "partial",
+      "sources": [
+        "treasure-visit"
+      ],
+      "decision": "All dates, venue and existing hours match the 2027-aligned table. Preview/general admission distinction and tariff missing in existing entries. Retain evidence; proposed date-specific label/pricing correction after exact ticket access review; no production edits in this batch."
+    },
+    {
+      "productionId": "britishArtFair",
+      "existingDates": [
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "status": "partial",
+      "sources": [
+        "british-visit"
+      ],
+      "decision": "Dates and venue match; 23 September preview must be distinguished and public access confirmed; hours/price unknown. Flag production correction, no changes in this evidence-only batch."
+    },
+    {
+      "productionId": "spiritOfChristmas",
+      "existingDates": [
+        "2027-11-01",
+        "2027-11-02",
+        "2027-11-03",
+        "2027-11-04",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07"
+      ],
+      "status": "verified core facts",
+      "sources": [
+        "spirit-home",
+        "spirit-visit"
+      ],
+      "decision": "Seven dates and venue match. Detailed 2026 hours not transferred, 2027 hours/price unknown."
+    }
+  ]
+}
