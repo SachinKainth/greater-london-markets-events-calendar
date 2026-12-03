@@ -1,0 +1,1167 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "festivals-and-fairs",
+  "records": [
+    {
+      "candidateKey": "bfi-flare",
+      "name": "BFI Flare: London LGBTQIA+ Film Festival",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:bfi-flare:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceId": "source:https://www.bfi.org.uk/bfi-festivals",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:bfi-flare:2",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceId": "source:https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:bfi-flare:3",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceId": "source:https://core-cms.bfi.org.uk/media/45811/download",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:bfi-flare:4",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceId": "source:https://www.bfi.org.uk/explore-our-festivals/submissions-are-now-open-2027-edition-bfi-flare-london-lgbtqia-film-festival",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:bfi-flare:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-03-17",
+            "through": "2027-03-28"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:2",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Not daily public screenings",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:2",
+          "field": "programmeYear",
+          "normalizedValue": 2026,
+          "relation": "contradicts",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "PDF body disagrees with headline",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:3",
+          "field": "programmeDates",
+          "normalizedValue": null,
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:4"
+          ],
+          "note": "Earlier TBC, indexed",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:4",
+          "field": "programmeLaunch",
+          "normalizedValue": "2027-02-16",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Not an event date",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:5",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Screening timetable absent",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:bfi-flare:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:bfi-flare:1",
+          "held-claim:bfi-flare:2",
+          "held-claim:bfi-flare:3",
+          "held-claim:bfi-flare:4",
+          "held-claim:bfi-flare:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/4"
+          },
+          {
+            "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+            "pointer": "/decisions/1"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Full programme launch 16 February 2027; verify individual eligible public sessions and venue.",
+          "announcedDates": [
+            "2027-02-16"
+          ]
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "bfi-london-film-festival",
+      "name": "BFI London Film Festival",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:bfi-london-film-festival:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceId": "source:https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:bfi-london-film-festival:2",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/16",
+          "sourceId": "source:https://www.bfi.org.uk/bfi-festivals",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:bfi-london-film-festival:3",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceId": "source:https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:bfi-london-film-festival:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-10-06",
+            "through": "2027-10-17"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated announcement",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:2",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2026-10-07",
+            "through": "2026-10-18"
+          },
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "prior-year"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:2"
+          ],
+          "note": "Stale main index",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:3",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "No target-year screenings",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:bfi-london-film-festival:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:bfi-london-film-festival:1",
+          "held-claim:bfi-london-film-festival:2",
+          "held-claim:bfi-london-film-festival:3"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/5"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "2027 public programme and venue-specific sessions; no launch date verified."
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "london-cocktail-week",
+      "name": "London Cocktail Week",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:london-cocktail-week:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceId": "source:https://londoncocktailweek.com/bars/search/?filter=0%2C0%2C0%2C0%2C1&search=",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:london-cocktail-week:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-03-15",
+            "through": "2027-03-21"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Headline dates",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:2",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Empty/loading bar results; no individual venues, access or hours",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:london-cocktail-week:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:london-cocktail-week:1",
+          "held-claim:london-cocktail-week:2"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/6"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Public event-level schedule and scope"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "london-design-festival",
+      "name": "London Design Festival",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:london-design-festival:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceId": "source:https://londondesignfestival.com/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:london-design-festival:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-09-18",
+            "through": "2027-09-26"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "25th anniversary dates",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:2",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Programme links still 2026",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:london-design-festival:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:london-design-festival:1",
+          "held-claim:london-design-festival:2"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/7"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Individual 2027 public activities"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "london-festival-architecture",
+      "name": "London Festival of Architecture",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:london-festival-architecture:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceId": "source:https://www.londonfestivalofarchitecture.org/2027-festival/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:london-festival-architecture:2",
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/16",
+          "sourceId": "source:https://www.londonfestivalofarchitecture.org/2027-key-dates/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:london-festival-architecture:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-06-01",
+            "through": "2027-06-30"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "Not thirty public days",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:2",
+          "field": "programmePreview",
+          "normalizedValue": "2027-04-13",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "Selected activities",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:3",
+          "field": "programmeLaunch",
+          "normalizedValue": "2027-05-04",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "Full programme",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:4",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "Await programme",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:london-festival-architecture:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:london-festival-architecture:1",
+          "held-claim:london-festival-architecture:2",
+          "held-claim:london-festival-architecture:3",
+          "held-claim:london-festival-architecture:4"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/8"
+          },
+          {
+            "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+            "pointer": "/decisions/3"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Selected programme preview 13 April; full programme 4 May 2027",
+          "announcedDates": [
+            "2027-04-13",
+            "2027-05-04"
+          ]
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "open-house-festival",
+      "name": "Open House Festival",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:open-house-festival:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceId": "source:https://open-city.org.uk/open-house-festival",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:open-house-festival:2",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceId": "source:https://open-city.org.uk/open-house-festival",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:open-house-festival:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-09-11",
+            "through": "2027-09-19"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1"
+          ],
+          "note": "Body states 2027; stale title",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:2",
+          "field": "programmeLaunch",
+          "normalizedValue": "early summer 2027",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Approximate window",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:3",
+          "field": "bookingLaunch",
+          "normalizedValue": "mid-July 2027",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Ticketed bookings",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:4",
+          "field": "admission",
+          "normalizedValue": {
+            "amountGBP": 0,
+            "scope": "free building visits"
+          },
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1"
+          ],
+          "note": "Do not infer every booking is free",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:5",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1",
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "2026 programme remains displayed",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:open-house-festival:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:open-house-festival:1",
+          "held-claim:open-house-festival:2",
+          "held-claim:open-house-festival:3",
+          "held-claim:open-house-festival:4",
+          "held-claim:open-house-festival:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/10"
+          },
+          {
+            "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+            "pointer": "/decisions/2"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "2027 programme early summer; ticketed bookings mid-July; verify building-specific opening dates.",
+          "announcedWindows": [
+            "early summer 2027",
+            "mid-July 2027"
+          ]
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "serendipity-arts",
+      "name": "Serendipity Arts Festival London",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:serendipity-arts:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceId": "source:https://serendipityarts.org/serendipity-arts-festival-london-2027",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:serendipity-arts:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-06-19",
+            "through": "2027-06-27"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Multiple venues",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:2",
+          "field": "venue",
+          "normalizedValue": "Exhibition Road",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Area only",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:3",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "No day-level programme",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:serendipity-arts:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:serendipity-arts:1",
+          "held-claim:serendipity-arts:2",
+          "held-claim:serendipity-arts:3"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/11"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Individual 2027 public programme"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "wandsworth-arts-fringe",
+      "name": "Wandsworth Arts Fringe",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:wandsworth-arts-fringe:1",
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceId": "source:https://welcometowandsworth.com/get-involved/run-an-event/wandsworth-arts-fringe/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:wandsworth-arts-fringe:2",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/14",
+          "sourceId": "source:https://welcometowandsworth.com/get-involved/run-an-event/wandsworth-arts-fringe/faqs/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:wandsworth-arts-fringe:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-06-09",
+            "through": "2027-06-13"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "festival-envelope"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Borough-wide",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:2",
+          "field": "programmeLaunch",
+          "normalizedValue": "2027-05-05",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "announcement"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Public programme and sales",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:3",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Individual programme pending",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:wandsworth-arts-fringe:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:wandsworth-arts-fringe:1",
+          "held-claim:wandsworth-arts-fringe:2",
+          "held-claim:wandsworth-arts-fringe:3"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+            "pointer": "/decisions/12"
+          },
+          {
+            "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+            "pointer": "/freshVerification/decisions/1"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Official public programme launch 5 May 2027."
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "other-art-fair",
+      "name": "The Other Art Fair London",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:other-art-fair:1",
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/14",
+          "sourceId": "source:https://www.theotherartfair.com/london/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:other-art-fair:2",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceId": "source:https://www.theotherartfair.com/london/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:other-art-fair:3",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/8",
+          "sourceId": "source:https://www.theotherartfair.com/london/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:other-art-fair:4",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceId": "source:https://www.theotherartfair.com/london/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:other-art-fair:5",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceId": "source:https://www.theotherartfair.com/london/tickets/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:other-art-fair:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-03-11",
+            "through": "2027-03-14"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "fair-envelope"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:2",
+            "held-observation:other-art-fair:3",
+            "held-observation:other-art-fair:4"
+          ],
+          "note": "Preview/public split absent",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:2",
+          "field": "venue",
+          "normalizedValue": "Truman Brewery",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "fair-envelope"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:2",
+            "held-observation:other-art-fair:3"
+          ],
+          "note": "Details pending",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:3",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:4",
+            "held-observation:other-art-fair:5"
+          ],
+          "note": "October 2026 hours must not transfer",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:4",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:2",
+            "held-observation:other-art-fair:3",
+            "held-observation:other-art-fair:4",
+            "held-observation:other-art-fair:5"
+          ],
+          "note": "Opening night and public dates unresolved",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:other-art-fair:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:other-art-fair:1",
+          "held-claim:other-art-fair:2",
+          "held-claim:other-art-fair:3",
+          "held-claim:other-art-fair:4"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+            "pointer": "/decisions/7"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Public vs preview dates and visitor tickets"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "hali-london",
+      "name": "HALI London 50th anniversary fair and programme",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:hali-london:1",
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/16",
+          "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:hali-london:2",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/12",
+          "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:hali-london:3",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/13",
+          "sourceId": "source:https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:hali-london:4",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:hali-london:5",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceId": "source:https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:hali-london:1",
+          "field": "programmeDates",
+          "normalizedValue": {
+            "from": "2027-10-18",
+            "through": "2027-10-24"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "umbrella-programme"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:2",
+            "held-observation:hali-london:4"
+          ],
+          "note": "Not seven fair days",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:2",
+          "field": "fairDates",
+          "normalizedValue": {
+            "from": "2027-10-21",
+            "through": "2027-10-24"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "fair-envelope"
+          },
+          "observationIds": [
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Publisher issue 229",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:3",
+          "field": "conferenceDates",
+          "normalizedValue": {
+            "from": "2027-10-20",
+            "through": "2027-10-21"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "conference"
+          },
+          "observationIds": [
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Separate from fair",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:4",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "fair-envelope"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:2",
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:4",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Venue not established",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:5",
+          "field": "publicSessions",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Public access and hours absent",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:hali-london:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:hali-london:1",
+          "held-claim:hali-london:2",
+          "held-claim:hali-london:3",
+          "held-claim:hali-london:4",
+          "held-claim:hali-london:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+            "pointer": "/decisions/9"
+          },
+          {
+            "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+            "pointer": "/freshVerification/decisions/0"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "Fair dates 21–24 October 2027 now supported by publisher's issue 229; confirm venue and public access."
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    }
+  ]
+}

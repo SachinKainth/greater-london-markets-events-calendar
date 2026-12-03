@@ -1,0 +1,662 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "scope-review",
+  "records": [
+    {
+      "candidateKey": "ceilidh-club-burns-porchester",
+      "name": "Ceilidh Club Burns Night",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:ceilidh-club-burns-porchester:1",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/11",
+          "sourceId": "source:https://ceilidhclub.com/burns-night-london-2027/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:ceilidh-club-burns-porchester:2",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceId": "source:https://ceilidhclub.com/event/ceilidh-club-burns-night-london-22-1-27-porchester-hall/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:ceilidh-club-burns-porchester:1",
+          "field": "dates",
+          "normalizedValue": [
+            "2027-01-22",
+            "2027-01-23"
+          ],
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:ceilidh-club-burns-porchester:1"
+          ],
+          "note": "Held on scope not date",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:ceilidh-club-burns-porchester:2",
+          "field": "venue",
+          "normalizedValue": "Porchester Hall",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:ceilidh-club-burns-porchester:1"
+          ],
+          "note": "Venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:ceilidh-club-burns-porchester:3",
+          "field": "publicEligibility",
+          "normalizedValue": "Public ticketed dancing/dinner",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:ceilidh-club-burns-porchester:1"
+          ],
+          "note": "Scope review",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:ceilidh-club-burns-porchester:4",
+          "field": "hours",
+          "normalizedValue": {
+            "date": "2027-01-22",
+            "doors": "19:00",
+            "dancing": "20:00–23:00"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "specific-edition"
+          },
+          "observationIds": [
+            "held-observation:ceilidh-club-burns-porchester:2"
+          ],
+          "note": "Friday only",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:ceilidh-club-burns-porchester:5",
+          "field": "admission",
+          "normalizedValue": {
+            "date": "2027-01-22",
+            "amountsGBP": [
+              56,
+              66
+            ]
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "specific-edition"
+          },
+          "observationIds": [
+            "held-observation:ceilidh-club-burns-porchester:2"
+          ],
+          "note": "Do not transfer to Saturday",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:ceilidh-club-burns-porchester:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:ceilidh-club-burns-porchester:1",
+          "held-claim:ceilidh-club-burns-porchester:2",
+          "held-claim:ceilidh-club-burns-porchester:3",
+          "held-claim:ceilidh-club-burns-porchester:4",
+          "held-claim:ceilidh-club-burns-porchester:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+            "pointer": "/held/0"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Scope decision for ticketed dance/supper events"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "nest-burns-ceilidh",
+      "name": "Nest Collective Burns Night Ceilidh",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:nest-burns-ceilidh:1",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/13",
+          "sourceId": "source:https://thenestcollective.co.uk/events/burns-night-ceilidh",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:nest-burns-ceilidh:2",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/14",
+          "sourceId": "source:https://grandjunction.org.uk/events/nest-collective-burns-night-ceilidh/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:nest-burns-ceilidh:1",
+          "field": "dates",
+          "normalizedValue": [
+            "2027-01-28",
+            "2027-01-29",
+            "2027-01-30"
+          ],
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:1",
+            "held-observation:nest-burns-ceilidh:2"
+          ],
+          "note": "Programme text",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-ceilidh:2",
+          "field": "availableShows",
+          "normalizedValue": [
+            "2027-01-28",
+            "2027-01-29"
+          ],
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "ticket-availability"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:2"
+          ],
+          "note": "Do not infer cancellation of third day",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-ceilidh:3",
+          "field": "hours",
+          "normalizedValue": "18:30–22:30",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:1"
+          ],
+          "note": "Programme hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-ceilidh:4",
+          "field": "venue",
+          "normalizedValue": "Grand Junction, St Mary Magdalene's Church, Rowington Close W2 5TF",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:1"
+          ],
+          "note": "Venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-ceilidh:5",
+          "field": "publicEligibility",
+          "normalizedValue": "Adults; optional meal",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:1",
+            "held-observation:nest-burns-ceilidh:2"
+          ],
+          "note": "Scope review",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-ceilidh:6",
+          "field": "admission",
+          "normalizedValue": {
+            "amountsGBP": [
+              18,
+              28
+            ]
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-ceilidh:2"
+          ],
+          "note": "Adult options",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:nest-burns-ceilidh:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:nest-burns-ceilidh:1",
+          "held-claim:nest-burns-ceilidh:2",
+          "held-claim:nest-burns-ceilidh:3",
+          "held-claim:nest-burns-ceilidh:4",
+          "held-claim:nest-burns-ceilidh:5",
+          "held-claim:nest-burns-ceilidh:6"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+            "pointer": "/held/1"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Scope decision for ticketed dance/supper events"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "nest-burns-family-ceilidh",
+      "name": "Nest Collective Family Burns Ceilidh",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:nest-burns-family-ceilidh:1",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/15",
+          "sourceId": "source:https://thenestcollective.co.uk/events/burns-family-ceilidh",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:nest-burns-family-ceilidh:1",
+          "field": "dates",
+          "normalizedValue": [
+            "2027-01-30"
+          ],
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-family-ceilidh:1"
+          ],
+          "note": "Scope hold",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-family-ceilidh:2",
+          "field": "hours",
+          "normalizedValue": "15:00–17:00",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-family-ceilidh:1"
+          ],
+          "note": "Hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-family-ceilidh:3",
+          "field": "venue",
+          "normalizedValue": "Grand Junction, W2 5TF",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-family-ceilidh:1"
+          ],
+          "note": "Venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-family-ceilidh:4",
+          "field": "publicEligibility",
+          "normalizedValue": "All ages",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-family-ceilidh:1"
+          ],
+          "note": "Family session",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:nest-burns-family-ceilidh:5",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:nest-burns-family-ceilidh:1"
+          ],
+          "note": "No recorded price",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:nest-burns-family-ceilidh:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:nest-burns-family-ceilidh:1",
+          "held-claim:nest-burns-family-ceilidh:2",
+          "held-claim:nest-burns-family-ceilidh:3",
+          "held-claim:nest-burns-family-ceilidh:4",
+          "held-claim:nest-burns-family-ceilidh:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+            "pointer": "/held/2"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Scope decision for ticketed dance/supper events"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "reel-thing-burns-ceilidh",
+      "name": "Reel Thing Events Burns Night Ceilidh",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:reel-thing-burns-ceilidh:1",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/16",
+          "sourceId": "source:https://events.reeling.com/events/reelthingeventsltd/2550415",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:reel-thing-burns-ceilidh:1",
+          "field": "dates",
+          "normalizedValue": [
+            "2027-01-28"
+          ],
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:reel-thing-burns-ceilidh:1"
+          ],
+          "note": "Scope hold",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:reel-thing-burns-ceilidh:2",
+          "field": "hours",
+          "normalizedValue": "19:00–22:00",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:reel-thing-burns-ceilidh:1"
+          ],
+          "note": "Hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:reel-thing-burns-ceilidh:3",
+          "field": "venue",
+          "normalizedValue": "Lower Hall, St Columba's Church, Pont Street SW1X 0BD",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:reel-thing-burns-ceilidh:1"
+          ],
+          "note": "Venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:reel-thing-burns-ceilidh:4",
+          "field": "publicEligibility",
+          "normalizedValue": "Advance booking",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:reel-thing-burns-ceilidh:1"
+          ],
+          "note": "Scope review",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:reel-thing-burns-ceilidh:5",
+          "field": "admission",
+          "normalizedValue": {
+            "singleGBP": 18,
+            "group4GBP": 15
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:reel-thing-burns-ceilidh:1"
+          ],
+          "note": "Preserve group option as recorded",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:reel-thing-burns-ceilidh:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:reel-thing-burns-ceilidh:1",
+          "held-claim:reel-thing-burns-ceilidh:2",
+          "held-claim:reel-thing-burns-ceilidh:3",
+          "held-claim:reel-thing-burns-ceilidh:4",
+          "held-claim:reel-thing-burns-ceilidh:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+            "pointer": "/held/3"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Scope decision for ticketed dance/supper events"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "rscds-burns-ceilidh",
+      "name": "RSCDS London Burns Ceilidh and Supper",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:rscds-burns-ceilidh:1",
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceId": "source:https://www.rscdslondon.org.uk/burns-ceilidh",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:rscds-burns-ceilidh:1",
+          "field": "dates",
+          "normalizedValue": [
+            "2027-01-16"
+          ],
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:rscds-burns-ceilidh:1"
+          ],
+          "note": "Scope hold",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:rscds-burns-ceilidh:2",
+          "field": "hours",
+          "normalizedValue": "19:00–22:30",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:rscds-burns-ceilidh:1"
+          ],
+          "note": "Hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:rscds-burns-ceilidh:3",
+          "field": "venue",
+          "normalizedValue": "St Columba's Church Hall, Pont Street SW1X 0BD",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:rscds-burns-ceilidh:1"
+          ],
+          "note": "Venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:rscds-burns-ceilidh:4",
+          "field": "publicEligibility",
+          "normalizedValue": "Public advance tickets",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:rscds-burns-ceilidh:1"
+          ],
+          "note": "Scope review",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:rscds-burns-ceilidh:5",
+          "field": "admission",
+          "normalizedValue": {
+            "memberGBP": 25,
+            "nonmemberGBP": 30,
+            "studentOrSpectatorGBP": 15
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "edition-set"
+          },
+          "observationIds": [
+            "held-observation:rscds-burns-ceilidh:1"
+          ],
+          "note": "Eligibility tiers",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:rscds-burns-ceilidh:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:rscds-burns-ceilidh:1",
+          "held-claim:rscds-burns-ceilidh:2",
+          "held-claim:rscds-burns-ceilidh:3",
+          "held-claim:rscds-burns-ceilidh:4",
+          "held-claim:rscds-burns-ceilidh:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+            "pointer": "/held/4"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Scope decision for ticketed dance/supper events"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    }
+  ]
+}

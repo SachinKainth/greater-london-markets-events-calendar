@@ -11,11 +11,12 @@ export function readEvidenceDatabase(root) {
   const archiveIndex = readJson(root, join(base, "archive-index.json"));
   const batches = readFolder(root, join(base, "legacy-batches"));
   const curated = readFolder(root, join(base, "curated"));
+  const heldCandidates = readFolder(root, join(base, "held-candidates")).flatMap(batch => batch.records);
   const markdown = [
     readJson(root, join(base, "markdown-verification-index.json")),
     readJson(root, join(base, "markdown-research-index.json"))
   ];
-  return { inventory, archiveIndex, batches, curated, markdown,
+  return { inventory, archiveIndex, batches, curated, markdown, heldCandidates,
     manifests: batches.flatMap(batch => batch.manifests) };
 }
 
@@ -78,6 +79,7 @@ export function eventHistory(db,key) {
   const archivePaths=[...new Set([...(candidate?.evidencePaths??[]),...(production?.evidencePaths??[])])];
   // Archive-only leads must not be interpreted as attribution to an observation.
   return {key,candidate,production,archivePaths,
+    heldCandidate:db.heldCandidates.find(r=>r.candidateKey===key)??null,
     archives:db.archiveIndex.archives.filter(a=>archivePaths.includes(a.path)),
     records:matches,
     curatedClaims:db.curated.flatMap(m=>m.claims.filter(curatedMatch)),
@@ -133,6 +135,8 @@ export function databaseSummary(db) {
     normalRulesWithRecurrenceDecision:normalRuleEvidenceCoverage(db).filter(c=>c.recurrence==="selected").length,
     productionWithArchiveLink:db.inventory.production.filter(p=>p.evidencePaths.length>0).length,
     candidatesWithArchiveLink:db.inventory.candidates.filter(c=>c.evidencePaths.length>0).length,
+    heldCandidateDecisions:db.heldCandidates.length,
+    heldCandidateClaims:db.heldCandidates.reduce((n,r)=>n+r.claims.length,0),
     reviewRequired:true};
 }
 
@@ -146,6 +150,7 @@ export function toCsv(rows) {
 }
 
 export function exportEvidence(db,kind) {
+  if(kind==="held-candidates") return db.heldCandidates;
   if(kind==="coverage") return evidenceCoverage(db);
   if(kind==="occurrences") return occurrenceEvidenceCoverage(db);
   if(kind==="rules") return normalRuleEvidenceCoverage(db);
