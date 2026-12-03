@@ -881,6 +881,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-26",
+    "eventId": "welcomeToWhisky",
+    "overrides": {
+      "time": "17:30–21:30"
+    }
+  },
+  {
     "date": "2027-02-27",
     "eventId": "kewOrchids",
     "overrides": {
@@ -892,6 +899,13 @@ const individualEvents = [
     "eventId": "kewOrchidsAfterHours",
     "overrides": {
       "time": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00"
+    }
+  },
+  {
+    "date": "2027-02-27",
+    "eventId": "welcomeToWhisky",
+    "overrides": {
+      "time": "12:00–17:00"
     }
   },
   {
@@ -1308,6 +1322,13 @@ const individualEvents = [
     "eventId": "wembleyAntiques",
     "overrides": {
       "time": "10:00–15:00 (public; early entry from 08:00)"
+    }
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "veganFestivalWalthamstow",
+    "overrides": {
+      "time": "12:00–18:00"
     }
   },
   {
@@ -1775,6 +1796,20 @@ const individualEvents = [
     "eventId": "secondFloorDeptford"
   },
   {
+    "date": "2027-05-18",
+    "eventId": "rhsChelseaFlowerShow",
+    "overrides": {
+      "time": "08:00–20:00 (RHS members' days)"
+    }
+  },
+  {
+    "date": "2027-05-19",
+    "eventId": "rhsChelseaFlowerShow",
+    "overrides": {
+      "time": "08:00–20:00 (RHS members' days)"
+    }
+  },
+  {
     "date": "2027-05-20",
     "eventId": "firstsLondon",
     "overrides": {
@@ -1782,10 +1817,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-20",
+    "eventId": "rhsChelseaFlowerShow",
+    "overrides": {
+      "time": "08:00–20:00"
+    }
+  },
+  {
     "date": "2027-05-21",
     "eventId": "firstsLondon",
     "overrides": {
       "time": "11:00–20:00"
+    }
+  },
+  {
+    "date": "2027-05-21",
+    "eventId": "rhsChelseaFlowerShow",
+    "overrides": {
+      "time": "08:00–20:00; Chelsea Late 17:30–22:00 (separate session)"
     }
   },
   {
@@ -1814,6 +1863,13 @@ const individualEvents = [
     "eventId": "danishFair"
   },
   {
+    "date": "2027-05-22",
+    "eventId": "rhsChelseaFlowerShow",
+    "overrides": {
+      "time": "08:00–17:30"
+    }
+  },
+  {
     "date": "2027-05-23",
     "eventId": "firstsLondon",
     "overrides": {
@@ -1828,8 +1884,33 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-27",
+    "eventId": "dulwichBeerCiderFestival",
+    "overrides": {
+      "time": "12:00–22:30"
+    }
+  },
+  {
+    "date": "2027-05-28",
+    "eventId": "dulwichBeerCiderFestival",
+    "overrides": {
+      "time": "12:00–22:30"
+    }
+  },
+  {
     "date": "2027-05-29",
     "eventId": "foodiesFestival"
+  },
+  {
+    "date": "2027-05-29",
+    "eventId": "dulwichBeerCiderFestival",
+    "overrides": {
+      "time": "12:00–22:30 (may close earlier if stock runs out)"
+    }
+  },
+  {
+    "date": "2027-05-29",
+    "eventId": "freeFromFestivalLondon"
   },
   {
     "date": "2027-05-30",
@@ -1838,6 +1919,10 @@ const individualEvents = [
   {
     "date": "2027-05-30",
     "eventId": "foodiesFestival"
+  },
+  {
+    "date": "2027-05-30",
+    "eventId": "freeFromFestivalLondon"
   },
   {
     "date": "2027-05-31",
@@ -2109,6 +2194,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-28",
+    "eventId": "hamptonCourtFoodFestival",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
     "date": "2027-08-29",
     "eventId": "hackneyFlea",
     "overrides": {
@@ -2116,8 +2208,22 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-29",
+    "eventId": "hamptonCourtFoodFestival",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
+  },
+  {
     "date": "2027-08-30",
     "eventId": "slcMansion"
+  },
+  {
+    "date": "2027-08-30",
+    "eventId": "hamptonCourtFoodFestival",
+    "overrides": {
+      "time": "10:00–18:00"
+    }
   },
   {
     "date": "2027-09-04",
@@ -2196,6 +2302,13 @@ const individualEvents = [
     "eventId": "underFlyoverFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-09-18",
+    "eventId": "veganFestivalKingston",
+    "overrides": {
+      "time": "10:30–16:30"
     }
   },
   {
@@ -2290,6 +2403,13 @@ const individualEvents = [
     "eventId": "goldsmithsFair"
   },
   {
+    "date": "2027-10-01",
+    "eventId": "whiskyShowLondon",
+    "overrides": {
+      "time": "16:00–21:00"
+    }
+  },
+  {
     "date": "2027-10-02",
     "eventId": "decorativeFair",
     "overrides": {
@@ -2299,6 +2419,13 @@ const individualEvents = [
   {
     "date": "2027-10-02",
     "eventId": "goldsmithsFair"
+  },
+  {
+    "date": "2027-10-02",
+    "eventId": "whiskyShowLondon",
+    "overrides": {
+      "time": "11:30–18:00"
+    }
   },
   {
     "date": "2027-10-03",
@@ -2325,6 +2452,13 @@ const individualEvents = [
   {
     "date": "2027-10-03",
     "eventId": "goldsmithsFair"
+  },
+  {
+    "date": "2027-10-03",
+    "eventId": "whiskyShowLondon",
+    "overrides": {
+      "time": "11:30–17:30"
+    }
   },
   {
     "date": "2027-10-10",
@@ -2632,12 +2766,20 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-12-03",
+    "eventId": "hamptonCourtFestiveFayre"
+  },
+  {
     "date": "2027-12-04",
     "eventId": "independentCeramicsPeckham",
     "overrides": {
       "link": "https://independentceramicsmarket.com/",
       "time": "11:00–17:00"
     }
+  },
+  {
+    "date": "2027-12-04",
+    "eventId": "hamptonCourtFestiveFayre"
   },
   {
     "date": "2027-12-05",
@@ -2652,12 +2794,28 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-12-05",
+    "eventId": "hamptonCourtFestiveFayre"
+  },
+  {
+    "date": "2027-12-10",
+    "eventId": "hamptonCourtFestiveFayre"
+  },
+  {
     "date": "2027-12-11",
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-12-11",
+    "eventId": "hamptonCourtFestiveFayre"
+  },
+  {
     "date": "2027-12-12",
     "eventId": "adamsAntiques"
+  },
+  {
+    "date": "2027-12-12",
+    "eventId": "hamptonCourtFestiveFayre"
   },
   {
     "date": "2027-12-18",
