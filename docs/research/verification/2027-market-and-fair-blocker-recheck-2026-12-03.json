@@ -2,224 +2,148 @@
   "schemaVersion": 1,
   "consultedOn": "2026-12-03",
   "basedOnMain": "918a67c7b0e9f83e3a3b8f052578b72832e15a86",
-  "purpose": "Fresh targeted follow-up after #115; distinguish direct page text from indexed excerpts. No new public occurrences justified. Existing holds and partial dispositions unchanged; evidence suitable for later canonical migration (#48).",
+  "purpose": "Correct previous draft's overstated retrieval claims using independently retrieved source pages.",
   "observations": [
     {
       "candidate": "balham-carboot",
       "url": "https://www.balhamcarboot.com/balhamcarboot",
-      "retrieval": "direct",
-      "locator": "lines 2, 16, 23",
-      "observation": "February 2027 return, alternate Sundays 10–14, pitch booking after previous sale; first date absent",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "balham-carboot",
-      "url": "https://carbootdirectory.co.uk/listings/balham-carboot/",
-      "retrieval": "indexed",
-      "locator": "next date",
-      "observation": "21 February explicitly expected, not confirmed; no anchor",
-      "consultedOn": "2026-12-03"
+      "locator": "2, 16, 23",
+      "observation": "February 2027, fortnightly Sundays 10–14, first exact date absent.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "peckham-carboot",
       "url": "https://www.peckhamcarboot.com/",
-      "retrieval": "direct",
-      "locator": "lines 4–16, 31, 38",
-      "observation": "6 December belongs to Peckham; 21 February belongs to Leyton. Mid-February to December alternate Sundays; booking no earlier than 14 days before event",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "peckham-carboot",
-      "url": "https://secondhandlondon.org/posts/car-boot-sales-london/",
-      "retrieval": "direct",
-      "locator": "lines 14–25",
-      "observation": "7 February 2027 restart refers to Bootyfull, not Peckham; no new anchor",
-      "consultedOn": "2026-12-03"
+      "locator": "4–16, 31, 38",
+      "observation": "Peckham December 6, Leyton February 21, conflicting Balham December 13; no 2027 Peckham anchor.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "other-art-fair",
       "url": "https://www.theotherartfair.com/london/",
-      "retrieval": "direct",
-      "locator": "lines 2, 19–21, 89–109",
-      "observation": "11–14 March 2027 headline; October footer is stale, no target-year visitor hours or preview division",
-      "consultedOn": "2026-12-03"
+      "locator": "2, 19–21",
+      "observation": "11–14 March 2027 Truman Brewery headline, venue detail pending.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "other-art-fair",
       "url": "https://www.theotherartfair.com/london/tickets/",
-      "retrieval": "direct",
-      "locator": "lines 9–13, 36–57",
-      "observation": "Ticket selection not exposed in readable text; footer October 2026 only",
-      "consultedOn": "2026-12-03"
+      "locator": "9–13, 36–57",
+      "observation": "Ticket options not visible in retrieved text; October 2026 hours only.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "brentham-street-food",
       "url": "https://www.tandtmarkets.com/",
-      "retrieval": "direct",
-      "locator": "lines 20–23, 64–72, 133–141",
-      "observation": "Return in 2027, Brentham Club, second Friday 17–21; no starting or ending month",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "brentham-street-food",
-      "url": "https://stallday.co.uk/street-food-markets",
-      "retrieval": "indexed",
-      "locator": "Brentham entry",
-      "observation": "No dates announced; no additional evidence of season bounds",
-      "consultedOn": "2026-12-03"
+      "locator": "20–23, 64–72, 133–141",
+      "observation": "Return in 2027; second Friday 17–21; no season bounds.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "duck-pond-ruislip",
       "url": "https://duckpondmarket.com/ruislip",
-      "retrieval": "indexed",
-      "locator": "reopening text",
-      "observation": "January 18 without year; not a Sunday in 2027",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "duck-pond-ruislip",
-      "url": "https://artisanfoodtrail.co.uk/events/locations/the-great-barn/",
-      "retrieval": "direct",
-      "locator": "lines 72–87",
-      "observation": "Secondary lists 17 Jan 2027 and other third Sundays through December, all 10–15; regular sequence may be generated, no independent operator confirmation of reopening",
-      "consultedOn": "2026-12-03"
+      "locator": "89–96",
+      "observation": "First/third Sundays 10–15, reopening January 18 without year; 18 Jan 2027 is Monday.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "urban-makers-spitalfields",
       "url": "https://urbanmakers.co.uk/urban-makers-at-old-spitalfields-market",
-      "retrieval": "direct",
-      "locator": "lines 13–15, 40–64",
-      "observation": "Operator says last weekend and Wednesdays; dated weekend list expressly 2026",
-      "consultedOn": "2026-12-03"
+      "locator": "13–16",
+      "observation": "2026 heading; Wednesdays and last weekend stated.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "urban-makers-spitalfields",
       "url": "https://www.oldspitalfieldsmarket.com/events/guest-market-urban-makers",
-      "retrieval": "indexed",
-      "locator": "event time",
-      "observation": "Venue says fourth weekend 10–18; conflicts with organiser last weekend",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "urban-makers-spitalfields",
-      "url": "https://www.oldspitalfieldsmarket.com/events/weekend-market-curated-by-the-londoners-home",
-      "retrieval": "indexed",
-      "locator": "schedule description",
-      "observation": "Venue's other guest market says first three weekends but also describes Urban Makers as last weekend; no reliable fifth-weekend resolution",
-      "consultedOn": "2026-12-03"
+      "locator": null,
+      "observation": "Direct access failed; no new evidence from venue.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "access failed"
     },
     {
       "candidate": "wanstead",
       "url": "https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences",
-      "retrieval": "indexed",
-      "locator": "farmers markets section",
-      "observation": "First Sunday normal; third Saturday extra in December and September 13 displacement, consistent with 2026, no specific 2027 exception",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "wanstead",
-      "url": "https://madeinwanstead.com/posts/wanstead-market",
-      "retrieval": "indexed full text",
-      "locator": "6 Nov 2026 guide",
-      "observation": "2027 dates explicitly expected, September undecided; confirms no dated operator calendar",
-      "consultedOn": "2026-12-03"
+      "locator": "163–166",
+      "observation": "First Sundays; September 13 and extra December third Saturday noted without year; September 13 is Sunday in 2026 but Monday in 2027.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "capital-antique-pimlico",
       "url": "https://www.capitalantiquemarket.com/",
-      "retrieval": "indexed",
-      "locator": "market recurrence",
-      "observation": "First and third Saturdays; no target-year dates from inspected result",
-      "consultedOn": "2026-12-03"
+      "locator": "4–21",
+      "observation": "First and third Saturdays, free buyer entry 10–15; no upcoming dated events.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "capital-antique-pimlico",
-      "url": "https://secondhandlondon.org/posts/car-boot-sales-london/",
-      "retrieval": "direct",
-      "locator": "lines 8–13",
-      "observation": "Capital Car Boot reported first two Saturdays, overlaps first Saturday; cannot resolve identities or dates",
-      "consultedOn": "2026-12-03"
+      "url": "https://www.capitalcarboot.com/",
+      "locator": "15–21",
+      "observation": "First two Saturdays plus Sundays; listed Saturdays align with 2026; first Saturday overlaps antique market.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "britishArtFair",
       "url": "https://www.britishartfair.co.uk/fair-information",
-      "retrieval": "direct",
-      "locator": "lines 21–31",
-      "observation": "23–26 September 2027, Saatchi Gallery; 23 Sep collectors preview, 24–26 listed separately; no numeric hours or preview access terms; earlier conflicting press release not resolved",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "britishArtFair",
-      "url": "https://www.britishartfair.co.uk/",
-      "retrieval": "indexed",
-      "locator": "2027 dates",
-      "observation": "23–26 September corroborated by organiser homepage; same organisation, not independent",
-      "consultedOn": "2026-12-03"
+      "locator": "21–31",
+      "observation": "23–26 Sep 2027, Saatchi Gallery; 23 Sep collectors preview, no numeric hours or preview admission terms.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "affordableArtFair",
       "url": "https://affordableartfair.com/fairs/london-battersea-spring/",
-      "retrieval": "indexed full text",
-      "locator": "opening times section",
-      "observation": "3–7 March; 2027 hours explicitly not yet announced",
-      "consultedOn": "2026-12-03"
+      "locator": "0",
+      "observation": "Verification challenge; direct source content not accessible.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "access failed"
     },
     {
       "candidate": "affordableArtFair",
       "url": "https://affordableartfair.com/fairs/london-hampstead/",
-      "retrieval": "indexed full text",
-      "locator": "opening times section",
-      "observation": "5–9 May; stale 2026 heading, next hours pending",
-      "consultedOn": "2026-12-03"
+      "locator": "129–135, 249–251",
+      "observation": "5–9 May 2027; related fair link confirms 3–7 March Battersea Spring.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "affordableArtFair",
       "url": "https://affordableartfair.com/fairs/london-battersea-autumn/",
-      "retrieval": "indexed full text",
-      "locator": "opening times section",
-      "observation": "13–17 October; 2027 hours pending",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "affordableArtFair",
-      "url": "https://www.hartennews.com/news/affordable-art-fair-2027-london-guide",
-      "retrieval": "indexed full text",
-      "locator": "21 Nov 2026 guide",
-      "observation": "All three envelopes corroborated, no published 2027 hours or price as of guide check",
-      "consultedOn": "2026-12-03"
+      "locator": "129–154",
+      "observation": "13–17 October 2027; opening times will be announced later.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "openArtShow",
       "url": "https://www.openartspaces.co.uk/show",
-      "retrieval": "indexed full text",
-      "locator": "2027 exhibition call",
-      "observation": "4–9 February at JM Gallery, 230 Portobello Road; applications close 10 Dec 2026; no public daily times in inspected excerpt",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "openArtShow",
-      "url": "https://openartspaces.substack.com/p/open-art-show-is-back",
-      "retrieval": "indexed full text",
-      "locator": "15 Sep 2026 announcement",
-      "observation": "Opening event and workshops planned; exact public times and eligibility not stated",
-      "consultedOn": "2026-12-03"
+      "locator": "13–21; search for 2027",
+      "observation": "Group exhibition information; no 2027 date text returned from this page.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     },
     {
       "candidate": "cheese",
       "url": "https://www.chiswickcheesemarket.uk/visit-us/",
-      "retrieval": "indexed",
-      "locator": "visit information",
-      "observation": "Third Sunday 09:30–15:00; 2027 individual exceptions unknown",
-      "consultedOn": "2026-12-03"
-    },
-    {
-      "candidate": "cheese",
-      "url": "https://www.chiswickcheesemarket.uk/",
-      "retrieval": "indexed",
-      "locator": "market dates",
-      "observation": "2026 dates only in result",
-      "consultedOn": "2026-12-03"
+      "locator": "0–7",
+      "observation": "Third Sunday 09:30–15:00, Old Market Place W4 2DR; no specific 2027 exceptions.",
+      "consultedOn": "2026-12-03",
+      "retrieval": "direct returned page text"
     }
   ],
-  "disposition": "No production changes; no new verified dates. Search result snippets may be stale; do not treat as primary retrieval. Review triggers remain in existing follow-up queue."
+  "legacyDraft": {
+    "commit": "e0f4764f3a7df0fb6b4378cb7b639d067cfd4d58",
+    "status": "27 earlier recorded assertions are not independently established as retrieved; do not treat as verified. Retained in Git history for audit."
+  },
+  "disposition": "No production changes. Current holds remain. Direct retrievals distinguish inaccessible pages and stale years; source audit #48 remains outstanding."
 }
