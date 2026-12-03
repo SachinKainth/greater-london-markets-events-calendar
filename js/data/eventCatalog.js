@@ -6,6 +6,8 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  collectFair: {"name":"Collect contemporary craft fair","location":"Somerset House, Strand, London WC2R 1LA","area":"london","category":"fairs","class":"fair","link":"https://www.craftscouncil.org.uk/collect-fair/book-tickets"},
+  futureIconsSelects: {"name":"Future Icons Selects","location":"Shoreditch Tab Centre, 3 Godfrey Place, London E2 7NT","area":"london","category":"fairs","class":"fair","link":"https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"},
   flowers: {
     name: "Flowers",
     location: "Old Market Place",
