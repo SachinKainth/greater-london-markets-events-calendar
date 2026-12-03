@@ -1,0 +1,3047 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Supplement missing field decisions from exact archived evidence without modifying original decisions or calendar.",
+  "batch": "pilot-field-normal-market-reconciliation",
+  "sources": [
+    {
+      "id": "source:https://barnesfarmersmarket.co.uk/about-us/",
+      "url": "https://barnesfarmersmarket.co.uk/about-us/",
+      "publisher": "Barnes Farmers Market",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://barnesfarmersmarket.co.uk/location/",
+      "url": "https://barnesfarmersmarket.co.uk/location/",
+      "publisher": "Barnes Farmers Market",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.brookgreenmarket.co.uk/",
+      "url": "https://www.brookgreenmarket.co.uk/",
+      "publisher": "Brook Green Market",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://bermondseyantiquemarket.co.uk/",
+      "url": "https://bermondseyantiquemarket.co.uk/",
+      "publisher": "Bermondsey Antique Market",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://alfiesantiques.com/faqs/",
+      "url": "https://alfiesantiques.com/faqs/",
+      "publisher": "Alfies Antique Market",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1",
+      "url": "https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+      "publisher": "Hackney Council",
+      "type": "council",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "publisher": "Southwark Council",
+      "type": "council",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "publisher": "Islington Council",
+      "type": "council",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "publisher": "Tower Hamlets Council",
+      "type": "council",
+      "authority": "primary-event"
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:barnesFarmers:pilot-field-hours:v1",
+      "candidateKey": "barnes-farmers",
+      "productionId": "barnesFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Saturday",
+          "hours": "08:30–14:00",
+          "venue": "Essex House Surgery"
+        },
+        {
+          "address": "Essex House Surgery, Station Road, Barnes SW13 0LW"
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "08:30",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0/claims",
+          "sourceIds": [
+            "source:https://barnesfarmersmarket.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1/claims",
+          "sourceIds": [
+            "source:https://barnesfarmersmarket.co.uk/location/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:barnesFarmers:pilot-field-publicEligibility:v1",
+      "candidateKey": "barnes-farmers",
+      "productionId": "barnesFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Saturday",
+          "hours": "08:30–14:00",
+          "venue": "Essex House Surgery"
+        },
+        {
+          "address": "Essex House Surgery, Station Road, Barnes SW13 0LW"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0/claims",
+          "sourceIds": [
+            "source:https://barnesfarmersmarket.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1/claims",
+          "sourceIds": [
+            "source:https://barnesfarmersmarket.co.uk/location/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brookGreenFarmers:pilot-field-hours:v1",
+      "candidateKey": "brook-green",
+      "productionId": "brookGreenFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Saturday",
+          "hours": "09:30–15:00",
+          "venue": "Addison Primary School, Bolingbroke Road W14 0DT"
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "09:30",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2/claims",
+          "sourceIds": [
+            "source:https://www.brookgreenmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brookGreenFarmers:pilot-field-publicEligibility:v1",
+      "candidateKey": "brook-green",
+      "productionId": "brookGreenFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Saturday",
+          "hours": "09:30–15:00",
+          "venue": "Addison Primary School, Bolingbroke Road W14 0DT"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2/claims",
+          "sourceIds": [
+            "source:https://www.brookgreenmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bermondseyAntiqueMarket:pilot-field-hours:v1",
+      "candidateKey": "bermondsey-antiques",
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Friday",
+          "hours": "06:00–14:00",
+          "address": "11 Bermondsey Square SE1 3UN"
+        }
+      ],
+      "normalizedValue": {
+        "5": {
+          "opens": "06:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3/claims",
+          "sourceIds": [
+            "source:https://bermondseyantiquemarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bermondseyAntiqueMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "bermondsey-antiques",
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Friday",
+          "hours": "06:00–14:00",
+          "address": "11 Bermondsey Square SE1 3UN"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3/claims",
+          "sourceIds": [
+            "source:https://bermondseyantiquemarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:alfiesAntiques:pilot-field-hours:v1",
+      "candidateKey": "alfies",
+      "productionId": "alfiesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Tuesday–Saturday",
+          "hours": "10:00–18:00",
+          "address": "13–25 Church Street NW8 8DT",
+          "admission": "Free",
+          "exceptions": "Certain public holidays; check updates"
+        }
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4/claims",
+          "sourceIds": [
+            "source:https://alfiesantiques.com/faqs/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:alfiesAntiques:pilot-field-publicEligibility:v1",
+      "candidateKey": "alfies",
+      "productionId": "alfiesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Tuesday–Saturday",
+          "hours": "10:00–18:00",
+          "address": "13–25 Church Street NW8 8DT",
+          "admission": "Free",
+          "exceptions": "Certain public holidays; check updates"
+        }
+      ],
+      "normalizedValue": "Free visitor admission recorded",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4/claims",
+          "sourceIds": [
+            "source:https://alfiesantiques.com/faqs/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:berwickStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "berwick-street",
+      "productionId": "berwickStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Monday–Saturday",
+          "hours": "08:00–18:00",
+          "location": "Berwick Street W1",
+          "updated": "2026-11-20",
+          "temporaryLayout": "Repositioned stalls from 23 November; open as usual"
+        }
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5/claims",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:berwickStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "berwick-street",
+      "productionId": "berwickStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Monday–Saturday",
+          "hours": "08:00–18:00",
+          "location": "Berwick Street W1",
+          "updated": "2026-11-20",
+          "temporaryLayout": "Repositioned stalls from 23 November; open as usual"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5/claims",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:broadwayMarket:pilot-field-hours:v1",
+      "candidateKey": "broadway-hackney",
+      "productionId": "broadwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": [
+            "Saturday",
+            "Sunday"
+          ],
+          "hours": {
+            "Saturday": "09:00–17:00",
+            "Sunday": "10:00–17:00"
+          },
+          "location": "Broadway Market E8, off Lansdowne Drive"
+        }
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6/claims",
+          "sourceIds": [
+            "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:broadwayMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "broadway-hackney",
+      "productionId": "broadwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": [
+            "Saturday",
+            "Sunday"
+          ],
+          "hours": {
+            "Saturday": "09:00–17:00",
+            "Sunday": "10:00–17:00"
+          },
+          "location": "Broadway Market E8, off Lansdowne Drive"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6/claims",
+          "sourceIds": [
+            "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:blueMarket:pilot-field-hours:v1",
+      "candidateKey": "blue-market",
+      "productionId": "blueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "days": "Monday–Saturday",
+          "hours": "09:00–17:00",
+          "address": "4 Market Place, Southwark Park Road SE16 3UQ",
+          "updated": "2026-09-29"
+        }
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7/claims",
+          "sourceIds": [
+            "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:blueMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "blue-market",
+      "productionId": "blueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "days": "Monday–Saturday",
+          "hours": "09:00–17:00",
+          "address": "4 Market Place, Southwark Park Road SE16 3UQ",
+          "updated": "2026-09-29"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7/claims",
+          "sourceIds": [
+            "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:archwayMarket:pilot-field-hours:v1",
+      "candidateKey": "archway",
+      "productionId": "archwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Saturday 10:00–17:00, Navigator Square"
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/archway",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:archwayMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "archway",
+      "productionId": "archwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Saturday 10:00–17:00, Navigator Square"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/archway",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:camdenPassageMarket:pilot-field-hours:v1",
+      "candidateKey": "camden-passage",
+      "productionId": "camdenPassageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Main Wednesday and Saturday 08:00–about 17:00; other days variable"
+      ],
+      "normalizedValue": {
+        "3": {
+          "opens": "08:00",
+          "closes": "17:00",
+          "approximate": true
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "17:00",
+          "approximate": true
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/camdenPassage",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:camdenPassageMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "camden-passage",
+      "productionId": "camdenPassageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Main Wednesday and Saturday 08:00–about 17:00; other days variable"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/camdenPassage",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chapelMarket:pilot-field-hours:v1",
+      "candidateKey": "chapel",
+      "productionId": "chapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Tuesday–Saturday 09:00–18:00; Sunday 08:30–16:00"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/chapel",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chapelMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "chapel",
+      "productionId": "chapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Tuesday–Saturday 09:00–18:00; Sunday 08:30–16:00"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/chapel",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:exmouthMarket:pilot-field-hours:v1",
+      "candidateKey": "exmouth",
+      "productionId": "exmouthMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Friday 09:00–18:00"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/exmouth",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:exmouthMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "exmouth",
+      "productionId": "exmouthMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Friday 09:00–18:00"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/exmouth",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:nagsHeadIndoorMarket:pilot-field-hours:v1",
+      "candidateKey": "nags-head-indoor",
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday 08:00–20:30; Tuesday–Thursday 08:00–21:30; Friday/Saturday 08:00–22:30; Sunday 08:00–20:00; 22 Seven Sisters Road N7 6AG"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        "1": {
+          "opens": "08:00",
+          "closes": "20:30"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "22:30"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "22:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/nagsHead",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:nagsHeadIndoorMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "nags-head-indoor",
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday 08:00–20:30; Tuesday–Thursday 08:00–21:30; Friday/Saturday 08:00–22:30; Sunday 08:00–20:00; 22 Seven Sisters Road N7 6AG"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/nagsHead",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stroudGreenMarket:pilot-field-hours:v1",
+      "candidateKey": "stroud-green",
+      "productionId": "stroudGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Sunday 10:00–14:30 Stroud Green Primary School"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/stroudGreen",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stroudGreenMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "stroud-green",
+      "productionId": "stroudGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Sunday 10:00–14:30 Stroud Green Primary School"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/stroudGreen",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tufnellParkMarket:pilot-field-hours:v1",
+      "candidateKey": "tufnell-park",
+      "productionId": "tufnellParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Saturday 10:00–14:30 Yerbury Primary School"
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/tufnellPark",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tufnellParkMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "tufnell-park",
+      "productionId": "tufnellParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Saturday 10:00–14:30 Yerbury Primary School"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8/claims/tufnellPark",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brickLaneStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "brick-lane-street",
+      "productionId": "brickLaneStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Sunday 10:00–15:00 Brick Lane E1"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/brickLane",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brickLaneStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "brick-lane-street",
+      "productionId": "brickLaneStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Sunday 10:00–15:00 Brick Lane E1"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/brickLane",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:columbiaRoadFlowerMarket:pilot-field-hours:v1",
+      "candidateKey": "columbia-road-flower",
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Sunday 08:00–14:00 Columbia Road E2"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/columbiaRoad",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:columbiaRoadFlowerMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "columbia-road-flower",
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Sunday 08:00–14:00 Columbia Road E2"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/columbiaRoad",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoatLaneMarket:pilot-field-hours:v1",
+      "candidateKey": "petticoat-lane",
+      "productionId": "petticoatLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Sunday 09:00–15:00 Middlesex Street E1 and adjacent streets"
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/petticoatLane",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoatLaneMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "petticoat-lane",
+      "productionId": "petticoatLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Sunday 09:00–15:00 Middlesex Street E1 and adjacent streets"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/petticoatLane",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitechapelMarket:pilot-field-hours:v1",
+      "candidateKey": "whitechapel",
+      "productionId": "whitechapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Whitechapel Road E1"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/whitechapel",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitechapelMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "whitechapel",
+      "productionId": "whitechapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Whitechapel Road E1"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/whitechapel",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chrispStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "chrisp-street",
+      "productionId": "chrispStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Chrisp Street E14"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/chrispStreet",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chrispStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "chrisp-street",
+      "productionId": "chrispStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Chrisp Street E14"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/chrispStreet",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:romanRoadMarket:pilot-field-hours:v1",
+      "candidateKey": "roman-road",
+      "productionId": "romanRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Tuesday/Thursday/Saturday 08:00–18:00 Roman Road E3"
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/romanRoad",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:romanRoadMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "roman-road",
+      "productionId": "romanRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Tuesday/Thursday/Saturday 08:00–18:00 Roman Road E3"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/romanRoad",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:romanRoadSquareMarket:pilot-field-hours:v1",
+      "candidateKey": "roman-road-square",
+      "productionId": "romanRoadSquareMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Roman Road Square E2 0RN"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/romanRoadSquare",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:romanRoadSquareMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "roman-road-square",
+      "productionId": "romanRoadSquareMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Roman Road Square E2 0RN"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/romanRoadSquare",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:watneyMarket:pilot-field-hours:v1",
+      "candidateKey": "watney",
+      "productionId": "watneyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:30–18:00 Watney Street E1"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:30",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/watney",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:watneyMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "watney",
+      "productionId": "watneyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Saturday 08:30–18:00 Watney Street E1"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/watney",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bethnalGreenMarket:pilot-field-hours:v1",
+      "candidateKey": "bethnal-green",
+      "productionId": "bethnalGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Bethnal Green Road E2"
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/bethnalGreen",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bethnalGreenMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "bethnal-green",
+      "productionId": "bethnalGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00 Bethnal Green Road E2"
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-normal-schedule-pilot-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9/claims/bethnalGreen",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:barnesFarmers:pilot-field-hours:v1",
+      "candidateKey": "barnes-farmers",
+      "productionId": "barnesFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "08:30",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:barnesFarmers:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:barnesFarmers:pilot-field-publicEligibility:v1",
+      "candidateKey": "barnes-farmers",
+      "productionId": "barnesFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:barnesFarmers:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brookGreenFarmers:pilot-field-hours:v1",
+      "candidateKey": "brook-green",
+      "productionId": "brookGreenFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "09:30",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:brookGreenFarmers:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brookGreenFarmers:pilot-field-publicEligibility:v1",
+      "candidateKey": "brook-green",
+      "productionId": "brookGreenFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:brookGreenFarmers:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bermondseyAntiqueMarket:pilot-field-hours:v1",
+      "candidateKey": "bermondsey-antiques",
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "5": {
+          "opens": "06:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:bermondseyAntiqueMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bermondseyAntiqueMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "bermondsey-antiques",
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:bermondseyAntiqueMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:alfiesAntiques:pilot-field-hours:v1",
+      "candidateKey": "alfies",
+      "productionId": "alfiesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:alfiesAntiques:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:alfiesAntiques:pilot-field-publicEligibility:v1",
+      "candidateKey": "alfies",
+      "productionId": "alfiesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Free visitor admission recorded",
+      "status": "selected",
+      "claimIds": [
+        "claim:alfiesAntiques:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Archived FAQ explicitly states free admission; other eligibility conditions not asserted.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:berwickStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "berwick-street",
+      "productionId": "berwickStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:berwickStreetMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:berwickStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "berwick-street",
+      "productionId": "berwickStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:berwickStreetMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:broadwayMarket:pilot-field-hours:v1",
+      "candidateKey": "broadway-hackney",
+      "productionId": "broadwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:broadwayMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:broadwayMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "broadway-hackney",
+      "productionId": "broadwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:broadwayMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:blueMarket:pilot-field-hours:v1",
+      "candidateKey": "blue-market",
+      "productionId": "blueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:blueMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:blueMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "blue-market",
+      "productionId": "blueMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:blueMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:archwayMarket:pilot-field-hours:v1",
+      "candidateKey": "archway",
+      "productionId": "archwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:archwayMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:archwayMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "archway",
+      "productionId": "archwayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:archwayMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:camdenPassageMarket:pilot-field-hours:v1",
+      "candidateKey": "camden-passage",
+      "productionId": "camdenPassageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "3": {
+          "opens": "08:00",
+          "closes": "17:00",
+          "approximate": true
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "17:00",
+          "approximate": true
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:camdenPassageMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:camdenPassageMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "camden-passage",
+      "productionId": "camdenPassageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:camdenPassageMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chapelMarket:pilot-field-hours:v1",
+      "candidateKey": "chapel",
+      "productionId": "chapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:chapelMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chapelMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "chapel",
+      "productionId": "chapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chapelMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:exmouthMarket:pilot-field-hours:v1",
+      "candidateKey": "exmouth",
+      "productionId": "exmouthMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:exmouthMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:exmouthMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "exmouth",
+      "productionId": "exmouthMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:exmouthMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:nagsHeadIndoorMarket:pilot-field-hours:v1",
+      "candidateKey": "nags-head-indoor",
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        "1": {
+          "opens": "08:00",
+          "closes": "20:30"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "21:30"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "22:30"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "22:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:nagsHeadIndoorMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:nagsHeadIndoorMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "nags-head-indoor",
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:nagsHeadIndoorMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stroudGreenMarket:pilot-field-hours:v1",
+      "candidateKey": "stroud-green",
+      "productionId": "stroudGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:stroudGreenMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stroudGreenMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "stroud-green",
+      "productionId": "stroudGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stroudGreenMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tufnellParkMarket:pilot-field-hours:v1",
+      "candidateKey": "tufnell-park",
+      "productionId": "tufnellParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:tufnellParkMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tufnellParkMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "tufnell-park",
+      "productionId": "tufnellParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:tufnellParkMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brickLaneStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "brick-lane-street",
+      "productionId": "brickLaneStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:brickLaneStreetMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brickLaneStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "brick-lane-street",
+      "productionId": "brickLaneStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:brickLaneStreetMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:columbiaRoadFlowerMarket:pilot-field-hours:v1",
+      "candidateKey": "columbia-road-flower",
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "08:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:columbiaRoadFlowerMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:columbiaRoadFlowerMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "columbia-road-flower",
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:columbiaRoadFlowerMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoatLaneMarket:pilot-field-hours:v1",
+      "candidateKey": "petticoat-lane",
+      "productionId": "petticoatLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "09:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:petticoatLaneMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoatLaneMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "petticoat-lane",
+      "productionId": "petticoatLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:petticoatLaneMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitechapelMarket:pilot-field-hours:v1",
+      "candidateKey": "whitechapel",
+      "productionId": "whitechapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:whitechapelMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitechapelMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "whitechapel",
+      "productionId": "whitechapelMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:whitechapelMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chrispStreetMarket:pilot-field-hours:v1",
+      "candidateKey": "chrisp-street",
+      "productionId": "chrispStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:chrispStreetMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chrispStreetMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "chrisp-street",
+      "productionId": "chrispStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chrispStreetMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:romanRoadMarket:pilot-field-hours:v1",
+      "candidateKey": "roman-road",
+      "productionId": "romanRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:romanRoadMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:romanRoadMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "roman-road",
+      "productionId": "romanRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:romanRoadMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:romanRoadSquareMarket:pilot-field-hours:v1",
+      "candidateKey": "roman-road-square",
+      "productionId": "romanRoadSquareMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:romanRoadSquareMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:romanRoadSquareMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "roman-road-square",
+      "productionId": "romanRoadSquareMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:romanRoadSquareMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:watneyMarket:pilot-field-hours:v1",
+      "candidateKey": "watney",
+      "productionId": "watneyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:30",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:30",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:watneyMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:watneyMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "watney",
+      "productionId": "watneyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:watneyMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bethnalGreenMarket:pilot-field-hours:v1",
+      "candidateKey": "bethnal-green",
+      "productionId": "bethnalGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:bethnalGreenMarket:pilot-field-hours:v1"
+      ],
+      "rationale": "Separate normal weekday hours from recurrence using the original archived market-specific observation; retain approximate hours and no individual holiday confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bethnalGreenMarket:pilot-field-publicEligibility:v1",
+      "candidateKey": "bethnal-green",
+      "productionId": "bethnalGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:bethnalGreenMarket:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Normal market hours are recorded, but specific visitor-access conditions are not stated in this historical observation. No admission or eligibility inference from schedule alone.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
