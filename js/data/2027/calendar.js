@@ -584,6 +584,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-06",
+    "eventId": "docklandsLunarNewYear",
+    "overrides": {
+      "time": "Various sessions; check programme"
+    }
+  },
+  {
     "date": "2027-02-07",
     "eventId": "openArtShow"
   },
@@ -619,6 +626,17 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-07",
+    "eventId": "londonChineseNewYear"
+  },
+  {
+    "date": "2027-02-07",
+    "eventId": "docklandsLunarNewYear",
+    "overrides": {
+      "time": "Various sessions; check programme"
     }
   },
   {
@@ -2060,6 +2078,13 @@ const individualEvents = [
     "eventId": "slcMansion"
   },
   {
+    "date": "2027-06-04",
+    "eventId": "londonGalleryWeekend",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
     "date": "2027-06-05",
     "eventId": "localMakers",
     "overrides": {
@@ -2077,6 +2102,17 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–17:00"
     }
+  },
+  {
+    "date": "2027-06-05",
+    "eventId": "londonGalleryWeekend",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-06-05",
+    "eventId": "londonOpenGardens"
   },
   {
     "date": "2027-06-06",
@@ -2107,6 +2143,17 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–17:00"
     }
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "londonGalleryWeekend",
+    "overrides": {
+      "time": "12:00–17:00"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "londonOpenGardens"
   },
   {
     "date": "2027-06-08",
@@ -2143,6 +2190,10 @@ const individualEvents = [
   {
     "date": "2027-06-12",
     "eventId": "hamFair"
+  },
+  {
+    "date": "2027-06-12",
+    "eventId": "troopingColour"
   },
   {
     "date": "2027-06-13",
@@ -2267,6 +2318,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-07-03",
+    "eventId": "prideLondon"
+  },
+  {
     "date": "2027-07-04",
     "eventId": "adamsAntiques"
   },
@@ -2379,6 +2434,16 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-28",
+    "eventId": "nottingHillCarnival",
+    "overrides": {
+      "name": "Notting Hill Carnival — Panorama",
+      "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+      "time": "16:00–00:00 (ticketed Panorama)",
+      "link": "https://nhcarnival.org/saturday"
+    }
+  },
+  {
     "date": "2027-08-29",
     "eventId": "hackneyFlea",
     "overrides": {
@@ -2401,6 +2466,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-29",
+    "eventId": "nottingHillCarnival",
+    "overrides": {
+      "time": "Various times (free family and children's day)",
+      "link": "https://nhcarnival.org/sunday"
+    }
+  },
+  {
     "date": "2027-08-30",
     "eventId": "slcMansion"
   },
@@ -2409,6 +2482,14 @@ const individualEvents = [
     "eventId": "hamptonCourtFoodFestival",
     "overrides": {
       "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-08-30",
+    "eventId": "nottingHillCarnival",
+    "overrides": {
+      "time": "Various times (free adults' day)",
+      "link": "https://nhcarnival.org/monday"
     }
   },
   {
@@ -2898,6 +2979,10 @@ const individualEvents = [
   {
     "date": "2027-11-13",
     "eventId": "handmadeChelsea"
+  },
+  {
+    "date": "2027-11-13",
+    "eventId": "lordMayorsShow"
   },
   {
     "date": "2027-11-19",
