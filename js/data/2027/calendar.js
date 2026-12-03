@@ -1090,6 +1090,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-05",
+    "eventId": "wowLondonFestival",
+    "overrides": {
+      "time": "Day pass from 10:00; individual sessions vary"
+    }
+  },
+  {
     "date": "2027-03-06",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -1117,6 +1124,13 @@ const individualEvents = [
     "eventId": "babyShowLondon",
     "overrides": {
       "time": "09:30–17:30"
+    }
+  },
+  {
+    "date": "2027-03-06",
+    "eventId": "wowLondonFestival",
+    "overrides": {
+      "time": "Day pass from 10:00; individual sessions vary"
     }
   },
   {
@@ -1152,6 +1166,13 @@ const individualEvents = [
   {
     "date": "2027-03-07",
     "eventId": "slcNewCross"
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "wowLondonFestival",
+    "overrides": {
+      "time": "Day pass from 10:00; individual sessions vary"
+    }
   },
   {
     "date": "2027-03-08",
@@ -1282,10 +1303,24 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-17",
+    "eventId": "southbankUnlimited",
+    "overrides": {
+      "time": "Various sessions; check programme"
+    }
+  },
+  {
     "date": "2027-03-18",
     "eventId": "cadaFair",
     "overrides": {
       "time": "12:00–20:00"
+    }
+  },
+  {
+    "date": "2027-03-18",
+    "eventId": "southbankUnlimited",
+    "overrides": {
+      "time": "Various sessions; check programme"
     }
   },
   {
@@ -1300,6 +1335,13 @@ const individualEvents = [
     "eventId": "moveIt",
     "overrides": {
       "time": "10:00–18:15"
+    }
+  },
+  {
+    "date": "2027-03-19",
+    "eventId": "southbankUnlimited",
+    "overrides": {
+      "time": "Various sessions; check programme"
     }
   },
   {
@@ -1327,6 +1369,13 @@ const individualEvents = [
   {
     "date": "2027-03-20",
     "eventId": "londonFestivalRailwayModelling"
+  },
+  {
+    "date": "2027-03-20",
+    "eventId": "southbankUnlimited",
+    "overrides": {
+      "time": "Various sessions; check programme"
+    }
   },
   {
     "date": "2027-03-21",
@@ -1359,6 +1408,13 @@ const individualEvents = [
     "eventId": "crownGreyhoundWeddingFair",
     "overrides": {
       "time": "11:00–14:00"
+    }
+  },
+  {
+    "date": "2027-03-21",
+    "eventId": "southbankUnlimited",
+    "overrides": {
+      "time": "Various sessions; check programme"
     }
   },
   {
@@ -1764,6 +1820,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-08",
+    "eventId": "dulwichFestivalOpenHouse",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
     "date": "2027-05-09",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -1799,6 +1862,13 @@ const individualEvents = [
     "eventId": "ceramicArtLondon",
     "overrides": {
       "time": "10:00–17:00 (timed entry)"
+    }
+  },
+  {
+    "date": "2027-05-09",
+    "eventId": "dulwichFestivalOpenHouse",
+    "overrides": {
+      "time": "11:00–18:00"
     }
   },
   {
@@ -1886,6 +1956,13 @@ const individualEvents = [
     "eventId": "secondFloorDeptford"
   },
   {
+    "date": "2027-05-15",
+    "eventId": "dulwichFestivalOpenHouse",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
     "date": "2027-05-16",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1918,6 +1995,13 @@ const individualEvents = [
   {
     "date": "2027-05-16",
     "eventId": "secondFloorDeptford"
+  },
+  {
+    "date": "2027-05-16",
+    "eventId": "dulwichFestivalOpenHouse",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
   },
   {
     "date": "2027-05-18",
@@ -6619,6 +6703,28 @@ export const calendarData = {
       "3": {
         "opens": "11:00",
         "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "portobelloRoadMarket",
+    "days": {
+      "5": {
+        "opens": "08:30",
+        "closes": "18:00",
+        "approximate": true
+      },
+      "6": {
+        "opens": "08:30",
+        "closes": "18:00",
+        "approximate": true
       }
     },
     "exclude": {
