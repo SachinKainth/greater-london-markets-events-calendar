@@ -94,7 +94,9 @@ export function unclassifiedReview(db){
     const record=m.records.find(r=>r.id===c.recordId);
     const links=unique([...(refs.get(m.archive.path+"#"+record?.origin.pointer)??[]),...(refs.get(m.archive.path+"#"+c.origin.pointer)??[])]);
     return {archive:m.archive.path,claimId:c.id,recordId:c.recordId,subject:c.subject,pointer:c.origin.pointer,
-      rawValue:c.rawValue,curatedRecordLinks:links,review:reviews.get(c.id)??null,status:reviews.has(c.id)?"historical-review-recorded":"needs-atomic-review"};
+      rawValue:c.rawValue,curatedRecordLinks:links,review:reviews.get(c.id)??null,status:reviews.has(c.id)?"historical-review-recorded":"needs-narrative-review",
+      compositeTopicReview:reviews.get(c.id)?.statements.some(s=>s.relatedFields?.length>0)??false,
+      atomicReconciliationStatus:"not-assessed-by-narrative-review"};
   }));
 }
 export function sourceReview(db){
@@ -136,7 +138,7 @@ export function completenessAudit(db){
     heldFields:{total:held.length,withHistoricalClaims:held.filter(r=>r.status==="historical-claims-recorded").length,missing:held.filter(r=>r.status==="missing").length},
     multipleSelectedRepresentations:fields.filter(r=>r.reviewReasons.includes("multiple-selected-representations")).length,
     legacyReferences:{total:refs.length,mapped:refs.filter(r=>r.status==="mapped-original-observation").length,sourceOnly:refs.filter(r=>r.status==="source-only-original-observation-missing").length,unresolved:refs.filter(r=>r.status==="unresolved").length},
-    unclassified:{total:unclassified.length,withCuratedRecordLinks:unclassified.filter(r=>r.curatedRecordLinks.length).length,reviewed:unclassified.filter(r=>r.status==="historical-review-recorded").length,needsAtomicReview:unclassified.filter(r=>r.status==="needs-atomic-review").length},
+    unclassified:{total:unclassified.length,withCuratedRecordLinks:unclassified.filter(r=>r.curatedRecordLinks.length).length,reviewed:unclassified.filter(r=>r.status==="historical-review-recorded").length,needsNarrativeReview:unclassified.filter(r=>r.status==="needs-narrative-review").length,compositeTopicRecords:unclassified.filter(r=>r.compositeTopicReview).length,atomicReconciliationNotAssessed:unclassified.filter(r=>r.atomicReconciliationStatus==="not-assessed-by-narrative-review").length},
     sourceRecords:{total:sources.length,withReviewReasons:sources.filter(r=>r.reviewReasons.length).length},
     historicalObservations:{total:observations.length,withMissingMetadata:observations.filter(r=>r.reviewReasons.length).length},
     freshVerificationPerformed:false,fullClaimLevelCompletion:false,
@@ -149,6 +151,8 @@ export function exportAudit(db,kind){
   if(kind==="held-fields")return heldFieldCoverage(db);
   if(kind==="legacy-refs")return legacyReferenceReview(db);
   if(kind==="unclassified")return unclassifiedReview(db);
+  if(kind==="unreviewed-narratives")return unclassifiedReview(db).filter(r=>r.status==="needs-narrative-review");
+  if(kind==="composite-narratives")return unclassifiedReview(db).filter(r=>r.compositeTopicReview);
   if(kind==="source-gaps")return sourceReview(db).filter(r=>r.reviewReasons.length);
   if(kind==="observation-gaps")return observationReview(db).filter(r=>r.reviewReasons.length);
   throw new Error("Unknown audit export: "+kind);
