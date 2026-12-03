@@ -1,0 +1,5278 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical field attribution, not fresh verification. Source records and editorial decisions retained with exact locators; incomplete fields explicitly unknown.",
+  "batch": "vintage-antiques-collectors-fairs",
+  "sources": [
+    {
+      "id": "source:https://www.solastcenturyfair.co.uk/traders",
+      "url": "https://www.solastcenturyfair.co.uk/traders",
+      "publisher": "So Last Century",
+      "type": "organiser trader schedule",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.solastcenturyfair.co.uk/next-events",
+      "url": "https://www.solastcenturyfair.co.uk/next-events",
+      "publisher": "So Last Century",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.classiccarbootsale.co.uk/about/",
+      "url": "https://www.classiccarbootsale.co.uk/about/",
+      "publisher": "Classic Car Boot Sale — King's Cross",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.classiccarbootsale.co.uk/trader-applications/",
+      "url": "https://www.classiccarbootsale.co.uk/trader-applications/",
+      "publisher": "Classic Car Boot Sale",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.classiccarbootsale.co.uk/tickets/",
+      "url": "https://www.classiccarbootsale.co.uk/tickets/",
+      "publisher": "Classic Car Boot Sale",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://sentry.sunburyantiques.com/wimbledon/",
+      "url": "https://sentry.sunburyantiques.com/wimbledon/",
+      "publisher": "Wimbledon Homes & Antiques Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://wembleyantiquesmarket.com/",
+      "url": "https://wembleyantiquesmarket.com/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://wembleyantiquesmarket.com/buy-tickets/",
+      "url": "https://wembleyantiquesmarket.com/buy-tickets/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://wembleyantiquesmarket.com/visiting/",
+      "url": "https://wembleyantiquesmarket.com/visiting/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "publisher": "London International Antique Doll, Bear & Toy Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+      "url": "https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+      "publisher": "London Antique & Vintage Textile Fair",
+      "type": "organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [
+    {
+      "id": "venue:slcNewCross",
+      "name": null,
+      "address": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "borough": null
+    },
+    {
+      "id": "venue:slcMansion",
+      "name": null,
+      "address": "Beckenham Place Park, London BR3 1SY",
+      "borough": null
+    },
+    {
+      "id": "venue:slcDulwich",
+      "name": null,
+      "address": "Dulwich Picture Gallery, London SE21 7AD",
+      "borough": null
+    },
+    {
+      "id": "venue:slcCatford",
+      "name": null,
+      "address": "St Dunstan's College, Catford, London SE6 4TY",
+      "borough": null
+    },
+    {
+      "id": "venue:classicCarBootKingsCross",
+      "name": null,
+      "address": "King's Cross, London",
+      "borough": null
+    },
+    {
+      "id": "venue:wimbledonHomesAntiques",
+      "name": null,
+      "address": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+      "borough": null
+    },
+    {
+      "id": "venue:wembleyAntiques",
+      "name": null,
+      "address": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+      "borough": null
+    },
+    {
+      "id": "venue:antiqueDollBearToy",
+      "name": null,
+      "address": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "borough": null
+    },
+    {
+      "id": "venue:londonAntiqueTextile",
+      "name": null,
+      "address": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "venueId": "venue:slcNewCross",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "venueId": "venue:slcMansion",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "venueId": "venue:slcDulwich",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "venueId": "venue:slcCatford",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "venueId": "venue:classicCarBootKingsCross",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "venueId": "venue:wimbledonHomesAntiques",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "venueId": "venue:wembleyAntiques",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "venueId": "venue:antiqueDollBearToy",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "venueId": "venue:londonAntiqueTextile",
+      "organiserId": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:slc-new-cross:dates:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-03-07"
+      ],
+      "normalizedValue": [
+        "2027-03-07"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:2027-03-07-hours:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-03-07"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:venue:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "normalizedValue": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:borough-lead:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Lewisham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/261/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:admission:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:public-access:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:observation-0:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-03-07"
+        ],
+        "location": "Goldsmiths, University of London, New Cross SE14 6NW",
+        "hours": {},
+        "note": "Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:observation-9:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Visitor programme currently lists December 2026 upcoming events and historic editions; no 2027 hours or prices established.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-new-cross:qualification:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:dates:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "normalizedValue": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:2027-03-29-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-03-29"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:2027-05-03-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-03"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:2027-05-31-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-31"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:2027-07-18-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-07-18"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:2027-08-30-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-08-30"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:venue:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Beckenham Place Park, London BR3 1SY",
+      "normalizedValue": "Beckenham Place Park, London BR3 1SY",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:borough-lead:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Lewisham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/260/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:admission:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Five dates in organiser's trader schedule; visitor hours and prices not yet published for these dates.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:public-access:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Five dates in organiser's trader schedule; visitor hours and prices not yet published for these dates.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:observation-1:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ],
+        "location": "Beckenham Place Park, London BR3 1SY",
+        "hours": {},
+        "note": "Five dates in organiser's trader schedule; visitor hours and prices not yet published for these dates."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-mansion:observation-9:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Visitor programme currently lists December 2026 upcoming events and historic editions; no 2027 hours or prices established.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:dates:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-06-20"
+      ],
+      "normalizedValue": [
+        "2027-06-20"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/2/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:2027-06-20-hours:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-20"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/2/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:venue:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Dulwich Picture Gallery, London SE21 7AD",
+      "normalizedValue": "Dulwich Picture Gallery, London SE21 7AD",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:borough-lead:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Southwark",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/259/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:admission:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Trader schedule announces date and venue; do not carry over 2026 hours.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:public-access:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Trader schedule announces date and venue; do not carry over 2026 hours.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:observation-2:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-06-20"
+        ],
+        "location": "Dulwich Picture Gallery, London SE21 7AD",
+        "hours": {},
+        "note": "Trader schedule announces date and venue; do not carry over 2026 hours."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-dulwich:observation-9:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Visitor programme currently lists December 2026 upcoming events and historic editions; no 2027 hours or prices established.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:dates:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "normalizedValue": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:2027-10-16-hours:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-16"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:2027-10-17-hours:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-17"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:venue:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "St Dunstan's College, Catford, London SE6 4TY",
+      "normalizedValue": "St Dunstan's College, Catford, London SE6 4TY",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:borough-lead:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Lewisham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/258/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:admission:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Two-day date range confirmed in organiser's trader schedule; daily visitor hours unknown.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:public-access:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Two-day date range confirmed in organiser's trader schedule; daily visitor hours unknown.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:observation-3:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ],
+        "location": "St Dunstan's College, Catford, London SE6 4TY",
+        "hours": {},
+        "note": "Two-day date range confirmed in organiser's trader schedule; daily visitor hours unknown."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/traders"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:slc-catford:observation-9:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Visitor programme currently lists December 2026 upcoming events and historic editions; no 2027 hours or prices established.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.solastcenturyfair.co.uk/next-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:dates:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "normalizedValue": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:2027-04-24-hours:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-24"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:2027-04-25-hours:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-25"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:venue:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "King's Cross, London",
+      "normalizedValue": "King's Cross, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:borough-lead:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Camden (King's Cross estate; exact edition footprint pending)",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/56/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:admission:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Organiser public About and trader pages agree. Ticket page says coming soon. No precise site, hours or admission price assumed.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:public-access:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Organiser public About and trader pages agree. Ticket page says coming soon. No precise site, hours or admission price assumed.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:observation-4:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ],
+        "location": "King's Cross, London",
+        "hours": {},
+        "note": "Organiser public About and trader pages agree. Ticket page says coming soon. No precise site, hours or admission price assumed."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/about/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:observation-10:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Confirms King's Cross 24–25 April 2027, vehicle spots not yet open.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/trader-applications/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:classic-car-boot-kings-cross:observation-11:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Tickets coming soon; no 2027 hours or tariff.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.classiccarbootsale.co.uk/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:dates:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-20",
+        "2027-07-18",
+        "2027-08-15",
+        "2027-09-05"
+      ],
+      "normalizedValue": [
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-20",
+        "2027-07-18",
+        "2027-08-15",
+        "2027-09-05"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-04-04-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "rawValue": "09:30–14:00",
+      "normalizedValue": {
+        "opens": "09:30",
+        "closes": "14:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-05-02-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-02"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-06-20-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-20"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-07-18-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-07-18"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-08-15-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-08-15"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:2027-09-05-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-05"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:venue:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+      "normalizedValue": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:borough-lead:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Merton",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/318/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:first-admission:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "admission",
+      "rawValue": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 3,
+            "channel": "cash"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:later-admission:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:public-access:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:observation-5:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ],
+        "location": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+        "hours": {
+          "2027-04-04": "09:30–14:00"
+        },
+        "note": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wimbledon-homes-antiques:qualification:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://sentry.sunburyantiques.com/wimbledon/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:conflict-0:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Early entry 08:00, public 10:00, close 15:00; public £5 product title says 4 April 2026; early £10 title says 4 April 2027. Under 16 free with adult. General 2027 price unresolved.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:dates:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-04-04"
+      ],
+      "normalizedValue": [
+        "2027-04-04"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:2027-04-04-hours:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "rawValue": "10:00–15:00 (public; early entry from 08:00)",
+      "normalizedValue": {
+        "display": "10:00–15:00 (public; early entry from 08:00)"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:venue:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+      "normalizedValue": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:borough-lead:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Brent",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/311/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:admission:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:public-access:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction.",
+      "normalizedValue": "public",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:observation-6:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-04-04"
+        ],
+        "location": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+        "hours": {
+          "2027-04-04": "10:00–15:00 (public; early entry from 08:00)"
+        },
+        "note": "Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:observation-12:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Early entry 08:00, public 10:00, close 15:00; public £5 product title says 4 April 2026; early £10 title says 4 April 2027. Under 16 free with adult. General 2027 price unresolved.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:observation-13:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Venue Canada Lane off First Way HA9 0QA corroborated.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wembley-antiques:qualification:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/buy-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://wembleyantiquesmarket.com/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:dates:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-10-10"
+      ],
+      "normalizedValue": [
+        "2027-10-10"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/7/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:2027-10-10-hours:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-10"
+      },
+      "field": "hours",
+      "rawValue": "10:30–15:00 (general; early entry 08:30 or 09:30)",
+      "normalizedValue": {
+        "display": "10:30–15:00 (general; early entry 08:30 or 09:30)"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/7/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:venue:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "normalizedValue": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/7/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:borough-lead:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Kensington and Chelsea",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/5/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:admission:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Event metadata starts 08:00 but explicit admission options start 08:30/09:30; general 10:30. Tickets from £8, children 14 and under free with adult.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 8,
+            "label": "tickets from"
+          },
+          {
+            "amount": 0,
+            "eligibility": "14 and under with adult"
+          }
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/7/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:public-access:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Event metadata starts 08:00 but explicit admission options start 08:30/09:30; general 10:30. Tickets from £8, children 14 and under free with adult.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/7/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:antique-doll-bear-toy:observation-7:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-10-10"
+        ],
+        "location": "Kensington Town Hall, Hornton Street, London W8 7NX",
+        "hours": {
+          "2027-10-10": "10:30–15:00 (general; early entry 08:30 or 09:30)"
+        },
+        "note": "Event metadata starts 08:00 but explicit admission options start 08:30/09:30; general 10:30. Tickets from £8, children 14 and under free with adult."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:dates:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-10-17"
+      ],
+      "normalizedValue": [
+        "2027-10-17"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/8/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:2027-10-17-hours:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-17"
+      },
+      "field": "hours",
+      "rawValue": "11:30–16:30 (general; priority from 10:00)",
+      "normalizedValue": {
+        "display": "11:30–16:30 (general; priority from 10:00)"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/8/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:venue:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "normalizedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/8/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:borough-lead:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Kensington and Chelsea",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/176/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:admission:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "General/student admission 11:30, priority from 10:00. Price range £5–£15, exact tier prices not stated on organiser page.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "range": {
+          "min": 5,
+          "max": 15
+        },
+        "tierPrices": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/8/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:public-access:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "General/student admission 11:30, priority from 10:00. Price range £5–£15, exact tier prices not stated on organiser page.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/decisions/8/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-antique-textile:observation-8:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-10-17"
+        ],
+        "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+        "hours": {
+          "2027-10-17": "11:30–16:30 (general; priority from 10:00)"
+        },
+        "note": "General/student admission 11:30, priority from 10:00. Price range £5–£15, exact tier prices not stated on organiser page."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:slc-new-cross:dates:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-07"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-new-cross:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:2027-03-07-hours:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-03-07"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-new-cross:2027-03-07-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:venue:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-new-cross:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:borough:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-new-cross:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:admission:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-new-cross:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:public-access:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-new-cross:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-new-cross:qualification:v1",
+      "candidateKey": "slc-new-cross",
+      "productionId": "slcNewCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:slc-new-cross:qualification:v1"
+      ],
+      "rationale": "Organiser's trader schedule announces date and venue. Public detail page not yet published; historic hours and tariffs not reused.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:dates:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-mansion:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Five dates in organiser's trader schedule; visitor hours and prices not yet published for these dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:2027-03-29-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-03-29"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:2027-03-29-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:2027-05-03-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-03"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:2027-05-03-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:2027-05-31-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-31"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:2027-05-31-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:2027-07-18-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-07-18"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:2027-07-18-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:2027-08-30-hours:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-08-30"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:2027-08-30-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:venue:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Beckenham Place Park, London BR3 1SY",
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-mansion:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:borough:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:admission:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-mansion:public-access:v1",
+      "candidateKey": "slc-mansion",
+      "productionId": "slcMansion",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-07-18",
+          "2027-08-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-mansion:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:dates:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-06-20"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-dulwich:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Trader schedule announces date and venue; do not carry over 2026 hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:2027-06-20-hours:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-20"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-dulwich:2027-06-20-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:venue:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Dulwich Picture Gallery, London SE21 7AD",
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-dulwich:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:borough:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-dulwich:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:admission:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-dulwich:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-dulwich:public-access:v1",
+      "candidateKey": "slc-dulwich",
+      "productionId": "slcDulwich",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-20"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-dulwich:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:dates:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-catford:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Two-day date range confirmed in organiser's trader schedule; daily visitor hours unknown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:2027-10-16-hours:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-16"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-catford:2027-10-16-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:2027-10-17-hours:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-17"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-catford:2027-10-17-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:venue:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "St Dunstan's College, Catford, London SE6 4TY",
+      "status": "selected",
+      "claimIds": [
+        "claim:slc-catford:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:borough:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-catford:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:admission:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-catford:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:slc-catford:public-access:v1",
+      "candidateKey": "slc-catford",
+      "productionId": "slcCatford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:slc-catford:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:dates:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Organiser public About and trader pages agree. Ticket page says coming soon. No precise site, hours or admission price assumed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:2027-04-24-hours:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-24"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:2027-04-24-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:2027-04-25-hours:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-25"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:2027-04-25-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:venue:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "King's Cross, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:borough:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:admission:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:classic-car-boot-kings-cross:public-access:v1",
+      "candidateKey": "classic-car-boot-kings-cross",
+      "productionId": "classicCarBootKingsCross",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-24",
+          "2027-04-25"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:classic-car-boot-kings-cross:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:dates:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-20",
+        "2027-07-18",
+        "2027-08-15",
+        "2027-09-05"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-04-04-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:30",
+        "closes": "14:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-04-04-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-05-02-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-02"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-05-02-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-06-20-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-20"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-06-20-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-07-18-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-07-18"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-07-18-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-08-15-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-08-15"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-08-15-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:2027-09-05-hours:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-05"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:2027-09-05-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:venue:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+      "status": "selected",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:borough:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:first-admission:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 3,
+            "channel": "cash"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:first-admission:v1"
+      ],
+      "rationale": "Next-event tariff only.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:later-admission:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:later-admission:v1"
+      ],
+      "rationale": "Do not copy next-event tariff to later editions.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:public-access:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wimbledon-homes-antiques:qualification:v1",
+      "candidateKey": "wimbledon-homes-antiques",
+      "productionId": "wimbledonHomesAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-20",
+          "2027-07-18",
+          "2027-08-15",
+          "2027-09-05"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:wimbledon-homes-antiques:qualification:v1"
+      ],
+      "rationale": "All six dates explicit. Next-event hours apply to 4 April only; current £3 cash, under 16 free, retained as next-event evidence, not extrapolated to all dates.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:dates:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-04-04"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:wembley-antiques:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:2027-04-04-hours:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "display": "10:00–15:00 (public; early entry from 08:00)"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wembley-antiques:2027-04-04-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:venue:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+      "status": "selected",
+      "claimIds": [
+        "claim:wembley-antiques:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:borough:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wembley-antiques:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:admission:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wembley-antiques:admission:v1",
+        "claim:wembley-antiques:conflict-0:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:public-access:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public",
+      "status": "selected",
+      "claimIds": [
+        "claim:wembley-antiques:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wembley-antiques:qualification:v1",
+      "candidateKey": "wembley-antiques",
+      "productionId": "wembleyAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-04"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:wembley-antiques:qualification:v1",
+        "claim:wembley-antiques:conflict-0:v1"
+      ],
+      "rationale": "Homepage gives 4 April 2027 and public 10:00; ticket page confirms close 15:00. Public £5 product label says 2026, early £10 label says 2027; withhold 2027 public tariff pending correction.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:dates:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-10-10"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Event metadata starts 08:00 but explicit admission options start 08:30/09:30; general 10:30. Tickets from £8, children 14 and under free with adult.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:2027-10-10-hours:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-10"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "display": "10:30–15:00 (general; early entry 08:30 or 09:30)"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:2027-10-10-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:venue:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "status": "selected",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:borough:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:admission:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 8,
+            "label": "tickets from"
+          },
+          {
+            "amount": 0,
+            "eligibility": "14 and under with adult"
+          }
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:admission:v1"
+      ],
+      "rationale": "Explicit visitor tariff in recorded evidence; qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:antique-doll-bear-toy:public-access:v1",
+      "candidateKey": "antique-doll-bear-toy",
+      "productionId": "antiqueDollBearToy",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:antique-doll-bear-toy:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:dates:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-10-17"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:london-antique-textile:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; General/student admission 11:30, priority from 10:00. Price range £5–£15, exact tier prices not stated on organiser page.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:2027-10-17-hours:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-17"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "display": "11:30–16:30 (general; priority from 10:00)"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-antique-textile:2027-10-17-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:venue:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-antique-textile:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:borough:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:london-antique-textile:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:admission:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "range": {
+          "min": 5,
+          "max": 15
+        },
+        "tierPrices": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-antique-textile:admission:v1"
+      ],
+      "rationale": "Explicit visitor tariff in recorded evidence; qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-antique-textile:public-access:v1",
+      "candidateKey": "london-antique-textile",
+      "productionId": "londonAntiqueTextile",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-antique-textile:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
