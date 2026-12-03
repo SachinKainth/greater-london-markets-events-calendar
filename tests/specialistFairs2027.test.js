@@ -3,6 +3,12 @@ import { getEventsForDate } from "../js/core/eventEngine.js";
 
 // Source-derived expected public occurrences, independent of production data.
 const editions = [
+  ["vipRecordVictoria","2027-01-30","VIP Record Fair Victoria","Lindley Hall, Royal Horticultural Halls, 80 Vincent Square, London SW1P 2PB","10:00–16:30 (general admission from 12:00)","https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse","fairs"],
+  ["vipRecordVictoria","2027-04-10","VIP Record Fair Victoria","Lindley Hall, Royal Horticultural Halls, 80 Vincent Square, London SW1P 2PB",null,"https://vip-24.com/events-diary/","fairs"],
+  ["vipRecordVictoria","2027-09-04","VIP Record Fair Victoria","Lindley Hall, Royal Horticultural Halls, 80 Vincent Square, London SW1P 2PB",null,"https://vip-24.com/events-diary/","fairs"],
+  ["vipRecordVictoria","2027-11-27","VIP Record Fair Victoria","Lindley Hall, Royal Horticultural Halls, 80 Vincent Square, London SW1P 2PB",null,"https://vip-24.com/events-diary/","fairs"],
+  ["vipRecordWembley","2027-04-18","VIP Record Fair Wembley","BOXPARK Wembley, Olympic Way, Wembley Park HA9 0JT",null,"https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356","fairs"],
+  ["vipRecordRussellSquare","2027-10-10","VIP Record Fair Russell Square","Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",null,"https://vip-24.com/events-diary/","fairs"],
   [
     "ealingRecordFair",
     "2027-02-13",
@@ -259,16 +265,17 @@ describe("verified 2027 specialist fairs", () => {
     else expect(events[0].time).toBe(hours);
   });
 
-  test("only the 27 supported occurrences are scheduled, without recurrence", () => {
+  test("only the 33 supported occurrences are scheduled, without recurrence", () => {
     const ids = new Set(editions.map(e => e[0]));
     const actual = calendarData.individualEvents.filter(e => ids.has(e.eventId)).map(e => e.eventId + "|" + e.date).sort();
     expect(actual).toEqual(editions.map(e => e[0] + "|" + e[1]).sort());
     expect([...calendarData.monthlyEvents, ...calendarData.weeklyEvents].some(e => ids.has(e.eventId))).toBe(false);
   });
 
-  test("held VIP editions do not appear", () => {
-    const held = ["2027-01-30", "2027-04-10", "2027-04-18", "2027-09-04", "2027-10-10", "2027-11-27"];
-    for (const date of held) expect(getEventsForDate(asDate(date), calendarData).some(e => e.name.startsWith("VIP Record Fair"))).toBe(false);
+  test("unknown hours are not copied from another VIP edition", () => {
+    for (const [,date,name] of editions.filter(e=>e[0].startsWith("vipRecord") && e[4]===null)) {
+      expect(getEventsForDate(asDate(date),calendarData).find(e=>e.name===name)).not.toHaveProperty("time");
+    }
   });
 
   test("the shared Comic Mart and Pop Market ticket is represented only once per date", () => {
