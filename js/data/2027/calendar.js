@@ -3,6 +3,70 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-03-06",
+    "eventId": "bostonManorFarmers"
+  },
+  {
+    "date": "2027-04-03",
+    "eventId": "bostonManorFarmers"
+  },
+  {
+    "date": "2027-05-01",
+    "eventId": "bostonManorFarmers"
+  },
+  {
+    "date": "2027-06-05",
+    "eventId": "bostonManorFarmers"
+  },
+  {
+    "date": "2027-07-03",
+    "eventId": "bostonManorFarmers"
+  },
+  {
+    "date": "2027-02-27",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-03-13",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-03-27",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-04-10",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-04-24",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-05-08",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-05-22",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-06-12",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-06-26",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-07-10",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
+    "date": "2027-07-24",
+    "eventId": "brentfordProjectMarket"
+  },
+  {
     "date": "2027-01-03",
     "eventId": "giantLondonFlea",
     "overrides": {
