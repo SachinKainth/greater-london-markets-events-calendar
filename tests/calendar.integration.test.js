@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(566);
+    expect(document.querySelectorAll(".event")).toHaveLength(569);
     const groups = [...document.querySelectorAll(".normal-schedules")];
     expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(24372);
     expect(groups.every(group => !group.open)).toBe(true);
@@ -78,7 +78,7 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("Walthamstow Flea Market"))).toHaveLength(2);
     expect(eventLabels.filter(label => label.includes("Hyde Park Winter Wonderland"))).toHaveLength(3);
     expect(eventLabels.filter(label => label.includes("King's Cross Winter Market"))).toHaveLength(2);
-    expect(eventLabels.filter(label => label.includes("Kingston Christmas Market"))).toHaveLength(2);
+    expect(eventLabels.filter(label => label.includes("Kingston Christmas Market"))).toHaveLength(3);
     expect(eventLabels.filter(label => label.includes("Leicester Square Christmas Market & Skate Leicester Square"))).toHaveLength(3);
     expect(eventLabels.filter(label => label.includes("Christmas in Trafalgar Square"))).toHaveLength(3);
     expect(eventLabels.filter(label => label.includes("Winter by the River"))).toHaveLength(3);
