@@ -1,0 +1,5918 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate flea and winter visitor programme archive; no new retrieval.",
+  "batch": "archive-flea-markets",
+  "sources": [
+    {
+      "id": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market Ltd",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.abneypublichall.com/markets",
+      "url": "https://www.abneypublichall.com/markets",
+      "publisher": "Abney Public Hall",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568",
+      "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568",
+      "publisher": "Hackney Flea via Eventbrite",
+      "type": "organiser-ticketing",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.copelandpark.com/",
+      "url": "https://www.copelandpark.com/",
+      "publisher": "Copeland Park",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+      "publisher": "Hackney Flea Market",
+      "type": "organiser ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator",
+      "publisher": "Hackney Flea Market",
+      "type": "organiser ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator",
+      "publisher": "Hackney Flea Market",
+      "type": "organiser ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://drumshedslondon.com/location/",
+      "url": "https://drumshedslondon.com/location/",
+      "publisher": "Drumsheds",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621?aff=ebdssbdestsearch",
+      "publisher": "Hackney Flea via Eventbrite",
+      "type": "organiser-ticketing",
+      "authority": null
+    },
+    {
+      "id": "source:https://bigpennysocial.co.uk/faqs",
+      "url": "https://bigpennysocial.co.uk/faqs",
+      "publisher": "Big Penny Social",
+      "type": "venue",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:hackneyFlea",
+      "name": "Hackney Flea Market Ltd"
+    },
+    {
+      "id": "org:bigSouthLondonFlea",
+      "name": "Hackney Flea Market Ltd"
+    },
+    {
+      "id": "org:peckhamSalvageYard",
+      "name": "Hackney Flea Market Ltd"
+    },
+    {
+      "id": "org:drumshedsFlea",
+      "name": "Hackney Flea Market Ltd"
+    },
+    {
+      "id": "org:underFlyoverFlea",
+      "name": "Hackney Flea Market Ltd"
+    },
+    {
+      "id": "org:walthamstowFlea",
+      "name": "Hackney Flea Market Ltd"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:hackneyFlea",
+      "name": null,
+      "address": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "borough": null
+    },
+    {
+      "id": "venue:bigSouthLondonFlea",
+      "name": null,
+      "address": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "borough": null
+    },
+    {
+      "id": "venue:peckhamSalvageYard",
+      "name": null,
+      "address": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "borough": null
+    },
+    {
+      "id": "venue:drumshedsFlea",
+      "name": null,
+      "address": "Drumsheds, 6 Glover Drive, London N18 3HF",
+      "borough": null
+    },
+    {
+      "id": "venue:underFlyoverFlea",
+      "name": null,
+      "address": "Hammersmith Flyover, London W6 9PJ",
+      "borough": null
+    },
+    {
+      "id": "venue:walthamstowFlea",
+      "name": null,
+      "address": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "venueId": "venue:hackneyFlea",
+      "organiserId": "org:hackneyFlea"
+    },
+    {
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "venueId": "venue:bigSouthLondonFlea",
+      "organiserId": "org:bigSouthLondonFlea"
+    },
+    {
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "venueId": "venue:peckhamSalvageYard",
+      "organiserId": "org:peckhamSalvageYard"
+    },
+    {
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "venueId": "venue:drumshedsFlea",
+      "organiserId": "org:drumshedsFlea"
+    },
+    {
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "venueId": "venue:underFlyoverFlea",
+      "organiserId": "org:underFlyoverFlea"
+    },
+    {
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "venueId": "venue:walthamstowFlea",
+      "organiserId": "org:walthamstowFlea"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:hackneyFlea:archive-dates:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-admission:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-hours-2027-01-09:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "10:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-venue:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-public:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-borough:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hackneyFlea:archive-historic-venue-hours:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "prior-year",
+        "dates": []
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "year": 2021,
+          "market": "Hackney Flea",
+          "hours": "11:00–18:00"
+        }
+      ],
+      "normalizedValue": {
+        "year": 2021,
+        "hours": "11:00–18:00"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://www.abneypublichall.com/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-dates:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-admission:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        {}
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-hours-2027-01-16:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "10:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-venue:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        {
+          "location": "Peckham cultural quarter"
+        }
+      ],
+      "normalizedValue": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://www.copelandpark.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-public:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-borough:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bigSouthLondonFlea:archive-ticket-rate-limit:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        {}
+      ],
+      "normalizedValue": "429",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-1984116401568"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-jan-overlap:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "disputed-extra-date",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        "Jan 16–17 envelope conflicts with separately ticketed Jan 16 Big South London Flea; April 11 and October 24 single dates."
+      ],
+      "normalizedValue": "2027-01-16",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-dates:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        "17 Jan 2027, 10–17, £2 visitor admission, Unit 8, 133 Copeland Road SE15 3SN.",
+        "11 Apr 2027, 10–17, £2 visitor admission, same address.",
+        "24 Oct 2027, 10–17, £2 visitor admission, same address."
+      ],
+      "normalizedValue": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-admission:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "17 Jan 2027, 10–17, £2 visitor admission, Unit 8, 133 Copeland Road SE15 3SN.",
+        "11 Apr 2027, 10–17, £2 visitor admission, same address.",
+        "24 Oct 2027, 10–17, £2 visitor admission, same address."
+      ],
+      "normalizedValue": {
+        "amountGBP": 2
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-hours-2027-01-17:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        "17 Jan 2027, 10–17, £2 visitor admission, Unit 8, 133 Copeland Road SE15 3SN.",
+        "11 Apr 2027, 10–17, £2 visitor admission, same address.",
+        "24 Oct 2027, 10–17, £2 visitor admission, same address."
+      ],
+      "normalizedValue": "10:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-venue:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        "17 Jan 2027, 10–17, £2 visitor admission, Unit 8, 133 Copeland Road SE15 3SN.",
+        "11 Apr 2027, 10–17, £2 visitor admission, same address.",
+        "24 Oct 2027, 10–17, £2 visitor admission, same address."
+      ],
+      "normalizedValue": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-public:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-borough:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:peckhamSalvageYard:archive-ticket-rate-limit:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        {}
+      ],
+      "normalizedValue": "429",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-dates:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": [
+        "2027-06-06",
+        "2027-09-26"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-admission:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-hours-2027-06-06:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "10:00–16:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-venue:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        {
+          "venue": "Meridian Water N18 3HF",
+          "entrance": "Meridian Way",
+          "taxiAccess": "Glover Drive"
+        }
+      ],
+      "normalizedValue": "Drumsheds, 6 Glover Drive, London N18 3HF",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://drumshedslondon.com/location/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-public:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-borough:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:drumshedsFlea:archive-directions:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "venue": "Meridian Water N18 3HF",
+          "entrance": "Meridian Way",
+          "taxiAccess": "Glover Drive"
+        }
+      ],
+      "normalizedValue": "Meridian Way entrance; Glover Drive taxi access",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://drumshedslondon.com/location/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-dates:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-admission:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-hours-2027-05-01:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "10:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-venue:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Hammersmith Flyover, London W6 9PJ",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-public:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-borough:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:underFlyoverFlea:archive-precise-address-lead:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "date": "2027-05-01",
+          "venue": "Sussex Place Car Park W6 9PJ",
+          "hours": "10:00–17:00"
+        }
+      ],
+      "normalizedValue": "Sussex Place Car Park W6 9PJ",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005386371621?aff=ebdssbdestsearch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-dates:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": [
+        "2027-07-18",
+        "2027-10-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-admission:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-hours-2027-07-18:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-venue:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        },
+        {
+          "venue": "1 Priestley Way London E17 6AL"
+        }
+      ],
+      "normalizedValue": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://bigpennysocial.co.uk/faqs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-public:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": "Public visitor market; visitor ticket links",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:walthamstowFlea:archive-borough:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "hackney": {
+            "dates": [
+              "2027-01-09",
+              "2027-01-10",
+              "2027-02-13",
+              "2027-02-14",
+              "2027-03-13",
+              "2027-03-14",
+              "2027-04-03",
+              "2027-04-04",
+              "2027-05-08",
+              "2027-05-09",
+              "2027-06-12",
+              "2027-06-13",
+              "2027-07-10",
+              "2027-07-11",
+              "2027-08-28",
+              "2027-08-29",
+              "2027-09-11",
+              "2027-09-12",
+              "2027-10-16",
+              "2027-10-17",
+              "2027-11-27",
+              "2027-11-28"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "73a Stoke Newington Church Street N16 0AS"
+          },
+          "bigSouth": {
+            "dates": [
+              "2027-01-16",
+              "2027-04-10",
+              "2027-10-23"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Unit 8, Copeland Park, 133 Copeland Road SE15 3SN"
+          },
+          "peckham": {
+            "dates": [
+              "2027-01-16",
+              "2027-01-17",
+              "2027-04-11",
+              "2027-10-24"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "same Unit 8"
+          },
+          "drumsheds": {
+            "dates": [
+              "2027-06-06",
+              "2027-09-26"
+            ],
+            "hours": "10:00–16:00",
+            "venue": "6 Glover Drive N18 3HF"
+          },
+          "flyover": {
+            "dates": [
+              "2027-05-01",
+              "2027-06-19",
+              "2027-08-07",
+              "2027-09-18"
+            ],
+            "hours": "10:00–17:00",
+            "venue": "Hammersmith W6 9PJ"
+          },
+          "walthamstow": {
+            "dates": [
+              "2027-07-18",
+              "2027-10-03"
+            ],
+            "hours": "11:00–17:00",
+            "venue": "Big Penny Social 1 Priestley Way E17 6AL"
+          },
+          "giant": {
+            "dates": [
+              "2027-01-03",
+              "2027-02-07"
+            ],
+            "rawJan": "10:00 am - 5:00 am",
+            "rawMarch": "Mar 7, 2027 - Feb 7, 2027",
+            "venue": "Queen Elizabeth Olympic Park E15 2GZ"
+          },
+          "eligibility": "Public visitor markets; visitor ticket links, general accessibility details"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://hackneyfleamarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:hackneyFlea:archive-dates:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:hackneyFlea:archive-dates:v1"
+      ],
+      "rationale": "22 explicit dates; historical 2021 venue hours not applied.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hackneyFlea:archive-admission:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hackneyFlea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hackneyFlea:archive-hours-2027-01-09:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:hackneyFlea:archive-hours-2027-01-09:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hackneyFlea:archive-venue:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "status": "selected",
+      "claimIds": [
+        "claim:hackneyFlea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hackneyFlea:archive-public:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:hackneyFlea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hackneyFlea:archive-borough:v1",
+      "candidateKey": "hackney-flea",
+      "productionId": "hackneyFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-03-13",
+          "2027-03-14",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-12",
+          "2027-06-13",
+          "2027-07-10",
+          "2027-07-11",
+          "2027-08-28",
+          "2027-08-29",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-10-16",
+          "2027-10-17",
+          "2027-11-27",
+          "2027-11-28"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hackneyFlea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-dates:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-dates:v1"
+      ],
+      "rationale": "Three explicit Big South dates; no second named entry on Jan16 until programme overlap clarified.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-admission:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-hours-2027-01-16:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-hours-2027-01-16:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-venue:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "status": "selected",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-public:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bigSouthLondonFlea:archive-borough:v1",
+      "candidateKey": "big-south-london-flea",
+      "productionId": "bigSouthLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16",
+          "2027-04-10",
+          "2027-10-23"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:bigSouthLondonFlea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-dates:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-dates:v1",
+        "claim:peckhamSalvageYard:archive-jan-overlap:v1"
+      ],
+      "rationale": "Later separate dated ticket records support three dates; 16 January overlaps Big South and is not added.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-admission:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 2
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-hours-2027-01-17:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-hours-2027-01-17:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-venue:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "status": "selected",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-public:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:peckhamSalvageYard:archive-borough:v1",
+      "candidateKey": "peckham-salvage-yard",
+      "productionId": "peckhamSalvageYard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:peckhamSalvageYard:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-dates:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-06-06",
+        "2027-09-26"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-dates:v1"
+      ],
+      "rationale": "Both explicitly published editions.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-admission:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-hours-2027-06-06:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–16:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-hours-2027-06-06:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-venue:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Drumsheds, 6 Glover Drive, London N18 3HF",
+      "status": "selected",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-public:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:drumshedsFlea:archive-borough:v1",
+      "candidateKey": "drumsheds-flea",
+      "productionId": "drumshedsFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06",
+          "2027-09-26"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:drumshedsFlea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-dates:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-dates:v1"
+      ],
+      "rationale": "Four dates. Precise Sussex Place Car Park lead retained for recheck, not used as verified address.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-admission:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-hours-2027-05-01:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-hours-2027-05-01:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-venue:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Hammersmith Flyover, London W6 9PJ",
+      "status": "selected",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-public:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:underFlyoverFlea:archive-borough:v1",
+      "candidateKey": "under-the-flyover-flea",
+      "productionId": "underFlyoverFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-01",
+          "2027-06-19",
+          "2027-08-07",
+          "2027-09-18"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:underFlyoverFlea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-dates:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-07-18",
+        "2027-10-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-dates:v1"
+      ],
+      "rationale": "Two explicit editions; venue corroborates address.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-admission:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-hours-2027-07-18:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-hours-2027-07-18:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-venue:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+      "status": "selected",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-public:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor market; visitor ticket links",
+      "status": "selected",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowFlea:archive-borough:v1",
+      "candidateKey": "walthamstow-flea",
+      "productionId": "walthamstowFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-07-18",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:walthamstowFlea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
