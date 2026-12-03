@@ -16,7 +16,8 @@ describe("Maida Hill and Kingston 2027",()=>{
     expect(entries[0]).toMatchObject({time,location:"Ancient Market Place, Kingston upon Thames KT1 1JS"});
     expect(entries[0]).not.toHaveProperty("scheduleStatus");
   });
-  test("New Year's Day remains withheld",()=>{
-    expect(find("2027-01-01","Kingston Christmas Market")).toEqual([]);
+  test("New Year's Day gift-stall hours now corroborated by BID",()=>{
+    expect(find("2027-01-01","Kingston Christmas Market")).toHaveLength(1);
+    expect(find("2027-01-01","Kingston Christmas Market")[0].time).toBe("10:00–20:00");
   });
 });
