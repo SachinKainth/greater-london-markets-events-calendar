@@ -422,7 +422,7 @@ describe("getEventsForDate", () => {
     expect(get("2027-03-18").find(event => event.name === "CADA Art & Antiques Fair").time).toBe("12:00–20:00");
     expect(get("2027-05-15").some(event => event.name === "London Coffee Festival")).toBe(true);
     expect(get("2027-05-30").some(event => event.name === "Kensington Antiques Fair")).toBe(true);
-    expect(get("2027-06-23").find(event => event.name === "The Treasure House Fair").time).toBe("11:00–21:00");
+    expect(get("2027-06-23").find(event => event.name === "The Treasure House Fair — Preview Day").time).toBe("11:00–21:00");
     expect(get("2027-09-26").some(event => event.name === "British Art Fair")).toBe(true);
     expect(get("2027-11-07").some(event => event.name === "Spirit of Christmas Fair")).toBe(true);
     expect(get("2027-11-27").find(event => event.name === "Local Makers Market").time).toBeUndefined();
