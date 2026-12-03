@@ -1,0 +1,5881 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical field attribution, not fresh verification. Selected values reconstruct existing decisions. Missing geographic/access/price details remain explicit gaps.",
+  "batch": "2027-weekly-market-batch-three-2026-12-02",
+  "sources": [
+    {
+      "id": "source:https://www.braymarkets.co.uk/western-international-sunday-market",
+      "url": "https://www.braymarkets.co.uk/western-international-sunday-market",
+      "publisher": "Bray Markets",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "publisher": "Bray Markets",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.sabaparking.co.uk/en/car-park/hounslow-west-station-car-park-tfl",
+      "url": "https://www.sabaparking.co.uk/en/car-park/hounslow-west-station-car-park-tfl",
+      "publisher": "Saba Parking",
+      "type": "parking operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.vennstreetmarket.co.uk/",
+      "url": "https://www.vennstreetmarket.co.uk/",
+      "publisher": "Venn Street Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.vennstreetmarket.co.uk/street-food/",
+      "url": "https://www.vennstreetmarket.co.uk/street-food/",
+      "publisher": "Venn Street Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading",
+      "url": "https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading",
+      "publisher": "Lambeth Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://victoriaparkmarket.com/",
+      "url": "https://victoriaparkmarket.com/",
+      "publisher": "Victoria Park Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://woodstreetindoormarket.co.uk/visit.html",
+      "url": "https://woodstreetindoormarket.co.uk/visit.html",
+      "publisher": "Wood Street Indoor Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "publisher": "Croydon Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1",
+      "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1",
+      "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "publisher": "Islington Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.lowermarshmarket.com/visit",
+      "url": "https://www.lowermarshmarket.com/visit",
+      "publisher": "Lower Marsh Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.sjp.org.uk/whats-on/street-food-market/",
+      "url": "https://www.sjp.org.uk/whats-on/street-food-market/",
+      "publisher": "St James's Church",
+      "type": "venue/organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://shepherdsbushmarket.org/visiting/",
+      "url": "https://shepherdsbushmarket.org/visiting/",
+      "publisher": "Shepherd's Bush Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://ryelanemarket.com/visit",
+      "url": "https://ryelanemarket.com/visit",
+      "publisher": "Rye Lane Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "url": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "publisher": "Lewisham Council",
+      "type": "council",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [
+    {
+      "id": "venue:westernInternationalSundayMarket",
+      "name": null,
+      "address": "Hayes Road, Southall UB2 5XJ",
+      "borough": null
+    },
+    {
+      "id": "venue:hounslowWestMarketCarBoot",
+      "name": null,
+      "address": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "borough": null
+    },
+    {
+      "id": "venue:vennStreetMarket",
+      "name": null,
+      "address": "Venn Street, Clapham Common, London SW4",
+      "borough": null
+    },
+    {
+      "id": "venue:victoriaParkMarket",
+      "name": null,
+      "address": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "borough": null
+    },
+    {
+      "id": "venue:woodStreetIndoorMarket",
+      "name": null,
+      "address": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "borough": null
+    },
+    {
+      "id": "venue:surreyStreetMarket",
+      "name": null,
+      "address": "Surrey Street, Croydon",
+      "borough": null
+    },
+    {
+      "id": "venue:tachbrookStreetMarket",
+      "name": null,
+      "address": "Tachbrook Street, Pimlico, London SW1",
+      "borough": null
+    },
+    {
+      "id": "venue:struttonGroundMarket",
+      "name": null,
+      "address": "Strutton Ground, Westminster, London SW1",
+      "borough": null
+    },
+    {
+      "id": "venue:whitecrossStreetMarket",
+      "name": null,
+      "address": "Whitecross Street between Old Street and Fortune Street, London",
+      "borough": null
+    },
+    {
+      "id": "venue:lowerMarshMarket",
+      "name": null,
+      "address": "Lower Marsh, Waterloo, London SE1 7RG",
+      "borough": null
+    },
+    {
+      "id": "venue:stJamesStreetFoodMarket",
+      "name": null,
+      "address": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "borough": null
+    },
+    {
+      "id": "venue:shepherdsBushMarket",
+      "name": null,
+      "address": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "borough": null
+    },
+    {
+      "id": "venue:ryeLaneIndoorMarket",
+      "name": null,
+      "address": "48 Rye Lane, Peckham, London SE15 5BY",
+      "borough": null
+    },
+    {
+      "id": "venue:telegraphHillMarket",
+      "name": null,
+      "address": "Telegraph Hill Lower Park, Arbuthnot Road and Erlanger Road entrance, London SE14 5LS",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "venueId": "venue:westernInternationalSundayMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "venueId": "venue:hounslowWestMarketCarBoot",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "venueId": "venue:vennStreetMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "venueId": "venue:victoriaParkMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "venueId": "venue:woodStreetIndoorMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "venueId": "venue:surreyStreetMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "venueId": "venue:tachbrookStreetMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "venueId": "venue:struttonGroundMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "venueId": "venue:whitecrossStreetMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "venueId": "venue:lowerMarshMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "venueId": "venue:stJamesStreetFoodMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "venueId": "venue:shepherdsBushMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "venueId": "venue:ryeLaneIndoorMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "venueId": "venue:telegraphHillMarket",
+      "organiserId": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:western-international-sunday:recurrence:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            0
+          ],
+          "08:30",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/0/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:western-international-sunday:hours:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            0
+          ],
+          "08:30",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/0/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:western-international-sunday:venue:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Hayes Road, Southall UB2 5XJ",
+      "normalizedValue": "Hayes Road, Southall UB2 5XJ",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:western-international-sunday:borough-lead:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Hounslow (Southall postal locality; borough verify)",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/313/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:western-international-sunday:admission:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:western-international-sunday:exceptions:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "£65 stall fee, not visitor charge; free Sunday parking.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/0/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:recurrence:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            0,
+            6
+          ],
+          "06:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "06:00",
+          "closes": "15:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/1/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:hours:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            0,
+            6
+          ],
+          "06:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "06:00",
+          "closes": "15:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/1/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:venue:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "normalizedValue": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:borough-lead:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Hounslow",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/120/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:admission:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:additional-14:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Postcode not independently checked; no postcode displayed.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/14/facts",
+          "sourceIds": [
+            "source:https://www.sabaparking.co.uk/en/car-park/hounslow-west-station-car-park-tfl"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hounslow-west-market-boot:exceptions:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Combined market and car boot; operator gives TW3 3DH, parking operator timed out; omit postcode until verified. £16/£11 trader fees, not visitor admission.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/1/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:recurrence:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            6
+          ],
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/2/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:hours:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            6
+          ],
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/2/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:venue:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Venn Street, Clapham Common, London SW4",
+      "normalizedValue": "Venn Street, Clapham Common, London SW4",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:borough-lead:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Lambeth",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/297/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:admission:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:additional-15:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Saturday trading explicitly confirmed.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/15/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/street-food/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:additional-16:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Lists Venn Street on Saturdays.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/16/facts",
+          "sourceIds": [
+            "source:https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:venn-street:exceptions:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Saturday confirmed on operator's street-food page and council index.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/2/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:recurrence:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            0
+          ],
+          "10:00",
+          "16:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/3/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:hours:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            0
+          ],
+          "10:00",
+          "16:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/3/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:venue:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "normalizedValue": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:borough-lead:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Tower Hamlets",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/299/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:admission:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:victoria-park:exceptions:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Nearest postcode, not a numbered address.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/3/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:recurrence:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/4/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:hours:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "10:00",
+          "17:30"
+        ]
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/4/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:venue:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "normalizedValue": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:borough-lead:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Waltham Forest",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/321/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:admission:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wood-street-indoor:exceptions:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Individual traders vary; holiday dates on page refer to 2026/27 calendar weekdays, not next Christmas.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/4/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:recurrence:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "06:00",
+          "18:00"
+        ],
+        [
+          [
+            0
+          ],
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:30",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/5/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:hours:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "06:00",
+          "18:00"
+        ],
+        [
+          [
+            0
+          ],
+          "10:30",
+          "17:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:30",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/5/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:venue:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Surrey Street, Croydon",
+      "normalizedValue": "Surrey Street, Croydon",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:borough-lead:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Croydon",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/281/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:admission:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surrey-street:exceptions:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Sunday programme confirmed by council; omit malformed postcode on source.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/5/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:recurrence:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/6/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:hours:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/6/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:venue:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Tachbrook Street, Pimlico, London SW1",
+      "normalizedValue": "Tachbrook Street, Pimlico, London SW1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:borough-lead:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Westminster",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/283/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:admission:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:tachbrook:exceptions:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "General mixed street market.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/6/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:recurrence:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/7/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:hours:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/7/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:venue:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Strutton Ground, Westminster, London SW1",
+      "normalizedValue": "Strutton Ground, Westminster, London SW1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:borough-lead:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Westminster",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/279/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:admission:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:strutton-ground:exceptions:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Mixed market, lunchtime popular.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/7/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:recurrence:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          "11:00",
+          "14:00"
+        ],
+        [
+          [
+            5
+          ],
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/8/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:hours:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4
+          ],
+          "11:00",
+          "14:00"
+        ],
+        [
+          [
+            5
+          ],
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/8/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:venue:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Whitecross Street between Old Street and Fortune Street, London",
+      "normalizedValue": "Whitecross Street between Old Street and Fortune Street, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:borough-lead:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Islington",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/316/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:admission:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:whitecross:exceptions:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Friday hours differ from Monday–Thursday.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/8/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:recurrence:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/9/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:hours:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/9/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:venue:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Lower Marsh, Waterloo, London SE1 7RG",
+      "normalizedValue": "Lower Marsh, Waterloo, London SE1 7RG",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:borough-lead:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Lambeth",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/194/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:admission:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:lower-marsh:exceptions:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Festive notice says reopen 4 January, consistent with 2027 Monday; no year specified. Do not extrapolate next festive shutdown.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/9/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:recurrence:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/10/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:hours:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "11:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/10/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:venue:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "normalizedValue": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:borough-lead:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Westminster",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/271/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:admission:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:st-james-street-food:exceptions:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Run with StreetFoodish, vendors rotate.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/10/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:recurrence:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/11/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:hours:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "09:00",
+          "18:00"
+        ]
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/11/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:venue:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "normalizedValue": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:borough-lead:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Hammersmith and Fulham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/257/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:admission:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:shepherds-bush:exceptions:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Generally closed bank holidays, exceptions announced on social channels. Withhold all eight 2027 bank holidays as normal schedule exceptions.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/11/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:recurrence:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "09:30",
+          "20:00"
+        ],
+        [
+          [
+            0
+          ],
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "11:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "2": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "3": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "4": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "5": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "6": {
+          "opens": "09:30",
+          "closes": "20:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/12/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:hours:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "09:30",
+          "20:00"
+        ],
+        [
+          [
+            0
+          ],
+          "11:00",
+          "17:00"
+        ]
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "11:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "2": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "3": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "4": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "5": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "6": {
+          "opens": "09:30",
+          "closes": "20:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/12/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:venue:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "48 Rye Lane, Peckham, London SE15 5BY",
+      "normalizedValue": "48 Rye Lane, Peckham, London SE15 5BY",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:borough-lead:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Southwark",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/252/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:admission:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rye-lane-indoor:exceptions:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Indoor market, separate from other Peckham markets.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/12/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:recurrence:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        [
+          [
+            6
+          ],
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/13/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:hours:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          [
+            6
+          ],
+          "10:00",
+          "15:00"
+        ]
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/13/rule",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:venue:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Telegraph Hill Lower Park, Arbuthnot Road and Erlanger Road entrance, London SE14 5LS",
+      "normalizedValue": "Telegraph Hill Lower Park, Arbuthnot Road and Erlanger Road entrance, London SE14 5LS",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:borough-lead:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": "Lewisham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/284/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:admission:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:telegraph-hill:exceptions:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Council lists privately operated weekly farmers market.",
+      "normalizedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/decisions/13/notes",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:western-international-sunday:recurrence:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:western-international-sunday:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. £65 stall fee, not visitor charge; free Sunday parking.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:western-international-sunday:hours:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "08:30",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:western-international-sunday:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. £65 stall fee, not visitor charge; free Sunday parking.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:western-international-sunday:venue:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Hayes Road, Southall UB2 5XJ",
+      "status": "selected",
+      "claimIds": [
+        "claim:western-international-sunday:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:western-international-sunday:borough:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:western-international-sunday:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:western-international-sunday:admission:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:western-international-sunday:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:western-international-sunday:exceptions:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:western-international-sunday:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:recurrence:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "06:00",
+          "closes": "15:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Combined market and car boot; operator gives TW3 3DH, parking operator timed out; omit postcode until verified. £16/£11 trader fees, not visitor admission.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:hours:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "06:00",
+          "closes": "15:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Combined market and car boot; operator gives TW3 3DH, parking operator timed out; omit postcode until verified. £16/£11 trader fees, not visitor admission.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:venue:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "status": "selected",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:borough:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:admission:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslow-west-market-boot:exceptions:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:hounslow-west-market-boot:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:recurrence:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:venn-street:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Saturday confirmed on operator's street-food page and council index.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:hours:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:venn-street:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Saturday confirmed on operator's street-food page and council index.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:venue:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Venn Street, Clapham Common, London SW4",
+      "status": "selected",
+      "claimIds": [
+        "claim:venn-street:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:borough:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:venn-street:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:admission:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:venn-street:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:venn-street:exceptions:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:venn-street:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:recurrence:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:victoria-park:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Nearest postcode, not a numbered address.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:hours:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:victoria-park:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Nearest postcode, not a numbered address.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:venue:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "status": "selected",
+      "claimIds": [
+        "claim:victoria-park:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:borough:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:victoria-park:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:admission:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:victoria-park:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoria-park:exceptions:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:victoria-park:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:recurrence:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wood-street-indoor:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Individual traders vary; holiday dates on page refer to 2026/27 calendar weekdays, not next Christmas.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:hours:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wood-street-indoor:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Individual traders vary; holiday dates on page refer to 2026/27 calendar weekdays, not next Christmas.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:venue:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "status": "selected",
+      "claimIds": [
+        "claim:wood-street-indoor:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:borough:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wood-street-indoor:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:admission:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wood-street-indoor:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wood-street-indoor:exceptions:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:wood-street-indoor:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:recurrence:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:30",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surrey-street:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Sunday programme confirmed by council; omit malformed postcode on source.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:hours:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:30",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "06:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "06:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surrey-street:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Sunday programme confirmed by council; omit malformed postcode on source.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:venue:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Surrey Street, Croydon",
+      "status": "selected",
+      "claimIds": [
+        "claim:surrey-street:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:borough:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surrey-street:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:admission:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surrey-street:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surrey-street:exceptions:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:surrey-street:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:recurrence:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:tachbrook:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. General mixed street market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:hours:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:tachbrook:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. General mixed street market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:venue:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Tachbrook Street, Pimlico, London SW1",
+      "status": "selected",
+      "claimIds": [
+        "claim:tachbrook:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:borough:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:tachbrook:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:admission:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:tachbrook:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrook:exceptions:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:tachbrook:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:recurrence:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:strutton-ground:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Mixed market, lunchtime popular.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:hours:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:strutton-ground:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Mixed market, lunchtime popular.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:venue:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Strutton Ground, Westminster, London SW1",
+      "status": "selected",
+      "claimIds": [
+        "claim:strutton-ground:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:borough:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:strutton-ground:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:admission:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:strutton-ground:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:strutton-ground:exceptions:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:strutton-ground:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:recurrence:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:whitecross:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Friday hours differ from Monday–Thursday.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:hours:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "14:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:whitecross:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Friday hours differ from Monday–Thursday.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:venue:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Whitecross Street between Old Street and Fortune Street, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:whitecross:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:borough:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:whitecross:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:admission:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:whitecross:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecross:exceptions:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:whitecross:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:recurrence:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lower-marsh:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Festive notice says reopen 4 January, consistent with 2027 Monday; no year specified. Do not extrapolate next festive shutdown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:hours:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lower-marsh:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Festive notice says reopen 4 January, consistent with 2027 Monday; no year specified. Do not extrapolate next festive shutdown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:venue:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Lower Marsh, Waterloo, London SE1 7RG",
+      "status": "selected",
+      "claimIds": [
+        "claim:lower-marsh:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:borough:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:lower-marsh:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:admission:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:lower-marsh:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lower-marsh:exceptions:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:lower-marsh:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:recurrence:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:st-james-street-food:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Run with StreetFoodish, vendors rotate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:hours:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "2": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "3": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "4": {
+          "opens": "11:00",
+          "closes": "15:00"
+        },
+        "5": {
+          "opens": "11:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:st-james-street-food:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Run with StreetFoodish, vendors rotate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:venue:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "status": "selected",
+      "claimIds": [
+        "claim:st-james-street-food:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:borough:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:st-james-street-food:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:admission:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:st-james-street-food:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:st-james-street-food:exceptions:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:st-james-street-food:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:recurrence:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:shepherds-bush:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Generally closed bank holidays, exceptions announced on social channels. Withhold all eight 2027 bank holidays as normal schedule exceptions.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:hours:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:shepherds-bush:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Generally closed bank holidays, exceptions announced on social channels. Withhold all eight 2027 bank holidays as normal schedule exceptions.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:venue:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "status": "selected",
+      "claimIds": [
+        "claim:shepherds-bush:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:borough:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:shepherds-bush:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:admission:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:shepherds-bush:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherds-bush:exceptions:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:shepherds-bush:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:recurrence:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "11:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "2": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "3": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "4": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "5": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "6": {
+          "opens": "09:30",
+          "closes": "20:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:rye-lane-indoor:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Indoor market, separate from other Peckham markets.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:hours:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "11:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "2": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "3": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "4": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "5": {
+          "opens": "09:30",
+          "closes": "20:00"
+        },
+        "6": {
+          "opens": "09:30",
+          "closes": "20:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:rye-lane-indoor:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Indoor market, separate from other Peckham markets.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:venue:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "48 Rye Lane, Peckham, London SE15 5BY",
+      "status": "selected",
+      "claimIds": [
+        "claim:rye-lane-indoor:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:borough:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rye-lane-indoor:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:admission:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rye-lane-indoor:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rye-lane-indoor:exceptions:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:rye-lane-indoor:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:recurrence:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:telegraph-hill:recurrence:v1"
+      ],
+      "rationale": "Reconstructed recorded weekday pattern against frozen production rule; not individual confirmed 2027 dates. Council lists privately operated weekly farmers market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:hours:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:telegraph-hill:hours:v1"
+      ],
+      "rationale": "Recorded selected normal hours; approximate or tier-specific restrictions preserved. Council lists privately operated weekly farmers market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:venue:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Telegraph Hill Lower Park, Arbuthnot Road and Erlanger Road entrance, London SE14 5LS",
+      "status": "selected",
+      "claimIds": [
+        "claim:telegraph-hill:venue:v1"
+      ],
+      "rationale": "Historical source location; compare with display wording, not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:borough:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:telegraph-hill:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label preserved; precise borough source attribution not yet established.",
+      "nextReview": "Review borough evidence where material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:admission:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:telegraph-hill:admission:v1"
+      ],
+      "rationale": "Visitor tariff not established; pitch fees and parking not admission.",
+      "nextReview": "Check visitor charge if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraph-hill:exceptions:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:telegraph-hill:exceptions:v1"
+      ],
+      "rationale": "Recorded exclusions preserve source policy or conservative publication limits; do not assert all excluded days as confirmed closures.",
+      "nextReview": "Check applicable holiday and seasonal exceptions.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
