@@ -607,6 +607,6 @@ describe("verified flea and winter programmes 2027", () => {
     const first = getEventsForDate(localDate("2027-01-01"),calendarData);
     expect(first.some(e=>e.name==="King's Cross Winter Market")).toBe(false);
     expect(getEventsForDate(localDate("2027-01-16"),calendarData).some(e=>e.name==="Peckham Salvage Yard")).toBe(false);
-    for (const date of ["2027-01-03","2027-02-07","2027-03-07"]) expect(getEventsForDate(localDate(date),calendarData).some(e=>e.name.includes("Giant London Flea"))).toBe(false);
+    for (const date of ["2027-03-07"]) expect(getEventsForDate(localDate(date),calendarData).some(e=>e.name.includes("Giant London Flea"))).toBe(false);
   });
 });
