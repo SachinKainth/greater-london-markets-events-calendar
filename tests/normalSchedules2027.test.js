@@ -2,6 +2,11 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "actonGeneralMarket": 184,
+  "canopyMarket": 154,
+  "canopyStreetFood": 104,
+  "sevenSistersMarket": 355,
+  "capitalCarbootSunday": 41,
   "stepneyCityFarmFarmersMarket": 51,
   "stokeNewingtonFarmersMarket": 51,
   "elephantPassageLatinAmericanMarket": 51,
@@ -150,6 +155,11 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "actonGeneralMarket": "Acton Market",
+  "canopyMarket": "Canopy Market — full market",
+  "canopyStreetFood": "Canopy Market — street food only",
+  "sevenSistersMarket": "Seven Sisters Market",
+  "capitalCarbootSunday": "Capital Carboot Sale — Sunday",
   "stepneyCityFarmFarmersMarket": "Stepney City Farm Farmers' Market",
   "stokeNewingtonFarmersMarket": "Stoke Newington Farmers' Market",
   "elephantPassageLatinAmericanMarket": "Elephant Passage Latin American Market",
@@ -490,7 +500,8 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Maltby Street Market").time).toBe("10:00–17:00");
     expect(find(date(2,7),"Maltby Street Market").time).toBe("11:00–16:00");
     expect(find(date(7,2),"Maltby Street Market")).toBeUndefined();
-    expect(find(date(2,6),"Seven Sisters Market")).toBeUndefined();
+    expect(find(date(2,6),"Seven Sisters Market").time).toBe("09:00–20:00");
+    expect(find(date(2,7),"Seven Sisters Market").time).toBe("10:00–16:00");
   });
   test("community markets: monthly patterns, incomplete seasonal dates and unknown hours", () => {
     const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);

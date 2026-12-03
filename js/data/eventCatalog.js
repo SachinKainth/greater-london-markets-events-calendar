@@ -452,5 +452,10 @@ export const eventCatalog = {
   stokeNewingtonFarmersMarket: {"name":"Stoke Newington Farmers' Market","location":"St Paul's Church, Stoke Newington, London N16 7UY","category":"markets","area":"london","class":"foodmarket","link":"https://growingcommunities.org/market"},
   elephantPassageLatinAmericanMarket: {"name":"Elephant Passage Latin American Market","location":"Liverpool Grove, Walworth, London SE17","category":"markets","area":"london","class":"foodmarket","link":"https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove"},
   southHarrowIndoorMarket: {"name":"South Harrow Indoor Market","location":"Northolt Road, South Harrow HA2 0EU","category":"markets","area":"london","class":"foodmarket","link":"https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market"},
-  boroughMarket: {"name":"Borough Market","location":"8 Southwark Street, London SE1 1TL","category":"markets","area":"london","class":"foodmarket","link":"https://boroughmarket.org.uk/visit-us/"}
+  boroughMarket: {"name":"Borough Market","location":"8 Southwark Street, London SE1 1TL","category":"markets","area":"london","class":"foodmarket","link":"https://boroughmarket.org.uk/visit-us/"},
+  actonGeneralMarket: {"name":"Acton Market","location":"The Mount, King Street, Acton, London W3 9NW","category":"markets","area":"london","class":"foodmarket","link":"https://www.actonmarket.co.uk/opening-times"},
+  canopyMarket: {"name":"Canopy Market — full market","location":"West Handyside Canopy, King's Cross, London N1C 4BH","category":"markets","area":"london","class":"makers","link":"https://canopymarket.co.uk/about/"},
+  canopyStreetFood: {"name":"Canopy Market — street food only","location":"West Handyside Canopy, King's Cross, London N1C 4BH","category":"markets","area":"london","class":"streetfood","link":"https://canopymarket.co.uk/about/"},
+  sevenSistersMarket: {"name":"Seven Sisters Market","location":"245–253 High Road, London N15 5BT","category":"markets","area":"london","class":"foodmarket","link":"https://sevensisters.market/visit-us/"},
+  capitalCarbootSunday: {"name":"Capital Carboot Sale — Sunday","location":"Pimlico Academy, Chichester Street entrance, Lupus Street, London SW1V 3AT","category":"markets","area":"london","class":"car","link":"https://www.capitalcarboot.com/"}
 };
