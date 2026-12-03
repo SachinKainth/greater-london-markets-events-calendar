@@ -273,7 +273,7 @@ describe("verified 2027 specialist fairs", () => {
   });
 
   test("unknown hours are not copied from another VIP edition", () => {
-    for (const [id,date,name,location,hours] of editions.filter(e=>e[0].startsWith("vipRecord") && e[4]===null)) {
+    for (const [,date,name] of editions.filter(e=>e[0].startsWith("vipRecord") && e[4]===null)) {
       expect(getEventsForDate(asDate(date),calendarData).find(e=>e.name===name)).not.toHaveProperty("time");
     }
   });
