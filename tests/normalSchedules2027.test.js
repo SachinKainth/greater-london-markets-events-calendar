@@ -15,7 +15,7 @@ const expected = {
   "actonGeneralMarket": 184,
   "canopyMarket": 154,
   "canopyStreetFood": 104,
-  "sevenSistersMarket": 355,
+  "sevenSistersMarket": 360,
   "capitalCarbootSunday": 41,
   "stepneyCityFarmFarmersMarket": 51,
   "stokeNewingtonFarmersMarket": 51,
@@ -559,6 +559,23 @@ describe("normal schedules: validation and independent publication assertions", 
   });
   test.each([null,{},[null],[{...rule,eventId:"missing"}],[rule,rule],[{...rule,days:{}}],[{...rule,days:[]}],[{...rule,days:{7:null}}],[{...rule,days:{6:{opens:"25:00",closes:"26:00"}}}],[{...rule,days:{6:{opens:"14:00",closes:"08:30"}}}],[{...rule,days:{6:{opens:"08:30",closes:"14:00",approximate:"yes"}}}],[{...rule,days:{6:{opens:8,closes:"14:00"}}}],[{...rule,days:{6:false}}],[{...rule,days:null}],[{...rule,from:"2027-02-30"}],[{...rule,until:"2028-01-01"}],[{...rule,from:"2027-04-01",until:"2027-02-01"}],[{...rule,ordinal:0}],[{...rule,ordinal:1.5}],[{...rule,ordinal:6}],[{...rule,exclude:{dates:["2027-02-30"]}}]].map(value=>[value]))("rejects malformed rules %#", value=> {
     expect(()=>getNormalScheduleEvents(date(2,6),data(value))).toThrow();
+  });
+  test("date-specific normal hours preserve status, scope and precedence", () => {
+    const scoped = {...rule, hoursByDate: {"2027-02-06": {opens:"10:00",closes:"16:00"}, "2027-02-13": null, "2027-02-07": {opens:"10:00",closes:"16:00"}}};
+    expect(getNormalScheduleEvents(date(2,6),data([scoped]))[0]).toMatchObject({time:"10:00–16:00",scheduleStatus:"normal"});
+    expect(getNormalScheduleEvents(date(2,13),data([scoped]))[0]).not.toHaveProperty("time");
+    expect(getNormalScheduleEvents(date(2,7),data([scoped]))).toEqual([]);
+    expect(getNormalScheduleEvents(date(2,6),data([{...scoped,exclude:{dates:["2027-02-06"]}}]))).toEqual([]);
+    const explicit={eventId:rule.eventId,date:"2027-02-06",overrides:{time:"09:00–13:00"}};
+    expect(getEventsForDate(date(2,6),data([scoped],[explicit]))[0].time).toBe("09:00–13:00");
+  });
+  test.each([null, [], 1, {"2027-02-30":null}, {"2028-01-01":null}, {"2027-02-06":{opens:"10:00",closes:"09:00"}}])("rejects invalid date-hour override %#", hoursByDate => {
+    expect(()=>getNormalScheduleEvents(date(2,6),data([{...rule,hoursByDate}]))).toThrow();
+  });
+  test.each(["2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30"])("Seven Sisters projected holiday %s", key => {
+    const events=getEventsForDate(new Date(key+"T12:00:00"),calendarData).filter(e=>e.name==="Seven Sisters Market");
+    expect(events).toHaveLength(1);
+    expect(events[0]).toMatchObject({time:"10:00–16:00",scheduleStatus:"normal"});
   });
   test("rejects overlap with legacy rule IDs", () => {
     expect(()=>getNormalScheduleEvents(date(2,6),{...data([rule]),weeklyEvents:[{eventId:rule.eventId}]})).toThrow();
