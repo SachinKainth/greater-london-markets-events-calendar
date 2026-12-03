@@ -4,6 +4,8 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 
 ## Status at 3 December 2026
 
+**Evidence qualification:** The counts below are recorded tracker dispositions, not a new independent certification of every previously published claim. Historical verification assertions without inspectable source material need audit under #48 and correction of material publication gaps before #59 closure; CI verifies code and consistency, not source truth.
+
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
@@ -11,16 +13,16 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Fully verified and integrated staged candidates | 286 (146 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
-| Partially integrated | 17 |
+| Partially integrated | 18 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 21 |
+| Held pending conflicting, insufficient or scope evidence | 20 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 11 (9 additional partial; all investigated; Local Makers correction merged in PR #107) |
-| Current explicit dated entries (after this PR) | 602 |
-| Current scheduled production IDs | 324 unique (161 normal rules; car boot and Maltby Street also have explicit dates) |
-| Additional explicit dated entries over original baseline (after this PR) | 508 |
+| Current explicit dated entries (after this PR) | 621 |
+| Current scheduled production IDs | 327 unique (161 normal rules; car boot and Maltby Street also have explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 527 |
 | Normal operating patterns (after this PR) | 161 |
 | Normal-pattern date matches (after this PR; not confirmed editions) | 24369 |
 
@@ -184,7 +186,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | hugglets-bearfest | Hugglets Winter BearFest / BLYTHE & friends | dated | 1 | Integrated — verified | huggletsBearFest; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | hyde-park-winter-wonderland | Hyde Park Winter Wonderland 2026/27 | dated | 3 | Integrated — verified | hydeParkWinterWonderland; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; PR #68; reconciled 2026-12-01 |
 | ☑ | ideal-home | Ideal Home Show | dated | 10 | Integrated — verified | idealHomeShow; [Consumer/collecting evidence](verification/2027-spring-consumer-collecting-shows-2026-12-03.json); 10 explicit dates proposed; merged PR #87; reconciled 2026-12-03 |
-| ☐ | imagine-southbank | Imagine family festival | dated | 11 | Held | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Source now readable; festival dates 10–20 February and mixed free/paid family sessions confirmed. Hold for scope and individual-session model; not a single market/fair/exhibition. |
+| ☐ | imagine-southbank | Imagine family festival | dated | 11 | Partially integrated | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Source now readable; festival dates 10–20 February and mixed free/paid family sessions confirmed. Hold for scope and individual-session model; not a single market/fair/exhibition.; imagineSouthbankStoryNook, imagineSouthbankChalkboard, imagineSouthbankFamilyTrail; [Imagine installations and primary rechecks](verification/2027-imagine-public-installations-2026-12-03.json): 19 named public activity occurrences across all 11 festival days, broader performance scope remains open; proposed in this PR |
 | ☑ | independent-ceramics-market-peckham | Independent Ceramics Market | dated | 5 | Integrated — verified | independentCeramicsPeckham; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 5 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | independent-schools-show-spring | Independent Schools Show Spring | dated | 1 | Integrated — verified | independentSchoolsShowSpring; [Independent event evidence](verification/2027-independent-spring-events-2026-12-03.json); 1 explicit dates proposed; merged PR #93; reconciled 2026-12-03 |
 | ☑ | inverness-street | Inverness Street Market | standing | 0 | Integrated — verified | invernessStreetMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
@@ -570,3 +572,7 @@ PR #111 merged at `7eeb9866fc905ca683cb5a00fa9ccb776b6cabfc` after CI 4710917465
 ## Book swap, evidence recovery and outstanding review queue — 3 December 2026
 
 PR #113 merged at `e1aaccbf39e8d6c44fdd8db415bb10ed2d48f01b` after CI 47111097573 passed. Reconcile conflicting #112 proposal with current main; preserve original PR evidence in commit `6291c47f94d8027196ce6a1cae9ffbba2013ef8d` without treating every historical assertion as freshly verified. [Book swap and reconciled rechecks](verification/2027-book-swap-reconciled-2026-12-03.json) records 12 actual retrievals/access limitations. Bookshop Crawl 13 February swap verified against organiser programme, organiser ticket and venue address; price conflict omitted. Collect hours and Future Icons private-view distinction independently corroborated, direct ticket page and PDF screenshots failed. Review queue `2027-first-pass-followup-queue.json` derives 38 pending staged and nine baseline rows, with owner proposals and explicit triggers, not blanket verification. Projected: 286 complete, 17 partial, 21 held; 602 explicit entries, 161 normal rules, 24,369 potential matches, 324 scheduled IDs. No 2026 or active-year change.
+
+## Imagine public installations and evidence rechecks — 3 December 2026
+
+PR #114 merged at `a9ac41a1741dc33a6940211b32c3ad26e767208e` after CI 47118604808 passed. [Imagine installations and primary rechecks](verification/2027-imagine-public-installations-2026-12-03.json) records 18 actual returned source observations/access outcomes, including the book swap and Acton, Ruislip, Borough, Canopy, Chalton, Maltby and HALI. Three Imagine public activities are individually advertised by Southbank Centre: Little Readers’ Story Nook 10–12 February (pop-up), Giant Chalkboard 12–20 February (interactive exhibition, last day closes 15:00), The Many: Family Trail 13–19 February (participatory AR art). Preserve approximate runtimes and separate age/participation conditions in evidence. No blanket festival or standalone performance listing. The 19 occurrences span all 11 festival days; candidate remains partial for broader scope. Projected recorded dispositions: 286 complete, 18 partial, 20 held; 621 explicit entries, 161 normal rules, 24,369 projected matches, 327 scheduled IDs. Earlier source retrieval assertions without independently accessible supporting evidence are not treated as fresh confirmation. No 2026 or active-year changes.
