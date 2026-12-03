@@ -6,7 +6,7 @@ test("manual reviews preserve exact legacy claim, observation, source and consul
  const claims=new Map(db.manifests.flatMap(m=>m.claims).map(c=>[c.id,c]));
  const obs=new Map(db.manifests.flatMap(m=>m.observations).map(o=>[o.id,o]));
  const rows=db.historicalReviews;
- expect(rows.length).toHaveLength(1103);
+ expect(rows).toHaveLength(1103);
  expect(new Set(rows.map(r=>r.legacyClaimId)).size).toBe(rows.length);
  for(const r of rows){const c=claims.get(r.legacyClaimId),o=obs.get(r.recordId);expect(c.field).toMatch(/^unclassified/);expect(c.origin.pointer).toBe(r.pointer);expect(c.recordId).toBe(r.recordId);expect(o.sourceId).toBe(r.sourceId);expect(o.consultation).toEqual(r.consultation);expect(r.statements.length).toBeGreaterThan(0);expect(r.statements.every(s=>s.disposition==="historical-statement-not-recertified")).toBe(true);}
  const a=completenessAudit(db);expect(a.unclassified.total).toBe(1103);expect(a.unclassified.reviewed).toBe(rows.length);expect(a.unclassified.needsNarrativeReview).toBe(0);expect(a.unclassified.atomicReconciliationNotAssessed).toBe(1103);expect(a.unclassified.compositeTopicRecords).toBeGreaterThan(0);expect(a.fullClaimLevelCompletion).toBe(false);
