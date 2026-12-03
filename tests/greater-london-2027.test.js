@@ -147,7 +147,9 @@ const expectedDatesByEventId = {
   londonCoinFair: ["2027-02-06","2027-04-03","2027-06-05","2027-09-04","2027-11-06"],
   londonComicMart: ["2027-01-31","2027-03-21","2027-05-09","2027-06-20","2027-08-08","2027-10-24","2027-12-05"],
   ageExchangeBookSale: ["2027-01-09","2027-02-06"],
-  vipRecordRussellSquare: ["2027-03-14"],
+  vipRecordRussellSquare: ["2027-03-14","2027-10-10"],
+  vipRecordVictoria: ["2027-01-30","2027-04-10","2027-09-04","2027-11-27"],
+  vipRecordWembley: ["2027-04-18"],
   judysMarylebone: ["2027-01-16","2027-04-17"],
   judysEastLondon: ["2027-01-17"],
   judysHampstead: ["2027-01-23"],
@@ -206,7 +208,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(535);
+    expect(calendarData.individualEvents).toHaveLength(541);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
