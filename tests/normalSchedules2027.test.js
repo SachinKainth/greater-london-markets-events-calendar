@@ -2,6 +2,7 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "portobelloRoadMarket": 103,
   "calthorpeFleaMarket": 12,
   "chingfordSaturdayMarket": 12,
   "westGreenMarket": 12,
@@ -144,6 +145,7 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "portobelloRoadMarket": "Portobello Road Market — full street market",
   "calthorpeFleaMarket": "Calthorpe's Flea Market",
   "chingfordSaturdayMarket": "North Chingford Village Market",
   "westGreenMarket": "West Green Market",
