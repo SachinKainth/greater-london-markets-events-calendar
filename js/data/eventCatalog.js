@@ -6,6 +6,8 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  spitalfieldsArtsMarket: {"name":"Spitalfields Arts Market","location":"Market Street, Spitalfields, London E1","area":"london","category":"art-markets","class":"art","link":"https://www.spitalfields.co.uk/spitalfields-arts-market/"},
+  guildhallPancakeRaces: {"name":"Guildhall Inter-Livery Pancake Races","location":"Guildhall Yard, London EC2V 5AE","time":"From 12:00","area":"london","category":"fairs","class":"fair","link":"https://onecitylondon.com/event/inter-livery-pancake-day-race/"},
   newGamePlus: {"name":"New Game Plus — London Games Festival","location":"Business Design Centre, 52 Upper Street, London N1 0QH","time":"10:00–18:00","area":"london","category":"exhibitions","class":"exhibition","link":"https://festival.games.london/new-game-plus"},
   maidaHillMarket: {"name":"Maida Hill Market","location":"Maida Hill Market Square, Fernhead Road, London W9","area":"london","category":"markets","class":"markets","link":"https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9"},
   barkingMarket: {"name":"Barking Market","location":"East Street, Barking, London","area":"london","category":"markets","class":"markets","link":"https://www.redbridge.gov.uk/discover/directory/barking-market/"},
