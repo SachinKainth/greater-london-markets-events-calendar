@@ -577,6 +577,17 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(events).toHaveLength(1);
     expect(events[0]).toMatchObject({time:"10:00–16:00",scheduleStatus:"normal"});
   });
+  test("24:00 is a same-day closing boundary only, not a new occurrence", () => {
+    const midnight = {...rule, days:{6:{opens:"08:00",closes:"24:00"}}};
+    expect(getNormalScheduleEvents(date(2,6),data([midnight]))[0]).toMatchObject({time:"08:00–24:00",scheduleStatus:"normal"});
+    expect(getNormalScheduleEvents(date(2,7),data([midnight]))).toEqual([]);
+    const override = {...rule,hoursByDate:{"2027-02-06":{opens:"10:00",closes:"24:00"}}};
+    expect(getNormalScheduleEvents(date(2,6),data([override]))[0].time).toBe("10:00–24:00");
+  });
+  test.each([{opens:"24:00",closes:"24:00"},{opens:"08:00",closes:"24:01"},{opens:"08:00",closes:"00:00"},{opens:"24:00",closes:"23:00"}])("rejects invalid midnight boundaries %#", hours => {
+    expect(()=>getNormalScheduleEvents(date(2,6),data([{...rule,days:{6:hours}}]))).toThrow();
+    expect(()=>getNormalScheduleEvents(date(2,6),data([{...rule,hoursByDate:{"2027-02-06":hours}}]))).toThrow();
+  });
   test("rejects overlap with legacy rule IDs", () => {
     expect(()=>getNormalScheduleEvents(date(2,6),{...data([rule]),weeklyEvents:[{eventId:rule.eventId}]})).toThrow();
   });

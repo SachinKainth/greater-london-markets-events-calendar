@@ -15,11 +15,11 @@ describe("Barking and Brixton conservative 2027 patterns",()=>{
     expect(entries).toHaveLength(1);
     expect(entries[0]).toMatchObject({time:"08:00–18:00",scheduleStatus:"normal"});
   });
-  test.each(["2027-02-02","2027-02-03","2027-02-04","2027-02-05","2027-02-06","2027-02-07"])("Brixton %s avoids asserting disputed close",key=>{
+  test.each(["2027-02-02","2027-02-03","2027-02-04","2027-02-05","2027-02-06","2027-02-07"])("Brixton %s uses operator-published market hours",key=>{
     const entries=find(key,"Brixton Village / Market Row");
     expect(entries).toHaveLength(1);
     expect(entries[0].scheduleStatus).toBe("normal");
-    expect(entries[0]).not.toHaveProperty("time");
+    expect(entries[0].time).toBe("08:00–24:00");
   });
   test.each(["2027-01-01","2027-12-25","2027-12-26"])("Brixton holiday %s withheld",key=>{
     expect(find(key,"Brixton Village / Market Row")).toEqual([]);

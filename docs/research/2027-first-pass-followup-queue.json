@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedDate": "2026-12-03",
-  "basedOnMain": "8bbd03e9b71ebb1d198e4ee820a2f73417b10e7d",
-  "status": "Working queue; merged #118 plus proposed Acton late-January projections; not blanket verification",
+  "basedOnMain": "2e36d76c349cf82a98205cfb62fb9d3ed99ac7a4",
+  "status": "Working queue; merged #119 plus proposed Brixton normal hours and programme triggers; not blanket verification",
   "purpose": "Derived from living tracker including proposed book-swap update. Retain all unresolved identities, exact blockers and proposed issue ownership for future review; do not treat historical retrieval assertions as new evidence. #48 canonical evidence migration remains deferred.",
   "counts": {
     "stagedOutstanding": 37,
@@ -42,19 +42,22 @@
       "key": "bfi-flare",
       "name": "BFI Flare: London LGBTQIA+ Film Festival",
       "status": "Held",
-      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 17–28 March 2027; Film festival period explicit; individual screenings/venues and public schedule not established in inspected page; no daily entries.",
+      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 17–28 March 2027; Film festival period explicit; individual screenings/venues and public schedule not established in inspected page; no daily entries.; [Current recheck](verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json): BFI official press index and press PDF headline confirm 17–28 March 2027, body has inconsistent 2026 year. PDF page image inspected: full programme launch 16 February 2027; no daily screening dates inferred.",
       "reviewOwnerIssue": "#49",
-      "reviewTrigger": "2027 public screening schedule and venue details",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "reviewTrigger": "Full programme launch 16 February 2027; verify individual eligible public sessions and venue.",
+      "sourceReviewThisPass": "See verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json; direct returned content distinguished from indexed results.",
+      "announcedReviewDates": [
+        "2027-02-16"
+      ]
     },
     {
       "key": "bfi-london-film-festival",
       "name": "BFI London Film Festival",
       "status": "Held",
-      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 6–17 October 2027; Dated 4 November 2026 announcement confirms 71st festival. Main festival index still lists 2026. Individual London screenings and venue/times not published; no daily entries.",
+      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 6–17 October 2027; Dated 4 November 2026 announcement confirms 71st festival. Main festival index still lists 2026. Individual London screenings and venue/times not published; no daily entries.; [Current recheck](verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json): BFI audience-award announcement explicitly confirms 6–17 October 2027; earlier third-party guide is stale; public programme still awaited.",
       "reviewOwnerIssue": "#49",
-      "reviewTrigger": "2027 public screening schedule",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "reviewTrigger": "2027 public programme and venue-specific sessions; no launch date verified.",
+      "sourceReviewThisPass": "See verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json; direct returned content distinguished from indexed results."
     },
     {
       "key": "borough-market",
@@ -78,10 +81,10 @@
       "key": "brixton-village-market-row",
       "name": "Brixton Village / Market Row",
       "status": "Partially integrated",
-      "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold.; brixtonVillageMarketRow; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): daily normal schedule, Monday 08–18; other days hours withheld due to closing conflict and midnight representation; proposed in this PR",
+      "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold.; brixtonVillageMarketRow; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): daily normal schedule, Monday 08–18; other days hours withheld due to closing conflict and midnight representation; proposed in this PR; [Current recheck](verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json): Operator's current visitor page and London's official visitor guide agree Mon 08–18, Tue–Sun 08–midnight; trader association says 23:30. Prefer operator hours for market-wide normal schedule, not individual stores. Preserve discrepancy and holiday holds.",
       "reviewOwnerIssue": "#40",
-      "reviewTrigger": "Resolve 23:30 versus midnight and unit-specific hours",
-      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
+      "reviewTrigger": "Check holiday openings and trader association 23:30 discrepancy; operator market hours now integrated.",
+      "sourceReviewThisPass": "See verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json; direct returned content distinguished from indexed results."
     },
     {
       "key": "canopy",
@@ -253,10 +256,14 @@
       "key": "open-house-festival",
       "name": "Open House Festival",
       "status": "Held",
-      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 11–19 September 2027; Stale title 2026 but body explicitly 2027, free building visits, applications open in 2027. Individual venues and opening days unknown.",
+      "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 11–19 September 2027; Stale title 2026 but body explicitly 2027, free building visits, applications open in 2027. Individual venues and opening days unknown.; [Current recheck](verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json): Organiser explicitly says programme will be published in early summer 2027, ticketed bookings mid-July; until then the programme site shows 2026. Preserve held status.",
       "reviewOwnerIssue": "#49",
-      "reviewTrigger": "2027 venue-specific public programme",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "reviewTrigger": "2027 programme early summer; ticketed bookings mid-July; verify building-specific opening dates.",
+      "sourceReviewThisPass": "See verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json; direct returned content distinguished from indexed results.",
+      "announcedReviewWindows": [
+        "early summer 2027",
+        "mid-July 2027"
+      ]
     },
     {
       "key": "other-art-fair",
