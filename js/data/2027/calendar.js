@@ -287,7 +287,8 @@ const individualEvents = [
   },
   {
     "date": "2027-01-02",
-    "eventId": "kingstonChristmasMarket"
+    "eventId": "kingstonChristmasMarket",
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–20:00"}
   },
   {
     "date": "2027-01-02",
@@ -338,7 +339,8 @@ const individualEvents = [
   },
   {
     "date": "2027-01-03",
-    "eventId": "kingstonChristmasMarket"
+    "eventId": "kingstonChristmasMarket",
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–18:00"}
   },
   {
     "date": "2027-01-03",
