@@ -7011,7 +7011,7 @@ export const calendarData = {
   }
 ],
   monthlyEvents: [
-    { sunday: 1, eventId: "flowers", exclude: { months: [1] } },
+    { sunday: 1, eventId: "flowers", exclude: { months: [1] }, overridesByMonth: { 2: { time: "09:00–15:30" }, 3: { time: "09:00–15:30" }, 4: { time: "09:00–15:30" }, 10: { time: "09:00–15:30" }, 11: { time: "09:00–15:30" }, 12: { time: "09:00–15:30" } } },
     { sunday: 1, eventId: "duckPond" },
     { sunday: 1, eventId: "carBoot", exclude: { months: [1] } },
     { sunday: 2, eventId: "antiques" },
