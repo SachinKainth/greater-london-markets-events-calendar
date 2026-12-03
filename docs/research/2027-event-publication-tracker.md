@@ -7,22 +7,22 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 42 |
-| Fully verified and integrated staged candidates | 282 (142 dated, 140 complete normal patterns) |
+| Pending candidate dispositions (including partial and holds) | 41 |
+| Fully verified and integrated staged candidates | 283 (143 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
-| Partially integrated | 14 |
+| Partially integrated | 15 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 28 |
+| Held pending conflicting, insufficient or scope evidence | 26 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
-| Baseline IDs newly verified in this tracker | 11 (9 additional partial; all investigated; Local Makers hours correction proposed in this PR) |
+| Baseline IDs newly verified in this tracker | 11 (9 additional partial; all investigated; Local Makers correction merged in PR #107) |
 | Current explicit dated entries (after this PR) | 566 |
-| Current scheduled production IDs | 317 unique (158 normal rules; car boot also has explicit dates) |
+| Current scheduled production IDs | 319 unique (160 normal rules; car boot also has explicit dates) |
 | Additional explicit dated entries over original baseline (after this PR) | 472 |
-| Normal operating patterns (after this PR) | 158 |
-| Normal-pattern date matches (after this PR; not confirmed editions) | 23663 |
+| Normal operating patterns (after this PR) | 160 |
+| Normal-pattern date matches (after this PR; not confirmed editions) | 24270 |
 
 Existing means present in the 2027 dataset, not independently verified today or already live on the active 2026 site. IDs are not physical event identities: some span multiple venues or editions. Catalogue-only definitions are not scheduled coverage. Baseline source blobs: calendar `53537f658d4518c32e303b178018358bdf6f0e7e`, catalogue `f64a4cbb62917984936c2e5a95540100c288a1fd`, register `1a6fe214841282210a48d033878fcbec72404e9b`. The baseline was extracted directly from code; source links below are existing catalogue links, not a new live-source review.
 
@@ -71,7 +71,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | asiana-bridal-show-london | Tilda Asiana Bridal Show London | dated | 1 | Integrated — verified | asianaBridalShow; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 1 merged dates; PR #68; reconciled 2026-12-01 |
 | ☑ | baby-show-london | The Baby Show London | dated | 6 | Integrated — verified | babyShowLondon; [Consumer/collecting evidence](verification/2027-spring-consumer-collecting-shows-2026-12-03.json); 6 explicit dates proposed; merged PR #87; reconciled 2026-12-03 |
 | ☐ | balham-carboot | Balham Car Boot | standing | 0 | Held | [Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator says February 2027, fortnightly 10–14 but no first date. Other directory dates not independently confirmed; no anchor. |
-| ☐ | barking | Barking Market | standing | 0 | Held | [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Conflicting Wednesday trading; operator council URL 403; hold pending direct confirmation.; rechecked [hold resolution evidence](verification/2027-resolve-market-holds-one-2026-12-03.json); Wednesday conflict persists |
+| ☐ | barking | Barking Market | standing | 0 | Partially integrated | [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Conflicting Wednesday trading; operator council URL 403; hold pending direct confirmation.; rechecked [hold resolution evidence](verification/2027-resolve-market-holds-one-2026-12-03.json); Wednesday conflict persists; barkingMarket; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): five common trading days Mon/Tue/Thu/Fri/Sat 09–17; Wednesday withheld; disputed postcode omitted; proposed in this PR |
 | ☑ | barnes-fair | Barnes Fair | dated | 1 | Integrated — verified | barnesFair; [Community and festival evidence](verification/2027-community-cultural-festivals-2026-12-03.json); 1 explicit dates proposed; merged PR #89; reconciled 2026-12-03 |
 | ☑ | barnes-farmers | Barnes Farmers Market | standing | 0 | Integrated — verified | barnesFarmers; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | beckenham-place | Food & Farmers Market at Beckenham Place Park | standing | 0 | Integrated — verified | beckenhamPlaceFarmers; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
@@ -89,7 +89,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | brentford-project-market | The Brentford Project Market | dated | 11 | Integrated — verified | [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); Primary schedule unreadable; retain staged dates as leads only.; superseded by [Six-workstream evidence two](verification/2027-six-workstream-recheck-two-2026-12-03.json): brentfordProjectMarket; eleven explicit dates, 09:30–15:00; visitor admission price unknown; proposed in this PR |
 | ☐ | brentham-street-food | Trash & Treasure Street Food Friday Night Market | standing | 0 | Held | [Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator confirms 2027 return and second Friday 17–21, but no start month or season boundaries. Do not extrapolate January or full-year trading. |
 | ☑ | brick-lane-street | Brick Lane Sunday Market | standing | 0 | Integrated — verified | brickLaneStreetMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
-| ☐ | brixton-village-market-row | Brixton Village / Market Row | standing | 0 | Held | [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold. |
+| ☐ | brixton-village-market-row | Brixton Village / Market Row | standing | 0 | Partially integrated | [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold.; brixtonVillageMarketRow; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): daily normal schedule, Monday 08–18; other days hours withheld due to closing conflict and midnight representation; proposed in this PR |
 | ☑ | broadway-hackney | Broadway Market | standing | 0 | Integrated — verified | broadwayMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | brockley | Brockley Market | standing | 0 | Integrated — verified | brockleyMarket; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
 | ☑ | bromley-charter | Bromley Charter Market | standing | 0 | Integrated — verified | bromleyCharterMarket; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
@@ -283,7 +283,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | parched | Parched | dated | 1 | Integrated — verified | parched; [Independent event evidence](verification/2027-independent-spring-events-2026-12-03.json); 1 explicit dates proposed; merged PR #93; reconciled 2026-12-03 |
 | ☑ | pbfa-london-rare-book | London Rare & Antiquarian Book Fair | dated | 2 | Integrated — verified | pbfaLondonRareBook; [Spring fair evidence](verification/2027-spring-arts-crafts-fairs-2026-12-02.json); 2 explicit dates proposed; merged PR #86; reconciled 2026-12-03 |
 | ☐ | peckham-carboot | Peckham Car Boot | standing | 0 | Held | [Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator states every other Sunday mid-February to December. Homepage 21 February belongs to Leyton, not Peckham. No target-year anchor. |
-| ☐ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Partially integrated | peckhamSalvageYard; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; additional date or programme question remains held; PR #68; reconciled 2026-12-01 |
+| ☑ | peckham-salvage-yard | Peckham Salvage Yard | dated | 3 | Integrated — verified | peckhamSalvageYard; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 3 merged dates; additional date or programme question remains held; PR #68; reconciled 2026-12-01; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): all three frozen dates individually corroborated; extra Jan 16 outside frozen denominator remains a follow-up lead, not a duplicate; proposed in this PR |
 | ☑ | petticoat-lane | Petticoat Lane Market | standing | 0 | Integrated — verified | petticoatLaneMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | petticoat-lane-food | Petticoat Lane Street Food | standing | 0 | Integrated — verified | petticoatLaneStreetFood; [Exception/specialism evidence](verification/2027-market-exceptions-and-specialisms-2026-12-02.json); normal pattern; merged PR #84; reconciled 2026-12-02 |
 | ☑ | photo-london | Photo London | dated | 4 | Integrated — verified | photoLondon; [Art and autumn fair evidence](verification/2027-autumn-fairs-open-studios-2026-12-03.json); 4 explicit dates proposed; merged PR #90; reconciled 2026-12-03 |
@@ -546,3 +546,7 @@ PR #105 merged at `e8a67441dc33f6ad9c3f9b74a3586cc18b18981b` after replacement C
 ## Six-workstream recovery two — 3 December 2026
 
 PR #106 merged at `0ffdca53dd7308def1877dca92ff7ab618949f54` following successful replacement CI 47098580817; stale Giant Flea hold assertion corrected, March exclusion retained. [Six-workstream evidence two](verification/2027-six-workstream-recheck-two-2026-12-03.json) records actual source rechecks across six batches, distinguishing full indexed organiser text, directly retrieved pages and failures. Good Apples indexed calendar explicitly supports all five Boston Manor and eleven Brentford Project staged dates; direct opening still returns zero readable lines. Local Makers full indexed 2027 visitor calendar confirms eleven London dates and free visitor access; correct missing Wanstead hours. Other investigated holds/partials remain unresolved. Rechecked key #106 claims independently. Historical source provenance not fully audited. After merge: 282 complete, 14 partial, 28 held, 566 dated entries, 158 normal rules, 23,663 potential matches, 317 IDs. No 2026 or active-year changes.
+
+## Six-workstream recovery three — 3 December 2026
+
+PR #107 merged at `10608d650ab919388aeb66abc8740f4f0e393a38` following CI 47099236277. [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json) retains 25 dated observations and explicit source retrieval limitations. Recover five common normal Barking trading days and daily Brixton normal pattern (Monday hours only; disputed weekday closing times omitted); holiday omissions are conservative publication limits, not confirmed closures. All three original Peckham Salvage Yard dates individually ticketed and already published; complete that frozen candidate, while retaining the conflicting extra Jan 16 as a future discovery/reconciliation lead. Capital Saturday overlap, Kingston holiday hours, British Art Fair conflicting dates, LOANHOOD ticket access and Spitalfields primary evidence remain unresolved. Recheck Good Apples indexed complete schedule and Local Makers Wanstead. After merge: 283 complete, 15 partial, 26 held; 566 explicit dates, 160 normal rules, 24,270 projected normal openings, 319 IDs. No 2026 or active-year changes. User agreed completion is maximum evidence-supported publication plus an explicit disposition and future review trigger for every unresolved candidate, not a 100% publication quota. #48 owns historical claim-level evidence migration; #40/#42/#49 own future verification/discovery/monitoring. Do not treat stored historical claims as fresh confirmation.
