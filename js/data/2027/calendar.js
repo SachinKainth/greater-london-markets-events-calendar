@@ -3378,7 +3378,8 @@ const individualEvents = [
     "date": "2027-11-27",
     "eventId": "localMakers",
     "overrides": {
-      "location": "Christchurch Hall, Wanstead, London"
+      "location": "Christchurch Hall, Wanstead, London",
+      "time": "11:00–16:00"
     }
   },
   {
