@@ -374,8 +374,8 @@ const editions = [
     "kingstonChristmasMarket",
     "2027-01-02",
     "Kingston Christmas Market",
-    "Kingston town centre market, Kingston upon Thames",
-    null,
+    "Ancient Market Place, Kingston upon Thames KT1 1JS",
+    "10:00–20:00",
     "https://kingstonuponthames.info/christmas",
     "markets"
   ],
@@ -383,8 +383,8 @@ const editions = [
     "kingstonChristmasMarket",
     "2027-01-03",
     "Kingston Christmas Market",
-    "Kingston town centre market, Kingston upon Thames",
-    null,
+    "Ancient Market Place, Kingston upon Thames KT1 1JS",
+    "10:00–18:00",
     "https://kingstonuponthames.info/christmas",
     "markets"
   ],
