@@ -1,0 +1,159 @@
+{
+  "checkedDate": "2026-12-03",
+  "checkedAgainstMain": "8280fd11540c70608d73c4d7b854d0708d85aadd",
+  "observations": [
+    {
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "outcome": "direct retrieved",
+      "facts": "Somerset House, 26–28 February 2027, previews 24–25 February.",
+      "fields": [
+        "date",
+        "venue",
+        "preview distinction"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "outcome": "direct open failed; indexed official page returned detailed 2027 timetable",
+      "facts": "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+      "fields": [
+        "public dates",
+        "hours",
+        "ticket status"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.somersethouse.org.uk/visit-us/getting-here",
+      "publisher": "Somerset House",
+      "outcome": "indexed official page retrieved",
+      "facts": "Strand, London WC2R 1LA.",
+      "fields": [
+        "address"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "publisher": "Future Icons",
+      "outcome": "direct retrieved",
+      "facts": "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+      "fields": [
+        "date",
+        "venue",
+        "conflict"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2",
+      "publisher": "Future Icons",
+      "outcome": "indexed PDF text retrieved by opening search result; direct PDF URL and page screenshot failed",
+      "facts": "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees.",
+      "fields": [
+        "dates",
+        "private view distinction",
+        "access limitations"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.tabcentre.com/contact",
+      "publisher": "Shoreditch Tab Centre",
+      "outcome": "indexed venue page retrieved",
+      "facts": "3 Godfrey Place, London E2 7NT.",
+      "fields": [
+        "address"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.futureicons.co.uk/booktickets",
+      "publisher": "Future Icons",
+      "outcome": "indexed official page retrieved",
+      "facts": "Visitor details remain for 2026; no transferable 2027 hours or price.",
+      "fields": [
+        "stale year"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.theotherartfair.com/london/",
+      "publisher": "The Other Art Fair",
+      "outcome": "indexed official page retrieved",
+      "facts": "11–14 March 2027 at Truman Brewery; footer retains October 2026 timetable.",
+      "fields": [
+        "date envelope",
+        "stale year"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "url": "https://www.theotherartfair.com/london/visiting/visiting-info/",
+      "publisher": "The Other Art Fair",
+      "outcome": "indexed official page retrieved",
+      "facts": "October 2026 visitor information, not current 2027 public session split.",
+      "fields": [
+        "access limitation"
+      ],
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "collect-fair",
+      "productionId": "collectFair",
+      "status": "proposed integrated",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "sourceIndices": [
+        0,
+        1,
+        2
+      ],
+      "decision": "Publish only public days; hours from explicitly dated official indexed ticket page; price unknown."
+    },
+    {
+      "key": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "status": "proposed integrated",
+      "dates": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "sourceIndices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "decision": "Media pack separates private view from show dates; publish four fair days with hours and price unknown. PDF screenshot retrieval failed; rely on indexed text and corroborating organiser page. Exclude private view and possible VIP party."
+    },
+    {
+      "key": "other-art-fair",
+      "status": "held",
+      "sourceIndices": [
+        7,
+        8
+      ],
+      "decision": "2027 day-level public eligibility remains unresolved."
+    }
+  ]
+}
