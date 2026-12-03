@@ -1,0 +1,295 @@
+{
+  "checkedDate": "2026-12-03",
+  "checkedAgainstMain": "a9ac41a1741dc33a6940211b32c3ad26e767208e",
+  "observations": [
+    {
+      "id": "recheck-1",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://sevensisters.market/visit-us/",
+      "locator": "lines 28–42",
+      "facts": "Normal weekday timetable 09:00–20:00 Monday–Saturday; Sunday and bank holidays 10:00–16:00; combined public market at 245–253 High Road.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-2",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://sevensisters.market/",
+      "locator": "lines 69,90",
+      "facts": "Homepage visitor summary says 08:00–20:00 Mon–Sat; footer says 09:00–20:00 Mon–Sat and 10:00–16:00 Sunday/bank holiday. Retain discrepancy; prefer visitor page and footer.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-3",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://www.gov.uk/bank-holidays",
+      "locator": "England and Wales 2027, lines 69–79",
+      "facts": "2027 statutory holidays: January 1; March 26 and 29; May 3 and 31; August 30; December 27 and 28. These dates establish holidays, not market opening.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-4",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "canopy",
+      "url": "https://www.kingscross.co.uk/the-canopy-market",
+      "locator": "lines 59–84",
+      "facts": "Estate visitor guide lists Fri–Sun full market, Wed/Thu food-only, bank holiday Mondays 11:00–18:00.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-5",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "canopy",
+      "url": "https://canopymarket.co.uk/about/",
+      "locator": "lines 16–24,34–40,74–80",
+      "facts": "Operator seasonal header lists Tue–Sun and Mondays closed except 21 December; regular market Fri–Sun; free entry. Bank holiday Monday claim not independently supported by current operator header. Hold Monday exceptions.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-6",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "brixton-village-market-row",
+      "url": "https://brixtonvillage.com/visit/",
+      "locator": "lines 35,49–56",
+      "facts": "Venue open every day; Monday 08:00–18:00, Tuesday–Sunday 08:00–midnight; contact individual businesses for their hours. Midnight representation and earlier conflicting trader timetable remain unresolved.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-7",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "maltby-street",
+      "url": "https://www.maltbystreetmarket.co.uk/",
+      "locator": "lines 10–11,26–30",
+      "facts": "Reopens 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fri 17:30–21:00; seasonal Friday boundaries not specified.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-8",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "urban-makers-spitalfields",
+      "url": "https://urbanmakers.co.uk/info-for-visitors",
+      "locator": "lines 15–29",
+      "facts": "Wednesday 11:00–17:00 and last weekend of month; separate weekend listing linked, no explicit 2027 weekend dates on this page.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-9",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "other-art-fair",
+      "url": "https://www.theotherartfair.com/london/",
+      "locator": "lines 2,12,19–21",
+      "facts": "11–14 March 2027 headline, Truman Brewery; detailed venue pending, past October artists referenced. No public/preview split in inspected excerpt.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-10",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "balham-carboot",
+      "url": "https://www.balhamcarboot.com/balhamcarboot",
+      "locator": "lines 2,16,53–55",
+      "facts": "February 2027 return, alternating Sundays 10:00–14:00; no first dated edition.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-11",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "peckham-carboot",
+      "url": "https://www.peckhamcarboot.com/",
+      "locator": "lines 4–16,31,38",
+      "facts": "6 December Peckham, 21 February Leyton, 13 December Balham; alternating Sundays mid-February to December. No 2027 Peckham anchor.",
+      "outcome": "direct page text"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "seven-sisters",
+      "status": "partial",
+      "sourceIds": [
+        "recheck-1",
+        "recheck-2",
+        "recheck-3"
+      ],
+      "decision": "Apply five non-festive bank holiday normal-hour overrides on March 26, March 29, May 3, May 31, August 30; preserve normal status. Do not infer individual confirmed openings. Keep January 1 and December 25–28 excluded pending festive timetable; closures not asserted. Prefer 09:00 opening from dedicated visitor page and footer; 08:00 disagreement retained.",
+      "nextReview": "Festive opening dates; reconcile homepage hours."
+    },
+    {
+      "key": "canopy",
+      "status": "partial",
+      "sourceIds": [
+        "recheck-4",
+        "recheck-5"
+      ],
+      "decision": "Do not add Mondays yet; current operator festive header and venue general schedule differ.",
+      "nextReview": "2027 holiday timetable."
+    }
+  ],
+  "limitations": "All 11 observations are from directly returned source text this turn. No blanket verification of historical manifests. Normal schedules are projections, not specific confirmed dates.",
+  "freshVerification": {
+    "consultedOn": "2026-12-03",
+    "timePrecision": "date",
+    "observations": [
+      {
+        "key": "seven-sisters",
+        "url": "https://sevensisters.market/visit-us/",
+        "locator": "L28–42",
+        "facts": "Normal Mon–Sat 09–20; Sun and bank holidays 10–16; High Road address.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "seven-sisters",
+        "url": "https://sevensisters.market/",
+        "locator": "L69",
+        "facts": "Homepage summary differs, opening at 08:00 Mon–Sat.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "seven-sisters",
+        "url": "https://www.gov.uk/bank-holidays",
+        "locator": "L69–79",
+        "facts": "England and Wales 2027 dates; five non-festive bank holidays as modelled.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "canopy",
+        "url": "https://www.kingscross.co.uk/the-canopy-market",
+        "locator": "L61–76",
+        "facts": "Full Fri–Sun market, Wed/Thu food-only and bank holiday Mondays 11–18.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "canopy",
+        "url": "https://canopymarket.co.uk/about/",
+        "locator": "L16–40",
+        "facts": "Festive header says Monday closed except 21 Dec; regular full market Fri–Sun. Does not settle 2027 holiday Mondays.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "brixton-village-market-row",
+        "url": "https://brixtonvillage.com/visit/",
+        "locator": "L35,49–56",
+        "facts": "Daily, Monday 08–18, other days 08–midnight; individual shops vary.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "maltby-street",
+        "url": "https://www.maltbystreetmarket.co.uk/",
+        "locator": "L10–11,26–30",
+        "facts": "Explicit 9 January 2027 reopening; Saturday 10:30–17, Sunday 11–16; festive Fridays 17:30–21.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "urban-makers-spitalfields",
+        "url": "https://urbanmakers.co.uk/info-for-visitors",
+        "locator": "L15–29",
+        "facts": "Wednesday 11–17 and last weekend of month. No explicit 2027 weekend calendar on this page.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "other-art-fair",
+        "url": "https://www.theotherartfair.com/london/",
+        "locator": "L2,12,19–21",
+        "facts": "11–14 March 2027 headline, Truman Brewery, details coming soon; older October artists referenced. No preview split.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "balham-carboot",
+        "url": "https://www.balhamcarboot.com/balhamcarboot",
+        "locator": "L2,16,23",
+        "facts": "February 2027 return, alternating Sundays 10–14, no anchor.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "peckham-carboot",
+        "url": "https://www.peckhamcarboot.com/",
+        "locator": "L4–16,31,38",
+        "facts": "21 February belongs to Leyton. Peckham alternating Sundays mid-February to December; no 2027 anchor.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "spitalfields-arts-market",
+        "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+        "locator": "L52–65",
+        "facts": "All 10 three-day 2027 editions corroborated; no hours stated in date listing.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "hali-london",
+        "url": "https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+        "locator": "L14–30",
+        "facts": "18–24 October 2027 umbrella programme, fair, lectures and exhibitions; no specific venue.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "hali-london",
+        "url": "https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+        "locator": "P:46, L2474–2493",
+        "facts": "Publisher's issue 229 preview: conference 20–21 October; fair 21–24 October; events 18–24 October. No specific fair venue, public access terms or hours.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "wandsworth-arts-fringe",
+        "url": "https://welcometowandsworth.com/get-involved/run-an-event/wandsworth-arts-fringe/faqs/",
+        "locator": "L96–98,117–140",
+        "facts": "9–13 June 2027 festival, public programme and sales scheduled for 5 May 2027.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "dulwich-festival",
+        "url": "https://dulwichfestival.co.uk/artists-open-house/",
+        "locator": "L2–9,44",
+        "facts": "8–9 and 15–16 May 2027, 11–18; participating artists still coming soon.",
+        "retrievalOutcome": "direct page text"
+      },
+      {
+        "key": "dulwich-festival",
+        "url": "https://dulwichfestival.co.uk/fairs/",
+        "retrievalOutcome": "verification challenge; no event content returned",
+        "facts": "Indexed listing refers to 2026; no 2027 fair dates established."
+      },
+      {
+        "key": "loanhood-barking",
+        "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+        "retrievalOutcome": "access failed",
+        "facts": "No primary ticket content returned."
+      },
+      {
+        "key": "loanhood-barking",
+        "url": "https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+        "retrievalOutcome": "indexed secondary event text",
+        "facts": "9 Jan 2027 11:30–15:30, Barking Learning Centre; stale Halloween wording and common underlying description. No independent primary confirmation."
+      },
+      {
+        "key": "loanhood-barking",
+        "url": "https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+        "retrievalOutcome": "indexed secondary event text",
+        "facts": "9 Jan 2027 11:30–15:30, Barking Learning Centre; stale Halloween wording and common underlying description. No independent primary confirmation."
+      }
+    ],
+    "decisions": [
+      {
+        "key": "hali-london",
+        "status": "held",
+        "reviewTrigger": "Confirm venue and public eligibility for fair 21–24 October 2027, distinct from umbrella and conference."
+      },
+      {
+        "key": "wandsworth-arts-fringe",
+        "status": "held",
+        "reviewTrigger": "Public programme launch 5 May 2027."
+      }
+    ],
+    "note": "These are newly inspected results, separate from older recorded observations. No additional confirmed event dates added."
+  }
+}

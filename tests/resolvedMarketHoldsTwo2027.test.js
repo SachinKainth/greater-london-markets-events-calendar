@@ -20,10 +20,10 @@ describe("partial market hold resolution",()=>{
     expect(find("2027-02-06","Canopy Market — street food only")).toBeUndefined();
     expect(find("2027-05-03","Canopy Market — full market")).toBeUndefined();
   });
-  test("Seven Sisters Sunday hours and withheld bank holidays",()=>{
+  test("Seven Sisters Sunday, projected bank holiday hours and withheld festive dates",()=>{
     expect(find("2027-02-01","Seven Sisters Market").time).toBe("09:00–20:00");
     expect(find("2027-02-07","Seven Sisters Market").time).toBe("10:00–16:00");
-    expect(find("2027-05-03","Seven Sisters Market")).toBeUndefined();
+    expect(find("2027-05-03","Seven Sisters Market")).toMatchObject({time:"10:00–16:00",scheduleStatus:"normal"});
     expect(find("2027-12-27","Seven Sisters Market")).toBeUndefined();
   });
   test("Capital Carboot door admission and withheld Saturday or holiday editions",()=>{
