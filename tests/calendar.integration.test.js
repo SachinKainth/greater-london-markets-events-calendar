@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(621);
+    expect(document.querySelectorAll(".event")).toHaveLength(622);
     const groups = [...document.querySelectorAll(".normal-schedules")];
     expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(24374);
     expect(groups.every(group => !group.open)).toBe(true);
@@ -102,6 +102,7 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("Imagine — Giant Chalkboard"))).toHaveLength(9);
     expect(eventLabels.filter(label => label.includes("Imagine — The Many: Family Trail"))).toHaveLength(7);
     expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(95);
+    expect(eventLabels.filter(label => label.includes("LOANHOOD Barking & Dagenham Clothes Swap"))).toHaveLength(1);
     expect(eventLabels.filter(label => label.includes("Open Art Show"))).toHaveLength(6);
   });
 

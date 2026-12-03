@@ -1,6 +1,7 @@
 import { calendarData } from "../js/data/2027/calendar.js";
 import { getEventsForDate } from "../js/core/eventEngine.js";
 const editions = [
+  ["loanhoodBarkingClothesSwap","2027-01-09","LOANHOOD Barking & Dagenham Clothes Swap","11:30–15:30 (drop-off from 11:30; swap from 12:00)","Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB","https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"],
   [
     "goEastVintage",
     "2027-01-23",
@@ -106,11 +107,12 @@ describe("January local markets and showcases 2027", () => {
     expect(matches).toHaveLength(1);
     expect(matches[0]).toMatchObject({name,time,location,link});
   });
-  test("January Saturday exception, no extrapolation, held swap excluded", () => {
+  test("January Saturday exception, no extrapolation, recovered swap only", () => {
     const ids = new Set(editions.map(e => e[0]));
     expect(calendarData.individualEvents.filter(e => ids.has(e.eventId)).map(e => e.eventId+"|"+e.date).sort()).toEqual(editions.map(e => e[0]+"|"+e[1]).sort());
     expect([...calendarData.monthlyEvents,...calendarData.weeklyEvents].some(e => ids.has(e.eventId))).toBe(false);
     expect(getEventsForDate(asDate("2027-01-03"),calendarData).some(e => e.name === "Myddleton Road Market")).toBe(false);
-    expect(getEventsForDate(asDate("2027-01-09"),calendarData).some(e => e.name.includes("LOANHOOD"))).toBe(false);
+    expect(getEventsForDate(asDate("2027-01-09"),calendarData).filter(e => e.name.includes("LOANHOOD"))).toHaveLength(1);
+    expect(getEventsForDate(asDate("2027-01-10"),calendarData).some(e => e.name.includes("LOANHOOD"))).toBe(false);
   });
 });
