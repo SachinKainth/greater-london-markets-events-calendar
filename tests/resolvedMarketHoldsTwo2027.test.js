@@ -3,7 +3,9 @@ import { calendarData } from "../js/data/2027/calendar.js";
 const find=(key,name)=>getNormalScheduleEvents(new Date(key+"T12:00:00"),calendarData).find(e=>e.name===name);
 describe("partial market hold resolution",()=>{
   test("Acton dedicated timetable and conservative winter boundaries",()=>{
-    expect(find("2027-01-30","Acton Market")).toBeUndefined();
+    for (const date of ["2027-01-20","2027-01-23","2027-01-26"]) expect(find(date,"Acton Market")).toBeUndefined();
+    for (const date of ["2027-01-27","2027-01-28","2027-01-29","2027-01-30"]) expect(find(date,"Acton Market").time).toBe("10:00–16:30");
+    expect(find("2027-01-31","Acton Market")).toBeUndefined();
     expect(find("2027-02-03","Acton Market").time).toBe("10:00–16:30");
     expect(find("2027-02-06","Acton Market").time).toBe("10:00–16:30");
     expect(find("2027-02-07","Acton Market")).toBeUndefined();

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatedDate": "2026-12-03",
-  "basedOnMain": "d08b3f6eef8fa7818e94705b1583bcf9ec423c55",
-  "status": "Working queue; merged #116/#117 plus proposed Barking recovery; not blanket verification",
+  "basedOnMain": "8bbd03e9b71ebb1d198e4ee820a2f73417b10e7d",
+  "status": "Working queue; merged #118 plus proposed Acton late-January projections; not blanket verification",
   "purpose": "Derived from living tracker including proposed book-swap update. Retain all unresolved identities, exact blockers and proposed issue ownership for future review; do not treat historical retrieval assertions as new evidence. #48 canonical evidence migration remains deferred.",
   "counts": {
     "stagedOutstanding": 37,
@@ -15,10 +15,10 @@
       "key": "acton-general",
       "name": "Acton Market",
       "status": "Partially integrated",
-      "trackerEvidence": "actonGeneralMarket; [Hold resolution two evidence](verification/2027-resolve-market-holds-two-2026-12-03.json); Merged supported schedule only (PR #98): Dedicated visitor timetable and contact page agree Wednesday–Saturday 10:00–16:30; homepage omits Saturday and closure page gives divergent hours. Prefer detailed schedule and contact. January and after 18 December conservatively withheld pending exact winter closure/reopening dates; bounds are publication limits, not announced opening/closing dates. Weather closures possible.",
+      "trackerEvidence": "Partially integrated",
       "reviewOwnerIssue": "#40",
-      "reviewTrigger": "Exact winter reopening and closing dates; reconcile operator timetable vs closure page",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "reviewTrigger": "Exact winter reopening and closing dates; four late January normal projections now supported, not confirmed individual openings",
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "balham-carboot",
@@ -27,7 +27,7 @@
       "trackerEvidence": "[Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator says February 2027, fortnightly 10–14 but no first date. Other directory dates not independently confirmed; no anchor.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "First explicitly dated 2027 Balham sale",
-      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "barking",
@@ -126,7 +126,7 @@
       "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Mon–Fri trial began 19 October 2026; normal Wed–Fri, continuation in 2027 unknown; typical hours weather-dependent.; chaltonStreetMarket; [Six-workstream evidence](verification/2027-six-workstream-recheck-one-2026-12-03.json): Wednesday–Friday approximate hours supported; trial Monday/Tuesday and exceptions withheld; proposed in this PR",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "Council confirms trial extension and holiday exceptions",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "duck-pond-ruislip",
@@ -144,7 +144,7 @@
       "trackerEvidence": "dulwichFestivalOpenHouse; [Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); Merged supported portion (PR #96): Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only.; [Seven Sisters and festival source recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json#freshVerification): Four existing open-house dates and hours independently corroborated; other fair page returned verification challenge, indexed content refers to 2026.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Public fair dates and individual studios; 2027 open-house dates already supported.",
-      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "hali-london",
@@ -153,7 +153,7 @@
       "trackerEvidence": "[Art and autumn fair evidence](verification/2027-autumn-fairs-open-studios-2026-12-03.json); 18–24 October 2027 programme across city venues, including two lecture days, fair and exhibitions. Specific fair dates and public access not announced; do not turn envelope into seven fair days.; [Seven Sisters and festival source recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json#freshVerification): Publisher's Autumn 2026 issue 229 distinguishes fair 21–24 October 2027, conference 20–21 October, wider events 18–24 October. Fair venue and public eligibility still unverified.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Fair dates 21–24 October 2027 now supported by publisher's issue 229; confirm venue and public access.",
-      "sourceReviewThisPass": "Independently inspected results and failures in verification/2027-seven-sisters-holiday-recheck-2026-12-03.json, freshVerification."
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "imagine-southbank",
@@ -171,7 +171,7 @@
       "trackerEvidence": "[February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Dates and public sessions confirmed on organiser page; hold for scope and programme/session model (multi-venue literary activities, no appropriate current category or single tariff).; londonBookshopCrawlSwap; [Book swap and reconciled rechecks](verification/2027-book-swap-reconciled-2026-12-03.json): 13 Feb public swap 13:30–15:30; admission wording conflicts; other programme held",
       "reviewOwnerIssue": "#42",
       "reviewTrigger": "Review other in-scope sessions and conflicting admission language",
-      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "london-cocktail-week",
@@ -189,7 +189,7 @@
       "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 18–26 September 2027; Homepage announces 25th anniversary dates; programme links remain 2026, do not extrapolate venues or dates.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Individual 2027 public activities",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "london-festival-architecture",
@@ -211,7 +211,7 @@
       "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 12–19 April 2027; Includes industry-only finance market, showcases and community-led events; participant applications open. No verified day-level public event schedule.; superseded in part by [Fresh source recheck five](verification/2027-six-workstream-recheck-five-2026-12-03.json): newGamePlus public expo 16–17 Apr 10–18 at Business Design Centre; other programme dates and prices unverified; proposed in this PR; [Spitalfields, pancake races and review-trigger evidence](verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json): venue 09–17 conflicts with organiser event-specific 10–18; retain organiser hours; ticket page weekday labels correspond to 2026, do not transfer",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Additional public programme; resolve venue/organiser hours",
-      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "maida-hill",
@@ -274,7 +274,7 @@
       "trackerEvidence": "[Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator states every other Sunday mid-February to December. Homepage 21 February belongs to Leyton, not Peckham. No target-year anchor.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "First explicitly dated 2027 Peckham sale",
-      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
+      "sourceReviewThisPass": "See verification/2027-acton-and-parallel-rechecks-2026-12-03.json; distinguish direct text, indexed leads and failed access."
     },
     {
       "key": "portobello-road",
