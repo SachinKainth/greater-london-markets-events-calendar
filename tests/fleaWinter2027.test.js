@@ -372,6 +372,15 @@ const editions = [
   ],
   [
     "kingstonChristmasMarket",
+    "2027-01-01",
+    "Kingston Christmas Market",
+    "Ancient Market Place, Kingston upon Thames KT1 1JS",
+    "10:00–20:00",
+    "https://kingstonuponthames.info/christmas",
+    "markets"
+  ],
+  [
+    "kingstonChristmasMarket",
     "2027-01-02",
     "Kingston Christmas Market",
     "Ancient Market Place, Kingston upon Thames KT1 1JS",

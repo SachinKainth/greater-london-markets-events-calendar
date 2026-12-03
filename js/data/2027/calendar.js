@@ -3,6 +3,22 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-01",
+    "eventId": "kingstonChristmasMarket",
+    "overrides": {
+      "location": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+      "time": "10:00–20:00"
+    }
+  },
+  {
+    "date": "2027-04-16",
+    "eventId": "newGamePlus"
+  },
+  {
+    "date": "2027-04-17",
+    "eventId": "newGamePlus"
+  },
+  {
     "date": "2027-03-06",
     "eventId": "bostonManorFarmers"
   },
