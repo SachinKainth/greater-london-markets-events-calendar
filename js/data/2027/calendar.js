@@ -3,6 +3,20 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-03",
+    "eventId": "giantLondonFlea",
+    "overrides": {
+      "link": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true"
+    }
+  },
+  {
+    "date": "2027-02-07",
+    "eventId": "giantLondonFlea",
+    "overrides": {
+      "link": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920"
+    }
+  },
+  {
     "date": "2027-02-26",
     "eventId": "collectFair",
     "overrides": {
@@ -2528,7 +2542,8 @@ const individualEvents = [
     "date": "2027-06-23",
     "eventId": "treasureHouseFair",
     "overrides": {
-      "time": "11:00–21:00"
+      "time": "11:00–21:00",
+      "name": "The Treasure House Fair — Preview Day"
     }
   },
   {
@@ -3394,6 +3409,32 @@ export const calendarData = {
   status: "provisional",
   individualEvents,
   normalSchedules: [
+  {
+    "eventId": "chaltonStreetMarket",
+    "days": {
+      "3": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "16:00",
+        "approximate": true
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-03-26"
+      ]
+    }
+  },
   {
     "eventId": "barnesFarmers",
     "days": {
