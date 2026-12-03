@@ -1,0 +1,2951 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate baseline fair decisions from pinned archived observations; no fresh certification or calendar edits.",
+  "batch": "baseline-fairs-one",
+  "sources": [
+    {
+      "id": "source:https://decorativefair.com/",
+      "url": "https://decorativefair.com/",
+      "publisher": "Decorative Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://decorativefair.com/winter-fair/",
+      "url": "https://decorativefair.com/winter-fair/",
+      "publisher": "Decorative Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://decorativefair.com/spring-fair/",
+      "url": "https://decorativefair.com/spring-fair/",
+      "publisher": "Decorative Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://decorativefair.com/autumn-fair/",
+      "url": "https://decorativefair.com/autumn-fair/",
+      "publisher": "Decorative Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://decorativefair.com/plan-your-visit/",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "publisher": "Decorative Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "url": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "publisher": "Business Design Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.londonartfair.co.uk/",
+      "url": "https://www.londonartfair.co.uk/",
+      "publisher": "London Art Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://londonartfair.seetickets.com/content/ticket-options",
+      "url": "https://londonartfair.seetickets.com/content/ticket-options",
+      "publisher": "See Tickets / London Art Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.adamsantiquesfairs.com/fair-dates",
+      "url": "https://www.adamsantiquesfairs.com/fair-dates",
+      "publisher": "Adams Antiques Fairs",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://openartspaces.substack.com/p/open-art-show-is-back",
+      "url": "https://openartspaces.substack.com/p/open-art-show-is-back",
+      "publisher": "Open Art Spaces",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.openartspaces.co.uk/show",
+      "url": "https://www.openartspaces.co.uk/show",
+      "publisher": "Open Art Spaces",
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:decorativeFair",
+      "name": "Decorative Fair"
+    },
+    {
+      "id": "org:londonArtFair",
+      "name": "London Art Fair"
+    },
+    {
+      "id": "org:adamsAntiques",
+      "name": "Adams Antiques Fairs"
+    },
+    {
+      "id": "org:openArtShow",
+      "name": "Open Art Spaces"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:decorativeFair",
+      "name": null,
+      "address": "Evolution London, Battersea Park SW11 4NJ",
+      "borough": null
+    },
+    {
+      "id": "venue:londonArtFair",
+      "name": null,
+      "address": "Business Design Centre, 52 Upper Street N1 0QH",
+      "borough": null
+    },
+    {
+      "id": "venue:adamsAntiques",
+      "name": null,
+      "address": "Royal Horticultural Halls, Elverton Street SW1 2PB",
+      "borough": null
+    },
+    {
+      "id": "venue:openArtShow",
+      "name": null,
+      "address": "JM Gallery, 230 Portobello Road",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "venueId": "venue:decorativeFair",
+      "organiserId": "org:decorativeFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "venueId": "venue:londonArtFair",
+      "organiserId": "org:londonArtFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "venueId": "venue:adamsAntiques",
+      "organiserId": "org:adamsAntiques"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "venueId": "venue:openArtShow",
+      "organiserId": "org:openArtShow"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:decorativeFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027 dates 19–24 Jan, 11–16 May, 28 Sep–3 Oct. Homepage also contains stale 2022 spring section; use year-specific headings and edition pages.",
+        "19–24 Jan 2027, Evolution London, Battersea Park, public ticket link; LARTA hosted at same fair on mezzanine, do not count shared event without checking admissions.",
+        "11–16 May 2027, Evolution London, ticket link; no separate new event details yet.",
+        "Edition page corroborates autumn fair identity; dates independently supported by home and winter visitor page.",
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-05-11",
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://decorativefair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://decorativefair.com/winter-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://decorativefair.com/spring-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://decorativefair.com/autumn-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "19–24 Jan 2027, Evolution London, Battersea Park, public ticket link; LARTA hosted at same fair on mezzanine, do not count shared event without checking admissions.",
+        "11–16 May 2027, Evolution London, ticket link; no separate new event details yet.",
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here."
+      ],
+      "normalizedValue": "Evolution London, Battersea Park SW11 4NJ",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://decorativefair.com/winter-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://decorativefair.com/spring-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-hours-opening:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": "12:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-hours-midweek:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": "11:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-hours-fri-sat:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-22",
+          "2027-01-23"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": "11:00–19:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": "11:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-later-hours:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-winter-first-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": {
+        "amountGBP": 20,
+        "freeAfter": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-winter-other-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": {
+        "amountGBP": 10,
+        "freeAfter": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-later-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+        "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-winter-access:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "19–24 Jan 2027, Evolution London, Battersea Park, public ticket link; LARTA hosted at same fair on mezzanine, do not count shared event without checking admissions."
+      ],
+      "normalizedValue": "Public ticketed fair",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://decorativefair.com/winter-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-later-access:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "11–16 May 2027, Evolution London, ticket link; no separate new event details yet.",
+        "Edition page corroborates autumn fair identity; dates independently supported by home and winter visitor page."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://decorativefair.com/spring-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://decorativefair.com/autumn-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:decorativeFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "19–24 Jan 2027, Evolution London, Battersea Park, public ticket link; LARTA hosted at same fair on mezzanine, do not count shared event without checking admissions.",
+        "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://decorativefair.com/winter-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://decorativefair.com/plan-your-visit/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "Business Design Centre, 52 Upper Street N1 0QH",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-hours-wed:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "11:00–21:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-hours-thu-sat:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "11:00–19:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-access:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "Public visitor days; 19 January VIP preview excluded",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-vip-preview:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "non-public-preview",
+        "dates": []
+      },
+      "field": "previewDate",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": "2027-01-19",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-organiser-403:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Organiser page inaccessible."
+      ],
+      "normalizedValue": "403",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.londonartfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Indexed dates 20–24 Jan 2027; direct ticket options inaccessible, exact tariffs unknown.",
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://londonartfair.seetickets.com/content/ticket-options"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+        "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": [
+        "2027-01-24",
+        "2027-02-28",
+        "2027-03-21",
+        "2027-04-18",
+        "2027-05-16",
+        "2027-06-13",
+        "2027-07-04",
+        "2027-09-12",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-12"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": "Royal Horticultural Halls, Elverton Street SW1 2PB",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": "10:00–16:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adamsAntiques:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+        "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.adamsantiquesfairs.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-envelope:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "exhibition-envelope",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": {
+        "from": "2027-02-04",
+        "through": "2027-02-09"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": "JM Gallery, 230 Portobello Road",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+        "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+        "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://openartspaces.substack.com/p/open-art-show-is-back"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:openArtShow:baseline-source-disagreement:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references."
+      ],
+      "normalizedValue": "Direct page lacks explicit 2027 dates; earlier indexed version differs.",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://www.openartspaces.co.uk/show"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:decorativeFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-05-11",
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Evolution London, Battersea Park SW11 4NJ",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-hours-opening:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "12:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-hours-opening:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-hours-midweek:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-hours-midweek:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-hours-fri-sat:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-22",
+          "2027-01-23"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–19:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-hours-fri-sat:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-hours-sun:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-later-hours:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:decorativeFair:baseline-later-hours:v1"
+      ],
+      "rationale": "Winter timetable does not establish spring/autumn hours.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-winter-first-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 20,
+        "freeAfter": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-winter-first-admission:v1"
+      ],
+      "rationale": "Winter first day.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-winter-other-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 10,
+        "freeAfter": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-winter-other-admission:v1"
+      ],
+      "rationale": "Other winter days.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-later-admission:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:decorativeFair:baseline-later-admission:v1"
+      ],
+      "rationale": "Do not carry winter prices forward.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-winter-access:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public ticketed fair",
+      "status": "selected",
+      "claimIds": [
+        "claim:decorativeFair:baseline-winter-access:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-later-access:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:decorativeFair:baseline-later-access:v1"
+      ],
+      "rationale": "Exact later visitor access terms not established.",
+      "nextReview": "Review source for publicEligibility and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:decorativeFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "decorativeFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-05-11",
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:decorativeFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Business Design Centre, 52 Upper Street N1 0QH",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-hours-wed:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–21:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-hours-wed:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-hours-thu-sat:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–19:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-hours-thu-sat:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-hours-sun:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-access:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor days; 19 January VIP preview excluded",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonArtFair:baseline-access:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonArtFair:baseline-admission:v1"
+      ],
+      "rationale": "Direct ticket page returned 403; indexed dates do not establish tariffs.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "londonArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonArtFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-24",
+        "2027-02-28",
+        "2027-03-21",
+        "2027-04-18",
+        "2027-05-16",
+        "2027-06-13",
+        "2027-07-04",
+        "2027-09-12",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-12"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal Horticultural Halls, Elverton Street SW1 2PB",
+      "status": "selected",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–16:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-hours:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for publicEligibility and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-admission:v1"
+      ],
+      "rationale": "December 2026 ticket price cannot be transferred.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adamsAntiques:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "adamsAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-02-28",
+          "2027-03-21",
+          "2027-04-18",
+          "2027-05-16",
+          "2027-06-13",
+          "2027-07-04",
+          "2027-09-12",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-12"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:adamsAntiques:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:openArtShow:baseline-dates:v1",
+        "claim:openArtShow:baseline-envelope:v1"
+      ],
+      "rationale": "Artist open call confirms exhibition envelope, not precise public opening days; preserve existing calendar pending review.",
+      "nextReview": "Review source for dates and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "JM Gallery, 230 Portobello Road",
+      "status": "selected",
+      "claimIds": [
+        "claim:openArtShow:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:openArtShow:baseline-hours:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:openArtShow:baseline-public:v1"
+      ],
+      "rationale": "Opening night, workshops and artist meetups not public visitor schedule.",
+      "nextReview": "Review source for publicEligibility and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:openArtShow:baseline-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:openArtShow:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "openArtShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-04",
+          "2027-02-05",
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:openArtShow:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
