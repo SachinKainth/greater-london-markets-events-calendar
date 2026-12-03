@@ -17,12 +17,12 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
-| Baseline IDs newly verified in this tracker | 9 (11 additional partial; zero still awaiting initial independent review; includes Flower Market correction proposed in this PR) |
-| Current explicit dated entries on main | 521 |
-| Current scheduled production IDs on main | 309 (158 dated/legacy only, 151 normal patterns; five new IDs per PR #98) |
-| New explicit dated entries merged | 427 |
-| Normal operating patterns merged through PR #98 | 151 |
-| Normal-pattern date matches on main (not confirmed editions) | 23403 |
+| Baseline IDs newly verified in this tracker | 9 (11 additional partial; zero still awaiting initial independent review; Flower Market correction merged in PR #101) |
+| Current explicit dated entries (after this PR) | 535 |
+| Current scheduled production IDs | 309 unique (157 normal rules; car boot also has explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 441 |
+| Normal operating patterns (after this PR) | 157 |
+| Normal-pattern date matches (after this PR; not confirmed editions) | 23508 |
 
 Existing means present in the 2027 dataset, not independently verified today or already live on the active 2026 site. IDs are not physical event identities: some span multiple venues or editions. Catalogue-only definitions are not scheduled coverage. Baseline source blobs: calendar `53537f658d4518c32e303b178018358bdf6f0e7e`, catalogue `f64a4cbb62917984936c2e5a95540100c288a1fd`, register `1a6fe214841282210a48d033878fcbec72404e9b`. The baseline was extracted directly from code; source links below are existing catalogue links, not a new live-source review.
 
@@ -526,3 +526,7 @@ PR #99 merged at `517b9a37f3cd972c477ddc4c2c156555fe2ebb2a` after successful CI 
 ## Chiswick baseline review — 3 December 2026
 
 PR #100 merged at `7f8fb97e141034bc5d236ec4f3059d65ade18b1f` after successful CI run 47083826278. All seven remaining legacy recurring baseline IDs investigated. [Chiswick baseline evidence](verification/2027-chiswick-baseline-2026-12-03.json) retains 18 source observations, including two agreeing official Flower Market pages (winter now 09:00 rather than inherited 09:30), car boot three confirmed dates, normal schedules, stale years and licensing uncertainties. Correct Flower Market hours using annual month overrides, retain 2026 defaults. Twelve targeted tests verify all eleven confirmed dates, hours and absence of other editions. Six other baseline IDs remain partial: legacy recurrence lacks normal-schedule labelling; do not treat these projections as confirmed dates. Migration and exception/eligibility resolution remain outstanding before final acceptance. After merge: nine baseline IDs verified, eleven partial, none uninvestigated. No new explicit date entries or normal rules, no 2026 or active-year change. Staged candidate dispositions unchanged; hosted preview deferred.
+
+## Legacy recurrence migration — 3 December 2026
+
+PR #101 merged at `372a0a973b1187d73ae690c2f193520b8204a712` after successful CI run 47084401859. Reopened organiser [Flower Market calendar](https://chiswickflowermarket.com/calendar/), [car boot homepage](https://chiswickcarbootsale.com/), [Duck Pond](https://duckpondmarket.com/chiswick), [Cheese Market](https://www.chiswickcheesemarket.uk/visit-us/), [Food Market](https://thefoodmarketchiswick.com/) and [FoodSt](https://www.foodst.co.uk/about-our-markets) on 2026-12-03 (date precision). Flower calendar confirms all eleven individual dates and seasonal hours; car boot confirms February, March and April only, plus usual first Sunday excluding January; Duck Pond first Sundays 10–16, cheese third Sundays 09:30–15, Food Market Sundays 10–14 reaffirmed. FoodSt primary page only November 2026; [2026 council premises decision](https://democraticservices.hounslow.gov.uk/mgAi.aspx?ID=141471) establishes fourth-Sunday entertainment 11–16 conditional on street-trading licence; [local calendar](https://chiswickcalendar.co.uk/event/foodst-old-market-place/2027-06-27/) lists projected June edition. Antiques primary dates URL inaccessible on this recheck; [council 2025 decision](https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?Id=20263) corroborates second Sundays 09–15 but not current permission; [local calendar](https://chiswickcalendar.co.uk/event/chiswick-antiques-vintage-market-old-market-place/2027-08-08/) lists projected August edition. Retain normal patterns rather than claiming individual confirmation; licensing and exceptions remain unresolved. No Boxing Day FoodSt projection (precaution, not a confirmed cancellation); preserve existing Food Market exclusions. Convert 14 existing projected dates to individually confirmed entries and six other recurring rules to labelled normal schedules, removing all seven legacy 2027 rules; no new identities. Proposed counts: 535 explicit, 157 normal rules, 23,508 potential matches, 309 unique IDs. All staged dispositions unchanged. No 2026 or active-year changes. Existing historical observations preserved in [Chiswick baseline evidence](verification/2027-chiswick-baseline-2026-12-03.json).
