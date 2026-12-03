@@ -12,11 +12,12 @@ export function readEvidenceDatabase(root) {
   const batches = readFolder(root, join(base, "legacy-batches"));
   const curated = readFolder(root, join(base, "curated"));
   const heldCandidates = readFolder(root, join(base, "held-candidates")).flatMap(batch => batch.records);
+  const historicalReviews = readFolder(root, join(base, "historical-review")).flatMap(batch => batch.records);
   const markdown = [
     readJson(root, join(base, "markdown-verification-index.json")),
     readJson(root, join(base, "markdown-research-index.json"))
   ];
-  return { inventory, archiveIndex, batches, curated, markdown, heldCandidates,
+  return { inventory, archiveIndex, batches, curated, markdown, heldCandidates, historicalReviews,
     manifests: batches.flatMap(batch => batch.manifests) };
 }
 

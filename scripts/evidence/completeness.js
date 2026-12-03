@@ -75,6 +75,7 @@ export function legacyReferenceReview(db){
 }
 
 export function unclassifiedReview(db){
+  const reviews=new Map((db.historicalReviews??[]).map(r=>[r.legacyClaimId,r]));
   // The archival record may already be referenced by a curated field. That does
   // not establish that every sentence or field in the original was reviewed.
   const refs=new Map();
@@ -93,7 +94,7 @@ export function unclassifiedReview(db){
     const record=m.records.find(r=>r.id===c.recordId);
     const links=unique([...(refs.get(m.archive.path+"#"+record?.origin.pointer)??[]),...(refs.get(m.archive.path+"#"+c.origin.pointer)??[])]);
     return {archive:m.archive.path,claimId:c.id,recordId:c.recordId,subject:c.subject,pointer:c.origin.pointer,
-      rawValue:c.rawValue,curatedRecordLinks:links,status:"needs-atomic-review"};
+      rawValue:c.rawValue,curatedRecordLinks:links,review:reviews.get(c.id)??null,status:reviews.has(c.id)?"historical-review-recorded":"needs-atomic-review"};
   }));
 }
 export function sourceReview(db){
@@ -135,7 +136,7 @@ export function completenessAudit(db){
     heldFields:{total:held.length,withHistoricalClaims:held.filter(r=>r.status==="historical-claims-recorded").length,missing:held.filter(r=>r.status==="missing").length},
     multipleSelectedRepresentations:fields.filter(r=>r.reviewReasons.includes("multiple-selected-representations")).length,
     legacyReferences:{total:refs.length,mapped:refs.filter(r=>r.status==="mapped-original-observation").length,sourceOnly:refs.filter(r=>r.status==="source-only-original-observation-missing").length,unresolved:refs.filter(r=>r.status==="unresolved").length},
-    unclassified:{total:unclassified.length,withCuratedRecordLinks:unclassified.filter(r=>r.curatedRecordLinks.length).length,needsAtomicReview:unclassified.length},
+    unclassified:{total:unclassified.length,withCuratedRecordLinks:unclassified.filter(r=>r.curatedRecordLinks.length).length,reviewed:unclassified.filter(r=>r.status==="historical-review-recorded").length,needsAtomicReview:unclassified.filter(r=>r.status==="needs-atomic-review").length},
     sourceRecords:{total:sources.length,withReviewReasons:sources.filter(r=>r.reviewReasons.length).length},
     historicalObservations:{total:observations.length,withMissingMetadata:observations.filter(r=>r.reviewReasons.length).length},
     freshVerificationPerformed:false,fullClaimLevelCompletion:false,
