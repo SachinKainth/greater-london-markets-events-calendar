@@ -1,0 +1,3372 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical field attribution, not fresh verification. Source conflicts and unsupported fields remain explicit.",
+  "batch": "2027-monthly-market-batch-2026-12-02",
+  "sources": [
+    {
+      "id": "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.theproducersmarkets.co.uk/events",
+      "url": "https://www.theproducersmarkets.co.uk/events",
+      "publisher": "The Producers Markets / CC Events",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hamparademarket.org/find-us",
+      "url": "https://www.hamparademarket.org/find-us",
+      "publisher": "Ham Parade Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hamparademarket.org/term-and-conditions",
+      "url": "https://www.hamparademarket.org/term-and-conditions",
+      "publisher": "Ham Parade Market",
+      "type": "operator terms",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281",
+      "url": "https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281",
+      "publisher": "Visit Richmond",
+      "type": "tourism",
+      "authority": null
+    },
+    {
+      "id": "source:https://kewvillagemarket.org/",
+      "url": "https://kewvillagemarket.org/",
+      "publisher": "Kew Village Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://kewvillagemarket.org/apply-for-a-stall/",
+      "url": "https://kewvillagemarket.org/apply-for-a-stall/",
+      "publisher": "Kew Village Market",
+      "type": "operator trader application",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.surbitonfarmersmarket.co.uk/",
+      "url": "https://www.surbitonfarmersmarket.co.uk/",
+      "publisher": "Surbiton Farmers' Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "publisher": "Surbiton Town Centre Partnership",
+      "type": "local partnership",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [
+    {
+      "id": "venue:elthamProducersMarket",
+      "name": null,
+      "address": "Passey Place, Eltham High Street SE9 5DA",
+      "borough": null
+    },
+    {
+      "id": "venue:royalArsenalProducersMarket",
+      "name": null,
+      "address": "Artillery Square, Woolwich",
+      "borough": null
+    },
+    {
+      "id": "venue:kidbrookeVillageMarket",
+      "name": null,
+      "address": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "borough": null
+    },
+    {
+      "id": "venue:hamParadeMarket",
+      "name": null,
+      "address": "Ham Parade KT2 5PU",
+      "borough": null
+    },
+    {
+      "id": "venue:kewVillageMarket",
+      "name": null,
+      "address": "Kew village, Richmond",
+      "borough": null
+    },
+    {
+      "id": "venue:surbitonFarmersMarket",
+      "name": null,
+      "address": "Maple Road, Surbiton KT6 4AW",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "venueId": "venue:elthamProducersMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "venueId": "venue:royalArsenalProducersMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "venueId": "venue:kidbrookeVillageMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "venueId": "venue:hamParadeMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "venueId": "venue:kewVillageMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "venueId": "venue:surbitonFarmersMarket",
+      "organiserId": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:eltham-producers:recurrence:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Passey Place, Eltham High Street SE9 5DA",
+          "note": "Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:hours:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Passey Place, Eltham High Street SE9 5DA",
+          "note": "Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:ordinal:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Passey Place, Eltham High Street SE9 5DA",
+          "note": "Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts."
+        }
+      ],
+      "normalizedValue": [
+        2,
+        4
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:limits:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:venue:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Passey Place, Eltham High Street SE9 5DA",
+      "normalizedValue": "Passey Place, Eltham High Street SE9 5DA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:borough:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:admission:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:eltham-producers:public:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:recurrence:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Artillery Square, Woolwich",
+          "note": "Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed."
+        },
+        "Second/fourth Saturdays, 10–15, Artillery Square SE18 4DX; council gives SE18 6ST. 2026 dated list omitted some Saturdays; no 2027 dated list."
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:postcode-discrepancy:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Second/fourth Saturdays, 10–15, Artillery Square SE18 4DX; council gives SE18 6ST. 2026 dated list omitted some Saturdays; no 2027 dated list.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:hours:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Artillery Square, Woolwich",
+          "note": "Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed."
+        },
+        "Second/fourth Saturdays, 10–15, Artillery Square SE18 4DX; council gives SE18 6ST. 2026 dated list omitted some Saturdays; no 2027 dated list."
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:ordinal:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            2,
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Artillery Square, Woolwich",
+          "note": "Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed."
+        },
+        "Second/fourth Saturdays, 10–15, Artillery Square SE18 4DX; council gives SE18 6ST. 2026 dated list omitted some Saturdays; no 2027 dated list."
+      ],
+      "normalizedValue": [
+        2,
+        4
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:limits:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:venue:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Artillery Square, Woolwich",
+      "normalizedValue": "Artillery Square, Woolwich",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:borough:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:admission:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:royal-arsenal:public:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.theproducersmarkets.co.uk/events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:recurrence:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+          "note": "Fourth Sunday except December."
+        }
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:hours:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+          "note": "Fourth Sunday except December."
+        }
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:ordinal:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            4
+          ],
+          "excludedMonths": [
+            12
+          ],
+          "opens": "10:00",
+          "closes": "15:00",
+          "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+          "note": "Fourth Sunday except December."
+        }
+      ],
+      "normalizedValue": 4,
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:limits:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Fourth Sunday except December.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:venue:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "normalizedValue": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:borough:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:admission:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kidbrooke-village:public:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:recurrence:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Ham Parade KT2 5PU",
+          "note": "Visitor location and hours corroborated; operator terms specify January exception."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:hours:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Ham Parade KT2 5PU",
+          "note": "Visitor location and hours corroborated; operator terms specify January exception."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:ordinal:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Ham Parade KT2 5PU",
+          "note": "Visitor location and hours corroborated; operator terms specify January exception."
+        }
+      ],
+      "normalizedValue": 1,
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:limits:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Visitor location and hours corroborated; operator terms specify January exception.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [
+            1
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/term-and-conditions"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:venue:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Ham Parade KT2 5PU",
+      "normalizedValue": "Ham Parade KT2 5PU",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:borough:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:admission:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:public:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/find-us"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:additional-1:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "First Saturday 10–14 except January; Richmond licensing authority.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.hamparademarket.org/term-and-conditions"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ham-parade-market:additional-2:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Retrieved visitor listing; operator terms govern January exception.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:recurrence:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Kew village, Richmond",
+          "note": "First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation."
+        }
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:hours:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Kew village, Richmond",
+          "note": "First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation."
+        }
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:ordinal:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 0,
+          "ordinals": [
+            1
+          ],
+          "excludedMonths": [
+            1
+          ],
+          "opens": "10:00",
+          "closes": "14:00",
+          "location": "Kew village, Richmond",
+          "note": "First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation."
+        }
+      ],
+      "normalizedValue": 1,
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:limits:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [
+            1
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/apply-for-a-stall/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:venue:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Kew village, Richmond",
+      "normalizedValue": "Kew village, Richmond",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:borough:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:admission:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:public:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kew-village:additional-1:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Application is not evidence of confirmed public edition; normal operator pattern used.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://kewvillagemarket.org/apply-for-a-stall/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:recurrence:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            3
+          ],
+          "excludedMonths": [],
+          "opens": "09:00",
+          "closes": "13:00",
+          "location": "Maple Road, Surbiton KT6 4AW",
+          "note": "Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:hours:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            3
+          ],
+          "excludedMonths": [],
+          "opens": "09:00",
+          "closes": "13:00",
+          "location": "Maple Road, Surbiton KT6 4AW",
+          "note": "Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match."
+        }
+      ],
+      "normalizedValue": {
+        "6": {
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:ordinal:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        {
+          "day": 6,
+          "ordinals": [
+            3
+          ],
+          "excludedMonths": [],
+          "opens": "09:00",
+          "closes": "13:00",
+          "location": "Maple Road, Surbiton KT6 4AW",
+          "note": "Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match."
+        }
+      ],
+      "normalizedValue": 3,
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:limits:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match.",
+      "normalizedValue": {
+        "exclude": {
+          "months": [],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:venue:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Maple Road, Surbiton KT6 4AW",
+      "normalizedValue": "Maple Road, Surbiton KT6 4AW",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:borough:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:admission:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:public:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.surbitonfarmersmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:additional-1:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:explicit-dates:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": [
+        "2027-01-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:explicit-hours:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "hours",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": {
+        "opens": "09:00",
+        "closes": "13:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:surbiton-farmers:explicit-admission:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:eltham-producers:recurrence:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:eltham-producers:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:hours:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:eltham-producers:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:ordinal:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": [
+        2,
+        4
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:eltham-producers:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:limits:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:eltham-producers:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:venue:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Passey Place, Eltham High Street SE9 5DA",
+      "status": "selected",
+      "claimIds": [
+        "claim:eltham-producers:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:borough:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:eltham-producers:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:admission:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:eltham-producers:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:eltham-producers:public:v2",
+      "candidateKey": "eltham-producers",
+      "productionId": "elthamProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:eltham-producers:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:recurrence:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:royal-arsenal:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:hours:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:royal-arsenal:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:ordinal:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": [
+        2,
+        4
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:royal-arsenal:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:limits:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:royal-arsenal:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:venue:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Artillery Square, Woolwich",
+      "status": "selected",
+      "claimIds": [
+        "claim:royal-arsenal:venue:v2",
+        "claim:royal-arsenal:postcode-discrepancy:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:borough:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:royal-arsenal:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:admission:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:royal-arsenal:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:royal-arsenal:public:v2",
+      "candidateKey": "royal-arsenal",
+      "productionId": "royalArsenalProducersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:royal-arsenal:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:recurrence:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kidbrooke-village:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Fourth Sunday except December.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:hours:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "15:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kidbrooke-village:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Fourth Sunday except December.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:ordinal:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": 4,
+      "status": "selected",
+      "claimIds": [
+        "claim:kidbrooke-village:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:limits:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [
+            12
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:kidbrooke-village:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Fourth Sunday except December.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:venue:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "status": "selected",
+      "claimIds": [
+        "claim:kidbrooke-village:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:borough:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kidbrooke-village:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:admission:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kidbrooke-village:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kidbrooke-village:public:v2",
+      "candidateKey": "kidbrooke-village",
+      "productionId": "kidbrookeVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kidbrooke-village:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:recurrence:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:ham-parade-market:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Visitor location and hours corroborated; operator terms specify January exception.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:hours:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:ham-parade-market:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Visitor location and hours corroborated; operator terms specify January exception.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:ordinal:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": 1,
+      "status": "selected",
+      "claimIds": [
+        "claim:ham-parade-market:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:limits:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [
+            1
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:ham-parade-market:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Visitor location and hours corroborated; operator terms specify January exception.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:venue:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Ham Parade KT2 5PU",
+      "status": "selected",
+      "claimIds": [
+        "claim:ham-parade-market:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:borough:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ham-parade-market:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:admission:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ham-parade-market:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ham-parade-market:public:v2",
+      "candidateKey": "ham-parade-market",
+      "productionId": "hamParadeMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ham-parade-market:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:recurrence:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kew-village:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:hours:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "14:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kew-village:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:ordinal:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": 1,
+      "status": "selected",
+      "claimIds": [
+        "claim:kew-village:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:limits:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [
+            1
+          ],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:kew-village:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:venue:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Kew village, Richmond",
+      "status": "selected",
+      "claimIds": [
+        "claim:kew-village:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:borough:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kew-village:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:admission:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kew-village:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kew-village:public:v2",
+      "candidateKey": "kew-village",
+      "productionId": "kewVillageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kew-village:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:recurrence:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "6": {
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:hours:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "6": {
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:ordinal:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": 3,
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:limits:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "months": [],
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:surbiton-farmers:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:venue:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Maple Road, Surbiton KT6 4AW",
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:borough:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surbiton-farmers:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:admission:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surbiton-farmers:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:public:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surbiton-farmers:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:explicit-dates:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:explicit-dates:v2"
+      ],
+      "rationale": "Explicit edition evidence separate from normal recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:explicit-hours:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:00",
+        "closes": "13:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:explicit-hours:v2"
+      ],
+      "rationale": "Explicit edition evidence separate from normal recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbiton-farmers:explicit-admission:v2",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surbiton-farmers:explicit-admission:v2"
+      ],
+      "rationale": "Explicit edition evidence separate from normal recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
