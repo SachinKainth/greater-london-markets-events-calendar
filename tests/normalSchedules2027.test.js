@@ -2,6 +2,7 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  chaltonStreetMarket: 155,
   duckPond: 12,
   carBoot: 8,
   antiques: 12,
@@ -161,6 +162,7 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  chaltonStreetMarket: "Chalton Street Market",
   duckPond: "Duck Pond",
   carBoot: "Car Boot Sale",
   antiques: "Antiques",
