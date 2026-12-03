@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "generatedDate": "2026-12-03",
-  "basedOnMain": "e1aaccbf39e8d6c44fdd8db415bb10ed2d48f01b",
+  "basedOnMain": "a9ac41a1741dc33a6940211b32c3ad26e767208e",
   "status": "working queue; reconciled with merged #113 and proposed book swap; not final disposition or blanket verification",
   "purpose": "Derived from living tracker including proposed book-swap update. Retain all unresolved identities, exact blockers and proposed issue ownership for future review; do not treat historical retrieval assertions as new evidence. #48 canonical evidence migration remains deferred.",
   "counts": {
@@ -27,7 +27,7 @@
       "trackerEvidence": "[Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator says February 2027, fortnightly 10–14 but no first date. Other directory dates not independently confirmed; no anchor.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "First explicitly dated 2027 Balham sale",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "barking",
@@ -81,16 +81,16 @@
       "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold.; brixtonVillageMarketRow; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): daily normal schedule, Monday 08–18; other days hours withheld due to closing conflict and midnight representation; proposed in this PR",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "Resolve 23:30 versus midnight and unit-specific hours",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "canopy",
       "name": "Canopy Market",
       "status": "Partially integrated",
-      "trackerEvidence": "canopyMarket; [Hold resolution two evidence](verification/2027-resolve-market-holds-two-2026-12-03.json); Merged supported schedule only (PR #98): Operator's dedicated About page distinguishes full Fri–Sun market and food-only Wednesday/Thursday. King's Cross estate page lists bank holiday Mondays 11–18 but 2027 holiday and seasonal specifics not verified; no Monday or Christmas extensions projected. Entry free. Separate nonoverlapping weekday food-only schedule, not an additional staged identity. Published Christmas 2026 Tuesday openings not carried into 2027.; secondary ID canopyStreetFood",
+      "trackerEvidence": "canopyMarket; [Hold resolution two evidence](verification/2027-resolve-market-holds-two-2026-12-03.json); Merged supported schedule only (PR #98): Operator's dedicated About page distinguishes full Fri–Sun market and food-only Wednesday/Thursday. King's Cross estate page lists bank holiday Mondays 11–18 but 2027 holiday and seasonal specifics not verified; no Monday or Christmas extensions projected. Entry free. Separate nonoverlapping weekday food-only schedule, not an additional staged identity. Published Christmas 2026 Tuesday openings not carried into 2027.; secondary ID canopyStreetFood; [Seven Sisters holiday recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json): estate bank-holiday Monday hours conflict with operator's seasonal Monday-closure statement; hold until 2027 timetable",
       "reviewOwnerIssue": "#40",
-      "reviewTrigger": "2027 holiday timetable and exceptions",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "reviewTrigger": "2027 holiday timetable; reconcile estate Monday hours against operator seasonal Monday-closure statement.",
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "capital-antique-pimlico",
@@ -238,7 +238,7 @@
       "trackerEvidence": "maltbyStreetMarket; [Exception/specialism evidence](verification/2027-market-exceptions-and-specialisms-2026-12-02.json); merged weekends only; summer Fridays unresolved; PR #84; [Maltby reopening and parallel rechecks](verification/2027-maltby-and-parallel-rechecks-2026-12-03.json): explicitly reopens 9 January (individual date, hours unknown); remove 2–3 January projections; Saturday hours conflicting, current operator approximate 10:30–17:00; seasonal Fridays unresolved",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "Summer Friday season dates and Saturday hours discrepancy",
-      "sourceReviewThisPass": "Rechecked in verification/2027-book-swap-reconciled-2026-12-03.json; see access limits"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "nest-burns-ceilidh",
@@ -274,7 +274,7 @@
       "trackerEvidence": "[Art and autumn fair evidence](verification/2027-autumn-fairs-open-studios-2026-12-03.json); 11–14 March 2027 at Truman Brewery in headline; venue details coming soon. Public days vs opening night not specified; hold pending public access split.; rechecked [Baseline fair recheck three](verification/2027-baseline-fairs-recheck-three-2026-12-03.json): October 2026 footer cannot establish March 2027 public sessions.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Public vs preview dates and visitor tickets",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "peckham-carboot",
@@ -283,7 +283,7 @@
       "trackerEvidence": "[Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Operator states every other Sunday mid-February to December. Homepage 21 February belongs to Leyton, not Peckham. No target-year anchor.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "First explicitly dated 2027 Peckham sale",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "portobello-road",
@@ -325,10 +325,10 @@
       "key": "seven-sisters",
       "name": "Seven Sisters Market",
       "status": "Partially integrated",
-      "trackerEvidence": "sevenSistersMarket; [Hold resolution two evidence](verification/2027-resolve-market-holds-two-2026-12-03.json); Merged supported schedule only (PR #98): Visitor page and trader enquiries agree 09–20 Mon–Sat; homepage footer states 08–20, retain conflict. Sundays 10–16. Bank holidays explicitly 10–16, but current normal rule cannot override hours on individual dates; withhold bank holidays rather than publish weekday hours. Conservative Christmas exclusion. Indoor/outdoor combined one market.; [Maltby reopening and parallel rechecks](verification/2027-maltby-and-parallel-rechecks-2026-12-03.json): visitor page and homepage conflict corroborated; holiday override representation still needed",
+      "trackerEvidence": "sevenSistersMarket; [Hold resolution two evidence](verification/2027-resolve-market-holds-two-2026-12-03.json); Merged supported schedule only (PR #98): Visitor page and trader enquiries agree 09–20 Mon–Sat; homepage footer states 08–20, retain conflict. Sundays 10–16. Bank holidays explicitly 10–16, but current normal rule cannot override hours on individual dates; withhold bank holidays rather than publish weekday hours. Conservative Christmas exclusion. Indoor/outdoor combined one market.; [Maltby reopening and parallel rechecks](verification/2027-maltby-and-parallel-rechecks-2026-12-03.json): visitor page and homepage conflict corroborated; holiday override representation still needed; [Seven Sisters holiday recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json): model now supports date-specific normal hours; five non-festive bank holidays projected 10–16; retain January/December exclusions and weekday conflict",
       "reviewOwnerIssue": "#40",
-      "reviewTrigger": "Bank holiday rules and conflicting opening times; coordinate model #43",
-      "sourceReviewThisPass": "Rechecked in verification/2027-book-swap-reconciled-2026-12-03.json; see access limits"
+      "reviewTrigger": "Confirm January/December festive exceptions and resolve weekday opening discrepancy; five non-festive bank holidays now modelled as normal projections.",
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "urban-makers-spitalfields",
@@ -337,7 +337,7 @@
       "trackerEvidence": "urbanMakersSpitalfields; [Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); Merged supported schedule only (PR #85): Operator confirms Wednesday and last weekend; Wednesday hours in separate operator article. Current recurrence supports single weekday map plus global ordinals, not Wednesday plus last weekend in one identity. Publish Wednesdays only; weekend hours and last-weekend semantics unresolved.",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "2027 weekend calendar; fourth vs last weekend and hours",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
     },
     {
       "key": "wandsworth-arts-fringe",
