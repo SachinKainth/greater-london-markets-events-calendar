@@ -1,0 +1,1394 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate baseline fair decisions from pinned archived observations; no fresh certification or calendar edits.",
+  "batch": "baseline-fairs-three-core",
+  "sources": [
+    {
+      "id": "source:https://www.cotswolds-antiques-art.com/cada-fairs",
+      "url": "https://www.cotswolds-antiques-art.com/cada-fairs",
+      "publisher": "CADA",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://foodiesfestival.com/events/syon-park-london-2/",
+      "url": "https://foodiesfestival.com/events/syon-park-london-2/",
+      "publisher": "Foodies Festival",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "url": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "publisher": "Kensington Antiques Fair",
+      "type": "primary organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:cadaFair",
+      "name": "CADA"
+    },
+    {
+      "id": "org:foodiesFestival",
+      "name": "Foodies Festival"
+    },
+    {
+      "id": "org:kensingtonAntiques",
+      "name": "Kensington Antiques Fair"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:cadaFair",
+      "name": null,
+      "address": "Chelsea Old Town Hall SW3 5EE",
+      "borough": null
+    },
+    {
+      "id": "venue:foodiesFestival",
+      "name": null,
+      "address": "Syon Park TW8 8JF",
+      "borough": null
+    },
+    {
+      "id": "venue:kensingtonAntiques",
+      "name": null,
+      "address": "Kensington Town Hall W8 7NX",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "venueId": "venue:cadaFair",
+      "organiserId": "org:cadaFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "venueId": "venue:foodiesFestival",
+      "organiserId": "org:foodiesFestival"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "venueId": "venue:kensingtonAntiques",
+      "organiserId": "org:kensingtonAntiques"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:cadaFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": "Chelsea Old Town Hall SW3 5EE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-hours-thu:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": "12:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-hours-fri-sat:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-19",
+          "2027-03-20"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": "11:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-21"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": "Public reception sales",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": {
+        "amountGBP": 10,
+        "validity": "all four days"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cadaFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.cotswolds-antiques-art.com/cada-fairs"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": [
+        "2027-05-29",
+        "2027-05-30",
+        "2027-05-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": "Syon Park TW8 8JF",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-hours-weekend:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": "11:00–21:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-hours-mon:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-31"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": "11:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": "Public ticketed festival; subject to licence and landlord consent",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": {
+        "adultFromGBP": 27,
+        "youngAdultGBP": 8,
+        "familyGBP": 59,
+        "multiDayFromGBPPerDay": 15
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:foodiesFestival:baseline-conditions:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent."
+      ],
+      "normalizedValue": "Stale 2026 stage timetable; event subject to licence and landlord consent",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://foodiesfestival.com/events/syon-park-london-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": [
+        "2027-05-30"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": "Kensington Town Hall W8 7NX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-old-hours:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": "10:30–15:30",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-early-metadata:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": "09:00–15:00",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": "10:00–15:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": "Public 10:00; early bird/trade 09:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": {
+        "publicGBP": 6,
+        "earlyBirdOrTradeGBP": 10
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kensingtonAntiques:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:cadaFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Chelsea Old Town Hall SW3 5EE",
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-hours-thu:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "12:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-hours-thu:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-hours-fri-sat:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-19",
+          "2027-03-20"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-hours-fri-sat:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-hours-sun:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-21"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-hours-sun:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public reception sales",
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 10,
+        "validity": "all four days"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:cadaFair:baseline-admission:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cadaFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "cadaFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:cadaFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-29",
+        "2027-05-30",
+        "2027-05-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-dates:v1"
+      ],
+      "rationale": "Dates and hours subject to licence and landlord consent.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Syon Park TW8 8JF",
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-hours-weekend:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–21:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-hours-weekend:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-hours-mon:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-31"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-hours-mon:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public ticketed festival; subject to licence and landlord consent",
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "adultFromGBP": 27,
+        "youngAdultGBP": 8,
+        "familyGBP": 59,
+        "multiDayFromGBPPerDay": 15
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-admission:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:foodiesFestival:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "foodiesFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29",
+          "2027-05-30",
+          "2027-05-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:foodiesFestival:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-30"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Kensington Town Hall W8 7NX",
+      "status": "selected",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–15:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-hours:v1",
+        "claim:kensingtonAntiques:baseline-old-hours:v1",
+        "claim:kensingtonAntiques:baseline-early-metadata:v1"
+      ],
+      "rationale": "Corrected 2027 public hours; early/trade metadata not general opening.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public 10:00; early bird/trade 09:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "publicGBP": 6,
+        "earlyBirdOrTradeGBP": 10
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-admission:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kensingtonAntiques:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "kensingtonAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kensingtonAntiques:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

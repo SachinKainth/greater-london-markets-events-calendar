@@ -1,0 +1,3019 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate baseline fair decisions from pinned archived observations; no fresh certification or calendar edits.",
+  "batch": "baseline-fairs-two",
+  "sources": [
+    {
+      "id": "source:https://www.londoncoffeefestival.com/",
+      "url": "https://www.londoncoffeefestival.com/",
+      "publisher": "London Coffee Festival",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.londoncoffeefestival.com/visiting",
+      "url": "https://www.londoncoffeefestival.com/visiting",
+      "publisher": "London Coffee Festival",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.treasurehousefair.com/visitors",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "publisher": "Treasure House Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.treasurehousefair.com/faq",
+      "url": "https://www.treasurehousefair.com/faq",
+      "publisher": "Treasure House Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "url": "https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "publisher": "British Art Fair",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.britishartfair.co.uk/fair-information",
+      "url": "https://www.britishartfair.co.uk/fair-information",
+      "publisher": "British Art Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.spiritofchristmasfair.co.uk/",
+      "url": "https://www.spiritofchristmasfair.co.uk/",
+      "publisher": "Spirit of Christmas Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit",
+      "url": "https://www.spiritofchristmasfair.co.uk/plan-your-visit",
+      "publisher": "Spirit of Christmas Fair",
+      "type": "primary organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:londonCoffeeFestival",
+      "name": "London Coffee Festival"
+    },
+    {
+      "id": "org:treasureHouseFair",
+      "name": "Treasure House Fair"
+    },
+    {
+      "id": "org:britishArtFair",
+      "name": "British Art Fair"
+    },
+    {
+      "id": "org:spiritOfChristmas",
+      "name": "Spirit of Christmas Fair"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:londonCoffeeFestival",
+      "name": null,
+      "address": "Truman Brewery, F Block G1, Ely's Yard E1 6QR",
+      "borough": null
+    },
+    {
+      "id": "venue:treasureHouseFair",
+      "name": null,
+      "address": "Royal Hospital Chelsea South Grounds SW3 4SR",
+      "borough": null
+    },
+    {
+      "id": "venue:britishArtFair",
+      "name": null,
+      "address": "Saatchi Gallery SW3 4RY",
+      "borough": null
+    },
+    {
+      "id": "venue:spiritOfChristmas",
+      "name": null,
+      "address": "Olympia London, Hammersmith Road W14 8UX",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "venueId": "venue:londonCoffeeFestival",
+      "organiserId": "org:londonCoffeeFestival"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "venueId": "venue:treasureHouseFair",
+      "organiserId": "org:treasureHouseFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "venueId": "venue:britishArtFair",
+      "organiserId": "org:britishArtFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "venueId": "venue:spiritOfChristmas",
+      "organiserId": "org:spiritOfChristmas"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:londonCoffeeFestival:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": "Truman Brewery, F Block G1, Ely's Yard E1 6QR",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": "Consumer Saturday/Sunday; 13–14 May trade only",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-trade-days:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "trade-only",
+        "dates": []
+      },
+      "field": "tradeDates",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": [
+        "2027-05-13",
+        "2027-05-14"
+      ],
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonCoffeeFestival:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        [
+          "13–16 May 2027, Truman Brewery",
+          "Two trade days followed by consumer weekend"
+        ],
+        [
+          "FAQ explicitly dates event 13–16 May 2027, public Saturday and Sunday 15–16 May; Thu/Fri trade days",
+          "Venue F Block G1, Ely's Yard, E1 6QR; FAQ also gives 15 Hanbury Street, same venue/postcode",
+          "Session timings explicitly refer to 2026; 2027 consumer tariff not found"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.londoncoffeefestival.com/visiting"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ]
+      ],
+      "normalizedValue": "Royal Hospital Chelsea South Grounds SW3 4SR",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-hours-preview:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "11:00–21:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-hours-weekday-1:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "11:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-hours-weekend:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-26",
+          "2027-06-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "11:00–19:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-hours-weekday-2:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "11:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-preview-access:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "Paid public preview",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-general-access:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": "General public admission",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-preview-admission:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": {
+        "amountGBP": 100,
+        "eligibility": "paid preview"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-general-admission:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": {
+        "adultGBP": 25,
+        "accompaniedUnder12GBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-stale-table:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "prior-year",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page."
+      ],
+      "normalizedValue": "24–30 June duplicate earlier-year table",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:treasureHouseFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        [
+          "23–29 June 2027 at Royal Hospital Chelsea South Grounds SW3 4SR",
+          "23 June preview 11–21, £100; general admission 24–29 June £25, 24/25/28/29 11–20 and 26/27 11–19; accompanied under-12s free",
+          "Page contains duplicate 24–30 June hours block matching explicit 2026 programme date elsewhere on page; prefer block matching 2027 header",
+          "Preview ticket described alongside general admission and arrival purchase; confirm exact 2027 ticket access before changing production label"
+        ],
+        "23–29 June 2027, paid preview 23 June £100, general admission £25, accompanied children under 12 free. 23 June 11:00–21:00; 24–25 and 28–29 11:00–20:00; 26–27 11:00–19:00. Duplicate older 24–30 June table on same page.",
+        "Explicit 2027 timetable matches first visitor table; FAQ also contains stale 2026 ticket launch wording.",
+        "23 Jun paid preview and 24–29 general admission, hours match #106.",
+        "Explicitly labels 2027 timetable; corroborates preview distinction."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/31",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/visitors"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/32",
+          "sourceIds": [
+            "source:https://www.treasurehousefair.com/faq"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-competing-range:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "fair-envelope",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Conflicting range 24–27 September 2027. Do not silently overwrite visitor page dates. Reconciliation required.",
+        "Conflicting 24–27 Sep 2027. Keep unresolved."
+      ],
+      "normalizedValue": {
+        "from": "2027-09-24",
+        "through": "2027-09-27"
+      },
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/29",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-dates-public:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours.",
+        "Conflicting range 24–27 September 2027. Do not silently overwrite visitor page dates. Reconciliation required.",
+        "Conflicting 24–27 Sep 2027. Keep unresolved."
+      ],
+      "normalizedValue": [
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/29",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-dates-preview:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours.",
+        "Conflicting range 24–27 September 2027. Do not silently overwrite visitor page dates. Reconciliation required.",
+        "Conflicting 24–27 Sep 2027. Keep unresolved."
+      ],
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/29",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": "Saatchi Gallery SW3 4RY",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-preview-access:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-ordinary-days:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": "Ordinary days (not preview)",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:britishArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        [
+          "23–26 September 2027, Saatchi Gallery SW3 4RY",
+          "23 September collectors' preview, 24–26 ordinary days; public access to preview, numerical hours and tariff not stated"
+        ],
+        "23–26 September 2027; 23 September collectors' preview; no published hours or public ticket eligibility.",
+        "23–26 Sep 2027; 23 collectors' preview, no hours."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/28",
+          "sourceIds": [
+            "source:https://www.britishartfair.co.uk/fair-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": [
+        "2027-11-01",
+        "2027-11-02",
+        "2027-11-03",
+        "2027-11-04",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": "Olympia London, Hammersmith Road W14 8UX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": "Seven visitor days",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spiritOfChristmas:baseline-stale-title:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "prior-year",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        [
+          "1–7 November 2027 at Olympia London, seven visitor days",
+          "Page title still 2026; explicit 2027 header and return announcement supersede title"
+        ],
+        [
+          "2027 header 1–7 November; full venue Hammersmith Road W14 8UX",
+          "Detailed hours explicitly dated 2–8 November 2026, do not extrapolate; 2027 tariff not verified"
+        ]
+      ],
+      "normalizedValue": "2026 title and timetable; explicit 2027 header preferred",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-two-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:londonCoffeeFestival:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-dates:v1"
+      ],
+      "rationale": "Historical indexed visitor FAQ separates consumer days from trade days; not a new direct retrieval.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonCoffeeFestival:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Truman Brewery, F Block G1, Ely's Yard E1 6QR",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonCoffeeFestival:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Consumer Saturday/Sunday; 13–14 May trade only",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonCoffeeFestival:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-hours:v1"
+      ],
+      "rationale": "2026 session timings are stale.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonCoffeeFestival:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonCoffeeFestival:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "londonCoffeeFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonCoffeeFestival:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal Hospital Chelsea South Grounds SW3 4SR",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-hours-preview:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–21:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-hours-preview:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-hours-weekday-1:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-hours-weekday-1:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-hours-weekend:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-26",
+          "2027-06-27"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–19:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-hours-weekend:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-hours-weekday-2:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-hours-weekday-2:v1"
+      ],
+      "rationale": "Historical date-specific visitor hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-preview-access:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Paid public preview",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-preview-access:v1"
+      ],
+      "rationale": "Later directly retrieved archive resolves earlier access uncertainty.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-general-access:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "General public admission",
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-general-access:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-preview-admission:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 100,
+        "eligibility": "paid preview"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-preview-admission:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-general-admission:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "adultGBP": 25,
+        "accompaniedUnder12GBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-general-admission:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:treasureHouseFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "treasureHouseFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:treasureHouseFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-dates-public:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:britishArtFair:baseline-dates-public:v1",
+        "claim:britishArtFair:baseline-competing-range:v1"
+      ],
+      "rationale": "24–26 September overlap both recorded organiser ranges; exact preview/final-day conflict remains.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-dates-preview:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:britishArtFair:baseline-dates-preview:v1",
+        "claim:britishArtFair:baseline-competing-range:v1"
+      ],
+      "rationale": "23 September collectors' preview appears only on visitor page; public eligibility and competing range unresolved.",
+      "nextReview": "Review source for dates and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Saatchi Gallery SW3 4RY",
+      "status": "selected",
+      "claimIds": [
+        "claim:britishArtFair:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-preview-access:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:britishArtFair:baseline-preview-access:v1"
+      ],
+      "rationale": "Collectors' preview access not established.",
+      "nextReview": "Review source for publicEligibility and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-ordinary-days:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Ordinary days (not preview)",
+      "status": "selected",
+      "claimIds": [
+        "claim:britishArtFair:baseline-ordinary-days:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:britishArtFair:baseline-hours:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:britishArtFair:baseline-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:britishArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "britishArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:britishArtFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-11-01",
+        "2027-11-02",
+        "2027-11-03",
+        "2027-11-04",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-dates:v1"
+      ],
+      "rationale": "Historical dated schedule; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-venue:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Olympia London, Hammersmith Road W14 8UX",
+      "status": "selected",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Seven visitor days",
+      "status": "selected",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-hours:v1"
+      ],
+      "rationale": "Detailed timetable dated 2–8 November 2026.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spiritOfChristmas:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "spiritOfChristmas",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spiritOfChristmas:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

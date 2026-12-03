@@ -1,0 +1,1704 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate baseline fair decisions from pinned archived observations; no fresh certification or calendar edits.",
+  "batch": "baseline-fairs-three-multi-venue",
+  "sources": [
+    {
+      "id": "source:https://affordableartfair.com/london/",
+      "url": "https://affordableartfair.com/london/",
+      "publisher": "Affordable Art Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://affordableartfair.com/fairs/london-battersea-spring/",
+      "url": "https://affordableartfair.com/fairs/london-battersea-spring/",
+      "publisher": "Affordable Art Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://affordableartfair.com/fairs/london-hampstead/",
+      "url": "https://affordableartfair.com/fairs/london-hampstead/",
+      "publisher": "Affordable Art Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://affordableartfair.com/fairs/london-battersea-autumn/",
+      "url": "https://affordableartfair.com/fairs/london-battersea-autumn/",
+      "publisher": "Affordable Art Fair",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://localmakers.uk/markets",
+      "url": "https://localmakers.uk/markets",
+      "publisher": "Local Makers Market",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://localmakers.uk/apply",
+      "url": "https://localmakers.uk/apply",
+      "publisher": "Local Makers Market",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://localmakers.uk/market-locations/corner-corner",
+      "url": "https://localmakers.uk/market-locations/corner-corner",
+      "publisher": "Local Makers Market",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://localmakers.uk/market-locations/wanstead",
+      "url": "https://localmakers.uk/market-locations/wanstead",
+      "publisher": "Local Makers Market",
+      "type": "primary organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:affordableArtFair",
+      "name": "Affordable Art Fair"
+    },
+    {
+      "id": "org:localMakers",
+      "name": "Local Makers Market"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:affordableArtFair",
+      "name": null,
+      "address": null,
+      "borough": null
+    },
+    {
+      "id": "venue:localMakers",
+      "name": null,
+      "address": null,
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "venueId": "venue:affordableArtFair",
+      "organiserId": "org:affordableArtFair"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "venueId": "venue:localMakers",
+      "organiserId": "org:localMakers"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:affordableArtFair:baseline-envelopes:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "fair-envelope",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": [
+        {
+          "from": "2027-03-03",
+          "through": "2027-03-07"
+        },
+        {
+          "from": "2027-05-05",
+          "through": "2027-05-09"
+        },
+        {
+          "from": "2027-10-13",
+          "through": "2027-10-17"
+        }
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-spring-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission."
+      ],
+      "normalizedValue": "Evolution London, Battersea Park",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-hampstead-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours."
+      ],
+      "normalizedValue": "Lower Fairground Site NW3 1TH",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-autumn-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:affordableArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+        "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+        "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+        "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://affordableartfair.com/london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-spring/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-hampstead/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://affordableartfair.com/fairs/london-battersea-autumn/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "All eleven London dates match current schedule, all 11–16 and free visitor entry; confirms previously missing Wanstead hours.",
+        "All eleven dates/locations corroborated; stall fees not visitor prices."
+      ],
+      "normalizedValue": [
+        "2027-02-06",
+        "2027-02-07",
+        "2027-04-03",
+        "2027-05-01",
+        "2027-06-05",
+        "2027-07-03",
+        "2027-08-07",
+        "2027-09-04",
+        "2027-11-20",
+        "2027-11-21",
+        "2027-11-27"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-abney-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-11-20",
+          "2027-11-21"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+        "All eleven dates/locations corroborated; stall fees not visitor prices."
+      ],
+      "normalizedValue": "Abney Public Hall",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-corner-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+        "Canada Water and 3 July 2027 corroborated; visitor hours unavailable.",
+        "All eleven dates/locations corroborated; stall fees not visitor prices."
+      ],
+      "normalizedValue": "Corner Corner, Canada Water",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/corner-corner"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-wanstead-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-27"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+        "Public browsing of indoor/outdoor stalls described; 27 Nov 2027 corroborated; hours unavailable.",
+        "All eleven dates/locations corroborated; stall fees not visitor prices."
+      ],
+      "normalizedValue": "Christchurch Hall, Wanstead",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "All eleven London dates match current schedule, all 11–16 and free visitor entry; confirms previously missing Wanstead hours.",
+        "27 Nov 2027 11–16, free visitor entry.",
+        "Visitor hours 11–16."
+      ],
+      "normalizedValue": "11:00–16:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/27",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/corner-corner"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Public browsing of indoor/outdoor stalls described; 27 Nov 2027 corroborated; hours unavailable.",
+        "All eleven London dates match current schedule, all 11–16 and free visitor entry; confirms previously missing Wanstead hours."
+      ],
+      "normalizedValue": "Public visitor browsing",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "All eleven London dates match current schedule, all 11–16 and free visitor entry; confirms previously missing Wanstead hours.",
+        "27 Nov 2027 11–16, free visitor entry."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "2027 calendar and London venues listed in search extract; no full direct page text.",
+        "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+        "Canada Water and 3 July 2027 corroborated; visitor hours unavailable.",
+        "Public browsing of indoor/outdoor stalls described; 27 Nov 2027 corroborated; hours unavailable.",
+        "All eleven London dates match current schedule, all 11–16 and free visitor entry; confirms previously missing Wanstead hours.",
+        "All eleven dates/locations corroborated; stall fees not visitor prices.",
+        "27 Nov 2027 11–16, free visitor entry.",
+        "Visitor hours 11–16."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/corner-corner"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/26",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/27",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/corner-corner"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:localMakers:baseline-direct-access-gap:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "2027 calendar and London venues listed in search extract; no full direct page text.",
+        "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+        "Canada Water and 3 July 2027 corroborated; visitor hours unavailable.",
+        "Public browsing of indoor/outdoor stalls described; 27 Nov 2027 corroborated; hours unavailable."
+      ],
+      "normalizedValue": "Direct page zero readable lines; historical indexed result only",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://localmakers.uk/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://localmakers.uk/apply"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/corner-corner"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://localmakers.uk/market-locations/wanstead"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:affordableArtFair:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-dates:v1",
+        "claim:affordableArtFair:baseline-envelopes:v1"
+      ],
+      "rationale": "Programme envelopes match existing dates; first-day preview/public access requires verification.",
+      "nextReview": "Review source for dates and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-spring-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Evolution London, Battersea Park",
+      "status": "selected",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-spring-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-hampstead-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Lower Fairground Site NW3 1TH",
+      "status": "selected",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-hampstead-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-autumn-venue:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-autumn-venue:v1"
+      ],
+      "rationale": "Exact autumn venue not independently established by archived excerpt.",
+      "nextReview": "Review source for venue and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-hours:v1"
+      ],
+      "rationale": "2027 times not announced; 2026 and shuttle times not visitor hours.",
+      "nextReview": "Review source for hours and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-public:v1"
+      ],
+      "rationale": "Preview/public split unresolved.",
+      "nextReview": "Review source for publicEligibility and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-admission:v1"
+      ],
+      "rationale": "Artwork prices are not entry fees.",
+      "nextReview": "Review source for admission and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:affordableArtFair:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "affordableArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-05-05",
+          "2027-05-06",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-10-13",
+          "2027-10-14",
+          "2027-10-15",
+          "2027-10-16",
+          "2027-10-17"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:affordableArtFair:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-dates:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-06",
+        "2027-02-07",
+        "2027-04-03",
+        "2027-05-01",
+        "2027-06-05",
+        "2027-07-03",
+        "2027-08-07",
+        "2027-09-04",
+        "2027-11-20",
+        "2027-11-21",
+        "2027-11-27"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-dates:v1"
+      ],
+      "rationale": "Historical indexed organiser full text and applications; direct pages previously yielded zero readable lines; review retrieval quality.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-abney-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-11-20",
+          "2027-11-21"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Abney Public Hall",
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-abney-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-corner-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Corner Corner, Canada Water",
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-corner-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-wanstead-venue:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-27"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Christchurch Hall, Wanstead",
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-wanstead-venue:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-hours:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–16:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-hours:v1"
+      ],
+      "rationale": "Later indexed full text supplies hours; earlier direct retrieval failure retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-public:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public visitor browsing",
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-public:v1"
+      ],
+      "rationale": "",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-admission:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:localMakers:baseline-admission:v1"
+      ],
+      "rationale": "Free visitor entry in later indexed full text; stall fees excluded.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:localMakers:baseline-borough:v1",
+      "candidateKey": null,
+      "productionId": "localMakers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03",
+          "2027-08-07",
+          "2027-09-04",
+          "2027-11-20",
+          "2027-11-21",
+          "2027-11-27"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:localMakers:baseline-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review source for borough and target-year visitor scope.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
