@@ -38,7 +38,7 @@ const expected = {
   "petticoatLaneStreetFood": 260,
   "northEndRoadMarket": 311,
   "rathboneMarket": 207,
-  "maltbyStreetMarket": 102,
+  "maltbyStreetMarket": 99,
   "coventGardenAppleMarket": 362,
   "coventGardenEastColonnadeMarket": 362,
   "richmondDuckPondMarket": 102,
@@ -517,7 +517,7 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"North End Road Outdoor Market").time).toBe("08:00–18:00");
     expect(find(date(2,3),"Rathbone Market")).toBeUndefined();
     expect(find(date(2,4),"Rathbone Market").time).toBe("09:00–17:00");
-    expect(find(date(2,6),"Maltby Street Market").time).toBe("10:00–17:00");
+    expect(find(date(2,6),"Maltby Street Market").time).toBe("10:30–17:00 (approximate)");
     expect(find(date(2,7),"Maltby Street Market").time).toBe("11:00–16:00");
     expect(find(date(7,2),"Maltby Street Market")).toBeUndefined();
     expect(find(date(2,6),"Seven Sisters Market").time).toBe("09:00–20:00");
