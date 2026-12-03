@@ -1,0 +1,152 @@
+/** @jest-environment node */
+import { readFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { resolve } from "node:path";
+import { calendarData } from "../js/data/2027/calendar.js";
+import { eventCatalog } from "../js/data/eventCatalog.js";
+import { migrateLegacyManifest } from "../scripts/evidence/legacyImport.js";
+import { readEvidenceDatabase, evidenceSources, evidenceCoverage, databaseSummary, eventHistory, exportEvidence, toCsv } from "../scripts/evidence/database.js";
+
+const root=process.cwd();
+const db=readEvidenceDatabase(root);
+const load=path=>readFileSync(resolve(root,path),"utf8");
+const json=path=>JSON.parse(load(path));
+const hash=content=>createHash("sha1").update("blob "+Buffer.byteLength(content,"utf8")+"\0").update(content).digest("hex");
+const pointer=(doc,ref)=>ref.split("/").slice(1).reduce((v,key)=>v?.[key.replace(/~1/g,"/").replace(/~0/g,"~")],doc);
+const unique=values=>expect(new Set(values).size).toBe(values.length);
+const candidateKeys=new Set(db.inventory.candidates.map(c=>c.key));
+const productionIds=new Set(db.inventory.production.map(p=>p.id));
+const archivePaths=new Set(db.archiveIndex.archives.map(a=>a.path));
+
+describe("2027 provenance database frozen inventory and migration",()=>{
+  test("all published date pairs, full overrides, normal rules and IDs match the calendar",()=>{
+    const dated=db.inventory.production.flatMap(p=>p.explicitOccurrences.map(e=>({eventId:p.id,...e})));
+    const byKey=(a,b)=>(a.date+"|"+a.eventId).localeCompare(b.date+"|"+b.eventId);
+    expect(dated.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
+    expect(db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]).sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
+    expect(productionIds.size).toBe(328);
+    expect([...productionIds].every(id=>Object.hasOwn(eventCatalog,id))).toBe(true);
+    expect(db.inventory.counts).toEqual({productionIds:328,explicitOccurrences:622,normalRules:161,candidates:324,complete:287,partial:18,held:19});
+    unique(dated.map(e=>e.date+"|"+e.eventId));
+  });
+  test("all staged identities, crosswalk, dispositions, baseline gaps and archival links retained",()=>{
+    const staged=json(db.inventory.stagingPath).records;
+    expect([...candidateKeys].sort()).toEqual(staged.map(c=>c.key).sort());
+    expect(candidateKeys.size).toBe(324);
+    for(const c of db.inventory.candidates) {
+      expect(pointer({records:staged},c.stagingPointer).key).toBe(c.key);
+      expect(c.evidencePaths.length).toBeGreaterThan(0);
+      expect(c.evidencePaths.every(p=>archivePaths.has(p))).toBe(true);
+      expect(c.productionIds.every(id=>productionIds.has(id))).toBe(true);
+      if(c.recordedDisposition==="Held") expect(c.review).not.toBeNull();
+      else expect(c.productionIds.length).toBeGreaterThan(0);
+    }
+    for(const p of db.inventory.production){
+      expect(p.evidencePaths.length).toBeGreaterThan(0);
+      expect(p.evidencePaths.every(path=>archivePaths.has(path))).toBe(true);
+      expect(p.candidateKeys.sort()).toEqual(db.inventory.candidates.filter(c=>c.productionIds.includes(p.id)).map(c=>c.key).sort());
+    }
+    const queue=json(db.inventory.followupPath);
+    expect(db.inventory.candidates.filter(c=>c.review).map(c=>c.key).sort()).toEqual(queue.pending.map(c=>c.key).sort());
+    expect(db.inventory.baselineReview.map(p=>p.productionId).sort()).toEqual(queue.baseline.map(p=>p.productionId).sort());
+  });
+  test("every structured verification manifest appears exactly once",()=>{
+    const expected=db.archiveIndex.archives.filter(a=>a.kind==="verification-json");
+    expect(expected).toHaveLength(51);
+    expect(db.manifests.map(m=>m.archive.path).sort()).toEqual(expected.map(a=>a.path).sort());
+    unique(db.manifests.map(m=>m.archive.path));
+  });
+  test.each(db.batches.map((batch,i)=>[i+1,batch]))("batch %i deterministically preserves archived records, identities and links",(_n,batch)=>{
+    for(const m of batch.manifests){
+      const archive=db.archiveIndex.archives.find(a=>a.path===m.archive.path);
+      const content=load(archive.path);
+      expect(hash(content)).toBe(archive.blobSha);
+      expect(m.archive.blobSha).toBe(archive.blobSha);
+      const expected=migrateLegacyManifest(archive,JSON.parse(content),db.inventory);
+      expect(JSON.stringify(m)===JSON.stringify(expected)).toBe(true);
+      unique(m.records.map(r=>r.id));unique(m.observations.map(o=>o.id));unique(m.claims.map(c=>c.id));unique(m.decisions.map(d=>d.id));
+      const records=new Set(m.records.map(r=>r.id)), obs=new Set(m.observations.map(o=>o.id)), sources=new Set(m.sources.map(s=>s.id));
+      for(const o of m.observations){
+        expect(records.has(o.id)).toBe(true);
+        expect(o.sourceId===null||sources.has(o.sourceId)).toBe(true);
+        expect(o.verificationState).toBe("historical-reported-unreviewed");
+        if(o.consultation.value===null) expect(o.consultation.precision).toBe("unknown");
+      }
+      for(const c of m.claims){
+        expect(records.has(c.recordId)).toBe(true);
+        expect(c.observationId===null||obs.has(c.observationId)).toBe(true);
+        expect(c.reviewRequired).toBe(true);
+        expect(c.relation).toBe("not-assessed");
+      }
+      for(const d of m.decisions){
+        expect(records.has(d.recordId)).toBe(true);
+        expect(d.resolvedObservationIds.every(id=>obs.has(id))).toBe(true);
+      }
+    }
+  });
+  test("all archived Markdown notes and large research files retain headings and URL locators",()=>{
+    const expected=db.archiveIndex.archives.filter(a=>a.path.endsWith(".md"));
+    const documents=db.markdown.flatMap(x=>x.documents);
+    expect(documents.map(d=>d.archive.path).sort()).toEqual(expected.map(a=>a.path).sort());
+    for(const d of documents){
+      const content=load(d.archive.path);
+      const lines=content.split("\n");
+      expect(hash(content)).toBe(d.archive.blobSha);
+      expect(lines).toHaveLength(d.lineCount);
+      for(const h of d.headings) expect(lines[h.line-1]).toContain(h.title);
+      for(const l of d.links) expect(lines[l.line-1].slice(l.column-1).startsWith(l.url)).toBe(true);
+    }
+  });
+  test("five curated pilots retain source references, contradictions, unknowns and decisions",()=>{
+    const pilot=db.curated.find(x=>x.events.length===5);
+    expect(pilot.events.map(e=>e.candidateKey).sort()).toEqual(["crook-log","giant-london-flea","judys-blackheath","canary-wharf-winter-lights","seven-sisters"].sort());
+    const sources=new Set(pilot.sources.map(s=>s.id)), claims=new Map(pilot.claims.map(c=>[c.id,c]));
+    unique(pilot.claims.map(c=>c.id));unique(pilot.decisions.map(d=>d.id));
+    for(const event of pilot.events){
+      expect(candidateKeys.has(event.candidateKey)).toBe(true);
+      expect(productionIds.has(event.productionId)).toBe(true);
+      expect(pilot.venues.some(v=>v.id===event.venueId)).toBe(true);
+      expect(pilot.organisations.some(o=>o.id===event.organiserId)).toBe(true);
+    }
+    for(const item of [...pilot.claims,...pilot.accessAttempts]){
+      for(const ref of item.evidenceRefs){
+        expect(archivePaths.has(ref.path)).toBe(true);
+        expect(ref.sourceIds.every(id=>sources.has(id))).toBe(true);
+        if(ref.pointer!==undefined) expect(pointer(json(ref.path),ref.pointer)).not.toBeUndefined();
+        else expect(ref.lineStart>=1&&ref.lineEnd>=ref.lineStart&&ref.lineEnd<=load(ref.path).split("\n").length).toBe(true);
+      }
+    }
+    for(const d of pilot.decisions){
+      expect(d.claimIds.length).toBeGreaterThan(0);
+      expect(d.claimIds.every(id=>claims.has(id))).toBe(true);
+      if(d.status==="selected") expect(d.claimIds.some(id=>claims.get(id).relation==="supports")).toBe(true);
+    }
+    expect(pilot.claims.some(c=>c.candidateKey==="giant-london-flea"&&c.relation==="contradicts")).toBe(true);
+    expect(pilot.decisions.some(d=>d.candidateKey==="canary-wharf-winter-lights"&&d.field==="hours"&&d.status==="unknown"&&d.selectedValue===null)).toBe(true);
+    expect(pilot.decisions.some(d=>d.candidateKey==="seven-sisters"&&d.status==="held"&&d.selectedValue===null)).toBe(true);
+    expect(pilot.accessAttempts.find(a=>a.candidateKey==="crook-log").sourceId).toBeNull();
+  });
+  test("generated reports distinguish archive links from reviewed claims",()=>{
+    const summary=databaseSummary(db), coverage=evidenceCoverage(db), sources=evidenceSources(db);
+    expect(summary.migratedVerificationManifests).toBe(51);
+    expect(summary.historical.records).toBe(1423);
+    expect(summary.historical.observations).toBe(932);
+    expect(summary.historical.claims).toBe(1484);
+    expect(summary.historical.decisions).toBe(457);
+    expect(summary.historical.unclassifiedClaims).toBe(1103);
+    expect(summary.curatedClaims).toBe(34);
+    expect(summary.curatedDecisions).toBe(27);
+    expect(summary.curatedCandidateKeys).toBe(5);
+    expect(summary.productionWithArchiveLink).toBe(328);
+    expect(summary.candidatesWithArchiveLink).toBe(324);
+    expect(coverage).toHaveLength(652);
+    unique(sources.map(s=>s.id));
+    expect(eventHistory(db,"crookLogAntiques").curatedClaims.length).toBeGreaterThan(0);
+    expect(eventHistory(db,"not-an-event")).toBeNull();
+    expect(exportEvidence(db,"observations")).toHaveLength(932);
+    expect(toCsv([{value:"=1+1",note:'quoted "text"'}])).toContain('"\'=1+1"');
+    expect(toCsv([{value:"a,b"}])).toContain('"a,b"');
+    expect(()=>exportEvidence(db,"invalid")).toThrow();
+  });
+});
