@@ -141,5 +141,34 @@
       ],
       "decision": "Add October only, retain March-specific time and ticket URL as overrides; no extrapolated October time. Preserve prior March evidence in specialist fair manifest."
     }
-  ]
+  ],
+  "followUpRecheck": {
+    "consultedDate": "2026-12-03",
+    "observations": [
+      {
+        "sourceId": "diary",
+        "url": "https://vip-24.com/events-diary/",
+        "retrievalOutcome": "direct open failed; full indexed monthly text returned",
+        "facts": "All seven London dates confirmed (six additions plus March Russell Square); January Victoria now listed as tickets coming soon."
+      },
+      {
+        "sourceId": "victoria-jan",
+        "url": "https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+        "retrievalOutcome": "direct retrieval succeeded with query parameter; bare URL failed",
+        "facts": "January 30 10:00–16:30, standard £6 from noon, early £12 from 10:00, 80 Vincent Square SW1P 2PB."
+      },
+      {
+        "sourceId": "wembley-ticket",
+        "url": "https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356",
+        "retrievalOutcome": "direct retrieval succeeded",
+        "facts": "April 18, header 09:00–15:00, description closes 16:00; omit time."
+      },
+      {
+        "sourceId": "venues",
+        "url": "https://vip-24.com/venues/",
+        "retrievalOutcome": "direct retrieval succeeded",
+        "facts": "Victoria directory postcode SW1P 2PE conflicts with ticket listing; Russell Square WC1H 0DG, Wembley HA9 0JT."
+      }
+    ]
+  }
 }
