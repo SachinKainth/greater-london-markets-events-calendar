@@ -7,20 +7,20 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 50 |
-| Fully verified and integrated staged candidates | 274 (134 dated, 140 complete normal patterns) |
+| Pending candidate dispositions (including partial and holds) | 47 |
+| Fully verified and integrated staged candidates | 277 (137 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
-| Partially integrated | 14 |
+| Partially integrated | 13 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 36 |
+| Held pending conflicting, insufficient or scope evidence | 34 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 9 (11 additional partial; zero still awaiting initial independent review; Flower Market correction merged in PR #101) |
-| Current explicit dated entries (after this PR) | 535 |
-| Current scheduled production IDs | 309 unique (157 normal rules; car boot also has explicit dates) |
-| Additional explicit dated entries over original baseline (after this PR) | 441 |
+| Current explicit dated entries (after this PR) | 541 |
+| Current scheduled production IDs | 311 unique (157 normal rules; car boot also has explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 447 |
 | Normal operating patterns (after this PR) | 157 |
 | Normal-pattern date matches (after this PR; not confirmed editions) | 23508 |
 
@@ -359,9 +359,9 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | venn-street | Venn Street Market | standing | 0 | Integrated — verified | vennStreetMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
 | ☑ | venue28-wedding-fair | Venue 28 Boutique Wedding Fair | dated | 1 | Integrated — verified | venue28WeddingFair; [Independent event evidence](verification/2027-independent-spring-events-2026-12-03.json); 1 explicit dates proposed; merged PR #93; reconciled 2026-12-03 |
 | ☑ | victoria-park | Victoria Park Market | standing | 0 | Integrated — verified | victoriaParkMarket; [Weekly market evidence](verification/2027-weekly-market-batch-three-2026-12-02.json); normal operating pattern only; merged PR #79; reconciled 2026-12-02 |
-| ☐ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Partially integrated | vipRecordRussellSquare; [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); 1 merged date; 10 October held; PR #63; reconciled 1 December 2026 |
-| ☐ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
-| ☐ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Held | [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); PR #63 |
+| ☑ | vip-record-russell-square | VIP Record Fair Russell Square | dated | 2 | Integrated — verified | vipRecordRussellSquare; both explicit editions supported; March details preserved, October hours unknown; [VIP record fair recovery evidence](verification/2027-vip-record-fair-recovery-2026-12-03.json); previous [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); proposed in this PR |
+| ☑ | vip-record-victoria | VIP Record Fair Victoria | dated | 4 | Integrated — verified | vipRecordVictoria; four explicit editions; January-specific hours verified, remaining hours unknown; [VIP record fair recovery evidence](verification/2027-vip-record-fair-recovery-2026-12-03.json); previous [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); proposed in this PR |
+| ☑ | vip-record-wembley | VIP Record Fair Wembley | dated | 1 | Integrated — verified | vipRecordWembley; one explicit edition; conflicting closing hours omitted; [VIP record fair recovery evidence](verification/2027-vip-record-fair-recovery-2026-12-03.json); previous [Specialist fair verification](verification/2027-specialist-fairs-2026-12-01.md); proposed in this PR |
 | ☑ | walthamstow-flea | Walthamstow Flea Market | dated | 2 | Integrated — verified | walthamstowFlea; [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); 2 merged dates; PR #68; reconciled 2026-12-01 |
 | ☑ | walthamstow-saturday-social | Walthamstow Saturday Social Food Market | standing | 0 | Integrated — verified | walthamstowSaturdaySocial; [Community market evidence](verification/2027-monthly-community-market-batch-2026-12-02.json); normal pattern; merged PR #85; reconciled 2026-12-02 |
 | ☑ | walthamstow-sunday-social | Walthamstow Sunday Social Market | standing | 0 | Integrated — verified | walthamstowSundaySocialMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
@@ -530,3 +530,7 @@ PR #100 merged at `7f8fb97e141034bc5d236ec4f3059d65ade18b1f` after successful CI
 ## Legacy recurrence migration — 3 December 2026
 
 PR #101 merged at `372a0a973b1187d73ae690c2f193520b8204a712` after successful CI run 47084401859. Reopened organiser [Flower Market calendar](https://chiswickflowermarket.com/calendar/), [car boot homepage](https://chiswickcarbootsale.com/), [Duck Pond](https://duckpondmarket.com/chiswick), [Cheese Market](https://www.chiswickcheesemarket.uk/visit-us/), [Food Market](https://thefoodmarketchiswick.com/) and [FoodSt](https://www.foodst.co.uk/about-our-markets) on 2026-12-03 (date precision). Flower calendar confirms all eleven individual dates and seasonal hours; car boot confirms February, March and April only, plus usual first Sunday excluding January; Duck Pond first Sundays 10–16, cheese third Sundays 09:30–15, Food Market Sundays 10–14 reaffirmed. FoodSt primary page only November 2026; [2026 council premises decision](https://democraticservices.hounslow.gov.uk/mgAi.aspx?ID=141471) establishes fourth-Sunday entertainment 11–16 conditional on street-trading licence; [local calendar](https://chiswickcalendar.co.uk/event/foodst-old-market-place/2027-06-27/) lists projected June edition. Antiques primary dates URL inaccessible on this recheck; [council 2025 decision](https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?Id=20263) corroborates second Sundays 09–15 but not current permission; [local calendar](https://chiswickcalendar.co.uk/event/chiswick-antiques-vintage-market-old-market-place/2027-08-08/) lists projected August edition. Retain normal patterns rather than claiming individual confirmation; licensing and exceptions remain unresolved. No Boxing Day FoodSt projection (precaution, not a confirmed cancellation); preserve existing Food Market exclusions. Convert 14 existing projected dates to individually confirmed entries and six other recurring rules to labelled normal schedules, removing all seven legacy 2027 rules; no new identities. Proposed counts: 535 explicit, 157 normal rules, 23,508 potential matches, 309 unique IDs. All staged dispositions unchanged. No 2026 or active-year changes. Existing historical observations preserved in [Chiswick baseline evidence](verification/2027-chiswick-baseline-2026-12-03.json).
+
+## VIP record fair recovery — 3 December 2026
+
+PR #102 merged at `8ea44f53f5fb9bd4a70198619a1bfed0b9655569` after replacement CI 47087276466 passed. Initial CI failed three stale assertions (dated count/pairs, Chiswick area, legacy recurrence API); corrected independent fixtures and public holiday assertions without weakening checks. Reopened organiser diary and venue index plus edition-specific tickets: [VIP record fair recovery evidence](verification/2027-vip-record-fair-recovery-2026-12-03.json) records eight source observations including failed retrievals and address/hour conflicts. Six additional individually supported dates across three original identities, with date-specific January Victoria hours and March Russell Square hours retained. Five new dates have unknown hours; Wembley conflict remains in evidence, not in displayed timetable. No new recurrence rules or 2026 changes. After merge: 277 complete, 13 partial, 34 held, 541 explicit dates, 157 normal rules and 23,508 potential matches. Hosted preview deferred.
