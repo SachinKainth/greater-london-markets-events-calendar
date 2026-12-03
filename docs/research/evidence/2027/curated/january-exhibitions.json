@@ -1,0 +1,3427 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Field-level historical reconciliation; source contents and consultation dates are attributed to archived records, not newly retrieved. Selected means recorded editorial value, not fresh verification.",
+  "batch": "january-exhibitions",
+  "sources": [
+    {
+      "id": "source:https://www.adventureshow.com/whenandwhere",
+      "url": "https://www.adventureshow.com/whenandwhere",
+      "publisher": "Adventure Travel Show",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://democracy.islington.gov.uk/mgAi.aspx?ID=23320",
+      "url": "https://democracy.islington.gov.uk/mgAi.aspx?ID=23320",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+      "url": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "publisher": "Destinations: The Holiday & Travel Show",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://democracy.lbhf.gov.uk/ieDecisionDetails.aspx?Id=5201",
+      "url": "https://democracy.lbhf.gov.uk/ieDecisionDetails.aspx?Id=5201",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.destinationsshow.com/london/welcome/ticket-information",
+      "url": "https://www.destinationsshow.com/london/welcome/ticket-information",
+      "publisher": null,
+      "type": "supporting-source",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "url": "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "publisher": "Fresh Art Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://publicregister.haringey.gov.uk/pr/s/planning-application/a0iP200000Kv8IHIAZ/hgy20263048",
+      "url": "https://publicregister.haringey.gov.uk/pr/s/planning-application/a0iP200000Kv8IHIAZ/hgy20263048",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/",
+      "url": "https://londonfilmconvention.co.uk/event/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+      "url": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/january-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/january-2027/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/april-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/april-2027/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/june-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/june-2027/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/september-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/september-2027/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londonfilmconvention.co.uk/event/november-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/november-2027/",
+      "publisher": "London Film Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://megaconlive.com/london/tickets/",
+      "url": "https://megaconlive.com/london/tickets/",
+      "publisher": "MegaCon Live",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.newham.gov.uk/news/article/334/consultation-on-planning-application-for-nightingale-hospital",
+      "url": "https://www.newham.gov.uk/news/article/334/consultation-on-planning-application-for-nightingale-hospital",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.excel.london/contact-us",
+      "url": "https://www.excel.london/contact-us",
+      "publisher": null,
+      "type": "supporting-source",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+      "url": "https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+      "publisher": "Erith Model Railway Society",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://reports.ofsted.gov.uk/provider/28/145140",
+      "url": "https://reports.ofsted.gov.uk/provider/28/145140",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:adventureTravelShow",
+      "name": "Adventure Travel Show"
+    },
+    {
+      "id": "org:destinationsTravelShow",
+      "name": "Destinations: The Holiday & Travel Show"
+    },
+    {
+      "id": "org:freshArtFair",
+      "name": "Fresh Art Fair"
+    },
+    {
+      "id": "org:londonFilmFair",
+      "name": "London Film Fair"
+    },
+    {
+      "id": "org:megaConLiveLondon",
+      "name": "MegaCon Live"
+    },
+    {
+      "id": "org:thamesmeadModelRailway",
+      "name": "Erith Model Railway Society"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:adventureTravelShow",
+      "name": null,
+      "address": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "borough": "Islington"
+    },
+    {
+      "id": "venue:destinationsTravelShow",
+      "name": null,
+      "address": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "borough": "Hammersmith and Fulham"
+    },
+    {
+      "id": "venue:freshArtFair",
+      "name": null,
+      "address": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "borough": "Haringey"
+    },
+    {
+      "id": "venue:londonFilmFair",
+      "name": null,
+      "address": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "borough": "Camden"
+    },
+    {
+      "id": "venue:megaConLiveLondon",
+      "name": null,
+      "address": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "borough": "Newham"
+    },
+    {
+      "id": "venue:thamesmeadModelRailway",
+      "name": null,
+      "address": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "borough": "Bexley"
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "venueId": "venue:adventureTravelShow",
+      "organiserId": "org:adventureTravelShow",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "venueId": "venue:destinationsTravelShow",
+      "organiserId": "org:destinationsTravelShow",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "venueId": "venue:freshArtFair",
+      "organiserId": "org:freshArtFair",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "venueId": "venue:londonFilmFair",
+      "organiserId": "org:londonFilmFair",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "venueId": "venue:megaConLiveLondon",
+      "organiserId": "org:megaConLiveLondon",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "venueId": "venue:thamesmeadModelRailway",
+      "organiserId": "org:thamesmeadModelRailway",
+      "additionalResearchKey": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:adventure-travel-show:dates:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "normalizedValue": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/sessions",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:venue:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "normalizedValue": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/location",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://democracy.islington.gov.uk/mgAi.aspx?ID=23320"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:borough:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Islington",
+      "normalizedValue": "Islington",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/borough",
+          "sourceIds": [
+            "source:https://democracy.islington.gov.uk/mgAi.aspx?ID=23320"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:2027-01-09-hours:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-09"
+      },
+      "field": "hours",
+      "rawValue": "09:30–17:30",
+      "normalizedValue": {
+        "opens": "09:30",
+        "closes": "17:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/sessions/0",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:2027-01-10-hours:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-10"
+      },
+      "field": "hours",
+      "rawValue": "09:30–16:00",
+      "normalizedValue": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/sessions/1",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:admission:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Public ticketed; current price not verified, ticket link returned 403. Shared programme per organiser.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/admission",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:adventure-travel-show:public:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Public ticketed; current price not verified, ticket link returned 403. Shared programme per organiser.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/admission",
+          "sourceIds": [
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere",
+            "source:https://www.adventureshow.com/whenandwhere"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:dates:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "normalizedValue": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/sessions",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:venue:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "normalizedValue": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/location",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://democracy.lbhf.gov.uk/ieDecisionDetails.aspx?Id=5201"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:borough:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Hammersmith and Fulham",
+      "normalizedValue": "Hammersmith and Fulham",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/borough",
+          "sourceIds": [
+            "source:https://democracy.lbhf.gov.uk/ieDecisionDetails.aspx?Id=5201"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:2027-01-28-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-28"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:30",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/sessions/0",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:2027-01-29-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-29"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:30",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/sessions/1",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:2027-01-30-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:30",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/sessions/2",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:2027-01-31-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:30",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/sessions/3",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:admission:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Adult advance £12 plus £1.50 per basket; door £16; under 16 free; valid one day.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "channel": "advance"
+          },
+          {
+            "amount": 16,
+            "channel": "door"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ],
+        "mandatoryFees": {
+          "advance": {
+            "amount": 1.5,
+            "basis": "per basket"
+          }
+        },
+        "validity": "one day"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/admission",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/welcome/ticket-information",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:destinations-travel-show:public:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Adult advance £12 plus £1.50 per basket; door £16; under 16 free; valid one day.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/1/admission",
+          "sourceIds": [
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/welcome/ticket-information",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+            "source:https://www.destinationsshow.com/london/visiting/plan-visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:dates:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "normalizedValue": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/sessions",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:venue:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "normalizedValue": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/location",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://publicregister.haringey.gov.uk/pr/s/planning-application/a0iP200000Kv8IHIAZ/hgy20263048"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:borough:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Haringey",
+      "normalizedValue": "Haringey",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/borough",
+          "sourceIds": [
+            "source:https://publicregister.haringey.gov.uk/pr/s/planning-application/a0iP200000Kv8IHIAZ/hgy20263048"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:2027-01-29-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-29"
+      },
+      "field": "hours",
+      "rawValue": "11:00–19:00",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "19:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/sessions/0",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:2027-01-30-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "rawValue": "11:00–18:00",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "18:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/sessions/1",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:2027-01-31-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "rawValue": "11:00–17:00",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/sessions/2",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:admission:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Ticketed, adult price to be announced; under 16 free. Private view 28 January 17:30–21:00 excluded pending public eligibility.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/admission",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:private-view:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-28"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Private view 17:30–21:00; public eligibility unestablished",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/admission",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:fresh-art-fair:public:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Ticketed, adult price to be announced; under 16 free. Private view 28 January 17:30–21:00 excluded pending public eligibility.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/2/admission",
+          "sourceIds": [
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+            "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:dates:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-24",
+        "2027-04-04",
+        "2027-06-06",
+        "2027-09-05",
+        "2027-11-07"
+      ],
+      "normalizedValue": [
+        "2027-01-24",
+        "2027-04-04",
+        "2027-06-06",
+        "2027-09-05",
+        "2027-11-07"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/",
+            "source:https://londonfilmconvention.co.uk/event/january-2027/",
+            "source:https://londonfilmconvention.co.uk/event/april-2027/",
+            "source:https://londonfilmconvention.co.uk/event/june-2027/",
+            "source:https://londonfilmconvention.co.uk/event/september-2027/",
+            "source:https://londonfilmconvention.co.uk/event/november-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:venue:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "normalizedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/location",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/",
+            "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:borough:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Camden",
+      "normalizedValue": "Camden",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/borough",
+          "sourceIds": [
+            "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:2027-01-24-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-24"
+      },
+      "field": "hours",
+      "rawValue": "08:00–16:00 (standard entry from 10:00)",
+      "normalizedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions/0",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/january-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:2027-04-04-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "rawValue": "08:00–16:00 (standard entry from 10:00)",
+      "normalizedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions/1",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/april-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:2027-06-06-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-06"
+      },
+      "field": "hours",
+      "rawValue": "08:00–16:00 (standard entry from 10:00)",
+      "normalizedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions/2",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/june-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:2027-09-05-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-05"
+      },
+      "field": "hours",
+      "rawValue": "08:00–16:00",
+      "normalizedValue": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions/3",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/september-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:2027-11-07-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-07"
+      },
+      "field": "hours",
+      "rawValue": "08:00–16:00",
+      "normalizedValue": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/sessions/4",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/november-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:admission-first-three:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "January, April, June edition pages: early £12, adult standard £7.50, pensioner/student/child 4–12 £6, plus booking fee. General FAQ confirms public tickets and under four free. September/November specific ticket tiers not extracted; no assumption.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "label": "early"
+          },
+          {
+            "amount": 7.5,
+            "label": "standard adult"
+          },
+          {
+            "amount": 6,
+            "eligibility": "pensioner/student/child 4–12"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under four"
+          }
+        ],
+        "mandatoryFees": {
+          "booking": "additional amount unknown"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/admission",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/",
+            "source:https://londonfilmconvention.co.uk/event/january-2027/",
+            "source:https://londonfilmconvention.co.uk/event/april-2027/",
+            "source:https://londonfilmconvention.co.uk/event/june-2027/",
+            "source:https://londonfilmconvention.co.uk/event/september-2027/",
+            "source:https://londonfilmconvention.co.uk/event/november-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:admission-later:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "January, April, June edition pages: early £12, adult standard £7.50, pensioner/student/child 4–12 £6, plus booking fee. General FAQ confirms public tickets and under four free. September/November specific ticket tiers not extracted; no assumption.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/admission",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/",
+            "source:https://londonfilmconvention.co.uk/event/january-2027/",
+            "source:https://londonfilmconvention.co.uk/event/april-2027/",
+            "source:https://londonfilmconvention.co.uk/event/june-2027/",
+            "source:https://londonfilmconvention.co.uk/event/september-2027/",
+            "source:https://londonfilmconvention.co.uk/event/november-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-film-fair:public:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "January, April, June edition pages: early £12, adult standard £7.50, pensioner/student/child 4–12 £6, plus booking fee. General FAQ confirms public tickets and under four free. September/November specific ticket tiers not extracted; no assumption.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/3/admission",
+          "sourceIds": [
+            "source:https://londonfilmconvention.co.uk/event/",
+            "source:https://londonfilmconvention.co.uk/event/january-2027/",
+            "source:https://londonfilmconvention.co.uk/event/april-2027/",
+            "source:https://londonfilmconvention.co.uk/event/june-2027/",
+            "source:https://londonfilmconvention.co.uk/event/september-2027/",
+            "source:https://londonfilmconvention.co.uk/event/november-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:dates:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "normalizedValue": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/sessions",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:venue:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "normalizedValue": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/location",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://www.newham.gov.uk/news/article/334/consultation-on-planning-application-for-nightingale-hospital"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:borough:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Newham",
+      "normalizedValue": "Newham",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/borough",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/news/article/334/consultation-on-planning-application-for-nightingale-hospital"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:2027-01-23-hours:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-23"
+      },
+      "field": "hours",
+      "rawValue": "09:00–18:00 (standard entry from 11:00)",
+      "normalizedValue": {
+        "opens": "09:00",
+        "closes": "18:00",
+        "standardFrom": "11:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/sessions/0",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:2027-01-24-hours:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-24"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:00 (standard entry from 11:00)",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "standardFrom": "11:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/sessions/1",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:admission:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Standard Saturday £25, Sunday £24; early £30/£27; weekend £50; fees included. Organiser page says kids 10 & under free, ticket tables say paid 10+; age-ten boundary ambiguous; do not assert eligibility for age 10 without reconfirmation.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 25,
+            "date": "2027-01-23",
+            "label": "standard"
+          },
+          {
+            "amount": 24,
+            "date": "2027-01-24",
+            "label": "standard"
+          },
+          {
+            "amount": 30,
+            "date": "2027-01-23",
+            "label": "early"
+          },
+          {
+            "amount": 27,
+            "date": "2027-01-24",
+            "label": "early"
+          },
+          {
+            "amount": 50,
+            "label": "weekend"
+          }
+        ],
+        "feesIncluded": true,
+        "ageTenEligibility": "conflicting"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/admission",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://www.excel.london/contact-us",
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:child-copy:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "kids 10 & under free",
+      "normalizedValue": "10-and-under-free",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/admission",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://www.excel.london/contact-us",
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:child-table:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "ticket tables say paid 10+",
+      "normalizedValue": "10-and-over-paid",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/admission",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://www.excel.london/contact-us",
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:megacon-live:public:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Standard Saturday £25, Sunday £24; early £30/£27; weekend £50; fees included. Organiser page says kids 10 & under free, ticket tables say paid 10+; age-ten boundary ambiguous; do not assert eligibility for age 10 without reconfirmation.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/4/admission",
+          "sourceIds": [
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://www.excel.london/contact-us",
+            "source:https://megaconlive.com/london/tickets/",
+            "source:https://megaconlive.com/london/tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:dates:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "normalizedValue": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/sessions",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:venue:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "normalizedValue": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/location",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://reports.ofsted.gov.uk/provider/28/145140"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:borough:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Bexley",
+      "normalizedValue": "Bexley",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/borough",
+          "sourceIds": [
+            "source:https://reports.ofsted.gov.uk/provider/28/145140"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:2027-01-30-hours:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:00",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/sessions/0",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:2027-01-31-hours:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "rawValue": "10:00–16:00",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/sessions/1",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:admission:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Adult £10 (£9 early), age 12–17 £5 (£4.50 early), under 12 free with adult.",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 10,
+            "eligibility": "adult"
+          },
+          {
+            "amount": 9,
+            "eligibility": "adult early"
+          },
+          {
+            "amount": 5,
+            "eligibility": "age 12–17"
+          },
+          {
+            "amount": 4.5,
+            "eligibility": "age 12–17 early"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 12 with adult"
+          }
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/admission",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:thamesmead-model-railway:public:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Adult £10 (£9 early), age 12–17 £5 (£4.50 early), under 12 free with adult.",
+      "normalizedValue": "public-ticketed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/5/admission",
+          "sourceIds": [
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+            "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:adventure-travel-show:dates:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:venue:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:borough:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Islington",
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:2027-01-09-hours:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-09"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:30",
+        "closes": "17:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:2027-01-09-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:2027-01-10-hours:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-10"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:2027-01-10-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:admission:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:adventure-travel-show:admission:v1"
+      ],
+      "rationale": "Public ticketed; price not established because booking link returned 403.",
+      "nextReview": "Check current edition tariff or eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:adventure-travel-show:public:v1",
+      "candidateKey": "adventure-travel-show",
+      "productionId": "adventureTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:adventure-travel-show:public:v1"
+      ],
+      "rationale": "Recorded public visitor ticket programme; tariff uncertainty separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:dates:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:venue:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:borough:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Hammersmith and Fulham",
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:2027-01-28-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-28"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:2027-01-28-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:2027-01-29-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-29"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:2027-01-29-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:2027-01-30-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:2027-01-30-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:2027-01-31-hours:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:2027-01-31-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:admission:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "channel": "advance"
+          },
+          {
+            "amount": 16,
+            "channel": "door"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ],
+        "mandatoryFees": {
+          "advance": {
+            "amount": 1.5,
+            "basis": "per basket"
+          }
+        },
+        "validity": "one day"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:admission:v1"
+      ],
+      "rationale": "Recorded advance/door prices and per-basket fee.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:destinations-travel-show:public:v1",
+      "candidateKey": "destinations-travel-show",
+      "productionId": "destinationsTravelShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:destinations-travel-show:public:v1"
+      ],
+      "rationale": "Recorded public visitor ticket programme; tariff uncertainty separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:dates:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:venue:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:borough:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Haringey",
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:2027-01-29-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-29"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "11:00",
+        "closes": "19:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:2027-01-29-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:2027-01-30-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "11:00",
+        "closes": "18:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:2027-01-30-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:2027-01-31-hours:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:2027-01-31-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:admission:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:fresh-art-fair:admission:v1"
+      ],
+      "rationale": "Adult price unannounced; under-16 concession retained in raw evidence.",
+      "nextReview": "Check current edition tariff or eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:private-view:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-28"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:fresh-art-fair:private-view:v1"
+      ],
+      "rationale": "Do not assume preview is public.",
+      "nextReview": "Check private-view access.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fresh-art-fair:public:v1",
+      "candidateKey": "fresh-art-fair",
+      "productionId": "freshArtFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:fresh-art-fair:public:v1"
+      ],
+      "rationale": "Public dates selected; private preview remains separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:dates:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-24",
+        "2027-04-04",
+        "2027-06-06",
+        "2027-09-05",
+        "2027-11-07"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:venue:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:borough:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Camden",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:2027-01-24-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-24"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:2027-01-24-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:2027-04-04-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-04-04"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:2027-04-04-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:2027-06-06-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-06-06"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "08:00",
+        "closes": "16:00",
+        "standardFrom": "10:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:2027-06-06-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:2027-09-05-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-05"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:2027-09-05-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:2027-11-07-hours:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-07"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:2027-11-07-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:admission-first-three:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "label": "early"
+          },
+          {
+            "amount": 7.5,
+            "label": "standard adult"
+          },
+          {
+            "amount": 6,
+            "eligibility": "pensioner/student/child 4–12"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under four"
+          }
+        ],
+        "mandatoryFees": {
+          "booking": "additional amount unknown"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:admission-first-three:v1"
+      ],
+      "rationale": "Only January, April and June edition tariffs extracted.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:admission-later:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:london-film-fair:admission-later:v1"
+      ],
+      "rationale": "September and November tariffs not extracted; do not copy early editions.",
+      "nextReview": "Check current edition tariff or eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-film-fair:public:v1",
+      "candidateKey": "london-film-fair",
+      "productionId": "londonFilmFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24",
+          "2027-04-04",
+          "2027-06-06",
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-film-fair:public:v1"
+      ],
+      "rationale": "Recorded public visitor ticket programme; tariff uncertainty separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:dates:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:venue:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:borough:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Newham",
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:2027-01-23-hours:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-23"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "09:00",
+        "closes": "18:00",
+        "standardFrom": "11:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:2027-01-23-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:2027-01-24-hours:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-24"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "standardFrom": "11:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:2027-01-24-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:admission:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 25,
+            "date": "2027-01-23",
+            "label": "standard"
+          },
+          {
+            "amount": 24,
+            "date": "2027-01-24",
+            "label": "standard"
+          },
+          {
+            "amount": 30,
+            "date": "2027-01-23",
+            "label": "early"
+          },
+          {
+            "amount": 27,
+            "date": "2027-01-24",
+            "label": "early"
+          },
+          {
+            "amount": 50,
+            "label": "weekend"
+          }
+        ],
+        "feesIncluded": true,
+        "ageTenEligibility": "conflicting"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:admission:v1"
+      ],
+      "rationale": "Preserve paid options; do not assert age-ten entitlement.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:age-ten:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:megacon-live:child-copy:v1",
+        "claim:megacon-live:child-table:v1"
+      ],
+      "rationale": "Age ten is simultaneously free and paid in recorded source.",
+      "nextReview": "Check organiser age-ten boundary.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:megacon-live:public:v1",
+      "candidateKey": "megacon-live",
+      "productionId": "megaConLiveLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:megacon-live:public:v1"
+      ],
+      "rationale": "Recorded public visitor ticket programme; tariff uncertainty separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:dates:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:dates:v1"
+      ],
+      "rationale": "Recorded organiser-published dates, no recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:venue:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:venue:v1"
+      ],
+      "rationale": "Venue from archived programme summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:borough:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Bexley",
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:borough:v1"
+      ],
+      "rationale": "Archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:2027-01-30-hours:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-30"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:2027-01-30-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:2027-01-31-hours:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-01-31"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:2027-01-31-hours:v1"
+      ],
+      "rationale": "Session-specific recorded hours; preserve early/standard entry distinction.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:admission:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 10,
+            "eligibility": "adult"
+          },
+          {
+            "amount": 9,
+            "eligibility": "adult early"
+          },
+          {
+            "amount": 5,
+            "eligibility": "age 12–17"
+          },
+          {
+            "amount": 4.5,
+            "eligibility": "age 12–17 early"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 12 with adult"
+          }
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:admission:v1"
+      ],
+      "rationale": "Preserve age and early-booking tiers.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:thamesmead-model-railway:public:v1",
+      "candidateKey": "thamesmead-model-railway",
+      "productionId": "thamesmeadModelRailway",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public-ticketed",
+      "status": "selected",
+      "claimIds": [
+        "claim:thamesmead-model-railway:public:v1"
+      ],
+      "rationale": "Recorded public visitor ticket programme; tariff uncertainty separate.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": [
+    {
+      "id": "attempt:adventure-travel-show:ticket-403",
+      "candidateKey": "adventure-travel-show",
+      "sourceId": null,
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "manifest"
+      },
+      "recordedOutcome": "403-reported-url-not-preserved",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-verified-2026-12-01.json",
+          "pointer": "/records/0/admission",
+          "sourceIds": [],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "historical-reported-unreviewed"
+    }
+  ]
+}

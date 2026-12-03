@@ -1,0 +1,1807 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Field-level historical reconciliation; source contents and consultation dates are attributed to archived records, not newly retrieved. Selected means recorded editorial value, not fresh verification.",
+  "batch": "specialist-fairs",
+  "sources": [
+    {
+      "id": "source:https://ealingrecordfair.com/",
+      "url": "https://ealingrecordfair.com/",
+      "publisher": "Ealing Record Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/london-coin-fair/",
+      "url": "https://www.coinfairs.co.uk/london-coin-fair/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.lbhf.gov.uk/sites/default/files/section_attachments/meeting_and_event_venues_in_hf_for_business.pdf",
+      "url": "https://www.lbhf.gov.uk/sites/default/files/section_attachments/meeting_and_event_venues_in_hf_for_business.pdf",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+      "url": "https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+      "url": "https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/events/london-coin-fair-2-2027-06-05/",
+      "url": "https://www.coinfairs.co.uk/events/london-coin-fair-2-2027-06-05/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+      "url": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/",
+      "url": "https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/",
+      "publisher": "London Coin Fair",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londoncomicmart.co.uk/events/",
+      "url": "https://londoncomicmart.co.uk/events/",
+      "publisher": "London Comic Mart",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+      "url": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://londoncomicmart.co.uk/event/january-2027/",
+      "url": "https://londoncomicmart.co.uk/event/january-2027/",
+      "publisher": null,
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londoncomicmart.co.uk/",
+      "url": "https://londoncomicmart.co.uk/",
+      "publisher": null,
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://londonpopmarket.com/",
+      "url": "https://londonpopmarket.com/",
+      "publisher": null,
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "publisher": "Age Exchange",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service",
+      "url": "https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service",
+      "publisher": null,
+      "type": "official-location",
+      "authority": "official-location"
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:ealingRecordFair",
+      "name": "Ealing Record Fair"
+    },
+    {
+      "id": "org:londonCoinFair",
+      "name": "London Coin Fair"
+    },
+    {
+      "id": "org:londonComicMart",
+      "name": "London Comic Mart"
+    },
+    {
+      "id": "org:ageExchangeBookSale",
+      "name": "Age Exchange"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:ealingRecordFair",
+      "name": null,
+      "address": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "borough": "Ealing"
+    },
+    {
+      "id": "venue:londonCoinFair",
+      "name": null,
+      "address": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "borough": "Hammersmith and Fulham"
+    },
+    {
+      "id": "venue:londonComicMart",
+      "name": null,
+      "address": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "borough": "Camden"
+    },
+    {
+      "id": "venue:ageExchangeBookSale",
+      "name": null,
+      "address": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "borough": "Lewisham"
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "venueId": "venue:ealingRecordFair",
+      "organiserId": "org:ealingRecordFair",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "venueId": "venue:londonCoinFair",
+      "organiserId": "org:londonCoinFair",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "venueId": "venue:londonComicMart",
+      "organiserId": "org:londonComicMart",
+      "additionalResearchKey": null
+    },
+    {
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "venueId": "venue:ageExchangeBookSale",
+      "organiserId": "org:ageExchangeBookSale",
+      "additionalResearchKey": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:ealing-record-fair:dates:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-02-13",
+        "2027-03-13",
+        "2027-04-24",
+        "2027-05-15",
+        "2027-06-12",
+        "2027-07-24",
+        "2027-08-21",
+        "2027-09-18",
+        "2027-10-30",
+        "2027-11-20",
+        "2027-12-11",
+        "2027-12-18"
+      ],
+      "normalizedValue": [
+        "2027-02-13",
+        "2027-03-13",
+        "2027-04-24",
+        "2027-05-15",
+        "2027-06-12",
+        "2027-07-24",
+        "2027-08-21",
+        "2027-09-18",
+        "2027-10-30",
+        "2027-11-20",
+        "2027-12-11",
+        "2027-12-18"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/0/dates",
+          "sourceIds": [
+            "source:https://ealingrecordfair.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ealing-record-fair:venue:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "normalizedValue": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/0/venue",
+          "sourceIds": [
+            "source:https://ealingrecordfair.com/",
+            "source:https://historicengland.org.uk/listing/the-list/list-entry/1079392"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ealing-record-fair:borough:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Ealing",
+      "normalizedValue": "Ealing",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/0/borough",
+          "sourceIds": [
+            "source:https://historicengland.org.uk/listing/the-list/list-entry/1079392"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ealing-record-fair:hours:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": "10:00–17:00",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/0/hours",
+          "sourceIds": [
+            "source:https://ealingrecordfair.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:ealing-record-fair:admission:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Free",
+      "normalizedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/0/admission",
+          "sourceIds": [
+            "source:https://ealingrecordfair.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:dates:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "normalizedValue": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/dates",
+          "sourceIds": [
+            "source:https://www.coinfairs.co.uk/london-coin-fair/",
+            "source:https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+            "source:https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+            "source:https://www.coinfairs.co.uk/events/london-coin-fair-2-2027-06-05/",
+            "source:https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+            "source:https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:venue:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "normalizedValue": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/venue",
+          "sourceIds": [
+            "source:https://www.coinfairs.co.uk/london-coin-fair/",
+            "source:https://www.lbhf.gov.uk/sites/default/files/section_attachments/meeting_and_event_venues_in_hf_for_business.pdf"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:borough:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Hammersmith and Fulham",
+      "normalizedValue": "Hammersmith and Fulham",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/borough",
+          "sourceIds": [
+            "source:https://www.lbhf.gov.uk/sites/default/files/section_attachments/meeting_and_event_venues_in_hf_for_business.pdf"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:hours:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "hours",
+      "rawValue": "10:00–15:00",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "15:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/hours",
+          "sourceIds": [
+            "source:https://www.coinfairs.co.uk/london-coin-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:admission:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "£5 on entry; standing published tariff",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "amount": 5,
+        "channel": "door",
+        "basis": "standing published tariff"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/admission",
+          "sourceIds": [
+            "source:https://www.coinfairs.co.uk/london-coin-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-coin-fair:caveat:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Intro says four fairs yearly, but five explicitly dated editions with individual links; use dates not frequency.",
+      "normalizedValue": "Intro says four fairs yearly, but five explicitly dated editions with individual links; use dates not frequency.",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/1/caveat",
+          "sourceIds": [
+            "source:https://www.coinfairs.co.uk/london-coin-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:dates:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-31",
+        "2027-03-21",
+        "2027-05-09",
+        "2027-06-20",
+        "2027-08-08",
+        "2027-10-24",
+        "2027-12-05"
+      ],
+      "normalizedValue": [
+        "2027-01-31",
+        "2027-03-21",
+        "2027-05-09",
+        "2027-06-20",
+        "2027-08-08",
+        "2027-10-24",
+        "2027-12-05"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/dates",
+          "sourceIds": [
+            "source:https://londoncomicmart.co.uk/events/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:venue:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "normalizedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/venue",
+          "sourceIds": [
+            "source:https://londoncomicmart.co.uk/events/",
+            "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:borough:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Camden",
+      "normalizedValue": "Camden",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/borough",
+          "sourceIds": [
+            "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:hours:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": "11:00–16:00",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/hours",
+          "sourceIds": [
+            "source:https://londoncomicmart.co.uk/events/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:admission:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "£5 11–12; £1 12–14; free 14–16; public published tariff, January individually checked",
+      "normalizedValue": {
+        "status": "mixed",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 5,
+            "from": "11:00",
+            "until": "12:00"
+          },
+          {
+            "amount": 1,
+            "from": "12:00",
+            "until": "14:00"
+          },
+          {
+            "amount": 0,
+            "from": "14:00",
+            "until": "16:00"
+          }
+        ],
+        "editionSpecificCheck": [
+          "2027-01-31"
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/admission",
+          "sourceIds": [
+            "source:https://londoncomicmart.co.uk/events/",
+            "source:https://londoncomicmart.co.uk/event/january-2027/",
+            "source:https://londoncomicmart.co.uk/",
+            "source:https://londonpopmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:london-comic-mart:caveat:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Co-located London Pop & Collectibles Market uses same ticket and seven dates; represent as combined programme or cross-reference, not double-counted.",
+      "normalizedValue": "Co-located London Pop & Collectibles Market uses same ticket and seven dates; represent as combined programme or cross-reference, not double-counted.",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/2/caveat",
+          "sourceIds": [
+            "source:https://londoncomicmart.co.uk/events/",
+            "source:https://londoncomicmart.co.uk/event/january-2027/",
+            "source:https://londoncomicmart.co.uk/",
+            "source:https://londonpopmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:dates:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "normalizedValue": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/dates",
+          "sourceIds": [
+            "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:venue:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "normalizedValue": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/venue",
+          "sourceIds": [
+            "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+            "source:https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:borough:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Lewisham",
+      "normalizedValue": "Lewisham",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/borough",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:hours:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/hours",
+          "sourceIds": [
+            "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:admission:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Unknown",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/admission",
+          "sourceIds": [
+            "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:age-exchange-book-sale:caveat:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "No sale-specific hours; library/café hours not evidence of sale hours. No monthly extrapolation; January is explicitly 9th.",
+      "normalizedValue": "No sale-specific hours; library/café hours not evidence of sale hours. No monthly extrapolation; January is explicitly 9th.",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/3/caveat",
+          "sourceIds": [
+            "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:ealing-record-fair:dates:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-13",
+        "2027-03-13",
+        "2027-04-24",
+        "2027-05-15",
+        "2027-06-12",
+        "2027-07-24",
+        "2027-08-21",
+        "2027-09-18",
+        "2027-10-30",
+        "2027-11-20",
+        "2027-12-11",
+        "2027-12-18"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:ealing-record-fair:dates:v1"
+      ],
+      "rationale": "Explicit dated organiser schedule in archived verification summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ealing-record-fair:venue:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "status": "selected",
+      "claimIds": [
+        "claim:ealing-record-fair:venue:v1"
+      ],
+      "rationale": "Recorded event venue; geography source corroborates location.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ealing-record-fair:borough:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Ealing",
+      "status": "selected",
+      "claimIds": [
+        "claim:ealing-record-fair:borough:v1"
+      ],
+      "rationale": "Borough attribution from archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ealing-record-fair:hours:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:ealing-record-fair:hours:v1"
+      ],
+      "rationale": "Recorded normal public session hours for the listed dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ealing-record-fair:admission:v1",
+      "candidateKey": "ealing-record-fair",
+      "productionId": "ealingRecordFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:ealing-record-fair:admission:v1"
+      ],
+      "rationale": "Recorded tariff with scope preserved.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:dates:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:dates:v1"
+      ],
+      "rationale": "Explicit dated organiser schedule in archived verification summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:venue:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:venue:v1"
+      ],
+      "rationale": "Recorded event venue; geography source corroborates location.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:borough:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Hammersmith and Fulham",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:borough:v1"
+      ],
+      "rationale": "Borough attribution from archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:hours:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "10:00",
+        "closes": "15:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:hours:v1"
+      ],
+      "rationale": "Recorded normal public session hours for the listed dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:admission:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "amount": 5,
+        "channel": "door",
+        "basis": "standing published tariff"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:admission:v1"
+      ],
+      "rationale": "Recorded tariff with scope preserved.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-coin-fair:caveat:v1",
+      "candidateKey": "london-coin-fair",
+      "productionId": "londonCoinFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": "Intro says four fairs yearly, but five explicitly dated editions with individual links; use dates not frequency.",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-coin-fair:caveat:v1",
+        "claim:london-coin-fair:dates:v1"
+      ],
+      "rationale": "Retain source caveat, avoid duplicate programme or frequency extrapolation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:dates:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-31",
+        "2027-03-21",
+        "2027-05-09",
+        "2027-06-20",
+        "2027-08-08",
+        "2027-10-24",
+        "2027-12-05"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:dates:v1"
+      ],
+      "rationale": "Explicit dated organiser schedule in archived verification summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:venue:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:venue:v1"
+      ],
+      "rationale": "Recorded event venue; geography source corroborates location.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:borough:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Camden",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:borough:v1"
+      ],
+      "rationale": "Borough attribution from archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:hours:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:hours:v1"
+      ],
+      "rationale": "Recorded normal public session hours for the listed dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:admission:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "status": "mixed",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 5,
+            "from": "11:00",
+            "until": "12:00"
+          },
+          {
+            "amount": 1,
+            "from": "12:00",
+            "until": "14:00"
+          },
+          {
+            "amount": 0,
+            "from": "14:00",
+            "until": "16:00"
+          }
+        ],
+        "editionSpecificCheck": [
+          "2027-01-31"
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:admission:v1"
+      ],
+      "rationale": "Recorded tariff with scope preserved.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:london-comic-mart:caveat:v1",
+      "candidateKey": "london-comic-mart",
+      "productionId": "londonComicMart",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": "Co-located London Pop & Collectibles Market uses same ticket and seven dates; represent as combined programme or cross-reference, not double-counted.",
+      "status": "selected",
+      "claimIds": [
+        "claim:london-comic-mart:caveat:v1",
+        "claim:london-comic-mart:dates:v1"
+      ],
+      "rationale": "Retain source caveat, avoid duplicate programme or frequency extrapolation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:dates:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:age-exchange-book-sale:dates:v1"
+      ],
+      "rationale": "Explicit dated organiser schedule in archived verification summary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:venue:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "status": "selected",
+      "claimIds": [
+        "claim:age-exchange-book-sale:venue:v1"
+      ],
+      "rationale": "Recorded event venue; geography source corroborates location.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:borough:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Lewisham",
+      "status": "selected",
+      "claimIds": [
+        "claim:age-exchange-book-sale:borough:v1"
+      ],
+      "rationale": "Borough attribution from archived geography check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:hours:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:age-exchange-book-sale:hours:v1"
+      ],
+      "rationale": "Sale-specific hours absent; library/café hours not transferred.",
+      "nextReview": "Check sale-specific opening hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:admission:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:age-exchange-book-sale:admission:v1"
+      ],
+      "rationale": "Unknown, not free.",
+      "nextReview": "Check visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:age-exchange-book-sale:caveat:v1",
+      "candidateKey": "age-exchange-book-sale",
+      "productionId": "ageExchangeBookSale",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": "No sale-specific hours; library/café hours not evidence of sale hours. No monthly extrapolation; January is explicitly 9th.",
+      "status": "selected",
+      "claimIds": [
+        "claim:age-exchange-book-sale:caveat:v1",
+        "claim:age-exchange-book-sale:dates:v1"
+      ],
+      "rationale": "Retain source caveat, avoid duplicate programme or frequency extrapolation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
