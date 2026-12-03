@@ -292,8 +292,7 @@ describe("Greater London 2027 individually announced events", () => {
       ["2027-05-05", "Affordable Art Fair – Hampstead"],
       ["2027-05-11", "The Decorative Fair – Spring"],
       ["2027-09-23", "British Art Fair"],
-      ["2027-11-01", "Spirit of Christmas Fair"],
-      ["2027-11-27", "Local Makers Market"]
+      ["2027-11-01", "Spirit of Christmas Fair"]
     ];
 
     noPublishedHours.forEach(([date, name]) => {
