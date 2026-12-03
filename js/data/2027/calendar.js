@@ -3703,16 +3703,34 @@ export const calendarData = {
   {
     "eventId": "brixtonVillageMarketRow",
     "days": {
-      "0": null,
+      "0": {
+        "opens": "08:00",
+        "closes": "24:00"
+      },
       "1": {
         "opens": "08:00",
         "closes": "18:00"
       },
-      "2": null,
-      "3": null,
-      "4": null,
-      "5": null,
-      "6": null
+      "2": {
+        "opens": "08:00",
+        "closes": "24:00"
+      },
+      "3": {
+        "opens": "08:00",
+        "closes": "24:00"
+      },
+      "4": {
+        "opens": "08:00",
+        "closes": "24:00"
+      },
+      "5": {
+        "opens": "08:00",
+        "closes": "24:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "24:00"
+      }
     },
     "exclude": {
       "dates": [

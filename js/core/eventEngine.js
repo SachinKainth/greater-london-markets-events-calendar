@@ -192,9 +192,10 @@ function validateNormalSchedules(rules, calendarData) {
     for (const weekday of Object.keys(rule.days)) {
       if (!/^[0-6]$/.test(weekday)) throw new RangeError("Normal schedule weekday must be 0–6");
     }
+    // 24:00 represents midnight at the end of the scheduled day, as a close only.
     for (const hours of [...Object.values(rule.days), ...Object.values(hoursByDate)]) {
       if (hours === null) continue;
-      if (!hours || !validClock(hours.opens) || !validClock(hours.closes) || hours.opens >= hours.closes ||
+      if (!hours || !validClock(hours.opens) || !(validClock(hours.closes) || hours.closes === "24:00") || hours.opens >= hours.closes ||
           (hours.approximate !== undefined && typeof hours.approximate !== "boolean")) {
         throw new TypeError("Invalid normal schedule hours");
       }
