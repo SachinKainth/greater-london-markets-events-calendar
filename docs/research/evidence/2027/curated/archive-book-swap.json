@@ -1,0 +1,500 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-book-swap",
+  "sources": [
+    {
+      "id": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "url": "https://www.bookshopcrawl.co.uk/lbsc",
+      "publisher": "Bookshop Crawl UK",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://ko-fi.com/s/e28da45323",
+      "url": "https://ko-fi.com/s/e28da45323",
+      "publisher": "BookshopCrawlUK",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://feministlibrary.co.uk/contact-us/",
+      "url": "https://feministlibrary.co.uk/contact-us/",
+      "publisher": "The Feminist Library",
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:londonBookshopCrawlSwap",
+      "name": "Bookshop Crawl UK"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:londonBookshopCrawlSwap",
+      "name": null,
+      "address": "Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road SE15 6JL",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "venueId": "venue:londonBookshopCrawlSwap",
+      "organiserId": "org:londonBookshopCrawlSwap"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-dates:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production."
+      ],
+      "normalizedValue": [
+        "2027-02-13"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-venue:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production.",
+        "161 Sumner Road, Peckham, London SE15 6JL, Sojourner Truth Community Centre."
+      ],
+      "normalizedValue": "Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road SE15 6JL",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://feministlibrary.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-hours:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production."
+      ],
+      "normalizedValue": "13:30–15:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-public:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books."
+      ],
+      "normalizedValue": "Public book swap; bring unwanted books",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-pay-as-feel:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production."
+      ],
+      "normalizedValue": {
+        "fromGBP": 1,
+        "kind": "pay as you feel"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-free-wording:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-admission:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+        "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.bookshopcrawl.co.uk/lbsc"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://ko-fi.com/s/e28da45323"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonBookshopCrawlSwap:archive-borough:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "161 Sumner Road, Peckham, London SE15 6JL, Sojourner Truth Community Centre."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://feministlibrary.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-dates:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-13"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-dates:v1"
+      ],
+      "rationale": "Only individually announced book swap, not whole festival.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-venue:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road SE15 6JL",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-hours:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "13:30–15:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-public:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public book swap; bring unwanted books",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-admission:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-admission:v1",
+        "claim:londonBookshopCrawlSwap:archive-pay-as-feel:v1",
+        "claim:londonBookshopCrawlSwap:archive-free-wording:v1"
+      ],
+      "rationale": "Conflicting payment wording; dynamic ticket availability not established.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonBookshopCrawlSwap:archive-borough:v1",
+      "candidateKey": "london-bookshop-crawl",
+      "productionId": "londonBookshopCrawlSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonBookshopCrawlSwap:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

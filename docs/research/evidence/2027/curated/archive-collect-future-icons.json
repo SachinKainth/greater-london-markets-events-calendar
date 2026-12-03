@@ -1,0 +1,1291 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-collect-future-icons",
+  "sources": [
+    {
+      "id": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.somersethouse.org.uk/visit-us/getting-here",
+      "url": "https://www.somersethouse.org.uk/visit-us/getting-here",
+      "publisher": "Somerset House",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session",
+      "url": "https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session",
+      "publisher": "Crafts Council",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "url": "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "publisher": "Future Icons",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2",
+      "url": "https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2",
+      "publisher": "Future Icons",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.tabcentre.com/contact",
+      "url": "https://www.tabcentre.com/contact",
+      "publisher": "Shoreditch Tab Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.futureicons.co.uk/booktickets",
+      "url": "https://www.futureicons.co.uk/booktickets",
+      "publisher": "Future Icons",
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:collectFair",
+      "name": "Crafts Council"
+    },
+    {
+      "id": "org:futureIconsSelects",
+      "name": "Future Icons"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:collectFair",
+      "name": null,
+      "address": "Somerset House, Strand WC2R 1LA",
+      "borough": null
+    },
+    {
+      "id": "venue:futureIconsSelects",
+      "name": null,
+      "address": "Shoreditch Tab Centre, 3 Godfrey Place E2 7NT",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "venueId": "venue:collectFair",
+      "organiserId": "org:collectFair"
+    },
+    {
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "venueId": "venue:futureIconsSelects",
+      "organiserId": "org:futureIconsSelects"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:collectFair:archive-dates:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Somerset House, 26–28 February 2027, previews 24–25 February.",
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established."
+      ],
+      "normalizedValue": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-venue:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Somerset House, 26–28 February 2027, previews 24–25 February.",
+        "Strand, London WC2R 1LA."
+      ],
+      "normalizedValue": "Somerset House, Strand WC2R 1LA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.somersethouse.org.uk/visit-us/getting-here"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-hours-0:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": "11:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-hours-1:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": "11:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-hours-2:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-public:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Somerset House, 26–28 February 2027, previews 24–25 February.",
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established."
+      ],
+      "normalizedValue": "Public dates; separate invitation/preview days excluded",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-admission:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-borough:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Somerset House, 26–28 February 2027, previews 24–25 February.",
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-previews:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "preview-only",
+        "dates": []
+      },
+      "field": "previewDates",
+      "rawValue": [
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": [
+        "2027-02-24",
+        "2027-02-25"
+      ],
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:collectFair:archive-initial-failure:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Direct retrieval forbidden; indexed result supports 26–28 February, previews 24–25",
+        "Tickets coming soon; indexed Friday 11:00–20:00 and Sunday 11:00–17:00; incomplete Saturday details",
+        "No fresh visitor evidence available.",
+        "24 Feb invitation only; 25 Feb preview; 26 Feb 11:00–20:00; 27 Feb 11:00–18:00; 28 Feb 11:00–17:00. Tickets forthcoming; price not established.",
+        "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading."
+      ],
+      "normalizedValue": "Earlier ticket page blocked; later official indexed timetable recovered",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/27",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-dates:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees."
+      ],
+      "normalizedValue": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-venue:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "3 Godfrey Place, London E2 7NT."
+      ],
+      "normalizedValue": "Shoreditch Tab Centre, 3 Godfrey Place E2 7NT",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.tabcentre.com/contact"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-public:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees."
+      ],
+      "normalizedValue": "Visitor-facing fair; private view excluded",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-hours:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees.",
+        "3 Godfrey Place, London E2 7NT.",
+        "Visitor details remain for 2026; no transferable 2027 hours or price."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.tabcentre.com/contact"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/booktickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-admission:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees.",
+        "3 Godfrey Place, London E2 7NT.",
+        "Visitor details remain for 2026; no transferable 2027 hours or price."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.tabcentre.com/contact"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/booktickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-borough:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees.",
+        "3 Godfrey Place, London E2 7NT.",
+        "Visitor details remain for 2026; no transferable 2027 hours or price."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.tabcentre.com/contact"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/booktickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-private-view:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "private-view",
+        "dates": []
+      },
+      "field": "previewDate",
+      "rawValue": [
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees."
+      ],
+      "normalizedValue": "2027-05-11",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:futureIconsSelects:archive-stale-and-failure:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo conflicts with 2027 heading and key dates. VIP anniversary event details pending.",
+        "Pages containing show-date information distinguish 12–15 May 2027 from private view 11 May. Visitor-oriented fair; no hours or admission price established. Later anniversary party remains unconfirmed and excluded. Do not copy exhibitor fees.",
+        "3 Godfrey Place, London E2 7NT.",
+        "Visitor details remain for 2026; no transferable 2027 hours or price."
+      ],
+      "normalizedValue": "Intro year typo, stale 2026 ticket page, failed PDF screenshot; anniversary party TBC",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://www.tabcentre.com/contact"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-collect-future-icons-integration-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.futureicons.co.uk/booktickets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:collectFair:archive-dates:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-dates:v1"
+      ],
+      "rationale": "Three public days distinguished from 24–25 February previews.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-venue:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Somerset House, Strand WC2R 1LA",
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-hours-0:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-hours-0:v1"
+      ],
+      "rationale": "Historical indexed official timetable; direct ticket open failed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-hours-1:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-hours-1:v1"
+      ],
+      "rationale": "Historical indexed official timetable; direct ticket open failed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-hours-2:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-hours-2:v1"
+      ],
+      "rationale": "Historical indexed official timetable; direct ticket open failed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-public:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public dates; separate invitation/preview days excluded",
+      "status": "selected",
+      "claimIds": [
+        "claim:collectFair:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-admission:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:collectFair:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:collectFair:archive-borough:v1",
+      "candidateKey": "collect-fair",
+      "productionId": "collectFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:collectFair:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-dates:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-dates:v1"
+      ],
+      "rationale": "Four fair days; media pack distinguishes 11 May private view; screenshot retrieval failed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-venue:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Shoreditch Tab Centre, 3 Godfrey Place E2 7NT",
+      "status": "selected",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-public:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Visitor-facing fair; private view excluded",
+      "status": "selected",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-hours:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-hours:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-admission:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:futureIconsSelects:archive-borough:v1",
+      "candidateKey": "future-icons-selects",
+      "productionId": "futureIconsSelects",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:futureIconsSelects:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

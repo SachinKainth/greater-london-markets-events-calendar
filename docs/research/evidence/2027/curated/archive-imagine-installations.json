@@ -1,0 +1,1502 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-imagine-installations",
+  "sources": [
+    {
+      "id": "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "publisher": "Southbank Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/visit/getting-here/",
+      "url": "https://www.southbankcentre.co.uk/visit/getting-here/",
+      "publisher": "Southbank Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/events/imagine/?tab=overview&view=all-events",
+      "url": "https://www.southbankcentre.co.uk/events/imagine/?tab=overview&view=all-events",
+      "publisher": "Southbank Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/",
+      "publisher": "Southbank Centre",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/",
+      "publisher": "Southbank Centre",
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:imagineSouthbankStoryNook",
+      "name": "Southbank Centre"
+    },
+    {
+      "id": "org:imagineSouthbankChalkboard",
+      "name": "Southbank Centre"
+    },
+    {
+      "id": "org:imagineSouthbankFamilyTrail",
+      "name": "Southbank Centre"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:imagineSouthbankStoryNook",
+      "name": null,
+      "address": "Sunley Pavilion, level 3 Royal Festival Hall, Southbank Centre SE1 8XX",
+      "borough": null
+    },
+    {
+      "id": "venue:imagineSouthbankChalkboard",
+      "name": null,
+      "address": "Queen Elizabeth Hall Foyer, Southbank Centre SE1 8XX",
+      "borough": null
+    },
+    {
+      "id": "venue:imagineSouthbankFamilyTrail",
+      "name": null,
+      "address": "Southbank Centre sitewide / Riverside Terrace SE1 8XX",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "venueId": "venue:imagineSouthbankStoryNook",
+      "organiserId": "org:imagineSouthbankStoryNook"
+    },
+    {
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "venueId": "venue:imagineSouthbankChalkboard",
+      "organiserId": "org:imagineSouthbankChalkboard"
+    },
+    {
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "venueId": "venue:imagineSouthbankFamilyTrail",
+      "organiserId": "org:imagineSouthbankFamilyTrail"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "10–12 February 2027, 11:00 start, duration approximately four hours. Pop-up reading corner, Sunley Pavilion on level 3 of Royal Festival Hall. Free without ticket; for ages 0–5, under-12s accompanied."
+      ],
+      "normalizedValue": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "10–12 February 2027, 11:00 start, duration approximately four hours. Pop-up reading corner, Sunley Pavilion on level 3 of Royal Festival Hall. Free without ticket; for ages 0–5, under-12s accompanied.",
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": "Sunley Pavilion, level 3 Royal Festival Hall, Southbank Centre SE1 8XX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "10–12 February 2027, 11:00 start, duration approximately four hours. Pop-up reading corner, Sunley Pavilion on level 3 of Royal Festival Hall. Free without ticket; for ages 0–5, under-12s accompanied."
+      ],
+      "normalizedValue": "Ages 0–5; under-12s accompanied",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "10–12 February 2027, 11:00 start, duration approximately four hours. Pop-up reading corner, Sunley Pavilion on level 3 of Royal Festival Hall. Free without ticket; for ages 0–5, under-12s accompanied."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "10–12 February 2027, 11:00 start, duration approximately four hours. Pop-up reading corner, Sunley Pavilion on level 3 of Royal Festival Hall. Free without ticket; for ages 0–5, under-12s accompanied."
+      ],
+      "normalizedValue": {
+        "start": "11:00",
+        "approxDurationHours": 4
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankStoryNook:archive-festival-scope:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "parent-festival",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Festival 10–20 February; lists named drop-in activities alongside performances. Do not equate festival date envelope with individual session availability."
+      ],
+      "normalizedValue": {
+        "from": "2027-02-10",
+        "through": "2027-02-20"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/imagine/?tab=overview&view=all-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket."
+      ],
+      "normalizedValue": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket.",
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": "Queen Elizabeth Hall Foyer, Southbank Centre SE1 8XX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket."
+      ],
+      "normalizedValue": "All ages; under-12s accompanied",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket."
+      ],
+      "normalizedValue": {
+        "start": "10:30",
+        "approxDurationHours": 5.5
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-last-day:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-20"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Participatory art installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, 10:30 start, approx. 5.5 hours; explicitly closes 15:00 on 20 February. All ages, children under 12 accompanied; free without ticket."
+      ],
+      "normalizedValue": "10:30–15:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankChalkboard:archive-festival-scope:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "parent-festival",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Festival 10–20 February; lists named drop-in activities alongside performances. Do not equate festival date envelope with individual session availability."
+      ],
+      "normalizedValue": {
+        "from": "2027-02-10",
+        "through": "2027-02-20"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/imagine/?tab=overview&view=all-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Participatory AR art trail, 13–19 February 2027, sitewide / Riverside Terrace, 10:30 start. Approximate event runtime 5.5 hours distinct from 30-minute trail duration. Free drop-in, ages 5+, under-12s accompanied. Internet-enabled smartphone needed."
+      ],
+      "normalizedValue": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Participatory AR art trail, 13–19 February 2027, sitewide / Riverside Terrace, 10:30 start. Approximate event runtime 5.5 hours distinct from 30-minute trail duration. Free drop-in, ages 5+, under-12s accompanied. Internet-enabled smartphone needed.",
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": "Southbank Centre sitewide / Riverside Terrace SE1 8XX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Participatory AR art trail, 13–19 February 2027, sitewide / Riverside Terrace, 10:30 start. Approximate event runtime 5.5 hours distinct from 30-minute trail duration. Free drop-in, ages 5+, under-12s accompanied. Internet-enabled smartphone needed."
+      ],
+      "normalizedValue": "Ages 5+; under-12s accompanied; internet-enabled smartphone",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Participatory AR art trail, 13–19 February 2027, sitewide / Riverside Terrace, 10:30 start. Approximate event runtime 5.5 hours distinct from 30-minute trail duration. Free drop-in, ages 5+, under-12s accompanied. Internet-enabled smartphone needed."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Southbank Centre, Belvedere Road, London SE1 8XX; venue address used for three named activities."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/visit/getting-here/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Participatory AR art trail, 13–19 February 2027, sitewide / Riverside Terrace, 10:30 start. Approximate event runtime 5.5 hours distinct from 30-minute trail duration. Free drop-in, ages 5+, under-12s accompanied. Internet-enabled smartphone needed."
+      ],
+      "normalizedValue": {
+        "start": "10:30",
+        "approxEventDurationHours": 5.5,
+        "trailDurationMinutes": 30
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:imagineSouthbankFamilyTrail:archive-festival-scope:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "parent-festival",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        "Festival 10–20 February; lists named drop-in activities alongside performances. Do not equate festival date envelope with individual session availability."
+      ],
+      "normalizedValue": {
+        "from": "2027-02-10",
+        "through": "2027-02-20"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-imagine-public-installations-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/imagine/?tab=overview&view=all-events"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-dates:v1"
+      ],
+      "rationale": "Named activity-specific dates, not blanket festival dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Sunley Pavilion, level 3 Royal Festival Hall, Southbank Centre SE1 8XX",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Ages 0–5; under-12s accompanied",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankStoryNook:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "start": "11:00",
+        "approxDurationHours": 4
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankStoryNook:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-dates:v1"
+      ],
+      "rationale": "Named activity-specific dates, not blanket festival dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Queen Elizabeth Hall Foyer, Southbank Centre SE1 8XX",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "All ages; under-12s accompanied",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "start": "10:30",
+        "approxDurationHours": 5.5
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankChalkboard:archive-last-day:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-20"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:30–15:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankChalkboard:archive-last-day:v1"
+      ],
+      "rationale": "Explicit final-day closing.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-dates:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-dates:v1"
+      ],
+      "rationale": "Named activity-specific dates, not blanket festival dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-venue:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Southbank Centre sitewide / Riverside Terrace SE1 8XX",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-public:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Ages 5+; under-12s accompanied; internet-enabled smartphone",
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-admission:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0,
+        "ticketRequired": false
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-borough:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:imagineSouthbankFamilyTrail:archive-hours:v1",
+      "candidateKey": "imagine-southbank",
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "start": "10:30",
+        "approxEventDurationHours": 5.5,
+        "trailDurationMinutes": 30
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:imagineSouthbankFamilyTrail:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

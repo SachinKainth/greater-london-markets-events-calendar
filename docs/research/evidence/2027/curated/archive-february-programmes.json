@@ -1,0 +1,2914 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-february-programmes",
+  "sources": [
+    {
+      "id": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "url": "https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "publisher": "Listed Property Owners’ Club",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "url": "https://www.olympia.co.uk/events/the-listed-property-show",
+      "publisher": "Olympia",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.creativemile.org/",
+      "url": "https://www.creativemile.org/",
+      "publisher": "Creative Mile CIC",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "Royal Botanic Gardens Kew",
+      "type": "venue/organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:listedPropertyShow",
+      "name": "Listed Property Owners' Club"
+    },
+    {
+      "id": "org:creativeMileLove",
+      "name": "Creative Mile"
+    },
+    {
+      "id": "org:kewOrchids",
+      "name": "Royal Botanic Gardens, Kew"
+    },
+    {
+      "id": "org:kewOrchidsAfterHours",
+      "name": "Royal Botanic Gardens, Kew"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:listedPropertyShow",
+      "name": null,
+      "address": "Olympia West Hall, Blythe Road W14 0JQ",
+      "borough": null
+    },
+    {
+      "id": "venue:creativeMileLove",
+      "name": null,
+      "address": "Multiple venues around Brentford",
+      "borough": null
+    },
+    {
+      "id": "venue:kewOrchids",
+      "name": null,
+      "address": "Princess of Wales Conservatory, Kew Gardens",
+      "borough": null
+    },
+    {
+      "id": "venue:kewOrchidsAfterHours",
+      "name": null,
+      "address": "Princess of Wales Conservatory, Kew Gardens; Jodrell Gate entry",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "venueId": "venue:listedPropertyShow",
+      "organiserId": "org:listedPropertyShow"
+    },
+    {
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "venueId": "venue:creativeMileLove",
+      "organiserId": "org:creativeMileLove"
+    },
+    {
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "venueId": "venue:kewOrchids",
+      "organiserId": "org:kewOrchids"
+    },
+    {
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "venueId": "venue:kewOrchidsAfterHours",
+      "organiserId": "org:kewOrchidsAfterHours"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:listedPropertyShow:archive-dates:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": [
+        "2027-02-05",
+        "2027-02-06"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-venue:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": "Olympia West Hall, Blythe Road W14 0JQ",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-hours-fri:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": "09:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-venue-sat-hours:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027-02-05 and 06, public event West Hall; both days 09:00–17:00; tickets from £25",
+        "5–6 February 2027, West Hall, public event, 09:00–17:00 both days, admission from £25.",
+        "5–6 February 2027, public, West Hall, both days 09–17, from £25; conflicts with organiser Saturday closing."
+      ],
+      "normalizedValue": "09:00–17:00",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/16",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/21",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-hours-sat:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": "09:00–16:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-public:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": "Public tickets on sale; member benefit two tickets",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-admission:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "2027-02-05 and 06, public event West Hall; both days 09:00–17:00; tickets from £25",
+        "5–6 February 2027, West Hall, public event, 09:00–17:00 both days, admission from £25.",
+        "5–6 February 2027, public, West Hall, both days 09–17, from £25; conflicts with organiser Saturday closing."
+      ],
+      "normalizedValue": {
+        "fromGBP": 25,
+        "source": "venue",
+        "exactTariff": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/16",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/21",
+          "sourceIds": [
+            "source:https://www.olympia.co.uk/events/the-listed-property-show"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-borough:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:listedPropertyShow:archive-stale-heading:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+        "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+        "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header."
+      ],
+      "normalizedValue": "Older 2026 heading; use explicit 2027 section",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/22",
+          "sourceIds": [
+            "source:https://www.lpoc.co.uk/the-listed-property-show-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-dates:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-venue:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": "Multiple venues around Brentford",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-borough:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-public:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": "Public multi-venue art trail",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-admission:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0,
+        "optionalDonation": true
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:creativeMileLove:archive-hours:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+        "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+        "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford."
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/23",
+          "sourceIds": [
+            "source:https://www.creativemile.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-dates:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": [
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08",
+        "2027-02-09",
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-02-22",
+        "2027-02-23",
+        "2027-02-24",
+        "2027-02-25",
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28",
+        "2027-03-01",
+        "2027-03-02",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-venue:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": "Princess of Wales Conservatory, Kew Gardens",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-borough:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-public:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": "Timed booking required; members-only 10:00 slots",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-admission:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": {
+        "includedInPaidGardenAdmission": true,
+        "exactAmountGBP": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-hours:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": "From 10:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-quiet-conflict:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": "Monday quiet sessions 11:00–12:00 described as before public opening",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-monday-hours:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchids:archive-garden-last-entry:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "garden-entry-only",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+        "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+        "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing."
+      ],
+      "normalizedValue": {
+        "february": "16:00",
+        "march": "17:00"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/19",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/24",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-dates:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-venue:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": "Princess of Wales Conservatory, Kew Gardens; Jodrell Gate entry",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-borough:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-public:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": "18+ only; separate from daytime ticket; timed entry",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-admission:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": {
+        "adultEarlyBirdGBP": 20,
+        "memberGBP": 16,
+        "daytimeEntryIncluded": false
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-hours:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": {
+        "entrySlots": [
+          "18:30",
+          "19:15",
+          "20:15"
+        ],
+        "ends": "22:00",
+        "lastEntry": "21:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kewOrchidsAfterHours:archive-stale-accessibility:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+        "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+        "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph."
+      ],
+      "normalizedValue": "2026 accessibility paragraph not transferred",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/20",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+          "pointer": "/observations/25",
+          "sourceIds": [
+            "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:listedPropertyShow:archive-dates:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-05",
+        "2027-02-06"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-venue:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Olympia West Hall, Blythe Road W14 0JQ",
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-hours-fri:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-hours-fri:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-hours-sat:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:00–16:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-hours-sat:v1",
+        "claim:listedPropertyShow:archive-venue-sat-hours:v1"
+      ],
+      "rationale": "Prefer event-specific organiser Saturday hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-public:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public tickets on sale; member benefit two tickets",
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-admission:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "fromGBP": 25,
+        "source": "venue",
+        "exactTariff": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:listedPropertyShow:archive-borough:v1",
+      "candidateKey": "listed-property",
+      "productionId": "listedPropertyShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-05",
+          "2027-02-06"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:listedPropertyShow:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-dates:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:creativeMileLove:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-venue:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Multiple venues around Brentford",
+      "status": "selected",
+      "claimIds": [
+        "claim:creativeMileLove:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-borough:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:creativeMileLove:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-public:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public multi-venue art trail",
+      "status": "selected",
+      "claimIds": [
+        "claim:creativeMileLove:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-admission:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0,
+        "optionalDonation": true
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:creativeMileLove:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:creativeMileLove:archive-hours:v1",
+      "candidateKey": "creative-mile-love",
+      "productionId": "creativeMileLove",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-02-14"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:creativeMileLove:archive-hours:v1"
+      ],
+      "rationale": "Programme hours, not necessarily every venue.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-dates:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-06",
+        "2027-02-07",
+        "2027-02-08",
+        "2027-02-09",
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-02-22",
+        "2027-02-23",
+        "2027-02-24",
+        "2027-02-25",
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28",
+        "2027-03-01",
+        "2027-03-02",
+        "2027-03-03",
+        "2027-03-04",
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-03-08",
+        "2027-03-09",
+        "2027-03-10",
+        "2027-03-11",
+        "2027-03-12",
+        "2027-03-13",
+        "2027-03-14"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchids:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-venue:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Princess of Wales Conservatory, Kew Gardens",
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchids:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-borough:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kewOrchids:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-public:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Timed booking required; members-only 10:00 slots",
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchids:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-admission:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-08",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-15",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-22",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-01",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-08",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "includedInPaidGardenAdmission": true,
+        "exactAmountGBP": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchids:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-hours:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "From 10:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchids:archive-hours:v1"
+      ],
+      "rationale": "Start only; garden last entry is not exhibition closing time.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchids:archive-monday-hours:v1",
+      "candidateKey": "kew-orchids",
+      "productionId": "kewOrchids",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kewOrchids:archive-monday-hours:v1",
+        "claim:kewOrchids:archive-quiet-conflict:v1"
+      ],
+      "rationale": "Conflicting public opening time on five Mondays.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-dates:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-venue:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Princess of Wales Conservatory, Kew Gardens; Jodrell Gate entry",
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-borough:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-public:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "18+ only; separate from daytime ticket; timed entry",
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-admission:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "adultEarlyBirdGBP": 20,
+        "memberGBP": 16,
+        "daytimeEntryIncluded": false
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kewOrchidsAfterHours:archive-hours:v1",
+      "candidateKey": "kew-orchids-after-hours",
+      "productionId": "kewOrchidsAfterHours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-26",
+          "2027-02-27"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "entrySlots": [
+          "18:30",
+          "19:15",
+          "20:15"
+        ],
+        "ends": "22:00",
+        "lastEntry": "21:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kewOrchidsAfterHours:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
