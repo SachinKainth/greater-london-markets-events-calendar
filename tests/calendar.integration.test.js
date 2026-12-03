@@ -39,9 +39,9 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(600);
+    expect(document.querySelectorAll(".event")).toHaveLength(601);
     const groups = [...document.querySelectorAll(".normal-schedules")];
-    expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(24372);
+    expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(24369);
     expect(groups.every(group => !group.open)).toBe(true);
 
     const eventLabels = Array.from(document.querySelectorAll(".event"))

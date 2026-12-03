@@ -3,6 +3,10 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-09",
+    "eventId": "maltbyStreetMarket"
+  },
+  {
     "date": "2027-03-05",
     "eventId": "spitalfieldsArtsMarket"
   },
@@ -7061,14 +7065,16 @@ export const calendarData = {
   },
   {
     "eventId": "maltbyStreetMarket",
+    "from": "2027-01-09",
     "days": {
       "0": {
         "opens": "11:00",
         "closes": "16:00"
       },
       "6": {
-        "opens": "10:00",
-        "closes": "17:00"
+        "opens": "10:30",
+        "closes": "17:00",
+        "approximate": true
       }
     },
     "exclude": {
