@@ -2,6 +2,11 @@ import { getEventsForDate, getNormalScheduleEvents } from "../js/core/eventEngin
 import { buildCalendar } from "../js/core/calendar.js";
 import { calendarData } from "../js/data/2027/calendar.js";
 const expected = {
+  "stepneyCityFarmFarmersMarket": 51,
+  "stokeNewingtonFarmersMarket": 51,
+  "elephantPassageLatinAmericanMarket": 51,
+  "southHarrowIndoorMarket": 311,
+  "boroughMarket": 310,
   "portobelloRoadMarket": 103,
   "calthorpeFleaMarket": 12,
   "chingfordSaturdayMarket": 12,
@@ -145,6 +150,11 @@ const expected = {
   "camdenMarket": 362
 };
 const names = {
+  "stepneyCityFarmFarmersMarket": "Stepney City Farm Farmers' Market",
+  "stokeNewingtonFarmersMarket": "Stoke Newington Farmers' Market",
+  "elephantPassageLatinAmericanMarket": "Elephant Passage Latin American Market",
+  "southHarrowIndoorMarket": "South Harrow Indoor Market",
+  "boroughMarket": "Borough Market",
   "portobelloRoadMarket": "Portobello Road Market — full street market",
   "calthorpeFleaMarket": "Calthorpe's Flea Market",
   "chingfordSaturdayMarket": "North Chingford Village Market",
