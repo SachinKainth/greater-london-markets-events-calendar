@@ -798,6 +798,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-19",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 12:30 (standard; early entry 11:00)"
+    }
+  },
+  {
     "date": "2027-02-20",
     "eventId": "kewOrchids",
     "overrides": {
@@ -814,6 +821,13 @@ const individualEvents = [
   {
     "date": "2027-02-20",
     "eventId": "nmmOutAtSea"
+  },
+  {
+    "date": "2027-02-20",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 11:30 (standard; early entry 10:00)"
+    }
   },
   {
     "date": "2027-02-21",
@@ -836,6 +850,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-21",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 11:30 (standard; early entry 10:00)"
     }
   },
   {
@@ -909,6 +930,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-02-27",
+    "eventId": "motorsportExpoCarCulture",
+    "overrides": {
+      "time": "09:30–17:00 (general admission)"
+    }
+  },
+  {
     "date": "2027-02-28",
     "eventId": "adamsAntiques"
   },
@@ -933,6 +961,13 @@ const individualEvents = [
     "eventId": "kewOrchids",
     "overrides": {
       "time": "From 10:30 (timed booking required)"
+    }
+  },
+  {
+    "date": "2027-02-28",
+    "eventId": "motorsportExpoCarCulture",
+    "overrides": {
+      "time": "09:30–16:00 (general admission)"
     }
   },
   {
@@ -1223,6 +1258,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-20",
+    "eventId": "londonFestivalRailwayModelling"
+  },
+  {
     "date": "2027-03-21",
     "eventId": "adamsAntiques"
   },
@@ -1243,6 +1282,10 @@ const individualEvents = [
     "overrides": {
       "time": "10:00–17:00"
     }
+  },
+  {
+    "date": "2027-03-21",
+    "eventId": "londonFestivalRailwayModelling"
   },
   {
     "date": "2027-03-29",
@@ -1898,6 +1941,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-28",
+    "eventId": "mcmLondonComicCon",
+    "overrides": {
+      "time": "10:00–18:00 (after-hours to 21:00; reservation required)"
+    }
+  },
+  {
     "date": "2027-05-29",
     "eventId": "foodiesFestival"
   },
@@ -1913,6 +1963,13 @@ const individualEvents = [
     "eventId": "freeFromFestivalLondon"
   },
   {
+    "date": "2027-05-29",
+    "eventId": "mcmLondonComicCon",
+    "overrides": {
+      "time": "09:00–19:00"
+    }
+  },
+  {
     "date": "2027-05-30",
     "eventId": "kensingtonAntiques"
   },
@@ -1923,6 +1980,13 @@ const individualEvents = [
   {
     "date": "2027-05-30",
     "eventId": "freeFromFestivalLondon"
+  },
+  {
+    "date": "2027-05-30",
+    "eventId": "mcmLondonComicCon",
+    "overrides": {
+      "time": "10:00–17:00"
+    }
   },
   {
     "date": "2027-05-31",
@@ -1979,6 +2043,27 @@ const individualEvents = [
     "eventId": "thamesSideWoolwich",
     "overrides": {
       "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-06-08",
+    "eventId": "londonConcours",
+    "overrides": {
+      "time": "11:00–20:00"
+    }
+  },
+  {
+    "date": "2027-06-09",
+    "eventId": "londonConcours",
+    "overrides": {
+      "time": "11:00–20:00"
+    }
+  },
+  {
+    "date": "2027-06-10",
+    "eventId": "londonConcours",
+    "overrides": {
+      "time": "11:00–19:30"
     }
   },
   {
@@ -2179,14 +2264,36 @@ const individualEvents = [
     "eventId": "londonComicMart"
   },
   {
+    "date": "2027-08-14",
+    "eventId": "londonFilmComicCon",
+    "overrides": {
+      "time": "09:00–19:00"
+    }
+  },
+  {
     "date": "2027-08-15",
     "eventId": "wimbledonHomesAntiques"
+  },
+  {
+    "date": "2027-08-15",
+    "eventId": "londonFilmComicCon",
+    "overrides": {
+      "time": "09:00–18:00"
+    }
   },
   {
     "date": "2027-08-21",
     "eventId": "ealingRecordFair"
   },
   {
+    "date": "2027-08-27",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 12:30 (standard; early entry 11:00)",
+      "link": "https://summer.londonanimecon.com/key-info"
+    }
+  },
+  {
     "date": "2027-08-28",
     "eventId": "hackneyFlea",
     "overrides": {
@@ -2201,6 +2308,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-08-28",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 11:30 (standard; early entry 10:00)",
+      "link": "https://summer.londonanimecon.com/key-info"
+    }
+  },
+  {
     "date": "2027-08-29",
     "eventId": "hackneyFlea",
     "overrides": {
@@ -2212,6 +2327,14 @@ const individualEvents = [
     "eventId": "hamptonCourtFoodFestival",
     "overrides": {
       "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-08-29",
+    "eventId": "londonAnimeGamingCon",
+    "overrides": {
+      "time": "From 11:30 (standard; early entry 10:00)",
+      "link": "https://summer.londonanimecon.com/key-info"
     }
   },
   {
@@ -2558,6 +2681,14 @@ const individualEvents = [
     "eventId": "stampexInternational"
   },
   {
+    "date": "2027-10-22",
+    "eventId": "mcmLondonComicCon"
+  },
+  {
+    "date": "2027-10-22",
+    "eventId": "mindBodySoulExperience"
+  },
+  {
     "date": "2027-10-23",
     "eventId": "bigSouthLondonFlea",
     "overrides": {
@@ -2578,6 +2709,14 @@ const individualEvents = [
     "eventId": "stampexInternational"
   },
   {
+    "date": "2027-10-23",
+    "eventId": "mcmLondonComicCon"
+  },
+  {
+    "date": "2027-10-23",
+    "eventId": "mindBodySoulExperience"
+  },
+  {
     "date": "2027-10-24",
     "eventId": "londonComicMart"
   },
@@ -2596,6 +2735,14 @@ const individualEvents = [
       "location": "Olympia London, Hammersmith Road, London W14 8UX",
       "link": "https://www.thebabyshow.co.uk/olympia"
     }
+  },
+  {
+    "date": "2027-10-24",
+    "eventId": "mcmLondonComicCon"
+  },
+  {
+    "date": "2027-10-24",
+    "eventId": "mindBodySoulExperience"
   },
   {
     "date": "2027-10-29",
