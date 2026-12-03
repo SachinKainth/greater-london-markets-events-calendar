@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(535);
+    expect(document.querySelectorAll(".event")).toHaveLength(541);
     const groups = [...document.querySelectorAll(".normal-schedules")];
     expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(23508);
     expect(groups.every(group => !group.open)).toBe(true);
@@ -55,7 +55,7 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("London Coin & Banknote Fair"))).toHaveLength(5);
     expect(eventLabels.filter(label => label.includes("London Comic Mart & London Pop & Collectibles Market"))).toHaveLength(7);
     expect(eventLabels.filter(label => label.includes("Age Exchange Monthly Book Sale"))).toHaveLength(2);
-    expect(eventLabels.filter(label => label.includes("VIP Record Fair Russell Square"))).toHaveLength(1);
+    expect(eventLabels.filter(label => label.includes("VIP Record Fair Russell Square"))).toHaveLength(2);
     expect(eventLabels.filter(label => label.includes("Adventure Travel Show & Gravel and Adventure Bike Expo"))).toHaveLength(2);
     expect(eventLabels.filter(label => label.includes("Destinations: The Holiday & Travel Show"))).toHaveLength(4);
     expect(eventLabels.filter(label => label.includes("Fresh: Art Fair Alexandra Palace"))).toHaveLength(3);
