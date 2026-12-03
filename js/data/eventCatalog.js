@@ -6,6 +6,7 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  londonBookshopCrawlSwap: {"name":"London Bookshop Crawl — Book Swap at the Feminist Library","location":"The Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road, Peckham, London SE15 6JL","time":"13:30–15:30","area":"london","category":"pop-ups","class":"makers","link":"https://ko-fi.com/s/e28da45323"},
   spitalfieldsArtsMarket: {"name":"Spitalfields Arts Market","location":"Market Street, Spitalfields, London E1","area":"london","category":"art-markets","class":"art","link":"https://www.spitalfields.co.uk/spitalfields-arts-market/"},
   guildhallPancakeRaces: {"name":"Guildhall Inter-Livery Pancake Races","location":"Guildhall Yard, London EC2V 5AE","time":"From 12:00","area":"london","category":"fairs","class":"fair","link":"https://onecitylondon.com/event/inter-livery-pancake-day-race/"},
   newGamePlus: {"name":"New Game Plus — London Games Festival","location":"Business Design Centre, 52 Upper Street, London N1 0QH","time":"10:00–18:00","area":"london","category":"exhibitions","class":"exhibition","link":"https://festival.games.london/new-game-plus"},
