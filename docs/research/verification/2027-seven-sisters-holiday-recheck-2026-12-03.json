@@ -1,0 +1,140 @@
+{
+  "checkedDate": "2026-12-03",
+  "checkedAgainstMain": "a9ac41a1741dc33a6940211b32c3ad26e767208e",
+  "observations": [
+    {
+      "id": "recheck-1",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://sevensisters.market/visit-us/",
+      "locator": "lines 28–42",
+      "facts": "Normal weekday timetable 09:00–20:00 Monday–Saturday; Sunday and bank holidays 10:00–16:00; combined public market at 245–253 High Road.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-2",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://sevensisters.market/",
+      "locator": "lines 69,90",
+      "facts": "Homepage visitor summary says 08:00–20:00 Mon–Sat; footer says 09:00–20:00 Mon–Sat and 10:00–16:00 Sunday/bank holiday. Retain discrepancy; prefer visitor page and footer.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-3",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "seven-sisters",
+      "url": "https://www.gov.uk/bank-holidays",
+      "locator": "England and Wales 2027, lines 69–79",
+      "facts": "2027 statutory holidays: January 1; March 26 and 29; May 3 and 31; August 30; December 27 and 28. These dates establish holidays, not market opening.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-4",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "canopy",
+      "url": "https://www.kingscross.co.uk/the-canopy-market",
+      "locator": "lines 59–84",
+      "facts": "Estate visitor guide lists Fri–Sun full market, Wed/Thu food-only, bank holiday Mondays 11:00–18:00.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-5",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "canopy",
+      "url": "https://canopymarket.co.uk/about/",
+      "locator": "lines 16–24,34–40,74–80",
+      "facts": "Operator seasonal header lists Tue–Sun and Mondays closed except 21 December; regular market Fri–Sun; free entry. Bank holiday Monday claim not independently supported by current operator header. Hold Monday exceptions.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-6",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "brixton-village-market-row",
+      "url": "https://brixtonvillage.com/visit/",
+      "locator": "lines 35,49–56",
+      "facts": "Venue open every day; Monday 08:00–18:00, Tuesday–Sunday 08:00–midnight; contact individual businesses for their hours. Midnight representation and earlier conflicting trader timetable remain unresolved.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-7",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "maltby-street",
+      "url": "https://www.maltbystreetmarket.co.uk/",
+      "locator": "lines 10–11,26–30",
+      "facts": "Reopens 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fri 17:30–21:00; seasonal Friday boundaries not specified.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-8",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "urban-makers-spitalfields",
+      "url": "https://urbanmakers.co.uk/info-for-visitors",
+      "locator": "lines 15–29",
+      "facts": "Wednesday 11:00–17:00 and last weekend of month; separate weekend listing linked, no explicit 2027 weekend dates on this page.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-9",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "other-art-fair",
+      "url": "https://www.theotherartfair.com/london/",
+      "locator": "lines 2,12,19–21",
+      "facts": "11–14 March 2027 headline, Truman Brewery; detailed venue pending, past October artists referenced. No public/preview split in inspected excerpt.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-10",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "balham-carboot",
+      "url": "https://www.balhamcarboot.com/balhamcarboot",
+      "locator": "lines 2,16,53–55",
+      "facts": "February 2027 return, alternating Sundays 10:00–14:00; no first dated edition.",
+      "outcome": "direct page text"
+    },
+    {
+      "id": "recheck-11",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date",
+      "key": "peckham-carboot",
+      "url": "https://www.peckhamcarboot.com/",
+      "locator": "lines 4–16,31,38",
+      "facts": "6 December Peckham, 21 February Leyton, 13 December Balham; alternating Sundays mid-February to December. No 2027 Peckham anchor.",
+      "outcome": "direct page text"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "seven-sisters",
+      "status": "partial",
+      "sourceIds": [
+        "recheck-1",
+        "recheck-2",
+        "recheck-3"
+      ],
+      "decision": "Apply five non-festive bank holiday normal-hour overrides on March 26, March 29, May 3, May 31, August 30; preserve normal status. Do not infer individual confirmed openings. Keep January 1 and December 25–28 excluded pending festive timetable; closures not asserted. Prefer 09:00 opening from dedicated visitor page and footer; 08:00 disagreement retained.",
+      "nextReview": "Festive opening dates; reconcile homepage hours."
+    },
+    {
+      "key": "canopy",
+      "status": "partial",
+      "sourceIds": [
+        "recheck-4",
+        "recheck-5"
+      ],
+      "decision": "Do not add Mondays yet; current operator festive header and venue general schedule differ.",
+      "nextReview": "2027 holiday timetable."
+    }
+  ],
+  "limitations": "All 11 observations are from directly returned source text this turn. No blanket verification of historical manifests. Normal schedules are projections, not specific confirmed dates."
+}
