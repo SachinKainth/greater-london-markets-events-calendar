@@ -1,0 +1,502 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Supplement missing field decisions from exact archived evidence without modifying original decisions or calendar.",
+  "batch": "pilot-field-dated-reconciliation",
+  "sources": [
+    {
+      "id": "source:https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills",
+      "url": "https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills",
+      "publisher": "Bexley Council",
+      "type": "council",
+      "authority": "official-location"
+    },
+    {
+      "id": "source:https://www.haddonevents.co.uk/2027-dates.html",
+      "url": "https://www.haddonevents.co.uk/2027-dates.html",
+      "publisher": "Haddon Events",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.haddonevents.co.uk/",
+      "url": "https://www.haddonevents.co.uk/",
+      "publisher": "Haddon Events",
+      "type": "organiser",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "publisher": "Hackney Flea Market via Eventbrite",
+      "type": "organiser-ticketing",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "publisher": "Hackney Flea Market via Eventbrite",
+      "type": "organiser-ticketing",
+      "authority": "primary-event"
+    },
+    {
+      "id": "source:https://democracy.towerhamlets.gov.uk/mgMemberIndex.aspx?FN=WARD&PIC=0&VW=TABLE",
+      "url": "https://democracy.towerhamlets.gov.uk/mgMemberIndex.aspx?FN=WARD&PIC=0&VW=TABLE",
+      "publisher": null,
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:crookLogAntiques:pilot-field-borough:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10",
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "| crook-log | crookLogAntiques | Bexley | Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH | https://www.haddonevents.co.uk/2027-dates.html ; https://www.haddonevents.co.uk/ ; https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills |"
+      ],
+      "normalizedValue": "Bexley",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 7,
+          "lineEnd": 7,
+          "sourceIds": [
+            "source:https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crookLogAntiques:pilot-field-publicEligibility:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |",
+        "Crook Log's current 2027 dates page was reached via the organiser homepage; the former 2026/2027 URL returned 404. Its general public admission policy is on-the-day, no advance tickets. Do not misread free parking as free admission or transfer the neighbouring Essex fair's tariff. No hours inferred for March/May/October. No new price schema in this pilot; admission evidence stays here."
+      ],
+      "normalizedValue": {
+        "publicFrom": "10:00",
+        "tradeFrom": "09:00",
+        "onDayAdmission": true
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 12,
+          "lineEnd": 12,
+          "sourceIds": [
+            "source:https://www.haddonevents.co.uk/2027-dates.html",
+            "source:https://www.haddonevents.co.uk/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 21,
+          "lineEnd": 21,
+          "sourceIds": [
+            "source:https://www.haddonevents.co.uk/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crookLogAntiques:pilot-field-later-public:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |",
+        "Crook Log's current 2027 dates page was reached via the organiser homepage; the former 2026/2027 URL returned 404. Its general public admission policy is on-the-day, no advance tickets. Do not misread free parking as free admission or transfer the neighbouring Essex fair's tariff. No hours inferred for March/May/October. No new price schema in this pilot; admission evidence stays here."
+      ],
+      "normalizedValue": {
+        "onDayAdmission": true,
+        "publicOpening": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 13,
+          "lineEnd": 15,
+          "sourceIds": [
+            "source:https://www.haddonevents.co.uk/2027-dates.html"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 21,
+          "lineEnd": 21,
+          "sourceIds": [
+            "source:https://www.haddonevents.co.uk/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:giantLondonFlea:pilot-field-borough:v1",
+      "candidateKey": "giant-london-flea",
+      "productionId": "giantLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "batch": "2-fairs",
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+          "publisher": "Hackney Flea Market (organiser ticket)",
+          "retrievalOutcome": "indexed ticket page",
+          "facts": "3 January 2027 10:00–17:00; public £2 door entry, under 16 free; Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue E15 2GZ.",
+          "consultedOn": "2026-12-03",
+          "timePrecision": "date"
+        },
+        {
+          "batch": "2-fairs",
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+          "publisher": "Hackney Flea Market (organiser ticket)",
+          "retrievalOutcome": "direct retrieved",
+          "facts": "7 February 2027 10:00–17:00; same address and door admission £2, under 16 free.",
+          "consultedOn": "2026-12-03",
+          "timePrecision": "date"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:giantLondonFlea:pilot-field-publicEligibility:v1",
+      "candidateKey": "giant-london-flea",
+      "productionId": "giantLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "batch": "2-fairs",
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+          "publisher": "Hackney Flea Market (organiser ticket)",
+          "retrievalOutcome": "indexed ticket page",
+          "facts": "3 January 2027 10:00–17:00; public £2 door entry, under 16 free; Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue E15 2GZ.",
+          "consultedOn": "2026-12-03",
+          "timePrecision": "date"
+        },
+        {
+          "batch": "2-fairs",
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+          "publisher": "Hackney Flea Market (organiser ticket)",
+          "retrievalOutcome": "direct retrieved",
+          "facts": "7 February 2027 10:00–17:00; same address and door admission £2, under 16 free.",
+          "consultedOn": "2026-12-03",
+          "timePrecision": "date"
+        }
+      ],
+      "normalizedValue": "Public door entry; under 16 free",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-one-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:canaryWharfWinterLights:pilot-field-borough:v1",
+      "candidateKey": "canary-wharf-winter-lights",
+      "productionId": "canaryWharfWinterLights",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Staged key: `canary-wharf-winter-lights`; production ID: `canaryWharfWinterLights`; venue: Canary Wharf estate, London; borough: Tower Hamlets ([geography](https://democracy.towerhamlets.gov.uk/mgMemberIndex.aspx?FN=WARD&PIC=0&VW=TABLE)). [Primary organiser source](https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/). Free public festival, exact installation map and daily opening hours not published in checked 2027 announcement; no previous-year hours copied."
+      ],
+      "normalizedValue": "Tower Hamlets",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-january-exhibitions-2026-12-01.md",
+          "lineStart": 79,
+          "lineEnd": 79,
+          "sourceIds": [
+            "source:https://democracy.towerhamlets.gov.uk/mgMemberIndex.aspx?FN=WARD&PIC=0&VW=TABLE"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:crookLogAntiques:pilot-field-borough:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10",
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Bexley",
+      "status": "selected",
+      "claimIds": [
+        "claim:crookLogAntiques:pilot-field-borough:v1"
+      ],
+      "rationale": "Borough explicitly recorded in original historical note; exact council page field attribution is not independently rechecked.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crookLogAntiques:pilot-field-publicEligibility:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicFrom": "10:00",
+        "tradeFrom": "09:00",
+        "onDayAdmission": true
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:crookLogAntiques:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "January public opening distinct from trade access; on-day admission.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crookLogAntiques:pilot-field-later-public:v1",
+      "candidateKey": "crook-log",
+      "productionId": "crookLogAntiques",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "onDayAdmission": true,
+        "publicOpening": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:crookLogAntiques:pilot-field-later-public:v1"
+      ],
+      "rationale": "Public on-day admission policy; exact visitor opening times for later editions remain unknown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:giantLondonFlea:pilot-field-borough:v1",
+      "candidateKey": "giant-london-flea",
+      "productionId": "giantLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:giantLondonFlea:pilot-field-borough:v1"
+      ],
+      "rationale": "Precise ticket address recorded, but borough not explicitly established in these archived observations.",
+      "nextReview": "Review explicit visitor access or geographic evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:giantLondonFlea:pilot-field-publicEligibility:v1",
+      "candidateKey": "giant-london-flea",
+      "productionId": "giantLondonFlea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public door entry; under 16 free",
+      "status": "selected",
+      "claimIds": [
+        "claim:giantLondonFlea:pilot-field-publicEligibility:v1"
+      ],
+      "rationale": "Edition-specific archived ticket listings give visitor entry conditions.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:canaryWharfWinterLights:pilot-field-borough:v1",
+      "candidateKey": "canary-wharf-winter-lights",
+      "productionId": "canaryWharfWinterLights",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Tower Hamlets",
+      "status": "selected",
+      "claimIds": [
+        "claim:canaryWharfWinterLights:pilot-field-borough:v1"
+      ],
+      "rationale": "Historical note explicitly records borough with geographic lead; not a new verification of installation footprint.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
