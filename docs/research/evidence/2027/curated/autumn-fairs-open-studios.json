@@ -1,0 +1,5490 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical field attribution, not fresh verification. Source records and editorial decisions retained with exact locators; incomplete fields explicitly unknown.",
+  "batch": "autumn-fairs-open-studios",
+  "sources": [
+    {
+      "id": "source:https://photolondon.org/",
+      "url": "https://photolondon.org/",
+      "publisher": "Photo London",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://photolondon.org/visiting/",
+      "url": "https://photolondon.org/visiting/",
+      "publisher": "Photo London",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goldsmithsfair.co.uk/",
+      "url": "https://www.goldsmithsfair.co.uk/",
+      "publisher": "Goldsmiths' Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goldsmithsfair.co.uk/apply/",
+      "url": "https://www.goldsmithsfair.co.uk/apply/",
+      "publisher": "Goldsmiths' Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goldsmithsfair.co.uk/about-us/",
+      "url": "https://www.goldsmithsfair.co.uk/about-us/",
+      "publisher": "Goldsmiths' Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goldsmithsfair.co.uk/contact-us/",
+      "url": "https://www.goldsmithsfair.co.uk/contact-us/",
+      "publisher": "Goldsmiths' Fair",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/",
+      "url": "https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/",
+      "publisher": "Handmade in Britain",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://crouchendopenstudios.org.uk/",
+      "url": "https://crouchendopenstudios.org.uk/",
+      "publisher": "Crouch End Open Studios",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/",
+      "url": "https://crouchendopenstudios.org.uk/apply-ceos-2027/",
+      "publisher": "Crouch End Open Studios",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.secondfloor.co.uk/open-studios",
+      "url": "https://www.secondfloor.co.uk/open-studios",
+      "publisher": "Second Floor Studios & Arts",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.chelseabookfair.com/",
+      "url": "https://www.chelseabookfair.com/",
+      "publisher": "Antiquarian Booksellers' Association",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.chelseabookfair.com/about/general-information",
+      "url": "https://www.chelseabookfair.com/about/general-information",
+      "publisher": "Antiquarian Booksellers' Association",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.stampexinternational.com/",
+      "url": "https://www.stampexinternational.com/",
+      "publisher": "Philatelic Traders' Society",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026",
+      "url": "https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026",
+      "publisher": "Philatelic Traders' Society",
+      "type": "organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [
+    {
+      "id": "venue:photoLondon",
+      "name": null,
+      "address": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "borough": null
+    },
+    {
+      "id": "venue:goldsmithsFair",
+      "name": null,
+      "address": "Goldsmiths' Hall, City of London",
+      "borough": null
+    },
+    {
+      "id": "venue:handmadeChelsea",
+      "name": null,
+      "address": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "borough": null
+    },
+    {
+      "id": "venue:crouchEndOpenStudios",
+      "name": null,
+      "address": "Multiple art trail venues, Crouch End, London",
+      "borough": null
+    },
+    {
+      "id": "venue:secondFloorDeptford",
+      "name": null,
+      "address": "Deptford Foundry and Deptford Foreshore, London",
+      "borough": null
+    },
+    {
+      "id": "venue:chelseaRareBookFair",
+      "name": null,
+      "address": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "borough": null
+    },
+    {
+      "id": "venue:stampexInternational",
+      "name": null,
+      "address": "Business Design Centre, Islington, London",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "venueId": "venue:photoLondon",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "venueId": "venue:goldsmithsFair",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "venueId": "venue:handmadeChelsea",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "venueId": "venue:crouchEndOpenStudios",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "venueId": "venue:secondFloorDeptford",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "venueId": "venue:chelseaRareBookFair",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "venueId": "venue:stampexInternational",
+      "organiserId": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:photo-london:dates:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "normalizedValue": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:2027-05-13-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-13"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:2027-05-14-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-14"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:2027-05-15-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:2027-05-16-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:venue:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "normalizedValue": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:borough-lead:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Hammersmith and Fulham",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/227/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:admission:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:public-access:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there.",
+      "normalizedValue": "public",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:observation-0:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ],
+        "location": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+        "hours": {},
+        "note": "Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:observation-7:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Explicit 2027 location National Hall Olympia. Visitor hours and prices explicitly 2026, do not reuse.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:photo-london:qualification:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://photolondon.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/0/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:conflict-0:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-27"
+      },
+      "field": "dates",
+      "rawValue": "About page states 21–27 Sep, conflicting with homepage and application; confirms long-standing Goldsmiths' Hall venue.",
+      "normalizedValue": [
+        "2027-09-27"
+      ],
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:dates:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "normalizedValue": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-21-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-21"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-22-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-22"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-23-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-23"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-24-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-24"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-25-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-25"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-26-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-26"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-28-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-28"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-29-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-29"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-09-30-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-30"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-10-01-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-01"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-10-02-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-02"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:2027-10-03-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-03"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:venue:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Goldsmiths' Hall, City of London",
+      "normalizedValue": "Goldsmiths' Hall, City of London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:borough-lead:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "City of London",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/97/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:admission:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:public-access:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:observation-1:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ],
+        "location": "Goldsmiths' Hall, City of London",
+        "hours": {},
+        "note": "Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:observation-8:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "2027 dates 21–26 Sep and 28 Sep–3 Oct, corroborates homepage.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:observation-9:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "About page states 21–27 Sep, conflicting with homepage and application; confirms long-standing Goldsmiths' Hall venue.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:observation-10:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Indexed result confirms Goldsmiths' Hall closed to public except fair dates 21 Sep–3 Oct 2027; does not resolve 27 Sep.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:goldsmiths-fair:qualification:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/apply/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/about-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.goldsmithsfair.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/1/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:dates:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-13"
+      ],
+      "normalizedValue": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-13"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:2027-11-11-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-11"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:2027-11-12-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-12"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:2027-11-13-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-13"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:venue:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "normalizedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:borough-lead:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Kensington and Chelsea",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/115/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:admission:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:public-access:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible.",
+      "normalizedValue": "public",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:observation-2:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ],
+        "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+        "hours": {},
+        "note": "Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:handmade-chelsea:qualification:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/2/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:dates:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "normalizedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:2027-05-15-hours:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:2027-05-16-hours:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:venue:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Multiple art trail venues, Crouch End, London",
+      "normalizedValue": "Multiple art trail venues, Crouch End, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:borough-lead:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Haringey",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/61/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:admission:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Public invitation on homepage corroborates application page dates. £120 fee is artist participation, not visitor admission. Group exhibition details pending.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:public-access:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Public invitation on homepage corroborates application page dates. £120 fee is artist participation, not visitor admission. Group exhibition details pending.",
+      "normalizedValue": "public",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/3/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:observation-3:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ],
+        "location": "Multiple art trail venues, Crouch End, London",
+        "hours": {},
+        "note": "Public invitation on homepage corroborates application page dates. £120 fee is artist participation, not visitor admission. Group exhibition details pending."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:crouch-end-open-studios:observation-11:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "15/16 May art trail, group exhibition alongside, £120 successful artist participation fee.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:dates:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "normalizedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:2027-05-15-hours:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:2027-05-16-hours:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:venue:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Deptford Foundry and Deptford Foreshore, London",
+      "normalizedValue": "Deptford Foundry and Deptford Foreshore, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:borough-lead:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Lewisham (verify Foreshore boundary)",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/254/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:admission:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Public open studios diary identifies both venues and dates; keep joint identity, no hours or tariff inferred.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:public-access:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Public open studios diary identifies both venues and dates; keep joint identity, no hours or tariff inferred.",
+      "normalizedValue": "public",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/4/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:second-floor-deptford:observation-4:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ],
+        "location": "Deptford Foundry and Deptford Foreshore, London",
+        "hours": {},
+        "note": "Public open studios diary identifies both venues and dates; keep joint identity, no hours or tariff inferred."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.secondfloor.co.uk/open-studios"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:dates:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-10-29",
+        "2027-10-30"
+      ],
+      "normalizedValue": [
+        "2027-10-29",
+        "2027-10-30"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:2027-10-29-hours:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-29"
+      },
+      "field": "hours",
+      "rawValue": "14:00–19:00",
+      "normalizedValue": {
+        "opens": "14:00",
+        "closes": "19:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:2027-10-30-hours:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-30"
+      },
+      "field": "hours",
+      "rawValue": "11:00–17:00",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:venue:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "normalizedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:borough-lead:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Kensington and Chelsea",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/51/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:admission:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Homepage explicitly labels 2027 daily hours. General information body retains 2026 dates and prices; 2027 admission not established.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:public-access:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Homepage explicitly labels 2027 daily hours. General information body retains 2026 dates and prices; 2027 admission not established.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/5/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:observation-5:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ],
+        "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+        "hours": {
+          "2027-10-29": "14:00–19:00",
+          "2027-10-30": "11:00–17:00"
+        },
+        "note": "Homepage explicitly labels 2027 daily hours. General information body retains 2026 dates and prices; 2027 admission not established."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:chelsea-rare-book-fair:observation-12:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Header 2027 but main body explicitly 2026; historic tariff not transferred.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.chelseabookfair.com/about/general-information"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:dates:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027-10-20",
+        "2027-10-21",
+        "2027-10-22",
+        "2027-10-23"
+      ],
+      "normalizedValue": [
+        "2027-10-20",
+        "2027-10-21",
+        "2027-10-22",
+        "2027-10-23"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/dates",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:2027-10-20-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-20"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:2027-10-21-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-21"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:2027-10-22-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-22"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:2027-10-23-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-23"
+      },
+      "field": "hours",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/hours",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:venue:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Business Design Centre, Islington, London",
+      "normalizedValue": "Business Design Centre, Islington, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:borough-lead:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Islington",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/2027-event-staging-register.json",
+          "pointer": "/records/273/borough",
+          "sourceIds": [],
+          "attribution": "historical-staging-lead"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:admission:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:public-access:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:observation-6:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": {
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ],
+        "location": "Business Design Centre, Islington, London",
+        "hours": {},
+        "note": "Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated."
+      },
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:observation-13:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": "Save date 20–23 October 2027 at Business Design Centre.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:stampex-international:qualification:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicationQualification",
+      "rawValue": "Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.stampexinternational.com/post/best-dressed-stand-stampex-2026"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-autumn-fairs-open-studios-2026-12-03.json",
+          "pointer": "/decisions/6/reason",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:photo-london:dates:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:photo-london:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:2027-05-13-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-13"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:2027-05-13-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:2027-05-14-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-14"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:2027-05-14-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:2027-05-15-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:2027-05-15-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:2027-05-16-hours:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:2027-05-16-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:venue:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "status": "selected",
+      "claimIds": [
+        "claim:photo-london:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:borough:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:admission:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:photo-london:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:public-access:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public",
+      "status": "selected",
+      "claimIds": [
+        "claim:photo-london:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:photo-london:qualification:v1",
+      "candidateKey": "photo-london",
+      "productionId": "photoLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:photo-london:qualification:v1"
+      ],
+      "rationale": "Public 13–16 May; VIP preview 12 May excluded. Visiting page contains explicitly 2026 hours and prices, not reused; 2027 venue explicitly confirmed there.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:dates:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:goldsmiths-fair:dates:v1",
+        "claim:goldsmiths-fair:conflict-0:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-21-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-21"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-21-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-22-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-22"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-22-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-23-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-23"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-23-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-24-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-24"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-24-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-25-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-25"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-25-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-26-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-26"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-26-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-28-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-28"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-28-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-29-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-29"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-29-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-09-30-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-09-30"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-09-30-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-10-01-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-01"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-10-01-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-10-02-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-02"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-10-02-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:2027-10-03-hours:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-03"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:2027-10-03-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:venue:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Goldsmiths' Hall, City of London",
+      "status": "selected",
+      "claimIds": [
+        "claim:goldsmiths-fair:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:borough:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:admission:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:public-access:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goldsmiths-fair:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goldsmiths-fair:qualification:v1",
+      "candidateKey": "goldsmiths-fair",
+      "productionId": "goldsmithsFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:goldsmiths-fair:qualification:v1",
+        "claim:goldsmiths-fair:conflict-0:v1"
+      ],
+      "rationale": "Homepage and application agree first week ends 26 September; About page says 27 September. Prefer matching schedules, withhold 27 September pending correction. Visitor hours and price unknown.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:dates:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-11-11",
+        "2027-11-12",
+        "2027-11-13"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:handmade-chelsea:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:2027-11-11-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-11"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:handmade-chelsea:2027-11-11-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:2027-11-12-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-12"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:handmade-chelsea:2027-11-12-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:2027-11-13-hours:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-11-13"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:handmade-chelsea:2027-11-13-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:venue:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "status": "selected",
+      "claimIds": [
+        "claim:handmade-chelsea:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:borough:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:handmade-chelsea:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:admission:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:handmade-chelsea:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:public-access:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public",
+      "status": "selected",
+      "claimIds": [
+        "claim:handmade-chelsea:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:handmade-chelsea:qualification:v1",
+      "candidateKey": "handmade-chelsea",
+      "productionId": "handmadeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-11",
+          "2027-11-12",
+          "2027-11-13"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:handmade-chelsea:qualification:v1"
+      ],
+      "rationale": "Public 11–13 November. Preview 10 November excluded pending public eligibility. No visitor hours or tariff visible.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:dates:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:crouch-end-open-studios:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Public invitation on homepage corroborates application page dates. £120 fee is artist participation, not visitor admission. Group exhibition details pending.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:2027-05-15-hours:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:crouch-end-open-studios:2027-05-15-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:2027-05-16-hours:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:crouch-end-open-studios:2027-05-16-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:venue:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Multiple art trail venues, Crouch End, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:crouch-end-open-studios:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:borough:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:crouch-end-open-studios:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:admission:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:crouch-end-open-studios:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crouch-end-open-studios:public-access:v1",
+      "candidateKey": "crouch-end-open-studios",
+      "productionId": "crouchEndOpenStudios",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public",
+      "status": "selected",
+      "claimIds": [
+        "claim:crouch-end-open-studios:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:dates:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:second-floor-deptford:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Public open studios diary identifies both venues and dates; keep joint identity, no hours or tariff inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:2027-05-15-hours:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-15"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:second-floor-deptford:2027-05-15-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:2027-05-16-hours:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-05-16"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:second-floor-deptford:2027-05-16-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:venue:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Deptford Foundry and Deptford Foreshore, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:second-floor-deptford:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:borough:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:second-floor-deptford:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:admission:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:second-floor-deptford:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:second-floor-deptford:public-access:v1",
+      "candidateKey": "second-floor-deptford",
+      "productionId": "secondFloorDeptford",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "public",
+      "status": "selected",
+      "claimIds": [
+        "claim:second-floor-deptford:public-access:v1"
+      ],
+      "rationale": "Historical evidence records this access type.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:dates:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-10-29",
+        "2027-10-30"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Homepage explicitly labels 2027 daily hours. General information body retains 2026 dates and prices; 2027 admission not established.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:2027-10-29-hours:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-29"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "14:00",
+        "closes": "19:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:2027-10-29-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:2027-10-30-hours:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-30"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:2027-10-30-hours:v1"
+      ],
+      "rationale": "Recorded edition-specific display, with access/time qualifiers retained.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:venue:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "status": "selected",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:borough:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:admission:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chelsea-rare-book-fair:public-access:v1",
+      "candidateKey": "chelsea-rare-book-fair",
+      "productionId": "chelseaRareBookFair",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chelsea-rare-book-fair:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:dates:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-10-20",
+        "2027-10-21",
+        "2027-10-22",
+        "2027-10-23"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:stampex-international:dates:v1"
+      ],
+      "rationale": "Recorded public or announced programme dates; Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:2027-10-20-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-20"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:2027-10-20-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:2027-10-21-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-21"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:2027-10-21-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:2027-10-22-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-22"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:2027-10-22-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:2027-10-23-hours:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date",
+        "date": "2027-10-23"
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:2027-10-23-hours:v1"
+      ],
+      "rationale": "No edition-specific public opening hours established.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:venue:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Business Design Centre, Islington, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:stampex-international:venue:v1"
+      ],
+      "rationale": "Recorded venue or programme area; not a new geographical validation.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:borough:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:borough-lead:v1"
+      ],
+      "rationale": "Provisional research label, not a separately attributed borough fact.",
+      "nextReview": "Review geography if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:admission:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:admission:v1"
+      ],
+      "rationale": "No complete visitor tariff established; retain any concessions or partial price evidence in raw notes.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:public-access:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stampex-international:public-access:v1"
+      ],
+      "rationale": "Precise public eligibility not independently attributed in this batch.",
+      "nextReview": "Review source-specific missing or conflicting detail.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stampex-international:qualification:v1",
+      "candidateKey": "stampex-international",
+      "productionId": "stampexInternational",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-20",
+          "2027-10-21",
+          "2027-10-22",
+          "2027-10-23"
+        ]
+      },
+      "field": "publicationQualification",
+      "selectedValue": null,
+      "status": "held",
+      "claimIds": [
+        "claim:stampex-international:qualification:v1"
+      ],
+      "rationale": "Homepage dates corroborated by dated organiser article naming BDC. Prior year free entry and hours not extrapolated.",
+      "nextReview": "Review the recorded exclusions or conflict if material.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
