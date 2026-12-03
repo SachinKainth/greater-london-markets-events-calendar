@@ -1,0 +1,1944 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "VIP record fair historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-vip-record-fairs",
+  "sources": [
+    {
+      "id": "source:https://vip-24.com/events-diary/",
+      "url": "https://vip-24.com/events-diary/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://vip-24.com/venues/",
+      "url": "https://vip-24.com/venues/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+      "url": "https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+      "publisher": "VIP Record Fairs Limited via Eventbrite",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://vip-24.com/venues/london-victoria/",
+      "url": "https://vip-24.com/venues/london-victoria/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356",
+      "url": "https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356",
+      "publisher": "VIP Record Fairs Limited via Eventbrite",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://vip-24.com/venues/london-wembley-boxpark/",
+      "url": "https://vip-24.com/venues/london-wembley-boxpark/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+      "url": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+      "publisher": "VIP Record Fairs",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://vip-24.com/venues/london-russell-square/",
+      "url": "https://vip-24.com/venues/london-russell-square/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    },
+    {
+      "id": "source:https://vip-24.com/news/",
+      "url": "https://vip-24.com/news/",
+      "publisher": "VIP Record Fairs",
+      "type": "organiser or organiser-authored ticket",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:vipRecordVictoria",
+      "name": "VIP Record Fairs"
+    },
+    {
+      "id": "org:vipRecordWembley",
+      "name": "VIP Record Fairs"
+    },
+    {
+      "id": "org:vipRecordRussellSquare",
+      "name": "VIP Record Fairs"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:vipRecordVictoria",
+      "name": null,
+      "address": "Royal Horticultural Halls, 80 Vincent Square, London",
+      "borough": null
+    },
+    {
+      "id": "venue:vipRecordWembley",
+      "name": null,
+      "address": "BOXPARK Wembley, Olympic Way HA9 0JT",
+      "borough": null
+    },
+    {
+      "id": "venue:vipRecordRussellSquare",
+      "name": null,
+      "address": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "venueId": "venue:vipRecordVictoria",
+      "organiserId": "org:vipRecordVictoria"
+    },
+    {
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "venueId": "venue:vipRecordWembley",
+      "organiserId": "org:vipRecordWembley"
+    },
+    {
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "venueId": "venue:vipRecordRussellSquare",
+      "organiserId": "org:vipRecordRussellSquare"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:vipRecordVictoria:archive-dates:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "All seven London dates confirmed (six additions plus March Russell Square); January Victoria now listed as tickets coming soon."
+      ],
+      "normalizedValue": [
+        "2027-01-30",
+        "2027-04-10",
+        "2027-09-04",
+        "2027-11-27"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-directory-postcode:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Victoria directory postcode SW1P 2PE conflicts with ticket listing; Russell Square WC1H 0DG, Wembley HA9 0JT."
+      ],
+      "normalizedValue": "80 Vincent Square SW1P 2PE",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/3",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-jan-venue:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Jan 30 2027 10:00–16:30; £12 early from 10:00, £6 standard from noon; venue ticket listing 80 Vincent Square SW1P 2PB, Royal Horticultural Halls. Prefer exact edition ticket postcode over directory 2PE; same street address. Do not copy times to other editions.",
+        "January 30 10:00–16:30, standard £6 from noon, early £12 from 10:00, 80 Vincent Square SW1P 2PB."
+      ],
+      "normalizedValue": "Royal Horticultural Halls, 80 Vincent Square SW1P 2PB",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-later-venue:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Identifies Lindley Hall; next edition Apr 10 2027; standard admission £6 but start printed 12:00am, early admission 10am £12. No verified date-specific later closing time."
+      ],
+      "normalizedValue": "Royal Horticultural Halls / Lindley Hall, 80 Vincent Square",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-victoria/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-jan-hours:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Jan 30 2027 10:00–16:30; £12 early from 10:00, £6 standard from noon; venue ticket listing 80 Vincent Square SW1P 2PB, Royal Horticultural Halls. Prefer exact edition ticket postcode over directory 2PE; same street address. Do not copy times to other editions.",
+        "January 30 10:00–16:30, standard £6 from noon, early £12 from 10:00, 80 Vincent Square SW1P 2PB."
+      ],
+      "normalizedValue": {
+        "earlyFrom": "10:00",
+        "standardFrom": "12:00",
+        "closes": "16:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-later-hours:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Identifies Lindley Hall; next edition Apr 10 2027; standard admission £6 but start printed 12:00am, early admission 10am £12. No verified date-specific later closing time."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-victoria/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-midnight-typo:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Identifies Lindley Hall; next edition Apr 10 2027; standard admission £6 but start printed 12:00am, early admission 10am £12. No verified date-specific later closing time."
+      ],
+      "normalizedValue": "12:00am standard start",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-victoria/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-public:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Jan 30 2027 10:00–16:30; £12 early from 10:00, £6 standard from noon; venue ticket listing 80 Vincent Square SW1P 2PB, Royal Horticultural Halls. Prefer exact edition ticket postcode over directory 2PE; same street address. Do not copy times to other editions."
+      ],
+      "normalizedValue": "Public buyer/seller record fair",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-jan-admission:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Jan 30 2027 10:00–16:30; £12 early from 10:00, £6 standard from noon; venue ticket listing 80 Vincent Square SW1P 2PB, Royal Horticultural Halls. Prefer exact edition ticket postcode over directory 2PE; same street address. Do not copy times to other editions."
+      ],
+      "normalizedValue": {
+        "earlyGBP": 12,
+        "standardGBP": 6
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-later-admission:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Identifies Lindley Hall; next edition Apr 10 2027; standard admission £6 but start printed 12:00am, early admission 10am £12. No verified date-specific later closing time."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-victoria/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordVictoria:archive-borough:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Identifies Lindley Hall; next edition Apr 10 2027; standard admission £6 but start printed 12:00am, early admission 10am £12. No verified date-specific later closing time.",
+        "Jan 30 2027 10:00–16:30; £12 early from 10:00, £6 standard from noon; venue ticket listing 80 Vincent Square SW1P 2PB, Royal Horticultural Halls. Prefer exact edition ticket postcode over directory 2PE; same street address. Do not copy times to other editions.",
+        "All seven London dates confirmed (six additions plus March Russell Square); January Victoria now listed as tickets coming soon.",
+        "January 30 10:00–16:30, standard £6 from noon, early £12 from 10:00, 80 Vincent Square SW1P 2PB.",
+        "Victoria directory postcode SW1P 2PE conflicts with ticket listing; Russell Square WC1H 0DG, Wembley HA9 0JT."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-victoria/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/3",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-dates:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours."
+      ],
+      "normalizedValue": [
+        "2027-04-18"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-venue:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours."
+      ],
+      "normalizedValue": "BOXPARK Wembley, Olympic Way HA9 0JT",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-header-hours:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours.",
+        "April 18, header 09:00–15:00, description closes 16:00; omit time."
+      ],
+      "normalizedValue": "09:00–15:00",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/2",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-description-close:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours.",
+        "April 18, header 09:00–15:00, description closes 16:00; omit time."
+      ],
+      "normalizedValue": {
+        "publicClose": "16:00"
+      },
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/followUpRecheck/observations/2",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-hours:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours.",
+        "Venue description supports public browsing; hours not independently established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-wembley-boxpark/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-public:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours.",
+        "Venue description supports public browsing; hours not independently established."
+      ],
+      "normalizedValue": "Public browsing; early and standard fast-track distinguished",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-wembley-boxpark/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-admission:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordWembley:archive-borough:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "Apr 18 2027 public fair at BOXPARK Wembley HA9 0JT. Header 09:00–15:00 conflicts with description public close 16:00; early and standard fast-track tickets distinguished, no verified tariff. Omit hours.",
+        "Venue description supports public browsing; hours not independently established."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-wembley-boxpark/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-dates:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        {
+          "key": "vip-record-russell-square",
+          "dates": [
+            "2027-03-14"
+          ],
+          "heldDates": [
+            "2027-10-10"
+          ],
+          "venue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "borough": "Camden",
+          "hours": "09:00–15:30 (general admission from 11:00)",
+          "admission": "£8 early; £4 general; fast-track fees not verified",
+          "source": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+          "geo": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+          "additionalSources": [
+            "https://vip-24.com/venues/londonrussellsquare/"
+          ],
+          "status": "partially-verified-core-facts",
+          "caveat": "October needs individually attributable evidence; diary timed out. Separate organiser from Comic Mart, different dates."
+        }
+      ],
+      "normalizedValue": [
+        "2027-03-14",
+        "2027-10-10"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-venue:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        {
+          "key": "vip-record-russell-square",
+          "dates": [
+            "2027-03-14"
+          ],
+          "heldDates": [
+            "2027-10-10"
+          ],
+          "venue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "borough": "Camden",
+          "hours": "09:00–15:30 (general admission from 11:00)",
+          "admission": "£8 early; £4 general; fast-track fees not verified",
+          "source": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+          "geo": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+          "additionalSources": [
+            "https://vip-24.com/venues/londonrussellsquare/"
+          ],
+          "status": "partially-verified-core-facts",
+          "caveat": "October needs individually attributable evidence; diary timed out. Separate organiser from Comic Mart, different dates."
+        }
+      ],
+      "normalizedValue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-march-hours:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "key": "vip-record-russell-square",
+          "dates": [
+            "2027-03-14"
+          ],
+          "heldDates": [
+            "2027-10-10"
+          ],
+          "venue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "borough": "Camden",
+          "hours": "09:00–15:30 (general admission from 11:00)",
+          "admission": "£8 early; £4 general; fast-track fees not verified",
+          "source": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+          "geo": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+          "additionalSources": [
+            "https://vip-24.com/venues/londonrussellsquare/"
+          ],
+          "status": "partially-verified-core-facts",
+          "caveat": "October needs individually attributable evidence; diary timed out. Separate organiser from Comic Mart, different dates."
+        }
+      ],
+      "normalizedValue": "09:00–15:30 (general admission from 11:00)",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-oct-hours:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "No new hours verified; diary and venue index support date and address."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-russell-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-public:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT."
+      ],
+      "normalizedValue": "Public buyer/seller record fair",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-march-admission:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "key": "vip-record-russell-square",
+          "dates": [
+            "2027-03-14"
+          ],
+          "heldDates": [
+            "2027-10-10"
+          ],
+          "venue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "borough": "Camden",
+          "hours": "09:00–15:30 (general admission from 11:00)",
+          "admission": "£8 early; £4 general; fast-track fees not verified",
+          "source": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+          "geo": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+          "additionalSources": [
+            "https://vip-24.com/venues/londonrussellsquare/"
+          ],
+          "status": "partially-verified-core-facts",
+          "caveat": "October needs individually attributable evidence; diary timed out. Separate organiser from Comic Mart, different dates."
+        }
+      ],
+      "normalizedValue": {
+        "earlyGBP": 8,
+        "generalGBP": 4,
+        "fastTrackFees": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-oct-admission:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "No new hours verified; diary and venue index support date and address."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-russell-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-borough:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Explicit 2027 month headings list Victoria Jan 30, Apr 10, Sep 4, Nov 27; Wembley Apr 18; Russell Square Mar 14 and Oct 10. Several tickets coming soon; Jan 30 and Apr 18 have View Event links.",
+        "Venue directory identifies public buyer/seller fairs, Victoria at Horticultural Halls 80 Vincent Square SW1P 2PE; Russell Square 38–51 Bedford Way WC1H 0DG; Wembley Boxpark Olympic Way HA9 0JT.",
+        "No new hours verified; diary and venue index support date and address.",
+        "Royal National Hotel identified; heading mentions March 2027 but body includes erroneous 2017 date; diary and prior March ticket evidence take precedence.",
+        {
+          "key": "vip-record-russell-square",
+          "dates": [
+            "2027-03-14"
+          ],
+          "heldDates": [
+            "2027-10-10"
+          ],
+          "venue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "borough": "Camden",
+          "hours": "09:00–15:30 (general admission from 11:00)",
+          "admission": "£8 early; £4 general; fast-track fees not verified",
+          "source": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+          "geo": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=qbWDcNsb0cM",
+          "additionalSources": [
+            "https://vip-24.com/venues/londonrussellsquare/"
+          ],
+          "status": "partially-verified-core-facts",
+          "caveat": "October needs individually attributable evidence; diary timed out. Separate organiser from Comic Mart, different dates."
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://vip-24.com/events-diary/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://vip-24.com/venues/london-russell-square/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://vip-24.com/news/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-specialist-fairs-verified-2026-12-01.json",
+          "pointer": "/records/4",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:vipRecordRussellSquare:archive-stale-news:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "Royal National Hotel identified; heading mentions March 2027 but body includes erroneous 2017 date; diary and prior March ticket evidence take precedence."
+      ],
+      "normalizedValue": "News body 2017 date error; diary and March ticket preferred",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vip-record-fair-recovery-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://vip-24.com/news/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:vipRecordVictoria:archive-dates:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-30",
+        "2027-04-10",
+        "2027-09-04",
+        "2027-11-27"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-dates:v1"
+      ],
+      "rationale": "Four explicitly announced dates; ticket status not inferred from diary.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-jan-venue:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal Horticultural Halls, 80 Vincent Square SW1P 2PB",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-jan-venue:v1",
+        "claim:vipRecordVictoria:archive-directory-postcode:v1"
+      ],
+      "rationale": "Prefer date-specific ticket address; directory differs.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-later-venue:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal Horticultural Halls / Lindley Hall, 80 Vincent Square",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-later-venue:v1"
+      ],
+      "rationale": "Directory postcode unresolved; do not extend exact ticket postcode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-jan-hours:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "earlyFrom": "10:00",
+        "standardFrom": "12:00",
+        "closes": "16:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-jan-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-later-hours:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-later-hours:v1"
+      ],
+      "rationale": "Venue page prints 12:00am; later exact closing unknown.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-public:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public buyer/seller record fair",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-jan-admission:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "earlyGBP": 12,
+        "standardGBP": 6
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-jan-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-later-admission:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-later-admission:v1"
+      ],
+      "rationale": "Venue general tariff not date-specific.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordVictoria:archive-borough:v1",
+      "candidateKey": "vip-record-victoria",
+      "productionId": "vipRecordVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordVictoria:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-dates:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-04-18"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; not fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-venue:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "BOXPARK Wembley, Olympic Way HA9 0JT",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-hours:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-hours:v1",
+        "claim:vipRecordWembley:archive-header-hours:v1",
+        "claim:vipRecordWembley:archive-description-close:v1"
+      ],
+      "rationale": "Header and description conflict; no selected hours.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-public:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public browsing; early and standard fast-track distinguished",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-admission:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordWembley:archive-borough:v1",
+      "candidateKey": "vip-record-wembley",
+      "productionId": "vipRecordWembley",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-18"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordWembley:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-dates:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-14",
+        "2027-10-10"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-dates:v1"
+      ],
+      "rationale": "March record and recovered diary October date; older October hold superseded.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-venue:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-march-hours:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:00–15:30 (general admission from 11:00)",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-march-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-oct-hours:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-oct-hours:v1"
+      ],
+      "rationale": "No October-specific time recovered.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-public:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public buyer/seller record fair",
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-march-admission:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "earlyGBP": 8,
+        "generalGBP": 4,
+        "fastTrackFees": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-march-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-oct-admission:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-10"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-oct-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vipRecordRussellSquare:archive-borough:v1",
+      "candidateKey": "vip-record-russell-square",
+      "productionId": "vipRecordRussellSquare",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14",
+          "2027-10-10"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vipRecordRussellSquare:archive-borough:v1"
+      ],
+      "rationale": "March archival record lists Camden with geography URL; source-specific geography not independently reconciled in this batch.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
