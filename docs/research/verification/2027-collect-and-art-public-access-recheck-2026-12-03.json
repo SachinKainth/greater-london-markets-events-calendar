@@ -1,0 +1,145 @@
+{
+  "checkedDate": "2026-12-03",
+  "checkedAgainstMain": "8ea44f53f5fb9bd4a70198619a1bfed0b9655569",
+  "observations": [
+    {
+      "id": "collect-exhibitors",
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "type": "primary organiser",
+      "retrievalOutcome": "direct retrieved",
+      "facts": "Somerset House; 26–28 February 2027, previews 24–25 February. Application and exhibitor fees are not visitor tariffs.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "collect-tickets",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "type": "primary organiser",
+      "retrievalOutcome": "direct open failed; indexed snippets retrieved in two queries",
+      "facts": "Tickets for Collect 2027 coming soon; Friday 26 February 11:00–20:00, Saturday 27 February 11:00–18:00, Sunday 28 February 11:00–17:00. No price established. Hours indexed only.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "collect-partner",
+      "url": "https://europeancraftsalliance.org/collect-2027-call-for-exhibitors/",
+      "publisher": "European Crafts Alliance",
+      "type": "partner association",
+      "retrievalOutcome": "indexed result",
+      "facts": "Somerset House 26–28 February, preview days 24–25 February.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "collect-secondary",
+      "url": "https://www.thefestivalcalendar.co.uk/festivals/collect-2027",
+      "publisher": "The Festival Calendar",
+      "type": "secondary listing",
+      "retrievalOutcome": "indexed result",
+      "facts": "Public opening 26–28 February; previews 24–25 February.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "collect-hours-secondary",
+      "url": "https://archup.net/event/collect-2027/",
+      "publisher": "ArchUp",
+      "type": "secondary listing",
+      "retrievalOutcome": "indexed result",
+      "facts": "Public hours match all three indexed organiser times.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "other-art-home",
+      "url": "https://www.theotherartfair.com/london/",
+      "publisher": "The Other Art Fair",
+      "type": "primary organiser",
+      "retrievalOutcome": "direct retrieved",
+      "facts": "Header 11–14 March 2027, Truman Brewery. Venue details coming soon. Footer is October 2026 opening night and public dates; cannot transfer to March.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "other-art-visitor",
+      "url": "https://www.theotherartfair.com/london/visiting/visiting-info/",
+      "publisher": "The Other Art Fair",
+      "type": "primary organiser",
+      "retrievalOutcome": "indexed result",
+      "facts": "Visitor page explicitly headed 8–11 October 2026; no March 2027 access split.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "future-icons",
+      "url": "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "publisher": "Future Icons",
+      "type": "primary organiser",
+      "retrievalOutcome": "direct retrieved",
+      "facts": "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; VIP party announced without timing. Intro incorrectly references 2026, but key dates and venue caption explicitly 2027. Public access day split not established.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "future-icons-home",
+      "url": "https://www.futureicons.co.uk/",
+      "publisher": "Future Icons",
+      "type": "primary organiser",
+      "retrievalOutcome": "indexed result",
+      "facts": "2027 fifth edition headline mixed with 2026 15–21 May public timetable; do not transfer prior timetable.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    },
+    {
+      "id": "future-icons-pack",
+      "url": "https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf",
+      "publisher": "Future Icons",
+      "type": "primary organiser",
+      "retrievalOutcome": "direct PDF retrieval failed; not inspected",
+      "facts": "No additional claims from pack.",
+      "consultedOn": "2026-12-03",
+      "timePrecision": "date"
+    }
+  ],
+  "decisions": [
+    {
+      "key": "collect-fair",
+      "status": "ready for proposed integration",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "venue": "Somerset House, London",
+      "sources": [
+        "collect-exhibitors",
+        "collect-tickets",
+        "collect-partner",
+        "collect-secondary",
+        "collect-hours-secondary"
+      ],
+      "decision": "Publish the three non-preview public dates. Indexed visitor timetable corroborated by secondary source; leave hours absent if direct-only standard required, admission price unknown. Exclude preview days."
+    },
+    {
+      "key": "other-art-fair",
+      "status": "held",
+      "sources": [
+        "other-art-home",
+        "other-art-visitor"
+      ],
+      "decision": "March envelope confirmed but current year opening-night/public split missing; leave held."
+    },
+    {
+      "key": "future-icons-selects",
+      "status": "held",
+      "sources": [
+        "future-icons",
+        "future-icons-home",
+        "future-icons-pack"
+      ],
+      "decision": "Dates and venue verified, public-day access unresolved; leave held."
+    }
+  ]
+}
