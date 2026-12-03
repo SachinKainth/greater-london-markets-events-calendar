@@ -32,7 +32,7 @@ describe("verified February programmes",()=>{
     expect(find("2027-02-12","Kew Orchid Festival")).toBeDefined();
     expect(find("2027-02-14","Kew Orchids After Hours (18+)")).toBeUndefined();
   });
-  test("held programmes do not leak into dated data",()=>{
-    expect(calendarData.individualEvents.some(e=>/imagineSouthbank/i.test(e.eventId))).toBe(false);
+  test("Imagine only contains individually selected named installations and pop-up",()=>{
+    expect([...new Set(calendarData.individualEvents.filter(e=>/imagineSouthbank/i.test(e.eventId)).map(e=>e.eventId))].sort()).toEqual(["imagineSouthbankChalkboard","imagineSouthbankFamilyTrail","imagineSouthbankStoryNook"]);
   });
 });
