@@ -39,7 +39,7 @@ describe("Calendar integration", () => {
     expect(dayRows.length).toBeGreaterThan(0);
     expect(dayRows.length).toBeLessThanOrEqual(365);
     expect(dayRows.every(day => day.querySelector(".event, .normal-schedules"))).toBe(true);
-    expect(document.querySelectorAll(".event")).toHaveLength(602);
+    expect(document.querySelectorAll(".event")).toHaveLength(621);
     const groups = [...document.querySelectorAll(".normal-schedules")];
     expect(groups.reduce((sum, group) => sum + Number(group.dataset.count), 0)).toBe(24369);
     expect(groups.every(group => !group.open)).toBe(true);
@@ -98,7 +98,10 @@ describe("Calendar integration", () => {
     expect(eventLabels.filter(label => label.includes("Spitalfields Arts Market"))).toHaveLength(30);
     expect(eventLabels.filter(label => label.includes("Guildhall Inter-Livery Pancake Races"))).toHaveLength(1);
     expect(eventLabels.filter(label => label.includes("London Bookshop Crawl — Book Swap at the Feminist Library"))).toHaveLength(1);
-    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(79);
+    expect(eventLabels.filter(label => label.includes("Imagine — Little Readers’ Story Nook"))).toHaveLength(3);
+    expect(eventLabels.filter(label => label.includes("Imagine — Giant Chalkboard"))).toHaveLength(9);
+    expect(eventLabels.filter(label => label.includes("Imagine — The Many: Family Trail"))).toHaveLength(7);
+    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(95);
     expect(eventLabels.filter(label => label.includes("Open Art Show"))).toHaveLength(6);
   });
 
