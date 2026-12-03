@@ -49,6 +49,7 @@ const expectedDatesByEventId = {
   diyArtMarketPeckham: ["2027-02-13"],
   groundworkFlowerMarket: ["2027-02-13","2027-02-14"],
   independentSchoolsShowSpring: ["2027-03-04"],
+  loanhoodBarkingClothesSwap: ["2027-01-09"],
   loanhoodNewhamClothesSwap: ["2027-03-13"],
   venue28WeddingFair: ["2027-03-14"],
   tudorBarnWeddingShowcase: ["2027-02-24"],
@@ -221,7 +222,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(621);
+    expect(calendarData.individualEvents).toHaveLength(622);
     expect(actualPairs).toEqual(expectedPairs);
   });
 

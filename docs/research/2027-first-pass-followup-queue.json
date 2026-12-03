@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "generatedDate": "2026-12-03",
-  "basedOnMain": "918a67c7b0e9f83e3a3b8f052578b72832e15a86",
-  "status": "Working queue; merged #115 plus proposed Imagine activities; not blanket verification",
+  "basedOnMain": "d08b3f6eef8fa7818e94705b1583bcf9ec423c55",
+  "status": "Working queue; merged #116/#117 plus proposed Barking recovery; not blanket verification",
   "purpose": "Derived from living tracker including proposed book-swap update. Retain all unresolved identities, exact blockers and proposed issue ownership for future review; do not treat historical retrieval assertions as new evidence. #48 canonical evidence migration remains deferred.",
   "counts": {
-    "stagedOutstanding": 38,
+    "stagedOutstanding": 37,
     "baselineOutstanding": 9,
     "partial": 18,
-    "held": 20
+    "held": 19
   },
   "pending": [
     {
@@ -36,7 +36,7 @@
       "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Conflicting Wednesday trading; operator council URL 403; hold pending direct confirmation.; rechecked [hold resolution evidence](verification/2027-resolve-market-holds-one-2026-12-03.json); Wednesday conflict persists; barkingMarket; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): five common trading days Mon/Tue/Thu/Fri/Sat 09–17; Wednesday withheld; disputed postcode omitted; proposed in this PR",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "Current LBBD timetable confirms Wednesday, postcode and holiday hours",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "bfi-flare",
@@ -81,7 +81,7 @@
       "trackerEvidence": "[Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); Trader page says 23:30; other sources indicate midnight, operator page needs direct confirmation and end-of-day representation; hold.; brixtonVillageMarketRow; [Six-workstream evidence three](verification/2027-six-workstream-recheck-three-2026-12-03.json): daily normal schedule, Monday 08–18; other days hours withheld due to closing conflict and midnight representation; proposed in this PR",
       "reviewOwnerIssue": "#40",
       "reviewTrigger": "Resolve 23:30 versus midnight and unit-specific hours",
-      "sourceReviewThisPass": "Direct page text inspected; see verification/2027-seven-sisters-holiday-recheck-2026-12-03.json"
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "canopy",
@@ -144,7 +144,7 @@
       "trackerEvidence": "dulwichFestivalOpenHouse; [Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); Merged supported portion (PR #96): Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only.; [Seven Sisters and festival source recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json#freshVerification): Four existing open-house dates and hours independently corroborated; other fair page returned verification challenge, indexed content refers to 2026.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Public fair dates and individual studios; 2027 open-house dates already supported.",
-      "sourceReviewThisPass": "Independently inspected results and failures in verification/2027-seven-sisters-holiday-recheck-2026-12-03.json, freshVerification."
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "hali-london",
@@ -165,22 +165,13 @@
       "sourceReviewThisPass": "Actual source recheck in verification/2027-imagine-public-installations-2026-12-03.json; see limitations"
     },
     {
-      "key": "loanhood-barking",
-      "name": "LOANHOOD Barking & Dagenham Clothes Swap",
-      "status": "Held",
-      "trackerEvidence": "[January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); direct primary ticket inaccessible; PR #65; [Seven Sisters and festival source recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json#freshVerification): Direct ticket access failed again; secondary mirrors share stale Halloween language and are not independent primary confirmation.",
-      "reviewOwnerIssue": "#49",
-      "reviewTrigger": "Accessible organiser ticket or partner confirmation; secondary mirrors not independent.",
-      "sourceReviewThisPass": "Independently inspected results and failures in verification/2027-seven-sisters-holiday-recheck-2026-12-03.json, freshVerification."
-    },
-    {
       "key": "london-bookshop-crawl",
       "name": "London Bookshop Crawl",
       "status": "Partially integrated",
       "trackerEvidence": "[February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Dates and public sessions confirmed on organiser page; hold for scope and programme/session model (multi-venue literary activities, no appropriate current category or single tariff).; londonBookshopCrawlSwap; [Book swap and reconciled rechecks](verification/2027-book-swap-reconciled-2026-12-03.json): 13 Feb public swap 13:30–15:30; admission wording conflicts; other programme held",
       "reviewOwnerIssue": "#42",
       "reviewTrigger": "Review other in-scope sessions and conflicting admission language",
-      "sourceReviewThisPass": "Rechecked in verification/2027-book-swap-reconciled-2026-12-03.json; see access limits"
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "london-cocktail-week",
@@ -220,7 +211,7 @@
       "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 12–19 April 2027; Includes industry-only finance market, showcases and community-led events; participant applications open. No verified day-level public event schedule.; superseded in part by [Fresh source recheck five](verification/2027-six-workstream-recheck-five-2026-12-03.json): newGamePlus public expo 16–17 Apr 10–18 at Business Design Centre; other programme dates and prices unverified; proposed in this PR; [Spitalfields, pancake races and review-trigger evidence](verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json): venue 09–17 conflicts with organiser event-specific 10–18; retain organiser hours; ticket page weekday labels correspond to 2026, do not transfer",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Additional public programme; resolve venue/organiser hours",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "maida-hill",
@@ -319,7 +310,7 @@
       "trackerEvidence": "[Final first-pass evidence](verification/2027-final-first-pass-2026-12-03.json); 19–27 June 2027; Exhibition Road multi-venue festival includes art, performance and food. No precise public day-level programme yet; 2026 Great Exhibition Road collaborations not extrapolated.",
       "reviewOwnerIssue": "#49",
       "reviewTrigger": "Individual 2027 public programme",
-      "sourceReviewThisPass": "Historical tracker and prior #112 proposal; not newly verified in this pass"
+      "sourceReviewThisPass": "Direct rechecks in verification/2027-loanhood-parallel-rechecks-2026-12-03.json; unresolved details retained."
     },
     {
       "key": "seven-sisters",

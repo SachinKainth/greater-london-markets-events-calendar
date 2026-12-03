@@ -2,6 +2,7 @@
 // patterns are distinct; normal patterns are not confirmed individual openings.
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
+  {"date":"2027-01-09","eventId":"loanhoodBarkingClothesSwap","overrides":{"time":"11:30–15:30 (drop-off from 11:30; swap from 12:00)"}},
   {"date":"2027-02-10","eventId":"imagineSouthbankStoryNook"},
   {"date":"2027-02-11","eventId":"imagineSouthbankStoryNook"},
   {"date":"2027-02-12","eventId":"imagineSouthbankStoryNook"},

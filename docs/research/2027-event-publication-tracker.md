@@ -9,20 +9,20 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 38 |
-| Fully verified and integrated staged candidates | 286 (146 dated, 140 complete normal patterns) |
+| Pending candidate dispositions (including partial and holds) | 37 |
+| Fully verified and integrated staged candidates | 287 (147 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
 | Partially integrated | 18 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 20 |
+| Held pending conflicting, insufficient or scope evidence | 19 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 11 (9 additional partial; all investigated; Local Makers correction merged in PR #107) |
-| Current explicit dated entries (after this PR) | 621 |
-| Current scheduled production IDs | 327 unique (161 normal rules; car boot and Maltby Street also have explicit dates) |
-| Additional explicit dated entries over original baseline (after this PR) | 527 |
+| Current explicit dated entries (after this PR) | 622 |
+| Current scheduled production IDs | 328 unique (161 normal rules; car boot and Maltby Street also have explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 528 |
 | Normal operating patterns (after this PR) | 161 |
 | Normal-pattern date matches (after this PR; not confirmed editions) | 24374 |
 
@@ -234,7 +234,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | listed-property | Listed Property Show | dated | 2 | Integrated — verified | listedPropertyShow; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 merged dates; PR #74; reconciled 2026-12-02 |
 | ☑ | little-childrens-market-enfield | The Little Children's Market — Enfield Nearly New Sale | dated | 1 | Integrated — verified | littleChildrensMarketEnfield; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 merged dates; PR #65; reconciled 1 December 2026 |
 | ☑ | lloyd-park | Lloyd Park Market | standing | 0 | Integrated — verified | lloydParkMarket; [Four borough evidence](verification/2027-four-borough-street-market-batch-2026-12-02.json); normal pattern; see evidence for hours; merged PR #78; reconciled 2026-12-02 |
-| ☐ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Held | [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); direct primary ticket inaccessible; PR #65; [Seven Sisters and festival source recheck](verification/2027-seven-sisters-holiday-recheck-2026-12-03.json#freshVerification): Direct ticket access failed again; secondary mirrors share stale Halloween language and are not independent primary confirmation. |
+| ☑ | loanhood-barking | LOANHOOD Barking & Dagenham Clothes Swap | dated | 1 | Integrated — verified | loanhoodBarkingClothesSwap; [Direct organiser ticket and parallel rechecks](verification/2027-loanhood-parallel-rechecks-2026-12-03.json); 9 January 2027, 11:30–15:30; drop from 11:30, swap from noon; stale Halloween language noted but explicit date and venue match current listing; proposed in this PR |
 | ☑ | loanhood-newham | LOANHOOD Newham Clothes Swap | dated | 1 | Integrated — verified | loanhoodNewhamClothesSwap; [Independent event evidence](verification/2027-independent-spring-events-2026-12-03.json); 1 explicit dates proposed; merged PR #93; reconciled 2026-12-03 |
 | ☑ | london-anime-gaming-con | London Anime & Gaming Con | dated | 6 | Integrated — verified | londonAnimeGamingCon; [Hobbies and motoring evidence](verification/2027-hobbies-motoring-wellbeing-2026-12-03.json); 6 explicit public dates proposed; merged PR #92; reconciled 2026-12-03 |
 | ☑ | london-antique-textile | London Antique & Vintage Textile Fair | dated | 1 | Integrated — verified | londonAntiqueTextile; [Vintage and collectors evidence](verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json); 1 explicit dates proposed; merged PR #88; reconciled 2026-12-03 |
@@ -586,3 +586,7 @@ Initial CI 47120392210 passed 616 of 617 tests; corrected stale 3 May exclusion 
 PR #114 merged at `a9ac41a1741dc33a6940211b32c3ad26e767208e` after CI 47118604808 passed. [Imagine installations and primary rechecks](verification/2027-imagine-public-installations-2026-12-03.json) records 18 actual returned source observations/access outcomes, including the book swap and Acton, Ruislip, Borough, Canopy, Chalton, Maltby and HALI. Three Imagine public activities are individually advertised by Southbank Centre: Little Readers’ Story Nook 10–12 February (pop-up), Giant Chalkboard 12–20 February (interactive exhibition, last day closes 15:00), The Many: Family Trail 13–19 February (participatory AR art). Preserve approximate runtimes and separate age/participation conditions in evidence. No blanket festival or standalone performance listing. The 19 occurrences span all 11 festival days; candidate remains partial for broader scope. Projected recorded dispositions: 286 complete, 18 partial, 20 held; 621 explicit entries, 161 normal rules, 24,374 projected matches, 327 scheduled IDs. Earlier source retrieval assertions without independently accessible supporting evidence are not treated as fresh confirmation. No 2026 or active-year changes.
 
 Reconciled against merged #115; all five holiday overrides preserved. Direct fresh recheck confirms the three Southbank activity pages and their public dates, venues and hours; see appended evidence.
+
+## LOANHOOD Barking recovery and parallel source rechecks — 3 December 2026
+
+PRs #116 and #117 merged at `5bf7f66f8b61c59180b708a61b993f44413c3deb` and `d08b3f6eef8fa7818e94705b1583bcf9ec423c55`. [New evidence](verification/2027-loanhood-parallel-rechecks-2026-12-03.json) records actual returned source text, indexed leads and failed access. Barking organiser ticket recovered via aggregator's outbound link, explicit January date and drop/swap hours verified; stale Halloween prose not used as date evidence. Newham already scheduled, no duplicate. Other market conflicts and festival scope/programme gaps remain open. Projected recorded dispositions: 287 complete, 18 partial, 19 held; 622 explicit entries, 161 normal rules, 24,374 normal matches, 328 IDs. No 2026 or active-year changes.

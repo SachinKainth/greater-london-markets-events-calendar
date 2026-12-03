@@ -6,6 +6,7 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  loanhoodBarkingClothesSwap: {"name":"LOANHOOD Barking & Dagenham Clothes Swap","location":"Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB","category":"pop-ups","area":"london","class":"makers","link":"https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"},
   imagineSouthbankStoryNook: {"name":"Imagine — Little Readers’ Story Nook","location":"Sunley Pavilion, Royal Festival Hall, Southbank Centre, Belvedere Road, London SE1 8XX","time":"From 11:00 (approx. 4 hours)","area":"london","category":"pop-ups","class":"makers","link":"https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/"},
   imagineSouthbankChalkboard: {"name":"Imagine — Giant Chalkboard","location":"Queen Elizabeth Hall Foyer, Southbank Centre, Belvedere Road, London SE1 8XX","time":"From 10:30 (approx. 5 hours 30 minutes)","area":"london","category":"exhibitions","class":"exhibition","link":"https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/"},
   imagineSouthbankFamilyTrail: {"name":"Imagine — The Many: Family Trail","location":"Southbank Centre sitewide, Riverside Terrace, Belvedere Road, London SE1 8XX","time":"From 10:30 (approx. 5 hours 30 minutes)","area":"london","category":"exhibitions","class":"exhibition","link":"https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/"},
