@@ -1,0 +1,1025 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical archive field curation; no fresh source checks.",
+  "batch": "archive-spitalfields-arts",
+  "sources": [
+    {
+      "id": "source:https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "publisher": "Spitalfields Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.spitalfields.co.uk/spitalfields-opening-times/",
+      "url": "https://www.spitalfields.co.uk/spitalfields-opening-times/",
+      "publisher": "Spitalfields Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://stallday.co.uk/markets/spitalfields-arts-market",
+      "url": "https://stallday.co.uk/markets/spitalfields-arts-market",
+      "publisher": "Stallday",
+      "type": "secondary",
+      "authority": null
+    },
+    {
+      "id": "source:https://find.london/craft/spitalfields-arts-market-march/",
+      "url": "https://find.london/craft/spitalfields-arts-market-march/",
+      "publisher": "find.london",
+      "type": "secondary",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:spitalfieldsArtsMarket",
+      "name": "Spitalfields Market"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:spitalfieldsArtsMarket",
+      "name": null,
+      "address": "Market Street, Spitalfields",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "venueId": "venue:spitalfieldsArtsMarket",
+      "organiserId": "org:spitalfieldsArtsMarket"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-dates:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated."
+      ],
+      "normalizedValue": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-venue:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated."
+      ],
+      "normalizedValue": "Market Street, Spitalfields",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-public:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated."
+      ],
+      "normalizedValue": "Public artist stalls",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-hours:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated.",
+        "General market and Traders Market hours are listed separately; Arts Market section refers back to its own page without stating hours. Do not copy generic opening hours.",
+        "Directory lists 33 days including three December 2026 dates, links to exact primary URL. Primary page takes precedence.",
+        "March 5–7 2027, Market Street beside Old Spitalfields; states free entry. Primary admission evidence absent; no free price asserted."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-opening-times/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://stallday.co.uk/markets/spitalfields-arts-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://find.london/craft/spitalfields-arts-market-march/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-admission:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated.",
+        "General market and Traders Market hours are listed separately; Arts Market section refers back to its own page without stating hours. Do not copy generic opening hours.",
+        "Directory lists 33 days including three December 2026 dates, links to exact primary URL. Primary page takes precedence.",
+        "March 5–7 2027, Market Street beside Old Spitalfields; states free entry. Primary admission evidence absent; no free price asserted."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-opening-times/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://stallday.co.uk/markets/spitalfields-arts-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://find.london/craft/spitalfields-arts-market-march/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-borough:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Explicit 2027 calendar: Mar 5–7, Apr 2–4, May 7–9, Jun 4–6, Jul 2–4, Aug 6–8, Sep 3–5, Oct 1–3, Nov 5–7, Dec 3–5. Monthly public artist stalls on Market Street; hours and admission not stated."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-initial-failure:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Could not retrieve primary page; search did not return relevant corroboration. Do not publish 30 staged dates."
+      ],
+      "normalizedValue": "Earlier primary retrieval failed",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.spitalfields.co.uk/spitalfields-arts-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-secondary-free:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "March 5–7 2027, Market Street beside Old Spitalfields; states free entry. Primary admission evidence absent; no free price asserted."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://find.london/craft/spitalfields-arts-market-march/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfieldsArtsMarket:archive-prior-year-dates:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "Directory lists 33 days including three December 2026 dates, links to exact primary URL. Primary page takes precedence."
+      ],
+      "normalizedValue": "Directory also includes three December 2026 days",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://stallday.co.uk/markets/spitalfields-arts-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-dates:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-dates:v1"
+      ],
+      "rationale": "All frozen dates match directly retrieved primary calendar. Hours and admission unknown; no copying general market hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-venue:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Market Street, Spitalfields",
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-public:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public artist stalls",
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-hours:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-hours:v1"
+      ],
+      "rationale": "Generic market hours are separate.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-admission:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-admission:v1"
+      ],
+      "rationale": "Secondary free claim not established by primary.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfieldsArtsMarket:archive-borough:v1",
+      "candidateKey": "spitalfields-arts-market",
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-04-02",
+          "2027-04-03",
+          "2027-04-04",
+          "2027-05-07",
+          "2027-05-08",
+          "2027-05-09",
+          "2027-06-04",
+          "2027-06-05",
+          "2027-06-06",
+          "2027-07-02",
+          "2027-07-03",
+          "2027-07-04",
+          "2027-08-06",
+          "2027-08-07",
+          "2027-08-08",
+          "2027-09-03",
+          "2027-09-04",
+          "2027-09-05",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07",
+          "2027-12-03",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfieldsArtsMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
