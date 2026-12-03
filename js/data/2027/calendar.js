@@ -6734,6 +6734,126 @@ export const calendarData = {
         "2027-12-26"
       ]
     }
+  },
+  {
+    "eventId": "stepneyCityFarmFarmersMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "15:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "stokeNewingtonFarmersMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "14:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "elephantPassageLatinAmericanMarket",
+    "days": {
+      "6": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "southHarrowIndoorMarket",
+    "days": {
+      "1": {
+        "opens": "07:30",
+        "closes": "19:30"
+      },
+      "2": {
+        "opens": "07:30",
+        "closes": "19:30"
+      },
+      "3": {
+        "opens": "07:30",
+        "closes": "19:30"
+      },
+      "4": {
+        "opens": "07:30",
+        "closes": "19:30"
+      },
+      "5": {
+        "opens": "07:30",
+        "closes": "19:30"
+      },
+      "6": {
+        "opens": "07:30",
+        "closes": "19:30"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "boroughMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "2": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "3": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "4": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "5": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "6": {
+        "opens": "09:00",
+        "closes": "17:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-12-25",
+        "2027-12-26"
+      ]
+    }
   }
 ],
   monthlyEvents: [
