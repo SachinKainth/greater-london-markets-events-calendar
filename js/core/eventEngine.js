@@ -180,8 +180,19 @@ function validateNormalSchedules(rules, calendarData) {
         !Object.hasOwn(rule.days, new Date(rule.fortnightlyAnchor + "T00:00:00Z").getUTCDay()))) {
       throw new RangeError("Fortnightly anchor must match the single scheduled weekday");
     }
-    for (const [weekday, hours] of Object.entries(rule.days)) {
+    const hoursByDate = rule.hoursByDate === undefined ? {} : rule.hoursByDate;
+    if (!hoursByDate || typeof hoursByDate !== "object" || Array.isArray(hoursByDate)) {
+      throw new TypeError("Normal schedule hoursByDate must be an object");
+    }
+    for (const key of Object.keys(hoursByDate)) {
+      if (!isValidDateKey(key) || !key.startsWith(calendarData.year + "-")) {
+        throw new TypeError("Normal schedule override must be a date within the calendar year");
+      }
+    }
+    for (const weekday of Object.keys(rule.days)) {
       if (!/^[0-6]$/.test(weekday)) throw new RangeError("Normal schedule weekday must be 0–6");
+    }
+    for (const hours of [...Object.values(rule.days), ...Object.values(hoursByDate)]) {
       if (hours === null) continue;
       if (!hours || !validClock(hours.opens) || !validClock(hours.closes) || hours.opens >= hours.closes ||
           (hours.approximate !== undefined && typeof hours.approximate !== "boolean")) {
@@ -210,7 +221,8 @@ export function getNormalScheduleEvents(date, calendarData) {
     !explicit.has(rule.eventId)
   ).map(rule => {
     const event = resolveEvent(rule, date);
-    const hours = rule.days[weekday];
+    // Overrides change hours only; they never add a date or bypass an exclusion.
+    const hours = Object.hasOwn(rule.hoursByDate || {}, dateKey) ? rule.hoursByDate[dateKey] : rule.days[weekday];
     if (hours === null) delete event.time;
     else event.time = hours.opens + "–" + hours.closes + (hours.approximate ? " (approximate)" : "");
     return { ...event, scheduleStatus: "normal" };
