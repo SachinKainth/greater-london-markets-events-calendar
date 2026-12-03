@@ -1,7 +1,96 @@
-// Provisional 2027 schedule. The recurring pattern is carried forward from
-// 2026; add individual dates only when published by event organisers.
+// Provisional 2027 schedule. Individually published dates and normal operating
+// patterns are distinct; normal patterns are not confirmed individual openings.
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
+  {
+    "date": "2027-02-07",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-05-02",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–16:00"
+    }
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–16:00"
+    }
+  },
+  {
+    "date": "2027-07-04",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–16:00"
+    }
+  },
+  {
+    "date": "2027-08-01",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–16:00"
+    }
+  },
+  {
+    "date": "2027-09-05",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–16:00"
+    }
+  },
+  {
+    "date": "2027-10-03",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-11-07",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-12-05",
+    "eventId": "flowers",
+    "overrides": {
+      "time": "09:00–15:30"
+    }
+  },
+  {
+    "date": "2027-02-07",
+    "eventId": "carBoot"
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "carBoot"
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "carBoot"
+  },
   {
     "date": "2027-01-01",
     "eventId": "hydeParkWinterWonderland",
@@ -7008,17 +7097,79 @@ export const calendarData = {
     },
     "from": "2027-02-01",
     "until": "2027-11-30"
+  } ,
+  {
+    "eventId": "duckPond",
+    "ordinal": 1,
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "16:00"
+      }
+    }
+  },
+  {
+    "eventId": "carBoot",
+    "ordinal": 1,
+    "days": {
+      "0": {
+        "opens": "06:30",
+        "closes": "12:30"
+      }
+    },
+    "from": "2027-05-01"
+  },
+  {
+    "eventId": "antiques",
+    "ordinal": 2,
+    "days": {
+      "0": {
+        "opens": "09:00",
+        "closes": "15:00"
+      }
+    }
+  },
+  {
+    "eventId": "cheese",
+    "ordinal": 3,
+    "days": {
+      "0": {
+        "opens": "09:30",
+        "closes": "15:00"
+      }
+    }
+  },
+  {
+    "eventId": "foodSt",
+    "ordinal": 4,
+    "days": {
+      "0": {
+        "opens": "11:00",
+        "closes": "16:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-12-26"
+      ]
+    }
+  },
+  {
+    "eventId": "foodMarket",
+    "days": {
+      "0": {
+        "opens": "10:00",
+        "closes": "14:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-03-28",
+        "2027-12-26"
+      ]
+    }
   }
 ],
-  monthlyEvents: [
-    { sunday: 1, eventId: "flowers", exclude: { months: [1] }, overridesByMonth: { 2: { time: "09:00–15:30" }, 3: { time: "09:00–15:30" }, 4: { time: "09:00–15:30" }, 10: { time: "09:00–15:30" }, 11: { time: "09:00–15:30" }, 12: { time: "09:00–15:30" } } },
-    { sunday: 1, eventId: "duckPond" },
-    { sunday: 1, eventId: "carBoot", exclude: { months: [1] } },
-    { sunday: 2, eventId: "antiques" },
-    { sunday: 3, eventId: "cheese" },
-    { sunday: 4, eventId: "foodSt" }
-  ],
-  weeklyEvents: [
-    { eventId: "foodMarket", exclude: { dates: ["2027-03-28", "2027-12-26"] } }
-  ]
+  monthlyEvents: [],
+  weeklyEvents: []
 };
