@@ -1030,6 +1030,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-07",
+    "eventId": "slcNewCross"
+  },
+  {
     "date": "2027-03-08",
     "eventId": "kewOrchids",
     "overrides": {
@@ -1202,6 +1206,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-03-29",
+    "eventId": "slcMansion"
+  },
+  {
     "date": "2027-04-02",
     "eventId": "idealHomeShow",
     "overrides": {
@@ -1261,6 +1269,20 @@ const individualEvents = [
     "eventId": "idealHomeShow",
     "overrides": {
       "time": "10:00–18:00"
+    }
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "wimbledonHomesAntiques",
+    "overrides": {
+      "time": "09:30–14:00"
+    }
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "wembleyAntiques",
+    "overrides": {
+      "time": "10:00–15:00 (public; early entry from 08:00)"
     }
   },
   {
@@ -1420,11 +1442,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-04-24",
+    "eventId": "classicCarBootKingsCross"
+  },
+  {
     "date": "2027-04-25",
     "eventId": "handmadeHighgate",
     "overrides": {
       "time": "11:00–17:00"
     }
+  },
+  {
+    "date": "2027-04-25",
+    "eventId": "classicCarBootKingsCross"
   },
   {
     "date": "2027-04-30",
@@ -1467,11 +1497,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-02",
+    "eventId": "wimbledonHomesAntiques"
+  },
+  {
     "date": "2027-05-03",
     "eventId": "grandDesignsLive",
     "overrides": {
       "time": "10:00–17:00"
     }
+  },
+  {
+    "date": "2027-05-03",
+    "eventId": "slcMansion"
   },
   {
     "date": "2027-05-05",
@@ -1724,6 +1762,10 @@ const individualEvents = [
     "eventId": "foodiesFestival"
   },
   {
+    "date": "2027-05-31",
+    "eventId": "slcMansion"
+  },
+  {
     "date": "2027-06-05",
     "eventId": "localMakers",
     "overrides": {
@@ -1827,6 +1869,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-06-20",
+    "eventId": "slcDulwich"
+  },
+  {
+    "date": "2027-06-20",
+    "eventId": "wimbledonHomesAntiques"
+  },
+  {
     "date": "2027-06-23",
     "eventId": "treasureHouseFair",
     "overrides": {
@@ -1909,6 +1959,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-07-18",
+    "eventId": "slcMansion"
+  },
+  {
+    "date": "2027-07-18",
+    "eventId": "wimbledonHomesAntiques"
+  },
+  {
     "date": "2027-07-24",
     "eventId": "ealingRecordFair"
   },
@@ -1932,6 +1990,10 @@ const individualEvents = [
     "eventId": "londonComicMart"
   },
   {
+    "date": "2027-08-15",
+    "eventId": "wimbledonHomesAntiques"
+  },
+  {
     "date": "2027-08-21",
     "eventId": "ealingRecordFair"
   },
@@ -1948,6 +2010,10 @@ const individualEvents = [
     "overrides": {
       "time": "10:00–17:00"
     }
+  },
+  {
+    "date": "2027-08-30",
+    "eventId": "slcMansion"
   },
   {
     "date": "2027-09-04",
@@ -1971,6 +2037,10 @@ const individualEvents = [
       "time": "08:00–16:00",
       "link": "https://londonfilmconvention.co.uk/event/september-2027/"
     }
+  },
+  {
+    "date": "2027-09-05",
+    "eventId": "wimbledonHomesAntiques"
   },
   {
     "date": "2027-09-11",
@@ -2098,6 +2168,13 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-10",
+    "eventId": "antiqueDollBearToy",
+    "overrides": {
+      "time": "10:30–15:00 (general; early entry 08:30 or 09:30)"
+    }
+  },
+  {
     "date": "2027-10-13",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -2137,6 +2214,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-16",
+    "eventId": "slcCatford"
+  },
+  {
     "date": "2027-10-17",
     "eventId": "affordableArtFair",
     "overrides": {
@@ -2149,6 +2230,17 @@ const individualEvents = [
     "eventId": "hackneyFlea",
     "overrides": {
       "time": "10:00–17:00"
+    }
+  },
+  {
+    "date": "2027-10-17",
+    "eventId": "slcCatford"
+  },
+  {
+    "date": "2027-10-17",
+    "eventId": "londonAntiqueTextile",
+    "overrides": {
+      "time": "11:30–16:30 (general; priority from 10:00)"
     }
   },
   {
