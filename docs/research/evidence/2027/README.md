@@ -1,0 +1,57 @@
+# 2027 source evidence database (issue #48)
+
+Canonical structured JSON, partitioned by historical batch and curated event group. **The archive migration is not a new verification exercise.** Some earlier source assertions were overstated; all imported records are historical-reported-unreviewed until field-level review. Do not treat archive links, historical tracker "verified" labels, CI, indexed text, or the presence of a URL as fresh source confirmation.
+
+## Snapshot and layout
+
+- `inventory.json`: all 328 scheduled production IDs (622 explicit date/ID pairs and 161 normal rules), 324 staged candidate keys and their recorded dispositions, exact archived schedule/override data, crosswalks, and nine baseline follow-ups. All identities link to evidence files. Link coverage is **not field-level attribution**.
+- `archive-index.json`: pinned commit and Git blob SHA for each original research/verification artifact and relevant tests. Resolve source references at the recorded commit, not whatever a mutable website shows today.
+- `legacy-batches/`: six deterministic imports of all 51 structured verification manifests. The `records` layer preserves exact historical raw objects and JSON pointers; source observations, field candidates and decisions are derived from those records. Historic assertions are not recertified.
+- `markdown-verification-index.json` and `markdown-research-index.json`: original headings, line/column URL locators for eight notes and five large Markdown documents. A link is a lead, not a retrieval result.
+- `curated/`: field-level evidence and editorial decisions, split by independent event groups. The first pilot covers Crook Log, Giant London Flea, Judy's Blackheath, Canary Wharf Winter Lights and Seven Sisters. Future batches append distinct IDs; never remove a conflicting or superseded claim.
+- `scripts/evidence/legacyImport.js`: reproducible pure migration.
+- `scripts/evidence/report.js`: generated query and CSV export, no second hand-maintained source of truth.
+
+## Schema v1
+
+Stable identity: candidate key from frozen staging register, production ID from the calendar, venue ID and organisation ID in curated records. Crosswalk can be one-to-many (e.g. Canopy or Imagine) or no production ID for held candidates. Do not merge events merely because they share venues. Add aliases explicitly in future curated records.
+
+Source identity is `source:<exact URL>`. The original consulted URL is retained; distinct query strings and redirect targets are not silently conflated. Classifications can be scoped to what the organisation can establish (e.g. official location, primary event, official holiday calendar). Unknown types remain unclassified. Use source links as leads until an observation establishes facts. The report deduplicates URL identities; contradictory metadata is retained as classifications, not silently overwritten.
+
+Observation: stable ID, source ID (null only if the historical URL is missing), subject keys/IDs where explicit, recorded retrieval outcome, consultation value and precision, basis (record or enclosing manifest), timezone only if recorded, locator, publication date if known, and archive pointer. Imported observation ID is deterministic by archive filename and JSON pointer. Keep failed/stale/blocked retrievals and scope. No invented timestamp, page copy or redirect.
+
+Claim: stable ID, candidate/production scope, field, raw value, normalized value where justified, relationship (supports, contradicts, qualifies, does-not-establish). Imported legacy claims use not-assessed and reviewRequired; a narrative extract is explicitly unclassified, not a verified field. Preserve multi-date session scopes, normal recurrence, exception dates and actual edition dates. An unknown price is not free, and seller/trade fees are not visitor fees. Retain currency, tier, mandatory fee and eligibility separately. Historical evidence references are pinned file plus JSON pointer or line range; record-level attribution does not prove which of several URLs supports a field. In the pilot, source attribution is qualified as historical-note or historical-record.
+
+Decision: stable ID, event/field/scope, selected value or unknown/held, references to all supporting and contradictory claims, rationale, decision date if recorded, migration date separately, next review trigger, and verification state. Historical references are automatically resolved only when an exact unique local observation ID exists; ambiguous numeric indices, URL refs or missing IDs remain raw and unresolved. Curated decisions reconstruct previously recorded selections and do not manufacture historical timestamps. Subsequent corrections should add a superseding decision ID and preserve the earlier record. Source monitoring (#49), publication state and evidence retrieval are distinct.
+
+## Review workflow and gates
+
+1. Freeze production inventory and archive references.
+2. Import all recoverable historical JSON records and index historical notes; retain original records even if malformed or contradictory.
+3. For each event, retrieve its existing archive history, extract field-level claims, resolve precise source links and classify authority/recency. Review gaps and source-attribution uncertainties, especially current published date, venue, eligibility, hours and admission.
+4. Only re-open sources for missing, stale, contradictory or materially uncertain claims. Record the actual access date/precision and outcome, even failures. Use no new claims from uninspected search snippets.
+5. Append reviewed decisions and supporting/conflicting claims. Mark held/unknown with next review trigger. A claim may support several dates but never promote a recurrence to confirmed dates.
+6. Run coverage checks against every 2027 ID, explicit occurrence, normal rule and candidate; CI verifies integrity but not source truth. Future changes require corresponding evidence and inventory updates, retaining earlier snapshots. Integrate with #40/#42/#43/#49/#39. The hosted preview (#37) remains after completion of this database issue.
+
+## Generated reports
+
+Run from the repository root:
+
+```sh
+node scripts/evidence/report.js
+node scripts/evidence/report.js --event crook-log
+node scripts/evidence/report.js --event crookLogAntiques
+node scripts/evidence/report.js --csv coverage > coverage.csv
+node scripts/evidence/report.js --csv sources > sources.csv
+node scripts/evidence/report.js --csv observations > observations.csv
+node scripts/evidence/report.js --csv claims > claims.csv
+node scripts/evidence/report.js --csv decisions > decisions.csv
+```
+
+The event query lists explicitly linked records separately from archive-only evidence paths. CSV output is generated, not canonical, and spreadsheet formula-leading values are guarded.
+
+## Initial checkpoint and remaining work
+
+Identity inventory and archive index are complete for the frozen snapshot. Structured archive import: 51/51 manifests, 1,423 raw record objects, 932 historical observations, 1,484 imported claim candidates, 457 historical decisions; 1,103 claims are unclassified narrative/fields and 13 decision reference tokens remain unresolved. Five curated pilot candidates, 34 claims and 27 decisions. Imported source identities: 606 distinct URLs before pilot-only declarations. These counts do not equal confirmed facts. Markdown link index: 13 documents, 3,660 URL occurrences. Original archives remain unchanged.
+
+Next: disjoint event/category batches to classify every relevant field, reconcile source/decision references, extract evidence from Markdown and any superseded Git history, add venue/organiser and source classifications, cover all selected and held claims, and close material source gaps. Track field-level coverage per event and occurrence; do not close #48 based on archive import alone. Do not regenerate or erase historical records when a source changes. The first pilot is not exhaustive certification, and source recertification and the full year rollover demonstration remain outstanding.
