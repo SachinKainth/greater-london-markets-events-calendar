@@ -2,6 +2,25 @@
 // patterns are distinct; normal patterns are not confirmed individual openings.
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
+  {"date":"2027-02-10","eventId":"imagineSouthbankStoryNook"},
+  {"date":"2027-02-11","eventId":"imagineSouthbankStoryNook"},
+  {"date":"2027-02-12","eventId":"imagineSouthbankStoryNook"},
+  {"date":"2027-02-12","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-13","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-14","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-15","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-16","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-17","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-18","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-19","eventId":"imagineSouthbankChalkboard"},
+  {"date":"2027-02-20","eventId":"imagineSouthbankChalkboard","overrides":{"time":"10:30–15:00"}},
+  {"date":"2027-02-13","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-14","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-15","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-16","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-17","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-18","eventId":"imagineSouthbankFamilyTrail"},
+  {"date":"2027-02-19","eventId":"imagineSouthbankFamilyTrail"},
   {"date":"2027-02-13","eventId":"londonBookshopCrawlSwap"},
   {
     "date": "2027-01-09",
