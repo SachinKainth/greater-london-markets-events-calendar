@@ -443,5 +443,9 @@ export const eventCatalog = {
   nottingHillCarnival: {"name":"Notting Hill Carnival","location":"Notting Hill, London (street celebrations)","category":"fairs","area":"london","class":"fair","link":"https://nhcarnival.org/carnival-info"},
   troopingTheColour: {"name":"Trooping the Colour","location":"Horse Guards Parade, Whitehall, London","category":"fairs","area":"london","class":"fair","link":"https://www.army.mod.uk/events/trooping-the-colour/"},
   lordMayorsShow: {"name":"Lord Mayor's Show","location":"City of London (2027 route to be confirmed)","category":"fairs","area":"london","class":"fair","link":"https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/"},
-  prideLondonParade: {"name":"Pride in London parade","location":"Central London (2027 route to be confirmed)","category":"fairs","area":"london","class":"fair","link":"https://events.prideinlondon.org/parade2027/rta"}
+  prideLondonParade: {"name":"Pride in London parade","location":"Central London (2027 route to be confirmed)","category":"fairs","area":"london","class":"fair","link":"https://events.prideinlondon.org/parade2027/rta"},
+  wowLondonFestival: {"name":"WOW London Festival (Women of the World)","location":"Southbank Centre, London SE1","category":"fairs","area":"london","class":"fair","link":"https://www.southbankcentre.co.uk/events/wow-london-festival/"},
+  southbankUnlimited: {"name":"Unlimited Festival","location":"Southbank Centre, London SE1","category":"fairs","area":"london","class":"fair","link":"https://www.southbankcentre.co.uk/events/unlimited/"},
+  dulwichFestivalOpenHouse: {"name":"Dulwich Festival — Artists' Open House","location":"Participating studios and venues in Dulwich and surrounding areas, London","category":"art-markets","area":"london","class":"art","link":"https://dulwichfestival.co.uk/artists-open-house/"},
+  portobelloRoadMarket: {"name":"Portobello Road Market — full street market","location":"Portobello Road and Golborne Road, Notting Hill, London","category":"markets","area":"london","class":"antiques","link":"https://kensingtonandchelsea.london/events/portobello-road-market"}
 };
