@@ -3,6 +3,43 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-02-26",
+    "eventId": "collectFair",
+    "overrides": {
+      "time": "11:00–20:00"
+    }
+  },
+  {
+    "date": "2027-02-27",
+    "eventId": "collectFair",
+    "overrides": {
+      "time": "11:00–18:00"
+    }
+  },
+  {
+    "date": "2027-02-28",
+    "eventId": "collectFair",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
+  },
+  {
+    "date": "2027-05-12",
+    "eventId": "futureIconsSelects"
+  },
+  {
+    "date": "2027-05-13",
+    "eventId": "futureIconsSelects"
+  },
+  {
+    "date": "2027-05-14",
+    "eventId": "futureIconsSelects"
+  },
+  {
+    "date": "2027-05-15",
+    "eventId": "futureIconsSelects"
+  },
+  {
     "date": "2027-01-30",
     "eventId": "vipRecordVictoria",
     "overrides": {

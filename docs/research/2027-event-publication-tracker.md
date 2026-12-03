@@ -7,20 +7,20 @@ Living implementation companion to [PR #57's research audit](2027-competitor-eve
 | Measure | Count |
 |---|---:|
 | Original staged candidate identities | 324 |
-| Pending candidate dispositions (including partial and holds) | 47 |
-| Fully verified and integrated staged candidates | 277 (137 dated, 140 complete normal patterns) |
+| Pending candidate dispositions (including partial and holds) | 45 |
+| Fully verified and integrated staged candidates | 279 (139 dated, 140 complete normal patterns) |
 | Verified — awaiting integration | 0 |
 | Not yet investigated in implementation passes | 0 |
 | Partially integrated | 13 |
 | Additional identities integrated | 2 (one shared-ticket programme) |
-| Held pending conflicting, insufficient or scope evidence | 34 |
+| Held pending conflicting, insufficient or scope evidence | 32 |
 | Existing scheduled production IDs at baseline | 20 |
 | Existing explicit dated entries at baseline | 94 |
 | Existing recurring rules at baseline | 7 |
 | Baseline IDs newly verified in this tracker | 9 (11 additional partial; zero still awaiting initial independent review; Flower Market correction merged in PR #101) |
-| Current explicit dated entries (after this PR) | 541 |
-| Current scheduled production IDs | 311 unique (157 normal rules; car boot also has explicit dates) |
-| Additional explicit dated entries over original baseline (after this PR) | 447 |
+| Current explicit dated entries (after this PR) | 548 |
+| Current scheduled production IDs | 313 unique (157 normal rules; car boot also has explicit dates) |
+| Additional explicit dated entries over original baseline (after this PR) | 454 |
 | Normal operating patterns (after this PR) | 157 |
 | Normal-pattern date matches (after this PR; not confirmed editions) | 23508 |
 
@@ -116,7 +116,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | chrisp-street | Chrisp Street Market | standing | 0 | Integrated — verified | chrispStreetMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | church-street | Church Street Market | standing | 0 | Integrated — verified | churchStreetMarket; [Batch two evidence](verification/2027-normal-schedules-batch-two-2026-12-01.json); normal operating pattern only; merged PR #73; reconciled 2026-12-02 |
 | ☑ | classic-car-boot-kings-cross | Classic Car Boot Sale | dated | 2 | Integrated — verified | classicCarBootKingsCross; [Vintage and collectors evidence](verification/2027-vintage-antiques-collectors-fairs-2026-12-03.json); 2 explicit dates proposed; merged PR #88; reconciled 2026-12-03 |
-| ☐ | collect-fair | Collect contemporary craft fair | dated | 3 | Held | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Visitor ticket page still returns 403; retain public-date lead and preview distinction; seek accessible visitor evidence. |
+| ☑ | collect-fair | Collect contemporary craft fair | dated | 3 | Integrated — verified | [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); Visitor ticket page still returns 403; retain public-date lead and preview distinction; seek accessible visitor evidence.; superseded by [Collect and Future Icons integration evidence](verification/2027-collect-future-icons-integration-2026-12-03.json); proposed in this PR |
 | ☑ | columbia-road-flower | Columbia Road Flower Market | standing | 0 | Integrated — verified | columbiaRoadFlowerMarket; [Normal schedule pilot evidence](verification/2027-normal-schedule-pilot-2026-12-01.md); normal operating pattern only; merged PR #70; reconciled 2026-12-01 |
 | ☑ | creative-mile-love | LOVE Art Trail | dated | 2 | Integrated — verified | creativeMileLove; [February evidence](verification/2027-february-source-rechecks-2026-12-01.json); 2 merged dates; PR #74; reconciled 2026-12-02 |
 | ☑ | crook-log | Crook Log Antique & Collectors Fair | dated | 4 | Integrated — verified | crookLogAntiques; [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); PR #61; reconciled 1 December 2026 |
@@ -152,7 +152,7 @@ All original 324 keys start pending. A check mark means the entire identity has 
 | ☑ | frock-me-kensington | Frock Me! Kensington | dated | 1 | Integrated — verified | frockMeKensington; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | frock-me-victoria | Frock Me! Victoria | dated | 1 | Integrated — verified | frockMeVictoria; [Vintage and collectors evidence](verification/2027-vintage-collectors-2026-12-01.md); 1 merged dates; PR #69; reconciled 1 December 2026 |
 | ☑ | fulham-farmers | Fulham Farmers' Market | standing | 0 | Integrated — verified | fulhamFarmersMarket; [Operator batch evidence](verification/2027-farmers-market-operator-batch-2026-12-02.json); normal operating pattern only; merged PR #76; reconciled 2026-12-02 |
-| ☐ | future-icons-selects | Future Icons Selects | dated | 4 | Held | [Art and autumn fair evidence](verification/2027-autumn-fairs-open-studios-2026-12-03.json); Application page dates 12–15 May at Shoreditch Tab Centre, 3 Godfrey Place; mentions VIP party and no day-level public access. Intro says 2026 but image caption and key dates specify 2027. Hold pending public programme. |
+| ☑ | future-icons-selects | Future Icons Selects | dated | 4 | Integrated — verified | [Art and autumn fair evidence](verification/2027-autumn-fairs-open-studios-2026-12-03.json); Application page dates 12–15 May at Shoreditch Tab Centre, 3 Godfrey Place; mentions VIP party and no day-level public access. Intro says 2026 but image caption and key dates specify 2027. Hold pending public programme.; superseded by [Collect and Future Icons integration evidence](verification/2027-collect-future-icons-integration-2026-12-03.json); proposed in this PR |
 | ☑ | garden-museum-plant-fair | Garden Museum Spring Plant Fair | dated | 1 | Integrated — verified | gardenMuseumPlantFair; [Spring fair evidence](verification/2027-spring-arts-crafts-fairs-2026-12-02.json); 1 explicit dates proposed; merged PR #86; reconciled 2026-12-03 |
 | ☐ | giant-london-flea | Giant London Flea | dated | 2 | Held | [Bexley pilot](verification/2027-bexley-pilot-2026-12-01.md); [Flea and winter verification](verification/2027-flea-winter-2026-12-01.md); rechecked, still held |
 | ☑ | go-east-vintage | Go East Vintage & Creatives Market | dated | 1 | Integrated — verified | goEastVintage; [January local markets evidence](verification/2027-january-local-markets-2026-12-01.md); 1 merged dates; PR #65; reconciled 1 December 2026 |
@@ -534,3 +534,7 @@ PR #101 merged at `372a0a973b1187d73ae690c2f193520b8204a712` after successful CI
 ## VIP record fair recovery — 3 December 2026
 
 PR #102 merged at `8ea44f53f5fb9bd4a70198619a1bfed0b9655569` after replacement CI 47087276466 passed. Initial CI failed three stale assertions (dated count/pairs, Chiswick area, legacy recurrence API); corrected independent fixtures and public holiday assertions without weakening checks. Reopened organiser diary and venue index plus edition-specific tickets: [VIP record fair recovery evidence](verification/2027-vip-record-fair-recovery-2026-12-03.json) records eight source observations including failed retrievals and address/hour conflicts. Six additional individually supported dates across three original identities, with date-specific January Victoria hours and March Russell Square hours retained. Five new dates have unknown hours; Wembley conflict remains in evidence, not in displayed timetable. No new recurrence rules or 2026 changes. After merge: 277 complete, 13 partial, 34 held, 541 explicit dates, 157 normal rules and 23,508 potential matches. Hosted preview deferred.
+
+## Collect and Future Icons public-date integration — 3 December 2026
+
+PR #103 merged at `513282cca68c4e4a065a74308c52663ee2ef6c4d` after replacement CI 47091067630 passed. PR #104 evidence-only merged at `8280fd11540c70608d73c4d7b854d0708d85aadd` after CI 47091190254 passed. The new independent source recheck [Collect and Future Icons integration evidence](verification/2027-collect-future-icons-integration-2026-12-03.json) confirms Collect 26–28 February with official indexed day-specific hours, and Future Icons 12–15 May with a separate 11 May private view, stated in the organiser media pack's indexed PDF text. Direct visitor-ticket retrieval and PDF screenshot retrieval failed; preserve limitations. Future Icons hours and both fairs' admission prices remain unknown. The Other Art Fair remains held because the March public-day split is not established. Seven explicit dates proposed; 2026, active year and normal rules unchanged. After merge: 279 complete, 13 partial, 32 held, 548 dated entries, 157 normal rules, 23,508 potential matches. This is a targeted recheck, not a complete audit of historical source records.
