@@ -6,6 +6,7 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  maidaHillMarket: {"name":"Maida Hill Market","location":"Maida Hill Market Square, Fernhead Road, London W9","area":"london","category":"markets","class":"markets","link":"https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9"},
   barkingMarket: {"name":"Barking Market","location":"East Street, Barking, London","area":"london","category":"markets","class":"markets","link":"https://www.redbridge.gov.uk/discover/directory/barking-market/"},
   brixtonVillageMarketRow: {"name":"Brixton Village / Market Row","location":"Coldharbour Lane, Brixton, London SW9 8PS","area":"london","category":"markets","class":"markets","link":"https://brixtonvillage.com/visit/"},
   bostonManorFarmers: {"name":"Boston Manor Farmers Market","location":"Walled Garden, Boston Manor Park, Brentford TW8 9JX","time":"09:30–14:30","area":"london","category":"markets","class":"markets","link":"https://www.goodapples.london/markets"},

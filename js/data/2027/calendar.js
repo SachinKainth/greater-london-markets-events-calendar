@@ -287,7 +287,8 @@ const individualEvents = [
   },
   {
     "date": "2027-01-02",
-    "eventId": "kingstonChristmasMarket"
+    "eventId": "kingstonChristmasMarket",
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–20:00"}
   },
   {
     "date": "2027-01-02",
@@ -338,7 +339,8 @@ const individualEvents = [
   },
   {
     "date": "2027-01-03",
-    "eventId": "kingstonChristmasMarket"
+    "eventId": "kingstonChristmasMarket",
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–18:00"}
   },
   {
     "date": "2027-01-03",
@@ -3474,6 +3476,26 @@ export const calendarData = {
   status: "provisional",
   individualEvents,
   normalSchedules: [
+  {
+    "eventId": "maidaHillMarket",
+    "days": {
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-03-26",
+        "2027-12-25"
+      ]
+    }
+  },
   {
     "eventId": "barkingMarket",
     "days": {
