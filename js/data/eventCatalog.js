@@ -6,6 +6,8 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  barkingMarket: {"name":"Barking Market","location":"East Street, Barking, London","area":"london","category":"markets","class":"markets","link":"https://www.redbridge.gov.uk/discover/directory/barking-market/"},
+  brixtonVillageMarketRow: {"name":"Brixton Village / Market Row","location":"Coldharbour Lane, Brixton, London SW9 8PS","area":"london","category":"markets","class":"markets","link":"https://brixtonvillage.com/visit/"},
   bostonManorFarmers: {"name":"Boston Manor Farmers Market","location":"Walled Garden, Boston Manor Park, Brentford TW8 9JX","time":"09:30–14:30","area":"london","category":"markets","class":"markets","link":"https://www.goodapples.london/markets"},
   brentfordProjectMarket: {"name":"The Brentford Project Market","location":"Bradshaw Yard and Workhouse Dock, The Brentford Project, Brentford","time":"09:30–15:00","area":"london","category":"markets","class":"markets","link":"https://www.goodapples.london/markets"},
   giantLondonFlea: {"name":"The Giant London Flea","location":"Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ","time":"10:00–17:00","area":"london","category":"markets","class":"markets","link":"https://hackneyfleamarket.com/"},
