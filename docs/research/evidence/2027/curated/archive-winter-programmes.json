@@ -1,0 +1,5072 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Curate flea and winter visitor programme archive; no new retrieval.",
+  "batch": "archive-winter-programmes",
+  "sources": [
+    {
+      "id": "source:https://hydeparkwinterwonderland.com/tickets-guide/",
+      "url": "https://hydeparkwinterwonderland.com/tickets-guide/",
+      "publisher": "Hyde Park Winter Wonderland",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0",
+      "url": "https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0",
+      "publisher": "Royal Parks",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kingscross.co.uk/event/kings-cross-winter-market",
+      "url": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
+      "publisher": "King's Cross estate",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston",
+      "url": "https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston",
+      "publisher": "Kingston First",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/",
+      "url": "https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/",
+      "publisher": "Kingston First",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "url": "https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "publisher": "Kingston Wire",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654",
+      "url": "https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654",
+      "publisher": "Kingston Nub News",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://kingstonuponthames.info/christmas",
+      "url": "https://kingstonuponthames.info/christmas",
+      "publisher": "Kingston First destination site",
+      "type": "BID",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.kingstonchristmasmarket.co.uk/",
+      "url": "https://www.kingstonchristmasmarket.co.uk/",
+      "publisher": "Kingston Christmas Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://skateleicestersquare.co.uk/",
+      "url": "https://skateleicestersquare.co.uk/",
+      "publisher": "Underbelly",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://holba.london/news/underbelly-announces-skate-leicester-square",
+      "url": "https://holba.london/news/underbelly-announces-skate-leicester-square",
+      "publisher": "Heart of London Business Alliance",
+      "type": "partner",
+      "authority": null
+    },
+    {
+      "id": "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+      "url": "https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+      "publisher": "Underbelly",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+      "url": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+      "publisher": "London Bridge City",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047",
+      "url": "https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047",
+      "publisher": "Southbank Centre",
+      "type": "venue-organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "publisher": "Southbank Centre",
+      "type": "venue-organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://southbank.london/christmas",
+      "url": "https://southbank.london/christmas",
+      "publisher": "South Bank destination site",
+      "type": "secondary",
+      "authority": null
+    },
+    {
+      "id": "source:https://asiana.tv/asiana-events/",
+      "url": "https://asiana.tv/asiana-events/",
+      "publisher": "Asiana",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://asianabridalshow.co.uk/",
+      "url": "https://asianabridalshow.co.uk/",
+      "publisher": "Asiana",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://asianabridalshow.co.uk/book-tickets/",
+      "url": "https://asianabridalshow.co.uk/book-tickets/",
+      "publisher": "Asiana",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://asianabridalshow.co.uk/venue/",
+      "url": "https://asianabridalshow.co.uk/venue/",
+      "publisher": "Asiana",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://londonparade.com/",
+      "url": "https://londonparade.com/",
+      "publisher": "London Parade",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.visitlondon.com/things-to-do/london-by-month/january",
+      "url": "https://www.visitlondon.com/things-to-do/london-by-month/january",
+      "publisher": "Visit London",
+      "type": "destination",
+      "authority": null
+    },
+    {
+      "id": "source:https://londonparade.com/parade-location-timing/",
+      "url": "https://londonparade.com/parade-location-timing/",
+      "publisher": "London Parade",
+      "type": "organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:hydeParkWinterWonderland",
+      "name": "Hyde Park Winter Wonderland"
+    },
+    {
+      "id": "org:kingsCrossWinterMarket",
+      "name": "King's Cross estate"
+    },
+    {
+      "id": "org:kingstonChristmasMarket",
+      "name": "Keston Events"
+    },
+    {
+      "id": "org:leicesterSquareChristmasMarket",
+      "name": "Underbelly"
+    },
+    {
+      "id": "org:trafalgarChristmasMarket",
+      "name": "Underbelly"
+    },
+    {
+      "id": "org:winterByRiver",
+      "name": "London Bridge City"
+    },
+    {
+      "id": "org:southbankWinterMarket",
+      "name": "Southbank Centre"
+    },
+    {
+      "id": "org:southbankWinterLight",
+      "name": "Southbank Centre"
+    },
+    {
+      "id": "org:asianaBridalShow",
+      "name": "Asiana"
+    },
+    {
+      "id": "org:londonParade",
+      "name": "London Parade"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:hydeParkWinterWonderland",
+      "name": null,
+      "address": "Hyde Park, London",
+      "borough": null
+    },
+    {
+      "id": "venue:kingsCrossWinterMarket",
+      "name": null,
+      "address": "Granary Square, King's Cross, London",
+      "borough": null
+    },
+    {
+      "id": "venue:kingstonChristmasMarket",
+      "name": null,
+      "address": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+      "borough": null
+    },
+    {
+      "id": "venue:leicesterSquareChristmasMarket",
+      "name": null,
+      "address": "Leicester Square, London",
+      "borough": null
+    },
+    {
+      "id": "venue:trafalgarChristmasMarket",
+      "name": null,
+      "address": "Trafalgar Square, London",
+      "borough": null
+    },
+    {
+      "id": "venue:winterByRiver",
+      "name": null,
+      "address": "London Bridge City, riverside, London SE1",
+      "borough": null
+    },
+    {
+      "id": "venue:southbankWinterMarket",
+      "name": null,
+      "address": "Queen's Walk under Hungerford Bridge, London SE1",
+      "borough": null
+    },
+    {
+      "id": "venue:southbankWinterLight",
+      "name": null,
+      "address": "Riverside Terrace, Southbank Centre, London SE1 8XX",
+      "borough": null
+    },
+    {
+      "id": "venue:asianaBridalShow",
+      "name": null,
+      "address": "The Savoy, Strand, London WC2R 0BP",
+      "borough": null
+    },
+    {
+      "id": "venue:londonParade",
+      "name": null,
+      "address": "Central London, Westminster",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "venueId": "venue:hydeParkWinterWonderland",
+      "organiserId": "org:hydeParkWinterWonderland"
+    },
+    {
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "venueId": "venue:kingsCrossWinterMarket",
+      "organiserId": "org:kingsCrossWinterMarket"
+    },
+    {
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "venueId": "venue:kingstonChristmasMarket",
+      "organiserId": "org:kingstonChristmasMarket"
+    },
+    {
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "venueId": "venue:leicesterSquareChristmasMarket",
+      "organiserId": "org:leicesterSquareChristmasMarket"
+    },
+    {
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "venueId": "venue:trafalgarChristmasMarket",
+      "organiserId": "org:trafalgarChristmasMarket"
+    },
+    {
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "venueId": "venue:winterByRiver",
+      "organiserId": "org:winterByRiver"
+    },
+    {
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "venueId": "venue:southbankWinterMarket",
+      "organiserId": "org:southbankWinterMarket"
+    },
+    {
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "venueId": "venue:southbankWinterLight",
+      "organiserId": "org:southbankWinterLight"
+    },
+    {
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "venueId": "venue:asianaBridalShow",
+      "organiserId": "org:asianaBridalShow"
+    },
+    {
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "venueId": "venue:londonParade",
+      "organiserId": "org:londonParade"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-dates:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-hours-2027-01-01:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        }
+      ],
+      "normalizedValue": "11:00–22:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-hours-2027-01-02:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        }
+      ],
+      "normalizedValue": "10:00–22:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-venue:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "19 Nov–3 Jan, 2026 edition",
+          "venue": "Hyde Park",
+          "admission": "Paid"
+        }
+      ],
+      "normalizedValue": "Hyde Park",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/11",
+          "sourceIds": [
+            "source:https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-public:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        }
+      ],
+      "normalizedValue": "Entry ticket required; advance recommended",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-admission:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        }
+      ],
+      "normalizedValue": {
+        "kind": "variable",
+        "freeOffPeak": true,
+        "paidSlots": true,
+        "exactJanuaryTariff": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-borough:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "19 Nov 2026–3 Jan 2027",
+          "closed": "25 Dec",
+          "jan1": "11:00–22:00",
+          "jan2and3": "10:00–22:00",
+          "eligibility": "Entry ticket required, advance recommended",
+          "admission": "Variable; free off-peak booking and paid slots; no exact January tariff selected"
+        },
+        {
+          "season": "19 Nov–3 Jan, 2026 edition",
+          "venue": "Hyde Park",
+          "admission": "Paid"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hydeparkwinterwonderland.com/tickets-guide/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/11",
+          "sourceIds": [
+            "source:https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hydeParkWinterWonderland:archive-paid-summary:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "19 Nov–3 Jan, 2026 edition",
+          "venue": "Hyde Park",
+          "admission": "Paid"
+        }
+      ],
+      "normalizedValue": "Paid (general venue description)",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/11",
+          "sourceIds": [
+            "source:https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-dates:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-hours-2027-01-02:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": "11:00–22:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-venue:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": "Granary Square, King's Cross, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-borough:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-public:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-admission:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingsCrossWinterMarket:archive-jan1-closure:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "specific-exception",
+        "dates": []
+      },
+      "field": "exceptions",
+      "rawValue": [
+        {
+          "season": "26 Nov 2026–3 Jan 2027",
+          "venue": "Granary Square",
+          "closed": "1 Jan",
+          "jan2and3": "11:00–22:00",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": "2027-01-01 closed",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/12",
+          "sourceIds": [
+            "source:https://www.kingscross.co.uk/event/kings-cross-winter-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-dates:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Market through 3 January; stall hours Thu–Sat 10–20, Sun–Wed 10–18; Christmas Day closed; separate bar and entertainment timetable. Friday 1 Jan falls in normal gift-stall timetable.",
+        "Explicit season 12 Nov 2026–3 Jan 2027; All Saints extension ends 24 Dec. Published 3 Nov 2026.",
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure.",
+        "13 Nov 2026 explicitly states daily except Christmas Day through 3 Jan 2027, Thu–Sat stalls 10–20, Sun–Wed 10–18."
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-hours-2027-01-01:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Market through 3 January; stall hours Thu–Sat 10–20, Sun–Wed 10–18; Christmas Day closed; separate bar and entertainment timetable. Friday 1 Jan falls in normal gift-stall timetable.",
+        "Explicit season 12 Nov 2026–3 Jan 2027; All Saints extension ends 24 Dec. Published 3 Nov 2026.",
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure.",
+        "13 Nov 2026 explicitly states daily except Christmas Day through 3 Jan 2027, Thu–Sat stalls 10–20, Sun–Wed 10–18."
+      ],
+      "normalizedValue": "10:00–20:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-hours-2027-01-03:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Market through 3 January; stall hours Thu–Sat 10–20, Sun–Wed 10–18; Christmas Day closed; separate bar and entertainment timetable. Friday 1 Jan falls in normal gift-stall timetable.",
+        "Explicit season 12 Nov 2026–3 Jan 2027; All Saints extension ends 24 Dec. Published 3 Nov 2026.",
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure.",
+        "13 Nov 2026 explicitly states daily except Christmas Day through 3 Jan 2027, Thu–Sat stalls 10–20, Sun–Wed 10–18."
+      ],
+      "normalizedValue": "10:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-venue:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure."
+      ],
+      "normalizedValue": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-public:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure."
+      ],
+      "normalizedValue": "Public gift-stall market; no stage programme on Jan 1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-admission:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-borough:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Market through 3 January; stall hours Thu–Sat 10–20, Sun–Wed 10–18; Christmas Day closed; separate bar and entertainment timetable. Friday 1 Jan falls in normal gift-stall timetable.",
+        "Explicit season 12 Nov 2026–3 Jan 2027; All Saints extension ends 24 Dec. Published 3 Nov 2026.",
+        "Article updated 3 Dec 2026 in direct retrieval (indexed version 26 Nov); Ancient Market Place KT1 1JS through 3 Jan, free entry; gift stalls Thu–Sat 10–20; no stage on Jan 1, not a market closure.",
+        "13 Nov 2026 explicitly states daily except Christmas Day through 3 Jan 2027, Thu–Sat stalls 10–20, Sun–Wed 10–18."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://kingstonuponthames.info/discover/things-to-do/your-guide-to-christmas-in-kingston"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-earlier-hold:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "published": "2026-11-03",
+          "programme": "12 Nov–3 Jan",
+          "churchMarketEnd": "24 Dec",
+          "organiser": "Keston Events"
+        },
+        {
+          "marketSeason": "12 Nov–3 Jan",
+          "churchMarket": "12 Nov–24 Dec"
+        },
+        {},
+        {
+          "venue": "Ancient Market Place KT1 1JS",
+          "end": "3 Jan 2027"
+        }
+      ],
+      "normalizedValue": "Prior Jan 1 and exact hours not established; All Saints extension ended Dec 24",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/13",
+          "sourceIds": [
+            "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/14",
+          "sourceIds": [
+            "source:https://kingstonuponthames.info/christmas"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/15",
+          "sourceIds": [
+            "source:https://www.kingstonchristmasmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/16",
+          "sourceIds": [
+            "source:https://www.kingstonwire.co.uk/kingston-christmas-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:kingstonChristmasMarket:archive-operator-inaccessible:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Direct page inaccessible; BID and local reports support Jan 1 without treating missing stage as market closure."
+      ],
+      "normalizedValue": "Direct operator page inaccessible",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-five-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.kingstonchristmasmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-dates:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-venue:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": "Leicester Square",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-hours:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-public:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-admission:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-borough:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:leicesterSquareChristmasMarket:archive-rink-hours:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "rink-only",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "market": "Christmas stalls accompany rink",
+          "rinkHours": "10:00–22:00 standard",
+          "venue": "Leicester Square"
+        },
+        {
+          "season": "31 Oct 2026–3 Jan 2027",
+          "closed": "Christmas Day",
+          "market": "Pop-up market alongside rink",
+          "programmeHours": "10:00–22:00"
+        }
+      ],
+      "normalizedValue": "10:00–22:00",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/17",
+          "sourceIds": [
+            "source:https://skateleicestersquare.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/18",
+          "sourceIds": [
+            "source:https://holba.london/news/underbelly-announces-skate-leicester-square"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-dates:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-venue:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": "Trafalgar Square, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-borough:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-public:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": "Public festive market",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-admission:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:trafalgarChristmasMarket:archive-hours:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "6 Nov 2026–3 Jan 2027",
+          "venue": "Trafalgar Square",
+          "eligibility": "Public festive market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/19",
+          "sourceIds": [
+            "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-dates:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-hours-2027-01-01:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": "11:00–22:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-hours-2027-01-03:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-venue:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": "London Bridge City, riverside, London SE1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-borough:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-public:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:winterByRiver:archive-admission:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "10 Nov 2026–3 Jan 2027",
+          "daily": "11:00–22:00",
+          "jan3": "11:00–17:00",
+          "venue": "London Bridge City riverside market"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/20",
+          "sourceIds": [
+            "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-dates:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-02"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-hours-2027-01-02:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": "11:00–22:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-venue:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": "Queen's Walk under Hungerford Bridge, London SE1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-borough:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-public:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-admission:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-bar-hours:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "bar-only",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": "11:00–23:00",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterMarket:archive-closures:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "specific-exception",
+        "dates": []
+      },
+      "field": "exceptions",
+      "rawValue": [
+        {
+          "stalls": "11:00–22:00",
+          "bars": "11:00–23:00",
+          "closed": "25 Dec,31 Dec,1 Jan and from 3 Jan onwards",
+          "venue": "Queen’s Walk under Hungerford Bridge"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/21",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-dates:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-venue:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": "Riverside Terrace Level 2",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-borough:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-public:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": "Free, no ticket",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-admission:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-hours:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "season": "1 Dec 2026–10 Jan 2027",
+          "venue": "Riverside Terrace Level 2",
+          "admission": "Free, no ticket",
+          "hours": "During opening; individual installation dates vary; terrace normally open all day"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/22",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/whats-on/winter-light/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankWinterLight:archive-earlier-season-start:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "prior-year",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        {
+          "winterLightStart": "24 Nov",
+          "end": "10 Jan 2027"
+        }
+      ],
+      "normalizedValue": "24 November (secondary lead)",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/23",
+          "sourceIds": [
+            "source:https://southbank.london/christmas"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-dates:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "publishedOrUpdated": "2026-11-30",
+          "date": "2027-01-31",
+          "hours": "10:00–19:00",
+          "admission": "Free registration"
+        },
+        {
+          "date": "2027-01-31",
+          "venue": "The Savoy, Strand",
+          "eligibility": "Wedding exhibition visitors"
+        },
+        {
+          "date": "2027-01-31",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/24",
+          "sourceIds": [
+            "source:https://asiana.tv/asiana-events/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/25",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/26",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/book-tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-hours-2027-01-31:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "publishedOrUpdated": "2026-11-30",
+          "date": "2027-01-31",
+          "hours": "10:00–19:00",
+          "admission": "Free registration"
+        }
+      ],
+      "normalizedValue": "10:00–19:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/24",
+          "sourceIds": [
+            "source:https://asiana.tv/asiana-events/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-venue:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "date": "2027-01-31",
+          "venue": "The Savoy, Strand",
+          "eligibility": "Wedding exhibition visitors"
+        },
+        {
+          "venue": "The Savoy, Strand WC2R 0BP",
+          "entrance": "Riverside rear"
+        }
+      ],
+      "normalizedValue": "The Savoy, Strand WC2R 0BP",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/25",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/27",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/venue/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-public:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "publishedOrUpdated": "2026-11-30",
+          "date": "2027-01-31",
+          "hours": "10:00–19:00",
+          "admission": "Free registration"
+        },
+        {
+          "date": "2027-01-31",
+          "venue": "The Savoy, Strand",
+          "eligibility": "Wedding exhibition visitors"
+        },
+        {
+          "date": "2027-01-31",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": "Wedding exhibition visitors; registration",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/24",
+          "sourceIds": [
+            "source:https://asiana.tv/asiana-events/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/25",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/26",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/book-tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-admission:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "publishedOrUpdated": "2026-11-30",
+          "date": "2027-01-31",
+          "hours": "10:00–19:00",
+          "admission": "Free registration"
+        },
+        {
+          "date": "2027-01-31",
+          "admission": "Free"
+        }
+      ],
+      "normalizedValue": {
+        "amountGBP": 0,
+        "registration": true
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/24",
+          "sourceIds": [
+            "source:https://asiana.tv/asiana-events/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/26",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/book-tickets/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:asianaBridalShow:archive-borough:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "publishedOrUpdated": "2026-11-30",
+          "date": "2027-01-31",
+          "hours": "10:00–19:00",
+          "admission": "Free registration"
+        },
+        {
+          "date": "2027-01-31",
+          "venue": "The Savoy, Strand",
+          "eligibility": "Wedding exhibition visitors"
+        },
+        {
+          "date": "2027-01-31",
+          "admission": "Free"
+        },
+        {
+          "venue": "The Savoy, Strand WC2R 0BP",
+          "entrance": "Riverside rear"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/24",
+          "sourceIds": [
+            "source:https://asiana.tv/asiana-events/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/25",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/26",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/book-tickets/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/27",
+          "sourceIds": [
+            "source:https://asianabridalshow.co.uk/venue/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-dates:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        },
+        {
+          "date": "2027-01-01",
+          "event": "New Year's Day Parade",
+          "publication": "2026-11-27"
+        }
+      ],
+      "normalizedValue": [
+        "2027-01-01"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/30",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/london-by-month/january"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-hours:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        }
+      ],
+      "normalizedValue": "From 13:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-venue:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        },
+        {},
+        {
+          "date": "2027-01-01",
+          "event": "New Year's Day Parade",
+          "publication": "2026-11-27"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/29",
+          "sourceIds": [
+            "source:https://londonparade.com/parade-location-timing/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/30",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/london-by-month/january"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-public:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        },
+        {},
+        {
+          "date": "2027-01-01",
+          "event": "New Year's Day Parade",
+          "publication": "2026-11-27"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/29",
+          "sourceIds": [
+            "source:https://londonparade.com/parade-location-timing/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/30",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/london-by-month/january"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-admission:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        },
+        {},
+        {
+          "date": "2027-01-01",
+          "event": "New Year's Day Parade",
+          "publication": "2026-11-27"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/29",
+          "sourceIds": [
+            "source:https://londonparade.com/parade-location-timing/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/30",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/london-by-month/january"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-borough:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "date": "2027-01-01",
+          "start": "13:00"
+        },
+        {},
+        {
+          "date": "2027-01-01",
+          "event": "New Year's Day Parade",
+          "publication": "2026-11-27"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/28",
+          "sourceIds": [
+            "source:https://londonparade.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/29",
+          "sourceIds": [
+            "source:https://londonparade.com/parade-location-timing/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/30",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/london-by-month/january"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:londonParade:archive-route-restricted:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        {}
+      ],
+      "normalizedValue": "Restricted",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-flea-winter-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/29",
+          "sourceIds": [
+            "source:https://londonparade.com/parade-location-timing/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-dates:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-dates:v1"
+      ],
+      "rationale": "Opening exception Jan1; ticket required.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-hours-2027-01-01:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–22:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-hours-2027-01-01:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-hours-2027-01-02:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–22:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-hours-2027-01-02:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-venue:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Hyde Park",
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-public:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Entry ticket required; advance recommended",
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-admission:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "kind": "variable",
+        "freeOffPeak": true,
+        "paidSlots": true,
+        "exactJanuaryTariff": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-admission:v1"
+      ],
+      "rationale": "Exact slot prices not established.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hydeParkWinterWonderland:archive-borough:v1",
+      "candidateKey": "hyde-park-winter-wonderland",
+      "productionId": "hydeParkWinterWonderland",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hydeParkWinterWonderland:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-dates:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-dates:v1"
+      ],
+      "rationale": "Jan1 closed; two dates only.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-hours-2027-01-02:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–22:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-hours-2027-01-02:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-venue:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Granary Square, King's Cross, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-borough:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-public:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingsCrossWinterMarket:archive-admission:v1",
+      "candidateKey": "kings-cross-winter",
+      "productionId": "kingsCrossWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kingsCrossWinterMarket:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-dates:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-dates:v1"
+      ],
+      "rationale": "Later BID and local evidence supports Jan 1 addition; gift stalls distinct from stage schedule.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-hours-2027-01-01:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–20:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-hours-2027-01-01:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-hours-2027-01-03:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-hours-2027-01-03:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-venue:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-public:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public gift-stall market; no stage programme on Jan 1",
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-admission:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:kingstonChristmasMarket:archive-borough:v1",
+      "candidateKey": "kingston-christmas",
+      "productionId": "kingstonChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:kingstonChristmasMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-dates:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-dates:v1"
+      ],
+      "rationale": "Co-located programme; rink standard hours not standalone market hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-venue:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Leicester Square",
+      "status": "selected",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-hours:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-hours:v1"
+      ],
+      "rationale": "Standard rink hours are not standalone market hours.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-public:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-admission:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leicesterSquareChristmasMarket:archive-borough:v1",
+      "candidateKey": "leicester-square-christmas-market",
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:leicesterSquareChristmasMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-dates:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-dates:v1"
+      ],
+      "rationale": "Programme range confirms dates; hours unknown.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-venue:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Trafalgar Square, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-borough:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-public:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public festive market",
+      "status": "selected",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-admission:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:trafalgarChristmasMarket:archive-hours:v1",
+      "candidateKey": "trafalgar-square-christmas",
+      "productionId": "trafalgarChristmasMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:trafalgarChristmasMarket:archive-hours:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-dates:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:winterByRiver:archive-dates:v1"
+      ],
+      "rationale": "Use final-day exception.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-hours-2027-01-01:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–22:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:winterByRiver:archive-hours-2027-01-01:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-hours-2027-01-03:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:winterByRiver:archive-hours-2027-01-03:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-venue:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "London Bridge City, riverside, London SE1",
+      "status": "selected",
+      "claimIds": [
+        "claim:winterByRiver:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-borough:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:winterByRiver:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-public:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:winterByRiver:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:winterByRiver:archive-admission:v1",
+      "candidateKey": "winter-by-the-river",
+      "productionId": "winterByRiver",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:winterByRiver:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-dates:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-02"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-dates:v1"
+      ],
+      "rationale": "Stalls hours, not bar hours; Jan1 and Jan3 closed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-hours-2027-01-02:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–22:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-hours-2027-01-02:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-venue:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Queen's Walk under Hungerford Bridge, London SE1",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-borough:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-public:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterMarket:archive-admission:v1",
+      "candidateKey": "southbank-winter",
+      "productionId": "southbankWinterMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-02"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankWinterMarket:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-dates:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-dates:v1"
+      ],
+      "rationale": "Programme envelope; individual artwork availability varies, not guarantee every installation operates each day.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-venue:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Riverside Terrace Level 2",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-borough:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-public:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Free, no ticket",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-admission:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankWinterLight:archive-hours:v1",
+      "candidateKey": "southbank-winter-light",
+      "productionId": "southbankWinterLight",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01",
+          "2027-01-02",
+          "2027-01-03",
+          "2027-01-04",
+          "2027-01-05",
+          "2027-01-06",
+          "2027-01-07",
+          "2027-01-08",
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankWinterLight:archive-hours:v1"
+      ],
+      "rationale": "No precise lighting hours; terrace opening is not lighting timetable.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-dates:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-dates:v1"
+      ],
+      "rationale": "Free visitor registration; event-specific hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-hours-2027-01-31:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–19:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-hours-2027-01-31:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-venue:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "The Savoy, Strand WC2R 0BP",
+      "status": "selected",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-public:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Wedding exhibition visitors; registration",
+      "status": "selected",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-admission:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0,
+        "registration": true
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:asianaBridalShow:archive-borough:v1",
+      "candidateKey": "asiana-bridal-show-london",
+      "productionId": "asianaBridalShow",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:asianaBridalShow:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-dates:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-01"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:londonParade:archive-dates:v1"
+      ],
+      "rationale": "Public parade, route timing page restricted; no invented end time.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-hours:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "From 13:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:londonParade:archive-hours:v1"
+      ],
+      "rationale": "Start only; no invented end time.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-venue:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonParade:archive-venue:v1"
+      ],
+      "rationale": "Exact route unavailable in archive; broad central London location retained in catalogue.",
+      "nextReview": "Review target-year visitor venue.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-public:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonParade:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-admission:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonParade:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:londonParade:archive-borough:v1",
+      "candidateKey": "london-parade",
+      "productionId": "londonParade",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-01"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:londonParade:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
