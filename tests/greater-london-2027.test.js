@@ -19,6 +19,8 @@ const datesBetween = (first, last) => {
 // every individually announced 2027 date, so an accidental omission or extra
 // date in calendar.js fails the test rather than merely changing a total.
 const expectedDatesByEventId = {
+  flowers: ["2027-02-07","2027-03-07","2027-04-04","2027-05-02","2027-06-06","2027-07-04","2027-08-01","2027-09-05","2027-10-03","2027-11-07","2027-12-05"],
+  carBoot: ["2027-02-07","2027-03-07","2027-04-04"],
   wowLondonFestival: ["2027-03-05","2027-03-06","2027-03-07"],
   southbankUnlimited: ["2027-03-17","2027-03-18","2027-03-19","2027-03-20","2027-03-21"],
   dulwichFestivalOpenHouse: ["2027-05-08","2027-05-09","2027-05-15","2027-05-16"],
@@ -204,7 +206,7 @@ describe("Greater London 2027 individually announced events", () => {
       .map(event => `${event.date}|${event.eventId}`)
       .sort();
 
-    expect(calendarData.individualEvents).toHaveLength(521);
+    expect(calendarData.individualEvents).toHaveLength(535);
     expect(actualPairs).toEqual(expectedPairs);
   });
 
@@ -235,7 +237,7 @@ describe("Greater London 2027 individually announced events", () => {
       const entry = eventCatalog[eventId];
 
       expect(entry).toBeDefined();
-      expect(entry.area).toBe("london");
+      expect(entry.area).toBe(["flowers", "carBoot"].includes(eventId) ? "chiswick" : "london");
       expect(entry.name).toEqual(expect.any(String));
       expect(entry.category).toBeDefined();
       expect(allowedCategories.has(entry.category)).toBe(true);
@@ -257,7 +259,7 @@ describe("Greater London 2027 individually announced events", () => {
       expect(matches).toHaveLength(1);
       expect(matches[0]).toMatchObject({
         name: expectedName,
-        area: "london",
+        area: ["flowers", "carBoot"].includes(scheduledEvent.eventId) ? "chiswick" : "london",
         category: defaults.category,
         class: defaults.class,
         location: expectedLocation,
