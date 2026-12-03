@@ -2,6 +2,7 @@
 // patterns are distinct; normal patterns are not confirmed individual openings.
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
+  {"date":"2027-02-13","eventId":"londonBookshopCrawlSwap"},
   {
     "date": "2027-03-05",
     "eventId": "spitalfieldsArtsMarket"
