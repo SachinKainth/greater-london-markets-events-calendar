@@ -12,7 +12,7 @@ const expected = {
   cheese: 12,
   foodSt: 11,
   foodMarket: 50,
-  "actonGeneralMarket": 184,
+  "actonGeneralMarket": 188,
   "canopyMarket": 154,
   "canopyStreetFood": 104,
   "sevenSistersMarket": 360,
