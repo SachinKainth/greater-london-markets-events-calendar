@@ -1,0 +1,4 @@
+/** @jest-environment node */
+import {readEvidenceDatabase} from "../scripts/evidence/database.js";
+const db=readEvidenceDatabase(process.cwd());
+test.each([{"batch":"collect-and-art-public-access-recheck","records":10,"statements":24},{"batch":"collect-future-icons-integration","records":18,"statements":36},{"batch":"community-cultural-festivals","records":16,"statements":68}])("batch 02 $batch review covers all original records",({batch,records,statements})=>{const m=db.manifests.find(m=>m.archive.path.includes("2027-"+batch+"-"));const raw=m.claims.filter(c=>c.field.startsWith("unclassified"));const reviewed=db.historicalReviews.filter(r=>raw.some(c=>c.id===r.legacyClaimId));expect(raw).toHaveLength(records);expect(reviewed).toHaveLength(records);expect(reviewed.flatMap(r=>r.statements)).toHaveLength(statements);expect(reviewed.every(r=>r.statements.every(s=>s.disposition==="historical-statement-not-recertified"))).toBe(true);});
