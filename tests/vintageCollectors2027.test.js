@@ -120,6 +120,6 @@ describe("verified vintage and collectors programmes", () => {
     expect([...calendarData.monthlyEvents,...calendarData.weeklyEvents].some(e=>ids.has(e.eventId))).toBe(false);
   });
   test("held January sessions not added",()=>{
-    expect(calendarData.individualEvents.some(e=>/ceilidh|elephantPassage|brentfordProject/i.test(e.eventId))).toBe(false);
+    expect(calendarData.individualEvents.some(e=>/ceilidh|elephantPassage/i.test(e.eventId))).toBe(false);
   });
 });

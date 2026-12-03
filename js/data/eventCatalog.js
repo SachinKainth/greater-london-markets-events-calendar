@@ -6,6 +6,8 @@
 // year's schedule using an "overrides" object. The event engine also supports
 // overriding appendDateToLink when that year's URL format differs.
 export const eventCatalog = {
+  bostonManorFarmers: {"name":"Boston Manor Farmers Market","location":"Walled Garden, Boston Manor Park, Brentford TW8 9JX","time":"09:30–14:30","area":"london","category":"markets","class":"markets","link":"https://www.goodapples.london/markets"},
+  brentfordProjectMarket: {"name":"The Brentford Project Market","location":"Bradshaw Yard and Workhouse Dock, The Brentford Project, Brentford","time":"09:30–15:00","area":"london","category":"markets","class":"markets","link":"https://www.goodapples.london/markets"},
   giantLondonFlea: {"name":"The Giant London Flea","location":"Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ","time":"10:00–17:00","area":"london","category":"markets","class":"markets","link":"https://hackneyfleamarket.com/"},
   chaltonStreetMarket: {"name":"Chalton Street Market","location":"Chalton Street, London NW1 1JH","area":"london","category":"markets","class":"markets","link":"https://www.camden.gov.uk/markets-in-camden"},
   collectFair: {"name":"Collect contemporary craft fair","location":"Somerset House, Strand, London WC2R 1LA","area":"london","category":"fairs","class":"fair","link":"https://www.craftscouncil.org.uk/collect-fair/book-tickets"},

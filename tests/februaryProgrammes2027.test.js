@@ -33,6 +33,6 @@ describe("verified February programmes",()=>{
     expect(find("2027-02-14","Kew Orchids After Hours (18+)")).toBeUndefined();
   });
   test("held programmes do not leak into dated data",()=>{
-    expect(calendarData.individualEvents.some(e=>/guildhallPancake|bostonManorFarmers|imagineSouthbank|londonBookshopCrawl/i.test(e.eventId))).toBe(false);
+    expect(calendarData.individualEvents.some(e=>/guildhallPancake|imagineSouthbank|londonBookshopCrawl/i.test(e.eventId))).toBe(false);
   });
 });

@@ -425,7 +425,7 @@ describe("getEventsForDate", () => {
     expect(get("2027-06-23").find(event => event.name === "The Treasure House Fair — Preview Day").time).toBe("11:00–21:00");
     expect(get("2027-09-26").some(event => event.name === "British Art Fair")).toBe(true);
     expect(get("2027-11-07").some(event => event.name === "Spirit of Christmas Fair")).toBe(true);
-    expect(get("2027-11-27").find(event => event.name === "Local Makers Market").time).toBeUndefined();
+    expect(get("2027-11-27").find(event => event.name === "Local Makers Market").time).toBe("11:00–16:00");
   });
 
   test("does not return an annual package's events for another year", () => {
