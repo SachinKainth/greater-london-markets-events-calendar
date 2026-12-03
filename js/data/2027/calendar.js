@@ -2114,7 +2114,11 @@ const individualEvents = [
   },
   {
     "date": "2027-05-29",
-    "eventId": "foodiesFestival"
+    "eventId": "foodiesFestival",
+    "overrides": {
+      "time": "11:00–21:00",
+      "link": "https://foodiesfestival.com/events/syon-park-london-2/"
+    }
   },
   {
     "date": "2027-05-29",
@@ -2136,11 +2140,19 @@ const individualEvents = [
   },
   {
     "date": "2027-05-30",
-    "eventId": "kensingtonAntiques"
+    "eventId": "kensingtonAntiques",
+    "overrides": {
+      "time": "10:00–15:00",
+      "link": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/"
+    }
   },
   {
     "date": "2027-05-30",
-    "eventId": "foodiesFestival"
+    "eventId": "foodiesFestival",
+    "overrides": {
+      "time": "11:00–21:00",
+      "link": "https://foodiesfestival.com/events/syon-park-london-2/"
+    }
   },
   {
     "date": "2027-05-30",
@@ -2155,7 +2167,11 @@ const individualEvents = [
   },
   {
     "date": "2027-05-31",
-    "eventId": "foodiesFestival"
+    "eventId": "foodiesFestival",
+    "overrides": {
+      "time": "11:00–20:00",
+      "link": "https://foodiesfestival.com/events/syon-park-london-2/"
+    }
   },
   {
     "date": "2027-05-31",
