@@ -1,0 +1,1588 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-civic-and-late-recoveries",
+  "sources": [
+    {
+      "id": "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "url": "https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "publisher": "Livery Committee",
+      "type": "official livery calendar",
+      "authority": null
+    },
+    {
+      "id": "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+      "url": "https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+      "publisher": "OneCity",
+      "type": "City visitor guide",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "publisher": "London Travel Geek",
+      "type": "secondary",
+      "authority": null
+    },
+    {
+      "id": "source:https://liverycompanies.info/livery-committee/pancake-races.html",
+      "url": "https://liverycompanies.info/livery-committee/pancake-races.html",
+      "publisher": "Livery Companies",
+      "type": "livery guide",
+      "authority": null
+    },
+    {
+      "id": "source:https://festival.games.london/schedule",
+      "url": "https://festival.games.london/schedule",
+      "publisher": "Games London",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://festival.games.london/official-selection/registration/introduction",
+      "url": "https://festival.games.london/official-selection/registration/introduction",
+      "publisher": "Games London",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://festival.games.london/new-game-plus",
+      "url": "https://festival.games.london/new-game-plus",
+      "publisher": "Games London",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.businessdesigncentre.co.uk/contact-us/",
+      "url": "https://www.businessdesigncentre.co.uk/contact-us/",
+      "publisher": "Business Design Centre",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.businessdesigncentre.co.uk/event/the-london-games-festival/",
+      "url": "https://www.businessdesigncentre.co.uk/event/the-london-games-festival/",
+      "publisher": "Business Design Centre",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://tickets.games.london/",
+      "url": "https://tickets.games.london/",
+      "publisher": "Games London",
+      "type": "organiser ticket site",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.gamespress.com/LONDON-GAMES-FESTIVAL-LOCKS-DATES-AND-NEW-VENUE-FOR-2027",
+      "url": "https://www.gamespress.com/LONDON-GAMES-FESTIVAL-LOCKS-DATES-AND-NEW-VENUE-FOR-2027",
+      "publisher": "Games London via Games Press",
+      "type": "organiser press release",
+      "authority": null
+    },
+    {
+      "id": "source:https://festival.games.london/",
+      "url": "https://festival.games.london/",
+      "publisher": "London Games Festival",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "publisher": null,
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://whatsgoingon.london/events/s/38fc4a11",
+      "url": "https://whatsgoingon.london/events/s/38fc4a11",
+      "publisher": null,
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+      "url": "https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+      "publisher": null,
+      "type": null,
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:guildhallPancakeRaces",
+      "name": "Worshipful Company of Poulters"
+    },
+    {
+      "id": "org:newGamePlus",
+      "name": "Games London"
+    },
+    {
+      "id": "org:loanhoodBarkingClothesSwap",
+      "name": "LOANHOOD"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:guildhallPancakeRaces",
+      "name": null,
+      "address": "Guildhall Yard EC2V 5AE",
+      "borough": null
+    },
+    {
+      "id": "venue:newGamePlus",
+      "name": null,
+      "address": "Business Design Centre mezzanine, 52 Upper Street N1 0QH",
+      "borough": null
+    },
+    {
+      "id": "venue:loanhoodBarkingClothesSwap",
+      "name": null,
+      "address": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "venueId": "venue:guildhallPancakeRaces",
+      "organiserId": "org:guildhallPancakeRaces"
+    },
+    {
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "venueId": "venue:newGamePlus",
+      "organiserId": "org:newGamePlus"
+    },
+    {
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "venueId": "venue:loanhoodBarkingClothesSwap",
+      "organiserId": "org:loanhoodBarkingClothesSwap"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:guildhallPancakeRaces:archive-dates:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "9 Feb 2027, 10–17 calendar envelope; charitable race organised by Worshipful Company of Poulters; updated 13 September 2026. Does not specify spectator opening or race start.",
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window."
+      ],
+      "normalizedValue": [
+        "2027-02-09"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-venue:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window."
+      ],
+      "normalizedValue": "Guildhall Yard EC2V 5AE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-committee-window:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "committee-event-envelope",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "9 Feb 2027, 10–17 calendar envelope; charitable race organised by Worshipful Company of Poulters; updated 13 September 2026. Does not specify spectator opening or race start."
+      ],
+      "normalizedValue": "10:00–17:00",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-hours:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window."
+      ],
+      "normalizedValue": "From 12:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-public:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window."
+      ],
+      "normalizedValue": "Spectators welcome",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-secondary-free:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "9 Feb 2027, free to watch, noon start; attributes spectator claim to OneCity. Not independent of OneCity; price remains unknown in production."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-admission:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "9 Feb 2027, 10–17 calendar envelope; charitable race organised by Worshipful Company of Poulters; updated 13 September 2026. Does not specify spectator opening or race start.",
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window.",
+        "9 Feb 2027, free to watch, noon start; attributes spectator claim to OneCity. Not independent of OneCity; price remains unknown in production.",
+        "Indexed date 9 Feb 2027; no new public access details."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://liverycompanies.info/livery-committee/pancake-races.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:guildhallPancakeRaces:archive-borough:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "9 Feb 2027, 10–17 calendar envelope; charitable race organised by Worshipful Company of Poulters; updated 13 September 2026. Does not specify spectator opening or race start.",
+        "9 Feb 2027, Guildhall Yard EC2V 5AE; explicit spectator access; races due to start at noon. No end time or admission price given. Prefer spectator-specific time to broader committee event window.",
+        "9 Feb 2027, free to watch, noon start; attributes spectator claim to OneCity. Not independent of OneCity; price remains unknown in production.",
+        "Indexed date 9 Feb 2027; no new public access details."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/4",
+          "sourceIds": [
+            "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/5",
+          "sourceIds": [
+            "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/6",
+          "sourceIds": [
+            "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/7",
+          "sourceIds": [
+            "source:https://liverycompanies.info/livery-committee/pancake-races.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-dates:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "16–17 Apr 2027 New Game Plus 10–18 at Business Design Centre mezzanine. Additional programme pending.",
+        "Public-facing expo explicitly Fri 16 to Sat 17 Apr 2027. Exhibitor accreditation fee not visitor admission.",
+        "Two-day visitor-facing playable games showcase; 2027 lineup forthcoming."
+      ],
+      "normalizedValue": [
+        "2027-04-16",
+        "2027-04-17"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/schedule"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://festival.games.london/official-selection/registration/introduction"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://festival.games.london/new-game-plus"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-venue:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "16–17 Apr 2027 New Game Plus 10–18 at Business Design Centre mezzanine. Additional programme pending.",
+        "52 Upper Street, London N1 0QH."
+      ],
+      "normalizedValue": "Business Design Centre mezzanine, 52 Upper Street N1 0QH",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/schedule"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-venue-hours:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Public event 16–17 Apr 2027, 09–17; conflicts with event-specific organiser hours 10–18."
+      ],
+      "normalizedValue": "09:00–17:00",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/the-london-games-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-hours:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "16–17 Apr 2027 New Game Plus 10–18 at Business Design Centre mezzanine. Additional programme pending."
+      ],
+      "normalizedValue": "10:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/schedule"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-public:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Public-facing expo explicitly Fri 16 to Sat 17 Apr 2027. Exhibitor accreditation fee not visitor admission.",
+        "Two-day visitor-facing playable games showcase; 2027 lineup forthcoming."
+      ],
+      "normalizedValue": "Public-facing playable games showcase",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://festival.games.london/official-selection/registration/introduction"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://festival.games.london/new-game-plus"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-admission:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "16–17 Apr 2027 New Game Plus 10–18 at Business Design Centre mezzanine. Additional programme pending.",
+        "Public-facing expo explicitly Fri 16 to Sat 17 Apr 2027. Exhibitor accreditation fee not visitor admission.",
+        "Two-day visitor-facing playable games showcase; 2027 lineup forthcoming.",
+        "Public event 16–17 Apr 2027, 09–17; conflicts with event-specific organiser hours 10–18.",
+        "52 Upper Street, London N1 0QH.",
+        "Thursday 16 and Friday 17 April (weekday labels match 2026, not 2027), sold out, 10–18; do not infer 2027 ticket availability or price.",
+        "Announces V&A Friday Late on 16 Apr 2027, Ensemble expected at various sites; retain as programme leads pending precise visitor details."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/schedule"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://festival.games.london/official-selection/registration/introduction"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://festival.games.london/new-game-plus"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/the-london-games-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://tickets.games.london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://www.gamespress.com/LONDON-GAMES-FESTIVAL-LOCKS-DATES-AND-NEW-VENUE-FOR-2027"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-borough:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "16–17 Apr 2027 New Game Plus 10–18 at Business Design Centre mezzanine. Additional programme pending.",
+        "Public-facing expo explicitly Fri 16 to Sat 17 Apr 2027. Exhibitor accreditation fee not visitor admission.",
+        "Two-day visitor-facing playable games showcase; 2027 lineup forthcoming.",
+        "Public event 16–17 Apr 2027, 09–17; conflicts with event-specific organiser hours 10–18.",
+        "52 Upper Street, London N1 0QH.",
+        "Thursday 16 and Friday 17 April (weekday labels match 2026, not 2027), sold out, 10–18; do not infer 2027 ticket availability or price.",
+        "Announces V&A Friday Late on 16 Apr 2027, Ensemble expected at various sites; retain as programme leads pending precise visitor details."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/schedule"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceIds": [
+            "source:https://festival.games.london/official-selection/registration/introduction"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceIds": [
+            "source:https://festival.games.london/new-game-plus"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/11",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/event/the-london-games-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceIds": [
+            "source:https://www.businessdesigncentre.co.uk/contact-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://tickets.games.london/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/14",
+          "sourceIds": [
+            "source:https://www.gamespress.com/LONDON-GAMES-FESTIVAL-LOCKS-DATES-AND-NEW-VENUE-FOR-2027"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-stale-tickets:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "Thursday 16 and Friday 17 April (weekday labels match 2026, not 2027), sold out, 10–18; do not infer 2027 ticket availability or price."
+      ],
+      "normalizedValue": "Ticket weekdays match 2026, not 2027; sold-out wording not transferred",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceIds": [
+            "source:https://tickets.games.london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:newGamePlus:archive-programme-envelope:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "parent-festival",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        {
+          "programmeDates": "12–19 April 2027",
+          "note": "Includes industry-only finance market, showcases and community-led events; participant applications open. No verified day-level public event schedule."
+        }
+      ],
+      "normalizedValue": {
+        "from": "2027-04-12",
+        "through": "2027-04-19"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/8",
+          "sourceIds": [
+            "source:https://festival.games.london/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-dates:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": [
+        "2027-01-09"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-venue:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-hours:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": {
+        "event": "11:30–15:30",
+        "dropOff": "11:30–15:00",
+        "swap": "12:00–15:30"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-public:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-admission:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-borough:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-aggregator-disagreement:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        "9 Jan 2027, 11:30–15:30; outbound ticket link 35. Aggregator free label and Town Quay address not adopted."
+      ],
+      "normalizedValue": "Aggregator free label and Town Quay address not adopted",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://whatsgoingon.london/events/s/38fc4a11"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:loanhoodBarkingClothesSwap:archive-partner-access:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Direct access failed; no partner confirmation claimed."
+      ],
+      "normalizedValue": "Partner page access failed",
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/3",
+          "sourceIds": [
+            "source:https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:guildhallPancakeRaces:archive-dates:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-09"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-dates:v1"
+      ],
+      "rationale": "Historical explicit date set; no fresh source verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:guildhallPancakeRaces:archive-venue:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Guildhall Yard EC2V 5AE",
+      "status": "selected",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:guildhallPancakeRaces:archive-hours:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "From 12:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-hours:v1",
+        "claim:guildhallPancakeRaces:archive-committee-window:v1"
+      ],
+      "rationale": "Spectator-specific race start; no assumed finish.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:guildhallPancakeRaces:archive-public:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Spectators welcome",
+      "status": "selected",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:guildhallPancakeRaces:archive-admission:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-admission:v1"
+      ],
+      "rationale": "Secondary free claim not independently confirmed.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:guildhallPancakeRaces:archive-borough:v1",
+      "candidateKey": "guildhall-pancake-races",
+      "productionId": "guildhallPancakeRaces",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-09"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:guildhallPancakeRaces:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-dates:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-04-16",
+        "2027-04-17"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:newGamePlus:archive-dates:v1"
+      ],
+      "rationale": "Two visitor-facing expo dates, not full festival.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-venue:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Business Design Centre mezzanine, 52 Upper Street N1 0QH",
+      "status": "selected",
+      "claimIds": [
+        "claim:newGamePlus:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-hours:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:newGamePlus:archive-hours:v1",
+        "claim:newGamePlus:archive-venue-hours:v1"
+      ],
+      "rationale": "Prefer event-specific organiser hours.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-public:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public-facing playable games showcase",
+      "status": "selected",
+      "claimIds": [
+        "claim:newGamePlus:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-admission:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:newGamePlus:archive-admission:v1"
+      ],
+      "rationale": "Exhibitor accreditation fee not visitor tariff; stale weekday labels do not establish ticket status.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:newGamePlus:archive-borough:v1",
+      "candidateKey": "london-games-festival",
+      "productionId": "newGamePlus",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:newGamePlus:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-dates:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-09"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-dates:v1"
+      ],
+      "rationale": "Direct organiser ticket recovered via aggregator outbound link; date controls over stale Halloween text.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-venue:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "status": "selected",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-hours:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "event": "11:30–15:30",
+        "dropOff": "11:30–15:00",
+        "swap": "12:00–15:30"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-public:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-public:v1"
+      ],
+      "rationale": "Detailed eligibility not recorded in this later summary.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-admission:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:loanhoodBarkingClothesSwap:archive-borough:v1",
+      "candidateKey": "loanhood-barking",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:loanhoodBarkingClothesSwap:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

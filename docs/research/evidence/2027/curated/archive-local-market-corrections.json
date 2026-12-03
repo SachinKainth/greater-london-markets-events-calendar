@@ -1,0 +1,2175 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-local-market-corrections",
+  "sources": [
+    {
+      "id": "source:https://www.goodapples.london/markets",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goodapples.london/about-the-walled-garden",
+      "url": "https://www.goodapples.london/about-the-walled-garden",
+      "publisher": "Good Apples",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://www.goodapples.london/hire",
+      "url": "https://www.goodapples.london/hire",
+      "publisher": "Good Apples",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://chiswickflowermarket.com/calendar/",
+      "url": "https://chiswickflowermarket.com/calendar/",
+      "publisher": "Chiswick Flower Market",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/",
+      "url": "https://chiswickflowermarket.com/frequently-asked-questions-visitors/",
+      "publisher": "Chiswick Flower Market",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "publisher": "Hall Place & Gardens",
+      "type": "venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "publisher": "Hall Place & Gardens",
+      "type": "venue",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:bostonManorFarmers",
+      "name": "Good Apples"
+    },
+    {
+      "id": "org:brentfordProjectMarket",
+      "name": "Good Apples"
+    },
+    {
+      "id": "org:flowers",
+      "name": "Chiswick Flower Market"
+    },
+    {
+      "id": "org:hallPlaceFarmers",
+      "name": "Hall Place & Gardens"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:bostonManorFarmers",
+      "name": null,
+      "address": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+      "borough": null
+    },
+    {
+      "id": "venue:brentfordProjectMarket",
+      "name": null,
+      "address": "Bradshaw Yard, Brentford Project",
+      "borough": null
+    },
+    {
+      "id": "venue:flowers",
+      "name": null,
+      "address": "Old Market Place, Chiswick High Road W4 2DR",
+      "borough": null
+    },
+    {
+      "id": "venue:hallPlaceFarmers",
+      "name": null,
+      "address": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "venueId": "venue:bostonManorFarmers",
+      "organiserId": "org:bostonManorFarmers"
+    },
+    {
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "venueId": "venue:brentfordProjectMarket",
+      "organiserId": "org:brentfordProjectMarket"
+    },
+    {
+      "candidateKey": null,
+      "productionId": "flowers",
+      "venueId": "venue:flowers",
+      "organiserId": "org:flowers"
+    },
+    {
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "venueId": "venue:hallPlaceFarmers",
+      "organiserId": "org:hallPlaceFarmers"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:bostonManorFarmers:archive-dates:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": [
+        "2027-03-06",
+        "2027-04-03",
+        "2027-05-01",
+        "2027-06-05",
+        "2027-07-03"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-venue:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated.",
+        "Walled Garden farmers market first Saturday, 09:30–14:30, free public access.",
+        "Boston Manor Park, Brentford TW8 9JX."
+      ],
+      "normalizedValue": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.goodapples.london/about-the-walled-garden"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.goodapples.london/hire"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-hours:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated.",
+        "Walled Garden farmers market first Saturday, 09:30–14:30, free public access."
+      ],
+      "normalizedValue": "09:30–14:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.goodapples.london/about-the-walled-garden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-public:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Walled Garden farmers market first Saturday, 09:30–14:30, free public access."
+      ],
+      "normalizedValue": "Free public access",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.goodapples.london/about-the-walled-garden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-admission:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Walled Garden farmers market first Saturday, 09:30–14:30, free public access."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.goodapples.london/about-the-walled-garden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-borough:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated.",
+        "Walled Garden farmers market first Saturday, 09:30–14:30, free public access.",
+        "Boston Manor Park, Brentford TW8 9JX."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.goodapples.london/about-the-walled-garden"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://www.goodapples.london/hire"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:bostonManorFarmers:archive-retrieval:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "sourceAccess",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": "Direct page zero readable lines; indexed organiser full text only",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-dates:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": [
+        "2027-02-27",
+        "2027-03-13",
+        "2027-03-27",
+        "2027-04-10",
+        "2027-04-24",
+        "2027-05-08",
+        "2027-05-22",
+        "2027-06-12",
+        "2027-06-26",
+        "2027-07-10",
+        "2027-07-24"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-venue:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": "Brentford Project Bradshaw Yard",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-hours:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": "09:30–15:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-public:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-admission:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-borough:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:brentfordProjectMarket:archive-venue-qualification:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Boston Manor Walled Garden dates 6 Mar, 3 Apr, 1 May, 5 Jun, 3 Jul 2027, 09:30–14:30. Brentford Project Bradshaw Yard dates 27 Feb, 13/27 Mar, 10/24 Apr, 8/22 May, 12/26 Jun, 10/24 Jul 2027, 09:30–15:00; description includes Workhouse Dock. Both match frozen register; no later dates extrapolated."
+      ],
+      "normalizedValue": "Description also includes Workhouse Dock",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-six-workstream-recheck-two-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.goodapples.london/markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-dates:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30."
+      ],
+      "normalizedValue": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-venue:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": "Old Market Place, Chiswick High Road W4 2DR",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-hours-summer:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": "09:00–16:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-old-start:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "superseded-historical",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": "09:30 historical winter start",
+      "relation": "contradicts",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-hours-winter:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": "09:00–15:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-public:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-admission:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-borough:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+        "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:flowers:archive-january:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "specific-exception",
+        "dates": []
+      },
+      "field": "exceptions",
+      "rawValue": [
+        "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30."
+      ],
+      "normalizedValue": "No January edition",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://chiswickflowermarket.com/calendar/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-dates:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-venue:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-hours:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": "10:00–14:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-public:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": "Children accompanied by adults; dogs unsuitable",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-admission:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-borough:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": "Bexley",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:hallPlaceFarmers:archive-recurrence-conflict:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "recurrenceException",
+      "rawValue": [
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion.",
+        "| hall-place-farmers | hallPlaceFarmers | Bexley | Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ | https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/ ; https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/ |\n\n| Date | ID | Public hours | Admission | Evidence / disposition |\n|---|---|---|---|---|\n| 2027-01-10 | crookLogAntiques | 10:00–16:00 | On-day admission; price not stated | Haddon 2027 schedule and homepage; trade access from 09:00 not public opening |\n| 2027-03-07 | crookLogAntiques | Unknown | On-day admission; price not stated | Haddon 2027 schedule explicitly gives date and venue; no session-specific hours |\n| 2027-05-09 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-10-03 | crookLogAntiques | Unknown | On-day admission; price not stated | Same source, distinct published date |\n| 2027-01-03 | hallPlaceFarmers | 10:00–14:00 | Free | Council/venue event page gives date, hours, cost, venue and organiser |\n| 2027-02-07 | hallPlaceFarmers | 10:00–14:00 | Free | Separate council/venue dated event page |\n\nHall Place pages state children must be accompanied by adults and dogs are unsuitable. The December relocation note is not applied to 2027 dates. Only two explicitly dated sessions are added: general monthly descriptions differ on additional Saturday frequency, so no recurrence expansion."
+      ],
+      "normalizedValue": "General monthly descriptions differ on additional Saturday frequency; December relocation not applied",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/"
+          ],
+          "attribution": "historical-note"
+        },
+        {
+          "path": "docs/research/verification/2027-bexley-pilot-2026-12-01.md",
+          "lineStart": 8,
+          "lineEnd": 19,
+          "sourceIds": [
+            "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/"
+          ],
+          "attribution": "historical-note"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:bostonManorFarmers:archive-dates:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-06",
+        "2027-04-03",
+        "2027-05-01",
+        "2027-06-05",
+        "2027-07-03"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-dates:v1"
+      ],
+      "rationale": "Indexed organiser full text; direct open returned zero readable lines; no extrapolated dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bostonManorFarmers:archive-venue:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+      "status": "selected",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bostonManorFarmers:archive-hours:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:30–14:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bostonManorFarmers:archive-public:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Free public access",
+      "status": "selected",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bostonManorFarmers:archive-admission:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:bostonManorFarmers:archive-borough:v1",
+      "candidateKey": "boston-manor-farmers",
+      "productionId": "bostonManorFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06",
+          "2027-04-03",
+          "2027-05-01",
+          "2027-06-05",
+          "2027-07-03"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:bostonManorFarmers:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-dates:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-27",
+        "2027-03-13",
+        "2027-03-27",
+        "2027-04-10",
+        "2027-04-24",
+        "2027-05-08",
+        "2027-05-22",
+        "2027-06-12",
+        "2027-06-26",
+        "2027-07-10",
+        "2027-07-24"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-dates:v1"
+      ],
+      "rationale": "All 11 dates in archived indexed organiser text; direct open unavailable, no dates after July.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-venue:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Brentford Project Bradshaw Yard",
+      "status": "selected",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-hours:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:30–15:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-public:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-admission:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-admission:v1"
+      ],
+      "rationale": "Do not transfer Boston Manor free admission.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:brentfordProjectMarket:archive-borough:v1",
+      "candidateKey": "brentford-project-market",
+      "productionId": "brentfordProjectMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27",
+          "2027-03-13",
+          "2027-03-27",
+          "2027-04-10",
+          "2027-04-24",
+          "2027-05-08",
+          "2027-05-22",
+          "2027-06-12",
+          "2027-06-26",
+          "2027-07-10",
+          "2027-07-24"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:brentfordProjectMarket:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-dates:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:flowers:archive-dates:v1"
+      ],
+      "rationale": "All eleven dates explicitly listed; no January edition.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-venue:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Old Market Place, Chiswick High Road W4 2DR",
+      "status": "selected",
+      "claimIds": [
+        "claim:flowers:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-hours-summer:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:00–16:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:flowers:archive-hours-summer:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-hours-winter:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "09:00–15:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:flowers:archive-hours-winter:v1",
+        "claim:flowers:archive-old-start:v1"
+      ],
+      "rationale": "Calendar and FAQ agree on 09:00.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-public:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:flowers:archive-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-admission:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:flowers:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:flowers:archive-borough:v1",
+      "candidateKey": null,
+      "productionId": "flowers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04",
+          "2027-05-02",
+          "2027-06-06",
+          "2027-07-04",
+          "2027-08-01",
+          "2027-09-05",
+          "2027-10-03",
+          "2027-11-07",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:flowers:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-dates:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-dates:v1"
+      ],
+      "rationale": "Two dated venue listings in archival note only; do not extend recurrence.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-venue:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-hours:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–14:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-public:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Children accompanied by adults; dogs unsuitable",
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-admission:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "amountGBP": 0
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hallPlaceFarmers:archive-borough:v1",
+      "candidateKey": "hall-place-farmers",
+      "productionId": "hallPlaceFarmers",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": "Bexley",
+      "status": "selected",
+      "claimIds": [
+        "claim:hallPlaceFarmers:archive-borough:v1"
+      ],
+      "rationale": "Historical note records Bexley, not independently rechecked.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

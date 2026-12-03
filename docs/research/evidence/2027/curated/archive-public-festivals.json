@@ -1,0 +1,1732 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical source field reconciliation; no fresh retrieval.",
+  "batch": "archive-public-festivals",
+  "sources": [
+    {
+      "id": "source:https://www.southbankcentre.co.uk/events/wow-london-festival/",
+      "url": "https://www.southbankcentre.co.uk/events/wow-london-festival/",
+      "publisher": "Southbank Centre",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/",
+      "url": "https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/",
+      "publisher": "WOW Foundation",
+      "type": "supporting observation",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/events/unlimited/",
+      "url": "https://www.southbankcentre.co.uk/events/unlimited/",
+      "publisher": "Southbank Centre",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/",
+      "url": "https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/",
+      "publisher": "Southbank Centre",
+      "type": "supporting observation",
+      "authority": null
+    },
+    {
+      "id": "source:https://dulwichfestival.co.uk/artists-open-house/",
+      "url": "https://dulwichfestival.co.uk/artists-open-house/",
+      "publisher": "Dulwich Festival",
+      "type": "organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:wowLondonFestival",
+      "name": "Southbank Centre / WOW Foundation"
+    },
+    {
+      "id": "org:southbankUnlimited",
+      "name": "Southbank Centre"
+    },
+    {
+      "id": "org:dulwichFestivalOpenHouse",
+      "name": "Dulwich Festival"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:wowLondonFestival",
+      "name": null,
+      "address": "Southbank Centre, London SE1",
+      "borough": null
+    },
+    {
+      "id": "venue:southbankUnlimited",
+      "name": null,
+      "address": "Southbank Centre, London SE1",
+      "borough": null
+    },
+    {
+      "id": "venue:dulwichFestivalOpenHouse",
+      "name": null,
+      "address": "Participating studios and venues in Dulwich and surrounding areas, London",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "venueId": "venue:wowLondonFestival",
+      "organiserId": "org:wowLondonFestival"
+    },
+    {
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "venueId": "venue:southbankUnlimited",
+      "organiserId": "org:southbankUnlimited"
+    },
+    {
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "venueId": "venue:dulwichFestivalOpenHouse",
+      "organiserId": "org:dulwichFestivalOpenHouse"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:wowLondonFestival:archive-dates:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        },
+        "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September."
+      ],
+      "normalizedValue": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wowLondonFestival:archive-venue:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        },
+        "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September."
+      ],
+      "normalizedValue": "Southbank Centre, London SE1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wowLondonFestival:archive-borough:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        },
+        "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wowLondonFestival:archive-public:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        },
+        "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September."
+      ],
+      "normalizedValue": "Public day passes; separate free and paid sessions",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wowLondonFestival:archive-admission:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        },
+        "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/17",
+          "sourceIds": [
+            "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:wowLondonFestival:archive-hours:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-05",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-06",
+              "time": "Day pass from 10:00; individual sessions vary"
+            },
+            {
+              "date": "2027-03-07",
+              "time": "Day pass from 10:00; individual sessions vary"
+            }
+          ],
+          "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+        }
+      ],
+      "normalizedValue": {
+        "dayPassFrom": "10:00",
+        "individualSessionsVary": true,
+        "closing": null
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/0",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/wow-london-festival/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-dates:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": [
+        "2027-03-17",
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-venue:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": "Southbank Centre, London SE1",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-borough:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-public:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": "Public workshops, exhibitions, screenings and performances; free and paid vary",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-admission:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:southbankUnlimited:archive-hours:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "location": "Southbank Centre, London SE1",
+          "sessions": [
+            {
+              "date": "2027-03-17",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-18",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-19",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-20",
+              "time": "Various sessions; check programme"
+            },
+            {
+              "date": "2027-03-21",
+              "time": "Various sessions; check programme"
+            }
+          ],
+          "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+        },
+        "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/1",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/events/unlimited/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/18",
+          "sourceIds": [
+            "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-dates:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-venue:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": "Participating studios and venues in Dulwich and surrounding areas, London",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-borough:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-public:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": "Public Artists' Open House; multi-venue",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-admission:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-hours:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": "11:00–18:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:dulwichFestivalOpenHouse:archive-parent:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "parent-festival",
+        "dates": []
+      },
+      "field": "programmeDates",
+      "rawValue": [
+        {
+          "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "sessions": [
+            {
+              "date": "2027-05-08",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-09",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-15",
+              "time": "11:00–18:00"
+            },
+            {
+              "date": "2027-05-16",
+              "time": "11:00–18:00"
+            }
+          ],
+          "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+        }
+      ],
+      "normalizedValue": {
+        "from": "2027-05-07",
+        "through": "2027-05-16"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+          "pointer": "/observations/2",
+          "sourceIds": [
+            "source:https://dulwichfestival.co.uk/artists-open-house/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:wowLondonFestival:archive-dates:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-dates:v1"
+      ],
+      "rationale": "Three public day passes, not blanket access to all sessions.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wowLondonFestival:archive-venue:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Southbank Centre, London SE1",
+      "status": "selected",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wowLondonFestival:archive-borough:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wowLondonFestival:archive-public:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public day passes; separate free and paid sessions",
+      "status": "selected",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wowLondonFestival:archive-admission:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wowLondonFestival:archive-hours:v1",
+      "candidateKey": "wow-london-festival",
+      "productionId": "wowLondonFestival",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": {
+        "dayPassFrom": "10:00",
+        "individualSessionsVary": true,
+        "closing": null
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:wowLondonFestival:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-dates:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-17",
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-dates:v1"
+      ],
+      "rationale": "Public activities corroborate every date; no uniform opening window.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-venue:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Southbank Centre, London SE1",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-borough:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-public:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public workshops, exhibitions, screenings and performances; free and paid vary",
+      "status": "selected",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-admission:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southbankUnlimited:archive-hours:v1",
+      "candidateKey": "southbank-unlimited",
+      "productionId": "southbankUnlimited",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-17",
+          "2027-03-18",
+          "2027-03-19",
+          "2027-03-20",
+          "2027-03-21"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southbankUnlimited:archive-hours:v1"
+      ],
+      "rationale": "Various sessions; no festival-wide hours.",
+      "nextReview": "Review target-year visitor hours.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-dates:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-dates:v1"
+      ],
+      "rationale": "Four explicit public Artists' Open House dates; no additional parent festival days.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-venue:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Participating studios and venues in Dulwich and surrounding areas, London",
+      "status": "selected",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-borough:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-public:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public Artists' Open House; multi-venue",
+      "status": "selected",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-admission:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:dulwichFestivalOpenHouse:archive-hours:v1",
+      "candidateKey": "dulwich-festival",
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08",
+          "2027-05-09",
+          "2027-05-15",
+          "2027-05-16"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–18:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:dulwichFestivalOpenHouse:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
