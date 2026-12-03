@@ -3475,6 +3475,26 @@ export const calendarData = {
   individualEvents,
   normalSchedules: [
   {
+    "eventId": "maidaHillMarket",
+    "days": {
+      "5": {
+        "opens": "08:00",
+        "closes": "18:00"
+      },
+      "6": {
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    },
+    "exclude": {
+      "dates": [
+        "2027-01-01",
+        "2027-03-26",
+        "2027-12-25"
+      ]
+    }
+  },
+  {
     "eventId": "barkingMarket",
     "days": {
       "1": {
