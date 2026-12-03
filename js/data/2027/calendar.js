@@ -3,6 +3,130 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-03-05",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-03-06",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-03-07",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-04-02",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-04-03",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-04-04",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-05-07",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-05-08",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-05-09",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-06-04",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-06-05",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-07-02",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-07-03",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-07-04",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-08-06",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-08-07",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-08-08",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-09-03",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-09-04",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-09-05",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-10-01",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-10-02",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-10-03",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-11-05",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-11-06",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-11-07",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-12-03",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-12-04",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-12-05",
+    "eventId": "spitalfieldsArtsMarket"
+  },
+  {
+    "date": "2027-02-09",
+    "eventId": "guildhallPancakeRaces"
+  },
+  {
     "date": "2027-01-01",
     "eventId": "kingstonChristmasMarket",
     "overrides": {
