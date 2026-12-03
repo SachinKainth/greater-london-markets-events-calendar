@@ -3,6 +3,34 @@
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
 const individualEvents = [
   {
+    "date": "2027-01-30",
+    "eventId": "vipRecordVictoria",
+    "overrides": {
+      "time": "10:00–16:30 (general admission from 12:00)",
+      "link": "https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse"
+    }
+  },
+  {
+    "date": "2027-04-10",
+    "eventId": "vipRecordVictoria"
+  },
+  {
+    "date": "2027-09-04",
+    "eventId": "vipRecordVictoria"
+  },
+  {
+    "date": "2027-11-27",
+    "eventId": "vipRecordVictoria"
+  },
+  {
+    "date": "2027-04-18",
+    "eventId": "vipRecordWembley"
+  },
+  {
+    "date": "2027-10-10",
+    "eventId": "vipRecordRussellSquare"
+  },
+  {
     "date": "2027-02-07",
     "eventId": "flowers",
     "overrides": {
@@ -1332,7 +1360,8 @@ const individualEvents = [
   },
   {
     "date": "2027-03-14",
-    "eventId": "vipRecordRussellSquare"
+    "eventId": "vipRecordRussellSquare",
+    "overrides": {"time":"09:00–15:30 (general admission from 11:00)","link":"https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766"}
   },
   {
     "date": "2027-03-14",
