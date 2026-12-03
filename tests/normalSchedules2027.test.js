@@ -369,7 +369,8 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,1),"Grays Antique Market").time).toBe("10:00–18:00");
     expect(find(date(2,6),"Grays Antique Market")).toBeUndefined();
     expect(find(date(2,7),"Lewisham Market").time).toBe("10:00–16:00");
-    expect(find(date(2,6),"Stepney City Farm Farmers' Market")).toBeUndefined();
+    expect(find(date(2,6),"Stepney City Farm Farmers' Market").time).toBe("10:00–15:00");
+    expect(find(date(2,7),"Stepney City Farm Farmers' Market")).toBeUndefined();
   });
   test("four boroughs: approximate hours, holiday exceptions and distinct markets", () => {
     const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
@@ -402,7 +403,8 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,6),"Shepherd's Bush Market").time).toBe("09:00–18:00");
     expect(find(date(2,7),"Rye Lane Market (indoor)").time).toBe("11:00–17:00");
     expect(find(date(2,1),"Wood Street Indoor Market")).toBeUndefined();
-    expect(find(date(2,6),"Stoke Newington Farmers' Market")).toBeUndefined();
+    expect(find(date(2,6),"Stoke Newington Farmers' Market").time).toBe("10:00–14:30");
+    expect(find(date(2,7),"Stoke Newington Farmers' Market")).toBeUndefined();
   });
   test("independent markets: distinct locations, variable hours and public admission", () => {
     const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
