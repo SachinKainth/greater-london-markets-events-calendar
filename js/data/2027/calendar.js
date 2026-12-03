@@ -1685,6 +1685,10 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-13",
+    "eventId": "photoLondon"
+  },
+  {
     "date": "2027-05-14",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1697,6 +1701,10 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–18:00"
     }
+  },
+  {
+    "date": "2027-05-14",
+    "eventId": "photoLondon"
   },
   {
     "date": "2027-05-15",
@@ -1721,6 +1729,18 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-05-15",
+    "eventId": "photoLondon"
+  },
+  {
+    "date": "2027-05-15",
+    "eventId": "crouchEndOpenStudios"
+  },
+  {
+    "date": "2027-05-15",
+    "eventId": "secondFloorDeptford"
+  },
+  {
     "date": "2027-05-16",
     "eventId": "decorativeFair",
     "overrides": {
@@ -1741,6 +1761,18 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–18:00"
     }
+  },
+  {
+    "date": "2027-05-16",
+    "eventId": "photoLondon"
+  },
+  {
+    "date": "2027-05-16",
+    "eventId": "crouchEndOpenStudios"
+  },
+  {
+    "date": "2027-05-16",
+    "eventId": "secondFloorDeptford"
   },
   {
     "date": "2027-05-20",
@@ -2167,16 +2199,36 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-21",
+    "eventId": "goldsmithsFair"
+  },
+  {
+    "date": "2027-09-22",
+    "eventId": "goldsmithsFair"
+  },
+  {
     "date": "2027-09-23",
     "eventId": "britishArtFair"
+  },
+  {
+    "date": "2027-09-23",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-09-24",
     "eventId": "britishArtFair"
   },
   {
+    "date": "2027-09-24",
+    "eventId": "goldsmithsFair"
+  },
+  {
     "date": "2027-09-25",
     "eventId": "britishArtFair"
+  },
+  {
+    "date": "2027-09-25",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-09-26",
@@ -2190,11 +2242,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-26",
+    "eventId": "goldsmithsFair"
+  },
+  {
     "date": "2027-09-28",
     "eventId": "decorativeFair",
     "overrides": {
       "name": "The Decorative Fair – Autumn"
     }
+  },
+  {
+    "date": "2027-09-28",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-09-29",
@@ -2204,11 +2264,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-09-29",
+    "eventId": "goldsmithsFair"
+  },
+  {
     "date": "2027-09-30",
     "eventId": "decorativeFair",
     "overrides": {
       "name": "The Decorative Fair – Autumn"
     }
+  },
+  {
+    "date": "2027-09-30",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-10-01",
@@ -2218,11 +2286,19 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-01",
+    "eventId": "goldsmithsFair"
+  },
+  {
     "date": "2027-10-02",
     "eventId": "decorativeFair",
     "overrides": {
       "name": "The Decorative Fair – Autumn"
     }
+  },
+  {
+    "date": "2027-10-02",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-10-03",
@@ -2245,6 +2321,10 @@ const individualEvents = [
     "overrides": {
       "time": "11:00–17:00"
     }
+  },
+  {
+    "date": "2027-10-03",
+    "eventId": "goldsmithsFair"
   },
   {
     "date": "2027-10-10",
@@ -2323,6 +2403,14 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-20",
+    "eventId": "stampexInternational"
+  },
+  {
+    "date": "2027-10-21",
+    "eventId": "stampexInternational"
+  },
+  {
     "date": "2027-10-22",
     "eventId": "babyShowLondon",
     "overrides": {
@@ -2330,6 +2418,10 @@ const individualEvents = [
       "location": "Olympia London, Hammersmith Road, London W14 8UX",
       "link": "https://www.thebabyshow.co.uk/olympia"
     }
+  },
+  {
+    "date": "2027-10-22",
+    "eventId": "stampexInternational"
   },
   {
     "date": "2027-10-23",
@@ -2346,6 +2438,10 @@ const individualEvents = [
       "location": "Olympia London, Hammersmith Road, London W14 8UX",
       "link": "https://www.thebabyshow.co.uk/olympia"
     }
+  },
+  {
+    "date": "2027-10-23",
+    "eventId": "stampexInternational"
   },
   {
     "date": "2027-10-24",
@@ -2368,8 +2464,22 @@ const individualEvents = [
     }
   },
   {
+    "date": "2027-10-29",
+    "eventId": "chelseaRareBookFair",
+    "overrides": {
+      "time": "14:00–19:00"
+    }
+  },
+  {
     "date": "2027-10-30",
     "eventId": "ealingRecordFair"
+  },
+  {
+    "date": "2027-10-30",
+    "eventId": "chelseaRareBookFair",
+    "overrides": {
+      "time": "11:00–17:00"
+    }
   },
   {
     "date": "2027-10-31",
@@ -2425,6 +2535,18 @@ const individualEvents = [
       "time": "08:00–16:00",
       "link": "https://londonfilmconvention.co.uk/event/november-2027/"
     }
+  },
+  {
+    "date": "2027-11-11",
+    "eventId": "handmadeChelsea"
+  },
+  {
+    "date": "2027-11-12",
+    "eventId": "handmadeChelsea"
+  },
+  {
+    "date": "2027-11-13",
+    "eventId": "handmadeChelsea"
   },
   {
     "date": "2027-11-19",

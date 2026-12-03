@@ -403,5 +403,12 @@ export const eventCatalog = {
   barnesFair: {"name":"Barnes Fair","location":"Barnes Green, Barnes, London","category":"fairs","area":"london","class":"fair","link":"https://www.barnes-ca.org/barnes-fair-stallholder-applications"},
   hamFair: {"name":"Ham Fair","location":"Ham Common, Upper Ham Road, Richmond TW10 7JU","category":"fairs","area":"london","class":"fair","link":"https://hamandpetersham.com/ham-fair-homepage/"},
   danishFair: {"name":"Danish Fair","location":"St Katharine's, Danish Church, 4 St Katharines Precinct, London NW1 4HH","category":"fairs","area":"london","class":"fair","link":"https://www.danskekirke.org/en/cultural-house/danish-fair"},
-  richmondMayCraftFair: {"name":"Richmond May Fair / Craft Fair","location":"Richmond Green, Richmond TW9 1LX","category":"fairs","area":"london","class":"fair","link":"https://www.richmondcraftfair.co.uk/contact"}
+  richmondMayCraftFair: {"name":"Richmond May Fair / Craft Fair","location":"Richmond Green, Richmond TW9 1LX","category":"fairs","area":"london","class":"fair","link":"https://www.richmondcraftfair.co.uk/contact"},
+  photoLondon: {"name":"Photo London","location":"National Hall, Olympia, Hammersmith Road, London W14 8UX","category":"art-markets","area":"london","class":"art","link":"https://photolondon.org/"},
+  goldsmithsFair: {"name":"Goldsmiths' Fair","location":"Goldsmiths' Hall, City of London","category":"makers-artisan","area":"london","class":"makers","link":"https://www.goldsmithsfair.co.uk/"},
+  handmadeChelsea: {"name":"Handmade Chelsea","location":"Chelsea Old Town Hall, King's Road, London SW3 5EE","category":"makers-artisan","area":"london","class":"makers","link":"https://www.handmadeinbritain.co.uk/event/handmade-chelsea-the-contemporary-craft-and-design-fair/"},
+  crouchEndOpenStudios: {"name":"Crouch End Open Studios","location":"Multiple art trail venues, Crouch End, London","category":"art-markets","area":"london","class":"art","link":"https://crouchendopenstudios.org.uk/"},
+  secondFloorDeptford: {"name":"Second Floor Studios & Arts Deptford Open Studios","location":"Deptford Foundry and Deptford Foreshore, London","category":"art-markets","area":"london","class":"art","link":"https://www.secondfloor.co.uk/open-studios"},
+  chelseaRareBookFair: {"name":"Chelsea Rare Book Fair","location":"Chelsea Old Town Hall, King's Road, London SW3 5EE","category":"fairs","area":"london","class":"fair","link":"https://www.chelseabookfair.com/"},
+  stampexInternational: {"name":"Stampex International","location":"Business Design Centre, Islington, London","category":"fairs","area":"london","class":"fair","link":"https://www.stampexinternational.com/"}
 };
