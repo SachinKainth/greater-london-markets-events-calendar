@@ -1,0 +1,3306 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical archive field curation; no fresh source checks.",
+  "batch": "archive-vintage-collectors",
+  "sources": [
+    {
+      "id": "source:https://frockmevintagefair.squarespace.com/fair-dates",
+      "url": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "publisher": "Frock Me!",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://frockmevintagefair.squarespace.com/get-in-touch",
+      "url": "https://frockmevintagefair.squarespace.com/get-in-touch",
+      "publisher": "Frock Me!",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://cardmarketevents.com/event/london-3/",
+      "url": "https://cardmarketevents.com/event/london-3/",
+      "publisher": "Card Market Events",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://cardmarketevents.com/event/london-4/",
+      "url": "https://cardmarketevents.com/event/london-4/",
+      "publisher": "Card Market Events",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://hugglets.com/festivals/wbf27-2/",
+      "url": "https://hugglets.com/festivals/wbf27-2/",
+      "publisher": "Hugglets",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://independentceramicsmarket.com/",
+      "url": "https://independentceramicsmarket.com/",
+      "publisher": "Independent Ceramics Market",
+      "type": "organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator",
+      "publisher": "Independent Ceramics Market via Eventbrite",
+      "type": "organiser-ticketing",
+      "authority": null
+    },
+    {
+      "id": "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "publisher": "Independent Ceramics Market linked calendar",
+      "type": "organiser-authored-link",
+      "authority": null
+    },
+    {
+      "id": "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "publisher": "Independent Ceramics Market linked calendar",
+      "type": "organiser-authored-link",
+      "authority": null
+    },
+    {
+      "id": "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60",
+      "url": "https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60",
+      "publisher": "Independent Ceramics Market linked calendar",
+      "type": "organiser-authored-link",
+      "authority": null
+    },
+    {
+      "id": "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "url": "https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market",
+      "publisher": "Independent Ceramics Market linked calendar",
+      "type": "organiser-authored-link",
+      "authority": null
+    }
+  ],
+  "organisations": [
+    {
+      "id": "org:frockMeChelsea",
+      "name": "Frock Me! Vintage Fair"
+    },
+    {
+      "id": "org:frockMeKensington",
+      "name": "Frock Me! Vintage Fair"
+    },
+    {
+      "id": "org:frockMeVictoria",
+      "name": "Frock Me! Vintage Fair"
+    },
+    {
+      "id": "org:cardMarketLondon",
+      "name": "Card Market Events"
+    },
+    {
+      "id": "org:huggletsBearFest",
+      "name": "Hugglets"
+    },
+    {
+      "id": "org:independentCeramicsPeckham",
+      "name": "Independent Ceramics Market"
+    }
+  ],
+  "venues": [
+    {
+      "id": "venue:frockMeChelsea",
+      "name": null,
+      "address": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "borough": null
+    },
+    {
+      "id": "venue:frockMeKensington",
+      "name": null,
+      "address": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "borough": null
+    },
+    {
+      "id": "venue:frockMeVictoria",
+      "name": null,
+      "address": "Lindley Hall, Elverton Street, London SW1P 2PB",
+      "borough": null
+    },
+    {
+      "id": "venue:cardMarketLondon",
+      "name": null,
+      "address": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "borough": null
+    },
+    {
+      "id": "venue:huggletsBearFest",
+      "name": null,
+      "address": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "borough": null
+    },
+    {
+      "id": "venue:independentCeramicsPeckham",
+      "name": null,
+      "address": "Unit 8, Copeland Park, London SE15 3SN",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "venueId": "venue:frockMeChelsea",
+      "organiserId": "org:frockMeChelsea"
+    },
+    {
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "venueId": "venue:frockMeKensington",
+      "organiserId": "org:frockMeKensington"
+    },
+    {
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "venueId": "venue:frockMeVictoria",
+      "organiserId": "org:frockMeVictoria"
+    },
+    {
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "venueId": "venue:cardMarketLondon",
+      "organiserId": "org:cardMarketLondon"
+    },
+    {
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "venueId": "venue:huggletsBearFest",
+      "organiserId": "org:huggletsBearFest"
+    },
+    {
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "venueId": "venue:independentCeramicsPeckham",
+      "organiserId": "org:independentCeramicsPeckham"
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:frockMeChelsea:archive-dates:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-venue:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-hours:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "11:00–17:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-public:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "Public vintage fair; ticketed where published",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-admission:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-borough:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeChelsea:archive-parking:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Free parking is not free admission",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-dates:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": [
+        "2027-03-14"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-venue:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Kensington Town Hall, Hornton Street, W8 7NX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-hours:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "11:00–17:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-public:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "Public vintage fair; ticketed where published",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-admission:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-borough:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeKensington:archive-parking:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Free parking is not free admission",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-dates:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": [
+        "2027-06-06"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-venue:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "The Lindley Hall, Elverton Street, SW1P 2PB",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-hours:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "11:00–17:30",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-public:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": "Public vintage fair; ticketed where published",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-admission:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "chelsea": [
+            "2027-02-07",
+            "2027-04-11",
+            "2027-05-09"
+          ],
+          "kensington": [
+            "2027-03-14"
+          ],
+          "victoria": [
+            "2027-06-06"
+          ],
+          "hours": "11:00–17:30",
+          "eligibility": "Public vintage fairs; ticketed where published"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/0",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/fair-dates"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-borough:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:frockMeVictoria:archive-parking:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Free parking is not free admission",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-dates:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": [
+        "2027-02-21",
+        "2027-10-31"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-venue:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-hours:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": "10:00–16:00 (standard entry from 10:30)",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-public:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": "All ages; early admission 10:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-admission:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": {
+        "earlyGBP": 13,
+        "adultGBP": 10,
+        "childGBP": 6,
+        "familyGBP": 27
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:cardMarketLondon:archive-borough:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "date": "2027-02-21",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        },
+        {
+          "date": "2027-10-31",
+          "venue": "Royal National Hotel, 38–51 Bedford Way WC1H 0DG",
+          "hours": "10:00–16:00",
+          "standardEntry": "10:30",
+          "admissionGBP": {
+            "early": 13,
+            "adult": 10,
+            "child": 6,
+            "family": 27
+          },
+          "eligibility": "All ages"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/8",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-3/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/9",
+          "sourceIds": [
+            "source:https://cardmarketevents.com/event/london-4/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-dates:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": [
+        "2027-02-28"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-venue:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        },
+        {
+          "chelsea": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+          "kensington": "Kensington Town Hall, Hornton Street, W8 7NX",
+          "victoria": "The Lindley Hall, Elverton Street, SW1P 2PB"
+        }
+      ],
+      "normalizedValue": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/1",
+          "sourceIds": [
+            "source:https://frockmevintagefair.squarespace.com/get-in-touch"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-hours:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": "11:00–16:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-public:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": "Public ticket; BearFest and BLYTHE & friends share one ticket",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-restricted-hours:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": {
+        "member": "10:30",
+        "exhibitor": "08:30"
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-admission:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:huggletsBearFest:archive-borough:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "date": "2027-02-28",
+          "venue": "Kensington Town Hall, London",
+          "publicHours": "11:00–16:00",
+          "memberEntry": "10:30",
+          "exhibitorEntry": "08:30",
+          "admission": "Public tickets; member entry included; exact regular price not captured",
+          "sharedTicket": "BearFest and BLYTHE & friends share one ticket across two floors"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/10",
+          "sourceIds": [
+            "source:https://hugglets.com/festivals/wbf27-2/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-dates:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        },
+        {
+          "date": "2027-09-11",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-09-12",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-04",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-05",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        }
+      ],
+      "normalizedValue": [
+        "2027-02-14",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-venue:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        },
+        {
+          "date": "2027-09-11",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-09-12",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-04",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-05",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        }
+      ],
+      "normalizedValue": "Unit 8, Copeland Park, London SE15 3SN",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-hours:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        },
+        {
+          "date": "2027-09-11",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-09-12",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-04",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-05",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        }
+      ],
+      "normalizedValue": "11:00–17:00",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-public:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        }
+      ],
+      "normalizedValue": "Public ticket listing",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-later-public:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": [
+        {
+          "date": "2027-09-11",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-09-12",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-04",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-05",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-admission:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-borough:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "rawValue": [
+        {
+          "datesText": [
+            "Feb 14",
+            "Sept 11",
+            "Sept 12",
+            "Dec 4",
+            "Dec 5"
+          ],
+          "hours": "11:00–17:00",
+          "venue": "Peckham, London",
+          "olderEdition": "Dec 13, £2"
+        },
+        {
+          "date": "2027-02-14",
+          "hours": "11:00–17:00",
+          "venue": "Copeland Park, London",
+          "eligibility": "Public ticket listing"
+        }
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/2",
+          "sourceIds": [
+            "source:https://independentceramicsmarket.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/3",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/independent-ceramics-market-valentines-edition-tickets-1997327255588?aff=oddtdtcreator"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:independentCeramicsPeckham:archive-metadata:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "sourceQualification",
+      "rawValue": [
+        {
+          "date": "2027-09-11",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-09-12",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-04",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        },
+        {
+          "date": "2027-12-05",
+          "venue": "Unit 8, Copeland Park SE15 3SN",
+          "hoursLocal": "11:00–17:00"
+        }
+      ],
+      "normalizedValue": "Calendar parameters extracted on organiser page; destination login redirects and 429; September UTC converted to BST.",
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/4",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270911T100000Z%2F20270911T160000Z&details=Ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/5",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20270912T100000Z%2F20270912T160000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/6",
+          "sourceIds": [
+            "source:https://calendar.yahoo.com/?desc=ceramics+market&dur=false&et=20271204T170000Z&in_loc=Unit+8%2C+Copeland+Park.+SE15+3SN&st=20271204T110000Z&title=Independent+Ceramics+Market&v=60"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-vintage-collectors-evidence-2026-12-01.json",
+          "pointer": "/sourceObservations/7",
+          "sourceIds": [
+            "source:https://calendar.google.com/calendar/render?action=TEMPLATE&dates=20271205T110000Z%2F20271205T170000Z&details=ceramics+market&location=Unit+8%2C+Copeland+Park.+SE15+3SN&text=Independent+Ceramics+Market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:frockMeChelsea:archive-dates:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-dates:v1"
+      ],
+      "rationale": "Historical selected date set; no fresh verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeChelsea:archive-venue:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Chelsea Old Town Hall, King's Road, SW3 5EE",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeChelsea:archive-hours:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeChelsea:archive-public:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public vintage fair; ticketed where published",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeChelsea:archive-admission:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeChelsea:archive-borough:v1",
+      "candidateKey": "frock-me-chelsea",
+      "productionId": "frockMeChelsea",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-04-11",
+          "2027-05-09"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeChelsea:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-dates:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-03-14"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeKensington:archive-dates:v1"
+      ],
+      "rationale": "Historical selected date set; no fresh verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-venue:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Kensington Town Hall, Hornton Street, W8 7NX",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeKensington:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-hours:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeKensington:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-public:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public vintage fair; ticketed where published",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeKensington:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-admission:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeKensington:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeKensington:archive-borough:v1",
+      "candidateKey": "frock-me-kensington",
+      "productionId": "frockMeKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeKensington:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-dates:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-06-06"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-dates:v1"
+      ],
+      "rationale": "Historical selected date set; no fresh verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-venue:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "The Lindley Hall, Elverton Street, SW1P 2PB",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-hours:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:30",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-public:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public vintage fair; ticketed where published",
+      "status": "selected",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-admission:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:frockMeVictoria:archive-borough:v1",
+      "candidateKey": "frock-me-victoria",
+      "productionId": "frockMeVictoria",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-06"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:frockMeVictoria:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-dates:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-21",
+        "2027-10-31"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-dates:v1"
+      ],
+      "rationale": "Historical selected date set; no fresh verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-venue:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "status": "selected",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-hours:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "10:00–16:00 (standard entry from 10:30)",
+      "status": "selected",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-public:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "All ages; early admission 10:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-admission:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": {
+        "earlyGBP": 13,
+        "adultGBP": 10,
+        "childGBP": 6,
+        "familyGBP": 27
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-admission:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:cardMarketLondon:archive-borough:v1",
+      "candidateKey": "card-market-london",
+      "productionId": "cardMarketLondon",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21",
+          "2027-10-31"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:cardMarketLondon:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-dates:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-28"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-dates:v1"
+      ],
+      "rationale": "Historical selected date set; no fresh verification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-venue:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "status": "selected",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-hours:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–16:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-public:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public ticket; BearFest and BLYTHE & friends share one ticket",
+      "status": "selected",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-admission:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-admission:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:huggletsBearFest:archive-borough:v1",
+      "candidateKey": "hugglets-bearfest",
+      "productionId": "huggletsBearFest",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:huggletsBearFest:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-dates:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "dates",
+      "selectedValue": [
+        "2027-02-14",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-dates:v1"
+      ],
+      "rationale": "Explicit February ticket and organiser-embedded calendar link parameters for later dates; destination retrieval failures not treated as retrieved content.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-venue:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Unit 8, Copeland Park, London SE15 3SN",
+      "status": "selected",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-venue:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-hours:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "hours",
+      "selectedValue": "11:00–17:00",
+      "status": "selected",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-hours:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-public:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": "Public ticket listing",
+      "status": "selected",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-public:v1"
+      ],
+      "rationale": "Historical archived claim; not fresh certification.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-later-public:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-later-public:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor publicEligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-admission:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-admission:v1"
+      ],
+      "rationale": "Older December £2 price not transferred.",
+      "nextReview": "Review target-year visitor admission.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:independentCeramicsPeckham:archive-borough:v1",
+      "candidateKey": "independent-ceramics-market-peckham",
+      "productionId": "independentCeramicsPeckham",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14",
+          "2027-09-11",
+          "2027-09-12",
+          "2027-12-04",
+          "2027-12-05"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:independentCeramicsPeckham:archive-borough:v1"
+      ],
+      "rationale": "Not established by archived observations.",
+      "nextReview": "Review target-year visitor borough.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
