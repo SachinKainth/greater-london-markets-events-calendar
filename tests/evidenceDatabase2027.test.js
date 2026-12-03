@@ -235,7 +235,7 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(decisions.find(d=>d.id==="decision:surbiton-farmers:explicit-dates:v2").selectedValue).toEqual(["2027-01-16"]);
   });
   test("baseline fair evidence retains public-date and preview boundaries, historical conflicts and unknowns",()=>{
-    const groups=db.curated.filter(b=>b.batch.startsWith("baseline-fairs-"));
+    const groups=db.curated.filter(b=>b.batch?.startsWith("baseline-fairs-"));
     expect(groups).toHaveLength(4);
     expect(groups.flatMap(g=>g.events)).toHaveLength(13);
     const decisions=groups.flatMap(g=>g.decisions), claims=groups.flatMap(g=>g.claims);

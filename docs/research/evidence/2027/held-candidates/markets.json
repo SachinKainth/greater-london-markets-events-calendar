@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "markets",
+  "records": [
+    {
+      "candidateKey": "balham-carboot",
+      "name": "Balham Car Boot",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:balham-carboot:1",
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/22",
+          "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:balham-carboot:2",
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/23",
+          "sourceId": "source:https://www.balhamcarboot.com/buying",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:balham-carboot:3",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:balham-carboot:4",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/13",
+          "sourceId": "source:https://carbootdirectory.co.uk/listings/balham-carboot/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:balham-carboot:5",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/observations/9",
+          "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:balham-carboot:6",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/9",
+          "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:balham-carboot:1",
+          "field": "returnWindow",
+          "normalizedValue": "2027-02",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "season"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:3",
+            "held-observation:balham-carboot:5",
+            "held-observation:balham-carboot:6"
+          ],
+          "note": "Month only",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:2",
+          "field": "recurrence",
+          "normalizedValue": {
+            "weekday": "Sunday",
+            "intervalWeeks": 2
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:5",
+            "held-observation:balham-carboot:6"
+          ],
+          "note": "No anchor",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:3",
+          "field": "hours",
+          "normalizedValue": {
+            "normal": "10:00–14:00",
+            "generalAdmissionFrom": "11:00"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:2",
+            "held-observation:balham-carboot:5"
+          ],
+          "note": "Distinguish early entry",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:4",
+          "field": "venue",
+          "normalizedValue": "Henry Cavendish School",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "series"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1"
+          ],
+          "note": "Archived venue",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:5",
+          "field": "firstDate",
+          "normalizedValue": "2027-02-21",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "proposed-edition"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:4"
+          ],
+          "note": "Directory expectation only; not confirmed",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:6",
+          "field": "firstDate",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:3",
+            "held-observation:balham-carboot:5",
+            "held-observation:balham-carboot:6"
+          ],
+          "note": "No organiser date",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:balham-carboot:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:balham-carboot:1",
+          "held-claim:balham-carboot:2",
+          "held-claim:balham-carboot:3",
+          "held-claim:balham-carboot:4",
+          "held-claim:balham-carboot:5",
+          "held-claim:balham-carboot:6"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+            "pointer": "/decisions/9"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "First explicitly dated 2027 Balham sale"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "peckham-carboot",
+      "name": "Peckham Car Boot",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:peckham-carboot:1",
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/24",
+          "sourceId": "source:https://www.peckhamcarboot.com/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:peckham-carboot:2",
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/25",
+          "sourceId": "source:https://www.peckhamcarboot.com/buying",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:peckham-carboot:3",
+          "path": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+          "pointer": "/observations/14",
+          "sourceId": "source:https://www.peckhamcarboot.com/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:peckham-carboot:4",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/observations/10",
+          "sourceId": "source:https://www.peckhamcarboot.com/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:peckham-carboot:5",
+          "path": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+          "pointer": "/freshVerification/observations/10",
+          "sourceId": "source:https://www.peckhamcarboot.com/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:peckham-carboot:1",
+          "field": "recurrence",
+          "normalizedValue": {
+            "weekday": "Sunday",
+            "intervalWeeks": 2,
+            "season": "mid-February to December"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:2",
+            "held-observation:peckham-carboot:4",
+            "held-observation:peckham-carboot:5"
+          ],
+          "note": "No target-year anchor",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:2",
+          "field": "hours",
+          "normalizedValue": {
+            "normal": "10:00–14:00",
+            "generalAdmissionFrom": "11:00"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:2"
+          ],
+          "note": "Historical normal hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:3",
+          "field": "firstDate",
+          "normalizedValue": "2027-02-21",
+          "relation": "contradicts",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:4",
+            "held-observation:peckham-carboot:5"
+          ],
+          "note": "Date belongs to Leyton",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:4",
+          "field": "firstDate",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:3",
+            "held-observation:peckham-carboot:4",
+            "held-observation:peckham-carboot:5"
+          ],
+          "note": "No 2027 Peckham date",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:peckham-carboot:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:peckham-carboot:1",
+          "held-claim:peckham-carboot:2",
+          "held-claim:peckham-carboot:3",
+          "held-claim:peckham-carboot:4"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+            "pointer": "/decisions/10"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "First explicitly dated 2027 Peckham sale"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "brentham-street-food",
+      "name": "Trash & Treasure Street Food Friday Night Market",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:brentham-street-food:1",
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/21",
+          "sourceId": "source:https://www.tandtmarkets.com/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:brentham-street-food:1",
+          "field": "existence",
+          "normalizedValue": 2027,
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "season"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Return announced",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:2",
+          "field": "recurrence",
+          "normalizedValue": {
+            "weekday": "Friday",
+            "ordinal": 2
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Season boundaries absent",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:3",
+          "field": "hours",
+          "normalizedValue": "17:00–21:00",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Normal hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:4",
+          "field": "venue",
+          "normalizedValue": "Brentham Club W5 1NP",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "series"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Historical location",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:5",
+          "field": "seasonBounds",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "season"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Do not extrapolate January",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:brentham-street-food:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:brentham-street-food:1",
+          "held-claim:brentham-street-food:2",
+          "held-claim:brentham-street-food:3",
+          "held-claim:brentham-street-food:4",
+          "held-claim:brentham-street-food:5"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+            "pointer": "/decisions/8"
+          }
+        ],
+        "review": {
+          "owner": "#49",
+          "trigger": "2027 season start and end dates"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    },
+    {
+      "candidateKey": "capital-antique-pimlico",
+      "name": "Capital Antique Market",
+      "productionIds": [],
+      "observations": [
+        {
+          "id": "held-observation:capital-antique-pimlico:1",
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/15",
+          "sourceId": "source:https://www.capitalantiquemarket.com/",
+          "verificationState": "historical-archive-reference"
+        },
+        {
+          "id": "held-observation:capital-antique-pimlico:2",
+          "path": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+          "pointer": "/observations/12",
+          "sourceId": "source:https://www.capitalantiquemarket.com/",
+          "verificationState": "historical-archive-reference"
+        }
+      ],
+      "claims": [
+        {
+          "id": "held-claim:capital-antique-pimlico:1",
+          "field": "recurrence",
+          "normalizedValue": {
+            "weekday": "Saturday",
+            "ordinals": [
+              1,
+              3
+            ]
+          },
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1",
+            "held-observation:capital-antique-pimlico:2"
+          ],
+          "note": "Overlapping Capital Carboot programme unresolved",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:2",
+          "field": "hours",
+          "normalizedValue": "10:00–15:00",
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1"
+          ],
+          "note": "Buyer hours",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:3",
+          "field": "admission",
+          "normalizedValue": {
+            "amountGBP": 0,
+            "eligibility": "buyer"
+          },
+          "relation": "supports",
+          "scope": {
+            "year": 2027,
+            "kind": "normal-pattern"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1"
+          ],
+          "note": "Free buyer admission",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:4",
+          "field": "dates",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "public-edition"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1",
+            "held-observation:capital-antique-pimlico:2"
+          ],
+          "note": "Upcoming events list empty",
+          "verificationState": "curated-historical-not-fresh"
+        }
+      ],
+      "decision": {
+        "id": "held-decision:capital-antique-pimlico:publication",
+        "status": "held",
+        "field": "publication",
+        "selectedValue": null,
+        "claimIds": [
+          "held-claim:capital-antique-pimlico:1",
+          "held-claim:capital-antique-pimlico:2",
+          "held-claim:capital-antique-pimlico:3",
+          "held-claim:capital-antique-pimlico:4"
+        ],
+        "editorialRefs": [
+          {
+            "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+            "pointer": "/decisions/11"
+          },
+          {
+            "path": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+            "pointer": "/decisions/5"
+          }
+        ],
+        "review": {
+          "owner": "#42",
+          "trigger": "Reconcile first/third Saturdays against Capital Carboot and dated calendar"
+        },
+        "migratedOn": "2026-12-03",
+        "decisionDate": null,
+        "verificationState": "historical-reconciliation-not-fresh"
+      }
+    }
+  ]
+}
