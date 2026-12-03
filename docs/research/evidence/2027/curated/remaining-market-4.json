@@ -1,0 +1,3444 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-03",
+  "purpose": "Historical field attribution, not fresh verification. Source conflicts and unsupported fields remain explicit.",
+  "batch": "2027-market-exceptions-and-specialisms-2026-12-02",
+  "sources": [
+    {
+      "id": "source:https://greenwichmarket.london/visit-us/",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "publisher": "Greenwich Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://greenwichmarket.london/faqs/",
+      "url": "https://greenwichmarket.london/faqs/",
+      "publisher": "Greenwich Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://oldspitalfieldsmarket.com/events/daily-market",
+      "url": "https://oldspitalfieldsmarket.com/events/daily-market",
+      "publisher": "Old Spitalfields Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.oldspitalfieldsmarket.com/events/daily-market",
+      "url": "https://www.oldspitalfieldsmarket.com/events/daily-market",
+      "publisher": "Old Spitalfields Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://oldspitalfieldsmarket.com/events/antiques-market",
+      "url": "https://oldspitalfieldsmarket.com/events/antiques-market",
+      "publisher": "Old Spitalfields Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.oldspitalfieldsmarket.com/events/antiques-market",
+      "url": "https://www.oldspitalfieldsmarket.com/events/antiques-market",
+      "publisher": "Old Spitalfields Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "url": "https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "publisher": "Old Spitalfields Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "publisher": "Tower Hamlets Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "url": "https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "publisher": "Visit London (London & Partners)",
+      "type": "official tourism",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market",
+      "url": "https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market",
+      "publisher": "NMTF",
+      "type": "trade association",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "publisher": "Newham Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://tudormarkets.com/markets/rathbone/",
+      "url": "https://tudormarkets.com/markets/rathbone/",
+      "publisher": "Tudor Markets",
+      "type": "operator",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [
+    {
+      "id": "venue:greenwichMarket",
+      "name": null,
+      "address": null,
+      "borough": null
+    },
+    {
+      "id": "venue:oldSpitalfieldsDailyMarket",
+      "name": null,
+      "address": null,
+      "borough": null
+    },
+    {
+      "id": "venue:oldSpitalfieldsAntiquesMarket",
+      "name": null,
+      "address": null,
+      "borough": null
+    },
+    {
+      "id": "venue:oldSpitalfieldsVinylMarket",
+      "name": null,
+      "address": null,
+      "borough": null
+    },
+    {
+      "id": "venue:petticoatLaneStreetFood",
+      "name": null,
+      "address": "Wentworth Street",
+      "borough": null
+    },
+    {
+      "id": "venue:northEndRoadMarket",
+      "name": null,
+      "address": "North End Road",
+      "borough": null
+    },
+    {
+      "id": "venue:rathboneMarket",
+      "name": null,
+      "address": "Off Barking Road",
+      "borough": null
+    }
+  ],
+  "events": [
+    {
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "venueId": "venue:greenwichMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "venueId": "venue:oldSpitalfieldsDailyMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "venueId": "venue:oldSpitalfieldsAntiquesMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "venueId": "venue:oldSpitalfieldsVinylMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "venueId": "venue:petticoatLaneStreetFood",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "venueId": "venue:northEndRoadMarket",
+      "organiserId": null
+    },
+    {
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "venueId": "venue:rathboneMarket",
+      "organiserId": null
+    }
+  ],
+  "claims": [
+    {
+      "id": "claim:greenwich:recurrence:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Daily 10:00–17:30, bank holidays included; Christmas Day closed; six specified Monday market-stall closures in 2027. Shops remain open."
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:hours:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Daily 10:00–17:30, bank holidays included; Christmas Day closed; six specified Monday market-stall closures in 2027. Shops remain open."
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:limits:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Venue explicitly announces six Monday market-stall closures 4 January–8 February 2027 inclusive, resuming 15 February; shops and cafés stay open on those Mondays. Venue says open bank holidays and closed Christmas Day; additional Jan 1 and Dec 26 conservative withholding follows existing site-wide rule, not confirmed closures.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-01-04",
+            "2027-01-11",
+            "2027-01-18",
+            "2027-01-25",
+            "2027-02-01",
+            "2027-02-08",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/faqs/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/0",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:venue:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": [
+        "Daily 10:00–17:30, bank holidays included; Christmas Day closed; six specified Monday market-stall closures in 2027. Shops remain open."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:borough:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:admission:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:public:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/visit-us/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:greenwich:additional-1:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Daily hours corroborated; bank holidays included.",
+      "normalizedValue": null,
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://greenwichmarket.london/faqs/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:recurrence:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Mon–Wed, Fri, Sun 10:00–17:00; Saturday 10:00–18:00; closed Thursday for antiques."
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:hours:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Mon–Wed, Fri, Sun 10:00–17:00; Saturday 10:00–18:00; closed Thursday for antiques."
+      ],
+      "normalizedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:limits:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Market-stall-specific hours rather than longer building opening hours. Thursday daily stalls closed for antiques market.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/1",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:venue:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": [
+        "Mon–Wed, Fri, Sun 10:00–17:00; Saturday 10:00–18:00; closed Thursday for antiques."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:borough:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:admission:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:public:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-daily:additional-1:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Non-www URL retrieved successfully; no facts inferred from failure.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.oldspitalfieldsmarket.com/events/daily-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:recurrence:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Every Thursday 08:00–17:00."
+      ],
+      "normalizedValue": {
+        "4": {
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:hours:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Every Thursday 08:00–17:00."
+      ],
+      "normalizedValue": {
+        "4": {
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:limits:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Weekly Thursday antique stalls; building general Thursday closing 18:00 is not the antiques market closing.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/2",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:venue:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": [
+        "Every Thursday 08:00–17:00."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:borough:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:admission:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:public:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:old-spitalfields-antiques:additional-1:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "sourceQualification",
+      "rawValue": "Non-www URL retrieved successfully.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.oldspitalfieldsmarket.com/events/antiques-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:recurrence:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "First and third Fridays monthly 10:00–17:00."
+      ],
+      "normalizedValue": {
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:hours:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "First and third Fridays monthly 10:00–17:00."
+      ],
+      "normalizedValue": {
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:ordinal:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "rawValue": [
+        "First and third Fridays monthly 10:00–17:00."
+      ],
+      "normalizedValue": [
+        1,
+        3
+      ],
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:limits:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "First and third Friday of each month; distinct specialist offer within the daily market.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/3",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:venue:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": [
+        "First and third Fridays monthly 10:00–17:00."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:borough:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:admission:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:spitalfields-vinyl:public:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://oldspitalfieldsmarket.com/events/vinyl-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:recurrence:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Wentworth Street; Monday–Friday 08:00–16:00, distinct from Sunday market."
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:hours:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Wentworth Street; Monday–Friday 08:00–16:00, distinct from Sunday market."
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:limits:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Council identifies weekday street-food market separately from Sunday Petticoat Lane Market.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/4",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:venue:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Wentworth Street",
+      "normalizedValue": "Wentworth Street",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:borough:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:admission:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:petticoat-lane-food:public:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:recurrence:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00; postcode SW6 1NN.",
+        "Monday–Saturday; Hammersmith and Fulham Council operator."
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:hours:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Monday–Saturday 08:00–18:00; postcode SW6 1NN.",
+        "Monday–Saturday; Hammersmith and Fulham Council operator."
+      ],
+      "normalizedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:limits:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Official London visitor guide gives hours; NMTF corroborates days and council operator. No exact postcode asserted; existing staging and visitor guide postcode differ.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/5",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:venue:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "North End Road",
+      "normalizedValue": "North End Road",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:borough:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:admission:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:north-end-road:public:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:recurrence:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "rawValue": [
+        "Privately operated by Tudor Markets; off Barking Road.",
+        "Tue/Thu/Fri/Sat 09:00–17:00, E16 1EH. Suspicious unrelated outbound links visible; avoid as visitor-facing URL."
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/6",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:hours:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "rawValue": [
+        "Privately operated by Tudor Markets; off Barking Road.",
+        "Tue/Thu/Fri/Sat 09:00–17:00, E16 1EH. Suspicious unrelated outbound links visible; avoid as visitor-facing URL."
+      ],
+      "normalizedValue": {
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/6",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:limits:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "rawValue": "Council names Tudor Markets as operator; linked operator page explicitly gives days and hours but contains unrelated suspicious outbound links; public catalogue links to council instead.",
+      "normalizedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "relation": "qualifies",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/decisions/6",
+          "sourceIds": [],
+          "attribution": "historical-editorial-summary"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:venue:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "rawValue": "Off Barking Road",
+      "normalizedValue": "Off Barking Road",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:borough:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:admission:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "rawValue": "Visitor tariff not established in selected archive",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    },
+    {
+      "id": "claim:rathbone:public:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": null,
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://tudormarkets.com/markets/rathbone/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-03"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:greenwich:recurrence:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:greenwich:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Venue explicitly announces six Monday market-stall closures 4 January–8 February 2027 inclusive, resuming 15 February; shops and cafés stay open on those Mondays. Venue says open bank holidays and closed Christmas Day; additional Jan 1 and Dec 26 conservative withholding follows existing site-wide rule, not confirmed closures.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:hours:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "4": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:30"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "17:30"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:greenwich:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Venue explicitly announces six Monday market-stall closures 4 January–8 February 2027 inclusive, resuming 15 February; shops and cafés stay open on those Mondays. Venue says open bank holidays and closed Christmas Day; additional Jan 1 and Dec 26 conservative withholding follows existing site-wide rule, not confirmed closures.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:limits:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-01-04",
+            "2027-01-11",
+            "2027-01-18",
+            "2027-01-25",
+            "2027-02-01",
+            "2027-02-08",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:greenwich:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Venue explicitly announces six Monday market-stall closures 4 January–8 February 2027 inclusive, resuming 15 February; shops and cafés stay open on those Mondays. Venue says open bank holidays and closed Christmas Day; additional Jan 1 and Dec 26 conservative withholding follows existing site-wide rule, not confirmed closures.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:venue:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:greenwich:venue:v2"
+      ],
+      "rationale": "Exact venue attribution not established in this batch.",
+      "nextReview": "Review archived venue evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:borough:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:greenwich:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:admission:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:greenwich:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:greenwich:public:v2",
+      "candidateKey": "greenwich",
+      "productionId": "greenwichMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:greenwich:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:recurrence:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:old-spitalfields-daily:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Market-stall-specific hours rather than longer building opening hours. Thursday daily stalls closed for antiques market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:hours:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "0": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "1": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "2": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "3": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "10:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:old-spitalfields-daily:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Market-stall-specific hours rather than longer building opening hours. Thursday daily stalls closed for antiques market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:limits:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:old-spitalfields-daily:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Market-stall-specific hours rather than longer building opening hours. Thursday daily stalls closed for antiques market.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:venue:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-daily:venue:v2"
+      ],
+      "rationale": "Exact venue attribution not established in this batch.",
+      "nextReview": "Review archived venue evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:borough:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-daily:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:admission:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-daily:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-daily:public:v2",
+      "candidateKey": "old-spitalfields-daily",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-daily:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:recurrence:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "4": {
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Weekly Thursday antique stalls; building general Thursday closing 18:00 is not the antiques market closing.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:hours:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "4": {
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Weekly Thursday antique stalls; building general Thursday closing 18:00 is not the antiques market closing.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:limits:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Weekly Thursday antique stalls; building general Thursday closing 18:00 is not the antiques market closing.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:venue:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:venue:v2"
+      ],
+      "rationale": "Exact venue attribution not established in this batch.",
+      "nextReview": "Review archived venue evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:borough:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:admission:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:old-spitalfields-antiques:public:v2",
+      "candidateKey": "old-spitalfields-antiques",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:old-spitalfields-antiques:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:recurrence:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfields-vinyl:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. First and third Friday of each month; distinct specialist offer within the daily market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:hours:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "5": {
+          "opens": "10:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfields-vinyl:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. First and third Friday of each month; distinct specialist offer within the daily market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:ordinal:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrenceOrdinal",
+      "selectedValue": [
+        1,
+        3
+      ],
+      "status": "selected",
+      "claimIds": [
+        "claim:spitalfields-vinyl:ordinal:v2"
+      ],
+      "rationale": "Retain normal monthly ordinal, not confirmed individual dates.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:limits:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:spitalfields-vinyl:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. First and third Friday of each month; distinct specialist offer within the daily market.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:venue:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfields-vinyl:venue:v2"
+      ],
+      "rationale": "Exact venue attribution not established in this batch.",
+      "nextReview": "Review archived venue evidence.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:borough:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfields-vinyl:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:admission:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfields-vinyl:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:spitalfields-vinyl:public:v2",
+      "candidateKey": "spitalfields-vinyl",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:spitalfields-vinyl:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:recurrence:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:petticoat-lane-food:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Council identifies weekday street-food market separately from Sunday Petticoat Lane Market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:hours:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "16:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "16:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:petticoat-lane-food:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Council identifies weekday street-food market separately from Sunday Petticoat Lane Market.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:limits:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:petticoat-lane-food:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Council identifies weekday street-food market separately from Sunday Petticoat Lane Market.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:venue:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Wentworth Street",
+      "status": "selected",
+      "claimIds": [
+        "claim:petticoat-lane-food:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:borough:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:petticoat-lane-food:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:admission:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:petticoat-lane-food:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:petticoat-lane-food:public:v2",
+      "candidateKey": "petticoat-lane-food",
+      "productionId": "petticoatLaneStreetFood",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:petticoat-lane-food:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:recurrence:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:north-end-road:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Official London visitor guide gives hours; NMTF corroborates days and council operator. No exact postcode asserted; existing staging and visitor guide postcode differ.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:hours:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "1": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "2": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "3": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "4": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "5": {
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        "6": {
+          "opens": "08:00",
+          "closes": "18:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:north-end-road:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Official London visitor guide gives hours; NMTF corroborates days and council operator. No exact postcode asserted; existing staging and visitor guide postcode differ.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:limits:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:north-end-road:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Official London visitor guide gives hours; NMTF corroborates days and council operator. No exact postcode asserted; existing staging and visitor guide postcode differ.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:venue:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "North End Road",
+      "status": "selected",
+      "claimIds": [
+        "claim:north-end-road:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:borough:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:north-end-road:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:admission:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:north-end-road:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:north-end-road:public:v2",
+      "candidateKey": "north-end-road",
+      "productionId": "northEndRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:north-end-road:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:recurrence:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "recurrence",
+      "selectedValue": {
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:rathbone:recurrence:v2"
+      ],
+      "rationale": "Reconstructed historical normal pattern, not individual confirmed editions. Council names Tudor Markets as operator; linked operator page explicitly gives days and hours but contains unrelated suspicious outbound links; public catalogue links to council instead.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:hours:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "hours",
+      "selectedValue": {
+        "2": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "4": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "5": {
+          "opens": "09:00",
+          "closes": "17:00"
+        },
+        "6": {
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:rathbone:hours:v2"
+      ],
+      "rationale": "Historical selected timetable; qualifications and approximation retained. Council names Tudor Markets as operator; linked operator page explicitly gives days and hours but contains unrelated suspicious outbound links; public catalogue links to council instead.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:limits:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "exceptions",
+      "selectedValue": {
+        "exclude": {
+          "dates": [
+            "2027-01-01",
+            "2027-12-25",
+            "2027-12-26"
+          ]
+        }
+      },
+      "status": "held",
+      "claimIds": [
+        "claim:rathbone:limits:v2"
+      ],
+      "rationale": "Publication limits and recorded exceptions are distinct from confirmed closures; see rationale. Council names Tudor Markets as operator; linked operator page explicitly gives days and hours but contains unrelated suspicious outbound links; public catalogue links to council instead.",
+      "nextReview": "Review unresolved holiday or seasonal limits.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:venue:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "venue",
+      "selectedValue": "Off Barking Road",
+      "status": "selected",
+      "claimIds": [
+        "claim:rathbone:venue:v2"
+      ],
+      "rationale": "Historical recorded location; not a new geocode.",
+      "nextReview": null,
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:borough:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rathbone:borough:v2"
+      ],
+      "rationale": "Only explicit borough from source summary selected; no inference from postcode.",
+      "nextReview": "Review independent borough attribution.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:admission:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rathbone:admission:v2"
+      ],
+      "rationale": "No inference from stall fees, parking or silence.",
+      "nextReview": "Check visitor tariff if applicable.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rathbone:public:v2",
+      "candidateKey": "rathbone",
+      "productionId": "rathboneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rathbone:public:v2"
+      ],
+      "rationale": "Public access as recorded, not inferred from a name alone.",
+      "nextReview": "Check visitor eligibility.",
+      "migratedOn": "2026-12-03",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
