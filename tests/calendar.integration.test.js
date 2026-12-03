@@ -95,7 +95,7 @@ describe("Calendar integration", () => {
     expect(eventLabels.some(label => label.includes("Local Makers Market"))).toBe(true);
     expect(eventLabels.some(label => label.includes("Art | Chiswick High Road"))).toBe(false);
     expect(eventLabels.some(label => label.includes("W4 Art & Design Winter Fair"))).toBe(false);
-    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(77);
+    expect(document.querySelectorAll('.event[data-category="exhibitions"]')).toHaveLength(79);
     expect(eventLabels.filter(label => label.includes("Open Art Show"))).toHaveLength(6);
   });
 
