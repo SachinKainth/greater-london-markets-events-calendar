@@ -1,0 +1,887 @@
+{
+  "schemaVersion": 1,
+  "batch": "farmers-market-operator-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, normal rules, conflicts, prior venues, seller fees and unresolved visitor claims. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/0/claims",
+      "sourceId": "source:https://www.lfm.org.uk/markets-home/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": [
+        {
+          "key": "LFM-Balham",
+          "location": "Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        },
+        {
+          "key": "LFM-Blackheath",
+          "location": "Blackheath Station car park, SE3 9LA",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Bloomsbury-Lunch",
+          "location": "Woburn Square, behind SOAS, WC1H 0AA",
+          "days": [
+            3,
+            4
+          ],
+          "opens": "09:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Ealing",
+          "location": "Leeland Road, W13 9HH",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        },
+        {
+          "key": "LFM-Highbury-Fields",
+          "location": "Highbury Crescent, N5 1RR",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-High-Street-Kensington",
+          "location": "Phillimore Walk, W8 7RX",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Islington",
+          "location": "Chapel Market, between Penton Street and Baron Street, N1 9PZ",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Marylebone",
+          "location": "St Vincent Street and Aybrook Street, W1U 4DF",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Notting-Hill",
+          "location": "Fox Primary School, Edge Street, W8 7PP",
+          "days": [
+            6
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Parliament-Hill",
+          "location": "Heath entrance by tennis courts, William Ellis School, off Highgate Road, NW5 1RN",
+          "days": [
+            6
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Pimlico-Road",
+          "location": "Orange Square, Pimlico Road and Ebury Street, SW1W 8UT",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Queens-Park",
+          "location": "Salusbury Primary School, Salusbury Road, NW6 6RG",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-South-Kensington",
+          "location": "Bute Street, SW7 3EX",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Swiss-Cottage",
+          "location": "Eton Avenue, NW3 3EU",
+          "days": [
+            3
+          ],
+          "opens": "10:00",
+          "closes": "15:00"
+        },
+        {
+          "key": "LFM-Twickenham",
+          "location": "Holly Road Car Park, TW1 4HF",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        },
+        {
+          "key": "LFM-Walthamstow",
+          "location": "Town Square by 17 & Central, off High Street, E17 7JN",
+          "days": [
+            0
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-West-Hampstead",
+          "location": "West Hampstead Thameslink station forecourt, Iverson Road, NW6 1PF",
+          "days": [
+            6
+          ],
+          "opens": "10:00",
+          "closes": "14:00"
+        },
+        {
+          "key": "LFM-Westminster-Bridge-Lunch",
+          "location": "St Thomas' Hospital Gardens, Westminster Bridge Road, SE1 7EP",
+          "days": [
+            4
+          ],
+          "opens": "10:00",
+          "closes": "15:00"
+        },
+        {
+          "key": "LFM-Wimbledon",
+          "location": "Wimbledon Park Primary School, Havana Road, off Durnsford Road, SW19 8EJ",
+          "days": [
+            6
+          ],
+          "opens": "09:00",
+          "closes": "13:00"
+        }
+      ],
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-1",
+          "field": "venue",
+          "value": "Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA",
+          "scope": "LFM-Balham",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "LFM-Balham; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-3",
+          "field": "venue",
+          "value": "Blackheath Station car park, SE3 9LA",
+          "scope": "LFM-Blackheath",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Blackheath; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-5",
+          "field": "venue",
+          "value": "Woburn Square, behind SOAS, WC1H 0AA",
+          "scope": "LFM-Bloomsbury-Lunch",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Bloomsbury-Lunch; weekday 3",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Bloomsbury-Lunch; weekday 4",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-8",
+          "field": "venue",
+          "value": "Leeland Road, W13 9HH",
+          "scope": "LFM-Ealing",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-9",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "LFM-Ealing; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-10",
+          "field": "venue",
+          "value": "Highbury Crescent, N5 1RR",
+          "scope": "LFM-Highbury-Fields",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-11",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Highbury-Fields; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-12",
+          "field": "venue",
+          "value": "Phillimore Walk, W8 7RX",
+          "scope": "LFM-High-Street-Kensington",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-13",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-High-Street-Kensington; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-14",
+          "field": "venue",
+          "value": "Chapel Market, between Penton Street and Baron Street, N1 9PZ",
+          "scope": "LFM-Islington",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-15",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Islington; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-16",
+          "field": "venue",
+          "value": "St Vincent Street and Aybrook Street, W1U 4DF",
+          "scope": "LFM-Marylebone",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-17",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Marylebone; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-18",
+          "field": "venue",
+          "value": "Fox Primary School, Edge Street, W8 7PP",
+          "scope": "LFM-Notting-Hill",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-19",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Notting-Hill; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-20",
+          "field": "venue",
+          "value": "Heath entrance by tennis courts, William Ellis School, off Highgate Road, NW5 1RN",
+          "scope": "LFM-Parliament-Hill",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-21",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Parliament-Hill; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-22",
+          "field": "venue",
+          "value": "Orange Square, Pimlico Road and Ebury Street, SW1W 8UT",
+          "scope": "LFM-Pimlico-Road",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-23",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Pimlico-Road; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-24",
+          "field": "venue",
+          "value": "Salusbury Primary School, Salusbury Road, NW6 6RG",
+          "scope": "LFM-Queens-Park",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-25",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Queens-Park; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-26",
+          "field": "venue",
+          "value": "Bute Street, SW7 3EX",
+          "scope": "LFM-South-Kensington",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-27",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-South-Kensington; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-28",
+          "field": "venue",
+          "value": "Eton Avenue, NW3 3EU",
+          "scope": "LFM-Swiss-Cottage",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-29",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "LFM-Swiss-Cottage; weekday 3",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-30",
+          "field": "venue",
+          "value": "Holly Road Car Park, TW1 4HF",
+          "scope": "LFM-Twickenham",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-31",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "LFM-Twickenham; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-32",
+          "field": "venue",
+          "value": "Town Square by 17 & Central, off High Street, E17 7JN",
+          "scope": "LFM-Walthamstow",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-33",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-Walthamstow; weekday 0",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-34",
+          "field": "venue",
+          "value": "West Hampstead Thameslink station forecourt, Iverson Road, NW6 1PF",
+          "scope": "LFM-West-Hampstead",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-35",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "LFM-West-Hampstead; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-36",
+          "field": "venue",
+          "value": "St Thomas' Hospital Gardens, Westminster Bridge Road, SE1 7EP",
+          "scope": "LFM-Westminster-Bridge-Lunch",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-37",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "LFM-Westminster-Bridge-Lunch; weekday 4",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-38",
+          "field": "venue",
+          "value": "Wimbledon Park Primary School, Havana Road, off Durnsford Road, SW19 8EJ",
+          "scope": "LFM-Wimbledon",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/claims#atomic-39",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "LFM-Wimbledon; weekday 6",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.lfm.org.uk/markets-home/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "market-count",
+          "value": 19,
+          "scope": "operator directory",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": "51 weeks annually",
+          "scope": "operator general schedule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 shutdown dates",
+          "disposition": "unresolved",
+          "rationale": "Exact dates not published in recorded page."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.lfm.org.uk/markets/show_nearest/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; older crawl",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Same schedules and locations except Ealing shown at temporary The Avenue W13 8PH.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "The Avenue W13 8PH",
+          "scope": "Ealing; older crawl",
+          "disposition": "conflict",
+          "rationale": "Older location differs from returned Leeland Road."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "source-context",
+          "value": "Other schedules and locations described as same",
+          "scope": "operator older directory",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.lfm.org.uk/markets/ealing/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Return to Leeland Road expressly announced; Saturday 09–13. Prefer this and current directory to older search directory.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Leeland Road",
+          "scope": "Ealing; return announced",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "Ealing; Saturday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.lfm.org.uk/news/a-busy-few-weeks-ahead/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Temporary relocation to The Avenue from 27 June for public realm work; historical explanation, not current venue.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "The Avenue",
+          "scope": "Ealing; temporary relocation",
+          "disposition": "historical-only",
+          "rationale": "Prior location, not current venue."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "relocation-start",
+          "value": "27 June",
+          "scope": "temporary relocation; year not specified in extract",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "relocation-reason",
+          "value": "Public realm work",
+          "scope": "temporary relocation",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.lfm.org.uk/markets/islington/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Sun 10–14; farmers occupy Penton Street end past Baron Street, regular market occupies rest. Distinct from Chapel Market existing rule.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "Islington; Sunday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "venue",
+          "value": "Penton Street end past Baron Street",
+          "scope": "Islington farmers",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "identity",
+          "value": "Distinct from regular Chapel Market occupying remainder",
+          "scope": "Islington",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.lfm.org.uk/faq/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "No target-year holiday calendar identified in inspected results.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 holiday calendar",
+          "disposition": "unresolved",
+          "rationale": "No target-year calendar identified in recorded results."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.fulhamfarmersmarket.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Saturday 09:30–15 at New Kings Road School (formerly Thomas's Academy), SW6 4LY.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "hours",
+          "value": {
+            "opens": "09:30",
+            "closes": "15:00"
+          },
+          "scope": "Fulham; Saturday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "New Kings Road School (formerly Thomas's Academy), SW6 4LY",
+          "scope": "Fulham",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-farmers-market-operator-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.londonfarmersmarkets.co.uk/markets/fulham/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "inaccessible",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "No evidence used; correct operator website verified instead.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "candidate URL",
+          "disposition": "unresolved",
+          "rationale": "Archived source inaccessible; no facts established."
+        }
+      ]
+    }
+  ]
+}
