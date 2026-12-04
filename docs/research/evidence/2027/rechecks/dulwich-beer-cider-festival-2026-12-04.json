@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "dulwich-beer-cider-festival-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; preserve scope and unresolved terms.",
+  "observations": [
+    {
+      "id": "recheck:dulwich-beer-cider-festival:2026-12-04:camra",
+      "sourceId": "source:https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "url": "https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "publisher": "CAMRA",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 435–453",
+      "facts": "27–29 May 2027, noon to 22:30 each day; Saturday can close earlier if supplies run out. Champion Hill Stadium."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-27-hours",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-27"
+        ]
+      },
+      "historicalDecisionId": "decision:dulwich-beer-cider-festival:2027-05-27-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "12:00",
+        "closes": "22:30"
+      },
+      "observationIds": [
+        "recheck:dulwich-beer-cider-festival:2026-12-04:camra"
+      ],
+      "note": "Day-specific 2027 schedule; Saturday stock-dependent closing caveat retained."
+    },
+    {
+      "id": "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-28-hours",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-28"
+        ]
+      },
+      "historicalDecisionId": "decision:dulwich-beer-cider-festival:2027-05-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "12:00",
+        "closes": "22:30"
+      },
+      "observationIds": [
+        "recheck:dulwich-beer-cider-festival:2026-12-04:camra"
+      ],
+      "note": "Day-specific 2027 schedule; Saturday stock-dependent closing caveat retained."
+    },
+    {
+      "id": "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-29-hours",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-29"
+        ]
+      },
+      "historicalDecisionId": "decision:dulwich-beer-cider-festival:2027-05-29-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "12:00–22:30 (may close earlier if stock runs out)"
+      },
+      "observationIds": [
+        "recheck:dulwich-beer-cider-festival:2026-12-04:camra"
+      ],
+      "note": "Day-specific 2027 schedule; Saturday stock-dependent closing caveat retained."
+    }
+  ]
+}
