@@ -1,0 +1,33 @@
+/** @jest-environment node */
+import {readEvidenceDatabase} from "../scripts/evidence/database.js";
+import {readAtomicReviews} from "../scripts/evidence/atomicReview.js";
+import {readAttributionReviews} from "../scripts/evidence/factAttribution.js";
+import {fieldProvenance} from "../scripts/evidence/fieldProvenance.js";
+import {readRechecks,recheckCoverage} from "../scripts/evidence/rechecks.js";
+import {currentConflictReviewReport} from "../scripts/evidence/currentConflictReview.js";
+const root=process.cwd(),db=readEvidenceDatabase(root);
+const rows=fieldProvenance(db,readAtomicReviews(root),readAttributionReviews(root));
+test("all 15 current conflicts have traceable disputed editorial dispositions without publishing changes",()=>{
+ const batches=readRechecks(root),result=recheckCoverage(db,rows,batches),report=currentConflictReviewReport(rows,result,batches);
+ expect(report.reviews).toHaveLength(13);
+ expect(report.slots).toHaveLength(15);
+ expect(report.totalConflictSlots).toBe(15);
+ expect(report.unreviewed).toHaveLength(0);
+ expect(report.slots.filter(s=>s.disposition==="hold-unresolved")).toHaveLength(5);
+ expect(report.slots.filter(s=>s.disposition==="retain-selected-provisional")).toHaveLength(10);
+ expect(report.slots.filter(s=>s.kind==="normal-rule")).toHaveLength(7);
+ expect(report.slots.filter(s=>s.productionId==="mcmLondonComicCon").map(s=>s.date).sort()).toEqual(["2027-10-22","2027-10-23","2027-10-24"]);
+ expect(report.slots.every(s=>s.certainty==="disputed"&&s.publicationAction==="none")).toBe(true);
+ expect(report.productionChanged).toBe(false);
+ const b=batches.find(b=>b.currentConflictReviews);
+ const first=b.currentConflictReviews[0];
+ first.observationIds.push("missing-observation");
+ expect(()=>currentConflictReviewReport(rows,result,batches)).toThrow("Invalid current conflict observations");
+ first.observationIds.pop();
+ first.factIds.push("nonexistent-fact");
+ expect(()=>currentConflictReviewReport(rows,result,batches)).toThrow("Invalid current conflict facts");
+ first.factIds.pop();
+ first.publicationAction="publish";
+ expect(()=>currentConflictReviewReport(rows,result,batches)).toThrow("Invalid current conflict review");
+ console.log("CURRENT_CONFLICT_EDITORIAL_CHECKPOINT "+JSON.stringify({reviewed:report.slots.length,provisional:10,held:5,unreviewed:report.unreviewed.length,productionChanged:report.productionChanged}));
+});
