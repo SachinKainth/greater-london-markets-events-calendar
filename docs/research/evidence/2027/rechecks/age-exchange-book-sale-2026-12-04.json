@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "age-exchange-book-sale-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted dated event source review.",
+  "observations": [
+    {
+      "id": "recheck:age-exchange-book-sale:2026-12-04:organiser",
+      "sourceId": "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "publisher": "Age Exchange",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 30–47,70–71",
+      "facts": "Explicitly lists 9 January and 6 February 2027, Bakehouse at Age Exchange, 11 Blackheath Village SE3 9LA. January exception to first Saturday; other dates not inferred."
+    },
+    {
+      "id": "recheck:age-exchange-book-sale:2026-12-04:council",
+      "sourceId": "source:https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service",
+      "url": "https://lewisham.gov.uk/myservices/libraries/branches/blackheath-village-community-library-service",
+      "publisher": "Lewisham Council",
+      "role": "local-authority",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 36–44",
+      "facts": "Age Exchange hosts library at 11 Blackheath Village SE3 9LA; general library hours are not book-sale hours."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:age-exchange-book-sale:2026-12-04:dates",
+      "productionId": "ageExchangeBookSale",
+      "candidateKey": "age-exchange-book-sale",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "historicalDecisionId": "decision:age-exchange-book-sale:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "observationIds": [
+        "recheck:age-exchange-book-sale:2026-12-04:organiser"
+      ],
+      "note": "Specific dates and venue corroborated; no sale hours or subsequent recurrence inferred."
+    },
+    {
+      "id": "recheck-claim:age-exchange-book-sale:2026-12-04:venue",
+      "productionId": "ageExchangeBookSale",
+      "candidateKey": "age-exchange-book-sale",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-02-06"
+        ]
+      },
+      "historicalDecisionId": "decision:age-exchange-book-sale:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "observationIds": [
+        "recheck:age-exchange-book-sale:2026-12-04:organiser",
+        "recheck:age-exchange-book-sale:2026-12-04:council"
+      ],
+      "note": "Specific dates and venue corroborated; no sale hours or subsequent recurrence inferred."
+    }
+  ]
+}
