@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "motorsport-expo-car-culture-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; preserve scope and unresolved terms.",
+  "observations": [
+    {
+      "id": "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+      "sourceId": "source:https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+      "url": "https://carshowco.com/culture/car-culture-uk-tickets/general-admission/",
+      "publisher": "CarShowCo",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 7–12,93–102",
+      "facts": "27 February 09:30–17:00 and 28 February 09:30–16:00, explicitly 2027; shared access to both events."
+    },
+    {
+      "id": "recheck:motorsport-expo-car-culture:2026-12-04:motorsport",
+      "sourceId": "source:https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "url": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "publisher": "CarShowCo",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 17–21,28–60,104–106",
+      "facts": "Same Saturday and Sunday hours; Friday 26 February listed in header but general admission selector only offers Saturday/Sunday and weekend. Car Culture open Saturday/Sunday."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:motorsport-expo-car-culture:2026-12-04:car-culture-uk:2027-02-27-hours",
+      "productionId": "motorsportExpoCarCulture",
+      "candidateKey": "car-culture-uk",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27"
+        ]
+      },
+      "historicalDecisionId": "decision:car-culture-uk:2027-02-27-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "09:30–17:00 (general admission)"
+      },
+      "observationIds": [
+        "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+        "recheck:motorsport-expo-car-culture:2026-12-04:motorsport"
+      ],
+      "note": "Both branded ticket pages agree for the two public weekend slots. Friday Motorsport header alone does not establish shared public admission; Friday not added."
+    },
+    {
+      "id": "recheck-claim:motorsport-expo-car-culture:2026-12-04:car-culture-uk:2027-02-28-hours",
+      "productionId": "motorsportExpoCarCulture",
+      "candidateKey": "car-culture-uk",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:car-culture-uk:2027-02-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "09:30–16:00 (general admission)"
+      },
+      "observationIds": [
+        "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+        "recheck:motorsport-expo-car-culture:2026-12-04:motorsport"
+      ],
+      "note": "Both branded ticket pages agree for the two public weekend slots. Friday Motorsport header alone does not establish shared public admission; Friday not added."
+    },
+    {
+      "id": "recheck-claim:motorsport-expo-car-culture:2026-12-04:motorsport-expo:2027-02-27-hours",
+      "productionId": "motorsportExpoCarCulture",
+      "candidateKey": "motorsport-expo",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-27"
+        ]
+      },
+      "historicalDecisionId": "decision:motorsport-expo:2027-02-27-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "09:30–17:00 (general admission)"
+      },
+      "observationIds": [
+        "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+        "recheck:motorsport-expo-car-culture:2026-12-04:motorsport"
+      ],
+      "note": "Both branded ticket pages agree for the two public weekend slots. Friday Motorsport header alone does not establish shared public admission; Friday not added."
+    },
+    {
+      "id": "recheck-claim:motorsport-expo-car-culture:2026-12-04:motorsport-expo:2027-02-28-hours",
+      "productionId": "motorsportExpoCarCulture",
+      "candidateKey": "motorsport-expo",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:motorsport-expo:2027-02-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "09:30–16:00 (general admission)"
+      },
+      "observationIds": [
+        "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+        "recheck:motorsport-expo-car-culture:2026-12-04:motorsport"
+      ],
+      "note": "Both branded ticket pages agree for the two public weekend slots. Friday Motorsport header alone does not establish shared public admission; Friday not added."
+    }
+  ]
+}
