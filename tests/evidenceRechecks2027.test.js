@@ -5,13 +5,13 @@ import {readRechecks,recheckCoverage,recheckSummary} from "../scripts/evidence/r
 const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldCoverage(db);
 test("targeted rechecks append corroboration and unknowns without rewriting archived dispositions",()=>{
  const b=readRechecks(root),result=recheckCoverage(db,rows,b),s=recheckSummary(result);
- expect(s).toEqual({observations:150,retrieved:138,slots:560,corroboratedSelected:496,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:13,productionChanged:false});
+ expect(s).toEqual({observations:166,retrieved:153,slots:572,corroboratedSelected:506,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:15,productionChanged:false});
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="admission").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="hours"&&r.date!=="2027-01-10").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.observations.find(o=>o.id.endsWith(":old")).outcome).toBe("page-inaccessible-via-retrieval-tool");
  expect(result.slots.filter(r=>r.productionId==="hallPlaceFarmers")).toHaveLength(10);
  expect(result.slots.filter(r=>r.productionId==="hallPlaceFarmers").every(r=>r.historicalStatus==="selected")).toBe(true);
- const counts={ealingRecordFair:72,canaryWharfWinterLights:60,londonComicMart:35,londonCoinFair:25,destinationsTravelShow:20,kewOrchids:37,londonFilmFair:25,judysHydePark:20,treasureHouseFair:14,freshArtFair:15,goldsmithsFair:12,judysMarylebone:10,southbankWinterLight:20,thamesmeadModelRailway:10,adventureTravelShow:10,judysCrouchEnd:10,megaConLiveLondon:8,spiritOfChristmas:7,londonAnimeGamingCon:6,mcmLondonComicCon:6,judysEastLondon:5,judysHampstead:5,judysBlackheath:5,judysBattersea:5,judysChelsea:5,judysWandsworth:5,judysRegentsPark:5,vipRecordVictoria:9,futureIconsSelects:4,ceramicArtLondon:4,giantLondonFlea:4,newGamePlus:4,britishArtFair:3,londonConcours:3,collectFair:3,dulwichBeerCiderFestival:3,hydeParkWinterWonderland:3,peckhamSalvageYard:3,vipRecordRussellSquare:2,motorsportExpoCarCulture:2,ageExchangeBookSale:4,chelseaRareBookFair:2};
+ const counts={ealingRecordFair:72,canaryWharfWinterLights:60,londonComicMart:35,londonCoinFair:25,destinationsTravelShow:20,kewOrchids:37,londonFilmFair:25,judysHydePark:20,treasureHouseFair:14,freshArtFair:15,goldsmithsFair:12,judysMarylebone:10,southbankWinterLight:20,thamesmeadModelRailway:10,adventureTravelShow:10,judysCrouchEnd:10,megaConLiveLondon:8,spiritOfChristmas:7,londonAnimeGamingCon:6,mcmLondonComicCon:6,judysEastLondon:5,judysHampstead:5,judysBlackheath:5,judysBattersea:5,judysChelsea:5,judysWandsworth:5,judysRegentsPark:5,vipRecordVictoria:12,futureIconsSelects:4,ceramicArtLondon:4,giantLondonFlea:4,newGamePlus:4,britishArtFair:3,londonConcours:3,collectFair:3,dulwichBeerCiderFestival:3,hydeParkWinterWonderland:3,peckhamSalvageYard:3,vipRecordRussellSquare:2,motorsportExpoCarCulture:2,ageExchangeBookSale:4,chelseaRareBookFair:2,antiqueDollBearToy:1,hamFair:1,hampsteadRegentsWeddingFair:1,independentSchoolsShowSpring:1,kensingtonAntiques:1,listedPropertyShow:2,littleChildrensMarketEnfield:1,loanhoodBarkingClothesSwap:1};
  for(const [id,n] of Object.entries(counts))expect(result.slots.filter(r=>r.productionId===id)).toHaveLength(n);
  expect(result.slots.filter(r=>r.productionId==="canaryWharfWinterLights"&&r.field==="hours").every(r=>r.historicalStatus==="unknown"&&r.rechecks.every(c=>c.status==="still-unknown"))).toBe(true);
  expect(result.observations.find(o=>o.id==="recheck:canary-wharf-winter-lights:2026-12-04:visitor").outcome).toBe("page-inaccessible-via-retrieval-tool");
@@ -35,6 +35,8 @@ test("targeted rechecks append corroboration and unknowns without rewriting arch
  expect(result.slots.filter(r=>r.productionId==="motorsportExpoCarCulture").every(r=>r.rechecks.length===2)).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="hydeParkWinterWonderland").every(r=>r.rechecks.every(c=>c.normalizedValue.exactJanuaryTariff===null))).toBe(true);
  expect(result.observations.filter(o=>o.id.startsWith("recheck:peckham-salvage-yard:")&&o.outcome==="page-inaccessible-via-retrieval-tool")).toHaveLength(2);
+ expect(result.slots.filter(r=>r.productionId==="kensingtonAntiques"&&r.rechecks.some(c=>c.status==="conflicting-selected-review"))).toHaveLength(1);
+ expect(result.slots.filter(r=>r.productionId==="listedPropertyShow"&&r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date)).toEqual(["2027-02-06"]);
  const normal=result.slots.filter(r=>r.kind==="normal-rule");
  expect(normal).toHaveLength(20);
  expect(normal.every(r=>r.date===null)).toBe(true);

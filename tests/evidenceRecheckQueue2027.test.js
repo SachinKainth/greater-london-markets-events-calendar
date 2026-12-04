@@ -22,7 +22,8 @@ test("event-level priority queue recognises corroboration without discarding con
  const checked=queue.filter(r=>["collectFair","dulwichBeerCiderFestival","hydeParkWinterWonderland","peckhamSalvageYard","vipRecordRussellSquare","motorsportExpoCarCulture"].includes(r.productionId));
  expect(checked).toHaveLength(16);
  expect(checked.every(r=>["corroborated-provenance-gap","corroborated-conflict-scope-reviewed"].includes(r.recheckStatus))).toBe(true);
- expect(s.currentSourceConflictReviewRequired).toBe(13);
+ expect(s.currentSourceConflictReviewRequired).toBe(15);
+ expect(queue.filter(r=>r.recheckStatus==="not-yet-corroborated")).toHaveLength(0);
  const normal=queue.filter(r=>r.kind==="normal-rule");
  expect(normal).toHaveLength(20);
  expect(normal.every(r=>r.recheckStatus!=="not-yet-corroborated")).toBe(true);
