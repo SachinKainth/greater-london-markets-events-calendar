@@ -9,10 +9,13 @@ test("atomic reviews preserve exact legacy claim, observation, original URL and 
   expect(ids.has(r.legacyClaimId)).toBe(false);ids.add(r.legacyClaimId);
   const {c,m}=claims.get(r.legacyClaimId);const o=m.observations.find(o=>o.id===r.observationId);
   expect(c.observationId).toBe(o.id);expect(r.archive).toBe(m.archive.path);expect(r.pointer).toBe(c.origin.pointer);expect(r.rawValue).toEqual(c.rawValue);expect(r.sourceId).toBe(o.sourceId);expect(r.consultation).toEqual(o.consultation);expect(r.recordedOutcome).toBe(o.recordedOutcome);
-  expect(c.subject.productionIds).toContain(r.productionId);
+  if(r.productionId!==null)expect(c.subject.productionIds).toContain(r.productionId);
+  else expect(c.subject.productionIds).toHaveLength(0);
+  if(r.candidateKey)expect(c.subject.candidateKeys).toContain(r.candidateKey);
   expect(r.facts.length).toBeGreaterThan(0);
-  for(const f of r.facts){expect(factIds.has(f.id)).toBe(false);factIds.add(f.id);expect(f.field).toBeTruthy();expect(f.scope).toBeTruthy();expect(f.rationale).toBeTruthy();expect(["supports-frozen-rule","conflict","unresolved","historical-only","not-visitor-fact"]).toContain(f.disposition);
+  for(const f of r.facts){expect(factIds.has(f.id)).toBe(false);factIds.add(f.id);expect(f.field).toBeTruthy();expect(f.scope).toBeTruthy();expect(f.rationale).toBeTruthy();expect(["supports-frozen-rule","supports-frozen-date","conflict","unresolved","historical-only","not-visitor-fact"]).toContain(f.disposition);
    if(f.comparison){const p=db.inventory.production.find(p=>p.id===r.productionId);expect(f.comparison.path.reduce((v,k)=>v[k],p)).toEqual(f.comparison.expectedFrozenValue);}
+   if(f.disposition==="supports-frozen-date"){expect(f.comparison).toBeTruthy();expect(f.value.every(d=>f.comparison.expectedFrozenValue.some(e=>e.date===d))).toBe(true);}
   }
  }
  expect(atomicReviewCoverage(db,reviews)).toHaveLength(1103);
