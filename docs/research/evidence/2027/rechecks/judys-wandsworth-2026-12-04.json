@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-wandsworth-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-wandsworth:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+      "url": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,34–38,61–63",
+      "facts": "28 Feb 2027; 11:00–16:00; Le Gothique. Organiser address still to be confirmed; adult price referred to ticket page. Under 16 free."
+    },
+    {
+      "id": "recheck:judys-wandsworth:2026-12-04:ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/judys-wandsworth-market-tickets-2005647362251?aff=Website",
+      "url": "https://www.eventbrite.co.uk/e/judys-wandsworth-market-tickets-2005647362251?aff=Website",
+      "publisher": "Judy's / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "event listing title and details",
+      "facts": "Edition date and hours confirmed; adult tariff not established by retrieved listing."
+    },
+    {
+      "id": "recheck:judys-wandsworth:2026-12-04:venue",
+      "sourceId": "source:https://www.legothique.co.uk/",
+      "url": "https://www.legothique.co.uk/",
+      "publisher": "Le Gothique",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 20,73–85",
+      "facts": "Le Gothique is within Royal Victoria Patriotic Building, John Archer Way, Wandsworth Common SW18 3SX. Restaurant hours are not market hours."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-wandsworth:2026-12-04:dates",
+      "productionId": "judysWandsworth",
+      "candidateKey": null,
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-wandsworth:2027-02-28-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-28"
+      ],
+      "observationIds": [
+        "recheck:judys-wandsworth:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-wandsworth:2026-12-04:hours",
+      "productionId": "judysWandsworth",
+      "candidateKey": null,
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-wandsworth:2027-02-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:judys-wandsworth:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-wandsworth:2026-12-04:venue",
+      "productionId": "judysWandsworth",
+      "candidateKey": null,
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-wandsworth:2027-02-28-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Le Gothique, Royal Victoria Patriotic Building, John Archer Way, London SW18 3SX",
+      "observationIds": [
+        "recheck:judys-wandsworth:2026-12-04:event",
+        "recheck:judys-wandsworth:2026-12-04:venue"
+      ],
+      "note": "Named venue on edition listing; venue operator separately confirms standing address. Organiser address field remains unfilled."
+    },
+    {
+      "id": "recheck-claim:judys-wandsworth:2026-12-04:publicEligibility",
+      "productionId": "judysWandsworth",
+      "candidateKey": null,
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-wandsworth:2027-02-28-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-wandsworth:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-wandsworth:2026-12-04:admission",
+      "productionId": "judysWandsworth",
+      "candidateKey": null,
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-wandsworth:2027-02-28-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-wandsworth:2026-12-04:event",
+        "recheck:judys-wandsworth:2026-12-04:ticket"
+      ],
+      "note": "Adult tariff not established by organiser or linked ticket listing; under-16 free concession recorded in observation."
+    }
+  ]
+}
