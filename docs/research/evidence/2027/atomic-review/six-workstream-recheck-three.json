@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "batch": "six-workstream-recheck-three",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, programme and session scope, prior editions, access gaps and conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "East Street IG11 8EU, Monday–Saturday 09:00–17:00, public retail market.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "East Street IG11 8EU",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "public-access",
+          "value": "public retail market",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Mon/Tue/Thu/Fri/Sat; Barking and Dagenham Council identified as operator. No visitor hours stated; stall rents not visitor prices.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Mon/Tue/Thu/Fri/Sat",
+          "scope": "Wednesday omitted vs six-day source",
+          "disposition": "conflict",
+          "rationale": "Wednesday omitted vs six-day source"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "operator",
+          "value": "Barking and Dagenham Council",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "visitor hours unstated"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "seller-fee",
+          "value": "stall rents",
+          "scope": "not visitor prices",
+          "disposition": "not-visitor-fact",
+          "rationale": "not visitor prices"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-barking-dagenham/london-borough-of-barking-dagenham/access-guides/barking-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Same five days as NMTF; postcode IG11 8GN differs from Redbridge directory.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "recurrence",
+          "value": "same five days as NMTF",
+          "scope": "Wednesday discrepancy",
+          "disposition": "conflict",
+          "rationale": "Wednesday discrepancy"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "venue",
+          "value": "IG11 8GN",
+          "scope": "differs from Redbridge postcode",
+          "disposition": "conflict",
+          "rationale": "differs from Redbridge postcode"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "inaccessible",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "No additional evidence; do not assume Wednesday.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "Wednesday unconfirmed; no additional evidence"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Daily; Mon 08–18, Tue–Sun 08–midnight; individual units differ.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "recurrence",
+          "value": "daily",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–midnight",
+          "scope": "Tuesday–Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "exceptions",
+          "value": "individual units differ",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://brixtonvillage.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Market Row and Granville Arcade are one Brixton Village venue complex.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "identity",
+          "value": "Market Row and Granville Arcade one Brixton Village complex",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Daily; Mon 08–18, Tue–Sun 08–23:30; some businesses closed Mondays. Site footer copyright 2021, not a publication date.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": "daily",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–23:30",
+          "scope": "Tue–Sun conflicts with midnight",
+          "disposition": "conflict",
+          "rationale": "Tue–Sun conflicts with midnight"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "exceptions",
+          "value": "some businesses closed Mondays",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "source-date",
+          "value": "copyright 2021",
+          "scope": "not publication date",
+          "disposition": "not-visitor-fact",
+          "rationale": "not publication date"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.capitalantiquemarket.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "capital-antique-pimlico",
+      "rawValue": "First and third Saturday, free buyers 10–15; upcoming calendar empty.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "recurrence",
+          "value": "first and third Saturday",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "admission",
+          "value": "free",
+          "scope": "buyers",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "upcoming calendar empty"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "First two Saturdays and Sundays; listed Saturdays are 2026 dates, no 2027 Saturday dates. Sunday entry tiers and holiday caveats.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "recurrence",
+          "value": "first two Saturdays and Sundays",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "dates",
+          "value": "listed Saturdays 2026",
+          "scope": "not 2027",
+          "disposition": "not-visitor-fact",
+          "rationale": "not 2027"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 Saturdays absent"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "admission",
+          "value": "tiered",
+          "scope": "Sunday; amounts not repeated",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/8/facts#atomic-5",
+          "field": "exceptions",
+          "value": "holiday caveats",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/about",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "First and third Saturday contradicts home page; confirms Sundays.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "recurrence",
+          "value": "first and third Saturday",
+          "scope": "contradicts homepage first two",
+          "disposition": "conflict",
+          "rationale": "contradicts homepage first two"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Sundays",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "peckhamSalvageYard",
+      "candidateKey": "peckham-salvage-yard",
+      "rawValue": "Jan 16–17 envelope conflicts with separately ticketed Jan 16 Big South London Flea; April 11 and October 24 single dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "16–17 January envelope",
+          "scope": "16 January separately ticketed Big South London Flea",
+          "disposition": "conflict",
+          "rationale": "16 January separately ticketed Big South London Flea"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "dates",
+          "value": "11 April and 24 October",
+          "scope": "single dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "peckhamSalvageYard",
+      "candidateKey": "peckham-salvage-yard",
+      "rawValue": "17 Jan 2027, 10–17, £2 visitor admission, Unit 8, 133 Copeland Road SE15 3SN.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-17",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11/facts#atomic-3",
+          "field": "admission",
+          "value": "£2",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/11/facts#atomic-4",
+          "field": "venue",
+          "value": "Unit 8, 133 Copeland Road SE15 3SN",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "peckhamSalvageYard",
+      "candidateKey": "peckham-salvage-yard",
+      "rawValue": "11 Apr 2027, 10–17, £2 visitor admission, same address.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-04-11",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12/facts#atomic-3",
+          "field": "admission",
+          "value": "£2",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/12/facts#atomic-4",
+          "field": "venue",
+          "value": "same Unit 8 address",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "peckhamSalvageYard",
+      "candidateKey": "peckham-salvage-yard",
+      "rawValue": "24 Oct 2027, 10–17, £2 visitor admission, same address.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-10-24",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13/facts#atomic-3",
+          "field": "admission",
+          "value": "£2",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/13/facts#atomic-4",
+          "field": "venue",
+          "value": "same Unit 8 address",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kingstonChristmasMarket",
+      "candidateKey": "kingston-christmas",
+      "rawValue": "Christmas programme through 3 Jan 2027, Keston Events operates market; All Saints extension only to 24 Dec. Published 3 Nov 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": "through 3 January 2027",
+          "scope": "Christmas programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "operator",
+          "value": "Keston Events",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14/facts#atomic-3",
+          "field": "dates",
+          "value": "through 24 December",
+          "scope": "All Saints extension only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/14/facts#atomic-4",
+          "field": "source-publication",
+          "value": "3 November 2026",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://kingstonuponthames.info/christmas",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kingstonChristmasMarket",
+      "candidateKey": "kingston-christmas",
+      "rawValue": "Market 12 Nov–3 Jan, no individual holiday hours stated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "dates",
+          "value": "12 November–3 January",
+          "scope": "market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "individual holiday hours absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/16/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.kingstonchristmasmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "inaccessible",
+      "productionId": "kingstonChristmasMarket",
+      "candidateKey": "kingston-christmas",
+      "rawValue": "No direct holiday timetable recovered.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/16/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "no direct holiday timetable recovered"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full article",
+      "productionId": "kingstonChristmasMarket",
+      "candidateKey": "kingston-christmas",
+      "rawValue": "Daily except Christmas Day through 3 Jan; Fri/Sat stalls 10–20, Sun 10–18; separate entertainment hours. Published 13 Nov 2026. Await operator recheck for Jan 1.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-1",
+          "field": "recurrence",
+          "value": "daily through 3 January",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Christmas Day closed",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–20:00",
+          "scope": "Fri/Sat stalls",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "Sunday stalls",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-5",
+          "field": "programme",
+          "value": "separate entertainment hours",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-6",
+          "field": "source-publication",
+          "value": "13 November 2026",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/17/facts#atomic-7",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "1 January operator recheck pending at time"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/18/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/18",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://www.britishartfair.co.uk/fair-information",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "britishArtFair",
+      "candidateKey": null,
+      "rawValue": "23–26 Sep 2027; 23 Sep collectors preview; no hour values.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/18/facts#atomic-1",
+          "field": "dates",
+          "value": "23–26 September 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/18/facts#atomic-2",
+          "field": "dates",
+          "value": "23 September",
+          "scope": "collectors preview",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/18/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/19/facts",
+      "sourceId": "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "britishArtFair",
+      "candidateKey": null,
+      "rawValue": "Explicit conflicting 24–27 Sep 2027; tickets mid-June 2027. Release dated 27 Sep 2026. Do not select new dates without reconciliation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19/facts#atomic-1",
+          "field": "dates",
+          "value": "24–27 September 2027",
+          "scope": "conflicts with visitor range",
+          "disposition": "conflict",
+          "rationale": "conflicts with visitor range"
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19/facts#atomic-2",
+          "field": "ticket-release",
+          "value": "mid-June 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19/facts#atomic-3",
+          "field": "source-publication",
+          "value": "27 September 2026",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/20/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/20",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/20/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbcitybrowse",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "inaccessible",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "No additional verified details; secondary listing not enough.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/20/facts#atomic-1",
+          "field": "corroboration",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "no additional verified details; secondary listing insufficient"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/21/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/21",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/21/facts",
+      "sourceId": "source:https://stallday.co.uk/markets/spitalfields-arts-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed snippet",
+      "productionId": "spitalfieldsArtsMarket",
+      "candidateKey": "spitalfields-arts-market",
+      "rawValue": "33 dates from Dec 2026 to Dec 2027 reported; no primary source, not verification.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/21/facts#atomic-1",
+          "field": "dates",
+          "value": "33 dates December 2026–December 2027",
+          "scope": "exact dates not repeated",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/21/facts#atomic-2",
+          "field": "corroboration",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "no primary source"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/22/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/22",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/22/facts",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "full indexed page text; direct open zero lines",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Explicit all 16 2027 dates and hours match #107; preserve distinction from direct access.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/22/facts#atomic-1",
+          "field": "dates",
+          "value": "all 16 2027 dates match #107",
+          "scope": "exact dates not repeated",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/22/facts#atomic-2",
+          "field": "source-context",
+          "value": "hours match #107; distinguish from direct access",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/23/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/23",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/23/facts",
+      "sourceId": "source:https://localmakers.uk/market-locations/wanstead",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "full indexed page text",
+      "productionId": "localMakers",
+      "candidateKey": null,
+      "rawValue": "27 Nov 2027 11–16, free visitor entry. Corroborates #107.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/23/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-11-27",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/23/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/23/facts#atomic-3",
+          "field": "admission",
+          "value": "free",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/24/facts",
+      "observationId": "observation:2027-six-workstream-recheck-three-2026-12-03.json#/observations/24",
+      "archive": "docs/research/verification/2027-six-workstream-recheck-three-2026-12-03.json",
+      "pointer": "/observations/24/facts",
+      "sourceId": "source:https://localmakers.uk/markets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed excerpt; direct open zero lines",
+      "productionId": "localMakers",
+      "candidateKey": null,
+      "rawValue": "London dates and 11–16 hours in returned section; not a new verification of whole year.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/24/facts#atomic-1",
+          "field": "dates",
+          "value": "London dates in returned section",
+          "scope": "not whole-year verification",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/24/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
