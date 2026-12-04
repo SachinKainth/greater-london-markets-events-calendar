@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "chelsea-rare-book-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted dated event source review.",
+  "observations": [
+    {
+      "id": "recheck:chelsea-rare-book-fair:2026-12-04:home",
+      "sourceId": "source:https://www.chelseabookfair.com/",
+      "url": "https://www.chelseabookfair.com/",
+      "publisher": "Antiquarian Booksellers' Association",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 4–7,18–31",
+      "facts": "29–30 October 2027; daily hours 14–19 and 11–17."
+    },
+    {
+      "id": "recheck:chelsea-rare-book-fair:2026-12-04:general",
+      "sourceId": "source:https://www.chelseabookfair.com/about/general-information",
+      "url": "https://www.chelseabookfair.com/about/general-information",
+      "publisher": "Antiquarian Booksellers' Association",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 4–7,16–26",
+      "facts": "2027 header agrees with homepage; body contains 2026 dates and admissions, not transferable."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:chelsea-rare-book-fair:2026-12-04:dates",
+      "productionId": "chelseaRareBookFair",
+      "candidateKey": "chelsea-rare-book-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-29",
+          "2027-10-30"
+        ]
+      },
+      "historicalDecisionId": "decision:chelsea-rare-book-fair:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-10-29",
+        "2027-10-30"
+      ],
+      "observationIds": [
+        "recheck:chelsea-rare-book-fair:2026-12-04:home",
+        "recheck:chelsea-rare-book-fair:2026-12-04:general"
+      ],
+      "note": "Explicit 2027 homepage date and general-page header agree. Previous-year body and prices excluded."
+    }
+  ]
+}
