@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "new-admission-editorial-review-2026-12-04",
+  "reviewedOn": "2026-12-04",
+  "purpose": "Editorial review of newly evidenced admission values, not a fresh source consultation or publication change.",
+  "observations": [],
+  "claims": [],
+  "newValueReviews": [
+    {
+      "id": "new-value-review:londonFilmFair:admission:2026-12-04",
+      "productionId": "londonFilmFair",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-05",
+          "2027-11-07"
+        ]
+      },
+      "historicalDecisionId": "decision:london-film-fair:admission-later:v1",
+      "proposedClaimId": "recheck-claim:london-film-fair:2026-12-04:london-film-fair:admission-later",
+      "observationIds": [
+        "recheck:london-film-fair:2026-12-04:september",
+        "recheck:london-film-fair:2026-12-04:november",
+        "recheck:london-film-fair:2026-12-04:faq"
+      ],
+      "disposition": "accept-advertised-face-value",
+      "acceptedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "label": "early"
+          },
+          {
+            "amount": 7.5,
+            "label": "standard adult"
+          },
+          {
+            "amount": 6,
+            "eligibility": "pensioner/student/child 4–12"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under four"
+          }
+        ],
+        "mandatoryFees": {
+          "booking": "additional amount unknown"
+        }
+      },
+      "certainty": "qualified",
+      "publicationAction": "none",
+      "rationale": "Both edition-specific organiser pages advertise identical paid admission tiers; the organiser FAQ supplies the under-four condition. Accept the face-value tiers for these two dates only.",
+      "qualifications": [
+        "Early admission from 08:00; standard and concession entry from 10:00.",
+        "Under-four free entry requires an accompanying parent with a valid ticket.",
+        "Additional booking fee amount unknown; ticket availability and door tariff not independently established."
+      ],
+      "followUp": "Publish through a separate reviewed data change only after checking the current ticket information and retaining fee and eligibility qualifications."
+    },
+    {
+      "id": "new-value-review:adventureTravelShow:admission:2026-12-04",
+      "productionId": "adventureTravelShow",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:admission:v1",
+      "proposedClaimId": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:admission",
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:tickets",
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "disposition": "accept-advertised-face-value",
+      "acceptedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 11,
+            "eligibility": "adult",
+            "channel": "advance"
+          },
+          {
+            "amount": 4,
+            "eligibility": "age 5–15",
+            "channel": "advance"
+          }
+        ],
+        "mandatoryFees": {
+          "basis": "per order",
+          "amount": null
+        }
+      },
+      "certainty": "qualified",
+      "publicationAction": "none",
+      "rationale": "The organiser's ticket page explicitly advertises advance adult and child prices for the 2027 show; the visit page identifies the two dates. Accept the advance face-value tiers for those dates only.",
+      "qualifications": [
+        "Advance purchase only; door tariff unknown.",
+        "Booking fee per order, amount unknown; checkout was not retrieved.",
+        "Under-five admission not established."
+      ],
+      "followUp": "Publish through a separate reviewed data change only after checking the current ticket information and retaining fee and eligibility qualifications."
+    }
+  ]
+}
