@@ -1,3 +1,4 @@
+import process from "node:process";
 import {readEvidenceDatabase,toCsv} from "./evidence/database.js";
 import {readAtomicReviews} from "./evidence/atomicReview.js";
 import {frozenFactValidation,frozenFactSummary} from "./evidence/frozenFactValidation.js";
