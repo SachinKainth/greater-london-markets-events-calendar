@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "recordedOn": "2026-12-04",
+  "baselineValidationCommit": "0bb9b10505964753e0750bf5ab53d5435c3b2f11",
+  "attributionCommit": "67d0b740c73b249369b9afc0abc463455aa43763",
+  "baselineQueue": 799,
+  "totals": {
+    "productionAttributed": 183,
+    "heldExplicit": 13,
+    "heldOriginal": 175,
+    "unassigned": 357,
+    "ambiguous": 71
+  },
+  "groups": [
+    {
+      "group": 1,
+      "productionAttributed": 123,
+      "heldExplicit": 2,
+      "heldOriginal": 27,
+      "unassigned": 3,
+      "ambiguous": 0
+    },
+    {
+      "group": 2,
+      "productionAttributed": 0,
+      "heldExplicit": 0,
+      "heldOriginal": 19,
+      "unassigned": 124,
+      "ambiguous": 7
+    },
+    {
+      "group": 3,
+      "productionAttributed": 0,
+      "heldExplicit": 0,
+      "heldOriginal": 8,
+      "unassigned": 19,
+      "ambiguous": 34
+    },
+    {
+      "group": 4,
+      "productionAttributed": 0,
+      "heldExplicit": 0,
+      "heldOriginal": 66,
+      "unassigned": 77,
+      "ambiguous": 16
+    },
+    {
+      "group": 5,
+      "productionAttributed": 0,
+      "heldExplicit": 0,
+      "heldOriginal": 55,
+      "unassigned": 131,
+      "ambiguous": 14
+    },
+    {
+      "group": 6,
+      "productionAttributed": 60,
+      "heldExplicit": 11,
+      "heldOriginal": 0,
+      "unassigned": 3,
+      "ambiguous": 0
+    }
+  ],
+  "remainingAttributionQueue": 428,
+  "limitations": "Executed pure attribution and frozen-validation functions on all six archive groups from repository JSON; no full CLI or regression run confirmed yet. Attribution only, not claim verification. The frozen comparator continues to use original subjects until the effective-subject layer is implemented."
+}
