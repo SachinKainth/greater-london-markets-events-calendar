@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "batch": "acton-chalton-pilot",
+  "reviewedOn": "2026-12-04",
+  "method": "Manual historical narrative decomposition and comparison with frozen inventory. No fresh retrieval, no editorial decision override, no production changes. Supports-frozen-rule means consistency with historical selected rule only.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/0/observation",
+      "sourceId": "source:https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct",
+      "productionId": "actonGeneralMarket",
+      "rawValue": "Weather closures possible; last trading day before Christmas and reopening third week of January; inconsistent ordinary hours on this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-1",
+          "field": "exceptions",
+          "value": "Weather closures possible",
+          "scope": "normal-series",
+          "disposition": "unresolved",
+          "rationale": "Specific closures cannot be predicted."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-2",
+          "field": "exceptions",
+          "value": "Last trading day before Christmas and reopening third week of January",
+          "scope": "winter boundary",
+          "disposition": "unresolved",
+          "rationale": "The archived statement does not specify exact dates; do not treat frozen dates as independently proven."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-3",
+          "field": "hours",
+          "value": "Ordinary hours on this page internally inconsistent",
+          "scope": "normal-series",
+          "disposition": "conflict",
+          "rationale": "Dedicated timetable preferred historically; preserve inconsistency."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/1/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/1/observation",
+      "sourceId": "source:https://www.actonmarket.co.uk/opening-times",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct",
+      "productionId": "actonGeneralMarket",
+      "rawValue": "Normal Wed–Sat 10–16:30, detailed day breakdown and location W3 9NW.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-1",
+          "field": "recurrence",
+          "value": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "scope": "normal-series",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Dedicated timetable agrees with frozen weekdays.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days"
+            ],
+            "expectedFrozenValue": {
+              "3": {
+                "opens": "10:00",
+                "closes": "16:30"
+              },
+              "4": {
+                "opens": "10:00",
+                "closes": "16:30"
+              },
+              "5": {
+                "opens": "10:00",
+                "closes": "16:30"
+              },
+              "6": {
+                "opens": "10:00",
+                "closes": "16:30"
+              }
+            }
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:30"
+          },
+          "scope": "normal-series",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Dedicated timetable agrees with frozen hours.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:30"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-3",
+          "field": "venue",
+          "value": "W3 9NW",
+          "scope": "normal-series",
+          "disposition": "historical-only",
+          "rationale": "Recorded postcode; no venue comparison in frozen inventory."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/2/observation",
+      "sourceId": "source:https://www.actonmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct",
+      "productionId": "actonGeneralMarket",
+      "rawValue": "Homepage headline agrees Wed–Sat, secondary paragraph omits Saturday, Saturday trader spotlights support Saturday; late-Dec to late-Jan break.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-1",
+          "field": "recurrence",
+          "value": [
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday"
+          ],
+          "scope": "homepage headline",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Headline agrees with frozen weekdays."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-2",
+          "field": "recurrence",
+          "value": [
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "scope": "homepage secondary paragraph",
+          "disposition": "conflict",
+          "rationale": "Saturday omitted in secondary text; headline and trader spotlights support Saturday."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-3",
+          "field": "recurrence",
+          "value": "Saturday trader spotlights",
+          "scope": "homepage trader examples",
+          "disposition": "historical-only",
+          "rationale": "Corroboration of Saturday activity, not independently a dated calendar."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-4",
+          "field": "exceptions",
+          "value": "Late December to late January break",
+          "scope": "winter boundary",
+          "disposition": "unresolved",
+          "rationale": "Approximate wording differs from third-week description; no exact reopening established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/3/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/3/observation",
+      "sourceId": "source:https://www.camden.gov.uk/trading-fees-and-charges",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct",
+      "productionId": "chaltonStreetMarket",
+      "rawValue": "Apr 2026–Mar 2027 permanent non-hot-food licence Wed–Fri; temporary fees Mon–Sat; fees are trader tariffs not admission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/3/observation#atomic-1",
+          "field": "recurrence",
+          "value": {
+            "days": [
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "licencePeriod": "April 2026–March 2027",
+            "licenceType": "permanent non-hot-food"
+          },
+          "scope": "licence period",
+          "disposition": "historical-only",
+          "rationale": "Licence terms not proof of actual trading throughout 2027."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/3/observation#atomic-2",
+          "field": "recurrence",
+          "value": "Temporary fees Monday–Saturday",
+          "scope": "temporary pitch tariff",
+          "disposition": "historical-only",
+          "rationale": "Permitted pitches and tariff days do not establish active market days."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/3/observation#atomic-3",
+          "field": "admission",
+          "value": "Fees are trader tariffs",
+          "scope": "trader fee",
+          "disposition": "not-visitor-fact",
+          "rationale": "Do not use as visitor admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/4/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/4/observation",
+      "sourceId": "source:https://prod-web-assets.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct",
+      "productionId": "chaltonStreetMarket",
+      "rawValue": "Wed–Fri normal; from 19 Oct 2026 Mon–Fri trial; typically active 10–16.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-1",
+          "field": "recurrence",
+          "value": [
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "scope": "normal-series",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Ordinary rule agrees with conservative frozen weekdays.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days"
+            ],
+            "expectedFrozenValue": {
+              "3": {
+                "opens": "10:00",
+                "closes": "16:00",
+                "approximate": true
+              },
+              "4": {
+                "opens": "10:00",
+                "closes": "16:00",
+                "approximate": true
+              },
+              "5": {
+                "opens": "10:00",
+                "closes": "16:00",
+                "approximate": true
+              }
+            }
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "days": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "from": "2026-10-19"
+          },
+          "scope": "temporary trial",
+          "disposition": "unresolved",
+          "rationale": "Trial start recorded, no 2027 continuation established."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00",
+            "approximate": true
+          },
+          "scope": "normal-series",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Typical active hours, not permitted hours.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00",
+              "approximate": true
+            }
+          }
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/5/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/5/observation",
+      "sourceId": "source:https://www.camden.gov.uk/market-news",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": "chaltonStreetMarket",
+      "rawValue": "Announces Mon–Fri expansion from 19 Oct 2026; no permanent status explicitly established in returned excerpt.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/5/observation#atomic-1",
+          "field": "recurrence",
+          "value": {
+            "days": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
+            "from": "2026-10-19"
+          },
+          "scope": "trial announcement",
+          "disposition": "unresolved",
+          "rationale": "Announcement does not establish permanent status; retain conservative ordinary rule."
+        }
+      ]
+    }
+  ]
+}
