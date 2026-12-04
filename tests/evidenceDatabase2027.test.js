@@ -174,7 +174,13 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(rules.find(c=>c.productionId==="foodSt").recurrence).toBe("held");
     expect(occurrences.find(c=>c.productionId==="ageExchangeBookSale").hours).toBe("unknown");
     expect(rules.find(c=>c.productionId==="barnesFarmers").admission).toBe("unknown");
-    expect(occurrences.some(c=>c.missingFields.length>0)).toBe(true);
+    // All explicit slots now have a disposition; unknown and held remain unresolved.
+    expect(occurrences.every(c=>c.missingFields.length===0)).toBe(true);
+    expect(occurrences.some(c=>Object.values(c).includes("unknown"))).toBe(true);
+    expect(occurrences.some(c=>c.dates==="held")).toBe(true);
+    // Prove missing coverage remains detectable when a reviewed batch is absent.
+    const baseline={...db,curated:db.curated.filter(b=>b.batch!=="field-dated-market-reconciliation")};
+    expect(occurrenceEvidenceCoverage(baseline).some(c=>c.missingFields.length>0)).toBe(true);
     expect(exportEvidence(db,"occurrences")).toEqual(occurrences);
     expect(exportEvidence(db,"rules")).toEqual(rules);
   });

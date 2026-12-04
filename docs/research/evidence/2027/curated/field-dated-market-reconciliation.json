@@ -1,0 +1,647 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Date-specific historical field reconciliation for recurring series; no fresh retrieval or production edits.",
+  "batch": "field-dated-market-reconciliation",
+  "sources": [
+    {
+      "id": "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "publisher": "Surbiton Town Centre Partnership",
+      "type": "local partnership",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.maltbystreetmarket.co.uk/",
+      "url": "https://www.maltbystreetmarket.co.uk/",
+      "publisher": "Maltby Street Market",
+      "type": null,
+      "authority": null
+    },
+    {
+      "id": "source:https://chiswickcarbootsale.com/",
+      "url": "https://chiswickcarbootsale.com/",
+      "publisher": "Chiswick School PTA",
+      "type": "primary organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://chiswickcarbootsale.com/buyers",
+      "url": "https://chiswickcarbootsale.com/buyers",
+      "publisher": "Chiswick School PTA",
+      "type": "primary organiser",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:surbitonFarmersMarket:explicit-venue:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": "Maple Road, Surbiton KT6 4AW",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:surbitonFarmersMarket:explicit-borough:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:surbitonFarmersMarket:explicit-publicEligibility:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "free"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:maltbyStreetMarket:explicit-venue:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "Explicit reopening Saturday 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fridays 17:30–21:00; Arch 46 Ropewalk SE1 3PA.",
+      "normalizedValue": "Arch 46 Ropewalk SE1 3PA",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.maltbystreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:maltbyStreetMarket:explicit-borough:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "Explicit reopening Saturday 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fridays 17:30–21:00; Arch 46 Ropewalk SE1 3PA.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.maltbystreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:maltbyStreetMarket:explicit-publicEligibility:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "Explicit reopening Saturday 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fridays 17:30–21:00; Arch 46 Ropewalk SE1 3PA.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.maltbystreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:maltbyStreetMarket:explicit-admission:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "admission",
+      "rawValue": "Explicit reopening Saturday 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fridays 17:30–21:00; Arch 46 Ropewalk SE1 3PA.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.maltbystreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:carBoot:explicit-venue:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "venue",
+      "rawValue": "First Sunday except January, Staveley Road entrance W4 3UN. Explicit no January 2027 and 7 Feb, 7 Mar, 4 Apr 2027; later dates not listed. 06:30–12:30 includes early buyer 06:30–07:30 £5; standard entry from 07:30 £2; under 12 free. Current rates not guaranteed for all future editions.",
+      "normalizedValue": "Staveley Road entrance W4 3UN",
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/4/factualExtract",
+          "sourceIds": [
+            "source:https://chiswickcarbootsale.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:carBoot:explicit-borough:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "borough",
+      "rawValue": "First Sunday except January, Staveley Road entrance W4 3UN. Explicit no January 2027 and 7 Feb, 7 Mar, 4 Apr 2027; later dates not listed. 06:30–12:30 includes early buyer 06:30–07:30 £5; standard entry from 07:30 £2; under 12 free. Current rates not guaranteed for all future editions.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/4/factualExtract",
+          "sourceIds": [
+            "source:https://chiswickcarbootsale.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:carBoot:explicit-publicEligibility:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "publicEligibility",
+      "rawValue": "First Sunday except January, Staveley Road entrance W4 3UN. Explicit no January 2027 and 7 Feb, 7 Mar, 4 Apr 2027; later dates not listed. 06:30–12:30 includes early buyer 06:30–07:30 £5; standard entry from 07:30 £2; under 12 free. Current rates not guaranteed for all future editions.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "under12Free": "standing terms, not edition-specific"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/4/factualExtract",
+          "sourceIds": [
+            "source:https://chiswickcarbootsale.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:carBoot:explicit-admission:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "admission",
+      "rawValue": [
+        "First Sunday except January, Staveley Road entrance W4 3UN. Explicit no January 2027 and 7 Feb, 7 Mar, 4 Apr 2027; later dates not listed. 06:30–12:30 includes early buyer 06:30–07:30 £5; standard entry from 07:30 £2; under 12 free. Current rates not guaranteed for all future editions.",
+        "Separate parking and early buyer rates; current information explicitly headed 6 December 2026."
+      ],
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/4/factualExtract",
+          "sourceIds": [
+            "source:https://chiswickcarbootsale.com/"
+          ],
+          "attribution": "historical-record"
+        },
+        {
+          "path": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+          "pointer": "/observations/5/factualExtract",
+          "sourceIds": [
+            "source:https://chiswickcarbootsale.com/buyers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:surbitonFarmersMarket:explicit-venue:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Maple Road, Surbiton KT6 4AW",
+      "status": "selected",
+      "claimIds": [
+        "claim:surbitonFarmersMarket:explicit-venue:v3"
+      ],
+      "rationale": "Dated partnership listing states location.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbitonFarmersMarket:explicit-borough:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surbitonFarmersMarket:explicit-borough:v3"
+      ],
+      "rationale": "Listing does not explicitly name the administrative borough; no postcode inference.",
+      "nextReview": "Check edition-specific borough against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surbitonFarmersMarket:explicit-publicEligibility:v3",
+      "candidateKey": "surbiton-farmers",
+      "productionId": "surbitonFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "free"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:surbitonFarmersMarket:explicit-publicEligibility:v3"
+      ],
+      "rationale": "Dated listing explicitly identifies public edition and free entry.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:maltbyStreetMarket:explicit-venue:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Arch 46 Ropewalk SE1 3PA",
+      "status": "selected",
+      "claimIds": [
+        "claim:maltbyStreetMarket:explicit-venue:v3"
+      ],
+      "rationale": "Reopening announcement and current market location appear in same archived extract; no separate dated venue change recorded.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:maltbyStreetMarket:explicit-borough:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:maltbyStreetMarket:explicit-borough:v3"
+      ],
+      "rationale": "No explicit borough in reopening extract; retain geographic review.",
+      "nextReview": "Check edition-specific borough against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:maltbyStreetMarket:explicit-publicEligibility:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:maltbyStreetMarket:explicit-publicEligibility:v3"
+      ],
+      "rationale": "Reopening and standing timetable do not specify edition-specific visitor restrictions.",
+      "nextReview": "Check edition-specific publicEligibility against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:maltbyStreetMarket:explicit-admission:v3",
+      "candidateKey": "maltby-street",
+      "productionId": "maltbyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:maltbyStreetMarket:explicit-admission:v3"
+      ],
+      "rationale": "No edition-specific visitor tariff in archived reopening extract.",
+      "nextReview": "Check edition-specific admission against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:carBoot:explicit-venue:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "venue",
+      "selectedValue": "Staveley Road entrance W4 3UN",
+      "status": "selected",
+      "claimIds": [
+        "claim:carBoot:explicit-venue:v3"
+      ],
+      "rationale": "Announced dates and visitor entrance appear in same archived extract.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:carBoot:explicit-borough:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "borough",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:carBoot:explicit-borough:v3"
+      ],
+      "rationale": "No explicit administrative borough in announcement; do not infer from postcode.",
+      "nextReview": "Check edition-specific borough against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:carBoot:explicit-publicEligibility:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "under12Free": "standing terms, not edition-specific"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:carBoot:explicit-publicEligibility:v3"
+      ],
+      "rationale": "Archived date announcement includes public buyer entry tiers; future concession terms not guaranteed.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:carBoot:explicit-admission:v3",
+      "candidateKey": null,
+      "productionId": "carBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07",
+          "2027-03-07",
+          "2027-04-04"
+        ]
+      },
+      "field": "admission",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:carBoot:explicit-admission:v3"
+      ],
+      "rationale": "Standing rates are recorded separately and not guaranteed for these individual editions; retain the 2026 buyer-page qualification.",
+      "nextReview": "Check edition-specific admission against organiser or authoritative geographic evidence.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
