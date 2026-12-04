@@ -1,0 +1,745 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Explicit historical public eligibility reconciliation; no fresh retrieval or production edits.",
+  "batch": "field-eligibility-market-3",
+  "sources": [
+    {
+      "id": "source:https://www.braymarkets.co.uk/western-international-sunday-market",
+      "url": "https://www.braymarkets.co.uk/western-international-sunday-market",
+      "publisher": "Bray Markets",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "publisher": "Bray Markets",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.vennstreetmarket.co.uk/",
+      "url": "https://www.vennstreetmarket.co.uk/",
+      "publisher": "Venn Street Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://victoriaparkmarket.com/",
+      "url": "https://victoriaparkmarket.com/",
+      "publisher": "Victoria Park Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://woodstreetindoormarket.co.uk/visit.html",
+      "url": "https://woodstreetindoormarket.co.uk/visit.html",
+      "publisher": "Wood Street Indoor Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "publisher": "Croydon Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1",
+      "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1",
+      "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "publisher": "Islington Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.lowermarshmarket.com/visit",
+      "url": "https://www.lowermarshmarket.com/visit",
+      "publisher": "Lower Marsh Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.sjp.org.uk/whats-on/street-food-market/",
+      "url": "https://www.sjp.org.uk/whats-on/street-food-market/",
+      "publisher": "St James's Church",
+      "type": "venue/organiser",
+      "authority": null
+    },
+    {
+      "id": "source:https://shepherdsbushmarket.org/visiting/",
+      "url": "https://shepherdsbushmarket.org/visiting/",
+      "publisher": "Shepherd's Bush Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://ryelanemarket.com/visit",
+      "url": "https://ryelanemarket.com/visit",
+      "publisher": "Rye Lane Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "url": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "publisher": "Lewisham Council",
+      "type": "council",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:westernInternationalSundayMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/western-international-sunday-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:hounslowWestMarketCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:vennStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.vennstreetmarket.co.uk/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:victoriaParkMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://victoriaparkmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:woodStreetIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://woodstreetindoormarket.co.uk/visit.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:surreyStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:tachbrookStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:struttonGroundMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:whitecrossStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.islington.gov.uk/business/markets/market-information-for-customers"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lowerMarshMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.lowermarshmarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:stJamesStreetFoodMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.sjp.org.uk/whats-on/street-food-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:shepherdsBushMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://shepherdsbushmarket.org/visiting/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:ryeLaneIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://ryelanemarket.com/visit"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:telegraphHillMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not established",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-weekly-market-batch-three-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:westernInternationalSundayMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "western-international-sunday",
+      "productionId": "westernInternationalSundayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:westernInternationalSundayMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hounslowWestMarketCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "hounslow-west-market-boot",
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hounslowWestMarketCarBoot:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:vennStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "venn-street",
+      "productionId": "vennStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:vennStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:victoriaParkMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "victoria-park",
+      "productionId": "victoriaParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:victoriaParkMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:woodStreetIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "wood-street-indoor",
+      "productionId": "woodStreetIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:woodStreetIndoorMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:surreyStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "surrey-street",
+      "productionId": "surreyStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:surreyStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:tachbrookStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "tachbrook",
+      "productionId": "tachbrookStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:tachbrookStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:struttonGroundMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "strutton-ground",
+      "productionId": "struttonGroundMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:struttonGroundMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:whitecrossStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "whitecross",
+      "productionId": "whitecrossStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:whitecrossStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lowerMarshMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "lower-marsh",
+      "productionId": "lowerMarshMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:lowerMarshMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stJamesStreetFoodMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "st-james-street-food",
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stJamesStreetFoodMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:shepherdsBushMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "shepherds-bush",
+      "productionId": "shepherdsBushMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:shepherdsBushMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ryeLaneIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "rye-lane-indoor",
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ryeLaneIndoorMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:telegraphHillMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "telegraph-hill",
+      "productionId": "telegraphHillMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:telegraphHillMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

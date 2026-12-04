@@ -1,0 +1,807 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Explicit historical public eligibility reconciliation; no fresh retrieval or production edits.",
+  "batch": "field-eligibility-market-2",
+  "sources": [
+    {
+      "id": "source:https://www.camden.gov.uk/markets-in-camden",
+      "url": "https://www.camden.gov.uk/markets-in-camden",
+      "publisher": "Camden Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "publisher": "Hackney Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "publisher": "Hackney Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "publisher": "Hackney Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "publisher": "Newham Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "publisher": "Newham Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "publisher": "Newham Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "publisher": "Waltham Forest Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "publisher": "Waltham Forest Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "publisher": "Waltham Forest Council",
+      "type": "council",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:earlhamStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "earlham-street",
+      "productionId": "earlhamStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:goodgePlaceMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "goodge-place",
+      "productionId": "goodgePlaceMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:invernessStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "inverness-street",
+      "productionId": "invernessStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/2/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:leatherLaneMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "leather-lane",
+      "productionId": "leatherLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:plenderStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "plender-street",
+      "productionId": "plenderStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:queensCrescentMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "queens-crescent",
+      "productionId": "queensCrescentMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:swissCottageMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "swiss-cottage-general",
+      "productionId": "swissCottageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.camden.gov.uk/markets-in-camden"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:ridleyRoadMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "ridley-road",
+      "productionId": "ridleyRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:hoxtonStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hoxton-street",
+      "productionId": "hoxtonStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:ridleyRoadSundayCollective:field-eligibility-reconciliation:v1",
+      "candidateKey": "ridley-road-sunday",
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:stratfordIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "stratford-indoor",
+      "productionId": "stratfordIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/6"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:stratfordOutdoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "stratford-outdoor",
+      "productionId": "stratfordOutdoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/11/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/7"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:theGroveMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "the-grove",
+      "productionId": "theGroveMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/8"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:walthamstowMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-traditional",
+      "productionId": "walthamstowMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/13/facts",
+          "sourceIds": [
+            "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:walthamstowSundaySocialMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-sunday-social",
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/14/facts",
+          "sourceIds": [
+            "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lloydParkMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "lloyd-park",
+      "productionId": "lloydParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "not specified",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+          "pointer": "/observations/15/facts",
+          "sourceIds": [
+            "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:earlhamStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "earlham-street",
+      "productionId": "earlhamStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:earlhamStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:goodgePlaceMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "goodge-place",
+      "productionId": "goodgePlaceMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:goodgePlaceMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:invernessStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "inverness-street",
+      "productionId": "invernessStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:invernessStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:leatherLaneMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "leather-lane",
+      "productionId": "leatherLaneMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:leatherLaneMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:plenderStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "plender-street",
+      "productionId": "plenderStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:plenderStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:queensCrescentMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "queens-crescent",
+      "productionId": "queensCrescentMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:queensCrescentMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:swissCottageMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "swiss-cottage-general",
+      "productionId": "swissCottageMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:swissCottageMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ridleyRoadMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "ridley-road",
+      "productionId": "ridleyRoadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ridleyRoadMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hoxtonStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hoxton-street",
+      "productionId": "hoxtonStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hoxtonStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ridleyRoadSundayCollective:field-eligibility-reconciliation:v1",
+      "candidateKey": "ridley-road-sunday",
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ridleyRoadSundayCollective:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stratfordIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "stratford-indoor",
+      "productionId": "stratfordIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stratfordIndoorMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stratfordOutdoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "stratford-outdoor",
+      "productionId": "stratfordOutdoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:stratfordOutdoorMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:theGroveMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "the-grove",
+      "productionId": "theGroveMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:theGroveMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-traditional",
+      "productionId": "walthamstowMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:walthamstowMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowSundaySocialMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-sunday-social",
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:walthamstowSundaySocialMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lloydParkMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "lloyd-park",
+      "productionId": "lloydParkMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:lloydParkMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

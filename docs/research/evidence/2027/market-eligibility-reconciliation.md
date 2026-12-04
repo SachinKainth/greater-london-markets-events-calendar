@@ -1,0 +1,3 @@
+# Recurring-market public eligibility reconciliation
+
+Six independent groups, 84 historically missing public eligibility decisions. 22 selected historical access descriptions (three explicitly priced public car boots and 19 public markets in the LFM operator directory); 62 explicit unknowns, with source-linked review rationale and follow-up. No assumption of free admission, individual 2027 access, or unrestricted entry. All original decisions and historical records are retained. Unknown decisions are not verification and remain in the field-gap queue. CI checks that each new decision fills a previously missing slot without overwriting another decision. No production changes or fresh retrieval.

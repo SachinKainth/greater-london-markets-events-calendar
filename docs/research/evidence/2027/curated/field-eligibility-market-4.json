@@ -1,0 +1,419 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Explicit historical public eligibility reconciliation; no fresh retrieval or production edits.",
+  "batch": "field-eligibility-market-4",
+  "sources": [
+    {
+      "id": "source:https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "url": "https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "publisher": "Calthorpe Community Garden",
+      "type": "organiser ticket listing",
+      "authority": null
+    },
+    {
+      "id": "source:https://walthamstowsundaysocial.com/",
+      "url": "https://walthamstowsundaysocial.com/",
+      "publisher": "Social Street Markets",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://westgreenmarket.com/",
+      "url": "https://westgreenmarket.com/",
+      "publisher": "West Green Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "url": "https://www.aceeventsltd.co.uk/our-markets",
+      "publisher": "Ace Events",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://duckpondmarket.com/ruislip",
+      "url": "https://duckpondmarket.com/ruislip",
+      "publisher": "Duck Pond Market",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "url": "https://urbanmakers.co.uk/info-for-visitors",
+      "publisher": "Urban Makers",
+      "type": "operator",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:calthorpeFleaMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "calthorpe-flea",
+      "productionId": "calthorpeFleaMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Third Sunday 10–14; £15 pitch; visitor price unspecified. Multiple dates, no individual target-year dates exposed.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:chingfordSaturdayMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "chingford-saturday",
+      "productionId": "chingfordSaturdayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Second Saturday 09–17, Station Road E4.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://walthamstowsundaysocial.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:westGreenMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "west-green",
+      "productionId": "westGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "First Saturday, Harris Primary School Playground N15 3QR; no hours visible.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://westgreenmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:walthamstowSaturdaySocial:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-saturday-social",
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Every Saturday 11–17, Town Square.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://walthamstowsundaysocial.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:southWoodfordMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "south-woodford",
+      "productionId": "southWoodfordMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Third Sunday 10–16, George Lane E18 1AY.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.aceeventsltd.co.uk/our-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:wansteadMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "wanstead",
+      "productionId": "wansteadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "First Sunday 10–16, High Street E11 2AE; 2026 special December 19.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/12/facts",
+          "sourceIds": [
+            "source:https://www.aceeventsltd.co.uk/our-markets"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:ruislipDuckPondMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "duck-pond-ruislip",
+      "productionId": "ruislipDuckPondMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "First/third Sundays 10–15, Great Barn HA4 7QL. Undated January 18 reopening, not Sunday in 2027.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/15/facts",
+          "sourceIds": [
+            "source:https://duckpondmarket.com/ruislip"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:urbanMakersSpitalfields:field-eligibility-reconciliation:v1",
+      "candidateKey": "urban-makers-spitalfields",
+      "productionId": "urbanMakersSpitalfields",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Every Wednesday and last weekend monthly.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+          "pointer": "/observations/17/facts",
+          "sourceIds": [
+            "source:https://urbanmakers.co.uk/info-for-visitors"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:calthorpeFleaMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "calthorpe-flea",
+      "productionId": "calthorpeFleaMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:calthorpeFleaMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:chingfordSaturdayMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "chingford-saturday",
+      "productionId": "chingfordSaturdayMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:chingfordSaturdayMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:westGreenMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "west-green",
+      "productionId": "westGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:westGreenMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:walthamstowSaturdaySocial:field-eligibility-reconciliation:v1",
+      "candidateKey": "walthamstow-saturday-social",
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:walthamstowSaturdaySocial:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:southWoodfordMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "south-woodford",
+      "productionId": "southWoodfordMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:southWoodfordMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:wansteadMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "wanstead",
+      "productionId": "wansteadMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:wansteadMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:ruislipDuckPondMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "duck-pond-ruislip",
+      "productionId": "ruislipDuckPondMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:ruislipDuckPondMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:urbanMakersSpitalfields:field-eligibility-reconciliation:v1",
+      "candidateKey": "urban-makers-spitalfields",
+      "productionId": "urbanMakersSpitalfields",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:urbanMakersSpitalfields:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
