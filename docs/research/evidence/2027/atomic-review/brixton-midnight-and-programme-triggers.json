@@ -1,0 +1,677 @@
+{
+  "schemaVersion": 1,
+  "batch": "brixton-midnight-and-programme-triggers",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; preserve source-specific conflicts, old editions, held candidates and uncertainty. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/0/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/0/observation",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct page",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Market opening hours Mon 08:00–18:00; Tue–Sun 08:00–midnight; individual store hours vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/0/observation#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/0/observation#atomic-2",
+          "field": "hours",
+          "value": "08:00–midnight",
+          "scope": "Tue–Sun",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/0/observation#atomic-3",
+          "field": "exceptions",
+          "value": "Individual store hours vary",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/1/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/1/observation",
+      "sourceId": "source:https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct page",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Trader site Mon 08:00–18:00, Tue–Sun 08:00–23:30; discrepancy retained.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/1/observation#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/1/observation#atomic-2",
+          "field": "hours",
+          "value": "08:00–23:30",
+          "scope": "Tue–Sun",
+          "disposition": "conflict",
+          "rationale": "Trader association conflicts with operator midnight closing."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/2/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/2/observation",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/35659195-brixton-village",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct page",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Identifies both markets collectively; confirms 08:00–midnight Tue–Sun and Mon 08:00–18:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/2/observation#atomic-1",
+          "field": "venue",
+          "value": "Both markets collectively",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/2/observation#atomic-2",
+          "field": "hours",
+          "value": "08:00–midnight",
+          "scope": "Tue–Sun",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/2/observation#atomic-3",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/3/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/3/observation",
+      "sourceId": "source:https://www.bfi.org.uk/press-releases-media-enquiries/press-releases",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct page",
+      "productionId": null,
+      "candidateKey": "bfi-flare",
+      "rawValue": "Official press index dates festival 17–28 March 2027; index dates release 11 November 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/3/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-17",
+            "2027-03-28"
+          ],
+          "scope": "festival envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/3/observation#atomic-2",
+          "field": "publicationDate",
+          "value": "2026-11-11",
+          "scope": "press index",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/4/observation",
+      "sourceId": "source:https://core-cms.bfi.org.uk/media/45811/download",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct PDF text and page 1 screenshot inspected",
+      "productionId": null,
+      "candidateKey": "bfi-flare",
+      "rawValue": "Headline 17–28 March 2027; body includes inconsistent 2026 year and dateline 10 November 2026. Programme launch Tuesday 16 February 2027; press accreditation next day. No individual screening schedule.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-17",
+            "2027-03-28"
+          ],
+          "scope": "festival envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-2",
+          "field": "dates",
+          "value": "2026 body year",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Headline specifies 2027."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-3",
+          "field": "publicationDate",
+          "value": "2026-11-10",
+          "scope": "dateline",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-4",
+          "field": "reviewTrigger",
+          "value": "2027-02-16",
+          "scope": "programme launch",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-5",
+          "field": "dates",
+          "value": "2027-02-17",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Press accreditation, not visitor session."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/4/observation#atomic-6",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No individual screening timetable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/5/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/5/observation",
+      "sourceId": "source:https://www.bfi.org.uk/explore-our-festivals/submissions-are-now-open-2027-edition-bfi-flare-london-lgbtqia-film-festival",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "bfi-flare",
+      "rawValue": "Submission page says March 2027 dates TBC, superseded by later press announcement.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/5/observation#atomic-1",
+          "field": "dates",
+          "value": "March 2027",
+          "scope": "earlier submissions notice",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/5/observation#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Earlier TBC superseded by later announcement."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/6/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/6/observation",
+      "sourceId": "source:https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "bfi-london-film-festival",
+      "rawValue": "71st festival 6–17 October 2027; no 2027 screening timetable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/6/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-10-06",
+            "2027-10-17"
+          ],
+          "scope": "festival envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/6/observation#atomic-2",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Screening timetable absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/7/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/7/observation",
+      "sourceId": "source:https://open-city.org.uk/open-house-festival",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct page",
+      "productionId": null,
+      "candidateKey": "open-house-festival",
+      "rawValue": "Early summer 2027 programme publication, mid-July ticketed bookings; 2026 programme remains displayed until then.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/7/observation#atomic-1",
+          "field": "reviewTrigger",
+          "value": "Early summer 2027",
+          "scope": "programme publication",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/7/observation#atomic-2",
+          "field": "reviewTrigger",
+          "value": "Mid-July 2027",
+          "scope": "ticketed bookings",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/7/observation#atomic-3",
+          "field": "programme",
+          "value": "2026 programme displayed",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target year."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/8/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/8/observation",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "other-art-fair",
+      "rawValue": "11–14 March 2027 headline; October 2026 public hours in footer; do not transfer.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/8/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-11",
+            "2027-03-14"
+          ],
+          "scope": "headline envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/8/observation#atomic-2",
+          "field": "hours",
+          "value": "October 2026 footer",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior-year hours not transferable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/9/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/9/observation",
+      "sourceId": "source:https://www.theotherartfair.com/london/tickets/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "other-art-fair",
+      "rawValue": "Ticket page still displays October opening-night and public-day hours, target-year timetable not verified.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/9/observation#atomic-1",
+          "field": "hours",
+          "value": "October opening-night and public hours",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/9/observation#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Target-year timetable unverified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/10/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/10/observation",
+      "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "Anniversary events 18–24 October 2027 at multiple London venues; no fair venue specified.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/10/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-10-18",
+            "2027-10-24"
+          ],
+          "scope": "anniversary envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/10/observation#atomic-2",
+          "field": "venue",
+          "value": "Multiple London venues",
+          "scope": "programme",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/10/observation#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Specific fair venue absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/11/observation",
+      "sourceId": "source:https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "Fair 21–24 October, conference 20–21 October; no venue/access established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-10-21",
+            "2027-10-24"
+          ],
+          "scope": "fair envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11/observation#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-10-20",
+            "2027-10-21"
+          ],
+          "scope": "conference",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11/observation#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Venue not established."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/11/observation#atomic-4",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Public access absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/12/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/12/observation",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "Return February 2027, exact date not stated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/12/observation#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "return month",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/12/observation#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Exact anchor unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/13/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/13/observation",
+      "sourceId": "source:https://carbootdirectory.co.uk/listings/balham-carboot/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "21 February expressly expected, not organiser-published.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/13/observation#atomic-1",
+          "field": "dates",
+          "value": "21 February expected",
+          "scope": "forecast",
+          "disposition": "unresolved",
+          "rationale": "Not organiser-published."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/14/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/14/observation",
+      "sourceId": "source:https://www.peckhamcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "Snippet mixes headings and dates; not a valid new Peckham anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/14/observation#atomic-1",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Mixed headings/dates do not establish Peckham anchor."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/15/observation",
+      "observationId": "observation:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-brixton-midnight-and-programme-triggers-2026-12-03.json",
+      "pointer": "/observations/15/observation",
+      "sourceId": "source:https://dulwichfestival.co.uk/fairs/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "2026 fair details; no 2027 fairs established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/15/observation#atomic-1",
+          "field": "dates",
+          "value": "2026 fair details",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "No target-year fair dates established."
+        }
+      ]
+    }
+  ]
+}
