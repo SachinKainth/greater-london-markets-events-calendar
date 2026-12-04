@@ -1,0 +1,1193 @@
+{
+  "schemaVersion": 1,
+  "batch": "spring-arts-crafts-fairs",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, programme and session scope, prior editions, access gaps and conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.ceramicartlondon.com/visitor-information/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "rawValue": {
+        "location": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+        "sessions": [
+          [
+            "2027-05-06",
+            "18:00–21:00 (limited private-view tickets)"
+          ],
+          [
+            "2027-05-07",
+            "10:00–18:00 (timed entry)"
+          ],
+          [
+            "2027-05-08",
+            "10:00–18:00 (timed entry)"
+          ],
+          [
+            "2027-05-09",
+            "10:00–17:00 (timed entry)"
+          ]
+        ],
+        "admission": "Limited tickets for preview; daytime timed entry at 10:00 or 13:00; 2027 tariff not established.",
+        "note": "Organiser states 18:00 for Thursday private view; Olympia venue incorrectly lists 06:00. Prefer organiser. Distinguish separately ticketed preview from general opening. No 2026 ticket price carried forward."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-06",
+            "2027-05-07",
+            "2027-05-08",
+            "2027-05-09"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "18:00–21:00 (limited private-view tickets)",
+          "scope": "2027-05-06; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–18:00 (timed entry)",
+          "scope": "2027-05-07; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "hours",
+          "value": "10:00–18:00 (timed entry)",
+          "scope": "2027-05-08; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": "10:00–17:00 (timed entry)",
+          "scope": "2027-05-09; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-7",
+          "field": "admission",
+          "value": "limited tickets",
+          "scope": "private-view preview",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-8",
+          "field": "ticketing",
+          "value": "10:00 or 13:00",
+          "scope": "daytime timed entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 tariff absent"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-10",
+          "field": "hours",
+          "value": "06:00",
+          "scope": "venue private-view start conflicts with organiser 18:00",
+          "disposition": "conflict",
+          "rationale": "venue private-view start conflicts with organiser 18:00"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-11",
+          "field": "admission",
+          "value": "2026 ticket price",
+          "scope": "not carried forward",
+          "disposition": "not-visitor-fact",
+          "rationale": "not carried forward"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://hand-made-in-highgate.com/future-fairs-and-application-details/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "handmadeHighgate",
+      "candidateKey": "handmade-highgate",
+      "rawValue": {
+        "location": "Highgate Literary and Scientific Institution, 11 South Grove, London N6 6BS",
+        "sessions": [
+          [
+            "2027-04-23",
+            "17:00–20:00"
+          ],
+          [
+            "2027-04-24",
+            "10:00–18:00"
+          ],
+          [
+            "2027-04-25",
+            "11:00–17:00"
+          ],
+          [
+            "2027-11-19",
+            "17:00–20:00"
+          ],
+          [
+            "2027-11-20",
+            "10:00–18:00"
+          ],
+          [
+            "2027-11-21",
+            "11:00–17:00"
+          ],
+          [
+            "2027-11-26",
+            "17:00–20:00"
+          ],
+          [
+            "2027-11-27",
+            "10:00–18:00"
+          ],
+          [
+            "2027-11-28",
+            "11:00–17:00"
+          ]
+        ],
+        "admission": "Visitor tariff not stated on inspected 2027 schedule.",
+        "note": "Three explicitly dated 2027 fairs. Ignore separate 2026 section."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Highgate Literary and Scientific Institution, 11 South Grove, London N6 6BS",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-04-23",
+            "2027-04-24",
+            "2027-04-25",
+            "2027-11-19",
+            "2027-11-20",
+            "2027-11-21",
+            "2027-11-26",
+            "2027-11-27",
+            "2027-11-28"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "17:00–20:00",
+          "scope": "2027-04-23; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-04-24; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-04-25; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-6",
+          "field": "hours",
+          "value": "17:00–20:00",
+          "scope": "2027-11-19; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-7",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-11-20; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-8",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-11-21; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-9",
+          "field": "hours",
+          "value": "17:00–20:00",
+          "scope": "2027-11-26; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-10",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-11-27; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-11",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-11-28; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-12",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "visitor tariff not stated"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/1/facts#atomic-13",
+          "field": "programme",
+          "value": "separate 2026 section",
+          "scope": "ignored",
+          "disposition": "not-visitor-fact",
+          "rationale": "ignored"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.firstslondon.com/about/general-information",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "firstsLondon",
+      "candidateKey": "firsts-london",
+      "rawValue": {
+        "location": "Saatchi Gallery, Chelsea, London",
+        "sessions": [
+          [
+            "2027-05-20",
+            "17:00–21:00 (ticketed preview)"
+          ],
+          [
+            "2027-05-21",
+            "11:00–20:00"
+          ],
+          [
+            "2027-05-22",
+            "11:00–18:00"
+          ],
+          [
+            "2027-05-23",
+            "11:00–17:00"
+          ]
+        ],
+        "admission": "20 May £60 preview; 21 May £10; 22 May £5; 23 May free. Tickets expected early 2027.",
+        "note": "Public purchase preview, not restricted VIP; four separate days. Prices retained in evidence pending structured admission model #31."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Saatchi Gallery, Chelsea, London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-20",
+            "2027-05-21",
+            "2027-05-22",
+            "2027-05-23"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": "17:00–21:00 (ticketed preview)",
+          "scope": "2027-05-20; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–20:00",
+          "scope": "2027-05-21; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-22; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-6",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-05-23; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-7",
+          "field": "admission",
+          "value": "£60",
+          "scope": "20 May preview; public purchase not restricted VIP",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-8",
+          "field": "admission",
+          "value": "£10",
+          "scope": "21 May",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-9",
+          "field": "admission",
+          "value": "£5",
+          "scope": "22 May",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-10",
+          "field": "admission",
+          "value": "free",
+          "scope": "23 May",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/2/facts#atomic-11",
+          "field": "ticket-release",
+          "value": "early 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.pbfa.org/fairs/london-rare-and-antiquarian-book-fair-may-2027",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "pbfaLondonRareBook",
+      "candidateKey": "pbfa-london-rare-book",
+      "rawValue": {
+        "location": "London Suite, Mercure London Earls Court, 47 Lillie Road, London SW6 1UD",
+        "sessions": [
+          [
+            "2027-05-22",
+            "13:00–19:00"
+          ],
+          [
+            "2027-05-23",
+            "10:00–16:00"
+          ]
+        ],
+        "admission": "£2 admission.",
+        "note": "Separate organiser and venue from Firsts despite overlapping dates. Former ILEC / Ibis venue name retained in evidence only."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "London Suite, Mercure London Earls Court, 47 Lillie Road, London SW6 1UD",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-22",
+            "2027-05-23"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "13:00–19:00",
+          "scope": "2027-05-22; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "2027-05-23; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-5",
+          "field": "admission",
+          "value": "£2",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-6",
+          "field": "identity",
+          "value": "separate organiser and venue from Firsts",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/3/facts#atomic-7",
+          "field": "source-context",
+          "value": "former ILEC/Ibis name",
+          "scope": "historical evidence only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.plantheritage.org.uk/events/london/april-plant-fair-in-highgate-london/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "highgatePlantFair",
+      "candidateKey": "highgate-plant-fair",
+      "rawValue": {
+        "location": "St Michael's C of E Primary School, Highgate, London N6 4BG",
+        "sessions": [
+          [
+            "2027-04-24",
+            "09:30–14:00"
+          ]
+        ],
+        "admission": "£2.50; free for Plant Heritage members.",
+        "note": "Organiser explicitly publishes 2027 date and tariff."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "St Michael's C of E Primary School, Highgate, London N6 4BG",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-04-24"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "09:30–14:00",
+          "scope": "2027-04-24; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "admission",
+          "value": "£2.50",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/4/facts#atomic-5",
+          "field": "admission",
+          "value": "free",
+          "scope": "Plant Heritage members",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "gardenMuseumPlantFair",
+      "candidateKey": "garden-museum-plant-fair",
+      "rawValue": {
+        "location": "Garden Museum, London",
+        "sessions": [
+          [
+            "2027-04-11",
+            "10:00–16:00"
+          ]
+        ],
+        "admission": "TBC; typical £5 cited by exhibitor is not confirmed 2027 price.",
+        "note": "Named participating organisation confirms explicit date, venue and hours; direct venue ticket details to follow. No historic fee treated as confirmed."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Garden Museum, London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-04-11"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "2027-04-11; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 tariff TBC"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-5",
+          "field": "admission",
+          "value": "typical £5 exhibitor claim",
+          "scope": "not confirmed 2027",
+          "disposition": "not-visitor-fact",
+          "rationale": "not confirmed 2027"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/5/facts#atomic-6",
+          "field": "ticketing",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "direct venue ticket details pending"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.wimbledonartfair.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wimbledonArtFair",
+      "candidateKey": "wimbledon-art-fair",
+      "rawValue": {
+        "location": "Wimbledon Art Studios, 10 Riverside Yard, London SW17 0BB",
+        "sessions": [
+          [
+            "2027-05-13",
+            "14:00–21:00"
+          ],
+          [
+            "2027-05-14",
+            "11:00–18:00"
+          ],
+          [
+            "2027-05-15",
+            "11:00–18:00"
+          ],
+          [
+            "2027-05-16",
+            "11:00–18:00"
+          ]
+        ],
+        "admission": "Free, including launch night; prebooking offered.",
+        "note": "Launch night 13 May 18–21 within already scheduled public opening, not a second event. November edition general annual description only; no specific 2027 dates asserted."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "Wimbledon Art Studios, 10 Riverside Yard, London SW17 0BB",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15",
+            "2027-05-16"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": "14:00–21:00",
+          "scope": "2027-05-13; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-14; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-15; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-6",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-16; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-7",
+          "field": "admission",
+          "value": "free including launch night",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-8",
+          "field": "ticketing",
+          "value": "prebooking offered",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-9",
+          "field": "hours",
+          "value": "18:00–21:00",
+          "scope": "13 May launch within public opening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/6/facts#atomic-10",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "November edition annual description only; specific 2027 dates absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.artistsathome.co.uk/p/124/the-event",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "artistsAtHome",
+      "candidateKey": "artists-at-home",
+      "rawValue": {
+        "location": "Multiple studios across Chiswick, Hammersmith and Shepherd's Bush, London (see organiser map)",
+        "sessions": [
+          [
+            "2027-06-18",
+            "18:00–21:00"
+          ],
+          [
+            "2027-06-19",
+            "11:00–18:00"
+          ],
+          [
+            "2027-06-20",
+            "11:00–18:00"
+          ]
+        ],
+        "admission": "No price asserted from inspected page.",
+        "note": "Multi-venue public open studios, not a single address. Programme hours, individual studio details from organiser map."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Multiple studios across Chiswick, Hammersmith and Shepherd's Bush, London (see organiser map)",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-06-18",
+            "2027-06-19",
+            "2027-06-20"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "18:00–21:00",
+          "scope": "2027-06-18; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-06-19; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-06-20; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "no price asserted"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-7",
+          "field": "venue",
+          "value": "multi-venue open studios",
+          "scope": "not single address",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/7/facts#atomic-8",
+          "field": "source-context",
+          "value": "individual studio details via organiser map",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "thamesSideWoolwich",
+      "candidateKey": "thames-side-woolwich",
+      "rawValue": {
+        "location": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+        "sessions": [
+          [
+            "2027-06-05",
+            "11:00–17:00"
+          ],
+          [
+            "2027-06-06",
+            "11:00–17:00"
+          ]
+        ],
+        "admission": "Free workshops advertised; general entry tariff not explicitly stated in inspected page.",
+        "note": "Both public days confirmed. Exhibitions and open studios; classify as exhibitions rather than infer a market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-06-05",
+            "2027-06-06"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-06-05; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-06-06; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-5",
+          "field": "admission",
+          "value": "free",
+          "scope": "workshops only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "general entry tariff not stated"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/8/facts#atomic-7",
+          "field": "programme",
+          "value": "exhibitions and open studios",
+          "scope": "not inferred market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.olympia.co.uk/events/ceramic-art-london",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "rawValue": "6–9 May 2027, West Hall, public event; Thursday listed as 06:00–21:00 private view, conflicting with organiser's 18:00 opening. Fri/Sat/Sun match organiser; ticket price TBC.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "6–9 May 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "venue",
+          "value": "West Hall",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "public-access",
+          "value": "public event",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-4",
+          "field": "hours",
+          "value": "06:00–21:00",
+          "scope": "Thursday private view conflicts with organiser 18:00",
+          "disposition": "conflict",
+          "rationale": "Thursday private view conflicts with organiser 18:00"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-5",
+          "field": "source-context",
+          "value": "Fri/Sat/Sun hours corroborate organiser",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "ticket price TBC"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.ceramicartlondon.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "rawValue": "Body confirms 6–9 May 2027 at Olympia West Hall despite stale 2026 page title.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "6–9 May 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "venue",
+          "value": "Olympia West Hall",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "page-title",
+          "value": "2026",
+          "scope": "stale; body confirms 2027",
+          "disposition": "not-visitor-fact",
+          "rationale": "stale; body confirms 2027"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-spring-arts-crafts-fairs-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "inaccessible",
+      "productionId": "spitalfieldsArtsMarket",
+      "candidateKey": "spitalfields-arts-market",
+      "rawValue": "Could not retrieve primary page; search did not return relevant corroboration. Do not publish 30 staged dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "primary page inaccessible"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "corroboration",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "search did not return relevant evidence"
+        },
+        {
+          "id": "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "30 staged dates not publishable on this observation alone"
+        }
+      ]
+    }
+  ]
+}
