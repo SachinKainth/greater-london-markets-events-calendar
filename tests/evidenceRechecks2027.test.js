@@ -5,7 +5,7 @@ import {readRechecks,recheckCoverage,recheckSummary} from "../scripts/evidence/r
 const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldCoverage(db);
 test("targeted rechecks append corroboration and unknowns without rewriting archived dispositions",()=>{
  const b=readRechecks(root),result=recheckCoverage(db,rows,b),s=recheckSummary(result);
- expect(s).toEqual({observations:83,retrieved:76,slots:518,corroboratedSelected:461,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:6,productionChanged:false});
+ expect(s).toEqual({observations:90,retrieved:83,slots:518,corroboratedSelected:461,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:6,productionChanged:false});
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="admission").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="hours"&&r.date!=="2027-01-10").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.observations.find(o=>o.id.endsWith(":old")).outcome).toBe("page-inaccessible-via-retrieval-tool");
