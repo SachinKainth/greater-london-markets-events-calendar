@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "ealing-record-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only high-impact source recheck, no calendar or historical edits.",
+  "observations": [
+    {
+      "id": "recheck:ealing-record-fair:2026-12-04:home",
+      "sourceId": "source:https://ealingrecordfair.com/",
+      "url": "https://ealingrecordfair.com/",
+      "publisher": "Ealing Record Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 11–16,36–48",
+      "facts": "Twelve individually listed 2027 dates from 13 February to 18 December, Christ the Saviour Parish Church, New Broadway W5 2XA; standing 10:00–17:00 and free visitor admission."
+    },
+    {
+      "id": "recheck:ealing-record-fair:2026-12-04:heritage",
+      "sourceId": "source:https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "publisher": "Historic England",
+      "role": "statutory heritage register",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 195–208",
+      "facts": "Statutory church address New Broadway W5; administrative district Ealing London Borough. Not event schedule evidence."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:dates",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealing-record-fair:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-13",
+        "2027-03-13",
+        "2027-04-24",
+        "2027-05-15",
+        "2027-06-12",
+        "2027-07-24",
+        "2027-08-21",
+        "2027-09-18",
+        "2027-10-30",
+        "2027-11-20",
+        "2027-12-11",
+        "2027-12-18"
+      ],
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:venue",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealing-record-fair:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Christ the Saviour Parish Church, New Broadway, London W5 2XA",
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:home",
+        "recheck:ealing-record-fair:2026-12-04:heritage"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:borough",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "borough",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealing-record-fair:borough:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Ealing",
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:heritage"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:hours",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealing-record-fair:hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:admission",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealing-record-fair:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:ealing-record-fair:2026-12-04:eligibility",
+      "productionId": "ealingRecordFair",
+      "candidateKey": "ealing-record-fair",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13",
+          "2027-03-13",
+          "2027-04-24",
+          "2027-05-15",
+          "2027-06-12",
+          "2027-07-24",
+          "2027-08-21",
+          "2027-09-18",
+          "2027-10-30",
+          "2027-11-20",
+          "2027-12-11",
+          "2027-12-18"
+        ]
+      },
+      "historicalDecisionId": "decision:ealingRecordFair:pilot-field-publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Free visitor entry",
+      "observationIds": [
+        "recheck:ealing-record-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    }
+  ]
+}
