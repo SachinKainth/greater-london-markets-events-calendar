@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-hampstead-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-hampstead:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+      "url": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,38–42,63–65",
+      "facts": "23 Jan 2027; 10:30–15:30; St Jude's on the Hill, Central Square NW11 7AH. Public ticketed; under 16 free. Adult price referred to ticket listing."
+    },
+    {
+      "id": "recheck:judys-hampstead:2026-12-04:ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/judys-hampstead-market-tickets-2005638875868?aff=Website",
+      "url": "https://www.eventbrite.co.uk/e/judys-hampstead-market-tickets-2005638875868?aff=Website",
+      "publisher": "Judy's / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 126–171,208",
+      "facts": "Edition date, hours, venue and all-ages access confirmed; retrieved listing does not establish adult tariff."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-hampstead:2026-12-04:dates",
+      "productionId": "judysHampstead",
+      "candidateKey": "judys-hampstead",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hampstead:2027-01-23-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-23"
+      ],
+      "observationIds": [
+        "recheck:judys-hampstead:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hampstead:2026-12-04:hours",
+      "productionId": "judysHampstead",
+      "candidateKey": "judys-hampstead",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hampstead:2027-01-23-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-hampstead:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hampstead:2026-12-04:venue",
+      "productionId": "judysHampstead",
+      "candidateKey": "judys-hampstead",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hampstead:2027-01-23-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St Jude’s on the Hill, Central Square NW11 7AH",
+      "observationIds": [
+        "recheck:judys-hampstead:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hampstead:2026-12-04:publicEligibility",
+      "productionId": "judysHampstead",
+      "candidateKey": "judys-hampstead",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hampstead:2027-01-23-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-hampstead:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hampstead:2026-12-04:admission",
+      "productionId": "judysHampstead",
+      "candidateKey": "judys-hampstead",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hampstead:2027-01-23-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-hampstead:2026-12-04:event",
+        "recheck:judys-hampstead:2026-12-04:ticket"
+      ],
+      "note": "Adult tariff not established by organiser or linked ticket listing; under-16 free concession recorded in observation."
+    }
+  ]
+}
