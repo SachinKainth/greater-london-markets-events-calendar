@@ -16,7 +16,13 @@ test("event-level priority queue recognises corroboration without discarding con
  const kew=queue.filter(r=>r.productionId==="kewOrchids");
  expect(kew).toHaveLength(32);
  expect(kew.every(r=>r.scopeReviewId==="scope-review:kew-orchids:2026-12-04:non-monday-hours"&&r.recheckStatus==="corroborated-conflict-scope-reviewed")).toBe(true);
- expect(s.scopedConflictReviewsCompleted).toBe(32);
+ expect(s.scopedConflictReviewsCompleted).toBe(68);
+ const adjudicated=queue.filter(r=>["treasureHouseFair","goldsmithsFair","southbankWinterLight"].includes(r.productionId));
+ expect(adjudicated).toHaveLength(36);
+ expect(adjudicated.every(r=>r.recheckStatus==="corroborated-conflict-scope-reviewed")).toBe(true);
+ const invalidObservation=recheckCoverage(db,rows,readRechecks(root));
+ invalidObservation.scopeReviews.find(r=>r.disposition==="selected-scope-supported").observationIds.push("missing-observation");
+ expect(()=>targetedReviewQueue(rows,invalidObservation)).toThrow("Missing scope review observation");
  expect(queue.filter(r=>r.productionId==="mcmLondonComicCon"&&r.date.startsWith("2027-10")).every(r=>r.recheckStatus==="current-source-conflict-review-required")).toBe(true);
  const invalid=recheckCoverage(db,rows,readRechecks(root));
  invalid.scopeReviews[0].factIds.push("nonexistent-fact");
