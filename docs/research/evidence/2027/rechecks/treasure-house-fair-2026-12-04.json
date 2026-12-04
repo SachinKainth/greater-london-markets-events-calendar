@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "treasure-house-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review. No production changes.",
+  "observations": [
+    {
+      "id": "recheck:treasure-house-fair:2026-12-04:visitor",
+      "sourceId": "source:https://www.treasurehousefair.com/visitors",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "publisher": "Treasure House Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 18–98",
+      "facts": "2027 headline 23–29 June; first schedule preview 23 June 11–21; 24/25/28/29 June 11–20, 26/27 June 11–19. A second undated-year timetable block lists 24–30 June; do not use it for 2027. Preview £100, general £25, accompanied under 12 free."
+    },
+    {
+      "id": "recheck:treasure-house-fair:2026-12-04:faq",
+      "sourceId": "source:https://www.treasurehousefair.com/faq",
+      "url": "https://www.treasurehousefair.com/faq",
+      "publisher": "Treasure House Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 82–97",
+      "facts": "Explicitly year-labelled 2027 schedule corroborates first visitor block: preview 23 June and general 24–29 June, with weekday/weekend hours as selected."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-dates",
+      "productionId": "treasureHouseFair",
+      "candidateKey": null,
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23",
+          "2027-06-24",
+          "2027-06-25",
+          "2027-06-26",
+          "2027-06-27",
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "historicalDecisionId": "decision:treasureHouseFair:baseline-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "observationIds": [
+        "recheck:treasure-house-fair:2026-12-04:visitor",
+        "recheck:treasure-house-fair:2026-12-04:faq"
+      ],
+      "note": "Prefer explicitly 2027-labelled FAQ and matching first schedule; preserve conflicting second block in observation."
+    },
+    {
+      "id": "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-preview",
+      "productionId": "treasureHouseFair",
+      "candidateKey": null,
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-23"
+        ]
+      },
+      "historicalDecisionId": "decision:treasureHouseFair:baseline-hours-preview:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "11:00–21:00",
+      "observationIds": [
+        "recheck:treasure-house-fair:2026-12-04:visitor",
+        "recheck:treasure-house-fair:2026-12-04:faq"
+      ],
+      "note": "Prefer explicitly 2027-labelled FAQ and matching first schedule; preserve conflicting second block in observation."
+    },
+    {
+      "id": "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekday-1",
+      "productionId": "treasureHouseFair",
+      "candidateKey": null,
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-24",
+          "2027-06-25"
+        ]
+      },
+      "historicalDecisionId": "decision:treasureHouseFair:baseline-hours-weekday-1:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "11:00–20:00",
+      "observationIds": [
+        "recheck:treasure-house-fair:2026-12-04:visitor",
+        "recheck:treasure-house-fair:2026-12-04:faq"
+      ],
+      "note": "Prefer explicitly 2027-labelled FAQ and matching first schedule; preserve conflicting second block in observation."
+    },
+    {
+      "id": "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekend",
+      "productionId": "treasureHouseFair",
+      "candidateKey": null,
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-26",
+          "2027-06-27"
+        ]
+      },
+      "historicalDecisionId": "decision:treasureHouseFair:baseline-hours-weekend:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "11:00–19:00",
+      "observationIds": [
+        "recheck:treasure-house-fair:2026-12-04:visitor",
+        "recheck:treasure-house-fair:2026-12-04:faq"
+      ],
+      "note": "Prefer explicitly 2027-labelled FAQ and matching first schedule; preserve conflicting second block in observation."
+    },
+    {
+      "id": "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekday-2",
+      "productionId": "treasureHouseFair",
+      "candidateKey": null,
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-28",
+          "2027-06-29"
+        ]
+      },
+      "historicalDecisionId": "decision:treasureHouseFair:baseline-hours-weekday-2:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "11:00–20:00",
+      "observationIds": [
+        "recheck:treasure-house-fair:2026-12-04:visitor",
+        "recheck:treasure-house-fair:2026-12-04:faq"
+      ],
+      "note": "Prefer explicitly 2027-labelled FAQ and matching first schedule; preserve conflicting second block in observation."
+    }
+  ]
+}

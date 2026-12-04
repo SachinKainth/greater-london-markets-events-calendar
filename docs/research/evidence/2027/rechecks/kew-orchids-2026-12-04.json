@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "kew-orchids-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review. No production changes.",
+  "observations": [
+    {
+      "id": "recheck:kew-orchids:2026-12-04:event",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids",
+      "publisher": "Royal Botanic Gardens, Kew",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 10–27,42–45,57–59",
+      "facts": "6 Feb–14 Mar 2027. General daily start 10:30; 10:00 members only. Monday quiet sessions 11:00–12:00 on 8/15/22 Feb, 1/8 Mar, explicitly before general public access; exact Monday general-public opening not established. Garden last entry 16:00 in February, 17:00 in March is not festival closing."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:kew-orchids:2026-12-04:kewOrchids:archive-hours",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-02-07",
+          "2027-02-09",
+          "2027-02-10",
+          "2027-02-11",
+          "2027-02-12",
+          "2027-02-13",
+          "2027-02-14",
+          "2027-02-16",
+          "2027-02-17",
+          "2027-02-18",
+          "2027-02-19",
+          "2027-02-20",
+          "2027-02-21",
+          "2027-02-23",
+          "2027-02-24",
+          "2027-02-25",
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28",
+          "2027-03-02",
+          "2027-03-03",
+          "2027-03-04",
+          "2027-03-05",
+          "2027-03-06",
+          "2027-03-07",
+          "2027-03-09",
+          "2027-03-10",
+          "2027-03-11",
+          "2027-03-12",
+          "2027-03-13",
+          "2027-03-14"
+        ]
+      },
+      "historicalDecisionId": "decision:kewOrchids:archive-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "From 10:30",
+      "observationIds": [
+        "recheck:kew-orchids:2026-12-04:event"
+      ],
+      "note": "Non-Monday public start supported; no closing time inferred."
+    },
+    {
+      "id": "recheck-claim:kew-orchids:2026-12-04:kewOrchids:archive-monday-hours",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-08",
+          "2027-02-15",
+          "2027-02-22",
+          "2027-03-01",
+          "2027-03-08"
+        ]
+      },
+      "historicalDecisionId": "decision:kewOrchids:archive-monday-hours:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:kew-orchids:2026-12-04:event"
+      ],
+      "note": "Monday quiet session is restricted; do not infer general opening from the session's end."
+    }
+  ]
+}
