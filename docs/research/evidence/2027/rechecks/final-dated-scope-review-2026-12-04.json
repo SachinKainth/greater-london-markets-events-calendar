@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "final-dated-scope-review-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Reconcile remaining corroborated dated priority slots using existing recorded observations, preserving residual disputes.",
+  "observations": [],
+  "claims": [],
+  "scopeReviews": [
+    {
+      "id": "scope-review:final-dated:2026-12-04:antiqueDollBearToy:hours",
+      "productionId": "antiqueDollBearToy",
+      "field": "hours",
+      "dates": [
+        "2027-10-10"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-vintage-antiques-collectors-fairs-2026-12-03.json#/observations/7/facts#atomic-4"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:antique-doll-bear-toy:2027-10-10-hours"
+      ],
+      "observationIds": [
+        "recheck:final-dated:antiqueDollBearToy:2026-12-04:ticket"
+      ],
+      "note": "Ticket explicitly distinguishes general entry 10:30, early ticket tiers 08:30 and 09:30, and closing 15:00 from metadata 08:00.",
+      "residual": "Retain metadata discrepancy; do not promote metadata start to public entry."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:hamFair:venue",
+      "productionId": "hamFair",
+      "field": "venue",
+      "dates": [
+        "2027-06-12"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-community-cultural-festivals-2026-12-03.json#/observations/13/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:ham-fair:venue"
+      ],
+      "observationIds": [
+        "recheck:final-dated:hamFair:2026-12-04:organiser"
+      ],
+      "note": "Edition-specific organiser homepage gives Ham Common, Upper Ham Road, TW10 7JU; the archived stall-page postcode discrepancy does not outweigh the public event location.",
+      "residual": "Retain TW10 5LA as a conflicting archived postcode; do not infer a stall entrance."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:hampsteadRegentsWeddingFair:venue",
+      "productionId": "hampsteadRegentsWeddingFair",
+      "field": "venue",
+      "dates": [
+        "2027-01-31"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-january-local-markets-evidence-2026-12-01.json#/sourceObservations/21/notes#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:hampsteadRegentsWeddingFair:archive-venue"
+      ],
+      "observationIds": [
+        "recheck:final-dated:hampsteadRegentsWeddingFair:2026-12-04:organiser"
+      ],
+      "note": "Edition-specific organiser confirms 128 King Henry's Road for the named hotel.",
+      "residual": "Retain council-directory street-number discrepancy; not independently resolved at property level."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:independentSchoolsShowSpring:hours",
+      "productionId": "independentSchoolsShowSpring",
+      "field": "hours",
+      "dates": [
+        "2027-03-04"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-4",
+        "claim:2027-independent-spring-events-2026-12-03.json#/observations/9/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:independent-schools-show-spring:2027-03-04-hours"
+      ],
+      "observationIds": [
+        "recheck:final-dated:independentSchoolsShowSpring:2026-12-04:ticket",
+        "recheck:final-dated:independentSchoolsShowSpring:2026-12-04:home"
+      ],
+      "note": "The selected display already retains both the ticket and homepage opening times, and both are recorded in the current observations.",
+      "residual": "Do not replace the qualified schedule with a single start time."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:listedPropertyShow:hours",
+      "productionId": "listedPropertyShow",
+      "field": "hours",
+      "dates": [
+        "2027-02-05"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-6",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-6",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-4",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-6"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:listedPropertyShow:archive-hours-fri"
+      ],
+      "observationIds": [
+        "recheck:final-dated:listedPropertyShow:2026-12-04:organiser",
+        "recheck:final-dated:listedPropertyShow:2026-12-04:venue"
+      ],
+      "note": "Both current organiser and venue give Friday 09:00–17:00; all archived conflict leads in this field refer to Saturday closing.",
+      "residual": "Saturday 16:00 versus 17:00 remains open and is excluded from this review."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:littleChildrensMarketEnfield:venue",
+      "productionId": "littleChildrensMarketEnfield",
+      "field": "venue",
+      "dates": [
+        "2027-01-23"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-january-local-markets-evidence-2026-12-01.json#/sourceObservations/15/notes#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:littleChildrensMarketEnfield:archive-venue"
+      ],
+      "observationIds": [
+        "recheck:final-dated:littleChildrensMarketEnfield:2026-12-04:organiser"
+      ],
+      "note": "Edition-specific organiser confirms Enfield Grammar Upper School, Little Park Gardens, EN2 6PQ.",
+      "residual": "Retain entrance discrepancy; no independently verified access-point directions."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:loanhoodBarkingClothesSwap:venue",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "field": "venue",
+      "dates": [
+        "2027-01-09"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-5"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:loanhoodBarkingClothesSwap:archive-venue"
+      ],
+      "observationIds": [
+        "recheck:final-dated:loanhoodBarkingClothesSwap:2026-12-04:mirror",
+        "recheck:final-dated:loanhoodBarkingClothesSwap:2026-12-04:council"
+      ],
+      "note": "Mirrored dated event text and council standing address agree on 2 Town Square, not the archived aggregator's Town Quay.",
+      "residual": "Original ticket not retrieved; no independent confirmation of operation or admission."
+    },
+    {
+      "id": "scope-review:final-dated:2026-12-04:vipRecordVictoria:venue",
+      "productionId": "vipRecordVictoria",
+      "field": "venue",
+      "dates": [
+        "2027-04-10",
+        "2027-09-04",
+        "2027-11-27"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-vip-record-fair-recovery-2026-12-03.json#/observations/3/factualExtract#atomic-6",
+        "claim:2027-vip-record-fair-recovery-2026-12-03.json#/followUpRecheck/observations/3/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:final-dated:2026-12-04:vipRecordVictoria:archive-later-venue"
+      ],
+      "observationIds": [
+        "recheck:final-dated:vipRecordVictoria:2026-12-04:diary",
+        "recheck:final-dated:vipRecordVictoria:2026-12-04:directory",
+        "recheck:final-dated:vipRecordVictoria:2026-12-04:hall"
+      ],
+      "note": "Dated diary links the three later editions to the same venue, and directory and linked hall page support the selected hall name and street address.",
+      "residual": "Ticket and directory postcodes differ; selected value does not specify postcode. No later hours or prices inferred."
+    }
+  ]
+}
