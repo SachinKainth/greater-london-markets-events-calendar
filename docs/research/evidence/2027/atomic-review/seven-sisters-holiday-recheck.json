@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "batch": "seven-sisters-holiday-recheck",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, programme and session scope, prior editions, access gaps and conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Normal weekday timetable 09:00–20:00 Monday–Saturday; Sunday and bank holidays 10:00–16:00; combined public market at 245–253 High Road.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Mon–Sat",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sun and bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "245–253 High Road",
+          "scope": "combined public market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://sevensisters.market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Homepage visitor summary says 08:00–20:00 Mon–Sat; footer says 09:00–20:00 Mon–Sat and 10:00–16:00 Sunday/bank holiday. Retain discrepancy; prefer visitor page and footer.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–20:00",
+          "scope": "Mon–Sat homepage summary differs from footer 09:00",
+          "disposition": "conflict",
+          "rationale": "Mon–Sat homepage summary differs from footer 09:00"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Mon–Sat footer",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sun and bank holidays footer",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "2027 statutory holidays: January 1; March 26 and 29; May 3 and 31; August 30; December 27 and 28. These dates establish holidays, not market opening.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-01,03-26,03-29,05-03,05-31,08-30,12-27,12-28",
+          "scope": "statutory holidays only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "holiday calendar alone does not establish market opening"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Estate visitor guide lists Fri–Sun full market, Wed/Thu food-only, bank holiday Mondays 11:00–18:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Fri–Sun",
+          "scope": "full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Wed/Thu",
+          "scope": "food-only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "bank holiday Monday estate guide",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://canopymarket.co.uk/about/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Operator seasonal header lists Tue–Sun and Mondays closed except 21 December; regular market Fri–Sun; free entry. Bank holiday Monday claim not independently supported by current operator header. Hold Monday exceptions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Tue–Sun; Monday closed except 21 December",
+          "scope": "seasonal header not normal rule",
+          "disposition": "not-visitor-fact",
+          "rationale": "seasonal header not normal rule"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Fri–Sun",
+          "scope": "regular full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "admission",
+          "value": "free",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 bank holiday Mondays held; current header not independent support"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Venue open every day; Monday 08:00–18:00, Tuesday–Sunday 08:00–midnight; contact individual businesses for their hours. Midnight representation and earlier conflicting trader timetable remain unresolved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "recurrence",
+          "value": "daily",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–midnight",
+          "scope": "Tue–Sun; trader timetable differs and midnight representation unresolved",
+          "disposition": "conflict",
+          "rationale": "Tue–Sun; trader timetable differs and midnight representation unresolved"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "exceptions",
+          "value": "individual business hours vary",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Reopens 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fri 17:30–21:00; seasonal Friday boundaries not specified.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "reopening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "festive Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "seasonal Friday boundaries unspecified"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Wednesday 11:00–17:00 and last weekend of month; separate weekend listing linked, no explicit 2027 weekend dates on this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "Wednesday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "recurrence",
+          "value": "last weekend of month",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "explicit 2027 weekend dates absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "other-art-fair",
+      "rawValue": "11–14 March 2027 headline, Truman Brewery; detailed venue pending, past October artists referenced. No public/preview split in inspected excerpt.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "11–14 March 2027",
+          "scope": "headline envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "venue",
+          "value": "Truman Brewery",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "detailed location pending"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "programme",
+          "value": "past October artists",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "prior edition"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/8/facts#atomic-5",
+          "field": "public-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "public/preview split absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "February 2027 return, alternating Sundays 10:00–14:00; no first dated edition.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "return month",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": "alternating Sundays",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/9/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "first dated edition absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.peckhamcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "6 December Peckham, 21 February Leyton, 13 December Balham; alternating Sundays mid-February to December. No 2027 Peckham anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "6 December",
+          "scope": "Peckham",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "dates",
+          "value": "21 February",
+          "scope": "Leyton",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "dates",
+          "value": "13 December",
+          "scope": "Balham",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts#atomic-4",
+          "field": "recurrence",
+          "value": "alternating Sundays mid-February–December",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/10/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 Peckham anchor absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/0/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/0",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/0/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Normal Mon–Sat 09–20; Sun and bank holidays 10–16; High Road address.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/0/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Mon–Sat",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sun and bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "High Road",
+          "scope": "address corroboration only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/1/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/1",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/1/facts",
+      "sourceId": "source:https://sevensisters.market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Homepage summary differs, opening at 08:00 Mon–Sat.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/1/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00",
+          "scope": "Mon–Sat homepage opening differs from visitor timetable 09:00",
+          "disposition": "conflict",
+          "rationale": "Mon–Sat homepage opening differs from visitor timetable 09:00"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/2/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/2",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/2/facts",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "England and Wales 2027 dates; five non-festive bank holidays as modelled.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": "England and Wales 2027 holidays",
+          "scope": "calendar metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/2/facts#atomic-2",
+          "field": "source-context",
+          "value": "five non-festive bank holidays as modelled",
+          "scope": "archived comparison",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/3/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/3",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/3/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Full Fri–Sun market, Wed/Thu food-only and bank holiday Mondays 11–18.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Fri–Sun",
+          "scope": "full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Wed/Thu",
+          "scope": "food only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "bank holiday Mondays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/4/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/4",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/4/facts",
+      "sourceId": "source:https://canopymarket.co.uk/about/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Festive header says Monday closed except 21 Dec; regular full market Fri–Sun. Does not settle 2027 holiday Mondays.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/4/facts#atomic-1",
+          "field": "exceptions",
+          "value": "Monday closed except 21 December",
+          "scope": "festive header only",
+          "disposition": "not-visitor-fact",
+          "rationale": "festive header only"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Fri–Sun",
+          "scope": "regular full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 holiday Mondays unsettled"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/5/facts",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Daily, Monday 08–18, other days 08–midnight; individual shops vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5/facts#atomic-1",
+          "field": "recurrence",
+          "value": "daily",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–midnight",
+          "scope": "Tue–Sun",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/5/facts#atomic-4",
+          "field": "exceptions",
+          "value": "individual shops vary",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/6/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Explicit 9 January 2027 reopening; Saturday 10:30–17, Sunday 11–16; festive Fridays 17:30–21.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "reopening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/6/facts#atomic-4",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "festive Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/7/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/7",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/7/facts",
+      "sourceId": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Wednesday 11–17 and last weekend of month. No explicit 2027 weekend calendar on this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/7/facts#atomic-1",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "Wednesday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/7/facts#atomic-2",
+          "field": "recurrence",
+          "value": "last weekend monthly",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/7/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "explicit 2027 weekend calendar absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/8/facts",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "other-art-fair",
+      "rawValue": "11–14 March 2027 headline, Truman Brewery, details coming soon; older October artists referenced. No preview split.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "11–14 March 2027",
+          "scope": "headline",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts#atomic-2",
+          "field": "venue",
+          "value": "Truman Brewery",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "details coming soon"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts#atomic-4",
+          "field": "programme",
+          "value": "older October artists",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "prior edition"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/8/facts#atomic-5",
+          "field": "public-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "preview split absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/9/facts",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "February 2027 return, alternating Sundays 10–14, no anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "return month",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": "alternating Sundays",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/9/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "anchor absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/10/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/10",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/10/facts",
+      "sourceId": "source:https://www.peckhamcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "21 February belongs to Leyton. Peckham alternating Sundays mid-February to December; no 2027 anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "21 February",
+          "scope": "Leyton not Peckham",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/10/facts#atomic-2",
+          "field": "recurrence",
+          "value": "alternating Sundays mid-February–December",
+          "scope": "Peckham",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/10/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 Peckham anchor absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/11/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/11",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/11/facts",
+      "sourceId": "source:https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "spitalfieldsArtsMarket",
+      "candidateKey": "spitalfields-arts-market",
+      "rawValue": "All 10 three-day 2027 editions corroborated; no hours stated in date listing.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": "10 three-day 2027 editions corroborated",
+          "scope": "exact dates not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "date listing has no hours"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/12/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/12",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/12/facts",
+      "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "18–24 October 2027 umbrella programme, fair, lectures and exhibitions; no specific venue.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/12/facts#atomic-1",
+          "field": "dates",
+          "value": "18–24 October 2027",
+          "scope": "umbrella programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/12/facts#atomic-2",
+          "field": "programme",
+          "value": "fair, lectures, exhibitions",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/12/facts#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "specific venue absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/13/facts",
+      "sourceId": "source:https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "Publisher's issue 229 preview: conference 20–21 October; fair 21–24 October; events 18–24 October. No specific fair venue, public access terms or hours.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": "20–21 October",
+          "scope": "conference",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-2",
+          "field": "dates",
+          "value": "21–24 October",
+          "scope": "fair",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-3",
+          "field": "dates",
+          "value": "18–24 October",
+          "scope": "events",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-4",
+          "field": "source-context",
+          "value": "publisher issue 229 preview",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-5",
+          "field": "venue",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "specific fair venue absent"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-6",
+          "field": "public-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "fair public terms absent"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/13/facts#atomic-7",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "fair hours absent"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/14/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/14",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/14/facts",
+      "sourceId": "source:https://welcometowandsworth.com/get-involved/run-an-event/wandsworth-arts-fringe/faqs/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": null,
+      "candidateKey": "wandsworth-arts-fringe",
+      "rawValue": "9–13 June 2027 festival, public programme and sales scheduled for 5 May 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": "9–13 June 2027",
+          "scope": "festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/14/facts#atomic-2",
+          "field": "ticket-release",
+          "value": "5 May 2027",
+          "scope": "public programme and sales",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/15/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/15",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/15/facts",
+      "sourceId": "source:https://dulwichfestival.co.uk/artists-open-house/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct page text",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "8–9 and 15–16 May 2027, 11–18; participating artists still coming soon.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/15/facts#atomic-1",
+          "field": "dates",
+          "value": "8–9 and 15–16 May 2027",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/15/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "participating artists coming soon"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/16/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/16",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/16/facts",
+      "sourceId": "source:https://dulwichfestival.co.uk/fairs/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "verification challenge; no event content returned",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "Indexed listing refers to 2026; no 2027 fair dates established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/16/facts#atomic-1",
+          "field": "dates",
+          "value": "2026 indexed listing",
+          "scope": "not 2027 fair dates",
+          "disposition": "not-visitor-fact",
+          "rationale": "not 2027 fair dates"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/17/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/17",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/17/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "access failed",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "No primary ticket content returned.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/17/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "no primary ticket content returned"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/18/facts",
+      "sourceId": "source:https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed secondary event text",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 Jan 2027 11:30–15:30, Barking Learning Centre; stale Halloween wording and common underlying description. No independent primary confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts#atomic-3",
+          "field": "venue",
+          "value": "Barking Learning Centre",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts#atomic-4",
+          "field": "page-text",
+          "value": "stale Halloween wording",
+          "scope": "explicit date controls",
+          "disposition": "not-visitor-fact",
+          "rationale": "explicit date controls"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/18/facts#atomic-5",
+          "field": "corroboration",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "common underlying description; no independent primary confirmation"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts",
+      "observationId": "observation:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19",
+      "archive": "docs/research/verification/2027-seven-sisters-holiday-recheck-2026-12-03.json",
+      "pointer": "/freshVerification/observations/19/facts",
+      "sourceId": "source:https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "enclosing-manifest",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed secondary event text",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 Jan 2027 11:30–15:30, Barking Learning Centre; stale Halloween wording and common underlying description. No independent primary confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts#atomic-3",
+          "field": "venue",
+          "value": "Barking Learning Centre",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts#atomic-4",
+          "field": "page-text",
+          "value": "stale Halloween wording",
+          "scope": "explicit date controls",
+          "disposition": "not-visitor-fact",
+          "rationale": "explicit date controls"
+        },
+        {
+          "id": "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/19/facts#atomic-5",
+          "field": "corroboration",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "common underlying description; no independent primary confirmation"
+        }
+      ]
+    }
+  ]
+}
