@@ -4,7 +4,9 @@ import { readSourceRoleReviews, archivedSourceRegistry,sourceRegistrySummary,sou
 const root=process.cwd(),db=readEvidenceDatabase(root),reviews=readSourceRoleReviews(root),registry=archivedSourceRegistry(db,reviews);
 test("reviewed source roles preserve exact historical observation metadata",()=>{
  const obs=new Map(db.manifests.flatMap(m=>m.observations).map(o=>[o.id,o]));
- expect(reviews.length).toBeGreaterThanOrEqual(36);
+ expect(reviews).toHaveLength(932);
+ expect(obs.size).toBe(932);
+ expect(new Set(reviews.map(r=>r.observationId))).toEqual(new Set(obs.keys()));
  expect(new Set(reviews.map(r=>r.observationId)).size).toBe(reviews.length);
  for(const r of reviews){const o=obs.get(r.observationId);expect(o.sourceId).toBe(r.sourceId);expect(o.origin.pointer).toBe(r.pointer);expect(o.consultation).toEqual(r.consultation);expect(o.recordedOutcome).toBe(r.recordedOutcome);expect(r.authorityScope).toBeTruthy();}
  const summary=sourceRegistrySummary(registry);expect(summary.reviewedObservationRoles).toBe(reviews.length);expect(summary.freshVerificationPerformed).toBe(false);
