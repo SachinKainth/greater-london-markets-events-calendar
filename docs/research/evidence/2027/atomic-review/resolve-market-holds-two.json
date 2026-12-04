@@ -1,0 +1,673 @@
+{
+  "schemaVersion": 1,
+  "batch": "resolve-market-holds-two",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal schedules, identity boundaries, access failures, prior editions and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.actonmarket.co.uk/opening-times",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "actonGeneralMarket",
+      "candidateKey": "acton-general",
+      "rawValue": "Dedicated public opening hours Wed–Sat 10–16:30, The Mount King St W3 9NW; weather closure possible.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Wednesday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "The Mount King St W3 9NW",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Weather closure possible",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.actonmarket.co.uk/contact-us",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "actonGeneralMarket",
+      "candidateKey": "acton-general",
+      "rawValue": "Contact page corroborates Wed–Sat 10–16:30 and location.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Wednesday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "venue",
+          "value": "Location corroborated",
+          "scope": "not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.actonmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "actonGeneralMarket",
+      "candidateKey": "acton-general",
+      "rawValue": "Homepage says Wed–Fri 10–16:30, but lists Saturday trader profiles and late December to late January winter break; conflicting weekdays.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Wednesday–Friday",
+          "scope": "homepage",
+          "disposition": "conflict",
+          "rationale": "Dedicated timetable includes Saturday; homepage has Saturday trader profiles."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Late December to late January winter break",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "actonGeneralMarket",
+      "candidateKey": "acton-general",
+      "rawValue": "Says Wed–Thu 10–17 and Sat 10–16; closes last trading day before Christmas and reopens third week January. Conflicts with dedicated timetable and homepage winter wording.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Wednesday–Thursday and Saturday",
+          "scope": "alternate source",
+          "disposition": "conflict",
+          "rationale": "Conflicts with dedicated timetable and homepage."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "Wednesday–Thursday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Last trading day before Christmas to third week January",
+          "scope": "winter break",
+          "disposition": "conflict",
+          "rationale": "Conflicts with homepage wording."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://canopymarket.co.uk/about/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Normal full market Fri 12–20, Sat/Sun 11–18; separate Wed 12–19 and Thu 12–20 street-food-only; free; West Handyside Canopy N1C 4BH. Seasonal 20 Nov–23 Dec applies to current 2026 programme.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Friday–Sunday",
+          "scope": "full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "12:00–20:00",
+          "scope": "Friday full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "Saturday/Sunday full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "recurrence",
+          "value": "Wednesday/Thursday",
+          "scope": "street food only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-5",
+          "field": "hours",
+          "value": "12:00–19:00",
+          "scope": "Wednesday street food",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-6",
+          "field": "hours",
+          "value": "12:00–20:00",
+          "scope": "Thursday street food",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-7",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-8",
+          "field": "venue",
+          "value": "West Handyside Canopy N1C 4BH",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/4/facts#atomic-9",
+          "field": "dates",
+          "value": "20 November–23 December 2026",
+          "scope": "seasonal programme",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://canopymarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Same weekly edition distinction. Christmas banner explicitly 20 Nov–23 Dec 2026; additional Tuesday and 21 December Monday not reused.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "identity",
+          "value": "Weekly full market and street-food editions distinct",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "dates",
+          "value": "20 November–23 December 2026; additional Tuesday and 21 December Monday",
+          "scope": "Christmas banner",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not reused for 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "Indexed venue page agrees weekly hours and bank holiday Monday 11–18; exact 2027 holiday/Christmas programme not confirmed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "source-access",
+          "value": "Indexed venue page corroborates weekly hours",
+          "scope": "archived outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "bank holiday Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 holiday/Christmas programme",
+          "disposition": "unresolved",
+          "rationale": "Not confirmed."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Visitor footer Mon–Sat 09–20; Sun/BH 10–16. Indoor 245–249 and outdoor 251–253 High Road together, N15 5BT.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Monday–Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday/bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "venue",
+          "value": "Indoor 245–249 and outdoor 251–253 High Road together, N15 5BT",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://sevensisters.market/contact-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "September 2026 trader enquiry text Mon–Sat 09–20, Sun 10–16; visitor footer adds BH 10–16.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Monday–Saturday; September 2026 trader enquiry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "bank holidays; visitor footer",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://sevensisters.market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Homepage indexed footer Mon–Sat 08–20, Sun 10–16; conflicting opening hour retained.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–20:00",
+          "scope": "Monday–Saturday; indexed homepage footer",
+          "disposition": "conflict",
+          "rationale": "Visitor footer gives 09:00 start."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "Every Sunday plus first two Saturdays; 2026 Saturday dates listed; exceptions Easter, Christmas/New Year and last August bank holiday. Buyer door times 10:15–14:30, prebook early 10:00, tiered admission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Sunday plus first two Saturdays",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "dates",
+          "value": "2026 Saturday dates",
+          "scope": "prior year",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Easter, Christmas/New Year and last August bank holiday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-4",
+          "field": "hours",
+          "value": "10:15–14:30",
+          "scope": "buyer door",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-5",
+          "field": "hours",
+          "value": "10:00",
+          "scope": "prebook early entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/10/facts#atomic-6",
+          "field": "admission",
+          "value": "Tiered",
+          "scope": "visitor; amounts not repeated",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/about",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "Sunday all year except Christmas, Easter, last August bank holiday; Saturday first/third differs from homepage first two. No 2027 Saturday dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Sunday year round",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Christmas, Easter, last August bank holiday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts#atomic-3",
+          "field": "recurrence",
+          "value": "First/third Saturdays",
+          "scope": "Saturday rule",
+          "disposition": "conflict",
+          "rationale": "Homepage says first two."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 Saturdays",
+          "disposition": "unresolved",
+          "rationale": "Not stated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-resolve-market-holds-two-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-resolve-market-holds-two-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.capitalantiquemarket.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "capital-antique-pimlico",
+      "rawValue": "Indexed organiser describes twice monthly Saturday antiques market from same creators as Capital Carboot. No reconciliation of Saturday programmes yet; remain held.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Twice monthly Saturday",
+          "scope": "indexed antiques market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "identity",
+          "value": "Same creators as Capital Carboot",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/12/facts#atomic-3",
+          "field": "recurrence",
+          "value": null,
+          "scope": "Saturday programme reconciliation",
+          "disposition": "unresolved",
+          "rationale": "Held pending resolution."
+        }
+      ]
+    }
+  ]
+}
