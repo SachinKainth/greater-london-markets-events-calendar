@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "london-anime-gaming-con-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:london-anime-gaming-con:2026-12-04:info-winter",
+      "sourceId": "source:https://winter.londonanimecon.com/key-info",
+      "url": "https://winter.londonanimecon.com/key-info",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 58–95",
+      "facts": "Entry detail: Friday standard 12:30, early 11:00; Saturday/Sunday standard 11:30, early 10:00. Summary incorrectly says 11:30PM; detailed ticket tiers say AM."
+    },
+    {
+      "id": "recheck:london-anime-gaming-con:2026-12-04:tickets-winter",
+      "sourceId": "source:https://winter.londonanimecon.com/tickets",
+      "url": "https://winter.londonanimecon.com/tickets",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 61–95",
+      "facts": "Ticket selector confirms Friday and weekend standard/early admission times; repeated summary has 11:30PM typo. No closing times inferred."
+    },
+    {
+      "id": "recheck:london-anime-gaming-con:2026-12-04:info-summer",
+      "sourceId": "source:https://summer.londonanimecon.com/key-info",
+      "url": "https://summer.londonanimecon.com/key-info",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 56–93",
+      "facts": "Entry detail: Friday standard 12:30, early 11:00; Saturday/Sunday standard 11:30, early 10:00. Summary incorrectly says 11:30PM; detailed ticket tiers say AM."
+    },
+    {
+      "id": "recheck:london-anime-gaming-con:2026-12-04:tickets-summer",
+      "sourceId": "source:https://summer.londonanimecon.com/tickets",
+      "url": "https://summer.londonanimecon.com/tickets",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 59–93",
+      "facts": "Ticket selector confirms Friday and weekend standard/early admission times; repeated summary has 11:30PM typo. No closing times inferred."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-19-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-19"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-02-19-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 12:30 (standard; early entry 11:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-winter",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-winter"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    },
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-20-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-20"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-02-20-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 11:30 (standard; early entry 10:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-winter",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-winter"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    },
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-21-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-02-21-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 11:30 (standard; early entry 10:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-winter",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-winter"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    },
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-27-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-08-27"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-08-27-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 12:30 (standard; early entry 11:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-summer",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-summer"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    },
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-28-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-08-28"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-08-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 11:30 (standard; early entry 10:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-summer",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-summer"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    },
+    {
+      "id": "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-29-hours",
+      "productionId": "londonAnimeGamingCon",
+      "candidateKey": "london-anime-gaming-con",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-08-29"
+        ]
+      },
+      "historicalDecisionId": "decision:london-anime-gaming-con:2027-08-29-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "display": "From 11:30 (standard; early entry 10:00)"
+      },
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-summer",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-summer"
+      ],
+      "note": "Use detailed ticket selector and day-specific entry tiers, not contradictory summary AM/PM text. No closing time established."
+    }
+  ]
+}

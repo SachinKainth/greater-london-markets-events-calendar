@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "mcm-comic-con-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:mcm-comic-con:2026-12-04:global",
+      "sourceId": "source:https://www.mcmcomiccon.com/global/en-us.html",
+      "url": "https://www.mcmcomiccon.com/global/en-us.html",
+      "publisher": "ReedPop / MCM Comic Con",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 30–45",
+      "facts": "May 28–30 and October 22–24 2027, ExCeL London."
+    },
+    {
+      "id": "recheck:mcm-comic-con:2026-12-04:faq",
+      "sourceId": "source:https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
+      "url": "https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
+      "publisher": "ReedPop / MCM Comic Con",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 68–86",
+      "facts": "May 28–30 and October 24–26 2027; general Friday–Sunday hours. October dates conflict with global organiser page; no confirmed change."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:mcm-comic-con:2026-12-04:may",
+      "productionId": "mcmLondonComicCon",
+      "candidateKey": "mcm-comic-con",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-28",
+          "2027-05-29",
+          "2027-05-30"
+        ]
+      },
+      "historicalDecisionId": "decision:mcm-comic-con:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-05-28",
+        "2027-05-29",
+        "2027-05-30"
+      ],
+      "observationIds": [
+        "recheck:mcm-comic-con:2026-12-04:global",
+        "recheck:mcm-comic-con:2026-12-04:faq"
+      ],
+      "note": "Both official pages agree on May dates; October is deliberately not corroborated by this claim."
+    },
+    {
+      "id": "recheck-claim:mcm-comic-con:2026-12-04:october",
+      "productionId": "mcmLondonComicCon",
+      "candidateKey": "mcm-comic-con",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-22",
+          "2027-10-23",
+          "2027-10-24"
+        ]
+      },
+      "historicalDecisionId": "decision:mcm-comic-con:dates:v1",
+      "status": "conflicting-selected-review",
+      "normalizedValue": [
+        "2027-10-24",
+        "2027-10-25",
+        "2027-10-26"
+      ],
+      "observationIds": [
+        "recheck:mcm-comic-con:2026-12-04:global",
+        "recheck:mcm-comic-con:2026-12-04:faq"
+      ],
+      "note": "Official global page retains October 22–24; FAQ gives October 24–26. Alternative dates recorded, not a confirmed replacement. Recheck organiser before publication change."
+    }
+  ]
+}

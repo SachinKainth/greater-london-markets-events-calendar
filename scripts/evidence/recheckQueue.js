@@ -11,14 +11,36 @@ const group=rows=>{
 };
 export function targetedReviewQueue(rows,result){
  const rechecked=new Map(result.slots.map(s=>[key(s),s]));
+ const originals=new Map(rows.filter(r=>r.kind==="occurrence").map(r=>[key(r),r]));
+ const reviewed=new Map();
+ const reviewIds=new Set();
+ for(const review of result.scopeReviews??[]){
+  if(reviewIds.has(review.id)||review.disposition!=="conflict-outside-reviewed-scope"||!review.note||!review.dates?.length||!review.excludedDates?.length||!review.factIds?.length)throw new Error("Invalid scope review "+review.id);
+  reviewIds.add(review.id);
+  for(const date of review.excludedDates){
+   const k=key({...review,date});
+   if(review.dates.includes(date)||!rechecked.get(k)?.rechecks.some(c=>c.claimId===review.excludedScopeClaimId&&c.status==="still-unknown"))throw new Error("Unpreserved excluded scope "+review.id+" "+date);
+  }
+  for(const date of review.dates){
+   const k=key({...review,date}),row=originals.get(k),s=rechecked.get(k);
+   if(!row||!s?.rechecks.some(c=>c.claimId===review.corroboratingClaimId&&c.status==="corroborates-selected"))throw new Error("Missing scoped corroboration "+review.id+" "+date);
+   const leads=(row.atomicFieldLeads??[]).filter(f=>["source-conflict","difference"].includes(f.status));
+   if(!review.factIds.every(id=>leads.some(f=>f.factId===id)))throw new Error("Unknown conflict fact in scope review "+review.id+" "+date);
+   if(leads.every(f=>review.factIds.includes(f.factId)))reviewed.set(k,review.id);
+  }
+ }
  return closeoutQueue(rows).filter(r=>r.priority==="material-selected-review").map(r=>{
   const s=r.kind==="occurrence"?rechecked.get(key(r)):undefined;
   const corroborated=s?.rechecks.some(c=>c.status==="corroborates-selected")??false;
+  const newConflict=s?.rechecks.some(c=>c.status==="conflicting-selected-review")??false;
   const hasConflict=r.reviewReasons.some(x=>["event-field-conflict-lead","multiple-selected-representations","mixed-review","decision-claim-missing"].includes(x));
-  return {...r,recheckStatus:corroborated?(hasConflict?"corroborated-conflict-review-still-required":"corroborated-provenance-gap"):"not-yet-corroborated",recheckClaimIds:s?.rechecks.map(c=>c.claimId)??[]};
+  const scopeReviewId=r.kind==="occurrence"?reviewed.get(key(r)):undefined;
+  const scoped=scopeReviewId&&!r.reviewReasons.some(x=>["multiple-selected-representations","mixed-review","decision-claim-missing"].includes(x));
+  return {...r,scopeReviewId:scopeReviewId??null,recheckStatus:newConflict?"current-source-conflict-review-required":corroborated?(scoped?"corroborated-conflict-scope-reviewed":hasConflict?"corroborated-conflict-review-still-required":"corroborated-provenance-gap"):"not-yet-corroborated",recheckClaimIds:s?.rechecks.map(c=>c.claimId)??[]};
  });
 }
 export function targetedQueueSummary(queue){
- const done=queue.filter(r=>r.recheckStatus==="corroborated-provenance-gap"),pending=queue.filter(r=>r.recheckStatus!=="corroborated-provenance-gap");
- return {originalPrioritySlots:queue.length,originalPriorityEvents:group(queue).length,corroboratedProvenanceGapSlots:done.length,remainingPrioritySlots:pending.length,remainingPriorityEvents:group(pending).length,corroboratedButConflictReviewRequired:pending.filter(r=>r.recheckStatus==="corroborated-conflict-review-still-required").length,remainingByEvent:group(pending),historicalQueueChanged:false,productionChanged:false};
+ const completed=r=>["corroborated-provenance-gap","corroborated-conflict-scope-reviewed"].includes(r.recheckStatus);
+ const done=queue.filter(completed),pending=queue.filter(r=>!completed(r));
+ return {originalPrioritySlots:queue.length,originalPriorityEvents:group(queue).length,corroboratedProvenanceGapSlots:done.length,scopedConflictReviewsCompleted:done.filter(r=>r.recheckStatus==="corroborated-conflict-scope-reviewed").length,remainingPrioritySlots:pending.length,remainingPriorityEvents:group(pending).length,corroboratedButConflictReviewRequired:pending.filter(r=>r.recheckStatus==="corroborated-conflict-review-still-required").length,currentSourceConflictReviewRequired:pending.filter(r=>r.recheckStatus==="current-source-conflict-review-required").length,remainingByEvent:group(pending),historicalQueueChanged:false,productionChanged:false};
 }

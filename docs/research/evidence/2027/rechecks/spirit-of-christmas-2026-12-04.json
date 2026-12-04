@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "spirit-of-christmas-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:spirit-of-christmas:2026-12-04:home",
+      "sourceId": "source:https://www.spiritofchristmasfair.co.uk/",
+      "url": "https://www.spiritofchristmasfair.co.uk/",
+      "publisher": "Spirit of Christmas Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 80–91",
+      "facts": "Explicit 2027 dates 1–7 November at Olympia; page title retains 2026."
+    },
+    {
+      "id": "recheck:spirit-of-christmas:2026-12-04:visit",
+      "sourceId": "source:https://www.spiritofchristmasfair.co.uk/plan-your-visit",
+      "url": "https://www.spiritofchristmasfair.co.uk/plan-your-visit",
+      "publisher": "Spirit of Christmas Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 80–103",
+      "facts": "2027 header 1–7 November, but visitor detail still describes 2026. Do not transfer old hours or programme."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:spirit-of-christmas:2026-12-04:spiritOfChristmas:baseline-dates",
+      "productionId": "spiritOfChristmas",
+      "candidateKey": null,
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-11-01",
+          "2027-11-02",
+          "2027-11-03",
+          "2027-11-04",
+          "2027-11-05",
+          "2027-11-06",
+          "2027-11-07"
+        ]
+      },
+      "historicalDecisionId": "decision:spiritOfChristmas:baseline-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-11-01",
+        "2027-11-02",
+        "2027-11-03",
+        "2027-11-04",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07"
+      ],
+      "observationIds": [
+        "recheck:spirit-of-christmas:2026-12-04:home",
+        "recheck:spirit-of-christmas:2026-12-04:visit"
+      ],
+      "note": "2027-specific date statement corroborates existing decision."
+    }
+  ]
+}
