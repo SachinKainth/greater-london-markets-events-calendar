@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "normal-rule-scope-review-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Reconcile corroborated normal rules against archived conflicts without generating occurrences; reuse recorded observations.",
+  "observations": [],
+  "claims": [],
+  "scopeReviews": [
+    {
+      "id": "scope-review:normal-rules:2026-12-04:actonGeneralMarket:recurrence",
+      "kind": "normal-rule",
+      "productionId": "actonGeneralMarket",
+      "field": "recurrence",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-2",
+        "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/2/facts#atomic-1",
+        "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/3/facts#atomic-1",
+        "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/18/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:actonGeneralMarket:recurrence:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:acton-hours",
+        "recheck:normal-market-rules:2026-12-04:acton-contact"
+      ],
+      "note": "Both dedicated opening-times and contact pages specify Wednesday–Saturday; use these standing visitor schedules rather than earlier conflicting homepage paragraphs.",
+      "residual": "Earlier Wednesday–Friday and Wednesday/Thursday/Saturday alternatives remain archived; no dated opening guarantee."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:actonGeneralMarket:hours",
+      "kind": "normal-rule",
+      "productionId": "actonGeneralMarket",
+      "field": "hours",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:actonGeneralMarket:hours:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:acton-hours",
+        "recheck:normal-market-rules:2026-12-04:acton-contact"
+      ],
+      "note": "Dedicated opening-times and contact pages agree on 10:00–16:30.",
+      "residual": "Preserve archived internal inconsistency and adverse-weather closure qualification."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:barkingMarket:venue",
+      "kind": "normal-rule",
+      "productionId": "barkingMarket",
+      "field": "venue",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/31/facts#atomic-2",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:barkingMarket:venue:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:barking-redbridge"
+      ],
+      "note": "Current directory supports East Street, the selected street-level venue.",
+      "residual": "IG11 8EU versus IG11 8GN is unresolved and outside selected venue string; Wednesday recurrence disagreement remains open."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:capitalCarbootSunday:recurrence",
+      "kind": "normal-rule",
+      "productionId": "capitalCarbootSunday",
+      "field": "recurrence",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-independent-market-batch-2026-12-02.json#/observations/14/facts#atomic-1",
+        "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/11/facts#atomic-3",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/9/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:capitalCarbootSunday:recurrence:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:capital-home",
+        "recheck:normal-market-rules:2026-12-04:capital-about"
+      ],
+      "note": "Both operator pages agree on Sundays; disputed Saturday ordinals are outside this Sunday-only identity.",
+      "residual": "Holiday exceptions and different early-entry tiers remain; do not infer Saturday recurrence."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:elephantPassageLatinAmericanMarket:recurrence",
+      "kind": "normal-rule",
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "field": "recurrence",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/8/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:elephant-passage:recurrence:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:elephant-home",
+        "recheck:normal-market-rules:2026-12-04:elephant-council"
+      ],
+      "note": "Market and council current narrative agree on Saturdays, superseding launch-era Saturday/Sunday scope for the selected normal recurrence.",
+      "residual": "Hours differ in generated council listings; separate hours conflict stays open."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:islingtonSquareSaturdayMarket:hours",
+      "kind": "normal-rule",
+      "productionId": "islingtonSquareSaturdayMarket",
+      "field": "hours",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-5"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:islington-square-saturday:hours:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:islington"
+      ],
+      "note": "Venue page recurring market prose specifies 11:00–17:00 rather than the isolated 5 December 2026 metadata.",
+      "residual": "Retain 2026 metadata and venue-wide hours as distinct scopes; no individual 2027 dates certified."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:lfmEaling:venue",
+      "kind": "normal-rule",
+      "productionId": "lfmEaling",
+      "field": "venue",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-farmers-market-operator-batch-2026-12-02.json#/observations/1/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:LFM-Ealing:venue:v1"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:ealing",
+        "recheck:normal-market-rules:2026-12-04:ealing-directory"
+      ],
+      "note": "Current market page explicitly states return to Leeland Road, and operator directory corroborates W13 9HH.",
+      "residual": "Retain The Avenue W13 8PH as prior location; future moves not inferred."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:maltbyStreetMarket:recurrence",
+      "kind": "normal-rule",
+      "productionId": "maltbyStreetMarket",
+      "field": "recurrence",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-3",
+        "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:maltbyStreetMarket:recurrence:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:maltby-home",
+        "recheck:normal-market-rules:2026-12-04:maltby-welcome",
+        "recheck:normal-market-rules:2026-12-04:maltby-council"
+      ],
+      "note": "Current operator pages and council agree on ordinary weekend operation; festive/summer Fridays are distinct seasonal activity.",
+      "residual": "Saturday hours remain disputed; do not generate ordinary Friday occurrences."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:royalArsenalProducersMarket:venue",
+      "kind": "normal-rule",
+      "productionId": "royalArsenalProducersMarket",
+      "field": "venue",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-5",
+        "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-4"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:royal-arsenal:venue:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:royal-council",
+        "recheck:normal-market-rules:2026-12-04:royal-organiser"
+      ],
+      "note": "Council and operator agree Artillery Square, Woolwich, the selected venue without postcode.",
+      "residual": "Retain both SE18 6ST and SE18 4DX without selecting either; no 2027 dates inferred."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:sevenSistersMarket:hours",
+      "kind": "normal-rule",
+      "productionId": "sevenSistersMarket",
+      "field": "hours",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4/facts#atomic-1",
+        "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/16/facts#atomic-1",
+        "claim:2027-resolve-market-holds-two-2026-12-03.json#/observations/9/facts#atomic-1",
+        "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/1/facts#atomic-1",
+        "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/freshVerification/observations/1/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/22/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:seven-sisters-rule:hours:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:seven"
+      ],
+      "note": "Recorded visitor timetable specifies 09:00–20:00 Mon–Sat and 10:00–16:00 Sunday/holidays.",
+      "residual": "Archived 08:00 homepage copy remains visible; bank holiday rule is separate and no individual date certified."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:stokeNewingtonFarmersMarket:venue",
+      "kind": "normal-rule",
+      "productionId": "stokeNewingtonFarmersMarket",
+      "field": "venue",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/4/facts#atomic-2",
+        "claim:2027-weekly-market-batch-three-2026-12-02.json#/observations/20/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:stoke-newington-farmers:venue:v2"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:stoke-organiser",
+        "recheck:normal-market-rules:2026-12-04:stoke-trader",
+        "recheck:normal-market-rules:2026-12-04:stoke-blog"
+      ],
+      "note": "Current operator and trader agree on N16 7UY; trader supplies full St Paul's Church street address.",
+      "residual": "Older operator blog gives N16 7UE; do not erase it or infer dated openings from venue evidence."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:urbanMakersSpitalfields:recurrence",
+      "kind": "normal-rule",
+      "productionId": "urbanMakersSpitalfields",
+      "field": "recurrence",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/17/facts#atomic-2",
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/19/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/21/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/22/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:urban-makers-spitalfields:recurrence:v1"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:urban"
+      ],
+      "note": "Current maker organiser specifies every Wednesday; weekend strands do not determine this Wednesday-only rule.",
+      "residual": "Fourth versus last weekend disagreement remains outside the reviewed Wednesday scope."
+    },
+    {
+      "id": "scope-review:normal-rules:2026-12-04:urbanMakersSpitalfields:hours",
+      "kind": "normal-rule",
+      "productionId": "urbanMakersSpitalfields",
+      "field": "hours",
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/18/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/20/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:normal-market-rules:2026-12-04:urban-makers-spitalfields:hours:v1"
+      ],
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:urban"
+      ],
+      "note": "Current maker organiser gives Wednesday North side 11:00–17:00.",
+      "residual": "Archived 10:00–17:00 alternative remains visible; no claim about separate weekend editions."
+    }
+  ]
+}
