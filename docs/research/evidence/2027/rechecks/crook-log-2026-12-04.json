@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "crook-log-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source recheck; does not rewrite historical evidence or calendar.",
+  "observations": [
+    {
+      "id": "recheck:crook-log:2026-12-04:schedule",
+      "sourceId": "source:https://www.haddonevents.co.uk/2027-dates.html",
+      "url": "https://www.haddonevents.co.uk/2027-dates.html",
+      "publisher": "Haddon Events",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 15–23,32–33,54–55,65–66",
+      "facts": "Four dated Crook Log editions at Brampton Road, Bexleyheath DA7 4HH. January public 10:00–16:00; trade 09:00. General antique-fair admission on day; no advance tickets. No edition-specific later hours or Crook Log tariff in inspected listing."
+    },
+    {
+      "id": "recheck:crook-log:2026-12-04:home",
+      "sourceId": "source:https://www.haddonevents.co.uk/",
+      "url": "https://www.haddonevents.co.uk/",
+      "publisher": "Haddon Events",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 18–22",
+      "facts": "Next Crook Log event January 10; venue and public/trade hours agree. No visitor tariff."
+    },
+    {
+      "id": "recheck:crook-log:2026-12-04:old",
+      "sourceId": "source:https://www.haddonevents.co.uk/20262027-dates.html",
+      "url": "https://www.haddonevents.co.uk/20262027-dates.html",
+      "publisher": "Haddon Events",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Indexed search result available; direct page retrieval failed. Not treated as a fresh confirmation or HTTP 404."
+    },
+    {
+      "id": "recheck:crook-log:2026-12-04:council",
+      "sourceId": "source:https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills",
+      "url": "https://www.bexley.gov.uk/services/parks-leisure-and-libraries/sport-and-fitness/deaf-and-disability-sports-and-physical/active-play-and-multi-skills",
+      "publisher": "London Borough of Bexley",
+      "role": "council",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 135–157",
+      "facts": "Council activity listing gives Crook Log Leisure Centre address; not an antiques fair source or explicit boundary determination."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:dates",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10",
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:crook-log:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-10",
+        "2027-03-07",
+        "2027-05-09",
+        "2027-10-03"
+      ],
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule"
+      ],
+      "note": "Distinct dates; no recurrence extrapolation."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:venue",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10",
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:crook-log:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Brampton Road, Bexleyheath DA7 4HH",
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule",
+        "recheck:crook-log:2026-12-04:council"
+      ],
+      "note": "Council confirms address only."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:jan-hours",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:crook-log:jan-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule",
+        "recheck:crook-log:2026-12-04:home"
+      ],
+      "note": "Trade from 09:00 is not public opening."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:jan-access",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:crookLogAntiques:pilot-field-publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "publicFrom": "10:00",
+        "tradeFrom": "09:00",
+        "onDayAdmission": true
+      },
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule",
+        "recheck:crook-log:2026-12-04:home"
+      ],
+      "note": "General on-day admission and January hours."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:later-access",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:crookLogAntiques:pilot-field-later-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "onDayAdmission": true,
+        "publicOpening": null
+      },
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule"
+      ],
+      "note": "General on-day policy; later public opening unknown."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:later-hours",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:crook-log:later-hours:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule"
+      ],
+      "note": "No later edition hours established."
+    },
+    {
+      "id": "recheck-claim:crook-log:2026-12-04:tariff",
+      "productionId": "crookLogAntiques",
+      "candidateKey": "crook-log",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10",
+          "2027-03-07",
+          "2027-05-09",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:crook-log:admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:crook-log:2026-12-04:schedule",
+        "recheck:crook-log:2026-12-04:home"
+      ],
+      "note": "Free parking does not mean free admission. Neighbouring fairs have separate tariffs."
+    }
+  ]
+}
