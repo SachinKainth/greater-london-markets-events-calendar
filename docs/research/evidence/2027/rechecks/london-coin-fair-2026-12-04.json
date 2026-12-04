@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "london-coin-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only high-impact source recheck, no calendar or historical edits.",
+  "observations": [
+    {
+      "id": "recheck:london-coin-fair:2026-12-04:home",
+      "sourceId": "source:https://www.coinfairs.co.uk/london-coin-fair/",
+      "url": "https://www.coinfairs.co.uk/london-coin-fair/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 14,42–55",
+      "facts": "Novotel London West, 1 Shortlands W6 8DR; 10:00–15:00, £5 on entry. Five individually listed 2027 editions despite introductory four-per-year statement; dates take precedence."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:london-coin-fair:2026-12-04:dates",
+      "productionId": "londonCoinFair",
+      "candidateKey": "london-coin-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "historicalDecisionId": "decision:london-coin-fair:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "observationIds": [
+        "recheck:london-coin-fair:2026-12-04:home"
+      ],
+      "note": "Explicit five dates take precedence over contradictory frequency copy."
+    },
+    {
+      "id": "recheck-claim:london-coin-fair:2026-12-04:venue",
+      "productionId": "londonCoinFair",
+      "candidateKey": "london-coin-fair",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "historicalDecisionId": "decision:london-coin-fair:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "observationIds": [
+        "recheck:london-coin-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:london-coin-fair:2026-12-04:hours",
+      "productionId": "londonCoinFair",
+      "candidateKey": "london-coin-fair",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "historicalDecisionId": "decision:london-coin-fair:hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "15:00"
+      },
+      "observationIds": [
+        "recheck:london-coin-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:london-coin-fair:2026-12-04:admission",
+      "productionId": "londonCoinFair",
+      "candidateKey": "london-coin-fair",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "historicalDecisionId": "decision:london-coin-fair:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "amount": 5,
+        "channel": "door",
+        "basis": "standing published tariff"
+      },
+      "observationIds": [
+        "recheck:london-coin-fair:2026-12-04:home"
+      ],
+      "note": "Standing tariff, not edition-specific booking confirmation."
+    },
+    {
+      "id": "recheck-claim:london-coin-fair:2026-12-04:eligibility",
+      "productionId": "londonCoinFair",
+      "candidateKey": "london-coin-fair",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06",
+          "2027-04-03",
+          "2027-06-05",
+          "2027-09-04",
+          "2027-11-06"
+        ]
+      },
+      "historicalDecisionId": "decision:londonCoinFair:pilot-field-publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "On-entry admission",
+      "observationIds": [
+        "recheck:london-coin-fair:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    }
+  ]
+}
