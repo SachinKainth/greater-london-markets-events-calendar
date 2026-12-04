@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "batch": "loanhood-parallel-rechecks",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, session scope, prior dates, access gaps and source conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/0/observation",
+      "sourceId": "source:https://whatsgoingon.london/events/s/38fc4a11",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct aggregator",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 Jan 2027, 11:30–15:30; outbound ticket link 35. Aggregator free label and Town Quay address not adopted.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-3",
+          "field": "source-context",
+          "value": "Outbound ticket link 35",
+          "scope": "archived locator",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-4",
+          "field": "admission",
+          "value": "Aggregator free label",
+          "scope": "visitor admission",
+          "disposition": "conflict",
+          "rationale": "Not adopted."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/0/observation#atomic-5",
+          "field": "venue",
+          "value": "Town Quay",
+          "scope": "aggregator address",
+          "disposition": "conflict",
+          "rationale": "Not adopted."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/1/observation",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser ticket via aggregator link 35",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 Jan 2027, 11:30–15:30; drop 11:30–15:00, swap 12:00–15:30; 2 Town Square IG11 7NB. Stale Halloween body language; explicit date is controlling. No ticket price visible.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "overall",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-3",
+          "field": "hours",
+          "value": "11:30–15:00",
+          "scope": "drop-off",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-4",
+          "field": "hours",
+          "value": "12:00–15:30",
+          "scope": "swap",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-5",
+          "field": "venue",
+          "value": "2 Town Square IG11 7NB",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-6",
+          "field": "page-text",
+          "value": "Halloween body language",
+          "scope": "stale wording",
+          "disposition": "not-visitor-fact",
+          "rationale": "Explicit date controls."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/1/observation#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "ticket price",
+          "disposition": "unresolved",
+          "rationale": "Not visible."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/2/observation",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser ticket",
+      "productionId": "loanhoodNewhamClothesSwap",
+      "candidateKey": "loanhood-newham",
+      "rawValue": "13 Mar 2027, 11:30–15:30, East Ham Library 328 Barking Road E6 2RT; existing calendar matches; no duplicate.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-1",
+          "field": "dates",
+          "value": "2027-03-13",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-3",
+          "field": "venue",
+          "value": "East Ham Library, 328 Barking Road E6 2RT",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/2/observation#atomic-4",
+          "field": "source-context",
+          "value": "Existing calendar matches; no duplicate",
+          "scope": "archived editorial note",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/3/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/3/observation",
+      "sourceId": "source:https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "access failed",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "Direct access failed; no partner confirmation claimed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/3/observation#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "direct access failed",
+          "disposition": "unresolved",
+          "rationale": "No partner confirmation claimed."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/4/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/4/observation",
+      "sourceId": "source:https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct council tourism listing",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Mon–Sat 09–17, East Street IG11 8EU.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/4/observation#atomic-3",
+          "field": "venue",
+          "value": "East Street IG11 8EU",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/5/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/5/observation",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct trade association",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Mon/Tue/Thu/Fri/Sat, omits Wednesday; operator address is town hall, not market venue. Keep Wednesday held.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/5/observation#atomic-1",
+          "field": "recurrence",
+          "value": "Mon/Tue/Thu/Fri/Sat",
+          "scope": "normal rule",
+          "disposition": "conflict",
+          "rationale": "Omission of Wednesday conflicts with other source; held in archived decision."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/5/observation#atomic-2",
+          "field": "venue",
+          "value": "Town hall",
+          "scope": "operator address",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not market venue."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/6/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/6/observation",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct market visitor page",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Mon 08–18, Tue–Sun 08 to midnight; individual stores vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-2",
+          "field": "hours",
+          "value": "08:00–00:00",
+          "scope": "Tuesday–Sunday; midnight next day",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-3",
+          "field": "exceptions",
+          "value": "Individual stores vary",
+          "scope": "market hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/7/observation",
+      "sourceId": "source:https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct trader association",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Mon 08–18, Tue–Sun 08–23:30; footer 2021. Conflict remains; prefer operator in future once midnight representation and combined market scope resolved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-2",
+          "field": "hours",
+          "value": "08:00–23:30",
+          "scope": "Tuesday–Sunday",
+          "disposition": "conflict",
+          "rationale": "Operator reports midnight; footer 2021."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-3",
+          "field": "source-context",
+          "value": "Footer 2021",
+          "scope": "page metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "midnight representation and combined market scope",
+          "disposition": "unresolved",
+          "rationale": "Archived resolution pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/8/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/8/observation",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/35659195-brixton-village",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Visitor guide corroborates midnight; not independently established by retrieved direct lines.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/8/observation#atomic-1",
+          "field": "source-context",
+          "value": "Visitor guide corroborates midnight",
+          "scope": "secondary lead",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/8/observation#atomic-2",
+          "field": "corroboration",
+          "value": null,
+          "scope": "direct retrieved lines",
+          "disposition": "unresolved",
+          "rationale": "Not independently established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/9/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/9/observation",
+      "sourceId": "source:https://dulwichfestival.co.uk/fairs/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "access challenge",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "Direct page challenge; indexed result references 2026 fairs, not 2027 dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/9/observation#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "direct page challenge",
+          "disposition": "unresolved",
+          "rationale": "No direct evidence."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/9/observation#atomic-2",
+          "field": "dates",
+          "value": "2026 fairs",
+          "scope": "indexed result",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/10/observation",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "Existing 13 Feb swap 13:30–15:30, pay as feel from £1; other programme includes guided tours and party, not assumed in current scope. Price conflict from prior ticket retained.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10/observation#atomic-1",
+          "field": "dates",
+          "value": "13 February",
+          "scope": "existing swap",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10/observation#atomic-2",
+          "field": "hours",
+          "value": "13:30–15:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10/observation#atomic-3",
+          "field": "admission",
+          "value": "Pay as you feel from £1",
+          "scope": "book swap",
+          "disposition": "conflict",
+          "rationale": "Prior ticket conflict retained."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/10/observation#atomic-4",
+          "field": "programme",
+          "value": "Guided tours and party",
+          "scope": "other programme; not assumed in current scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/11/observation",
+      "sourceId": "source:https://festival.games.london/schedule",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "rawValue": "Existing 16–17 Apr New Game Plus 10–18 corroborated. Screen Play and finance market listed, no new in-scope public exhibition established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11/observation#atomic-1",
+          "field": "dates",
+          "value": "16–17 April",
+          "scope": "New Game Plus",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11/observation#atomic-2",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11/observation#atomic-3",
+          "field": "programme",
+          "value": "Screen Play and finance market listed",
+          "scope": "other programmes",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/11/observation#atomic-4",
+          "field": "public-access",
+          "value": null,
+          "scope": "new in-scope public exhibition",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/12/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/12/observation",
+      "sourceId": "source:https://serendipityarts.org/serendipity-arts-festival-london-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser",
+      "productionId": null,
+      "candidateKey": "serendipity-arts",
+      "rawValue": "19–27 June London envelope; specific Wildlife Photographer and moving-image projects described under December 2026 Goa, not 2027 London dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/12/observation#atomic-1",
+          "field": "dates",
+          "value": "19–27 June",
+          "scope": "London programme envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/12/observation#atomic-2",
+          "field": "programme",
+          "value": "Wildlife Photographer and moving-image projects",
+          "scope": "December 2026 Goa",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 London dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/13/observation",
+      "observationId": "observation:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-loanhood-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/13/observation",
+      "sourceId": "source:https://www.hali.com/?trk=public_profile__reactions-text",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "18–24 Oct 2027 across city venues; no specific venue/access confirmed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-1",
+          "field": "dates",
+          "value": "18–24 October 2027",
+          "scope": "city-wide programme envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-2",
+          "field": "venue",
+          "value": null,
+          "scope": "specific venue",
+          "disposition": "unresolved",
+          "rationale": "Not confirmed."
+        },
+        {
+          "id": "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-3",
+          "field": "public-access",
+          "value": null,
+          "scope": "specific event",
+          "disposition": "unresolved",
+          "rationale": "Not confirmed."
+        }
+      ]
+    }
+  ]
+}
