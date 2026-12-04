@@ -1,0 +1,40 @@
+/** @jest-environment node */
+import {readEvidenceDatabase} from "../scripts/evidence/database.js";
+import {readAtomicReviews} from "../scripts/evidence/atomicReview.js";
+import {readAttributionReviews} from "../scripts/evidence/factAttribution.js";
+import {frozenFactValidation} from "../scripts/evidence/frozenFactValidation.js";
+import {effectiveFactValidation,effectiveFactSummary} from "../scripts/evidence/effectiveFactValidation.js";
+const root=process.cwd(),db=readEvidenceDatabase(root),reviews=readAtomicReviews(root),overlays=readAttributionReviews(root);
+test("effective validation retains every fact, original link, disposition and source",()=>{
+  const original=frozenFactValidation(db,reviews),rows=effectiveFactValidation(db,reviews,overlays);
+  expect(rows).toHaveLength(original.length);
+  rows.forEach((row,i)=>{
+    const old=original[i];
+    for(const k of ["factId","legacyClaimId","sourceId","consultation","archive","productionIds","candidateKeys","value","scope","disposition"])
+      expect(row[k]).toEqual(old[k]);
+    expect(row.originalStatus).toBe(old.status);
+    if(!["unlinked","ambiguous-link"].includes(old.status)) expect(row.status).toBe(old.status);
+    if(row.status==="held-candidate") expect(row.effectiveProductionId).toBeNull();
+  });
+  expect(rows.some(r=>r.originalStatus==="unlinked" && r.status==="held-candidate")).toBe(true);
+  expect(rows.some(r=>r.originalStatus==="unlinked" && r.attributionBasis==="explicit-fact-crosswalk" && r.status!=="unlinked" && r.effectiveProductionId)).toBe(true);
+  const summary=effectiveFactSummary(rows);
+  expect(Object.values(summary.transitions).reduce((a,b)=>a+b,0)).toBe(rows.length);
+  expect(summary.remainingAttributionQueue).toBeLessThan(799);
+  expect(summary.freshVerificationPerformed).toBe(false);
+  expect(summary.productionChanged).toBe(false);
+});
+test("attributed dates use only their own event, and held and conflict facts are not promoted",()=>{
+  const production=[{id:"a",explicitOccurrences:[{date:"2027-01-02"}]},{id:"b",explicitOccurrences:[{date:"2027-01-03"}]}];
+  const subject={productionIds:[],candidateKeys:[]};
+  const fixture={inventory:{production,candidates:[]},manifests:[{claims:[{id:"c",subject}]}]};
+  const base={field:"dates",scope:"public dates",value:"2027-01-02",disposition:"historical"};
+  const records=[{legacyClaimId:"c",productionId:null,sourceId:"s",facts:[
+    {...base,id:"a-date"},{...base,id:"b-date"},{...base,id:"held"},{...base,id:"conflict",disposition:"conflict"},
+    {...base,id:"old-comparison",comparison:{path:["explicitOccurrences"],expectedFrozenValue:[]}}]}];
+  const overlay=(factId,productionId)=>({factId,productionId,candidateKey:null,status:"production-attributed"});
+  const rows=effectiveFactValidation(fixture,records,[overlay("a-date","a"),overlay("b-date","b"),
+    {factId:"held",productionId:null,candidateKey:"h",status:"held-candidate"},overlay("conflict","a"),overlay("old-comparison","a")]);
+  expect(rows.map(r=>r.status)).toEqual(["agreement","not-in-snapshot","held-candidate","source-conflict","manual-review"]);
+  expect(subject.productionIds).toEqual([]);
+});
