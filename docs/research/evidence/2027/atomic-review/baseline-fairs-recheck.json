@@ -1,0 +1,1795 @@
+{
+  "schemaVersion": 1,
+  "batch": "baseline-fairs-recheck",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; unlinked original labels retained through source references. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://decorativefair.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "2027 dates 19–24 Jan, 11–16 May, 28 Sep–3 Oct. Homepage also contains stale 2022 spring section; use year-specific headings and edition pages.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-19",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-05-11",
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15",
+            "2027-05-16",
+            "2027-09-28",
+            "2027-09-29",
+            "2027-09-30",
+            "2027-10-01",
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "scope": "three editions",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-19",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "12:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-11",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-12",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-13",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-14",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-09-28",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-29",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-30",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-01",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-02",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-03",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": "2022 spring section",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Stale year not applicable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://decorativefair.com/winter-fair/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "19–24 Jan 2027, Evolution London, Battersea Park, public ticket link; LARTA hosted at same fair on mezzanine, do not count shared event without checking admissions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-19",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24"
+          ],
+          "scope": "winter",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-19",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "12:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-11",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-12",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-13",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-14",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-09-28",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-29",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-30",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-01",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-02",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-03",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "venue",
+          "value": "Evolution London, Battersea Park",
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Public ticket link",
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "programme",
+          "value": "LARTA mezzanine within same fair",
+          "scope": "winter",
+          "disposition": "unresolved",
+          "rationale": "Separate admission and identity not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://decorativefair.com/spring-fair/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "11–16 May 2027, Evolution London, ticket link; no separate new event details yet.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-11",
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15",
+            "2027-05-16"
+          ],
+          "scope": "spring",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-19",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "12:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-11",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-12",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-13",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-14",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-09-28",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-29",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-30",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-01",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-02",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-03",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "venue",
+          "value": "Evolution London",
+          "scope": "spring",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Ticket link",
+          "scope": "spring",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No further edition details."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://decorativefair.com/autumn-fair/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; excerpt limited",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "Edition page corroborates autumn fair identity; dates independently supported by home and winter visitor page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "programme",
+          "value": "Autumn edition identity",
+          "scope": "autumn",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "autumn",
+          "disposition": "unresolved",
+          "rationale": "This observation does not independently supply exact dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://decorativefair.com/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "Winter 2027 venue SW11 4NJ. Jan 19 12–20; Jan 20–21 11–20; Jan 22–23 11–19; Jan 24 11–18. £20 first day, £10 other days; free after 16:00. Spring/autumn date ranges corroborated; their specific daily hours/tariffs not stated here.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "SW11 4NJ",
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "2027-01-19": "12:00–20:00",
+            "2027-01-20": "11:00–20:00",
+            "2027-01-21": "11:00–20:00",
+            "2027-01-22": "11:00–19:00",
+            "2027-01-23": "11:00–19:00",
+            "2027-01-24": "11:00–18:00"
+          },
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "admission",
+          "value": {
+            "firstDayGBP": 20,
+            "otherDaysGBP": 10,
+            "freeAfter": "16:00"
+          },
+          "scope": "winter only",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "dates",
+          "value": [
+            "2027-05-11",
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15",
+            "2027-05-16",
+            "2027-09-28",
+            "2027-09-29",
+            "2027-09-30",
+            "2027-10-01",
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "scope": "spring and autumn",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-19",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "12:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-11",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-12",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-13",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-14",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-09-28",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-29",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-30",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-01",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-02",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-03",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-5",
+          "field": "hours",
+          "value": null,
+          "scope": "spring/autumn",
+          "disposition": "unresolved",
+          "rationale": "Later edition hours absent."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/4/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "spring/autumn",
+          "disposition": "unresolved",
+          "rationale": "Later tariffs absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.londonartfair.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403",
+      "productionId": "londonArtFair",
+      "candidateKey": null,
+      "rawValue": "Organiser page inaccessible.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "retrieval",
+          "value": "Organiser page inaccessible",
+          "scope": "retrieval",
+          "disposition": "historical-only",
+          "rationale": "No content recovered."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonArtFair",
+      "candidateKey": null,
+      "rawValue": "Jan 19 VIP preview 17–21; Jan 20 11–21, Jan 21–23 11–19, Jan 24 11–17. Public event at BDC 52 Upper Street N1 0QH. Existing five public dates match; exclude VIP preview from general dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "publicEligibility",
+          "value": "19 January VIP preview 17:00–21:00",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Exclude from ordinary public dates."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24"
+          ],
+          "scope": "public dates",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "time": "11:00–21:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "time": "11:00–17:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "2027-01-20": "11:00–21:00",
+            "2027-01-21": "11:00–19:00",
+            "2027-01-22": "11:00–19:00",
+            "2027-01-23": "11:00–19:00",
+            "2027-01-24": "11:00–17:00"
+          },
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "venue",
+          "value": "BDC, 52 Upper Street N1 0QH",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/6/facts#atomic-5",
+          "field": "publicEligibility",
+          "value": "Public event",
+          "scope": "ordinary days",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://londonartfair.seetickets.com/content/ticket-options",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403; search indexed",
+      "productionId": "londonArtFair",
+      "candidateKey": null,
+      "rawValue": "Indexed dates 20–24 Jan 2027; direct ticket options inaccessible, exact tariffs unknown.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24"
+          ],
+          "scope": "indexed public dates",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "time": "11:00–21:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "time": "11:00–17:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Direct ticket options inaccessible."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.adamsantiquesfairs.com/fair-dates",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "adamsAntiques",
+      "candidateKey": null,
+      "rawValue": "2027 dates Jan 24, Feb 28, Mar 21, Apr 18, May 16, Jun 13, Jul 4, Sep 12, Oct 3, Nov 7, Dec 12; venue Royal Horticultural Halls, Elverton Street SW1 2PB. All fairs 10–16:30 stated above 2027 section; 2026 December ticket prices must not automatically be transferred.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-24",
+            "2027-02-28",
+            "2027-03-21",
+            "2027-04-18",
+            "2027-05-16",
+            "2027-06-13",
+            "2027-07-04",
+            "2027-09-12",
+            "2027-10-03",
+            "2027-11-07",
+            "2027-12-12"
+          ],
+          "scope": "eleven editions",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-24"
+              },
+              {
+                "date": "2027-02-28"
+              },
+              {
+                "date": "2027-03-21"
+              },
+              {
+                "date": "2027-04-18"
+              },
+              {
+                "date": "2027-05-16"
+              },
+              {
+                "date": "2027-06-13"
+              },
+              {
+                "date": "2027-07-04"
+              },
+              {
+                "date": "2027-09-12"
+              },
+              {
+                "date": "2027-10-03"
+              },
+              {
+                "date": "2027-11-07"
+              },
+              {
+                "date": "2027-12-12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "venue",
+          "value": "Royal Horticultural Halls, Elverton Street SW1 2PB",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "all fairs per general heading",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/8/facts#atomic-4",
+          "field": "admission",
+          "value": "December 2026 prices",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not automatically transferable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.openartspaces.co.uk/show",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; current and indexed versions differ",
+      "productionId": "openArtShow",
+      "candidateKey": null,
+      "rawValue": "Direct page general exhibition and past shows, no explicit 2027 dates in readable text; earlier indexed version contains 4–9 Feb and opening-night references.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "retrieval",
+          "value": "Direct general exhibition text; earlier indexed date text",
+          "scope": "retrieval",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-04",
+            "2027-02-05",
+            "2027-02-06",
+            "2027-02-07",
+            "2027-02-08",
+            "2027-02-09"
+          ],
+          "scope": "earlier indexed version",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-04"
+              },
+              {
+                "date": "2027-02-05"
+              },
+              {
+                "date": "2027-02-06"
+              },
+              {
+                "date": "2027-02-07"
+              },
+              {
+                "date": "2027-02-08"
+              },
+              {
+                "date": "2027-02-09"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Opening-night references lack precise access."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://openartspaces.substack.com/p/open-art-show-is-back",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "openArtShow",
+      "candidateKey": null,
+      "rawValue": "Artist open call confirms PLAY exhibition at JM Gallery, 230 Portobello Road, 4–9 Feb 2027; application deadline 10 Dec 2026. Opening night, workshops, artist meetups planned. Public opening hours and precise public access not established from this artist-facing source.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-04",
+            "2027-02-05",
+            "2027-02-06",
+            "2027-02-07",
+            "2027-02-08",
+            "2027-02-09"
+          ],
+          "scope": "artist open call",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-04"
+              },
+              {
+                "date": "2027-02-05"
+              },
+              {
+                "date": "2027-02-06"
+              },
+              {
+                "date": "2027-02-07"
+              },
+              {
+                "date": "2027-02-08"
+              },
+              {
+                "date": "2027-02-09"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "venue",
+          "value": "JM Gallery, 230 Portobello Road",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "programme",
+          "value": "PLAY exhibition",
+          "scope": "artist call",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-4",
+          "field": "dates",
+          "value": "2026-12-10",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Artist application deadline, not event date."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-5",
+          "field": "programme",
+          "value": [
+            "Opening night",
+            "Workshops",
+            "Artist meetups"
+          ],
+          "scope": "planned",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-6",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Artist-facing source lacks public hours."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/10/facts#atomic-7",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Precise public access not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://decorativefair.com/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; fresh recheck",
+      "productionId": "decorativeFair",
+      "candidateKey": null,
+      "rawValue": "All three 2027 ranges; winter hours and admission £20 first day, £10 other days, free after 16:00; later edition hours unknown.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-19",
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24",
+            "2027-05-11",
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15",
+            "2027-05-16",
+            "2027-09-28",
+            "2027-09-29",
+            "2027-09-30",
+            "2027-10-01",
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "scope": "three editions",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-19",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "12:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "name": "The Decorative Fair – Winter",
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-11",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-12",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-13",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-14",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "name": "The Decorative Fair – Spring"
+                }
+              },
+              {
+                "date": "2027-09-28",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-29",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-09-30",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-01",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-02",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              },
+              {
+                "date": "2027-10-03",
+                "overrides": {
+                  "name": "The Decorative Fair – Autumn"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": "Winter hours corroborated; no values in this observation",
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "admission",
+          "value": {
+            "firstDayGBP": 20,
+            "otherDaysGBP": 10,
+            "freeAfter": "16:00"
+          },
+          "scope": "winter",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/11/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "spring/autumn",
+          "disposition": "unresolved",
+          "rationale": "Later edition hours unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; fresh recheck",
+      "productionId": "londonArtFair",
+      "candidateKey": null,
+      "rawValue": "Public dates 20–24 January, hours as existing; 19 January VIP preview distinct. Public ticket link; exact tariffs unknown.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-20",
+            "2027-01-21",
+            "2027-01-22",
+            "2027-01-23",
+            "2027-01-24"
+          ],
+          "scope": "public dates",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-20",
+                "overrides": {
+                  "time": "11:00–21:00"
+                }
+              },
+              {
+                "date": "2027-01-21",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-22",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-23",
+                "overrides": {
+                  "time": "11:00–19:00"
+                }
+              },
+              {
+                "date": "2027-01-24",
+                "overrides": {
+                  "time": "11:00–17:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "Matches existing hours; no numeric values in this observation",
+          "scope": "public dates",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "19 January VIP preview",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Distinct from ordinary dates."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts#atomic-4",
+          "field": "publicEligibility",
+          "value": "Public ticket link",
+          "scope": "ordinary dates",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/12/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Exact tariffs unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.adamsantiquesfairs.com/fair-dates",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; fresh recheck",
+      "productionId": "adamsAntiques",
+      "candidateKey": null,
+      "rawValue": "11 dates match; general hours 10–16:30; December 2026 price not applied to 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-24",
+            "2027-02-28",
+            "2027-03-21",
+            "2027-04-18",
+            "2027-05-16",
+            "2027-06-13",
+            "2027-07-04",
+            "2027-09-12",
+            "2027-10-03",
+            "2027-11-07",
+            "2027-12-12"
+          ],
+          "scope": "eleven editions",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-24"
+              },
+              {
+                "date": "2027-02-28"
+              },
+              {
+                "date": "2027-03-21"
+              },
+              {
+                "date": "2027-04-18"
+              },
+              {
+                "date": "2027-05-16"
+              },
+              {
+                "date": "2027-06-13"
+              },
+              {
+                "date": "2027-07-04"
+              },
+              {
+                "date": "2027-09-12"
+              },
+              {
+                "date": "2027-10-03"
+              },
+              {
+                "date": "2027-11-07"
+              },
+              {
+                "date": "2027-12-12"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/13/facts#atomic-3",
+          "field": "admission",
+          "value": "December 2026 price",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not applied to 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://openartspaces.substack.com/p/open-art-show-is-back",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; fresh recheck",
+      "productionId": "openArtShow",
+      "candidateKey": null,
+      "rawValue": "Artist call confirms JM Gallery, 4–9 February; public hours and opening-night terms not established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-04",
+            "2027-02-05",
+            "2027-02-06",
+            "2027-02-07",
+            "2027-02-08",
+            "2027-02-09"
+          ],
+          "scope": "artist call",
+          "disposition": "supports-frozen-date",
+          "rationale": "Dates match frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-04"
+              },
+              {
+                "date": "2027-02-05"
+              },
+              {
+                "date": "2027-02-06"
+              },
+              {
+                "date": "2027-02-07"
+              },
+              {
+                "date": "2027-02-08"
+              },
+              {
+                "date": "2027-02-09"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "venue",
+          "value": "JM Gallery",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Public hours not established."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-2026-12-02.json#/observations/14/facts#atomic-4",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Opening-night terms not established."
+        }
+      ]
+    }
+  ]
+}
