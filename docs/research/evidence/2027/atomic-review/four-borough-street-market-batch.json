@@ -1,0 +1,1700 @@
+{
+  "schemaVersion": 1,
+  "batch": "four-borough-street-market-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, recurrence scope, access tiers, disagreements and unknowns. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "earlhamStreetMarket",
+      "candidateKey": "earlham-street",
+      "rawValue": {
+        "location": "Earlham Street, London WC2H 9LN",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "19:00",
+            true
+          ]
+        ],
+        "notes": "Typical hours, weather-dependent; licensed hours 07–19 not visitor opening.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Earlham Street, London WC2H 9LN",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "19:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": "07:00–19:00",
+          "scope": "licensed trading",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor opening."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "goodgePlaceMarket",
+      "candidateKey": "goodge-place",
+      "rawValue": {
+        "location": "Goodge Place, London W1T 4LZ",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "10:00",
+            "15:00",
+            true
+          ]
+        ],
+        "notes": "Typical lunch trading, weather-dependent.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Goodge Place, London W1T 4LZ",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "weekdays 1,2,3,4,5; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/1/facts#atomic-6",
+          "field": "programme",
+          "value": "Lunch trading",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "invernessStreetMarket",
+      "candidateKey": "inverness-street",
+      "rawValue": {
+        "location": "Inverness Street, London NW1 7HJ",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "18:00",
+            true
+          ]
+        ],
+        "notes": "Typical weather-dependent hours; separate from Camden Market estate.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Inverness Street, London NW1 7HJ",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 0,1,2,3,4,5,6; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/2/facts#atomic-6",
+          "field": "identity",
+          "value": "Separate from Camden Market estate",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "leatherLaneMarket",
+      "candidateKey": "leather-lane",
+      "rawValue": {
+        "location": "Leather Lane, London EC1N 7TJ",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "10:00",
+            "16:00",
+            true
+          ]
+        ],
+        "notes": "Typical activity, weather-dependent.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "Leather Lane, London EC1N 7TJ",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 1,2,3,4,5; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/3/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "plenderStreetMarket",
+      "candidateKey": "plender-street",
+      "rawValue": {
+        "location": "Plender Street, London NW1 0JL",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "16:00",
+            true
+          ]
+        ],
+        "notes": "Typical activity, weather-dependent.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Plender Street, London NW1 0JL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/4/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "queensCrescentMarket",
+      "candidateKey": "queens-crescent",
+      "rawValue": {
+        "location": "Queen's Crescent, London NW5 4ED",
+        "normalHours": [
+          [
+            [
+              4,
+              6
+            ],
+            null,
+            null
+          ]
+        ],
+        "notes": "Thu/Sat except Christmas and New Year. Typical 10–16:30, summer until 19:00; exact seasonal boundary unstated. Omit display hours rather than imply single year-round closing.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Queen's Crescent, London NW5 4ED",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            4,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "weekdays 4,6",
+          "disposition": "unresolved",
+          "rationale": "No normal opening/closing established in archive."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Christmas and New Year",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-6",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "typical",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-7",
+          "field": "hours",
+          "value": "Until 19:00",
+          "scope": "summer",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/5/facts#atomic-8",
+          "field": "hours",
+          "value": null,
+          "scope": "seasonal boundary",
+          "disposition": "unresolved",
+          "rationale": "No exact summer boundary; display hours omitted."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "swissCottageMarket",
+      "candidateKey": "swiss-cottage-general",
+      "rawValue": {
+        "location": "Eton Avenue, London NW3 3EP",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "17:00",
+            true
+          ]
+        ],
+        "notes": "General market, separately identified Wednesday farmers market 10–15 already integrated; Friday antiques. Weather-dependent hours.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "Eton Avenue, London NW3 3EP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 2,3,4,5,6; weather dependent",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-5",
+          "field": "identity",
+          "value": "Separate Wednesday farmers market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-6",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "Wednesday farmers market only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-7",
+          "field": "programme",
+          "value": "Friday antiques",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/6/facts#atomic-8",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ridleyRoadMarket",
+      "candidateKey": "ridley-road",
+      "rawValue": {
+        "location": "Ridley Road, London E8 2NP",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:30",
+            "16:00"
+          ]
+        ],
+        "notes": "Council closes on public/bank holidays except Good Friday; separate Sunday Collective.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Ridley Road, London E8 2NP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:30",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Public/bank holidays except Good Friday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/7/facts#atomic-6",
+          "field": "identity",
+          "value": "Separate Sunday Collective",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hoxtonStreetMarket",
+      "candidateKey": "hoxton-street",
+      "rawValue": {
+        "location": "Hoxton Street, London N1",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Public/bank holiday closure except Good Friday; Saturday normal market.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "Hoxton Street, London N1",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/8/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Public/bank holidays except Good Friday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ridleyRoadSundayCollective",
+      "candidateKey": "ridley-road-sunday",
+      "rawValue": {
+        "location": "Ridley Road, London E8 2NP",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Separate Sunday programme launched 8 March 2026; council announcement confirms regular hours.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "venue",
+          "value": "Ridley Road, London E8 2NP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-5",
+          "field": "identity",
+          "value": "Separate Sunday programme",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/9/facts#atomic-6",
+          "field": "dates",
+          "value": "2026-03-08",
+          "scope": "launch; historical",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stratfordIndoorMarket",
+      "candidateKey": "stratford-indoor",
+      "rawValue": {
+        "location": "Stratford Shopping Centre, Broadway, London E15 1NG",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ],
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Indoor market separate from adjacent outdoor markets; stall fees are not visitor admission.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "venue",
+          "value": "Stratford Shopping Centre, Broadway, London E15 1NG",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-7",
+          "field": "identity",
+          "value": "Indoor market distinct from adjacent outdoor markets",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/10/facts#atomic-8",
+          "field": "seller-fee",
+          "value": "Stall fees",
+          "scope": "trader fees",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stratfordOutdoorMarket",
+      "candidateKey": "stratford-outdoor",
+      "rawValue": {
+        "location": "The Broadway, Stratford, London E15 1NG",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ],
+          [
+            [
+              0
+            ],
+            null,
+            null
+          ]
+        ],
+        "notes": "Council lists casual Sunday and one general opening range 09–18, no Sunday-specific hours; retain Sunday with unknown hours conservatively. New trader applications paused, not closure.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "venue",
+          "value": "The Broadway, Stratford, London E15 1NG",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-5",
+          "field": "hours",
+          "value": null,
+          "scope": "weekdays 0",
+          "disposition": "unresolved",
+          "rationale": "No normal opening/closing established in archive."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-7",
+          "field": "programme",
+          "value": "Casual Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-8",
+          "field": "hours",
+          "value": null,
+          "scope": "Sunday",
+          "disposition": "unresolved",
+          "rationale": "General 09–18 range is not Sunday-specific."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/11/facts#atomic-9",
+          "field": "seller-applications",
+          "value": "Paused",
+          "scope": "trader applications",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor closure."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "theGroveMarket",
+      "candidateKey": "the-grove",
+      "rawValue": {
+        "location": "The Broadway, Stratford, London E15 1NG",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Public market days Tue–Sat; casual pitch fee table lists Mon–Sun but is not evidence of visitor opening.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "venue",
+          "value": "The Broadway, Stratford, London E15 1NG",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/12/facts#atomic-5",
+          "field": "recurrence",
+          "value": "Monday–Sunday",
+          "scope": "casual pitch fee table",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not evidence of public opening."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "walthamstowMarket",
+      "candidateKey": "walthamstow-traditional",
+      "rawValue": {
+        "location": "High Street, London E17 7JX",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5
+            ],
+            "08:00",
+            "17:00"
+          ],
+          [
+            [
+              6
+            ],
+            "08:00",
+            "17:30"
+          ]
+        ],
+        "notes": "Monday/Sunday closed for traditional market; Sunday Social separate.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "venue",
+          "value": "High Street, London E17 7JX",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 2,3,4,5",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "17:30"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-7",
+          "field": "exceptions",
+          "value": "Closed Monday and Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/13/facts#atomic-8",
+          "field": "identity",
+          "value": "Separate Sunday Social",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "walthamstowSundaySocialMarket",
+      "candidateKey": "walthamstow-sunday-social",
+      "rawValue": {
+        "location": "High Street, London E17 7JY",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Distinct regular Sunday programme.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "venue",
+          "value": "High Street, London E17 7JY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/14/facts#atomic-5",
+          "field": "identity",
+          "value": "Distinct regular Sunday programme",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "lloydParkMarket",
+      "candidateKey": "lloyd-park",
+      "rawValue": {
+        "location": "Forest Road, London E17 4PP",
+        "normalHours": [
+          [
+            [
+              0,
+              6
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Saturday fresh produce and food; Sunday hot food only. Day-specific category not yet represented.",
+        "admission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-1",
+          "field": "venue",
+          "value": "Forest Road, London E17 4PP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not specified; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-5",
+          "field": "programme",
+          "value": "Fresh produce and food",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/15/facts#atomic-6",
+          "field": "programme",
+          "value": "Hot food only",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/16/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/16",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ridleyRoadMarket",
+      "candidateKey": "ridley-road",
+      "rawValue": {
+        "englandBankHolidays2027": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-27",
+          "2027-12-28"
+        ],
+        "goodFridayException": "2027-03-26",
+        "notes": "Exclude other holidays in accordance with council policy, not Good Friday."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/16/facts#atomic-1",
+          "field": "bank-holiday-dates",
+          "value": [
+            "2027-01-01",
+            "2027-03-26",
+            "2027-03-29",
+            "2027-05-03",
+            "2027-05-31",
+            "2027-08-30",
+            "2027-12-27",
+            "2027-12-28"
+          ],
+          "scope": "England 2027",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/16/facts#atomic-2",
+          "field": "exceptions",
+          "value": "2027-03-26",
+          "scope": "Good Friday exception",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/16/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Exclude holidays other than Good Friday",
+          "scope": "council policy combined with holiday calendar",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/17/facts",
+      "observationId": "observation:2027-four-borough-street-market-batch-2026-12-02.json#/observations/17",
+      "archive": "docs/research/verification/2027-four-borough-street-market-batch-2026-12-02.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "chaltonStreetMarket",
+      "candidateKey": "chalton-street",
+      "rawValue": {
+        "notes": "Mon–Fri trial from 19 Oct 2026 remains advertised, no end date. Earlier held decision retained."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/17/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Friday",
+          "scope": "temporary trial",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/17/facts#atomic-2",
+          "field": "dates",
+          "value": "2026-10-19",
+          "scope": "trial start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-four-borough-street-market-batch-2026-12-02.json#/observations/17/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "trial end",
+          "disposition": "unresolved",
+          "rationale": "No end date; earlier held decision retained."
+        }
+      ]
+    }
+  ]
+}
