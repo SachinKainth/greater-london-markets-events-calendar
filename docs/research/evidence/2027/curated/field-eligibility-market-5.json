@@ -1,0 +1,1083 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Explicit historical public eligibility reconciliation; no fresh retrieval or production edits.",
+  "batch": "field-eligibility-market-5",
+  "sources": [
+    {
+      "id": "source:https://www.lfm.org.uk/markets-home/",
+      "url": "https://www.lfm.org.uk/markets-home/",
+      "publisher": "London Farmers' Markets",
+      "type": "operator directory",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.fulhamfarmersmarket.com/",
+      "url": "https://www.fulhamfarmersmarket.com/",
+      "publisher": "Fulham Farmers' Market",
+      "type": "operator",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:lfmBalham:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Balham",
+      "productionId": "lfmBalham",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/0",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmBlackheath:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Blackheath",
+      "productionId": "lfmBlackheath",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/1",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmBloomsburyLunch:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Bloomsbury-Lunch",
+      "productionId": "lfmBloomsburyLunch",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/2",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmEaling:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Ealing",
+      "productionId": "lfmEaling",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/3",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmHighburyFields:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Highbury-Fields",
+      "productionId": "lfmHighburyFields",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/4",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmHighStreetKensington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-High-Street-Kensington",
+      "productionId": "lfmHighStreetKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/5",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmIslington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Islington",
+      "productionId": "lfmIslington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/6",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmMarylebone:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Marylebone",
+      "productionId": "lfmMarylebone",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/7",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmNottingHill:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Notting-Hill",
+      "productionId": "lfmNottingHill",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/8",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmParliamentHill:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Parliament-Hill",
+      "productionId": "lfmParliamentHill",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/9",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmPimlicoRoad:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Pimlico-Road",
+      "productionId": "lfmPimlicoRoad",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/10",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmQueensPark:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Queens-Park",
+      "productionId": "lfmQueensPark",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/11",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmSouthKensington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-South-Kensington",
+      "productionId": "lfmSouthKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/12",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmSwissCottage:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Swiss-Cottage",
+      "productionId": "lfmSwissCottage",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/13",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmTwickenham:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Twickenham",
+      "productionId": "lfmTwickenham",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/14",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmWalthamstow:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Walthamstow",
+      "productionId": "lfmWalthamstow",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/15",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmWestHampstead:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-West-Hampstead",
+      "productionId": "lfmWestHampstead",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/16",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmWestminsterBridgeLunch:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Westminster-Bridge-Lunch",
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/17",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:lfmWimbledon:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Wimbledon",
+      "productionId": "lfmWimbledon",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "19 public markets with weekdays, hours and locations; operator says 51 weeks annually, exact 2027 shutdown dates not published in inspected page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/0/claims/18",
+          "sourceIds": [
+            "source:https://www.lfm.org.uk/markets-home/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:fulhamFarmersMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "fulham-farmers",
+      "productionId": "fulhamFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Saturday 09:30–15 at New Kings Road School (formerly Thomas's Academy), SW6 4LY.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-farmers-market-operator-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.fulhamfarmersmarket.com/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:lfmBalham:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Balham",
+      "productionId": "lfmBalham",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmBalham:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmBlackheath:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Blackheath",
+      "productionId": "lfmBlackheath",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmBlackheath:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmBloomsburyLunch:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Bloomsbury-Lunch",
+      "productionId": "lfmBloomsburyLunch",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmBloomsburyLunch:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmEaling:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Ealing",
+      "productionId": "lfmEaling",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmEaling:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmHighburyFields:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Highbury-Fields",
+      "productionId": "lfmHighburyFields",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmHighburyFields:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmHighStreetKensington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-High-Street-Kensington",
+      "productionId": "lfmHighStreetKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmHighStreetKensington:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmIslington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Islington",
+      "productionId": "lfmIslington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmIslington:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmMarylebone:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Marylebone",
+      "productionId": "lfmMarylebone",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmMarylebone:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmNottingHill:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Notting-Hill",
+      "productionId": "lfmNottingHill",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmNottingHill:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmParliamentHill:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Parliament-Hill",
+      "productionId": "lfmParliamentHill",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmParliamentHill:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmPimlicoRoad:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Pimlico-Road",
+      "productionId": "lfmPimlicoRoad",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmPimlicoRoad:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmQueensPark:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Queens-Park",
+      "productionId": "lfmQueensPark",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmQueensPark:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmSouthKensington:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-South-Kensington",
+      "productionId": "lfmSouthKensington",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmSouthKensington:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmSwissCottage:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Swiss-Cottage",
+      "productionId": "lfmSwissCottage",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmSwissCottage:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmTwickenham:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Twickenham",
+      "productionId": "lfmTwickenham",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmTwickenham:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmWalthamstow:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Walthamstow",
+      "productionId": "lfmWalthamstow",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmWalthamstow:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmWestHampstead:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-West-Hampstead",
+      "productionId": "lfmWestHampstead",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmWestHampstead:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmWestminsterBridgeLunch:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Westminster-Bridge-Lunch",
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmWestminsterBridgeLunch:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:lfmWimbledon:field-eligibility-reconciliation:v1",
+      "candidateKey": "LFM-Wimbledon",
+      "productionId": "lfmWimbledon",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "scope": "operator directory normal market listing",
+        "individualRestrictions": "not established"
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:lfmWimbledon:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived operator directory explicitly describes 19 public markets, and the cited location-specific claim is one of them; no individual 2027 restrictions or admission price inferred.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:fulhamFarmersMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "fulham-farmers",
+      "productionId": "fulhamFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:fulhamFarmersMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}

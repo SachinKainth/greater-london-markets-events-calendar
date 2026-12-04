@@ -1,0 +1,651 @@
+{
+  "schemaVersion": 1,
+  "snapshotCommit": "fd8a6f89eec48c0c9fc3500d82a91cc414f6ebc3",
+  "migratedOn": "2026-12-04",
+  "purpose": "Explicit historical public eligibility reconciliation; no fresh retrieval or production edits.",
+  "batch": "field-eligibility-market-1",
+  "sources": [
+    {
+      "id": "source:https://www.londoncarboot.com/shopping/princess-may-school/",
+      "url": "https://www.londoncarboot.com/shopping/princess-may-school/",
+      "publisher": "The London Car Boot Co",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "publisher": "The London Car Boot Co",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.crystalpalaceboot.co.uk/entry-prices",
+      "url": "https://www.crystalpalaceboot.co.uk/entry-prices",
+      "publisher": "Crystal Palace Boot",
+      "type": "operator",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "url": "https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "publisher": "Hampstead Community Centre",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "url": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "publisher": "Hampstead Community Centre",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://eatworkart.com/netil-market",
+      "url": "https://eatworkart.com/netil-market",
+      "publisher": "Eat Work Art",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1",
+      "url": "https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1",
+      "publisher": "Westminster City Council",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.portobellofashionmarket.com/index.html",
+      "url": "https://www.portobellofashionmarket.com/index.html",
+      "publisher": "Portobello Green Market",
+      "type": "operator/venue",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.havering.gov.uk/romford",
+      "url": "https://www.havering.gov.uk/romford",
+      "publisher": "London Borough of Havering",
+      "type": "council",
+      "authority": null
+    },
+    {
+      "id": "source:https://www.alexandrapalace.com/things-to-do/farmers-market/",
+      "url": "https://www.alexandrapalace.com/things-to-do/farmers-market/",
+      "publisher": "Alexandra Palace",
+      "type": "operator/venue",
+      "authority": null
+    }
+  ],
+  "organisations": [],
+  "venues": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "claim:princessMayCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "princess-may-carboot",
+      "productionId": "princessMayCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Normal public hours include early birds; £5 from 07:30 until 09:00, then £1.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 5,
+            "from": "07:30",
+            "until": "09:00"
+          },
+          {
+            "amount": 1,
+            "from": "09:00"
+          }
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/0/facts",
+          "sourceIds": [
+            "source:https://www.londoncarboot.com/shopping/princess-may-school/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:stAugustinesCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "st-augustine-carboot",
+      "productionId": "stAugustinesCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Early entry £5 until 10:30, then £1. One-off 28 November closure refers to Saturday in 2026; not extrapolated.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 5,
+            "until": "10:30"
+          },
+          {
+            "amount": 1,
+            "from": "10:30"
+          }
+        ]
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/1/facts",
+          "sourceIds": [
+            "source:https://www.londoncarboot.com/shopping/st-augustines-school/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:crystalPalaceCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "crystal-palace-carboot",
+      "productionId": "crystalPalaceCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "07:00–07:30 dealer VIP £6; 07:30–08:00 £4; 08:00–10:00 £2; 10:00–11:45 £1; under 12 free with paying adult. Buyer parking free on this page.",
+      "normalizedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 4,
+            "from": "07:30",
+            "until": "08:00"
+          },
+          {
+            "amount": 2,
+            "from": "08:00",
+            "until": "10:00"
+          },
+          {
+            "amount": 1,
+            "from": "10:00",
+            "until": "11:45"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 12 with paying adult"
+          }
+        ],
+        "excludedTradeOption": {
+          "amount": 6,
+          "from": "07:00",
+          "until": "07:30",
+          "eligibility": "dealer VIP only"
+        }
+      },
+      "relation": "supports",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/10/facts",
+          "sourceIds": [
+            "source:https://www.crystalpalaceboot.co.uk/entry-prices"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:hampsteadSaturdayIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hampstead-saturday-indoor",
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Indoor hall, distinct from outdoor community market.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/3/facts",
+          "sourceIds": [
+            "source:https://www.hampsteadcommunitycentre.co.uk/saturday-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:hampsteadCommunityMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hampstead-community-outdoor",
+      "productionId": "hampsteadCommunityMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Daily outdoor market; hours vary by trader. No blanket opening hours.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/4/facts",
+          "sourceIds": [
+            "source:https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:netilMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "netil-market",
+      "productionId": "netilMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Site opening hours; individual vendors vary.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/5/facts",
+          "sourceIds": [
+            "source:https://eatworkart.com/netil-market"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:rupertStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "rupert-street",
+      "productionId": "rupertStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Council last updated 4 Sep 2026. Daily themes vary according to trader interest; not separate guaranteed events.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/6/facts",
+          "sourceIds": [
+            "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:portobelloGreenMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "portobello-green",
+      "productionId": "portobelloGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Friday vintage, Saturday fashion, Sunday flea; retain distinct identity from broader Portobello Road Market.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/7/facts",
+          "sourceIds": [
+            "source:https://www.portobellofashionmarket.com/index.html"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:romfordMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "romford",
+      "productionId": "romfordMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Council confirms days; NMTF directory provides hours. Additional Christmas trading dates unannounced for 2027.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/8/facts",
+          "sourceIds": [
+            "source:https://www.havering.gov.uk/romford"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    },
+    {
+      "id": "claim:alexandraPalaceFarmersMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "alexandra-palace-farmers",
+      "productionId": "alexandraPalaceFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "rawValue": "Venue alternates; do not assign a precise venue or postcode to unannounced editions.",
+      "normalizedValue": null,
+      "relation": "does-not-establish",
+      "evidenceRefs": [
+        {
+          "path": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+          "pointer": "/observations/9/facts",
+          "sourceIds": [
+            "source:https://www.alexandrapalace.com/things-to-do/farmers-market/"
+          ],
+          "attribution": "historical-record"
+        }
+      ],
+      "verificationState": "curated-historical-not-fresh",
+      "migratedOn": "2026-12-04"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "decision:princessMayCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "princess-may-carboot",
+      "productionId": "princessMayCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 5,
+            "from": "07:30",
+            "until": "09:00"
+          },
+          {
+            "amount": 1,
+            "from": "09:00"
+          }
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:princessMayCarBoot:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived visitor-specific entry tiers explicitly establish public buyer access; separate dealer terms retained where recorded. Not a new check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:stAugustinesCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "st-augustine-carboot",
+      "productionId": "stAugustinesCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 5,
+            "until": "10:30"
+          },
+          {
+            "amount": 1,
+            "from": "10:30"
+          }
+        ]
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:stAugustinesCarBoot:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived visitor-specific entry tiers explicitly establish public buyer access; separate dealer terms retained where recorded. Not a new check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:crystalPalaceCarBoot:field-eligibility-reconciliation:v1",
+      "candidateKey": "crystal-palace-carboot",
+      "productionId": "crystalPalaceCarBoot",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": {
+        "publicAccess": true,
+        "visitorAdmission": "paid",
+        "publicTiers": [
+          {
+            "amount": 4,
+            "from": "07:30",
+            "until": "08:00"
+          },
+          {
+            "amount": 2,
+            "from": "08:00",
+            "until": "10:00"
+          },
+          {
+            "amount": 1,
+            "from": "10:00",
+            "until": "11:45"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 12 with paying adult"
+          }
+        ],
+        "excludedTradeOption": {
+          "amount": 6,
+          "from": "07:00",
+          "until": "07:30",
+          "eligibility": "dealer VIP only"
+        }
+      },
+      "status": "selected",
+      "claimIds": [
+        "claim:crystalPalaceCarBoot:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Archived visitor-specific entry tiers explicitly establish public buyer access; separate dealer terms retained where recorded. Not a new check.",
+      "nextReview": null,
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hampsteadSaturdayIndoorMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hampstead-saturday-indoor",
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hampsteadSaturdayIndoorMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:hampsteadCommunityMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "hampstead-community-outdoor",
+      "productionId": "hampsteadCommunityMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:hampsteadCommunityMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:netilMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "netil-market",
+      "productionId": "netilMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:netilMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:rupertStreetMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "rupert-street",
+      "productionId": "rupertStreetMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:rupertStreetMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:portobelloGreenMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "portobello-green",
+      "productionId": "portobelloGreenMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:portobelloGreenMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:romfordMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "romford",
+      "productionId": "romfordMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:romfordMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    },
+    {
+      "id": "decision:alexandraPalaceFarmersMarket:field-eligibility-reconciliation:v1",
+      "candidateKey": "alexandra-palace-farmers",
+      "productionId": "alexandraPalaceFarmersMarket",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "field": "publicEligibility",
+      "selectedValue": null,
+      "status": "unknown",
+      "claimIds": [
+        "claim:alexandraPalaceFarmersMarket:field-eligibility-reconciliation:v1"
+      ],
+      "rationale": "Inspected historical field claims do not explicitly establish visitor eligibility or entry conditions. Public-facing schedule, trader fees and parking do not establish restrictions or free admission; obtain event-specific evidence.",
+      "nextReview": "Verify current public access and visitor restrictions using event-specific organiser or venue information.",
+      "migratedOn": "2026-12-04",
+      "decisionDate": null,
+      "verificationState": "historical-reconciliation-not-fresh"
+    }
+  ],
+  "accessAttempts": []
+}
