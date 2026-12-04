@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "giant-london-flea-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:giant-london-flea:2026-12-04:jan",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "publisher": "Hackney Flea Market / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 117–134",
+      "facts": "3 January 2027, 10:00–17:00, Queen Elizabeth Olympic Park Multi-Storey Car Park."
+    },
+    {
+      "id": "recheck:giant-london-flea:2026-12-04:feb",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "publisher": "Hackney Flea Market / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 117–135",
+      "facts": "7 February 2027, 10:00–17:00, same Olympic Park venue."
+    },
+    {
+      "id": "recheck:giant-london-flea:2026-12-04:home",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 71–82,123–134,149–160",
+      "facts": "Calendar still gives January 10:00–05:00, February 10:00–17:00, and a malformed March 7 to February 7 range. March hold not changed."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:dates",
+      "productionId": "giantLondonFlea",
+      "candidateKey": "giant-london-flea",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:giant-london-flea:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:jan",
+        "recheck:giant-london-flea:2026-12-04:feb",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    },
+    {
+      "id": "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:jan-hours",
+      "productionId": "giantLondonFlea",
+      "candidateKey": "giant-london-flea",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "historicalDecisionId": "decision:giant-london-flea:jan-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:jan",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "note": "Edition-specific organiser ticket listing gives 17:00 close; general website still gives 05:00. Keep historical and current conflicting text; priority conflict review remains until explicit adjudication."
+    },
+    {
+      "id": "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:feb-hours",
+      "productionId": "giantLondonFlea",
+      "candidateKey": "giant-london-flea",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:giant-london-flea:feb-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:feb",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    }
+  ]
+}
