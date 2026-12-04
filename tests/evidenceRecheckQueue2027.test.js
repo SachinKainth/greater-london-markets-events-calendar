@@ -22,5 +22,16 @@ test("event-level priority queue recognises corroboration without discarding con
  invalid.scopeReviews[0].factIds.push("nonexistent-fact");
  expect(()=>targetedReviewQueue(rows,invalid)).toThrow("Unknown conflict fact");
  expect(s.historicalQueueChanged).toBe(false);expect(s.productionChanged).toBe(false);
+ const conflictSlots=queue.filter(r=>["corroborated-conflict-review-still-required","current-source-conflict-review-required"].includes(r.recheckStatus));
+ const byId=new Map();
+ for(const row of conflictSlots){
+  const original=rows.find(r=>r.kind===row.kind&&r.productionId===row.productionId&&r.date===row.date&&r.field===row.field);
+  for(const f of original.atomicFieldLeads.filter(f=>["source-conflict","difference"].includes(f.status))){
+   const k=JSON.stringify([row.productionId,row.field,f.factId]);
+   if(!byId.has(k))byId.set(k,{productionId:row.productionId,field:row.field,...f,affectedDates:[]});
+   byId.get(k).affectedDates.push(row.date);
+  }
+ }
+ console.log("TARGETED_CONFLICT_FACT_CHECKPOINT "+JSON.stringify([...byId.values()]));
  console.log("TARGETED_QUEUE_CHECKPOINT "+JSON.stringify({...s,remainingByEvent:s.remainingByEvent.map(({productionId,slots,fields})=>({productionId,slots,fields}))}));
 });
