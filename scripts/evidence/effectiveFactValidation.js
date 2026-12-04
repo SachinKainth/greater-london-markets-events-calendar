@@ -17,6 +17,8 @@ export function effectiveFactValidation(db, reviews, overlays) {
       pointer:link.pointer,contextKind:link.contextKind??null,contextProductionIds:link.contextProductionIds??[]};
     // Conflict, source uncertainty and non-visitor classifications always take precedence.
     if (!["unlinked", "ambiguous-link"].includes(row.status)) return out;
+    if (link.status === "context-only") return {...out, status:"context-only",
+      reason:"Reviewed operator, policy, source or out-of-scope event context; no individual production comparison."};
     if (link.status === "shared-context") return {...out, status:"shared-context",
       reason:"Reviewed shared programme, policy or edition context; no individual production comparison."};
     if (link.status === "held-candidate") return {...out, status:"held-candidate",

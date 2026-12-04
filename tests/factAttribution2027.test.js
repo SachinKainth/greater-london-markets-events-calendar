@@ -30,6 +30,10 @@ test("attribution overlays refer to original facts and valid frozen identities, 
    if(o.candidateKey)expect(p.candidateKeys).toContain(o.candidateKey);
   }else if(o.status==="shared-context"){
    expect(c.subject.productionIds.length).toBeGreaterThan(1);
+  }else if(o.status==="context-only"){
+   expect(c.subject.productionIds).toHaveLength(0);
+   expect(o.productionId).toBeNull();expect(o.candidateKey).toBeNull();expect(o.contextKind).toBeTruthy();
+   for(const id of o.contextProductionIds)expect(db.inventory.production.some(p=>p.id===id)).toBe(true);
   }else{
    expect(o.status).toBe("held-candidate");expect(o.productionId).toBeNull();
    const candidate=db.inventory.candidates.find(c=>c.key===o.candidateKey);

@@ -20,7 +20,8 @@ test("effective validation retains every fact, original link, disposition and so
   expect(rows.some(r=>r.originalStatus==="unlinked" && r.attributionBasis==="explicit-fact-crosswalk" && r.status!=="unlinked" && r.effectiveProductionId)).toBe(true);
   const summary=effectiveFactSummary(rows);
   expect(Object.values(summary.transitions).reduce((a,b)=>a+b,0)).toBe(rows.length);
-  expect(summary.remainingAttributionQueue).toBeLessThan(799);
+  expect(original.filter(r=>["unlinked","ambiguous-link"].includes(r.status))).toHaveLength(799);
+  expect(summary.remainingAttributionQueue).toBe(0);
   expect(summary.freshVerificationPerformed).toBe(false);
   expect(summary.productionChanged).toBe(false);
 });
@@ -46,4 +47,10 @@ test("shared parent programme dates never compare as individual occurrences",()=
  expect(shared.every(r=>r.effectiveProductionId===null&&r.contextProductionIds.length>1)).toBe(true);
  expect(shared.filter(r=>r.originalStatus==="ambiguous-link").every(r=>r.status==="shared-context"&&r.comparison===null)).toBe(true);
  expect(shared.some(r=>r.scope.includes("parent")&&r.field==="dates"&&r.status==="shared-context")).toBe(true);
+});
+
+test("context-only facts are not production comparisons",()=>{
+ const rows=effectiveFactValidation(db,reviews,overlays).filter(r=>r.attributionStatus==="context-only");
+ expect(rows).toHaveLength(28);
+ expect(rows.every(r=>r.status==="context-only"&&r.effectiveProductionId===null&&r.comparison===null)).toBe(true);
 });
