@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "remaining-historical-conflicts-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Scope-limited reconciliation of previously corroborated selected fields. Preserve all current conflicting and held slots.",
+  "observations": [
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:british-release",
+      "sourceId": "source:https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "url": "https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "publisher": "British Art Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": "2026-09-27",
+      "outcome": "retrieved-page-text",
+      "locator": "lines 20–26",
+      "facts": "Heading and publication explicitly 2026; 24–27 September is the completed 2026 edition, not independent 2027 evidence."
+    },
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:future-home",
+      "sourceId": "source:https://www.futureicons.co.uk/",
+      "url": "https://www.futureicons.co.uk/",
+      "publisher": "Future Icons",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 8–12,34–52",
+      "facts": "2027 edition header; separate older 2026 programme text retained."
+    },
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:ensemble",
+      "sourceId": "source:https://festival.games.london/ensemble",
+      "url": "https://festival.games.london/ensemble",
+      "publisher": "Games London",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 0–27",
+      "facts": "2027 festival header, separate Ensemble programme with 2026 cohort; not New Game Plus."
+    },
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:spirit",
+      "sourceId": "source:https://www.spiritofchristmasfair.co.uk/",
+      "url": "https://www.spiritofchristmasfair.co.uk/",
+      "publisher": "Spirit of Christmas Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 80–95; page title",
+      "facts": "Body explicitly 1–7 November 2027; title still references 2026."
+    },
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:winter-ticket",
+      "sourceId": "source:https://winter.londonanimecon.com/tickets",
+      "url": "https://winter.londonanimecon.com/tickets",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 69–77",
+      "facts": "Standard 11:30am, Friday 12:30pm; early 10am, Friday 11am."
+    },
+    {
+      "id": "recheck:remaining-conflicts:2026-12-04:summer-ticket",
+      "sourceId": "source:https://summer.londonanimecon.com/tickets",
+      "url": "https://summer.londonanimecon.com/tickets",
+      "publisher": "Animeleague",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 67–75",
+      "facts": "Same explicit standard and early AM entry terms."
+    }
+  ],
+  "claims": [],
+  "scopeReviews": [
+    {
+      "id": "scope-review:spirit-of-christmas:2026-12-04:dates",
+      "productionId": "spiritOfChristmas",
+      "field": "dates",
+      "dates": [
+        "2027-11-01",
+        "2027-11-02",
+        "2027-11-03",
+        "2027-11-04",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-baseline-fairs-recheck-two-2026-12-03.json#/observations/4/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:spirit-of-christmas:2026-12-04:spiritOfChristmas:baseline-dates"
+      ],
+      "observationIds": [
+        "recheck:spirit-of-christmas:2026-12-04:home",
+        "recheck:spirit-of-christmas:2026-12-04:visit",
+        "recheck:remaining-conflicts:2026-12-04:spirit"
+      ],
+      "note": "Explicit 1–7 November 2027 in current body and header; HTML title still 2026. Prior-year visitor schedule is not carried forward.",
+      "residual": "2027 opening hours remain unknown."
+    },
+    {
+      "id": "scope-review:london-anime-gaming-con:2026-12-04:hours",
+      "productionId": "londonAnimeGamingCon",
+      "field": "hours",
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/1/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-19-hours",
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-20-hours",
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-02-21-hours",
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-27-hours",
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-28-hours",
+        "recheck-claim:london-anime-gaming-con:2026-12-04:london-anime-gaming-con:2027-08-29-hours"
+      ],
+      "observationIds": [
+        "recheck:london-anime-gaming-con:2026-12-04:info-winter",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-winter",
+        "recheck:london-anime-gaming-con:2026-12-04:info-summer",
+        "recheck:london-anime-gaming-con:2026-12-04:tickets-summer",
+        "recheck:remaining-conflicts:2026-12-04:winter-ticket",
+        "recheck:remaining-conflicts:2026-12-04:summer-ticket"
+      ],
+      "note": "Both ticket selectors explicitly give AM standard and early times with Friday exception; summary PM typo not applicable to selected tier-specific hours.",
+      "residual": "Summary typo remains; no closing time inferred."
+    },
+    {
+      "id": "scope-review:mcm-comic-con:2026-12-04:dates",
+      "productionId": "mcmLondonComicCon",
+      "field": "dates",
+      "dates": [
+        "2027-05-28",
+        "2027-05-29",
+        "2027-05-30"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/6/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:mcm-comic-con:2026-12-04:may"
+      ],
+      "observationIds": [
+        "recheck:mcm-comic-con:2026-12-04:global",
+        "recheck:mcm-comic-con:2026-12-04:faq"
+      ],
+      "note": "Both official pages agree on May dates; historical competing October range does not affect May.",
+      "residual": "October 22–24 vs 24–26 remains unresolved."
+    },
+    {
+      "id": "scope-review:ceramic-art-london:2026-12-04:hours",
+      "productionId": "ceramicArtLondon",
+      "field": "hours",
+      "dates": [
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-10",
+        "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-4"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-2027-05-07",
+        "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-2027-05-09"
+      ],
+      "observationIds": [
+        "recheck:ceramic-art-london:2026-12-04:organiser",
+        "recheck:ceramic-art-london:2026-12-04:venue"
+      ],
+      "note": "Both official schedules agree on Friday–Sunday hours; competing 06:00 private-view start is Thursday only.",
+      "residual": "6 May preview opening remains in current conflict queue."
+    },
+    {
+      "id": "scope-review:future-icons-selects:2026-12-04:dates",
+      "productionId": "futureIconsSelects",
+      "field": "dates",
+      "dates": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-autumn-fairs-open-studios-2026-12-03.json#/observations/15/facts#atomic-3",
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts#atomic-3",
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts#atomic-3",
+        "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-4",
+        "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/8/facts#atomic-1",
+        "claim:2027-collect-future-icons-integration-2026-12-03.json#/observations/3/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:future-icons-selects:2026-12-04:futureIconsSelects:archive-dates"
+      ],
+      "observationIds": [
+        "recheck:future-icons-selects:2026-12-04:announcement",
+        "recheck:remaining-conflicts:2026-12-04:future-home"
+      ],
+      "note": "2027 application announcement explicitly identifies 12–15 May 2027; intro and homepage contain 2026 material. The heading and dated key information are specific to 2027.",
+      "residual": "Public session eligibility and hours not established; old ticket page not transferred."
+    },
+    {
+      "id": "scope-review:giant-london-flea:2026-12-04:dates",
+      "productionId": "giantLondonFlea",
+      "field": "dates",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/6/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:dates"
+      ],
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:jan",
+        "recheck:giant-london-flea:2026-12-04:feb",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "note": "Two edition-specific ticket pages establish 3 January and 7 February; malformed March range does not affect these dates.",
+      "residual": "March 7 remains held."
+    },
+    {
+      "id": "scope-review:giant-london-flea:2026-12-04:hours",
+      "productionId": "giantLondonFlea",
+      "field": "hours",
+      "dates": [
+        "2027-02-07"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/6/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:feb-hours"
+      ],
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:feb",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "note": "February ticket and calendar agree 10:00–17:00; malformed 05:00 closing concerns January.",
+      "residual": "January closing remains in current conflict queue."
+    },
+    {
+      "id": "scope-review:new-game-plus:2026-12-04:dates",
+      "productionId": "newGamePlus",
+      "field": "dates",
+      "dates": [
+        "2027-04-16",
+        "2027-04-17"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/15/observation#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:new-game-plus:2026-12-04:newGamePlus:archive-dates"
+      ],
+      "observationIds": [
+        "recheck:new-game-plus:2026-12-04:schedule",
+        "recheck:new-game-plus:2026-12-04:venue",
+        "recheck:remaining-conflicts:2026-12-04:ensemble"
+      ],
+      "note": "2027 festival schedule specifies New Game Plus dates; Ensemble page describes a different programme and older cohort.",
+      "residual": "No Ensemble session dates inferred."
+    },
+    {
+      "id": "scope-review:new-game-plus:2026-12-04:hours",
+      "productionId": "newGamePlus",
+      "field": "hours",
+      "dates": [
+        "2027-04-16",
+        "2027-04-17"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/11/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:new-game-plus:2026-12-04:newGamePlus:archive-hours"
+      ],
+      "observationIds": [
+        "recheck:new-game-plus:2026-12-04:schedule",
+        "recheck:new-game-plus:2026-12-04:venue",
+        "recheck:remaining-conflicts:2026-12-04:ensemble"
+      ],
+      "note": "Programme-specific organiser timetable states 10:00–18:00; venue listing covers umbrella festival 09:00–17:00, not a specific New Game Plus session.",
+      "residual": "Retain differing venue listing; no hours inferred for other sessions."
+    },
+    {
+      "id": "scope-review:british-art-fair:2026-12-04:dates",
+      "productionId": "britishArtFair",
+      "field": "dates",
+      "dates": [
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-five-2026-12-03.json#/observations/18/facts#atomic-2",
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/10/facts#atomic-2",
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/26/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/19/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/29/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:british-art-fair:2026-12-04:britishArtFair:baseline-dates-public"
+      ],
+      "observationIds": [
+        "recheck:british-art-fair:2026-12-04:visit",
+        "recheck:remaining-conflicts:2026-12-04:british-release"
+      ],
+      "note": "Current visitor page and previously archived competing release range overlap on selected 24–26 September; fresh press release text explicitly describes 2026 and cannot establish 2027 dates.",
+      "residual": "23 September collectors' preview remains held; no 27 September 2027 addition."
+    },
+    {
+      "id": "scope-review:london-concours:2026-12-04:hours",
+      "productionId": "londonConcours",
+      "field": "hours",
+      "dates": [
+        "2027-06-08",
+        "2027-06-09"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/8/facts#atomic-3"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-08-hours",
+        "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-09-hours"
+      ],
+      "observationIds": [
+        "recheck:london-concours:2026-12-04:hours",
+        "recheck:london-concours:2026-12-04:tickets"
+      ],
+      "note": "Specific opening times and generic ticket terms agree on 20:00 close for 8–9 June; Thursday conflict is separate.",
+      "residual": "10 June closing discrepancy remains."
+    },
+    {
+      "id": "scope-review:vip-record-victoria:2026-12-04:hours",
+      "productionId": "vipRecordVictoria",
+      "field": "hours",
+      "dates": [
+        "2027-01-30"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts#atomic-3",
+        "claim:2027-vip-record-fair-recovery-2026-12-03.json#/observations/2/factualExtract#atomic-4"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-jan-hours"
+      ],
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:jan-ticket"
+      ],
+      "note": "January edition ticket gives 12:00 standard entry; standing directory archival 12:00am not confirmed by direct retrieval. Edition-specific source is more precise.",
+      "residual": "Later edition hours unknown; inaccessible directory remains recorded."
+    },
+    {
+      "id": "scope-review:vip-record-victoria:2026-12-04:venue",
+      "productionId": "vipRecordVictoria",
+      "field": "venue",
+      "dates": [
+        "2027-01-30"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-vip-record-fair-recovery-2026-12-03.json#/observations/3/factualExtract#atomic-6",
+        "claim:2027-vip-record-fair-recovery-2026-12-03.json#/followUpRecheck/observations/3/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-jan-venue"
+      ],
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:jan-ticket"
+      ],
+      "note": "January edition-specific ticket gives SW1P 2PB and 80 Vincent Square. Archived general directory gives SW1P 2PE but could not be freshly retrieved. Retain specific ticket address for this edition only.",
+      "residual": "Three later venue slots not corroborated; historical postcode mismatch retained."
+    }
+  ]
+}
