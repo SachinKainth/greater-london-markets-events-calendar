@@ -7,10 +7,11 @@ export function readRechecks(root){
 }
 export function recheckCoverage(db,rows,batches){
  const decisions=new Map(db.curated.flatMap(b=>b.decisions.map(d=>[d.id,d])));
- const observations=new Map(),claims=new Set(),slots=new Map();
+ const observations=new Map(),claims=new Set(),slots=new Map(),scopeReviews=[];
  const fail=message=>{throw new Error(message);};
  for(const b of batches){
   if(b.schemaVersion!==1||b.year!==2027)fail("Unsupported recheck schema");
+  scopeReviews.push(...(b.scopeReviews??[]));
   for(const o of b.observations){
    if(observations.has(o.id)||o.sourceId!=="source:"+o.url||!/^https?:\/\//.test(o.url)||!/^\d{4}-\d{2}-\d{2}$/.test(o.consultedOn)||o.timePrecision!=="date")fail("Invalid observation "+o.id);
    observations.set(o.id,o);
@@ -37,7 +38,7 @@ export function recheckCoverage(db,rows,batches){
    }
   }
  }
- return {observations:[...observations.values()],slots:[...slots.values()]};
+ return {observations:[...observations.values()],slots:[...slots.values()],scopeReviews};
 }
 export function recheckSummary(result){
  return {observations:result.observations.length,retrieved:result.observations.filter(o=>o.outcome==="retrieved-page-text").length,slots:result.slots.length,corroboratedSelected:result.slots.filter(s=>s.rechecks.some(c=>c.status==="corroborates-selected")).length,stillUnknown:result.slots.filter(s=>s.rechecks.some(c=>c.status==="still-unknown")).length,newEvidenceReview:result.slots.filter(s=>s.rechecks.some(c=>c.status==="new-evidence-review")).length,conflictingSelectedReview:result.slots.filter(s=>s.rechecks.some(c=>c.status==="conflicting-selected-review")).length,productionChanged:false};
