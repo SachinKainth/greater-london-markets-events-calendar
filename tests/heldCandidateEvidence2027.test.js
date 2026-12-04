@@ -52,3 +52,17 @@ test("programme, conference, booking dates, wrong venue anchors and scope holds 
   expect(claim("nest-burns-ceilidh","availableShows","qualifies").normalizedValue).toHaveLength(2);
   expect(claim("nest-burns-family-ceilidh","admission").normalizedValue).toBeNull();
 });
+
+ test("all 114 held candidate field slots have explicit historical dispositions without publication",()=>{
+  const fields=["dates","hours","venue","borough","publicEligibility","admission"];
+  const aliases=["dates","programmeDates","fairDates","firstDate","returnWindow","seasonBounds","recurrence"];
+  const added=db.heldCandidates.flatMap(r=>r.claims.filter(c=>c.id.endsWith(":v2")));
+  expect(added).toHaveLength(63);
+  expect(added.filter(c=>c.relation==="does-not-establish"&&c.normalizedValue===null)).toHaveLength(58);
+  expect(added.filter(c=>c.relation==="qualifies"&&c.normalizedValue!==null)).toHaveLength(5);
+  for(const r of db.heldCandidates){
+   for(const field of fields)expect(r.claims.some(c=>(field==="dates"?aliases:[field]).includes(c.field))).toBe(true);
+   expect(r.productionIds).toEqual([]);expect(r.decision.status).toBe("held");
+   expect(r.decision.review).toBeTruthy();
+  }
+ });
