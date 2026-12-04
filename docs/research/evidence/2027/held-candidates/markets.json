@@ -157,6 +157,53 @@
           ],
           "note": "No organiser date",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:2"
+          ],
+          "note": "Archived return month, venue and buyer hours do not establish the missing field. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": "Public buyer entry; general admission from 11:00, early entry before then.",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "programme-or-standing-context"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:2"
+          ],
+          "note": "Standing buyer access only, no first confirmed 2027 date.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:balham-carboot:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:balham-carboot:1",
+            "held-observation:balham-carboot:2"
+          ],
+          "note": "Archived return month, venue and buyer hours do not establish the missing field. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -170,7 +217,10 @@
           "held-claim:balham-carboot:3",
           "held-claim:balham-carboot:4",
           "held-claim:balham-carboot:5",
-          "held-claim:balham-carboot:6"
+          "held-claim:balham-carboot:6",
+          "held-claim:balham-carboot:field-borough:v2",
+          "held-claim:balham-carboot:field-publicEligibility:v2",
+          "held-claim:balham-carboot:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -304,6 +354,69 @@
           ],
           "note": "No 2027 Peckham date",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:2"
+          ],
+          "note": "Alternating Sundays and buyer hours recorded, but no 2027 anchor; do not reuse Leyton details. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:2"
+          ],
+          "note": "Alternating Sundays and buyer hours recorded, but no 2027 anchor; do not reuse Leyton details. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": "Public buyer entry; general admission from 11:00.",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "programme-or-standing-context"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:2"
+          ],
+          "note": "Standing buyer access only; no confirmed 2027 anchor.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:peckham-carboot:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:peckham-carboot:1",
+            "held-observation:peckham-carboot:2"
+          ],
+          "note": "Alternating Sundays and buyer hours recorded, but no 2027 anchor; do not reuse Leyton details. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -315,7 +428,11 @@
           "held-claim:peckham-carboot:1",
           "held-claim:peckham-carboot:2",
           "held-claim:peckham-carboot:3",
-          "held-claim:peckham-carboot:4"
+          "held-claim:peckham-carboot:4",
+          "held-claim:peckham-carboot:field-venue:v2",
+          "held-claim:peckham-carboot:field-borough:v2",
+          "held-claim:peckham-carboot:field-publicEligibility:v2",
+          "held-claim:peckham-carboot:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -423,6 +540,51 @@
           ],
           "note": "Do not extrapolate January",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Return, normal hours and club venue recorded; no explicit visitor eligibility, price or borough in archive. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Return, normal hours and club venue recorded; no explicit visitor eligibility, price or borough in archive. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:brentham-street-food:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:brentham-street-food:1"
+          ],
+          "note": "Return, normal hours and club venue recorded; no explicit visitor eligibility, price or borough in archive. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -435,7 +597,10 @@
           "held-claim:brentham-street-food:2",
           "held-claim:brentham-street-food:3",
           "held-claim:brentham-street-food:4",
-          "held-claim:brentham-street-food:5"
+          "held-claim:brentham-street-food:5",
+          "held-claim:brentham-street-food:field-borough:v2",
+          "held-claim:brentham-street-food:field-publicEligibility:v2",
+          "held-claim:brentham-street-food:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -543,6 +708,53 @@
           ],
           "note": "Upcoming events list empty",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1",
+            "held-observation:capital-antique-pimlico:2"
+          ],
+          "note": "Archived standing buyer hours and free admission; no exact venue/borough in inspected extracts. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1",
+            "held-observation:capital-antique-pimlico:2"
+          ],
+          "note": "Archived standing buyer hours and free admission; no exact venue/borough in inspected extracts. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:capital-antique-pimlico:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": "Free buyer entry 10:00–15:00.",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "programme-or-standing-context"
+          },
+          "observationIds": [
+            "held-observation:capital-antique-pimlico:1"
+          ],
+          "note": "Standing buyer access; overlapping Saturday programmes unresolved.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -554,7 +766,10 @@
           "held-claim:capital-antique-pimlico:1",
           "held-claim:capital-antique-pimlico:2",
           "held-claim:capital-antique-pimlico:3",
-          "held-claim:capital-antique-pimlico:4"
+          "held-claim:capital-antique-pimlico:4",
+          "held-claim:capital-antique-pimlico:field-venue:v2",
+          "held-claim:capital-antique-pimlico:field-borough:v2",
+          "held-claim:capital-antique-pimlico:field-publicEligibility:v2"
         ],
         "editorialRefs": [
           {
