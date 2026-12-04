@@ -1,0 +1,1228 @@
+{
+  "schemaVersion": 1,
+  "batch": "monthly-community-market-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal rules, dated exceptions, source access failures and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "calthorpeFleaMarket",
+      "candidateKey": "calthorpe-flea",
+      "rawValue": "Third Sunday 10–14; £15 pitch; visitor price unspecified. Multiple dates, no individual target-year dates exposed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "seller-fee",
+          "value": "£15",
+          "scope": "pitch",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor admission."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Unspecified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "individual 2027 dates",
+          "disposition": "unresolved",
+          "rationale": "Not exposed."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.calthorpecommunitygarden.org.uk/calendar-1",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "calthorpeFleaMarket",
+      "candidateKey": "calthorpe-flea",
+      "rawValue": "Regular monthly flea market.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monthly",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market-1-9kw4c-2b8cz-cmt2a",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "calthorpeFleaMarket",
+      "candidateKey": "calthorpe-flea",
+      "rawValue": "16 August 2026 10–14; recurring third Sunday; venue address.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": "2026-08-16",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 date."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "2026 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "venue",
+          "value": "Venue address corroborated",
+          "scope": "not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://walthamstowsundaysocial.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "chingfordSaturdayMarket",
+      "candidateKey": "chingford-saturday",
+      "rawValue": "Second Saturday 09–17, Station Road E4.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Second Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "venue",
+          "value": "Station Road E4",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://walthamstowsundaysocial.com/chingford-saturday/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "chingfordSaturdayMarket",
+      "candidateKey": "chingford-saturday",
+      "rawValue": "Station Road artisan market; unrelated template date ignored.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Station Road",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "programme",
+          "value": "Artisan market",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "dates",
+          "value": "Unrelated template date",
+          "scope": "template",
+          "disposition": "not-visitor-fact",
+          "rationale": "Ignored."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.walthamforest.gov.uk/regeneration-and-growth/regeneration-projects-and-developments/regeneration-north-chingford/about-north-chingford",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "chingfordSaturdayMarket",
+      "candidateKey": "chingford-saturday",
+      "rawValue": "Second Saturday, Station Road.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Second Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "venue",
+          "value": "Station Road",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://westgreenmarket.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "westGreenMarket",
+      "candidateKey": "west-green",
+      "rawValue": "First Saturday, Harris Primary School Playground N15 3QR; no hours visible.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "Harris Primary School Playground N15 3QR",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not visible."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://walthamstowsundaysocial.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "walthamstowSaturdaySocial",
+      "candidateKey": "walthamstow-saturday-social",
+      "rawValue": "Every Saturday 11–17, Town Square.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "venue",
+          "value": "Town Square",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://walthamstowsundaysocial.com/saturday-town-square-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "walthamstowSaturdaySocial",
+      "candidateKey": "walthamstow-saturday-social",
+      "rawValue": "Every Saturday 11–18; trader fees not admission. Visitor page preferred.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "alternate source",
+          "disposition": "conflict",
+          "rationale": "Visitor page closes 17:00."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "seller-fee",
+          "value": "Trader fees",
+          "scope": "trader charges",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southWoodfordMarket",
+      "candidateKey": "south-woodford",
+      "rawValue": "Third Sunday 10–16, George Lane E18 1AY.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "venue",
+          "value": "George Lane E18 1AY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://sowosoc.org/get-involved/collaborations/monthly-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southWoodfordMarket",
+      "candidateKey": "south-woodford",
+      "rawValue": "Third Sunday 11–16, George Lane. Opening conflict.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "alternate source",
+          "disposition": "conflict",
+          "rationale": "Other source opens 10:00."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "venue",
+          "value": "George Lane",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southWoodfordMarket",
+      "candidateKey": "south-woodford",
+      "rawValue": "Third Sunday; Ace Events operator.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "operator",
+          "value": "Ace Events",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wansteadMarket",
+      "candidateKey": "wanstead",
+      "rawValue": "First Sunday 10–16, High Street E11 2AE; 2026 special December 19.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "venue",
+          "value": "High Street E11 2AE",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-4",
+          "field": "dates",
+          "value": "2026-12-19",
+          "scope": "prior special",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wansteadMarket",
+      "candidateKey": "wanstead",
+      "rawValue": "First Sunday; September 13 festival displacement and third Saturday December extra date, 2026 calendar context; no 2027 date confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "exceptions",
+          "value": "13 September festival displacement; third Saturday December extra",
+          "scope": "2026 calendar context",
+          "disposition": "not-visitor-fact",
+          "rationale": "No 2027 confirmation."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://madeinwanstead.com/posts/wanstead-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "wansteadMarket",
+      "candidateKey": "wanstead",
+      "rawValue": "Expected 2027 dates, not confirmed; describes 2026 exceptions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": null,
+          "scope": "expected 2027 dates",
+          "disposition": "unresolved",
+          "rationale": "Not confirmed."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "exceptions",
+          "value": "2026 exceptions",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/15/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/15",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://duckpondmarket.com/ruislip",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ruislipDuckPondMarket",
+      "candidateKey": "duck-pond-ruislip",
+      "rawValue": "First/third Sundays 10–15, Great Barn HA4 7QL. Undated January 18 reopening, not Sunday in 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First/third Sundays",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-3",
+          "field": "venue",
+          "value": "Great Barn HA4 7QL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-4",
+          "field": "dates",
+          "value": "18 January",
+          "scope": "year unstated",
+          "disposition": "conflict",
+          "rationale": "Not Sunday in 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/16/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/16",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://artisanfoodtrail.co.uk/events/locations/the-great-barn/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "ruislipDuckPondMarket",
+      "candidateKey": "duck-pond-ruislip",
+      "rawValue": "Lists 17 January 2027 10–15; not operator confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/16/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-17",
+          "scope": "non-operator listing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/16/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "non-operator listing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/16/facts#atomic-3",
+          "field": "corroboration",
+          "value": null,
+          "scope": "operator",
+          "disposition": "unresolved",
+          "rationale": "Not confirmed."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/17/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/17",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Every Wednesday and last weekend monthly.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/17/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Wednesday and last weekend monthly",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/18/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/18",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://urbanmakers.live/events/designer-maker-wednesdays/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Wednesday 11–17.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/18/facts#atomic-1",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "Wednesday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/19/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/19",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/19/facts",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/events/urban-makers-wednesdays",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Every Wednesday.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/19/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Wednesday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/20/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/20",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/20/facts",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/events/weekend-market-curated-by-the-londoners-home",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed",
+      "productionId": "urbanMakersSpitalfields",
+      "candidateKey": "urban-makers-spitalfields",
+      "rawValue": "Last weekend guest market belongs to Urban Makers; other weekends another curator.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/20/facts#atomic-1",
+          "field": "identity",
+          "value": "Last weekend Urban Makers guest market; other weekends another curator",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/21",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/21/facts",
+      "sourceId": "source:https://www.tandtmarkets.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "brentham-street-food",
+      "rawValue": "2027 return announced, second Friday 17–21, Brentham Club W5 1NP; start date not stated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts#atomic-1",
+          "field": "dates",
+          "value": "2027",
+          "scope": "return announcement",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Second Friday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts#atomic-3",
+          "field": "hours",
+          "value": "17:00–21:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts#atomic-4",
+          "field": "venue",
+          "value": "Brentham Club W5 1NP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/21/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "start",
+          "disposition": "unresolved",
+          "rationale": "Not stated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/22",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/22/facts",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "February 2027 reopening without day; fortnightly 10–14, Henry Cavendish School.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "reopening month",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Fortnightly",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts#atomic-4",
+          "field": "venue",
+          "value": "Henry Cavendish School",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/22/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "exact reopening day",
+          "disposition": "unresolved",
+          "rationale": "Not stated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/23/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/23",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/23/facts",
+      "sourceId": "source:https://www.balhamcarboot.com/buying",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "Mid-February–December; general admission 11:00, early entry earlier.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/23/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Mid-February–December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/23/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00",
+          "scope": "general admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/23/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "early entry",
+          "disposition": "unresolved",
+          "rationale": "Earlier but exact time not in extract."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/24/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/24",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/24/facts",
+      "sourceId": "source:https://www.peckhamcarboot.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "Next Peckham 6 Dec (2026); 21 Feb belongs to Leyton. Every other Sunday mid-Feb–Dec 10–14.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/24/facts#atomic-1",
+          "field": "dates",
+          "value": "6 December 2026",
+          "scope": "Peckham prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 anchor."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/24/facts#atomic-2",
+          "field": "dates",
+          "value": "21 February",
+          "scope": "Leyton, not Peckham",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/24/facts#atomic-3",
+          "field": "recurrence",
+          "value": "Every other Sunday mid-February–December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/24/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/25/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/25",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/25/facts",
+      "sourceId": "source:https://www.peckhamcarboot.com/buying",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "General admission 11:00; mid-February–December.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/25/facts#atomic-1",
+          "field": "hours",
+          "value": "11:00",
+          "scope": "general admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/25/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Mid-February–December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/26/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/26",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/26/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/south-harrow-indoor-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southHarrowIndoorMarket",
+      "candidateKey": "south-harrow-indoor",
+      "rawValue": "Mon–Sat, indoor units; no opening hours or street address shown.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/26/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/26/facts#atomic-2",
+          "field": "venue",
+          "value": "Indoor units",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/26/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not shown."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/26/facts#atomic-4",
+          "field": "venue",
+          "value": null,
+          "scope": "street address",
+          "disposition": "unresolved",
+          "rationale": "Not shown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/27/facts",
+      "observationId": "observation:2027-monthly-community-market-batch-2026-12-02.json#/observations/27",
+      "archive": "docs/research/verification/2027-monthly-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/27/facts",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "southHarrowIndoorMarket",
+      "candidateKey": "south-harrow-indoor",
+      "rawValue": "Indexed indoor market; direct retrieval unsuccessful. No hours asserted.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/27/facts#atomic-1",
+          "field": "source-access",
+          "value": "Indexed indoor market; direct retrieval unsuccessful",
+          "scope": "archived outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/27/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "None asserted."
+        }
+      ]
+    }
+  ]
+}
