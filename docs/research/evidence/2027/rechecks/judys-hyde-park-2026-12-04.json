@@ -1,0 +1,489 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-hyde-park-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review. No production changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-hyde-park:2026-12-04:2027-01-29",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+      "url": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–37,44,69–71",
+      "facts": "2027-01-29: 18:00–21:30, St John's Church, Hyde Park Crescent W2 2QD; public ticketed. Early £6 online; from 19:00 £5 online/£7 door, online booking fees apply."
+    },
+    {
+      "id": "recheck:judys-hyde-park:2026-12-04:2027-01-30",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743",
+      "url": "https://judysvintagefair.com/markets/judys-at-hyde-park-2027-01-30-16f2a743",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,34–43,58–63",
+      "facts": "2027-01-30: 10:30–15:30, St John's Church, Hyde Park Crescent W2 2QD; public ticketed. Adult price not stated on organiser page; under 16s free. Ticket page linked but not inspected in this batch."
+    },
+    {
+      "id": "recheck:judys-hyde-park:2026-12-04:2027-03-20",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-hyde-park-market-2027-03-20-9acd52ae",
+      "url": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-03-20-9acd52ae",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,34–43,58–63",
+      "facts": "2027-03-20: 10:30–16:00, St John's Church, Hyde Park Crescent W2 2QD; public ticketed. Adult price not stated on organiser page; under 16s free. Ticket page linked but not inspected in this batch."
+    },
+    {
+      "id": "recheck:judys-hyde-park:2026-12-04:2027-05-08",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-hyde-park-market-2027-05-08-d901dd44",
+      "url": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-05-08-d901dd44",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,34–43,58–63",
+      "facts": "2027-05-08: 10:30–16:00, St John's Church, Hyde Park Crescent W2 2QD; public ticketed. Adult price not stated on organiser page; under 16s free. Ticket page linked but not inspected in this batch."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-29-date",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-29-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-29"
+      ],
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-29"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-29-hours",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-29-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "18:00",
+        "closes": "21:30"
+      },
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-29"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-29-venue",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-29-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St John’s Hyde Park, Hyde Park Crescent W2 2QD",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-29"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-29-public",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-29-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-29"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-29-admission",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-29-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "Public twilight; £6 early online; £5 online/£7 door from 19:00; online fees extra",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-29"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-30-date",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-30-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-30"
+      ],
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-30"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-30-hours",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-30-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-30"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-30-venue",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-30-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St John’s Church, Hyde Park Crescent W2 2QD",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-30"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-30-public",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-30-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-30"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-01-30-admission",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-01-30-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-01-30"
+      ],
+      "note": "Adult admission remains unspecified on inspected organiser page; under-16 concession recorded separately in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-03-20-date",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-03-20-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-03-20"
+      ],
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-03-20"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-03-20-hours",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-03-20-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-03-20"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-03-20-venue",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-03-20-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St John’s Church, Hyde Park Crescent W2 2QD",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-03-20"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-03-20-public",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-03-20-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-03-20"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-03-20-admission",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-20"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-03-20-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-03-20"
+      ],
+      "note": "Adult admission remains unspecified on inspected organiser page; under-16 concession recorded separately in observation."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-05-08-date",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-05-08-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-05-08"
+      ],
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-05-08"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-05-08-hours",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-05-08-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-05-08"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-05-08-venue",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-05-08-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St John’s Church, Hyde Park Crescent W2 2QD",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-05-08"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-05-08-public",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-05-08-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-05-08"
+      ],
+      "note": "Edition-specific organiser page."
+    },
+    {
+      "id": "recheck-claim:judys-hyde-park:2026-12-04:judys-hyde-park:2027-05-08-admission",
+      "productionId": "judysHydePark",
+      "candidateKey": "judys-hyde-park",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-hyde-park:2027-05-08-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-hyde-park:2026-12-04:2027-05-08"
+      ],
+      "note": "Adult admission remains unspecified on inspected organiser page; under-16 concession recorded separately in observation."
+    }
+  ]
+}
