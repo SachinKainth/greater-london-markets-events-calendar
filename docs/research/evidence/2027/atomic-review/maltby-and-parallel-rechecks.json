@@ -1,0 +1,1492 @@
+{
+  "schemaVersion": 1,
+  "batch": "maltby-and-parallel-rechecks",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal rules, dated exceptions, source access failures and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Explicit reopening Saturday 9 January 2027; current timetable Sat 10:30–17:00, Sun 11:00–16:00, festive Fridays 17:30–21:00; Arch 46 Ropewalk SE1 3PA.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "explicit reopening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "festive Fridays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "venue",
+          "value": "Arch 46 Ropewalk SE1 3PA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/welcome",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Sat 10:00–17:00, Sun 11:00–16:00; summer Fridays 17:30–21:00, no defined summer dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "Saturday",
+          "disposition": "conflict",
+          "rationale": "Current operator timetable gives 10:30 start."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "summer Fridays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "summer Fridays",
+          "disposition": "unresolved",
+          "rationale": "No defined summer dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/maltby-street",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Sat 09:00–16:00, Sun 11:00–16:00, closed weekdays; address 41 Maltby Street. Prefer market's own current visitor information; preserve conflict.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "Saturday",
+          "disposition": "conflict",
+          "rationale": "Conflicts with current operator timetable."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "recurrence",
+          "value": "Closed weekdays",
+          "scope": "weekday opening",
+          "disposition": "conflict",
+          "rationale": "Other source describes seasonal Fridays."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-4",
+          "field": "venue",
+          "value": "41 Maltby Street",
+          "scope": "alternate address",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Mon–Sat 09–20, Sun and bank holidays 10–16.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Monday–Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday and bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://sevensisters.market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Homepage visitor summary says 08–20 Mon–Sat, footer 09–20 and bank holidays 10–16; retain conflict.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–20:00",
+          "scope": "Monday–Saturday; homepage summary",
+          "disposition": "conflict",
+          "rationale": "Footer says 09:00–20:00."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "footer",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "February 2027 reopening, alternate Sundays 10–14 from February to December, no first date.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "reopening month",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Alternate Sundays February–December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "first exact Sunday",
+          "disposition": "unresolved",
+          "rationale": "No first date."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.peckhamcarboot.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "6 December Peckham, 21 February Leyton, 13 December Balham; alternate Sundays from mid-February to December. No Peckham 2027 anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "6 December",
+          "scope": "Peckham; year not explicit in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": "21 February",
+          "scope": "Leyton; year not explicit in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "dates",
+          "value": "13 December",
+          "scope": "Balham; year not explicit in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "recurrence",
+          "value": "Alternate Sundays mid-February–December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 Peckham anchor",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.tandtmarkets.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "brentham-street-food",
+      "rawValue": "2027 return and Brentham Club address; no exact reopening or season limits in inspected excerpt.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": "2027",
+          "scope": "return announcement only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Brentham Club",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "reopening and season bounds",
+          "disposition": "unresolved",
+          "rationale": "Not specified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "access failed",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "No primary ticket content available.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "primary ticket",
+          "disposition": "unresolved",
+          "rationale": "No content available."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct access failed; indexed excerpt",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "2026 partnership with LOANHOOD; does not establish 9 January 2027 date.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "programme",
+          "value": "2026 LOANHOOD partnership",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not proof of 9 January 2027 event."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed excerpt",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 January 2027 11:30–15:30; secondary event mirror, no primary corroboration.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-09",
+          "scope": "secondary mirror",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "secondary mirror",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "corroboration",
+          "value": null,
+          "scope": "primary",
+          "disposition": "unresolved",
+          "rationale": "Not available in observation."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed excerpt",
+      "productionId": null,
+      "candidateKey": "other-art-fair",
+      "rawValue": "11–14 March 2027 Truman Brewery, stale October public-day details; no new public split.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": "11–14 March 2027",
+          "scope": "show envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "venue",
+          "value": "Truman Brewery",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11/facts#atomic-3",
+          "field": "public-access",
+          "value": "October public-day details",
+          "scope": "stale edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 March access."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/11/facts#atomic-4",
+          "field": "public-access",
+          "value": null,
+          "scope": "public/preview split",
+          "disposition": "unresolved",
+          "rationale": "Not newly established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-battersea-spring/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "affordableArtFair",
+      "candidateKey": null,
+      "rawValue": "2027 opening times not announced; Evolution London.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "venue",
+          "value": "Evolution London",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 opening times",
+          "disposition": "unresolved",
+          "rationale": "Not announced."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-hampstead/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "affordableArtFair",
+      "candidateKey": null,
+      "rawValue": "Hampstead venue Lower Fairground Site NW3 1TH; opening times heading 2026, text says next timetable pending.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "venue",
+          "value": "Lower Fairground Site NW3 1TH",
+          "scope": "Hampstead",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": "2026 heading",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not next timetable."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/13/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "next edition",
+          "disposition": "unresolved",
+          "rationale": "Pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-battersea-autumn/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "affordableArtFair",
+      "candidateKey": null,
+      "rawValue": "Evolution London SW11 4NJ; next edition opening times pending.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "venue",
+          "value": "Evolution London SW11 4NJ",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "next edition",
+          "disposition": "unresolved",
+          "rationale": "Pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://ceilidhclub.com/burns-night-london-2027/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "ceilidh-club-burns-porchester",
+      "rawValue": "22 and 23 January 2027 Porchester Hall, ticketed celebration centred on food and dancing. Page update timestamp 21 November 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-22",
+            "2027-01-23"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "venue",
+          "value": "Porchester Hall",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts#atomic-3",
+          "field": "ticketing",
+          "value": "Ticketed",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts#atomic-4",
+          "field": "programme",
+          "value": "Food and dancing",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/15/facts#atomic-5",
+          "field": "source-updated",
+          "value": "21 November 2026",
+          "scope": "metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://thenestcollective.co.uk/events/burns-night-ceilidh",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "nest-burns-ceilidh",
+      "rawValue": "28–30 January 2027 18:30–22:30, Grand Junction, public dance sessions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16/facts#atomic-1",
+          "field": "dates",
+          "value": "28–30 January 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16/facts#atomic-2",
+          "field": "hours",
+          "value": "18:30–22:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16/facts#atomic-3",
+          "field": "venue",
+          "value": "Grand Junction",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/16/facts#atomic-4",
+          "field": "public-access",
+          "value": "Public dance sessions",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://thenestcollective.co.uk/events/burns-family-ceilidh",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "nest-burns-family-ceilidh",
+      "rawValue": "30 January 2027 15–17 Grand Junction, family dance session.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17/facts#atomic-2",
+          "field": "hours",
+          "value": "15:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17/facts#atomic-3",
+          "field": "venue",
+          "value": "Grand Junction",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/17/facts#atomic-4",
+          "field": "eligibility",
+          "value": "Family dance session",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://events.reeling.com/events/reelthingeventsltd/2550415",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "reel-thing-burns-ceilidh",
+      "rawValue": "28 January 2027 19–22 Lower Hall, St Columba's Church, Pont Street SW1X 0BD; ticketed dance.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-28",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18/facts#atomic-2",
+          "field": "hours",
+          "value": "19:00–22:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18/facts#atomic-3",
+          "field": "venue",
+          "value": "Lower Hall, St Columba's Church, Pont Street SW1X 0BD",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/18/facts#atomic-4",
+          "field": "ticketing",
+          "value": "Ticketed dance",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/19/facts",
+      "sourceId": "source:https://www.rscdslondon.org.uk/burns-ceilidh",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": null,
+      "candidateKey": "rscds-burns-ceilidh",
+      "rawValue": "16 January 2027 19–22:30 St Columba's Church Hall; ticket only, members £25 nonmembers £30 students/spectators £15; supper included.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-16",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-2",
+          "field": "hours",
+          "value": "19:00–22:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-3",
+          "field": "venue",
+          "value": "St Columba's Church Hall",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-4",
+          "field": "ticketing",
+          "value": "Ticket only",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-5",
+          "field": "admission",
+          "value": "£25",
+          "scope": "members",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-6",
+          "field": "admission",
+          "value": "£30",
+          "scope": "nonmembers",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-7",
+          "field": "admission",
+          "value": "£15",
+          "scope": "students/spectators",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/19/facts#atomic-8",
+          "field": "benefit",
+          "value": "Supper included",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/20/facts",
+      "sourceId": "source:https://vip-24.com/events-diary/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct access failed; full indexed calendar text retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Victoria 30 Jan, 10 Apr, 4 Sep, 27 Nov; Wembley 18 Apr; Russell Square 14 Mar and 10 Oct. Corroborates dates from #103; indexed text, not direct page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "30 January",
+            "10 April",
+            "4 September",
+            "27 November"
+          ],
+          "scope": "Victoria; indexed text",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20/facts#atomic-2",
+          "field": "dates",
+          "value": "18 April",
+          "scope": "Wembley; indexed text",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20/facts#atomic-3",
+          "field": "dates",
+          "value": [
+            "14 March",
+            "10 October"
+          ],
+          "scope": "Russell Square; indexed text",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/20/facts#atomic-4",
+          "field": "source-access",
+          "value": "Indexed text not direct page",
+          "scope": "archived retrieval",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/21/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser ticket text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "30 January 2027 10–16:30; £12 early 10am, £6 standard from noon; fast track separate.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts#atomic-3",
+          "field": "admission",
+          "value": "£12",
+          "scope": "early 10:00",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts#atomic-4",
+          "field": "admission",
+          "value": "£6",
+          "scope": "standard from noon",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/21/facts#atomic-5",
+          "field": "ticketing",
+          "value": "Fast track separate",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/22/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/22",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/22/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser ticket text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "18 April 2027; header 09–15 but description closes 16:00. No hours selected.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/22/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-04-18",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/22/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–15:00",
+          "scope": "header",
+          "disposition": "conflict",
+          "rationale": "Description closes 16:00."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/22/facts#atomic-3",
+          "field": "hours",
+          "value": "16:00",
+          "scope": "description closing",
+          "disposition": "conflict",
+          "rationale": "Header closes 15:00."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/23/facts",
+      "sourceId": "source:https://vip-24.com/venues/london-victoria/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Lindley Hall; £6 standard entry listed 12:00am, £12 early at 10:00; January ticket resolves noon typo for that edition.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts#atomic-1",
+          "field": "venue",
+          "value": "Lindley Hall",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts#atomic-2",
+          "field": "admission",
+          "value": "£6",
+          "scope": "standard entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00am",
+          "scope": "standard entry text",
+          "disposition": "conflict",
+          "rationale": "January ticket resolves noon typo for that edition."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/23/facts#atomic-4",
+          "field": "admission",
+          "value": "£12",
+          "scope": "early at 10:00",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/24/facts",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "26–28 February 2027 Somerset House, 24–25 preview days; visitor hours not established by this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24/facts#atomic-1",
+          "field": "dates",
+          "value": "26–28 February 2027",
+          "scope": "public dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24/facts#atomic-2",
+          "field": "dates",
+          "value": "24–25 February",
+          "scope": "preview days",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24/facts#atomic-3",
+          "field": "venue",
+          "value": "Somerset House",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/24/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not established by page."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/25/facts",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "futureIconsSelects",
+      "candidateKey": "future-icons-selects",
+      "rawValue": "12–15 May 2027 show, Shoreditch Tab Centre 3 Godfrey Place; earlier intro incorrectly says 2026, VIP party planned. Public/preview split not independently established by this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts#atomic-1",
+          "field": "dates",
+          "value": "12–15 May 2027",
+          "scope": "show envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts#atomic-2",
+          "field": "venue",
+          "value": "Shoreditch Tab Centre, 3 Godfrey Place",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts#atomic-3",
+          "field": "page-text",
+          "value": "2026 intro",
+          "scope": "stale text",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target year."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts#atomic-4",
+          "field": "programme",
+          "value": "VIP party planned",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/25/facts#atomic-5",
+          "field": "public-access",
+          "value": null,
+          "scope": "public/preview split",
+          "disposition": "unresolved",
+          "rationale": "Not independently established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/26/facts",
+      "sourceId": "source:https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "spitalfieldsArtsMarket",
+      "candidateKey": "spitalfields-arts-market",
+      "rawValue": "All 30 staged 2027 dates, Market Street, public artist stalls; hours not stated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26/facts#atomic-1",
+          "field": "dates",
+          "value": "All 30 staged 2027 dates",
+          "scope": "archived corroboration; exact dates not repeated",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26/facts#atomic-2",
+          "field": "venue",
+          "value": "Market Street",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26/facts#atomic-3",
+          "field": "public-access",
+          "value": "Public artist stalls",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/26/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/27/facts",
+      "sourceId": "source:https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "9 February 2027 Guildhall Yard EC2V 5AE, spectators welcome, race due from noon.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-02-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27/facts#atomic-2",
+          "field": "venue",
+          "value": "Guildhall Yard EC2V 5AE",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27/facts#atomic-3",
+          "field": "public-access",
+          "value": "Spectators welcome",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/27/facts#atomic-4",
+          "field": "hours",
+          "value": "From noon",
+          "scope": "race start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28/facts",
+      "observationId": "observation:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28",
+      "archive": "docs/research/verification/2027-maltby-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/28/facts",
+      "sourceId": "source:https://festival.games.london/schedule",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "rawValue": "16–17 April New Game Plus 10–18, Business Design Centre mezzanine. Additional programme pending.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28/facts#atomic-1",
+          "field": "dates",
+          "value": "16–17 April",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28/facts#atomic-3",
+          "field": "venue",
+          "value": "Business Design Centre mezzanine",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/28/facts#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "additional",
+          "disposition": "unresolved",
+          "rationale": "Pending."
+        }
+      ]
+    }
+  ]
+}
