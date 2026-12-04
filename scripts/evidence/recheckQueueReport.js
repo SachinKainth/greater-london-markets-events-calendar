@@ -1,0 +1,10 @@
+import process from "node:process";
+import {readEvidenceDatabase,toCsv} from "./database.js";
+import {readAtomicReviews} from "./atomicReview.js";
+import {readAttributionReviews} from "./factAttribution.js";
+import {fieldProvenance} from "./fieldProvenance.js";
+import {readRechecks,recheckCoverage} from "./rechecks.js";
+import {targetedReviewQueue,targetedQueueSummary} from "./recheckQueue.js";
+const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldProvenance(db,readAtomicReviews(root),readAttributionReviews(root)),queue=targetedReviewQueue(rows,recheckCoverage(db,rows,readRechecks(root)));
+if(process.argv[2]==="csv")process.stdout.write(toCsv(queue));
+else console.log(JSON.stringify(targetedQueueSummary(queue),null,2));

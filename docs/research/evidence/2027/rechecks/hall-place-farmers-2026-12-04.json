@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "hall-place-farmers-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted recheck of two individually listed editions.",
+  "observations": [
+    {
+      "id": "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+      "sourceId": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "publisher": "Hall Place & Gardens / London Borough of Bexley",
+      "role": "venue and organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 50–62,74–94",
+      "facts": "Dated market 2027-01-03, 10:00–14:00, free admission. Children must have adult accompaniment; unsuitable for dogs. Outside Visitor Centre, Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ. Council organiser. December East Lawn relocation does not apply to this date."
+    },
+    {
+      "id": "recheck:hall-place-farmers:2026-12-04:2027-02-07",
+      "sourceId": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "publisher": "Hall Place & Gardens / London Borough of Bexley",
+      "role": "venue and organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 50–62,74–94",
+      "facts": "Dated market 2027-02-07, 10:00–14:00, free admission. Children must have adult accompaniment; unsuitable for dogs. Outside Visitor Centre, Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ. Council organiser. December East Lawn relocation does not apply to this date."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:hall-place-farmers:2026-12-04:dates",
+      "productionId": "hallPlaceFarmers",
+      "candidateKey": "hall-place-farmers",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:hallPlaceFarmers:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "observationIds": [
+        "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+        "recheck:hall-place-farmers:2026-12-04:2027-02-07"
+      ],
+      "note": "Both distinct edition pages agree; no additional dates inferred from standing monthly description."
+    },
+    {
+      "id": "recheck-claim:hall-place-farmers:2026-12-04:venue",
+      "productionId": "hallPlaceFarmers",
+      "candidateKey": "hall-place-farmers",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:hallPlaceFarmers:archive-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "observationIds": [
+        "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+        "recheck:hall-place-farmers:2026-12-04:2027-02-07"
+      ],
+      "note": "Both distinct edition pages agree; no additional dates inferred from standing monthly description."
+    },
+    {
+      "id": "recheck-claim:hall-place-farmers:2026-12-04:hours",
+      "productionId": "hallPlaceFarmers",
+      "candidateKey": "hall-place-farmers",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:hallPlaceFarmers:archive-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "10:00–14:00",
+      "observationIds": [
+        "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+        "recheck:hall-place-farmers:2026-12-04:2027-02-07"
+      ],
+      "note": "Both distinct edition pages agree; no additional dates inferred from standing monthly description."
+    },
+    {
+      "id": "recheck-claim:hall-place-farmers:2026-12-04:public",
+      "productionId": "hallPlaceFarmers",
+      "candidateKey": "hall-place-farmers",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:hallPlaceFarmers:archive-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Children accompanied by adults; dogs unsuitable",
+      "observationIds": [
+        "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+        "recheck:hall-place-farmers:2026-12-04:2027-02-07"
+      ],
+      "note": "Both distinct edition pages agree; no additional dates inferred from standing monthly description."
+    },
+    {
+      "id": "recheck-claim:hall-place-farmers:2026-12-04:admission",
+      "productionId": "hallPlaceFarmers",
+      "candidateKey": "hall-place-farmers",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03",
+          "2027-02-07"
+        ]
+      },
+      "historicalDecisionId": "decision:hallPlaceFarmers:archive-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "amountGBP": 0
+      },
+      "observationIds": [
+        "recheck:hall-place-farmers:2026-12-04:2027-01-03",
+        "recheck:hall-place-farmers:2026-12-04:2027-02-07"
+      ],
+      "note": "Both distinct edition pages agree; no additional dates inferred from standing monthly description."
+    }
+  ]
+}
