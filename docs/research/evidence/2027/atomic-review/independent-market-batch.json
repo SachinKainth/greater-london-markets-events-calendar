@@ -1,0 +1,1325 @@
+{
+  "schemaVersion": 1,
+  "batch": "independent-market-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, recurrence scope, access tiers, disagreements and unknowns. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.londoncarboot.com/shopping/princess-may-school/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "princessMayCarBoot",
+      "candidateKey": "princess-may-carboot",
+      "rawValue": {
+        "location": "Princess May School, Stoke Newington, London N16 8DF",
+        "normalHours": [
+          [
+            [
+              0,
+              6
+            ],
+            "07:30",
+            "14:00"
+          ]
+        ],
+        "notes": "Normal public hours include early birds; £5 from 07:30 until 09:00, then £1."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Princess May School, Stoke Newington, London N16 8DF",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "07:30",
+            "closes": "14:00"
+          },
+          "scope": "weekdays 0,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": "£5",
+          "scope": "07:30–09:00 early birds",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "admission",
+          "value": "£1",
+          "scope": "after 09:00",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stAugustinesCarBoot",
+      "candidateKey": "st-augustine-carboot",
+      "rawValue": {
+        "location": "St Augustine's School, Kilburn, London NW6 5SN",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "07:30",
+            "14:00"
+          ]
+        ],
+        "notes": "Early entry £5 until 10:30, then £1. One-off 28 November closure refers to Saturday in 2026; not extrapolated."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "St Augustine's School, Kilburn, London NW6 5SN",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "07:30",
+            "closes": "14:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "admission",
+          "value": "£5",
+          "scope": "early entry until 10:30",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-5",
+          "field": "admission",
+          "value": "£1",
+          "scope": "after 10:30",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/1/facts#atomic-6",
+          "field": "dates",
+          "value": "28 November 2026 closure",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not extrapolated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "crystalPalaceCarBoot",
+      "candidateKey": "crystal-palace-carboot",
+      "rawValue": {
+        "location": "Crystal Palace Coach Park, off Anerley Hill, London SE19 2GA",
+        "normalHours": "Wednesday 07:00–12:00; public access tiers in separate entry-price source",
+        "notes": "07:00–07:30 VIP dealers only; ordinary early bird access from 07:30; last advertised buyer admission 11:45. Conflicting buyer parking information not published."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Crystal Palace Coach Park, off Anerley Hill, London SE19 2GA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "Wednesday 07:00–12:00; public access tiers in separate entry-price source",
+          "scope": "published overall hours; eligibility qualified separately",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": "07:00–07:30",
+          "scope": "VIP dealers only",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not ordinary buyer entry."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": "From 07:30",
+          "scope": "ordinary early birds",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-5",
+          "field": "last-entry",
+          "value": "11:45",
+          "scope": "buyers",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/2/facts#atomic-6",
+          "field": "parking",
+          "value": null,
+          "scope": "buyers",
+          "disposition": "unresolved",
+          "rationale": "Conflicting information withheld."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "candidateKey": "hampstead-saturday-indoor",
+      "rawValue": {
+        "location": "78 Hampstead High Street, London NW3 1RE",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "notes": "Indoor hall, distinct from outdoor community market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "78 Hampstead High Street, London NW3 1RE",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "identity",
+          "value": "Indoor hall distinct from outdoor community market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hampsteadCommunityMarket",
+      "candidateKey": "hampstead-community-outdoor",
+      "rawValue": {
+        "location": "78 Hampstead High Street, London NW3 1RE",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            null,
+            null
+          ]
+        ],
+        "notes": "Daily outdoor market; hours vary by trader. No blanket opening hours."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "78 Hampstead High Street, London NW3 1RE",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "weekdays 0,1,2,3,4,5,6",
+          "disposition": "unresolved",
+          "rationale": "No normal opening/closing established in archive."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "daily outdoor market",
+          "disposition": "unresolved",
+          "rationale": "Varies by trader; no blanket hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://eatworkart.com/netil-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "netilMarket",
+      "candidateKey": "netil-market",
+      "rawValue": {
+        "location": "13–23 Westgate Street, London E8 3RL",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2
+            ],
+            "09:00",
+            "18:00"
+          ],
+          [
+            [
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "22:00"
+          ]
+        ],
+        "notes": "Site opening hours; individual vendors vary."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "13–23 Westgate Street, London E8 3RL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 0,1,2",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "22:00"
+          },
+          "scope": "weekdays 3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/5/facts#atomic-6",
+          "field": "exceptions",
+          "value": "Individual vendor hours vary",
+          "scope": "site opening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "rupertStreetMarket",
+      "candidateKey": "rupert-street",
+      "rawValue": {
+        "location": "Rupert Street, Soho, London W1",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "15:00",
+            "22:00"
+          ]
+        ],
+        "notes": "Council last updated 4 Sep 2026. Daily themes vary according to trader interest; not separate guaranteed events."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "Rupert Street, Soho, London W1",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "15:00",
+            "closes": "22:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "source-updated",
+          "value": "4 September 2026",
+          "scope": "source metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/6/facts#atomic-5",
+          "field": "programme",
+          "value": "Daily themes vary with trader interest",
+          "scope": "not separate guaranteed events",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.portobellofashionmarket.com/index.html",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "portobelloGreenMarket",
+      "candidateKey": "portobello-green",
+      "rawValue": {
+        "location": "Under the Westway, Portobello Road, London W10",
+        "normalHours": [
+          [
+            [
+              5,
+              6,
+              0
+            ],
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "notes": "Friday vintage, Saturday fashion, Sunday flea; retain distinct identity from broader Portobello Road Market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Under the Westway, Portobello Road, London W10",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            5,
+            6,
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 5,6,0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "programme",
+          "value": "Vintage",
+          "scope": "Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-5",
+          "field": "programme",
+          "value": "Fashion",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-6",
+          "field": "programme",
+          "value": "Flea",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/7/facts#atomic-7",
+          "field": "identity",
+          "value": "Distinct from broader Portobello Road Market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.havering.gov.uk/romford",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "romfordMarket",
+      "candidateKey": "romford",
+      "rawValue": {
+        "location": "Market Place, Romford",
+        "normalHours": [
+          [
+            [
+              3,
+              5
+            ],
+            "09:00",
+            "16:30"
+          ],
+          [
+            [
+              6
+            ],
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "notes": "Council confirms days; NMTF directory provides hours. Additional Christmas trading dates unannounced for 2027."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "Market Place, Romford",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            3,
+            5
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "16:30"
+          },
+          "scope": "weekdays 3,5",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-6",
+          "field": "source-context",
+          "value": "Council days; NMTF hours",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/8/facts#atomic-7",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 additional Christmas trading",
+          "disposition": "unresolved",
+          "rationale": "Unannounced."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.alexandrapalace.com/things-to-do/farmers-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "alexandraPalaceFarmersMarket",
+      "candidateKey": "alexandra-palace-farmers",
+      "rawValue": {
+        "location": "Alexandra Palace Park or Campsbourne School, London (check venue before visiting)",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "notes": "Venue alternates; do not assign a precise venue or postcode to unannounced editions."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "venue",
+          "value": "Alexandra Palace Park or Campsbourne School, London (check venue before visiting)",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/9/facts#atomic-4",
+          "field": "venue",
+          "value": null,
+          "scope": "individual unannounced Sunday editions",
+          "disposition": "unresolved",
+          "rationale": "Alternates between venues; no precise location inferred."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/entry-prices",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "crystalPalaceCarBoot",
+      "candidateKey": "crystal-palace-carboot",
+      "rawValue": "07:00–07:30 dealer VIP £6; 07:30–08:00 £4; 08:00–10:00 £2; 10:00–11:45 £1; under 12 free with paying adult. Buyer parking free on this page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "admission",
+          "value": "£6",
+          "scope": "07:00–07:30 dealer VIP",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "admission",
+          "value": "£4",
+          "scope": "07:30–08:00",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "admission",
+          "value": "£2",
+          "scope": "08:00–10:00",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-4",
+          "field": "admission",
+          "value": "£1",
+          "scope": "10:00–11:45",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "under 12 with paying adult",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/10/facts#atomic-6",
+          "field": "parking",
+          "value": "Free buyer parking",
+          "scope": "price page",
+          "disposition": "conflict",
+          "rationale": "Contact page says no buyer parking except loading."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/contact",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "crystalPalaceCarBoot",
+      "candidateKey": "crystal-palace-carboot",
+      "rawValue": "Coach Park off Anerley Hill SE19 2GA; reopened 4 Nov 2026. Contact page says no buyer parking except loading; conflicts with home and price page. No parking claim published.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "venue",
+          "value": "Coach Park off Anerley Hill SE19 2GA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "dates",
+          "value": "2026-11-04",
+          "scope": "reopening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "parking",
+          "value": "No buyer parking except loading",
+          "scope": "contact page",
+          "disposition": "conflict",
+          "rationale": "Conflicts with home and price pages."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/romford-outdoor-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "romfordMarket",
+      "candidateKey": "romford",
+      "rawValue": "Wednesday/Friday 09–16:30 and Saturday 09–17. Council confirms days; association supplies hours.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–16:30",
+          "scope": "Wednesday/Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "source-context",
+          "value": "Council days; association hours",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "Sunday and first two Saturdays; list of Aug–Dec dates corresponds to 2026. 10:00 booked early bird, 10:15 door, admission £7/£5/£1 at different times, ends 14:30. Easter, Christmas, New Year and late August exceptions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Sunday and first two Saturdays",
+          "scope": "homepage",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "dates",
+          "value": "August–December 2026 dates",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 dates."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00",
+          "scope": "booked early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-4",
+          "field": "hours",
+          "value": "10:15",
+          "scope": "door entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-5",
+          "field": "admission",
+          "value": [
+            "£7",
+            "£5",
+            "£1"
+          ],
+          "scope": "different entry times",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-6",
+          "field": "hours",
+          "value": "14:30",
+          "scope": "closing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/13/facts#atomic-7",
+          "field": "exceptions",
+          "value": "Easter, Christmas, New Year and late August",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.capitalcarboot.com/about",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "capitalCarbootSunday",
+      "candidateKey": "capital-carboot",
+      "rawValue": "Sunday and first/third Saturday; contradiction with homepage; Easter, Christmas and late August exceptions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Sunday and first/third Saturday",
+          "scope": "alternate source",
+          "disposition": "conflict",
+          "rationale": "Homepage gives first two Saturdays."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Easter, Christmas and late August",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/15",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.capitalantiquemarket.com/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "capital-antique-pimlico",
+      "rawValue": "First/third Saturday, free buyer entry 10–15; upcoming events list empty. Same creators as Sunday carboot. Distinct identity but potential overlapping Saturday claims.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First/third Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-2",
+          "field": "admission",
+          "value": "Free buyer entry",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "upcoming events",
+          "disposition": "unresolved",
+          "rationale": "List empty."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-5",
+          "field": "identity",
+          "value": "Same creators as Sunday carboot; separate identity",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/15/facts#atomic-6",
+          "field": "recurrence",
+          "value": null,
+          "scope": "Saturday overlap",
+          "disposition": "unresolved",
+          "rationale": "Potential overlap unresolved."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/16/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/16",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/maida-hill-w9",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "maidaHillMarket",
+      "candidateKey": "maida-hill",
+      "rawValue": "Friday/Saturday 08–18; redevelopment wording and temporary licences; improvement works also described as complete.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/16/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Friday/Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/16/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/16/facts#atomic-3",
+          "field": "source-context",
+          "value": "Redevelopment, temporary licences; works also described complete",
+          "scope": "source context",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/17/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/17",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.westminster.gov.uk/markets-and-street-trading/market-and-isolated-pitch-vacancies/maida-hill-w9",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "maidaHillMarket",
+      "candidateKey": "maida-hill",
+      "rawValue": "Temporary licence applications invited; does not establish actual active trader participation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/17/facts#atomic-1",
+          "field": "seller-applications",
+          "value": "Temporary licence applications invited",
+          "scope": "trader applications",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not evidence of active trader participation."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-market-batch-2026-12-02.json#/observations/18/facts",
+      "observationId": "observation:2027-independent-market-batch-2026-12-02.json#/observations/18",
+      "archive": "docs/research/verification/2027-independent-market-batch-2026-12-02.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://www.havering.gov.uk/news/article/884/super_saturday_for_havering_s_small_businesses",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "romfordMarket",
+      "candidateKey": "romford",
+      "rawValue": "2020 historic special-period 08:30 weekday opening and Sunday trading, not used as current pattern.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/18/facts#atomic-1",
+          "field": "hours",
+          "value": "08:30 weekday opening",
+          "scope": "2020 special period",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not current rule."
+        },
+        {
+          "id": "claim:2027-independent-market-batch-2026-12-02.json#/observations/18/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Sunday trading",
+          "scope": "2020 special period",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not current rule."
+        }
+      ]
+    }
+  ]
+}
