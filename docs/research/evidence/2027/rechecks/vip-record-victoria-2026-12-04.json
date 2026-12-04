@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "vip-record-victoria-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:vip-record-victoria:2026-12-04:diary",
+      "sourceId": "source:https://vip-24.com/events-diary/",
+      "url": "https://vip-24.com/events-diary/",
+      "publisher": "VIP Record Fairs",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 59–61,70–72,87–96",
+      "facts": "Victoria editions listed for 30 January, 10 April, 4 September and 27 November 2027; ticket details for the three later editions not yet available on diary."
+    },
+    {
+      "id": "recheck:vip-record-victoria:2026-12-04:jan-ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+      "url": "https://www.eventbrite.co.uk/e/londons-biggest-vinyl-record-fair-fast-track-tickets-tickets-2005692069973?aff=ebdssbcitybrowse",
+      "publisher": "VIP Record Fairs Limited / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 103–125,146–152",
+      "facts": "30 January 2027, early entry 10:00, standard entry 12:00, closes 16:30. Royal Horticultural Halls, 80 Vincent Square SW1P 2PB; £12 early and £6 standard stated, fast-track fee not checked."
+    },
+    {
+      "id": "recheck:vip-record-victoria:2026-12-04:venue",
+      "sourceId": "source:https://vip-24.com/venues/london-victoria/",
+      "url": "https://vip-24.com/venues/london-victoria/",
+      "publisher": "VIP Record Fairs",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Direct retrieval and diary link failed. Indexed text is not accepted as fresh venue confirmation for later editions."
+    },
+    {
+      "id": "recheck:vip-record-victoria:2026-12-04:venues",
+      "sourceId": "source:https://vip-24.com/venues/",
+      "url": "https://vip-24.com/venues/",
+      "publisher": "VIP Record Fairs",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Direct retrieval failed; indexed postcode not treated as fresh corroboration."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-dates",
+      "productionId": "vipRecordVictoria",
+      "candidateKey": "vip-record-victoria",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordVictoria:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-30",
+        "2027-04-10",
+        "2027-09-04",
+        "2027-11-27"
+      ],
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:diary"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    },
+    {
+      "id": "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-jan-venue",
+      "productionId": "vipRecordVictoria",
+      "candidateKey": "vip-record-victoria",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordVictoria:archive-jan-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Royal Horticultural Halls, 80 Vincent Square SW1P 2PB",
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:jan-ticket"
+      ],
+      "note": "Edition-specific ticket listing confirms postcode; standing operator pages were inaccessible."
+    },
+    {
+      "id": "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-jan-hours",
+      "productionId": "vipRecordVictoria",
+      "candidateKey": "vip-record-victoria",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordVictoria:archive-jan-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "earlyFrom": "10:00",
+        "standardFrom": "12:00",
+        "closes": "16:30"
+      },
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:jan-ticket"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    },
+    {
+      "id": "recheck-claim:vip-record-victoria:2026-12-04:vipRecordVictoria:archive-later-hours",
+      "productionId": "vipRecordVictoria",
+      "candidateKey": "vip-record-victoria",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-10",
+          "2027-09-04",
+          "2027-11-27"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordVictoria:archive-later-hours:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:vip-record-victoria:2026-12-04:diary"
+      ],
+      "note": "Later dates listed without edition-specific hours. Standing venue page inaccessible; do not extrapolate January."
+    }
+  ]
+}
