@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "destinations-travel-show-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only high-impact source recheck, no calendar or historical edits.",
+  "observations": [
+    {
+      "id": "recheck:destinations-travel-show:2026-12-04:visit",
+      "sourceId": "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+      "url": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "publisher": "Destinations Show",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 80–92,169–176",
+      "facts": "28–31 January 2027, 10:00–17:30, Olympia Way W14 8UX, Grand Hall entrance; assisted access information."
+    },
+    {
+      "id": "recheck:destinations-travel-show:2026-12-04:tickets",
+      "sourceId": "source:https://www.destinationsshow.com/london/welcome/ticket-information",
+      "url": "https://www.destinationsshow.com/london/welcome/ticket-information",
+      "publisher": "Destinations Show",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 80–108",
+      "facts": "Adult advance £12 plus £1.50 per basket, on door £16, under 16 free, single-day ticket validity; advance cutoff 27 January midnight; carer tickets available."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:dates",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit",
+        "recheck:destinations-travel-show:2026-12-04:tickets"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:venue",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit"
+      ],
+      "note": "Grand Hall is the stated entrance."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:hours-28",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:2027-01-28-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:hours-29",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:2027-01-29-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:hours-30",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:2027-01-30-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:hours-31",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:2027-01-31-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:30"
+      },
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:admission",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 12,
+            "channel": "advance"
+          },
+          {
+            "amount": 16,
+            "channel": "door"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ],
+        "mandatoryFees": {
+          "advance": {
+            "amount": 1.5,
+            "basis": "per basket"
+          }
+        },
+        "validity": "one day"
+      },
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:tickets"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:destinations-travel-show:2026-12-04:eligibility",
+      "productionId": "destinationsTravelShow",
+      "candidateKey": "destinations-travel-show",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:destinations-travel-show:public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:destinations-travel-show:2026-12-04:visit",
+        "recheck:destinations-travel-show:2026-12-04:tickets"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    }
+  ]
+}
