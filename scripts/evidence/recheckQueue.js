@@ -33,7 +33,7 @@ export function targetedReviewQueue(rows,result){
   }
  }
  return closeoutQueue(rows).filter(r=>r.priority==="material-selected-review").map(r=>{
-  const s=r.kind==="occurrence"?rechecked.get(key(r)):undefined;
+  const s=rechecked.get(key(r));
   const corroborated=s?.rechecks.some(c=>c.status==="corroborates-selected")??false;
   const newConflict=s?.rechecks.some(c=>c.status==="conflicting-selected-review")??false;
   const hasConflict=r.reviewReasons.some(x=>["event-field-conflict-lead","multiple-selected-representations","mixed-review","decision-claim-missing"].includes(x));

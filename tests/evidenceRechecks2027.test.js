@@ -5,7 +5,7 @@ import {readRechecks,recheckCoverage,recheckSummary} from "../scripts/evidence/r
 const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldCoverage(db);
 test("targeted rechecks append corroboration and unknowns without rewriting archived dispositions",()=>{
  const b=readRechecks(root),result=recheckCoverage(db,rows,b),s=recheckSummary(result);
- expect(s).toEqual({observations:119,retrieved:109,slots:540,corroboratedSelected:483,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:6,productionChanged:false});
+ expect(s).toEqual({observations:150,retrieved:138,slots:560,corroboratedSelected:496,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:13,productionChanged:false});
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="admission").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="hours"&&r.date!=="2027-01-10").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.observations.find(o=>o.id.endsWith(":old")).outcome).toBe("page-inaccessible-via-retrieval-tool");
@@ -35,6 +35,13 @@ test("targeted rechecks append corroboration and unknowns without rewriting arch
  expect(result.slots.filter(r=>r.productionId==="motorsportExpoCarCulture").every(r=>r.rechecks.length===2)).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="hydeParkWinterWonderland").every(r=>r.rechecks.every(c=>c.normalizedValue.exactJanuaryTariff===null))).toBe(true);
  expect(result.observations.filter(o=>o.id.startsWith("recheck:peckham-salvage-yard:")&&o.outcome==="page-inaccessible-via-retrieval-tool")).toHaveLength(2);
+ const normal=result.slots.filter(r=>r.kind==="normal-rule");
+ expect(normal).toHaveLength(20);
+ expect(normal.every(r=>r.date===null)).toBe(true);
+ expect(normal.filter(r=>r.rechecks.some(c=>c.status==="conflicting-selected-review"))).toHaveLength(7);
+ const invalidNormal=JSON.parse(JSON.stringify(b));
+ invalidNormal.flatMap(x=>x.claims).find(c=>c.scope.kind==="normal-series").scope.dates=["2027-01-02"];
+ expect(()=>recheckCoverage(db,rows,invalidNormal)).toThrow("Invalid decision link");
  const mcm=result.slots.filter(r=>r.productionId==="mcmLondonComicCon");
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="corroborates-selected")).map(r=>r.date).sort()).toEqual(["2027-05-28","2027-05-29","2027-05-30"]);
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date).sort()).toEqual(["2027-10-22","2027-10-23","2027-10-24"]);

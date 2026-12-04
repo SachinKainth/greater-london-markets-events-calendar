@@ -20,20 +20,21 @@ export function recheckCoverage(db,rows,batches){
    if(claims.has(c.id))fail("Duplicate recheck claim "+c.id);
    claims.add(c.id);
    const d=decisions.get(c.historicalDecisionId);
-   if(!d||d.productionId!==c.productionId||d.candidateKey!==c.candidateKey||d.field!==c.field||c.scope.year!==2027||!Array.isArray(c.scope.dates)||!c.scope.dates.length)fail("Invalid decision link "+c.id);
+   const normal=c.scope.kind==="normal-series";
+   if(!d||d.productionId!==c.productionId||d.candidateKey!==c.candidateKey||d.field!==c.field||c.scope.year!==2027||(normal?(d.scope.kind!=="normal-series"||c.scope.dates!==undefined||c.scope.weekdays!==undefined||d.scope.weekdays!==undefined):c.scope.kind!=="date-set"||!Array.isArray(c.scope.dates)||!c.scope.dates.length))fail("Invalid decision link "+c.id);
    if(!["corroborates-selected","still-unknown","new-evidence-review","conflicting-selected-review"].includes(c.status))fail("Invalid recheck status "+c.id);
    const exactValue=JSON.stringify(c.normalizedValue)===JSON.stringify(d.selectedValue);
-   const scopedDateValue=c.field==="dates"&&Array.isArray(d.selectedValue)&&Array.isArray(c.normalizedValue)&&JSON.stringify([...c.normalizedValue].sort())===JSON.stringify([...c.scope.dates].sort())&&c.normalizedValue.every(date=>d.selectedValue.includes(date));
+   const scopedDateValue=!normal&&c.field==="dates"&&Array.isArray(d.selectedValue)&&Array.isArray(c.normalizedValue)&&JSON.stringify([...c.normalizedValue].sort())===JSON.stringify([...c.scope.dates].sort())&&c.normalizedValue.every(date=>d.selectedValue.includes(date));
    if(c.status==="corroborates-selected"&&(d.status!=="selected"||(!exactValue&&!scopedDateValue)))fail("Selected value differs "+c.id);
    if(c.status==="still-unknown"&&(d.status!=="unknown"||c.normalizedValue!==null))fail("Unknown disposition differs "+c.id);
    if(c.status==="new-evidence-review"&&(d.status!=="unknown"||c.normalizedValue==null||!c.note))fail("New evidence must link an unknown historical decision and supply a proposed value "+c.id);
    if(c.status==="conflicting-selected-review"&&(d.status!=="selected"||c.normalizedValue==null||exactValue||scopedDateValue||!c.note))fail("Conflict review must supply a differing selected value "+c.id);
    if(!c.observationIds.length||!c.observationIds.every(id=>observations.get(id)?.outcome==="retrieved-page-text"))fail("Missing retrieved evidence "+c.id);
-   for(const date of c.scope.dates){
-    const row=rows.find(r=>r.kind==="occurrence"&&r.productionId===c.productionId&&r.date===date&&r.field===c.field&&r.decisionIds.includes(d.id));
+   for(const date of normal?[null]:c.scope.dates){
+    const row=rows.find(r=>r.kind===(normal?"normal-rule":"occurrence")&&r.productionId===c.productionId&&r.date===date&&r.field===c.field&&r.decisionIds.includes(d.id));
     if(!row)fail("Recheck outside decision scope "+c.id+" "+date);
     const key=JSON.stringify([row.productionId,row.date,row.field]);
-    if(!slots.has(key))slots.set(key,{productionId:row.productionId,date,field:row.field,historicalStatus:row.status,historicalReviewReasons:row.reviewReasons,rechecks:[]});
+    if(!slots.has(key))slots.set(key,{kind:row.kind,productionId:row.productionId,date,field:row.field,historicalStatus:row.status,historicalReviewReasons:row.reviewReasons,rechecks:[]});
     slots.get(key).rechecks.push({claimId:c.id,status:c.status,normalizedValue:c.normalizedValue,observationIds:c.observationIds,note:c.note});
    }
   }
