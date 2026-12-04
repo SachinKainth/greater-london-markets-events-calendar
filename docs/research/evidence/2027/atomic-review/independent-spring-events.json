@@ -1,0 +1,1090 @@
+{
+  "schemaVersion": 1,
+  "batch": "independent-spring-events",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, session scope, prior dates, access gaps and source conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "crownGreyhoundWeddingFair",
+      "candidateKey": "crown-greyhound-wedding-fair",
+      "rawValue": {
+        "location": "73 Dulwich Village, London SE21 7BJ",
+        "sessions": [
+          [
+            "2027-03-21",
+            "11:00–14:00"
+          ]
+        ],
+        "note": "Organiser ticket listing confirms date, duration and postcode; free goody bag not proof of free entry. Tariff not established."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "73 Dulwich Village, London SE21 7BJ",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-21"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–14:00",
+          "scope": "2027-03-21; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "benefit",
+          "value": "Free goody bag",
+          "scope": "visitor gift",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not proof of free entry."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor tariff",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/diy-art-market-valentines-edition-tickets-1997326648773",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "diyArtMarketPeckham",
+      "candidateKey": "diy-art-market-peckham",
+      "rawValue": {
+        "location": "Unit 8, 133 Copeland Road, Copeland Park, Peckham SE15 3SN",
+        "sessions": [
+          [
+            "2027-02-13",
+            "11:00–17:00"
+          ]
+        ],
+        "note": "Organiser confirms £2 admission, card accepted, dog friendly. Distinct from Independent Ceramics Market on 14 February."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Unit 8, 133 Copeland Road, Copeland Park, Peckham SE15 3SN",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-13"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-02-13; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "admission",
+          "value": "£2",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-5",
+          "field": "payment",
+          "value": "Card accepted",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-6",
+          "field": "eligibility",
+          "value": "Dog friendly",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/1/facts#atomic-7",
+          "field": "identity",
+          "value": "Distinct from Independent Ceramics Market on 14 February",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "groundworkFlowerMarket",
+      "candidateKey": "groundwork-flower",
+      "rawValue": {
+        "location": "Dray Walk Gallery, Truman Brewery, Brick Lane, London E1 6QL",
+        "sessions": [
+          [
+            "2027-02-13",
+            "11:00–17:00"
+          ],
+          [
+            "2027-02-14",
+            "10:00–16:00"
+          ]
+        ],
+        "note": "Organiser explicitly gives different daily hours, free admission and dog friendly."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Dray Walk Gallery, Truman Brewery, Brick Lane, London E1 6QL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-13",
+            "2027-02-14"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "2027-02-13; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "2027-02-14; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/2/facts#atomic-6",
+          "field": "eligibility",
+          "value": "Dog friendly",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://schoolsshow.co.uk/tickets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "independentSchoolsShowSpring",
+      "candidateKey": "independent-schools-show-spring",
+      "rawValue": {
+        "location": "RHS Lindley Hall, London SW1",
+        "sessions": [
+          [
+            "2027-03-04",
+            "09:15–15:30 (ticket schedule; homepage lists 10:00 opening)"
+          ]
+        ],
+        "note": "Ticket page gives 09:15–15:30; homepage 10:00–15:30. Prefer ticket-specific schedule and explicitly flag conflict; confirm with organiser before travel. No blanket free price inferred solely from page title."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "RHS Lindley Hall, London SW1",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-04"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "09:15–15:30 (ticket schedule; homepage lists 10:00 opening)",
+          "scope": "2027-03-04; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-4",
+          "field": "hours",
+          "value": "09:15–15:30",
+          "scope": "ticket schedule",
+          "disposition": "conflict",
+          "rationale": "Homepage lists 10:00 opening; ticket-specific schedule preferred in archived decision."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/3/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "No blanket free price inferred from title."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "loanhoodNewhamClothesSwap",
+      "candidateKey": "loanhood-newham",
+      "rawValue": {
+        "location": "East Ham Library, 328 Barking Road, London E6 2RT",
+        "sessions": [
+          [
+            "2027-03-13",
+            "11:30–15:30 (drop-off from 11:30; swap from 12:00)"
+          ]
+        ],
+        "note": "Bring up to five clean items; final drop 15:00, swap ends 15:30. Free repair workshop distinct from overall admission. Original clean URL inaccessible; query-string listing retrieved."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "East Ham Library, 328 Barking Road, London E6 2RT",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-13"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "11:30–15:30 (drop-off from 11:30; swap from 12:00)",
+          "scope": "2027-03-13; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "hours",
+          "value": "11:30",
+          "scope": "drop-off start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-5",
+          "field": "hours",
+          "value": "12:00",
+          "scope": "swap start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-6",
+          "field": "hours",
+          "value": "15:00",
+          "scope": "last drop-off",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-7",
+          "field": "hours",
+          "value": "15:30",
+          "scope": "swap end",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-8",
+          "field": "requirements",
+          "value": "Up to five clean items",
+          "scope": "participant",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-9",
+          "field": "admission",
+          "value": "Free",
+          "scope": "repair workshop only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-10",
+          "field": "admission",
+          "value": null,
+          "scope": "overall swap",
+          "disposition": "unresolved",
+          "rationale": "Free workshop not proof of overall admission."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/4/facts#atomic-11",
+          "field": "source-access",
+          "value": "Original clean URL inaccessible; query-string listing retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594?aff=ebdssbdestsearch",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "venue28WeddingFair",
+      "candidateKey": "venue28-wedding-fair",
+      "rawValue": {
+        "location": "Venue 28, 28 Beckenham Road, Beckenham BR3 4LS",
+        "sessions": [
+          [
+            "2027-03-14",
+            "11:00–14:00"
+          ]
+        ],
+        "note": "Organiser ticket listing explicitly states free entry. Original clean URL inaccessible; query-string listing retrieved."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Venue 28, 28 Beckenham Road, Beckenham BR3 4LS",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-14"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–14:00",
+          "scope": "2027-03-14; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "admission",
+          "value": "Free entry",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/5/facts#atomic-5",
+          "field": "source-access",
+          "value": "Original clean URL inaccessible; query-string listing retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.tudorbarneltham.com/viewings",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "tudorBarnWeddingShowcase",
+      "candidateKey": "tudor-barn-eltham-showcase",
+      "rawValue": {
+        "location": "Tudor Barn Eltham, London",
+        "sessions": [
+          [
+            "2027-02-24",
+            "18:00–21:00"
+          ]
+        ],
+        "note": "Venue directly confirms date, time and public booking link. Individual private viewings separate. Admission price not established."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "Tudor Barn Eltham, London",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-24"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "hours",
+          "value": "18:00–21:00",
+          "scope": "2027-02-24; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "ticketing",
+          "value": "Public booking link",
+          "scope": "venue listing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "identity",
+          "value": "Individual private viewings separate",
+          "scope": "event scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/6/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313?aff=ebdssbdestsearch",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wineTribeAfricanWineExhibition",
+      "candidateKey": "wine-tribe-africa-centre",
+      "rawValue": {
+        "location": "The Africa Centre, 66 Great Suffolk Street, London SE1 0BL",
+        "sessions": [
+          [
+            "2027-03-27",
+            "12:00–18:00"
+          ]
+        ],
+        "note": "Organiser confirms exhibition window; VIP tasting/panel within it. Separate Hall Party listing not merged into exhibition hours; price unknown. Original clean URL inaccessible; query-string listing retrieved."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "The Africa Centre, 66 Great Suffolk Street, London SE1 0BL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-27"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "2027-03-27; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "programme",
+          "value": "VIP tasting/panel within exhibition window",
+          "scope": "session scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-5",
+          "field": "identity",
+          "value": "Separate Hall Party not merged",
+          "scope": "event scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Price unknown."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/7/facts#atomic-7",
+          "field": "source-access",
+          "value": "Original clean URL inaccessible; query-string listing retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.parchedevent.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "parched",
+      "candidateKey": "parched",
+      "rawValue": {
+        "location": "Mare Street Market, King's Cross, London",
+        "sessions": [
+          [
+            "2027-09-29",
+            "18:00–20:30 (consumer session)"
+          ]
+        ],
+        "note": "Organiser clearly separates consumer ticket hours from trade/press registration. Public tariff not established."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "Mare Street Market, King's Cross, London",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-09-29"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": "18:00–20:30 (consumer session)",
+          "scope": "2027-09-29; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "eligibility",
+          "value": "Consumer session distinct from trade/press registration",
+          "scope": "access scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/8/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "public tariff",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://schoolsshow.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "independentSchoolsShowSpring",
+      "candidateKey": "independent-schools-show-spring",
+      "rawValue": "Homepage explicitly 4 March 2027, RHS Lindley Hall, 10:00–15:30; conflicts with ticket page 09:15.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-03-04",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "venue",
+          "value": "RHS Lindley Hall",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–15:30",
+          "scope": "homepage",
+          "disposition": "conflict",
+          "rationale": "Ticket page gives 09:15 opening."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://schoolsshow.co.uk/iss-spring-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "independentSchoolsShowSpring",
+      "candidateKey": "independent-schools-show-spring",
+      "rawValue": "Dedicated spring page confirms date and venue. Indexed version gave 09:15–15:30; current ticket page confirms this.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "source-context",
+          "value": "Dedicated spring page confirms date and venue",
+          "scope": "corroboration; details not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "09:15–15:30",
+          "scope": "indexed version and current ticket page",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/independent-schools-show-spring-2027-tickets-1991777179160",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "independentSchoolsShowSpring",
+      "candidateKey": "independent-schools-show-spring",
+      "rawValue": "Direct URL inaccessible; search-indexed organiser listing corroborates 09:15–15:30.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "source-access",
+          "value": "Direct URL inaccessible",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": "09:15–15:30",
+          "scope": "indexed organiser listing only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "loanhoodNewhamClothesSwap",
+      "candidateKey": "loanhood-newham",
+      "rawValue": "Original URL inaccessible via retrieval; alternate query-string URL retrieved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "source-access",
+          "value": "Original URL inaccessible; alternate query-string URL retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "venue28WeddingFair",
+      "candidateKey": "venue28-wedding-fair",
+      "rawValue": "Original URL inaccessible; alternate query-string URL retrieved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "source-access",
+          "value": "Original URL inaccessible; alternate query-string URL retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "wineTribeAfricanWineExhibition",
+      "candidateKey": "wine-tribe-africa-centre",
+      "rawValue": "Original URL inaccessible; alternate query-string URL retrieved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "source-access",
+          "value": "Original URL inaccessible; alternate query-string URL retrieved",
+          "scope": "archived retrieval outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "tudorBarnWeddingShowcase",
+      "candidateKey": "tudor-barn-eltham-showcase",
+      "rawValue": "Venue-linked ticket destination is a venue listing, not a date-specific ticket page; date/time from venue.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "source-context",
+          "value": "Ticket destination is venue listing, not date-specific ticket page",
+          "scope": "source scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "source-context",
+          "value": "Date/time from venue",
+          "scope": "evidence relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/16/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://whatsgoingon.london/events/s/d6ed05e0",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "loanhoodNewhamClothesSwap",
+      "candidateKey": "loanhood-newham",
+      "rawValue": "East Ham Library, 13 March 11:30; corroborates organiser.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/16/facts#atomic-1",
+          "field": "venue",
+          "value": "East Ham Library",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/16/facts#atomic-2",
+          "field": "dates",
+          "value": "13 March",
+          "scope": "corroboration",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/16/facts#atomic-3",
+          "field": "hours",
+          "value": "11:30",
+          "scope": "start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-independent-spring-events-2026-12-03.json#/observations/17/facts",
+      "observationId": "observation:2027-independent-spring-events-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-independent-spring-events-2026-12-03.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://afroko.co.uk/listing/events/london/wine-tribe-festival-african-wine-exhibition-london-2027-03-27/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "wineTribeAfricanWineExhibition",
+      "candidateKey": "wine-tribe-africa-centre",
+      "rawValue": "27 March 12–18 at The Africa Centre; corroborates organiser listing.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/17/facts#atomic-1",
+          "field": "dates",
+          "value": "27 March",
+          "scope": "corroboration",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/17/facts#atomic-2",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-independent-spring-events-2026-12-03.json#/observations/17/facts#atomic-3",
+          "field": "venue",
+          "value": "The Africa Centre",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
