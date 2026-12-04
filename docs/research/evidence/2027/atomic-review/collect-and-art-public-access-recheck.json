@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "batch": "collect-and-art-public-access-recheck",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; preserve source-specific conflicts, old editions, held candidates and uncertainty. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Somerset House; 26–28 February 2027, previews 24–25 February. Application and exhibitor fees are not visitor tariffs.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Somerset House",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-26",
+            "2027-02-27",
+            "2027-02-28"
+          ],
+          "scope": "public",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-02-24",
+            "2027-02-25"
+          ],
+          "scope": "preview",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": "Application and exhibitor fees",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor tariff."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct open failed; indexed snippets retrieved in two queries",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Tickets for Collect 2027 coming soon; Friday 26 February 11:00–20:00, Saturday 27 February 11:00–18:00, Sunday 28 February 11:00–17:00. No price established. Hours indexed only.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "hours",
+          "value": {
+            "2027-02-26": "11:00–20:00",
+            "2027-02-27": "11:00–18:00",
+            "2027-02-28": "11:00–17:00"
+          },
+          "scope": "indexed public hours",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "availability",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Tickets coming soon."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No visitor price established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://europeancraftsalliance.org/collect-2027-call-for-exhibitors/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Somerset House 26–28 February, preview days 24–25 February.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Somerset House",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-26",
+            "2027-02-27",
+            "2027-02-28"
+          ],
+          "scope": "public",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-02-24",
+            "2027-02-25"
+          ],
+          "scope": "preview",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.thefestivalcalendar.co.uk/festivals/collect-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Public opening 26–28 February; previews 24–25 February.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-26",
+            "2027-02-27",
+            "2027-02-28"
+          ],
+          "scope": "public",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-24",
+            "2027-02-25"
+          ],
+          "scope": "preview",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://archup.net/event/collect-2027/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Public hours match all three indexed organiser times.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "hours",
+          "value": "Matches all three indexed organiser times",
+          "scope": "corroboration",
+          "disposition": "historical-only",
+          "rationale": "No numeric hours in this record; do not manufacture values."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Header 11–14 March 2027, Truman Brewery. Venue details coming soon. Footer is October 2026 opening night and public dates; cannot transfer to March.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-11",
+            "2027-03-12",
+            "2027-03-13",
+            "2027-03-14"
+          ],
+          "scope": "headline envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "venue",
+          "value": "Truman Brewery",
+          "scope": "headline",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Detailed venue coming soon."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "hours",
+          "value": "October 2026 opening night and public dates",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition not transferable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.theotherartfair.com/london/visiting/visiting-info/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Visitor page explicitly headed 8–11 October 2026; no March 2027 access split.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "8–11 October 2026",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "March 2027 public split absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct retrieved",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; VIP party announced without timing. Intro incorrectly references 2026, but key dates and venue caption explicitly 2027. Public access day split not established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15"
+          ],
+          "scope": "show envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Shoreditch Tab Centre, 3 Godfrey Place",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "VIP party",
+          "disposition": "unresolved",
+          "rationale": "VIP party timing absent."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "dates",
+          "value": "Intro 2026 vs key dates 2027",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Year-specific heading and venue caption control."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/7/facts#atomic-5",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Public access day split not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.futureicons.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "2027 fifth edition headline mixed with 2026 15–21 May public timetable; do not transfer prior timetable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "2027 fifth edition headline vs 2026 15–21 May timetable",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Do not transfer earlier timetable."
+        },
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "2026 public timetable",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-collect-and-art-public-access-recheck-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct PDF retrieval failed; not inspected",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "No additional claims from pack.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-collect-and-art-public-access-recheck-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "metadata",
+          "value": "No additional claims from pack",
+          "scope": "retrieval",
+          "disposition": "historical-only",
+          "rationale": "No factual assertion extracted."
+        }
+      ]
+    }
+  ]
+}
