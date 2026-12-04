@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "current-conflict-editorial-review-2026-12-04",
+  "reviewedOn": "2026-12-04",
+  "purpose": "Editorial disposition of current disagreements using existing recorded observations; not new retrieval or production change.",
+  "observations": [],
+  "claims": [],
+  "currentConflictReviews": [
+    {
+      "id": "current-conflict-review:mcmLondonComicCon:dates:2026-12-04",
+      "productionId": "mcmLondonComicCon",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-10-22",
+          "2027-10-23",
+          "2027-10-24"
+        ]
+      },
+      "historicalDecisionId": "decision:mcm-comic-con:dates:v1",
+      "conflictingClaimId": "recheck-claim:mcm-comic-con:2026-12-04:october",
+      "observationIds": [
+        "recheck:mcm-comic-con:2026-12-04:global",
+        "recheck:mcm-comic-con:2026-12-04:faq"
+      ],
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/6/facts#atomic-2"
+      ],
+      "disposition": "hold-unresolved",
+      "rationale": "Two official pages disagree on 22–24 versus 24–26 October. Neither provides a conclusive supersession; retain both date sets, and do not add 25–26 October.",
+      "followUp": "Obtain a dated event-specific organiser announcement or ticket listing confirming the October edition.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:ceramicArtLondon:hours:2026-12-04",
+      "productionId": "ceramicArtLondon",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-06"
+        ]
+      },
+      "historicalDecisionId": "decision:ceramicArtLondon:archive-hours-preview:v1",
+      "conflictingClaimId": "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-preview",
+      "observationIds": [
+        "recheck:ceramic-art-london:2026-12-04:organiser",
+        "recheck:ceramic-art-london:2026-12-04:venue"
+      ],
+      "factIds": [
+        "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/0/facts#atomic-10",
+        "claim:2027-spring-arts-crafts-fairs-2026-12-02.json#/observations/9/facts#atomic-4"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer the organiser's dedicated private-view schedule 18:00–21:00 over the venue's 06:00 start; the latter may be an AM/PM error, not a proven typo.",
+      "followUp": "Check the dated preview ticket before treating the start as final.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:giantLondonFlea:hours:2026-12-04",
+      "productionId": "giantLondonFlea",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-03"
+        ]
+      },
+      "historicalDecisionId": "decision:giant-london-flea:jan-hours:v1",
+      "conflictingClaimId": "recheck-claim:giant-london-flea:2026-12-04:giant-london-flea:jan-hours",
+      "observationIds": [
+        "recheck:giant-london-flea:2026-12-04:jan",
+        "recheck:giant-london-flea:2026-12-04:home"
+      ],
+      "factIds": [
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/6/facts#atomic-1"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer the 3 January edition-specific organiser ticket 10:00–17:00 over the general calendar's 10:00–05:00. No overnight opening inferred.",
+      "followUp": "Recheck the ticket and organiser calendar before the January edition; March hold unaffected.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:londonConcours:hours:2026-12-04",
+      "productionId": "londonConcours",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-10"
+        ]
+      },
+      "historicalDecisionId": "decision:london-concours:2027-06-10-hours:v1",
+      "conflictingClaimId": "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-10-hours",
+      "observationIds": [
+        "recheck:london-concours:2026-12-04:hours",
+        "recheck:london-concours:2026-12-04:tickets"
+      ],
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/8/facts#atomic-3"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer day-specific opening-times page: Thursday 11:00–19:30 rather than generic ticket copy ending 20:00.",
+      "followUp": "Confirm final Thursday closing against edition-specific visitor information.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:kensingtonAntiques:hours:2026-12-04",
+      "productionId": "kensingtonAntiques",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-30"
+        ]
+      },
+      "historicalDecisionId": "decision:kensingtonAntiques:baseline-hours:v1",
+      "conflictingClaimId": "recheck-claim:final-dated:2026-12-04:kensingtonAntiques:baseline-hours",
+      "observationIds": [
+        "recheck:final-dated:kensingtonAntiques:2026-12-04:ticket",
+        "recheck:final-dated:kensingtonAntiques:2026-12-04:home"
+      ],
+      "factIds": [
+        "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-7"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer dated 30 May ticket: public 10:00–15:00, early entry 09:00; homepage FAQ gives 10:30–15:30 and early 09:30.",
+      "followUp": "Check the ticket and FAQ again before the May edition.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:listedPropertyShow:hours:2026-12-04",
+      "productionId": "listedPropertyShow",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-06"
+        ]
+      },
+      "historicalDecisionId": "decision:listedPropertyShow:archive-hours-sat:v1",
+      "conflictingClaimId": "recheck-claim:final-dated:2026-12-04:listedPropertyShow:archive-hours-sat",
+      "observationIds": [
+        "recheck:final-dated:listedPropertyShow:2026-12-04:organiser",
+        "recheck:final-dated:listedPropertyShow:2026-12-04:venue"
+      ],
+      "factIds": [
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-6",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-6",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-4",
+        "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-6"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer organiser's explicit 2027 Saturday schedule 09:00–16:00 over venue's 17:00 close. Friday agrees and remains outside this decision.",
+      "followUp": "Recheck final Saturday visitor timetable.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:barkingMarket:recurrence:2026-12-04",
+      "productionId": "barkingMarket",
+      "field": "recurrence",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:barkingMarket:recurrence:v2",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:barkingMarket:recurrence:v2",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:barking-nmtf",
+        "recheck:normal-market-rules:2026-12-04:barking-redbridge"
+      ],
+      "factIds": [
+        "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/5/observation#atomic-1",
+        "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/17/facts#atomic-1",
+        "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/16/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/30/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/31/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/1/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/2/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/3/facts#atomic-2"
+      ],
+      "disposition": "hold-unresolved",
+      "rationale": "Trade federation and directory disagree on Wednesday trading; the direct operator page was not retrieved. Do not add Wednesday from the six-day directory alone.",
+      "followUp": "Obtain operator or responsible council market-day confirmation; keep Wednesday and postcode questions distinct.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:brixtonVillageMarketRow:hours:2026-12-04",
+      "productionId": "brixtonVillageMarketRow",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:brixtonVillageMarketRow:hours:v2",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:brixtonVillageMarketRow:hours:v2",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:brixton-operator",
+        "recheck:normal-market-rules:2026-12-04:brixton-traders"
+      ],
+      "factIds": [
+        "claim:2027-brixton-midnight-and-programme-triggers-2026-12-03.json#/observations/1/observation#atomic-2",
+        "claim:2027-loanhood-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-2",
+        "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22/facts#atomic-2",
+        "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/24/facts#atomic-2",
+        "claim:2027-seven-sisters-holiday-recheck-2026-12-03.json#/observations/5/facts#atomic-3",
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/28/facts#atomic-3",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/6/facts#atomic-3"
+      ],
+      "disposition": "hold-unresolved",
+      "rationale": "Operator states midnight Tuesday–Sunday; trader site says 23:30. Individual shop hours vary; midnight handling and arcade-specific scope need confirmation.",
+      "followUp": "Confirm closing for each arcade and represent midnight as next-day closing without changing the archived value.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:elephantPassageLatinAmericanMarket:hours:2026-12-04",
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:elephant-passage:hours:v2",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:elephant-passage:hours:v2",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:elephant-council"
+      ],
+      "factIds": [
+        "claim:2027-normal-schedule-pilot-evidence-2026-12-01.json#/sourceObservations/15/claims/generatedListings#atomic-1",
+        "claim:2027-normal-schedule-pilot-evidence-2026-12-01.json#/sourceObservations/15/note#atomic-1",
+        "claim:2027-vintage-collectors-evidence-2026-12-01.json#/sourceObservations/18/claims/generatedListingHours#atomic-1",
+        "claim:2027-vintage-collectors-evidence-2026-12-01.json#/sourceObservations/18/note#atomic-2"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer council narrative normal Saturday 10:00–16:00 over generated listings 09:55–15:55 for the standing rule only; unrelated 5K hours excluded.",
+      "followUp": "Recheck dated market listings if publishing individual opening times.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:maltbyStreetMarket:hours:2026-12-04",
+      "productionId": "maltbyStreetMarket",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:maltbyStreetMarket:hours:v2",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:maltbyStreetMarket:hours:v2",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:maltby-home",
+        "recheck:normal-market-rules:2026-12-04:maltby-welcome",
+        "recheck:normal-market-rules:2026-12-04:maltby-council"
+      ],
+      "factIds": [
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts#atomic-1",
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts#atomic-1",
+        "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/1/facts#atomic-1",
+        "claim:2027-maltby-and-parallel-rechecks-2026-12-03.json#/observations/2/facts#atomic-1",
+        "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/14/facts#atomic-1"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Keep the approximate Saturday 10:30–17:00 selected from homepage announcing January reopening; welcome page says 10:00–17:00 and older council 09:00–16:00. Sunday 11:00–16:00 agrees.",
+      "followUp": "Seek current operator clarification on exact Saturday opening; seasonal Friday exceptions separate.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:southWoodfordMarket:hours:2026-12-04",
+      "productionId": "southWoodfordMarket",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:south-woodford:hours:v1",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:south-woodford:hours:v1",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:south-organiser",
+        "recheck:normal-market-rules:2026-12-04:south-society"
+      ],
+      "factIds": [
+        "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-2"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer operator's normal third-Sunday 10:00–16:00 as approximate over community society 11:00–16:00; December special edition excluded.",
+      "followUp": "Confirm exact public opening with the operator for a dated edition.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:stepneyCityFarmFarmersMarket:hours:2026-12-04",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:stepney-farm:hours:v2",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:stepney-farm:hours:v2",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:stepney-farm",
+        "recheck:normal-market-rules:2026-12-04:stepney-organiser"
+      ],
+      "factIds": [
+        "claim:2027-council-community-market-batch-2026-12-02.json#/observations/18/facts#atomic-2",
+        "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/2/facts#atomic-1"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer market operator's Saturday 10:00–15:00 over host farm's 10:00–16:00 for the market-specific visitor schedule; both remain recorded.",
+      "followUp": "Ask market operator/host to reconcile final trading hour.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    },
+    {
+      "id": "current-conflict-review:walthamstowSaturdaySocial:hours:2026-12-04",
+      "productionId": "walthamstowSaturdaySocial",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "normal-series"
+      },
+      "historicalDecisionId": "decision:walthamstow-saturday-social:hours:v1",
+      "conflictingClaimId": "recheck-claim:normal-market-rules:2026-12-04:walthamstow-saturday-social:hours:v1",
+      "observationIds": [
+        "recheck:normal-market-rules:2026-12-04:waltham-home",
+        "recheck:normal-market-rules:2026-12-04:waltham-trader"
+      ],
+      "factIds": [
+        "claim:2027-monthly-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-2"
+      ],
+      "disposition": "retain-selected-provisional",
+      "rationale": "Prefer public-facing visitor 11:00–17:00 over trader page's 11:00–18:00, which may describe a different audience.",
+      "followUp": "Confirm public versus trader closing time before presenting exact hours as definitive.",
+      "certainty": "disputed",
+      "publicationAction": "none"
+    }
+  ]
+}
