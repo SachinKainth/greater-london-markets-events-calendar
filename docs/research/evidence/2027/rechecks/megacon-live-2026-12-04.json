@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "megacon-live-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review; historical and production records unchanged.",
+  "observations": [
+    {
+      "id": "recheck:megacon-live:2026-12-04:tickets",
+      "sourceId": "source:https://megaconlive.com/london/tickets/",
+      "url": "https://megaconlive.com/london/tickets/",
+      "publisher": "MegaCon Live",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 52–65,68–107",
+      "facts": "23–24 Jan 2027 ExCeL London. Early hours Sat 09–18, Sun 10–17; standard from 11 both days. Standard Sat £25, Sun £24; early £30/£27; weekend £50, fees included. Free-child wording includes age 10, but paid ticket conditions also specify age 10+, so exact age-ten eligibility conflicting."
+    },
+    {
+      "id": "recheck:megacon-live:2026-12-04:venue",
+      "sourceId": "source:https://www.excel.london/contact-us",
+      "url": "https://www.excel.london/contact-us",
+      "publisher": "ExCeL London",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 66–75",
+      "facts": "Venue address One Western Gateway, Royal Victoria Dock, London E16 1XL; not event tariff evidence."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:megacon-live:2026-12-04:megacon-live:dates",
+      "productionId": "megaConLiveLondon",
+      "candidateKey": "megacon-live",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "historicalDecisionId": "decision:megacon-live:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-23",
+        "2027-01-24"
+      ],
+      "observationIds": [
+        "recheck:megacon-live:2026-12-04:tickets"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:megacon-live:2026-12-04:megacon-live:venue",
+      "productionId": "megaConLiveLondon",
+      "candidateKey": "megacon-live",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "historicalDecisionId": "decision:megacon-live:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "observationIds": [
+        "recheck:megacon-live:2026-12-04:tickets",
+        "recheck:megacon-live:2026-12-04:venue"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:megacon-live:2026-12-04:megacon-live:2027-01-23-hours",
+      "productionId": "megaConLiveLondon",
+      "candidateKey": "megacon-live",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23"
+        ]
+      },
+      "historicalDecisionId": "decision:megacon-live:2027-01-23-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "09:00",
+        "closes": "18:00",
+        "standardFrom": "11:00"
+      },
+      "observationIds": [
+        "recheck:megacon-live:2026-12-04:tickets"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:megacon-live:2026-12-04:megacon-live:2027-01-24-hours",
+      "productionId": "megaConLiveLondon",
+      "candidateKey": "megacon-live",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-24"
+        ]
+      },
+      "historicalDecisionId": "decision:megacon-live:2027-01-24-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00",
+        "standardFrom": "11:00"
+      },
+      "observationIds": [
+        "recheck:megacon-live:2026-12-04:tickets"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:megacon-live:2026-12-04:megacon-live:admission",
+      "productionId": "megaConLiveLondon",
+      "candidateKey": "megacon-live",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-23",
+          "2027-01-24"
+        ]
+      },
+      "historicalDecisionId": "decision:megacon-live:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 25,
+            "date": "2027-01-23",
+            "label": "standard"
+          },
+          {
+            "amount": 24,
+            "date": "2027-01-24",
+            "label": "standard"
+          },
+          {
+            "amount": 30,
+            "date": "2027-01-23",
+            "label": "early"
+          },
+          {
+            "amount": 27,
+            "date": "2027-01-24",
+            "label": "early"
+          },
+          {
+            "amount": 50,
+            "label": "weekend"
+          }
+        ],
+        "feesIncluded": true,
+        "ageTenEligibility": "conflicting"
+      },
+      "observationIds": [
+        "recheck:megacon-live:2026-12-04:tickets"
+      ],
+      "note": "Adult/standard tariff corroborated; contradictory age-ten eligibility remains unresolved and held."
+    }
+  ]
+}
