@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "peckham-salvage-yard-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; preserve scope and unresolved terms.",
+  "observations": [
+    {
+      "id": "recheck:peckham-salvage-yard:2026-12-04:calendar",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 97–119,201–225,409–420",
+      "facts": "Organiser calendar lists Peckham Salvage Yard 16–17 January, 11 April and 24 October 2027. Big South London Flea separately listed 16 January and 10 April. The extra January day requires identity/edition review."
+    },
+    {
+      "id": "recheck:peckham-salvage-yard:2026-12-04:jan",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+      "publisher": "Hackney Flea Market / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "event title",
+      "facts": "17 January 2027, 10:00–17:00."
+    },
+    {
+      "id": "recheck:peckham-salvage-yard:2026-12-04:apr",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005535866765?aff=oddtdtcreator",
+      "publisher": "Hackney Flea Market / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Direct retrieval failed."
+    },
+    {
+      "id": "recheck:peckham-salvage-yard:2026-12-04:oct",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752?aff=oddtdtcreator",
+      "publisher": "Hackney Flea Market / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Direct retrieval failed."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:peckham-salvage-yard:2026-12-04:peckhamSalvageYard:archive-dates",
+      "productionId": "peckhamSalvageYard",
+      "candidateKey": "peckham-salvage-yard",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17",
+          "2027-04-11",
+          "2027-10-24"
+        ]
+      },
+      "historicalDecisionId": "decision:peckhamSalvageYard:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "observationIds": [
+        "recheck:peckham-salvage-yard:2026-12-04:calendar",
+        "recheck:peckham-salvage-yard:2026-12-04:jan"
+      ],
+      "note": "All three selected dates occur in current organiser calendar. January ticket confirms 17 January. Additional 16 January date is not added because overlapping Big South London Flea identity and edition need review; April/October ticket retrieval failed."
+    }
+  ]
+}
