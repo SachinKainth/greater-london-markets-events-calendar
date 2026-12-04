@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "fresh-art-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review. No production changes.",
+  "observations": [
+    {
+      "id": "recheck:fresh-art-fair:2026-12-04:event",
+      "sourceId": "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "url": "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "publisher": "Fresh Art Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 8–47",
+      "facts": "Public fair 29–31 Jan 2027, West Hall Alexandra Palace N22 7AY. 29 Jan 11–19, 30 Jan 11–18, 31 Jan 11–17. Separate private view 28 Jan. Adult tariff not published on organiser page; under 16 free, tickets valid for duration and re-entry."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:dates",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:venue",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:2027-01-29-hours",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:2027-01-29-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "19:00"
+      },
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:2027-01-30-hours",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:2027-01-30-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "18:00"
+      },
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:2027-01-31-hours",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:2027-01-31-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "17:00"
+      },
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:admission",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Adult tariff not established; under-16 concession recorded."
+    },
+    {
+      "id": "recheck-claim:fresh-art-fair:2026-12-04:fresh-art-fair:public",
+      "productionId": "freshArtFair",
+      "candidateKey": "fresh-art-fair",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-29",
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:fresh-art-fair:public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:fresh-art-fair:2026-12-04:event"
+      ],
+      "note": "Public dates only; private view not added."
+    }
+  ]
+}
