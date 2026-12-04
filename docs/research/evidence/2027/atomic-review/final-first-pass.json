@@ -1,0 +1,1192 @@
+{
+  "schemaVersion": 1,
+  "batch": "final-first-pass",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, session-specific hours, prices, parent programme scope, metadata, disagreements and unknowns. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/wow-london-festival/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wowLondonFestival",
+      "candidateKey": "wow-london-festival",
+      "rawValue": {
+        "location": "Southbank Centre, London SE1",
+        "sessions": [
+          {
+            "date": "2027-03-05",
+            "time": "Day pass from 10:00; individual sessions vary"
+          },
+          {
+            "date": "2027-03-06",
+            "time": "Day pass from 10:00; individual sessions vary"
+          },
+          {
+            "date": "2027-03-07",
+            "time": "Day pass from 10:00; individual sessions vary"
+          }
+        ],
+        "note": "All three public day passes explicitly listed at 10:00. Separate evening events, free and paid sessions; no festival-wide closing time or blanket admission tariff."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Southbank Centre, London SE1",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-05",
+            "2027-03-06",
+            "2027-03-07"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "Day pass from 10:00; individual sessions vary",
+          "scope": "2027-03-05; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": "Day pass from 10:00; individual sessions vary",
+          "scope": "2027-03-06; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "hours",
+          "value": "Day pass from 10:00; individual sessions vary",
+          "scope": "2027-03-07; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-6",
+          "field": "ticketing",
+          "value": "Public day passes",
+          "scope": "5–7 March",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-7",
+          "field": "programme",
+          "value": "Separate evening events",
+          "scope": "festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-8",
+          "field": "admission",
+          "value": "Mixed free and paid",
+          "scope": "individual sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-9",
+          "field": "hours",
+          "value": null,
+          "scope": "festival-wide closing",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/0/facts#atomic-10",
+          "field": "admission",
+          "value": null,
+          "scope": "blanket tariff",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/unlimited/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southbankUnlimited",
+      "candidateKey": "southbank-unlimited",
+      "rawValue": {
+        "location": "Southbank Centre, London SE1",
+        "sessions": [
+          {
+            "date": "2027-03-17",
+            "time": "Various sessions; check programme"
+          },
+          {
+            "date": "2027-03-18",
+            "time": "Various sessions; check programme"
+          },
+          {
+            "date": "2027-03-19",
+            "time": "Various sessions; check programme"
+          },
+          {
+            "date": "2027-03-20",
+            "time": "Various sessions; check programme"
+          },
+          {
+            "date": "2027-03-21",
+            "time": "Various sessions; check programme"
+          }
+        ],
+        "note": "Public workshops, exhibitions, screenings and performances corroborate every date, including 19–21 March Unlimited on Screen. Free and paid events vary; not a single continuous opening window."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Southbank Centre, London SE1",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-03-17",
+            "2027-03-18",
+            "2027-03-19",
+            "2027-03-20",
+            "2027-03-21"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "Various sessions; check programme",
+          "scope": "2027-03-17; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "hours",
+          "value": "Various sessions; check programme",
+          "scope": "2027-03-18; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-5",
+          "field": "hours",
+          "value": "Various sessions; check programme",
+          "scope": "2027-03-19; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-6",
+          "field": "hours",
+          "value": "Various sessions; check programme",
+          "scope": "2027-03-20; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-7",
+          "field": "hours",
+          "value": "Various sessions; check programme",
+          "scope": "2027-03-21; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-8",
+          "field": "programme",
+          "value": "Workshops, exhibitions, screenings and performances",
+          "scope": "public",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-9",
+          "field": "dates",
+          "value": "19–21 March",
+          "scope": "Unlimited on Screen",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-10",
+          "field": "admission",
+          "value": "Mixed free and paid",
+          "scope": "individual events",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/1/facts#atomic-11",
+          "field": "hours",
+          "value": null,
+          "scope": "continuous window",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://dulwichfestival.co.uk/artists-open-house/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": {
+        "location": "Participating studios and venues in Dulwich and surrounding areas, London",
+        "sessions": [
+          {
+            "date": "2027-05-08",
+            "time": "11:00–18:00"
+          },
+          {
+            "date": "2027-05-09",
+            "time": "11:00–18:00"
+          },
+          {
+            "date": "2027-05-15",
+            "time": "11:00–18:00"
+          },
+          {
+            "date": "2027-05-16",
+            "time": "11:00–18:00"
+          }
+        ],
+        "note": "Parent festival announced 7–16 May. Artists' Open House explicitly 8–9 and 15–16 May 11–18. Individual artists and other festival events not yet listed; integrate these four confirmed public dates only."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Participating studios and venues in Dulwich and surrounding areas, London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-08",
+            "2027-05-09",
+            "2027-05-15",
+            "2027-05-16"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-08; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-09; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-15; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-6",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "2027-05-16; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-7",
+          "field": "dates",
+          "value": "7–16 May",
+          "scope": "parent Dulwich Festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/2/facts#atomic-8",
+          "field": "programme",
+          "value": null,
+          "scope": "individual artists and other events",
+          "disposition": "unresolved",
+          "rationale": "Not yet listed; only four Open House dates integrated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.bfi.org.uk/bfi-festivals",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "bfi-flare",
+      "rawValue": {
+        "programmeDates": "17–28 March 2027",
+        "note": "Film festival period explicit; individual screenings/venues and public schedule not established in inspected page; no daily entries."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "dates",
+          "value": "17–28 March 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "programme",
+          "value": null,
+          "scope": "individual screenings and venues",
+          "disposition": "unresolved",
+          "rationale": "Not established; no daily entries."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.bfi.org.uk/london-film-festival/news/70th-bfi-london-film-festival-announces-lff-audience-award-winners",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "bfi-london-film-festival",
+      "rawValue": {
+        "programmeDates": "6–17 October 2027",
+        "note": "Dated 4 November 2026 announcement confirms 71st festival. Main festival index still lists 2026. Individual London screenings and venue/times not published; no daily entries."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "dates",
+          "value": "6–17 October 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "announcement-date",
+          "value": "4 November 2026",
+          "scope": "source metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "edition",
+          "value": "71st",
+          "scope": "2027 festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "page-edition",
+          "value": "2026",
+          "scope": "main index",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target edition."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/4/facts#atomic-5",
+          "field": "programme",
+          "value": null,
+          "scope": "individual screenings, venues and times",
+          "disposition": "unresolved",
+          "rationale": "Not published."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://londoncocktailweek.com/bars/search/?filter=0%2C0%2C0%2C0%2C1&search=",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "london-cocktail-week",
+      "rawValue": {
+        "programmeDates": "15–21 March 2027",
+        "note": "Festival dates confirmed twice in header; bar/event result area displays empty/loading template. No individual 2027 venues, hours or access terms verified; not seven all-day listings."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "dates",
+          "value": "15–21 March 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "source-status",
+          "value": "Empty/loading bar/event template",
+          "scope": "archived page",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "individual venues, hours and access",
+          "disposition": "unresolved",
+          "rationale": "Unverified; no daily listings."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://londondesignfestival.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "london-design-festival",
+      "rawValue": {
+        "programmeDates": "18–26 September 2027",
+        "note": "Homepage announces 25th anniversary dates; programme links remain 2026, do not extrapolate venues or dates."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "18–26 September 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "edition",
+          "value": "25th anniversary",
+          "scope": "2027",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "programme",
+          "value": "2026 links",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Do not extrapolate."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.londonfestivalofarchitecture.org/2027-festival/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "london-festival-architecture",
+      "rawValue": {
+        "programmeDates": "1–30 June 2027",
+        "note": "Month-long festival theme Trust, city-wide; invitations to participate, not public daily programme. Do not generate 30 asserted public days."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": "1–30 June 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "theme",
+          "value": "Trust",
+          "scope": "city-wide festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "participation",
+          "value": "Invitations to participate",
+          "scope": "programme planning",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "public daily events",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://festival.games.london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "rawValue": {
+        "programmeDates": "12–19 April 2027",
+        "note": "Includes industry-only finance market, showcases and community-led events; participant applications open. No verified day-level public event schedule."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "12–19 April 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "public-access",
+          "value": "Industry-only finance market",
+          "scope": "industry programme",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not general visitor access."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "programme",
+          "value": "Showcases and community-led events",
+          "scope": "parent programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "participation",
+          "value": "Applications open",
+          "scope": "participants",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/8/facts#atomic-5",
+          "field": "programme",
+          "value": null,
+          "scope": "day-level public schedule",
+          "disposition": "unresolved",
+          "rationale": "Not verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://open-city.org.uk/open-house-festival",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "open-house-festival",
+      "rawValue": {
+        "programmeDates": "11–19 September 2027",
+        "note": "Stale title 2026 but body explicitly 2027, free building visits, applications open in 2027. Individual venues and opening days unknown."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "11–19 September 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "page-heading",
+          "value": "2026",
+          "scope": "stale title",
+          "disposition": "not-visitor-fact",
+          "rationale": "Body explicitly 2027."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts#atomic-3",
+          "field": "admission",
+          "value": "Free building visits",
+          "scope": "parent Open House programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts#atomic-4",
+          "field": "participation",
+          "value": "Applications open in 2027",
+          "scope": "participants",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/9/facts#atomic-5",
+          "field": "programme",
+          "value": null,
+          "scope": "individual venues and opening days",
+          "disposition": "unresolved",
+          "rationale": "Unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://serendipityarts.org/serendipity-arts-festival-london-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "serendipity-arts",
+      "rawValue": {
+        "programmeDates": "19–27 June 2027",
+        "note": "Exhibition Road multi-venue festival includes art, performance and food. No precise public day-level programme yet; 2026 Great Exhibition Road collaborations not extrapolated."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "19–27 June 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "programme",
+          "value": "Art, performance and food",
+          "scope": "Exhibition Road multi-venue festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "day-level public schedule",
+          "disposition": "unresolved",
+          "rationale": "Not available."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/10/facts#atomic-4",
+          "field": "programme",
+          "value": "2026 collaborations",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not extrapolated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://welcometowandsworth.com/get-involved/run-an-event/wandsworth-arts-fringe/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "wandsworth-arts-fringe",
+      "rawValue": {
+        "programmeDates": "9–13 June 2027",
+        "note": "Council announces five-day borough-wide festival and participant application changes; public programme still pending."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": "9–13 June 2027",
+          "scope": "parent programme only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "programme",
+          "value": "Five-day borough-wide festival",
+          "scope": "parent programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/11/facts#atomic-3",
+          "field": "participation",
+          "value": "Application changes",
+          "scope": "participants",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/11/facts#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "public events",
+          "disposition": "unresolved",
+          "rationale": "Pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://kensingtonandchelsea.london/events/portobello-road-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "portobelloRoadMarket",
+      "candidateKey": "portobello-road",
+      "rawValue": "Full street market Fri/Sat year-round; general market 08–19, traders usually 08:30–18; Portobello and Golborne Roads, free browsing.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Friday/Saturday year-round",
+          "scope": "full market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–19:00",
+          "scope": "general market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts#atomic-3",
+          "field": "hours",
+          "value": "08:30–18:00",
+          "scope": "usual trader hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts#atomic-4",
+          "field": "venue",
+          "value": "Portobello and Golborne Roads",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/12/facts#atomic-5",
+          "field": "admission",
+          "value": "Free browsing",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://consult.rbkc.gov.uk/communities/sunday-trading-26/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "portobelloRoadMarket",
+      "candidateKey": "portobello-road",
+      "rawValue": "Current 11 Sundays per year, 8 summer and 3 December; consultation closes 16 Dec 2026. Proposed more Sunday trading and midweek closure. No final 2027 dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "recurrence",
+          "value": "11 Sundays per year; 8 summer, 3 December",
+          "scope": "current policy",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "consultation-close",
+          "value": "16 December 2026",
+          "scope": "consultation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/13/facts#atomic-3",
+          "field": "proposal",
+          "value": "More Sunday trading and midweek closure",
+          "scope": "proposed; not final",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/13/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 Sundays",
+          "disposition": "unresolved",
+          "rationale": "No final dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.rbkc.gov.uk/newsroom/summer-sundays-returns-portobello-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "portobelloRoadMarket",
+      "candidateKey": "portobello-road",
+      "rawValue": "Smaller stalls Mon–Thu, full market Fri/Sat. Historic 2022 summer dates not reused.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Smaller stalls Monday–Thursday; full market Friday/Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "dates",
+          "value": "Historic 2022 summer dates",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not reused."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://visitportobello.com/antiques",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "challenge page",
+      "productionId": "portobelloRoadMarket",
+      "candidateKey": "portobello-road",
+      "rawValue": "Direct operator page blocked by verification challenge; no facts extracted.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "operator page",
+          "disposition": "unresolved",
+          "rationale": "Verification challenge; no facts extracted."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/16/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.bfi.org.uk/bfi-festivals",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": null,
+      "candidateKey": "bfi-london-film-festival",
+      "rawValue": "Main index still lists 7–18 October 2026; dated 2026 awards announcement gives next edition 6–17 October 2027, preferred.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/16/facts#atomic-1",
+          "field": "dates",
+          "value": "7–18 October 2026",
+          "scope": "main index; prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target year."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/16/facts#atomic-2",
+          "field": "dates",
+          "value": "6–17 October 2027",
+          "scope": "dated awards announcement",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/17/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://thewowfoundation.com/press/further-line-up-announced-for-2027-london-festival/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "wowLondonFestival",
+      "candidateKey": "wow-london-festival",
+      "rawValue": "5–7 March 2027, public day passes on sale, additional events to be announced. Press release dated 15 September, page dated 16 September.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/17/facts#atomic-1",
+          "field": "dates",
+          "value": "5–7 March 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/17/facts#atomic-2",
+          "field": "ticket-release",
+          "value": "Public day passes on sale",
+          "scope": "2027",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/17/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "additional events",
+          "disposition": "unresolved",
+          "rationale": "To be announced."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/17/facts#atomic-4",
+          "field": "source-date",
+          "value": "15 September press release; 16 September page",
+          "scope": "recorded publication metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-final-first-pass-2026-12-03.json#/observations/18/facts",
+      "observationId": "observation:2027-final-first-pass-2026-12-03.json#/observations/18",
+      "archive": "docs/research/verification/2027-final-first-pass-2026-12-03.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/press/the-southbank-centre-announces-unlimited-festival-2027-highlights/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southbankUnlimited",
+      "candidateKey": "southbank-unlimited",
+      "rawValue": "Festival highlights; visitor programme lists confirmed public events every day. No uniform festival hours or tariff.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/18/facts#atomic-1",
+          "field": "programme",
+          "value": "Confirmed public events each day",
+          "scope": "visitor programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/18/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "uniform festival hours",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        },
+        {
+          "id": "claim:2027-final-first-pass-2026-12-03.json#/observations/18/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "uniform tariff",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    }
+  ]
+}
