@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "british-art-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted recheck; historical and publication decisions unchanged.",
+  "observations": [
+    {
+      "id": "recheck:british-art-fair:2026-12-04:visit",
+      "sourceId": "source:https://www.britishartfair.co.uk/fair-information",
+      "url": "https://www.britishartfair.co.uk/fair-information",
+      "publisher": "British Art Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 21–31",
+      "facts": "2027 fair at Saatchi Gallery: collectors' preview 23 September; general fair dates 24–26 September. Opening and closing hours not supplied."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:british-art-fair:2026-12-04:britishArtFair:baseline-dates-public",
+      "productionId": "britishArtFair",
+      "candidateKey": null,
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26"
+        ]
+      },
+      "historicalDecisionId": "decision:britishArtFair:baseline-dates-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26"
+      ],
+      "observationIds": [
+        "recheck:british-art-fair:2026-12-04:visit"
+      ],
+      "note": "Public dates only; collectors' preview held, no public entry inference."
+    }
+  ]
+}
