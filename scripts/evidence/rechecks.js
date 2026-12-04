@@ -1,0 +1,40 @@
+// Append-only source observations; keep frozen history and new checks separate.
+import {readFileSync,readdirSync} from "node:fs";
+import {join} from "node:path";
+const base="docs/research/evidence/2027/rechecks";
+export function readRechecks(root){
+ return readdirSync(join(root,base)).filter(n=>n.endsWith(".json")).sort().map(n=>JSON.parse(readFileSync(join(root,base,n),"utf8")));
+}
+export function recheckCoverage(db,rows,batches){
+ const decisions=new Map(db.curated.flatMap(b=>b.decisions.map(d=>[d.id,d])));
+ const observations=new Map(),claims=new Set(),slots=new Map();
+ const fail=message=>{throw new Error(message);};
+ for(const b of batches){
+  if(b.schemaVersion!==1||b.year!==2027)fail("Unsupported recheck schema");
+  for(const o of b.observations){
+   if(observations.has(o.id)||o.sourceId!=="source:"+o.url||!/^https?:\/\//.test(o.url)||!/^\d{4}-\d{2}-\d{2}$/.test(o.consultedOn)||o.timePrecision!=="date")fail("Invalid observation "+o.id);
+   observations.set(o.id,o);
+  }
+  for(const c of b.claims){
+   if(claims.has(c.id))fail("Duplicate recheck claim "+c.id);
+   claims.add(c.id);
+   const d=decisions.get(c.historicalDecisionId);
+   if(!d||d.productionId!==c.productionId||d.candidateKey!==c.candidateKey||d.field!==c.field||c.scope.year!==2027||!Array.isArray(c.scope.dates)||!c.scope.dates.length)fail("Invalid decision link "+c.id);
+   if(!["corroborates-selected","still-unknown"].includes(c.status))fail("Invalid recheck status "+c.id);
+   if(c.status==="corroborates-selected"&&(d.status!=="selected"||JSON.stringify(c.normalizedValue)!==JSON.stringify(d.selectedValue)))fail("Selected value differs "+c.id);
+   if(c.status==="still-unknown"&&(d.status!=="unknown"||c.normalizedValue!==null))fail("Unknown disposition differs "+c.id);
+   if(!c.observationIds.length||!c.observationIds.every(id=>observations.get(id)?.outcome==="retrieved-page-text"))fail("Missing retrieved evidence "+c.id);
+   for(const date of c.scope.dates){
+    const row=rows.find(r=>r.kind==="occurrence"&&r.productionId===c.productionId&&r.date===date&&r.field===c.field&&r.decisionIds.includes(d.id));
+    if(!row)fail("Recheck outside decision scope "+c.id+" "+date);
+    const key=JSON.stringify([row.productionId,row.date,row.field]);
+    if(!slots.has(key))slots.set(key,{productionId:row.productionId,date,field:row.field,historicalStatus:row.status,historicalReviewReasons:row.reviewReasons,rechecks:[]});
+    slots.get(key).rechecks.push({claimId:c.id,status:c.status,observationIds:c.observationIds});
+   }
+  }
+ }
+ return {observations:[...observations.values()],slots:[...slots.values()]};
+}
+export function recheckSummary(result){
+ return {observations:result.observations.length,retrieved:result.observations.filter(o=>o.outcome==="retrieved-page-text").length,slots:result.slots.length,corroboratedSelected:result.slots.filter(s=>s.rechecks.some(c=>c.status==="corroborates-selected")).length,stillUnknown:result.slots.filter(s=>s.rechecks.some(c=>c.status==="still-unknown")).length,productionChanged:false};
+}
