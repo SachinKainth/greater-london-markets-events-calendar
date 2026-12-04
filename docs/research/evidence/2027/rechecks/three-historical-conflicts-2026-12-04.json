@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "three-historical-conflicts-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Scope-limited adjudication; preserve conflicting records and residual uncertainty.",
+  "observations": [
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:treasure-faq",
+      "sourceId": "source:https://www.treasurehousefair.com/faq",
+      "url": "https://www.treasurehousefair.com/faq",
+      "publisher": "Treasure House Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 82–97",
+      "facts": "Explicit 2027 schedule: 23 June 11–21, 24–25 and 28–29 June 11–20, 26–27 June 11–19; dates 23–29 June."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:treasure-visitor",
+      "sourceId": "source:https://www.treasurehousefair.com/visitors",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "publisher": "Treasure House Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 18–98",
+      "facts": "2027 headline and first timetable agree with FAQ; second block has no year and spans 24–30 June."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:gold-home",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/",
+      "url": "https://www.goldsmithsfair.co.uk/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 10–14",
+      "facts": "21–26 September and 28 September–3 October 2027."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:gold-apply",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/apply/",
+      "url": "https://www.goldsmithsfair.co.uk/apply/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 12–16",
+      "facts": "2027 dates match homepage."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:gold-about",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/about-us/",
+      "url": "https://www.goldsmithsfair.co.uk/about-us/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 12–16",
+      "facts": "First week 21–27 September, second 28 September–3 October. Only disputed day is 27 September."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:south-organiser",
+      "sourceId": "source:https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "publisher": "Southbank Centre",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 69–79",
+      "facts": "4 December 2026 to 10 January 2027; free unticketed outdoor exhibition."
+    },
+    {
+      "id": "recheck:conflict-reconciliation:2026-12-04:south-listing",
+      "sourceId": "source:https://southbank.london/christmas",
+      "url": "https://southbank.london/christmas",
+      "publisher": "South Bank London",
+      "role": "destination listing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 79–85",
+      "facts": "24 November to 10 January 2027; earlier start differs but January dates agree."
+    }
+  ],
+  "claims": [],
+  "scopeReviews": [
+    {
+      "id": "scope-review:treasure-house-fair:2026-12-04:dates",
+      "productionId": "treasureHouseFair",
+      "field": "dates",
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-one-2026-12-03.json#/observations/23/facts#atomic-8"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-dates"
+      ],
+      "observationIds": [
+        "recheck:conflict-reconciliation:2026-12-04:treasure-faq",
+        "recheck:conflict-reconciliation:2026-12-04:treasure-visitor"
+      ],
+      "note": "Explicitly 2027-labelled FAQ and visitor headline plus first timetable establish 23–29 June. Undated duplicate 24–30 June is not used for 2027; 30 June not added.",
+      "residual": "Undated duplicate retained; no 30 June occurrence inferred."
+    },
+    {
+      "id": "scope-review:treasure-house-fair:2026-12-04:hours",
+      "productionId": "treasureHouseFair",
+      "field": "hours",
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-baseline-fairs-recheck-two-2026-12-03.json#/observations/2/facts#atomic-8"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-preview",
+        "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekday-1",
+        "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekend",
+        "recheck-claim:treasure-house-fair:2026-12-04:treasureHouseFair:baseline-hours-weekday-2"
+      ],
+      "observationIds": [
+        "recheck:conflict-reconciliation:2026-12-04:treasure-faq",
+        "recheck:conflict-reconciliation:2026-12-04:treasure-visitor"
+      ],
+      "note": "FAQ specifically labels the year 2027 and confirms the first visitor timetable date by date; second unlabelled timetable is not used.",
+      "residual": "Duplicate schedule remains visible; recheck before event."
+    },
+    {
+      "id": "scope-review:goldsmiths-fair:2026-12-04:dates",
+      "productionId": "goldsmithsFair",
+      "field": "dates",
+      "dates": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-autumn-fairs-open-studios-2026-12-03.json#/observations/1/facts#atomic-3",
+        "claim:2027-autumn-fairs-open-studios-2026-12-03.json#/observations/9/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:goldsmiths-fair:2026-12-04:goldsmiths-fair:dates"
+      ],
+      "observationIds": [
+        "recheck:conflict-reconciliation:2026-12-04:gold-home",
+        "recheck:conflict-reconciliation:2026-12-04:gold-apply",
+        "recheck:conflict-reconciliation:2026-12-04:gold-about"
+      ],
+      "note": "All three current official pages agree on the 12 selected dates. Only 27 September is disputed; do not infer that it is definitely closed.",
+      "residual": "27 September 2027 remains unresolved and must not be added from this review."
+    },
+    {
+      "id": "scope-review:southbank-winter-light:2026-12-04:dates",
+      "productionId": "southbankWinterLight",
+      "field": "dates",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-flea-winter-evidence-2026-12-01.json#/sourceObservations/23/claims/winterLightStart#atomic-1",
+        "claim:2027-flea-winter-evidence-2026-12-01.json#/sourceObservations/23/note#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:southbank-winter-light:2026-12-04:southbankWinterLight:archive-dates"
+      ],
+      "observationIds": [
+        "recheck:conflict-reconciliation:2026-12-04:south-organiser",
+        "recheck:conflict-reconciliation:2026-12-04:south-listing"
+      ],
+      "note": "Both current sources include all 1–10 January 2027 dates. The discrepancy concerns only the 2026 start, outside the reviewed calendar year.",
+      "residual": "24 November versus 4 December 2026 start remains disputed; no 2026 change."
+    }
+  ]
+}
