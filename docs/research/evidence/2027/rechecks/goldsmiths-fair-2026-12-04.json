@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "goldsmiths-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review. No production changes.",
+  "observations": [
+    {
+      "id": "recheck:goldsmiths-fair:2026-12-04:home",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/",
+      "url": "https://www.goldsmithsfair.co.uk/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 10–14",
+      "facts": "2027 dates 21–26 September and 28 September–3 October; site still links to 2026 exhibitors. No 27 September public day."
+    },
+    {
+      "id": "recheck:goldsmiths-fair:2026-12-04:apply",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/apply/",
+      "url": "https://www.goldsmithsfair.co.uk/apply/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 12–16,36",
+      "facts": "2027 exhibitor application page corroborates two date ranges; exhibitor terms not visitor prices or opening hours."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:goldsmiths-fair:2026-12-04:goldsmiths-fair:dates",
+      "productionId": "goldsmithsFair",
+      "candidateKey": "goldsmiths-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-09-21",
+          "2027-09-22",
+          "2027-09-23",
+          "2027-09-24",
+          "2027-09-25",
+          "2027-09-26",
+          "2027-09-28",
+          "2027-09-29",
+          "2027-09-30",
+          "2027-10-01",
+          "2027-10-02",
+          "2027-10-03"
+        ]
+      },
+      "historicalDecisionId": "decision:goldsmiths-fair:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-09-21",
+        "2027-09-22",
+        "2027-09-23",
+        "2027-09-24",
+        "2027-09-25",
+        "2027-09-26",
+        "2027-09-28",
+        "2027-09-29",
+        "2027-09-30",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "observationIds": [
+        "recheck:goldsmiths-fair:2026-12-04:home",
+        "recheck:goldsmiths-fair:2026-12-04:apply"
+      ],
+      "note": "Two explicitly dated weeks, no 27 September session. Visitor hours/admission not established."
+    }
+  ]
+}
