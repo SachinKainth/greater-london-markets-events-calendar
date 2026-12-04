@@ -1,0 +1,770 @@
+{
+  "schemaVersion": 1,
+  "batch": "market-exceptions-and-specialisms",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal rules, dated exceptions, source access failures and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://greenwichmarket.london/visit-us/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "greenwichMarket",
+      "candidateKey": "greenwich",
+      "rawValue": "Daily 10:00–17:30, bank holidays included; Christmas Day closed; six specified Monday market-stall closures in 2027. Shops remain open.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Daily",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Bank holidays included",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Christmas Day closed",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Six specified Monday market-stall closures in 2027",
+          "scope": "exact dates not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "public-access",
+          "value": "Shops remain open",
+          "scope": "Monday stall closures",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://greenwichmarket.london/faqs/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "greenwichMarket",
+      "candidateKey": "greenwich",
+      "rawValue": "Daily hours corroborated; bank holidays included.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "hours",
+          "value": "Daily hours corroborated",
+          "scope": "not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Bank holidays included",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/daily-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "candidateKey": "old-spitalfields-daily",
+      "rawValue": "Mon–Wed, Fri, Sun 10:00–17:00; Saturday 10:00–18:00; closed Thursday for antiques.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "Mon–Wed, Fri, Sun",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Closed Thursday for antiques",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/events/daily-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "502 Bad Gateway",
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "candidateKey": "old-spitalfields-daily",
+      "rawValue": "Non-www URL retrieved successfully; no facts inferred from failure.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "source-access",
+          "value": "Non-www URL retrieved successfully",
+          "scope": "archived outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/antiques-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "candidateKey": "old-spitalfields-antiques",
+      "rawValue": "Every Thursday 08:00–17:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Thursday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/events/antiques-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "502 Bad Gateway",
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "candidateKey": "old-spitalfields-antiques",
+      "rawValue": "Non-www URL retrieved successfully.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "source-access",
+          "value": "Non-www URL retrieved successfully",
+          "scope": "archived outcome",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "candidateKey": "spitalfields-vinyl",
+      "rawValue": "First and third Fridays monthly 10:00–17:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First and third Fridays monthly",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "petticoatLaneStreetFood",
+      "candidateKey": "petticoat-lane-food",
+      "rawValue": "Wentworth Street; Monday–Friday 08:00–16:00, distinct from Sunday market.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Wentworth Street",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Monday–Friday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–16:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "identity",
+          "value": "Distinct from Sunday market",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "northEndRoadMarket",
+      "candidateKey": "north-end-road",
+      "rawValue": "Monday–Saturday 08:00–18:00; postcode SW6 1NN.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": "SW6 1NN",
+          "scope": "postcode",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/north-end-road-outdoor-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "northEndRoadMarket",
+      "candidateKey": "north-end-road",
+      "rawValue": "Monday–Saturday; Hammersmith and Fulham Council operator.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "operator",
+          "value": "Hammersmith and Fulham Council",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "rathboneMarket",
+      "candidateKey": "rathbone",
+      "rawValue": "Privately operated by Tudor Markets; off Barking Road.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "operator",
+          "value": "Tudor Markets",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "venue",
+          "value": "Off Barking Road",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://tudormarkets.com/markets/rathbone/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "rathboneMarket",
+      "candidateKey": "rathbone",
+      "rawValue": "Tue/Thu/Fri/Sat 09:00–17:00, E16 1EH. Suspicious unrelated outbound links visible; avoid as visitor-facing URL.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Tuesday/Thursday/Friday/Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "venue",
+          "value": "E16 1EH",
+          "scope": "postcode",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/11/facts#atomic-4",
+          "field": "source-quality",
+          "value": "Suspicious unrelated outbound links; avoid visitor-facing URL",
+          "scope": "archived editorial note",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Friday 17:30–21:00 without seasonal qualifier, Saturday 10:00–17:00, Sunday 11:00–16:00; location Arch 46 Ropewalk SE1 3PA.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "Friday; no seasonal qualifier",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/12/facts#atomic-4",
+          "field": "venue",
+          "value": "Arch 46 Ropewalk SE1 3PA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/welcome",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Friday evening summer only; same weekend hours; no precise season boundaries.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Friday evening summer only",
+          "scope": "Friday season",
+          "disposition": "conflict",
+          "rationale": "Other source has no seasonal qualifier."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": "Same weekend hours",
+          "scope": "not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/13/facts#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "summer boundaries",
+          "disposition": "unresolved",
+          "rationale": "No precise boundaries."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/maltby-street",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Saturday 09:00–16:00, Sunday 11:00–16:00; Saturday conflicts with operator.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "Saturday",
+          "disposition": "conflict",
+          "rationale": "Conflicts with operator."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/15/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/15",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Visitor page footer Mon–Sat 09:00–20:00, Sundays/bank holidays 10:00–16:00; two connected indoor/outdoor areas.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/15/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Monday–Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday/bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/15/facts#atomic-3",
+          "field": "venue",
+          "value": "Two connected indoor/outdoor areas",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/16/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/16",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://sevensisters.market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Mon–Sat 08:00–20:00; Sun 10:00–16:00; conflicts with visitor page weekday opening.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/16/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–20:00",
+          "scope": "Monday–Saturday",
+          "disposition": "conflict",
+          "rationale": "Visitor page gives 09:00 start."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/16/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/17/facts",
+      "observationId": "observation:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/17",
+      "archive": "docs/research/verification/2027-market-exceptions-and-specialisms-2026-12-02.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://sevensisters.market/contact-us/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Mon–Sat 09:00–20:00, Sun 10:00–16:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/17/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Monday–Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-market-exceptions-and-specialisms-2026-12-02.json#/observations/17/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
