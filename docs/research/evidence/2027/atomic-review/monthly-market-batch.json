@@ -1,0 +1,779 @@
+{
+  "schemaVersion": 1,
+  "batch": "monthly-market-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal rules, dated exceptions, source access failures and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "elthamProducersMarket",
+      "candidateKey": "eltham-producers",
+      "rawValue": {
+        "day": 6,
+        "ordinals": [
+          2,
+          4
+        ],
+        "excludedMonths": [
+          12
+        ],
+        "opens": "10:00",
+        "closes": "15:00",
+        "location": "Passey Place, Eltham High Street SE9 5DA",
+        "note": "Council specifies second/fourth Saturdays except December; first market also community stalls and free crafts."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Passey Place, Eltham High Street SE9 5DA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 6,
+            "ordinals": [
+              2,
+              4
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "exceptions",
+          "value": [
+            12
+          ],
+          "scope": "excluded months",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "programme",
+          "value": "First market community stalls",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "admission",
+          "value": "Free",
+          "scope": "crafts only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "royalArsenalProducersMarket",
+      "candidateKey": "royal-arsenal",
+      "rawValue": {
+        "day": 6,
+        "ordinals": [
+          2,
+          4
+        ],
+        "excludedMonths": [
+          12
+        ],
+        "opens": "10:00",
+        "closes": "15:00",
+        "location": "Artillery Square, Woolwich",
+        "note": "Council and operator agree pattern and hours. Council postcode SE18 6ST vs operator SE18 4DX; omit postcode. 2026 operator list skipped some usual Saturdays; no 2027 dates inferred as confirmed."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Artillery Square, Woolwich",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 6,
+            "ordinals": [
+              2,
+              4
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "exceptions",
+          "value": [
+            12
+          ],
+          "scope": "excluded months",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-5",
+          "field": "venue",
+          "value": "SE18 6ST versus SE18 4DX",
+          "scope": "postcode",
+          "disposition": "conflict",
+          "rationale": "Council and operator disagree; postcode omitted."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-6",
+          "field": "dates",
+          "value": "2026 operator list skipped usual Saturdays",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not individual 2027 confirmation."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/1/facts#atomic-7",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 dated list",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kidbrookeVillageMarket",
+      "candidateKey": "kidbrooke-village",
+      "rawValue": {
+        "day": 0,
+        "ordinals": [
+          4
+        ],
+        "excludedMonths": [
+          12
+        ],
+        "opens": "10:00",
+        "closes": "15:00",
+        "location": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+        "note": "Fourth Sunday except December."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 0,
+            "ordinals": [
+              4
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "exceptions",
+          "value": [
+            12
+          ],
+          "scope": "excluded months",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.hamparademarket.org/find-us",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamParadeMarket",
+      "candidateKey": "ham-parade-market",
+      "rawValue": {
+        "day": 6,
+        "ordinals": [
+          1
+        ],
+        "excludedMonths": [
+          1
+        ],
+        "opens": "10:00",
+        "closes": "14:00",
+        "location": "Ham Parade KT2 5PU",
+        "note": "Visitor location and hours corroborated; operator terms specify January exception."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "Ham Parade KT2 5PU",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 6,
+            "ordinals": [
+              1
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "exceptions",
+          "value": [
+            1
+          ],
+          "scope": "excluded months",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/3/facts#atomic-5",
+          "field": "source-context",
+          "value": "Visitor location and hours corroborated; operator terms January exception",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://kewvillagemarket.org/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewVillageMarket",
+      "candidateKey": "kew-village",
+      "rawValue": {
+        "day": 0,
+        "ordinals": [
+          1
+        ],
+        "excludedMonths": [
+          1
+        ],
+        "opens": "10:00",
+        "closes": "14:00",
+        "location": "Kew village, Richmond",
+        "note": "First Sunday except January. December 2026 next date not 2027; stall application is not public confirmation."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Kew village, Richmond",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 0,
+            "ordinals": [
+              1
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "exceptions",
+          "value": [
+            1
+          ],
+          "scope": "excluded months",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-5",
+          "field": "dates",
+          "value": "December 2026 next date",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/4/facts#atomic-6",
+          "field": "seller-applications",
+          "value": "Stall application",
+          "scope": "trader access",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not public confirmation."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.surbitonfarmersmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "surbitonFarmersMarket",
+      "candidateKey": "surbiton-farmers",
+      "rawValue": {
+        "day": 6,
+        "ordinals": [
+          3
+        ],
+        "excludedMonths": [],
+        "opens": "09:00",
+        "closes": "13:00",
+        "location": "Maple Road, Surbiton KT6 4AW",
+        "note": "Operator states third Saturday monthly. Local partnership confirms 16 January 2027 with free entry; explicitly scheduled separately, suppresses normal match."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Maple Road, Surbiton KT6 4AW",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "recurrence",
+          "value": {
+            "day": 6,
+            "ordinals": [
+              3
+            ]
+          },
+          "scope": "weekday number Sunday=0; monthly ordinal",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "13:00"
+          },
+          "scope": "normal schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "dates",
+          "value": "2027-01-16",
+          "scope": "explicit public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "16 January",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/5/facts#atomic-6",
+          "field": "source-context",
+          "value": "Explicitly scheduled separately; suppress normal match",
+          "scope": "archived editorial note",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.theproducersmarkets.co.uk/events",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "royalArsenalProducersMarket",
+      "candidateKey": "royal-arsenal",
+      "rawValue": "Second/fourth Saturdays, 10–15, Artillery Square SE18 4DX; council gives SE18 6ST. 2026 dated list omitted some Saturdays; no 2027 dated list.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Second/fourth Saturdays",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "venue",
+          "value": "Artillery Square",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "venue",
+          "value": "SE18 4DX versus SE18 6ST",
+          "scope": "postcode",
+          "disposition": "conflict",
+          "rationale": "Operator and council disagree."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-5",
+          "field": "dates",
+          "value": "2026 list omitted some Saturdays",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not extrapolated."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/6/facts#atomic-6",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 dated list",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.hamparademarket.org/term-and-conditions",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamParadeMarket",
+      "candidateKey": "ham-parade-market",
+      "rawValue": "First Saturday 10–14 except January; Richmond licensing authority.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "recurrence",
+          "value": "First Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "exceptions",
+          "value": "January",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "source-context",
+          "value": "Richmond licensing authority",
+          "scope": "authority scope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.visitrichmond.co.uk/events/ham-parade-market-p1600281",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamParadeMarket",
+      "candidateKey": "ham-parade-market",
+      "rawValue": "Retrieved visitor listing; operator terms govern January exception.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "source-context",
+          "value": "Visitor listing; operator terms govern January exception",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://kewvillagemarket.org/apply-for-a-stall/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewVillageMarket",
+      "candidateKey": "kew-village",
+      "rawValue": "Application is not evidence of confirmed public edition; normal operator pattern used.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "seller-applications",
+          "value": "Application",
+          "scope": "trader access",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not confirmed public edition."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "source-context",
+          "value": "Normal operator pattern used",
+          "scope": "archived editorial note",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-monthly-market-batch-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-monthly-market-batch-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "surbitonFarmersMarket",
+      "candidateKey": "surbiton-farmers",
+      "rawValue": "16 Jan 2027 09–13 Maple Road KT6 4AW, free entry; explicitly dated public edition.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-01-16",
+          "scope": "explicit public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–13:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "venue",
+          "value": "Maple Road KT6 4AW",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-monthly-market-batch-2026-12-02.json#/observations/10/facts#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
