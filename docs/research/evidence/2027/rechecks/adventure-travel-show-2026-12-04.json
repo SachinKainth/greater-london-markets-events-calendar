@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "adventure-travel-show-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review; historical and production records unchanged.",
+  "observations": [
+    {
+      "id": "recheck:adventure-travel-show:2026-12-04:visit",
+      "sourceId": "source:https://www.adventureshow.com/whenandwhere",
+      "url": "https://www.adventureshow.com/whenandwhere",
+      "publisher": "Adventure Travel Show",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 108–125,138",
+      "facts": "9–10 Jan 2027, Business Design Centre, 52 Upper Street, Islington N1 0QH. Sat 09:30–17:30; Sun 09:30–16:00. Public ticket booking linked."
+    },
+    {
+      "id": "recheck:adventure-travel-show:2026-12-04:tickets",
+      "sourceId": "source:https://www.adventureshow.com/tickets",
+      "url": "https://www.adventureshow.com/tickets",
+      "publisher": "Adventure Travel Show",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 103–116",
+      "facts": "2027 organiser ticket information: advance adult £11, children 5–15 £4; booking fees per order, amount unspecified. Tickets include theatres, virtual reality and advice clinics; no door tariff or under-five terms established."
+    },
+    {
+      "id": "recheck:adventure-travel-show:2026-12-04:checkout",
+      "sourceId": "source:https://adventuretravelshow.seetickets.com/content/day-options",
+      "url": "https://adventuretravelshow.seetickets.com/content/day-options",
+      "publisher": "See Tickets",
+      "role": "ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Linked checkout inaccessible via retrieval tool; no HTTP status inferred. Availability and actual fee not verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:dates",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:venue",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:2027-01-09-hours",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:2027-01-09-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "09:30",
+        "closes": "17:30"
+      },
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:2027-01-10-hours",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:2027-01-10-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "09:30",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:admission",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:admission:v1",
+      "status": "new-evidence-review",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 11,
+            "eligibility": "adult",
+            "channel": "advance"
+          },
+          {
+            "amount": 4,
+            "eligibility": "age 5–15",
+            "channel": "advance"
+          }
+        ],
+        "mandatoryFees": {
+          "basis": "per order",
+          "amount": null
+        }
+      },
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:tickets",
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Newly located organiser advance tariff; checkout inaccessible, door price and fee amount unknown. Editorial review required."
+    },
+    {
+      "id": "recheck-claim:adventure-travel-show:2026-12-04:adventure-travel-show:public",
+      "productionId": "adventureTravelShow",
+      "candidateKey": "adventure-travel-show",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-09",
+          "2027-01-10"
+        ]
+      },
+      "historicalDecisionId": "decision:adventure-travel-show:public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:adventure-travel-show:2026-12-04:visit"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    }
+  ]
+}

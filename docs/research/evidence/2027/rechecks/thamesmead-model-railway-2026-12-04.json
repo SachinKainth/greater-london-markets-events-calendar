@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "thamesmead-model-railway-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review; historical and production records unchanged.",
+  "observations": [
+    {
+      "id": "recheck:thamesmead-model-railway:2026-12-04:event",
+      "sourceId": "source:https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+      "url": "https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+      "publisher": "Erith Model Railway Society",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 12–33",
+      "facts": "2027 show at Harris Garrard Academy, Yarnton Way, Thamesmead near Erith DA18 4DW. 30 Jan 10–17, 31 Jan 10–16. Adults £10 (£9 early-bird), ages 12–17 £5 (£4.50 early-bird), under 12 free with adult. Advance tickets available. Free car park not free admission."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:dates",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:venue",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:2027-01-30-hours",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:2027-01-30-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "17:00"
+      },
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:2027-01-31-hours",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:2027-01-31-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:00",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:admission",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 10,
+            "eligibility": "adult"
+          },
+          {
+            "amount": 9,
+            "eligibility": "adult early"
+          },
+          {
+            "amount": 5,
+            "eligibility": "age 12–17"
+          },
+          {
+            "amount": 4.5,
+            "eligibility": "age 12–17 early"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 12 with adult"
+          }
+        ]
+      },
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:thamesmead-model-railway:2026-12-04:thamesmead-model-railway:public",
+      "productionId": "thamesmeadModelRailway",
+      "candidateKey": "thamesmead-model-railway",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-30",
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:thamesmead-model-railway:public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:thamesmead-model-railway:2026-12-04:event"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    }
+  ]
+}

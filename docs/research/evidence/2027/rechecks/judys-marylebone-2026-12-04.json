@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-marylebone-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review; historical and production records unchanged.",
+  "observations": [
+    {
+      "id": "recheck:judys-marylebone:2026-12-04:2027-01-16",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3",
+      "url": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–58,72–79",
+      "facts": "2027-01-16, 10:30–15:30, St Cyprian's Church, Clarence Gate, Glentworth Street NW1 6AX. Early online £5 from 10:30 or 11:00; general £3 online/£4 door from 11:30; £2 door from 13:30; free door from 15:00. Online booking fees additional; under 16 free. Public tickets limited per time."
+    },
+    {
+      "id": "recheck:judys-marylebone:2026-12-04:2027-04-17",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-marylebone-market-2027-04-17-e2995870",
+      "url": "https://judysvintagefair.com/markets/judys-marylebone-market-2027-04-17-e2995870",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–58,72–79",
+      "facts": "2027-04-17, 10:30–15:30, St Cyprian's Church, Clarence Gate, Glentworth Street NW1 6AX. Early online £5 from 10:30 or 11:00; general £3 online/£4 door from 11:30; £2 door from 13:30; free door from 15:00. Online booking fees additional; under 16 free. Public tickets limited per time."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-01-16-date",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-01-16-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-16"
+      ],
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-01-16"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-01-16-hours",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-01-16-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-01-16"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-01-16-venue",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-01-16-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St Cyprian’s Church, NW1 6AX",
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-01-16"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-01-16-public",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-01-16-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-01-16"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-01-16-admission",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-16"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-01-16-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "£5 early online; £3 online/£4 door general from 11:30; £2 from 13:30; free from 15:00; online fees extra; under 16 free",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-01-16"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-04-17-date",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-04-17-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-04-17"
+      ],
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-04-17"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-04-17-hours",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-04-17-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-04-17"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-04-17-venue",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-04-17-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "St Cyprian’s Church, NW1 6AX",
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-04-17"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-04-17-public",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-04-17-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-04-17"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-marylebone:2026-12-04:judys-marylebone:2027-04-17-admission",
+      "productionId": "judysMarylebone",
+      "candidateKey": "judys-marylebone",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-marylebone:2027-04-17-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "Same published time-specific ticket tiers as January page; fees extra",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-marylebone:2026-12-04:2027-04-17"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    }
+  ]
+}

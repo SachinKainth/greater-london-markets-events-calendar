@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-crouch-end-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Targeted append-only source review; historical and production records unchanged.",
+  "observations": [
+    {
+      "id": "recheck:judys-crouch-end:2026-12-04:2027-01-31",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-crouch-end-2027-01-31-b2e516c8",
+      "url": "https://judysvintagefair.com/markets/judys-at-crouch-end-2027-01-31-b2e516c8",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,33–61",
+      "facts": "2027-01-31, 10:30–15:30, Hornsey Town Hall, The Broadway N8 9JJ. Under 16 free; adult price delegated to ticket page. Public ticketed; dogs allowed."
+    },
+    {
+      "id": "recheck:judys-crouch-end:2026-12-04:2027-04-11",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a",
+      "url": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,33–61",
+      "facts": "2027-04-11, 10:30–15:30, Hornsey Town Hall, The Broadway N8 9JJ. Under 16 free; adult price delegated to ticket page. Public ticketed; dogs allowed."
+    },
+    {
+      "id": "recheck:judys-crouch-end:2026-12-04:ticket-2027-01-31",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2004810935476?aff=Website",
+      "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2004810935476?aff=Website",
+      "publisher": "Judy's Vintage Fair / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "page title; search for £ in 276 retrieved lines",
+      "facts": "2027-01-31 edition and hours in title; no pound-denominated ticket price in returned text. Does not establish adult tariff or free adult admission."
+    },
+    {
+      "id": "recheck:judys-crouch-end:2026-12-04:ticket-2027-04-11",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=Website",
+      "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=Website",
+      "publisher": "Judy's Vintage Fair / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "page title; search for £ in 276 retrieved lines",
+      "facts": "2027-04-11 edition and hours in title; no pound-denominated ticket price in returned text. Does not establish adult tariff or free adult admission."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-01-31-date",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-01-31-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-31"
+      ],
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-01-31"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-01-31-hours",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-01-31-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-01-31"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-01-31-venue",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-01-31-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Hornsey Town Hall, The Broadway N8 9JJ",
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-01-31"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-01-31-public",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-01-31-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-01-31"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-01-31-admission",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-01-31-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-01-31",
+        "recheck:judys-crouch-end:2026-12-04:ticket-2027-01-31"
+      ],
+      "note": "Adult tariff not available in inspected page text; under-16 concession retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-04-11-date",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-11"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-04-11-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-04-11"
+      ],
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-04-11"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-04-11-hours",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-11"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-04-11-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-04-11"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-04-11-venue",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-11"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-04-11-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Hornsey Town Hall, The Broadway N8 9JJ",
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-04-11"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-04-11-public",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-11"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-04-11-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-04-11"
+      ],
+      "note": "Corroborated against directly inspected source text, scope retained."
+    },
+    {
+      "id": "recheck-claim:judys-crouch-end:2026-12-04:judys-crouch-end:2027-04-11-admission",
+      "productionId": "judysCrouchEnd",
+      "candidateKey": "judys-crouch-end",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-11"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-crouch-end:2027-04-11-admission:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:judys-crouch-end:2026-12-04:2027-04-11",
+        "recheck:judys-crouch-end:2026-12-04:ticket-2027-04-11"
+      ],
+      "note": "Adult tariff not available in inspected page text; under-16 concession retained in observation."
+    }
+  ]
+}
