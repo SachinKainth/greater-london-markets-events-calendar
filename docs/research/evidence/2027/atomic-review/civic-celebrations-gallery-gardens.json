@@ -1,0 +1,1412 @@
+{
+  "schemaVersion": 1,
+  "batch": "civic-celebrations-gallery-gardens",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; preserve source-specific conflicts, old editions, held candidates and uncertainty. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://lccauk.com/gb/?trk=public_post_main-feed-card-text",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonChineseNewYear",
+      "candidateKey": "chinese-new-year-london",
+      "rawValue": {
+        "location": "Central London, Chinatown and West End (check 2027 programme)",
+        "sessions": [
+          {
+            "date": "2027-02-07"
+          }
+        ],
+        "note": "Organiser explicitly confirms celebration on 7 February, programme pending. Religious/calendar new year falls on 6 February; do not infer celebration date from that. Visit London corroborates 7 February and Chinatown; precise route/hours not asserted."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-07"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-07"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "venue",
+          "value": "Central London, Chinatown and West End",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "dates",
+          "value": "2027-02-06",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Calendar new year not celebration date."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Programme pending."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Precise route pending."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Public hours not asserted."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.londonmuseum.org.uk/whats-on/lunar-new-year/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "docklandsLunarNewYear",
+      "candidateKey": "docklands-lunar-new-year",
+      "rawValue": {
+        "location": "London Museum Docklands, No. 1 Warehouse, West India Quay, London E14 4AL",
+        "sessions": [
+          {
+            "date": "2027-02-06",
+            "time": "Various sessions (some advance booking required)"
+          },
+          {
+            "date": "2027-02-07",
+            "time": "Various sessions (some advance booking required)"
+          }
+        ],
+        "note": "Parent series confirms both dates and free family festival. Individual craft and dance listings confirm both days; no blanket festival hours inferred from museum hours. Free ribbon dance requires booking, craft drop-in."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-06",
+            "2027-02-07"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-06",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              },
+              {
+                "date": "2027-02-07",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "venue",
+          "value": "London Museum Docklands, No. 1 Warehouse, West India Quay, London E14 4AL",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "admission",
+          "value": "Free family festival",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "publicEligibility",
+          "value": "Free ribbon dance requires booking",
+          "scope": "dance",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-5",
+          "field": "publicEligibility",
+          "value": "Craft drop-in",
+          "scope": "craft",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/1/facts#atomic-6",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Museum hours not blanket festival hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://londongalleryweekend.art/about/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonGalleryWeekend",
+      "candidateKey": "london-gallery-weekend",
+      "rawValue": {
+        "location": "Participating galleries across London",
+        "sessions": [
+          {
+            "date": "2027-06-04",
+            "time": "11:00–18:00"
+          },
+          {
+            "date": "2027-06-05",
+            "time": "11:00–18:00"
+          },
+          {
+            "date": "2027-06-06",
+            "time": "12:00–17:00"
+          }
+        ],
+        "note": "Organiser explicitly requires participating galleries to open during stated public hours; free attendance. Special sessions vary; do not reuse 2026 listings."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-06-04",
+            "2027-06-05",
+            "2027-06-06"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-06-04",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-06-05",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-06-06",
+                "overrides": {
+                  "time": "12:00–17:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "venue",
+          "value": "Participating galleries across London",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "2027-06-04": "11:00–18:00",
+            "2027-06-05": "11:00–18:00",
+            "2027-06-06": "12:00–17:00"
+          },
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-5",
+          "field": "exceptions",
+          "value": "Special sessions vary",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/2/facts#atomic-6",
+          "field": "programme",
+          "value": "2026 listings",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not reused."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://londongardenstrust.org/events/london-open-gardens/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonOpenGardens",
+      "candidateKey": "london-open-gardens",
+      "rawValue": {
+        "location": "Participating gardens across London (check individual opening times)",
+        "sessions": [
+          {
+            "date": "2027-06-05",
+            "time": "Individual garden opening times to be announced"
+          },
+          {
+            "date": "2027-06-06",
+            "time": "Individual garden opening times to be announced"
+          }
+        ],
+        "note": "Public ticketed weekend announced. Participating gardens to be announced early 2027; adult weekend pre-Christmas discount £7, absolute tariff not established from inspected organiser page."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-06-05",
+            "2027-06-06"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-06-05",
+                "overrides": {
+                  "time": "Individual garden opening times to be announced"
+                }
+              },
+              {
+                "date": "2027-06-06",
+                "overrides": {
+                  "time": "Individual garden opening times to be announced"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "venue",
+          "value": "Participating gardens across London",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Public ticketed weekend",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-4",
+          "field": "reviewTrigger",
+          "value": "Early 2027",
+          "scope": "garden announcement",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-5",
+          "field": "admission",
+          "value": "£7 pre-Christmas discount",
+          "scope": "adult weekend discount",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Absolute tariff not established."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/3/facts#atomic-7",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Individual garden opening times pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://nhcarnival.org/carnival-info",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "nottingHillCarnival",
+      "candidateKey": "notting-hill-carnival",
+      "rawValue": {
+        "location": "Notting Hill, London (street celebrations)",
+        "sessions": [
+          {
+            "date": "2027-08-28",
+            "time": "16:00–midnight (ticketed Panorama)",
+            "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+            "link": "https://nhcarnival.org/saturday"
+          },
+          {
+            "date": "2027-08-29",
+            "time": "Family day (free; individual programme times vary)",
+            "link": "https://nhcarnival.org/sunday"
+          },
+          {
+            "date": "2027-08-30",
+            "time": "Adults' day (free; individual programme times vary)",
+            "link": "https://nhcarnival.org/monday"
+          }
+        ],
+        "note": "Organiser explicitly differentiates Saturday ticketed steel band competition from Sunday/Monday free street carnival. Saturday 2027 header and 16:00–midnight published; body has stale 2026 champions wording, no ticket price inferred. Sunday/Monday programme times differ by activity; no blanket opening hours."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-08-28"
+          ],
+          "scope": "Panorama",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-08-28",
+                "overrides": {
+                  "time": "16:00–midnight (ticketed Panorama)",
+                  "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+                  "link": "https://nhcarnival.org/saturday"
+                }
+              },
+              {
+                "date": "2027-08-29",
+                "overrides": {
+                  "time": "Family day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/sunday"
+                }
+              },
+              {
+                "date": "2027-08-30",
+                "overrides": {
+                  "time": "Adults' day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/monday"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "venue",
+          "value": "Emslie Horniman's Pleasance Park W10 3DH",
+          "scope": "Panorama",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "16:00–midnight",
+          "scope": "Panorama",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "publicEligibility",
+          "value": "Ticketed steel band competition",
+          "scope": "Panorama",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "Panorama",
+          "disposition": "unresolved",
+          "rationale": "Ticket price unknown."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-6",
+          "field": "dates",
+          "value": [
+            "2027-08-29",
+            "2027-08-30"
+          ],
+          "scope": "street carnival",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-08-28",
+                "overrides": {
+                  "time": "16:00–midnight (ticketed Panorama)",
+                  "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+                  "link": "https://nhcarnival.org/saturday"
+                }
+              },
+              {
+                "date": "2027-08-29",
+                "overrides": {
+                  "time": "Family day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/sunday"
+                }
+              },
+              {
+                "date": "2027-08-30",
+                "overrides": {
+                  "time": "Adults' day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/monday"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-7",
+          "field": "programme",
+          "value": "Family day Sunday; adults' day Monday",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-8",
+          "field": "admission",
+          "value": "Free",
+          "scope": "street carnival",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-9",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Individual programme times vary; no blanket hours."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/4/facts#atomic-10",
+          "field": "programme",
+          "value": "2026 champions wording",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Stale body text."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.army.mod.uk/events/trooping-the-colour/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "troopingTheColour",
+      "candidateKey": "trooping-colour",
+      "rawValue": {
+        "location": "Horse Guards Parade, Whitehall, London",
+        "sessions": [
+          {
+            "date": "2027-06-12",
+            "time": "Check spectator access and ballot details"
+          }
+        ],
+        "note": "Army date and venue explicitly 2027 with ballot link. Do not equate public street viewing with guaranteed seated admission; start/end not published in inspected page."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-06-12"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-06-12",
+                "overrides": {
+                  "time": "Check spectator access and ballot details"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "venue",
+          "value": "Horse Guards Parade, Whitehall",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Ballot link; public street viewing not guaranteed seated admission",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Start/end unpublished."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "lordMayorsShow",
+      "candidateKey": "lord-mayors-show",
+      "rawValue": {
+        "location": "City of London (2027 route to be confirmed)",
+        "sessions": [
+          {
+            "date": "2027-11-13"
+          }
+        ],
+        "note": "Both official 2026 guides announce return 13 November 2027. Do not carry forward 2026 route, timings or pricing."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-11-13"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-11-13"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "City of London",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "2027 route pending."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "hours",
+          "value": "2026 timings",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not transferred."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "admission",
+          "value": "2026 pricing",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not transferred."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://events.prideinlondon.org/parade2027/rta",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "prideLondonParade",
+      "candidateKey": "pride-london",
+      "rawValue": {
+        "location": "Central London (2027 route to be confirmed)",
+        "sessions": [
+          {
+            "date": "2027-07-03"
+          }
+        ],
+        "note": "Organiser parade participant application explicitly names 3 July 2027; date confirmed, visitor timings and route not published on inspected page. Application is for participants, not spectator admission."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-07-03"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-07-03"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Central London",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Parade participant application",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not spectator admission."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Visitor timings unpublished."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/7/facts#atomic-5",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Route pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/london-by-month/february",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "londonChineseNewYear",
+      "candidateKey": "chinese-new-year-london",
+      "rawValue": "Calendar new year 6 February; London celebrations 7 February, Chinatown and central London.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-02-06",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Calendar new year, not celebration."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-07"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-07"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": "Chinatown and central London",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/event/4733685-chinese-new-year-in-london",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "londonChineseNewYear",
+      "candidateKey": "chinese-new-year-london",
+      "rawValue": "Chinese New Year calendar date 6 February; location around Chinatown and Trafalgar Square; organiser date preferred for event.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-02-06",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Calendar new year; organiser date preferred for celebration."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "venue",
+          "value": "Chinatown and Trafalgar Square",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.londonmuseum.org.uk/whats-on/lucky-charms-craft-activity/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "docklandsLunarNewYear",
+      "candidateKey": "docklands-lunar-new-year",
+      "rawValue": "Both 6 and 7 Feb 2027, free drop-in craft 11–12:30 and 13:15–16:00; museum 10–17 does not establish festival hours.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-06",
+            "2027-02-07"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-06",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              },
+              {
+                "date": "2027-02-07",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "admission",
+          "value": "Free",
+          "scope": "drop-in craft",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "hours",
+          "value": [
+            "11:00–12:30",
+            "13:15–16:00"
+          ],
+          "scope": "craft sessions",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/10/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–17:00 museum hours",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not festival hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.londonmuseum.org.uk/whats-on/ribbon-dance/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "docklandsLunarNewYear",
+      "candidateKey": "docklands-lunar-new-year",
+      "rawValue": "Both dates, free ticketed 45-minute sessions, booking required; exact session times pending.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-06",
+            "2027-02-07"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-06",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              },
+              {
+                "date": "2027-02-07",
+                "overrides": {
+                  "time": "Various sessions (some advance booking required)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "admission",
+          "value": "Free",
+          "scope": "ticketed sessions",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts#atomic-3",
+          "field": "publicEligibility",
+          "value": "Booking required",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts#atomic-4",
+          "field": "hours",
+          "value": "45 minutes",
+          "scope": "session duration",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/11/facts#atomic-5",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Exact session starts pending."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://nhcarnival.org/saturday",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "nottingHillCarnival",
+      "candidateKey": "notting-hill-carnival",
+      "rawValue": "28 Aug 2027, 16:00–midnight at Emslie Horniman's Pleasance W10 3DH, ticketed; body contains stale champions 2026 reference.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-08-28"
+          ],
+          "scope": "Panorama",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-08-28",
+                "overrides": {
+                  "time": "16:00–midnight (ticketed Panorama)",
+                  "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+                  "link": "https://nhcarnival.org/saturday"
+                }
+              },
+              {
+                "date": "2027-08-29",
+                "overrides": {
+                  "time": "Family day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/sunday"
+                }
+              },
+              {
+                "date": "2027-08-30",
+                "overrides": {
+                  "time": "Adults' day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/monday"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "16:00–midnight",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts#atomic-3",
+          "field": "venue",
+          "value": "Emslie Horniman's Pleasance W10 3DH",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts#atomic-4",
+          "field": "publicEligibility",
+          "value": "Ticketed",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/12/facts#atomic-5",
+          "field": "programme",
+          "value": "2026 champions reference",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://nhcarnival.org/sunday",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "nottingHillCarnival",
+      "candidateKey": "notting-hill-carnival",
+      "rawValue": "29 Aug 2027, individual programme timings, some separately ticketed viewing. No blanket opening window.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-08-29"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-08-28",
+                "overrides": {
+                  "time": "16:00–midnight (ticketed Panorama)",
+                  "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+                  "link": "https://nhcarnival.org/saturday"
+                }
+              },
+              {
+                "date": "2027-08-29",
+                "overrides": {
+                  "time": "Family day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/sunday"
+                }
+              },
+              {
+                "date": "2027-08-30",
+                "overrides": {
+                  "time": "Adults' day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/monday"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": "Some viewing separately ticketed",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/13/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Individual programme timings, no blanket window."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://nhcarnival.org/monday",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "nottingHillCarnival",
+      "candidateKey": "notting-hill-carnival",
+      "rawValue": "30 Aug 2027, adult parade and stage-specific hours; no blanket opening window.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-08-30"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-08-28",
+                "overrides": {
+                  "time": "16:00–midnight (ticketed Panorama)",
+                  "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+                  "link": "https://nhcarnival.org/saturday"
+                }
+              },
+              {
+                "date": "2027-08-29",
+                "overrides": {
+                  "time": "Family day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/sunday"
+                }
+              },
+              {
+                "date": "2027-08-30",
+                "overrides": {
+                  "time": "Adults' day (free; individual programme times vary)",
+                  "link": "https://nhcarnival.org/monday"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "programme",
+          "value": "Adult parade",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/14/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Stage-specific hours, no blanket window."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-civic-celebrations-gallery-gardens-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://news.cityoflondon.gov.uk/lord-mayors-show-guide-for-city-hospitality-venues/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "lordMayorsShow",
+      "candidateKey": "lord-mayors-show",
+      "rawValue": "Official guide for 2026 explicitly asks readers to save 13 Nov 2027; corroborates date, not 2027 route/times.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-11-13"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-11-13"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "venue",
+          "value": "2026 route",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target-year route."
+        },
+        {
+          "id": "claim:2027-civic-celebrations-gallery-gardens-2026-12-03.json#/observations/15/facts#atomic-3",
+          "field": "hours",
+          "value": "2026 times",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target-year times."
+        }
+      ]
+    }
+  ]
+}
