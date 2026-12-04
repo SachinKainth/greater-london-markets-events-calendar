@@ -5,13 +5,13 @@ import {readRechecks,recheckCoverage,recheckSummary} from "../scripts/evidence/r
 const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldCoverage(db);
 test("targeted rechecks append corroboration and unknowns without rewriting archived dispositions",()=>{
  const b=readRechecks(root),result=recheckCoverage(db,rows,b),s=recheckSummary(result);
- expect(s).toEqual({observations:78,retrieved:71,slots:508,corroboratedSelected:452,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:5,productionChanged:false});
+ expect(s).toEqual({observations:83,retrieved:76,slots:518,corroboratedSelected:461,stillUnknown:47,newEvidenceReview:4,conflictingSelectedReview:6,productionChanged:false});
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="admission").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.slots.filter(r=>r.productionId==="crookLogAntiques"&&r.field==="hours"&&r.date!=="2027-01-10").every(r=>r.historicalStatus==="unknown")).toBe(true);
  expect(result.observations.find(o=>o.id.endsWith(":old")).outcome).toBe("page-inaccessible-via-retrieval-tool");
  expect(result.slots.filter(r=>r.productionId==="hallPlaceFarmers")).toHaveLength(10);
  expect(result.slots.filter(r=>r.productionId==="hallPlaceFarmers").every(r=>r.historicalStatus==="selected")).toBe(true);
- const counts={ealingRecordFair:72,canaryWharfWinterLights:60,londonComicMart:35,londonCoinFair:25,destinationsTravelShow:20,kewOrchids:37,londonFilmFair:25,judysHydePark:20,treasureHouseFair:14,freshArtFair:15,goldsmithsFair:12,judysMarylebone:10,southbankWinterLight:20,thamesmeadModelRailway:10,adventureTravelShow:10,judysCrouchEnd:10,megaConLiveLondon:8,spiritOfChristmas:7,londonAnimeGamingCon:6,mcmLondonComicCon:6,judysEastLondon:5,judysHampstead:5,judysBlackheath:5,judysBattersea:5,judysChelsea:5,judysWandsworth:5,judysRegentsPark:5,vipRecordVictoria:9,futureIconsSelects:4,ceramicArtLondon:4,giantLondonFlea:4};
+ const counts={ealingRecordFair:72,canaryWharfWinterLights:60,londonComicMart:35,londonCoinFair:25,destinationsTravelShow:20,kewOrchids:37,londonFilmFair:25,judysHydePark:20,treasureHouseFair:14,freshArtFair:15,goldsmithsFair:12,judysMarylebone:10,southbankWinterLight:20,thamesmeadModelRailway:10,adventureTravelShow:10,judysCrouchEnd:10,megaConLiveLondon:8,spiritOfChristmas:7,londonAnimeGamingCon:6,mcmLondonComicCon:6,judysEastLondon:5,judysHampstead:5,judysBlackheath:5,judysBattersea:5,judysChelsea:5,judysWandsworth:5,judysRegentsPark:5,vipRecordVictoria:9,futureIconsSelects:4,ceramicArtLondon:4,giantLondonFlea:4,newGamePlus:4,britishArtFair:3,londonConcours:3};
  for(const [id,n] of Object.entries(counts))expect(result.slots.filter(r=>r.productionId===id)).toHaveLength(n);
  expect(result.slots.filter(r=>r.productionId==="canaryWharfWinterLights"&&r.field==="hours").every(r=>r.historicalStatus==="unknown"&&r.rechecks.every(c=>c.status==="still-unknown"))).toBe(true);
  expect(result.observations.find(o=>o.id==="recheck:canary-wharf-winter-lights:2026-12-04:visitor").outcome).toBe("page-inaccessible-via-retrieval-tool");
@@ -30,6 +30,8 @@ test("targeted rechecks append corroboration and unknowns without rewriting arch
  expect(result.slots.filter(r=>r.productionId==="vipRecordVictoria"&&r.historicalStatus==="unknown")).toHaveLength(3);
  expect(result.slots.filter(r=>r.productionId==="ceramicArtLondon"&&r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date)).toEqual(["2027-05-06"]);
  expect(result.slots.filter(r=>r.productionId==="giantLondonFlea"&&r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date)).toEqual(["2027-01-03"]);
+ expect(result.slots.filter(r=>r.productionId==="londonConcours"&&r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date)).toEqual(["2027-06-10"]);
+ expect(result.slots.filter(r=>r.productionId==="newGamePlus").every(r=>r.rechecks.some(c=>c.status==="corroborates-selected"))).toBe(true);
  const mcm=result.slots.filter(r=>r.productionId==="mcmLondonComicCon");
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="corroborates-selected")).map(r=>r.date).sort()).toEqual(["2027-05-28","2027-05-29","2027-05-30"]);
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date).sort()).toEqual(["2027-10-22","2027-10-23","2027-10-24"]);
