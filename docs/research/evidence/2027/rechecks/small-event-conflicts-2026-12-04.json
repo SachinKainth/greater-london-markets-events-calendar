@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "small-event-conflicts-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Scope-limited reconciliation of 14 previously corroborated priority fields; retain residual uncertainty.",
+  "observations": [
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:collect",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 11–18",
+      "facts": "26–28 February 2027 fair; 24–25 February previews."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:dulwich",
+      "sourceId": "source:https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "url": "https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "publisher": "CAMRA",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 435–453",
+      "facts": "27–29 May 2027, 12:00–22:30; Saturday may close earlier if stock runs out."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:winter-guide",
+      "sourceId": "source:https://hydeparkwinterwonderland.com/tickets-guide/",
+      "url": "https://hydeparkwinterwonderland.com/tickets-guide/",
+      "publisher": "Hyde Park Winter Wonderland",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 107–132",
+      "facts": "Free off-peak ticket model, standard £5.50 and peak £8.25 labels. Exact January slot availability not established."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:royal-parks",
+      "sourceId": "source:https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0",
+      "url": "https://www.royalparks.org.uk/whats-on/hyde-park-winter-wonderland-0",
+      "publisher": "The Royal Parks",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 155–188",
+      "facts": "Season ends 3 January 2027; key-information classification paid; links to organiser for booking."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:peckham",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 97–119",
+      "facts": "16 January Big South London Flea and 16–17 January Peckham Salvage Yard both at Unit 8, Copeland Park."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:motor-ticket",
+      "sourceId": "source:https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "url": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "publisher": "CarShowCo",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 17–21,28–60,104–106",
+      "facts": "Shared general admission Sat 09:30–17:00, Sun 09:30–16:00; selector offers weekend days only."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:motor-schedule",
+      "sourceId": "source:https://carshowco.com/motorsport/whats-on/event-timings-schedule/",
+      "url": "https://carshowco.com/motorsport/whats-on/event-timings-schedule/",
+      "publisher": "CarShowCo",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 28–52",
+      "facts": "General show timetable opens 09:00; Friday trade/race license only, weekend public/trade."
+    },
+    {
+      "id": "recheck:small-event-conflicts:2026-12-04:excel",
+      "sourceId": "source:https://www.excel.london/visitor/whats-on/motorsport-expo",
+      "url": "https://www.excel.london/visitor/whats-on/motorsport-expo",
+      "publisher": "ExCeL London",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 23–36",
+      "facts": "26–28 February 2027, venue lists 10:00–18:00 all days."
+    }
+  ],
+  "claims": [],
+  "scopeReviews": [
+    {
+      "id": "scope-review:collect-fair:2026-12-04:dates",
+      "productionId": "collectFair",
+      "field": "dates",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-5",
+        "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-5"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:collect-fair:2026-12-04:collectFair:archive-dates"
+      ],
+      "observationIds": [
+        "recheck:collect-fair:2026-12-04:exhibitor",
+        "recheck:small-event-conflicts:2026-12-04:collect"
+      ],
+      "note": "Explicitly 2027-dated organiser exhibitor portal separates 26–28 February fair from 24–25 February previews. The archived ticket-page 2026 heading is not evidence of a different 2027 date.",
+      "residual": "Visitor ticket page could not be retrieved in the previous pass. No preview access, hours or ticket terms inferred."
+    },
+    {
+      "id": "scope-review:dulwich-beer-cider-festival:2026-12-04:hours",
+      "productionId": "dulwichBeerCiderFestival",
+      "field": "hours",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-6",
+        "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/12/facts#atomic-1",
+        "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/12/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-27-hours",
+        "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-28-hours",
+        "recheck-claim:dulwich-beer-cider-festival:2026-12-04:dulwich-beer-cider-festival:2027-05-29-hours"
+      ],
+      "observationIds": [
+        "recheck:dulwich-beer-cider-festival:2026-12-04:camra",
+        "recheck:small-event-conflicts:2026-12-04:dulwich"
+      ],
+      "note": "The dedicated CAMRA event page specifies noon to 22:30 on each dated 2027 day, with Saturday stock-dependent closure. That is more specific than the archived index's 11:00 metadata.",
+      "residual": "Historical 11:00 index discrepancy retained; no fixed Saturday closing guarantee."
+    },
+    {
+      "id": "scope-review:hyde-park-winter-wonderland:2026-12-04:admission",
+      "productionId": "hydeParkWinterWonderland",
+      "field": "admission",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-flea-winter-evidence-2026-12-01.json#/sourceObservations/11/note#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:hyde-park-winter-wonderland:2026-12-04:hydeParkWinterWonderland:archive-admission"
+      ],
+      "observationIds": [
+        "recheck:hyde-park-winter-wonderland:2026-12-04:guide",
+        "recheck:small-event-conflicts:2026-12-04:winter-guide",
+        "recheck:small-event-conflicts:2026-12-04:royal-parks"
+      ],
+      "note": "The Royal Parks' general paid classification does not rule out off-peak free tickets in the organiser's seasonal variable-price model. The current guide expressly describes free off-peak and paid standard/peak tiers.",
+      "residual": "Exact January tariff and free-slot availability on any particular date remain unknown; guide's contradictory price-label text is retained in previous observation."
+    },
+    {
+      "id": "scope-review:peckham-salvage-yard:2026-12-04:dates",
+      "productionId": "peckhamSalvageYard",
+      "field": "dates",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-six-workstream-recheck-four-2026-12-03.json#/observations/35/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-three-2026-12-03.json#/observations/10/facts#atomic-1",
+        "claim:2027-six-workstream-recheck-two-2026-12-03.json#/observations/23/facts#atomic-1"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:peckham-salvage-yard:2026-12-04:peckhamSalvageYard:archive-dates"
+      ],
+      "observationIds": [
+        "recheck:peckham-salvage-yard:2026-12-04:calendar",
+        "recheck:peckham-salvage-yard:2026-12-04:jan",
+        "recheck:small-event-conflicts:2026-12-04:peckham"
+      ],
+      "note": "The calendar's 16–17 January range includes 17 January, which the earlier dated ticket corroborates. It also separately lists Big South London Flea on 16 January at the same venue. The conflict is whether 16 January is an additional distinct Salvage Yard occurrence, not the three selected dates.",
+      "residual": "Do not add 16 January as a second event without independent identity/access confirmation. April/October ticket retrieval failures retained."
+    },
+    {
+      "id": "scope-review:motorsport-expo-car-culture:2026-12-04:hours",
+      "productionId": "motorsportExpoCarCulture",
+      "field": "hours",
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "disposition": "selected-scope-supported",
+      "factIds": [
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/16/facts#atomic-3",
+        "claim:2027-hobbies-motoring-wellbeing-2026-12-03.json#/observations/18/facts#atomic-2"
+      ],
+      "corroboratingClaimIds": [
+        "recheck-claim:motorsport-expo-car-culture:2026-12-04:car-culture-uk:2027-02-27-hours",
+        "recheck-claim:motorsport-expo-car-culture:2026-12-04:car-culture-uk:2027-02-28-hours",
+        "recheck-claim:motorsport-expo-car-culture:2026-12-04:motorsport-expo:2027-02-27-hours",
+        "recheck-claim:motorsport-expo-car-culture:2026-12-04:motorsport-expo:2027-02-28-hours"
+      ],
+      "observationIds": [
+        "recheck:motorsport-expo-car-culture:2026-12-04:culture",
+        "recheck:motorsport-expo-car-culture:2026-12-04:motorsport",
+        "recheck:small-event-conflicts:2026-12-04:motor-ticket",
+        "recheck:small-event-conflicts:2026-12-04:motor-schedule",
+        "recheck:small-event-conflicts:2026-12-04:excel"
+      ],
+      "note": "The general-admission ticket terms specify 09:30–17:00 Saturday and 09:30–16:00 Sunday, with shared access. The general show timetable lists 09:00 openings, and ExCeL lists 10:00–18:00. The selected values are explicitly scoped to general admission, so use the ticket-specific source rather than general venue/show schedules.",
+      "residual": "All conflicting broader times remain recorded; Friday is trade/race-license-only on organiser schedule. Recheck ticket terms before attending."
+    }
+  ]
+}
