@@ -15,15 +15,18 @@ export function targetedReviewQueue(rows,result){
  const reviewed=new Map();
  const reviewIds=new Set();
  for(const review of result.scopeReviews??[]){
-  if(reviewIds.has(review.id)||review.disposition!=="conflict-outside-reviewed-scope"||!review.note||!review.dates?.length||!review.excludedDates?.length||!review.factIds?.length)throw new Error("Invalid scope review "+review.id);
+  const excluded=review.disposition==="conflict-outside-reviewed-scope";
+  const supported=review.disposition==="selected-scope-supported";
+  if(reviewIds.has(review.id)||(!excluded&&!supported)||!review.note||!review.dates?.length||!review.factIds?.length|| (excluded&&!review.excludedDates?.length) || (supported&&(!review.residual||!review.corroboratingClaimIds?.length||!review.observationIds?.length)))throw new Error("Invalid scope review "+review.id);
+  if(supported&&!review.observationIds.every(id=>result.observations.some(o=>o.id===id&&o.outcome==="retrieved-page-text")))throw new Error("Missing scope review observation "+review.id);
   reviewIds.add(review.id);
-  for(const date of review.excludedDates){
+  for(const date of review.excludedDates??[]){
    const k=key({...review,date});
    if(review.dates.includes(date)||!rechecked.get(k)?.rechecks.some(c=>c.claimId===review.excludedScopeClaimId&&c.status==="still-unknown"))throw new Error("Unpreserved excluded scope "+review.id+" "+date);
   }
   for(const date of review.dates){
    const k=key({...review,date}),row=originals.get(k),s=rechecked.get(k);
-   if(!row||!s?.rechecks.some(c=>c.claimId===review.corroboratingClaimId&&c.status==="corroborates-selected"))throw new Error("Missing scoped corroboration "+review.id+" "+date);
+   if(!row||!s?.rechecks.some(c=>(review.corroboratingClaimIds??[review.corroboratingClaimId]).includes(c.claimId)&&c.status==="corroborates-selected"))throw new Error("Missing scoped corroboration "+review.id+" "+date);
    const leads=(row.atomicFieldLeads??[]).filter(f=>["source-conflict","difference"].includes(f.status));
    if(!review.factIds.every(id=>leads.some(f=>f.factId===id)))throw new Error("Unknown conflict fact in scope review "+review.id+" "+date);
    if(leads.every(f=>review.factIds.includes(f.factId)))reviewed.set(k,review.id);
