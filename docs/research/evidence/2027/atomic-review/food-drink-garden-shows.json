@@ -1,0 +1,1224 @@
+{
+  "schemaVersion": 1,
+  "batch": "food-drink-garden-shows",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, session-specific hours, prices, parent programme scope, metadata, disagreements and unknowns. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "rhsChelseaFlowerShow",
+      "candidateKey": "rhs-chelsea",
+      "rawValue": {
+        "location": "Royal Hospital Chelsea, Royal Hospital Road, London SW3 4SR",
+        "sessions": [
+          {
+            "date": "2027-05-18",
+            "time": "08:00–20:00 (RHS members' days)"
+          },
+          {
+            "date": "2027-05-19",
+            "time": "08:00–20:00 (RHS members' days)"
+          },
+          {
+            "date": "2027-05-20",
+            "time": "08:00–20:00"
+          },
+          {
+            "date": "2027-05-21",
+            "time": "08:00–20:00; Chelsea Late 17:30–22:00 (separate session)"
+          },
+          {
+            "date": "2027-05-22",
+            "time": "08:00–17:30"
+          }
+        ],
+        "note": "Explicit 2027 hours and eligibility; members-only first two days clearly labelled, public Thursday–Saturday. Friday late session not a separate day. Gala preview excluded from staged scope; no ticket tariff assumed. Plant sell-off Saturday 16:00–17:30 within published hours."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Royal Hospital Chelsea, Royal Hospital Road, London SW3 4SR",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-18",
+            "2027-05-19",
+            "2027-05-20",
+            "2027-05-21",
+            "2027-05-22"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": "08:00–20:00 (RHS members' days)",
+          "scope": "2027-05-18; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": "08:00–20:00 (RHS members' days)",
+          "scope": "2027-05-19; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "hours",
+          "value": "08:00–20:00",
+          "scope": "2027-05-20; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": "08:00–20:00; Chelsea Late 17:30–22:00 (separate session)",
+          "scope": "2027-05-21; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-7",
+          "field": "hours",
+          "value": "08:00–17:30",
+          "scope": "2027-05-22; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-8",
+          "field": "eligibility",
+          "value": "RHS members only",
+          "scope": "18–19 May",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-9",
+          "field": "eligibility",
+          "value": "Public",
+          "scope": "20–22 May",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-10",
+          "field": "hours",
+          "value": "17:30–22:00",
+          "scope": "Friday Chelsea Late; separate session",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-11",
+          "field": "programme",
+          "value": "Gala preview",
+          "scope": "excluded from staged scope",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not a public day entry."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-12",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor tariff",
+          "disposition": "unresolved",
+          "rationale": "Not assumed."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/0/facts#atomic-13",
+          "field": "hours",
+          "value": "16:00–17:30",
+          "scope": "Saturday plant sell-off",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.hrp.org.uk/hampton-court-palace/whats-on/?types=2551",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamptonCourtFoodFestival",
+      "candidateKey": "hampton-court-food",
+      "rawValue": {
+        "location": "Hampton Court Palace, East Molesey, Greater London",
+        "sessions": [
+          {
+            "date": "2027-08-28",
+            "time": "10:00–18:00"
+          },
+          {
+            "date": "2027-08-29",
+            "time": "10:00–18:00"
+          },
+          {
+            "date": "2027-08-30",
+            "time": "10:00–18:00"
+          }
+        ],
+        "note": "2027 dates and hours explicit in visitor programme; included in palace admission, members free with prebooking."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "Hampton Court Palace, East Molesey, Greater London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-08-28",
+            "2027-08-29",
+            "2027-08-30"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-08-28; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-08-29; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-5",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "2027-08-30; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-6",
+          "field": "admission",
+          "value": "Included in palace admission",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/1/facts#atomic-7",
+          "field": "admission",
+          "value": "Free with prebooking",
+          "scope": "members",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.hrp.org.uk/travel-trade/fanfare-newsletter/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamptonCourtFestiveFayre",
+      "candidateKey": "hampton-court-festive",
+      "rawValue": {
+        "location": "Hampton Court Palace, East Molesey, Greater London",
+        "sessions": [
+          {
+            "date": "2027-12-03"
+          },
+          {
+            "date": "2027-12-04"
+          },
+          {
+            "date": "2027-12-05"
+          },
+          {
+            "date": "2027-12-10"
+          },
+          {
+            "date": "2027-12-11"
+          },
+          {
+            "date": "2027-12-12"
+          }
+        ],
+        "note": "Travel-trade newsletter explicitly confirms six 2027 dates and artisan stalls. Public visitor page still for 2026; no 2027 hours or admission price inferred."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Hampton Court Palace, East Molesey, Greater London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-12-03",
+            "2027-12-04",
+            "2027-12-05",
+            "2027-12-10",
+            "2027-12-11",
+            "2027-12-12"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-3",
+          "field": "source-context",
+          "value": "Travel-trade newsletter",
+          "scope": "six target-year dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-4",
+          "field": "programme",
+          "value": "Artisan stalls",
+          "scope": "festive fayre",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-5",
+          "field": "page-edition",
+          "value": "2026",
+          "scope": "visitor page",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not reused for 2027."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-6",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 visitor hours",
+          "disposition": "unresolved",
+          "rationale": "Not inferred."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/2/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 visitor price",
+          "disposition": "unresolved",
+          "rationale": "Not inferred."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "veganFestivalKingston",
+      "candidateKey": "vegan-festival-kingston",
+      "rawValue": {
+        "location": "Tolworth Recreation Centre, Fullers Way North, Surbiton KT6 7LQ",
+        "sessions": [
+          {
+            "date": "2027-09-18",
+            "time": "10:30–16:30"
+          }
+        ],
+        "note": "Standard £5.50, under 16 free, VIP £16. Venue and date explicitly announced."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "Tolworth Recreation Centre, Fullers Way North, Surbiton KT6 7LQ",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-09-18"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "10:30–16:30",
+          "scope": "2027-09-18; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-4",
+          "field": "admission",
+          "value": "£5.50",
+          "scope": "standard",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "under 16",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/3/facts#atomic-6",
+          "field": "admission",
+          "value": "£16",
+          "scope": "VIP",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "veganFestivalWalthamstow",
+      "candidateKey": "vegan-festival-walthamstow",
+      "rawValue": {
+        "location": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+        "sessions": [
+          {
+            "date": "2027-04-04",
+            "time": "12:00–18:00"
+          }
+        ],
+        "note": "Standard £6.50, under 16 free, VIP £17. Correct venue name and spelling; source URL retains misspelling."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Big Penny Social, 1 Priestley Way, London E17 6AL",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-04-04"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "2027-04-04; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "admission",
+          "value": "£6.50",
+          "scope": "standard",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "under 16",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-6",
+          "field": "admission",
+          "value": "£17",
+          "scope": "VIP",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/4/facts#atomic-7",
+          "field": "source-context",
+          "value": "URL retains venue misspelling",
+          "scope": "source URL",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "rawValue": {
+        "location": "Dulwich Hamlet FC, Champion Hill Stadium, East Dulwich, London",
+        "sessions": [
+          {
+            "date": "2027-05-27",
+            "time": "12:00–22:30"
+          },
+          {
+            "date": "2027-05-28",
+            "time": "12:00–22:30"
+          },
+          {
+            "date": "2027-05-29",
+            "time": "12:00–22:30 (may close earlier if stock runs out)"
+          }
+        ],
+        "note": "Detailed organiser text states noon opening despite CAMRA event-list 11:00 metadata. Member glass charge £2; nonmember £5 includes glass. No advance purchase required. Saturday may close early."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Dulwich Hamlet FC, Champion Hill Stadium, East Dulwich, London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-27",
+            "2027-05-28",
+            "2027-05-29"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00–22:30",
+          "scope": "2027-05-27; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "hours",
+          "value": "12:00–22:30",
+          "scope": "2027-05-28; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-5",
+          "field": "hours",
+          "value": "12:00–22:30 (may close earlier if stock runs out)",
+          "scope": "2027-05-29; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-6",
+          "field": "hours",
+          "value": "12:00",
+          "scope": "opening",
+          "disposition": "conflict",
+          "rationale": "CAMRA event-list metadata says 11:00."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-7",
+          "field": "fee",
+          "value": "£2",
+          "scope": "member glass charge",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-8",
+          "field": "admission",
+          "value": "£5 includes glass",
+          "scope": "nonmember",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-9",
+          "field": "ticketing",
+          "value": "No advance purchase required",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/5/facts#atomic-10",
+          "field": "exceptions",
+          "value": "May close earlier if stock runs out",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.freefromfestival.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "freeFromFestivalLondon",
+      "candidateKey": "free-from-festival-london",
+      "rawValue": {
+        "location": "Woolwich Works, Woolwich, London",
+        "sessions": [
+          {
+            "date": "2027-05-29"
+          },
+          {
+            "date": "2027-05-30"
+          }
+        ],
+        "note": "Organiser dates and venue explicit; signup rather than ticket release for London. Hours and price unannounced."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "Woolwich Works, Woolwich, London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-29",
+            "2027-05-30"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "ticket-release",
+          "value": "Signup rather than ticket release",
+          "scope": "London event",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "visitor hours",
+          "disposition": "unresolved",
+          "rationale": "Unannounced."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/6/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor price",
+          "disposition": "unresolved",
+          "rationale": "Unannounced."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.thewhiskyexchange.com/about/events",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "welcomeToWhisky",
+      "candidateKey": "welcome-to-whisky",
+      "rawValue": {
+        "location": "Glaziers Hall, London Bridge, London",
+        "sessions": [
+          {
+            "date": "2027-02-26",
+            "time": "17:30–21:30"
+          },
+          {
+            "date": "2027-02-27",
+            "time": "12:00–17:00"
+          }
+        ],
+        "note": "Public events page explicitly names 2027 sessions and venue. Trade page refers to February 2026, not applicable to 2027. Show site corroborates dates. Public price not independently established."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Glaziers Hall, London Bridge, London",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-02-26",
+            "2027-02-27"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "17:30–21:30",
+          "scope": "2027-02-26; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "hours",
+          "value": "12:00–17:00",
+          "scope": "2027-02-27; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-5",
+          "field": "dates",
+          "value": "February 2026",
+          "scope": "trade page",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not applicable to public 2027."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-6",
+          "field": "source-context",
+          "value": "Show site corroborates dates",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/7/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "public price",
+          "disposition": "unresolved",
+          "rationale": "Not independently established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://whiskyshow.com/london/about-the-show/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "whiskyShowLondon",
+      "candidateKey": "whisky-show-london",
+      "rawValue": {
+        "location": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+        "sessions": [
+          {
+            "date": "2027-10-01",
+            "time": "16:00–21:00"
+          },
+          {
+            "date": "2027-10-02",
+            "time": "11:30–18:00"
+          },
+          {
+            "date": "2027-10-03",
+            "time": "11:30–17:30"
+          }
+        ],
+        "note": "Last pours 20:30, 17:30, 17:00 respectively. Early bird Fri £85, Sat £130, Sun early bird £100, weekend £210, three-day £275. Keep ticket prices as evidence, not production admission fields."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-10-01",
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "scope": "explicit archived sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": "16:00–21:00",
+          "scope": "2027-10-01; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "hours",
+          "value": "11:30–18:00",
+          "scope": "2027-10-02; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-5",
+          "field": "hours",
+          "value": "11:30–17:30",
+          "scope": "2027-10-03; recorded session terms",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-6",
+          "field": "last-pour",
+          "value": "20:30",
+          "scope": "Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-7",
+          "field": "last-pour",
+          "value": "17:30",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-8",
+          "field": "last-pour",
+          "value": "17:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-9",
+          "field": "admission",
+          "value": "£85",
+          "scope": "Friday early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-10",
+          "field": "admission",
+          "value": "£130",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-11",
+          "field": "admission",
+          "value": "£100",
+          "scope": "Sunday early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-12",
+          "field": "admission",
+          "value": "£210",
+          "scope": "weekend",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/8/facts#atomic-13",
+          "field": "admission",
+          "value": "£275",
+          "scope": "three-day",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.hrp.org.uk/travel-trade/fanfare-newsletter/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamptonCourtFoodFestival",
+      "candidateKey": "hampton-court-food",
+      "rawValue": "2027 schedule confirms 28–30 August. Visitor programme provides hours and admission conditions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "dates",
+          "value": "28–30 August 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "source-context",
+          "value": "Visitor programme provides hours and admission conditions",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.hrp.org.uk/hampton-court-palace/whats-on/hampton-court-palace-festive-fayre/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hamptonCourtFestiveFayre",
+      "candidateKey": "hampton-court-festive",
+      "rawValue": "Public page currently gives 4–6 and 11–13 December 2026; not reused for 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": "4–6 and 11–13 December 2026",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not reused for 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.sel.camra.org.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "rawValue": "2027 dates and Dulwich Hamlet FC corroborated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "dates",
+          "value": "2027 dates corroborated",
+          "scope": "festival; no exact dates in this extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/11/facts#atomic-2",
+          "field": "venue",
+          "value": "Dulwich Hamlet FC",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://camra.org.uk/events/list?category=1",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "dulwichBeerCiderFestival",
+      "candidateKey": "dulwich-beer-cider-festival",
+      "rawValue": "Indexed listing 11:00 metadata conflicts with dedicated event prose 12:00; detailed text preferred.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "hours",
+          "value": "11:00",
+          "scope": "indexed opening metadata",
+          "disposition": "conflict",
+          "rationale": "Dedicated event prose says 12:00."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "12:00",
+          "scope": "dedicated event prose",
+          "disposition": "conflict",
+          "rationale": "Archive prefers detailed prose over 11:00 metadata."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://whiskyshow.com/welcome-to-whisky/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "welcomeToWhisky",
+      "candidateKey": "welcome-to-whisky",
+      "rawValue": "Public site confirms 26–27 February 2027 and Glaziers Hall.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": "26–27 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "venue",
+          "value": "Glaziers Hall",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://trade.thewhiskyexchange.com/trade-events/5/welcome-to-whisky",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "welcomeToWhisky",
+      "candidateKey": "welcome-to-whisky",
+      "rawValue": "Explicit 27 February 2026 trade session 12–16; not applicable to 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": "27 February 2026",
+          "scope": "trade session",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not applicable to 2027."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "hours",
+          "value": "12:00–16:00",
+          "scope": "2026 trade session",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 public hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-food-drink-garden-shows-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-food-drink-garden-shows-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://whiskyshow.com/london/faq/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "whiskyShowLondon",
+      "candidateKey": "whisky-show-london",
+      "rawValue": "Old Billingsgate address and 2027 dates corroborated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "venue",
+          "value": "Old Billingsgate",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-food-drink-garden-shows-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "dates",
+          "value": "2027 dates corroborated",
+          "scope": "no exact dates in this extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
