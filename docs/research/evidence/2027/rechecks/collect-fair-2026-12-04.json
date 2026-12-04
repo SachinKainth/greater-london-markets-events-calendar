@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "collect-fair-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; preserve scope and unresolved terms.",
+  "observations": [
+    {
+      "id": "recheck:collect-fair:2026-12-04:exhibitor",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "url": "https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "publisher": "Crafts Council",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 11–18",
+      "facts": "Explicit 2027 fair 26–28 February at Somerset House; preview days 24–25 February. Application fees are exhibitor fees, not visitor prices."
+    },
+    {
+      "id": "recheck:collect-fair:2026-12-04:tickets",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Direct retrieval failed; no fresh visitor ticket terms or hours established."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:collect-fair:2026-12-04:collectFair:archive-dates",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-26",
+          "2027-02-27",
+          "2027-02-28"
+        ]
+      },
+      "historicalDecisionId": "decision:collectFair:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-26",
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "observationIds": [
+        "recheck:collect-fair:2026-12-04:exhibitor"
+      ],
+      "note": "Organiser's exhibitor portal explicitly separates preview dates; selected public date envelope supported, ticket terms not rechecked."
+    }
+  ]
+}

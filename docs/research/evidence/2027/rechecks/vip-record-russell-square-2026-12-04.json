@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "vip-record-russell-square-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; preserve scope and unresolved terms.",
+  "observations": [
+    {
+      "id": "recheck:vip-record-russell-square:2026-12-04:march",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+      "url": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766",
+      "publisher": "VIP Record Fairs Limited / Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 115–136,157–163",
+      "facts": "14 March 2027, early admission 09:00 £8, general 11:00–15:30 £4. Fast-track tickets through Eventbrite; fees not established. Royal National Hotel."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:vip-record-russell-square:2026-12-04:vipRecordRussellSquare:archive-march-hours",
+      "productionId": "vipRecordRussellSquare",
+      "candidateKey": "vip-record-russell-square",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordRussellSquare:archive-march-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "09:00–15:30 (general admission from 11:00)",
+      "observationIds": [
+        "recheck:vip-record-russell-square:2026-12-04:march"
+      ],
+      "note": "March only; no October hours or prices extrapolated."
+    },
+    {
+      "id": "recheck-claim:vip-record-russell-square:2026-12-04:vipRecordRussellSquare:archive-march-admission",
+      "productionId": "vipRecordRussellSquare",
+      "candidateKey": "vip-record-russell-square",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-14"
+        ]
+      },
+      "historicalDecisionId": "decision:vipRecordRussellSquare:archive-march-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "earlyGBP": 8,
+        "generalGBP": 4,
+        "fastTrackFees": null
+      },
+      "observationIds": [
+        "recheck:vip-record-russell-square:2026-12-04:march"
+      ],
+      "note": "March only; no October hours or prices extrapolated."
+    }
+  ]
+}
