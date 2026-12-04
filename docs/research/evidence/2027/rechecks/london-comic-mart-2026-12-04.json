@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "london-comic-mart-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only high-impact source recheck, no calendar or historical edits.",
+  "observations": [
+    {
+      "id": "recheck:london-comic-mart:2026-12-04:calendar",
+      "sourceId": "source:https://londoncomicmart.co.uk/events/",
+      "url": "https://londoncomicmart.co.uk/events/",
+      "publisher": "Showmasters",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 20–95",
+      "facts": "Seven individually listed 2027 dates; all 11:00–16:00 at Royal National Hotel, 38–51 Bedford Way."
+    },
+    {
+      "id": "recheck:london-comic-mart:2026-12-04:january",
+      "sourceId": "source:https://londoncomicmart.co.uk/event/january-2027/",
+      "url": "https://londoncomicmart.co.uk/event/january-2027/",
+      "publisher": "Showmasters",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 5–34",
+      "facts": "31 January edition: 11:00–16:00; £5 11–12, £1 12–14, free 14–16; venue postcode WC1H 0DG."
+    },
+    {
+      "id": "recheck:london-comic-mart:2026-12-04:home",
+      "sourceId": "source:https://londoncomicmart.co.uk/",
+      "url": "https://londoncomicmart.co.uk/",
+      "publisher": "Showmasters",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–30,47–52",
+      "facts": "Standing opening hours and tiered prices match January; shared entry with London Pop & Collectibles Market, same venue/date. Venue postcode confirmed."
+    },
+    {
+      "id": "recheck:london-comic-mart:2026-12-04:pop",
+      "sourceId": "source:https://londonpopmarket.com/",
+      "url": "https://londonpopmarket.com/",
+      "publisher": "Showmasters",
+      "role": "co-located programme organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 7–54",
+      "facts": "All seven 2027 dates agree, shared ticket and standing tiered entry prices; same venue."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:london-comic-mart:2026-12-04:dates",
+      "productionId": "londonComicMart",
+      "candidateKey": "london-comic-mart",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "historicalDecisionId": "decision:london-comic-mart:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-31",
+        "2027-03-21",
+        "2027-05-09",
+        "2027-06-20",
+        "2027-08-08",
+        "2027-10-24",
+        "2027-12-05"
+      ],
+      "observationIds": [
+        "recheck:london-comic-mart:2026-12-04:calendar",
+        "recheck:london-comic-mart:2026-12-04:pop"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:london-comic-mart:2026-12-04:venue",
+      "productionId": "londonComicMart",
+      "candidateKey": "london-comic-mart",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "historicalDecisionId": "decision:london-comic-mart:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "observationIds": [
+        "recheck:london-comic-mart:2026-12-04:calendar",
+        "recheck:london-comic-mart:2026-12-04:home"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:london-comic-mart:2026-12-04:hours",
+      "productionId": "londonComicMart",
+      "candidateKey": "london-comic-mart",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "historicalDecisionId": "decision:london-comic-mart:hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:london-comic-mart:2026-12-04:calendar"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:london-comic-mart:2026-12-04:admission",
+      "productionId": "londonComicMart",
+      "candidateKey": "london-comic-mart",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "historicalDecisionId": "decision:london-comic-mart:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "mixed",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 5,
+            "from": "11:00",
+            "until": "12:00"
+          },
+          {
+            "amount": 1,
+            "from": "12:00",
+            "until": "14:00"
+          },
+          {
+            "amount": 0,
+            "from": "14:00",
+            "until": "16:00"
+          }
+        ],
+        "editionSpecificCheck": [
+          "2027-01-31"
+        ]
+      },
+      "observationIds": [
+        "recheck:london-comic-mart:2026-12-04:january",
+        "recheck:london-comic-mart:2026-12-04:home",
+        "recheck:london-comic-mart:2026-12-04:pop"
+      ],
+      "note": "Standing tariff with January edition explicitly checked; not independent edition-specific pricing for later dates."
+    },
+    {
+      "id": "recheck-claim:london-comic-mart:2026-12-04:eligibility",
+      "productionId": "londonComicMart",
+      "candidateKey": "london-comic-mart",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-31",
+          "2027-03-21",
+          "2027-05-09",
+          "2027-06-20",
+          "2027-08-08",
+          "2027-10-24",
+          "2027-12-05"
+        ]
+      },
+      "historicalDecisionId": "decision:londonComicMart:pilot-field-publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Public admission; shared London Pop & Collectibles Market ticket",
+      "observationIds": [
+        "recheck:london-comic-mart:2026-12-04:calendar",
+        "recheck:london-comic-mart:2026-12-04:home",
+        "recheck:london-comic-mart:2026-12-04:pop"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "canary-wharf-winter-lights-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only high-impact source recheck, no calendar or historical edits.",
+  "observations": [
+    {
+      "id": "recheck:canary-wharf-winter-lights:2026-12-04:press",
+      "sourceId": "source:https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "url": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "publisher": "Canary Wharf Group",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": "2026-10-08",
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–16",
+      "facts": "Announcement dated 8 October 2026: 19–30 January 2027, district-wide outdoor light art, free public attendance. Artist line-up due January 2027; opening hours not specified."
+    },
+    {
+      "id": "recheck:canary-wharf-winter-lights:2026-12-04:visitor",
+      "sourceId": "source:https://canarywharf.com/whats-on/winter-lights/",
+      "url": "https://canarywharf.com/whats-on/winter-lights/",
+      "publisher": "Canary Wharf",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "No readable lines returned by retrieval; no inference about published programme, hours or HTTP status."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:canary-wharf-winter-lights:2026-12-04:dates",
+      "productionId": "canaryWharfWinterLights",
+      "candidateKey": "canary-wharf-winter-lights",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:canary-wharf-winter-lights:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "observationIds": [
+        "recheck:canary-wharf-winter-lights:2026-12-04:press"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:canary-wharf-winter-lights:2026-12-04:venue",
+      "productionId": "canaryWharfWinterLights",
+      "candidateKey": "canary-wharf-winter-lights",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:canary-wharf-winter-lights:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Canary Wharf estate, London",
+      "observationIds": [
+        "recheck:canary-wharf-winter-lights:2026-12-04:press"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:canary-wharf-winter-lights:2026-12-04:admission",
+      "productionId": "canaryWharfWinterLights",
+      "candidateKey": "canary-wharf-winter-lights",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:canary-wharf-winter-lights:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "free",
+        "currency": "GBP",
+        "amount": 0
+      },
+      "observationIds": [
+        "recheck:canary-wharf-winter-lights:2026-12-04:press"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:canary-wharf-winter-lights:2026-12-04:publicEligibility",
+      "productionId": "canaryWharfWinterLights",
+      "candidateKey": "canary-wharf-winter-lights",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:canary-wharf-winter-lights:publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public",
+      "observationIds": [
+        "recheck:canary-wharf-winter-lights:2026-12-04:press"
+      ],
+      "note": "Rechecked against directly retrieved page text; historical scope preserved."
+    },
+    {
+      "id": "recheck-claim:canary-wharf-winter-lights:2026-12-04:hours",
+      "productionId": "canaryWharfWinterLights",
+      "candidateKey": "canary-wharf-winter-lights",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-19",
+          "2027-01-20",
+          "2027-01-21",
+          "2027-01-22",
+          "2027-01-23",
+          "2027-01-24",
+          "2027-01-25",
+          "2027-01-26",
+          "2027-01-27",
+          "2027-01-28",
+          "2027-01-29",
+          "2027-01-30"
+        ]
+      },
+      "historicalDecisionId": "decision:canary-wharf-winter-lights:hours:v1",
+      "status": "still-unknown",
+      "normalizedValue": null,
+      "observationIds": [
+        "recheck:canary-wharf-winter-lights:2026-12-04:press"
+      ],
+      "note": "No hours in announcement; check visitor programme when readable."
+    }
+  ]
+}
