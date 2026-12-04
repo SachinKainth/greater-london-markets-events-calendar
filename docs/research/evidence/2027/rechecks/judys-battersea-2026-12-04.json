@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-battersea-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-battersea:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec",
+      "url": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–19,37–41,62–64",
+      "facts": "14 Feb 2027; 10:30–15:30; Battersea Arts Centre, Lavender Hill SW11 5TN. Published £4 admission, under 16 free. Other price tiers and fees not established."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-battersea:2026-12-04:dates",
+      "productionId": "judysBattersea",
+      "candidateKey": "judys-battersea",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-battersea:2027-02-14-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-14"
+      ],
+      "observationIds": [
+        "recheck:judys-battersea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-battersea:2026-12-04:hours",
+      "productionId": "judysBattersea",
+      "candidateKey": "judys-battersea",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-battersea:2027-02-14-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-battersea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-battersea:2026-12-04:venue",
+      "productionId": "judysBattersea",
+      "candidateKey": "judys-battersea",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-battersea:2027-02-14-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Battersea Arts Centre, Lavender Hill SW11 5TN",
+      "observationIds": [
+        "recheck:judys-battersea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-battersea:2026-12-04:publicEligibility",
+      "productionId": "judysBattersea",
+      "candidateKey": "judys-battersea",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-battersea:2027-02-14-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-battersea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-battersea:2026-12-04:admission",
+      "productionId": "judysBattersea",
+      "candidateKey": "judys-battersea",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-14"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-battersea:2027-02-14-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "Published £4 entry; under 16 free; other tiers/fees unverified",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-battersea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    }
+  ]
+}

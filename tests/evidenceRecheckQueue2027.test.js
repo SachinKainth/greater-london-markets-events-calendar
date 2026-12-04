@@ -16,11 +16,28 @@ test("event-level priority queue recognises corroboration without discarding con
  const kew=queue.filter(r=>r.productionId==="kewOrchids");
  expect(kew).toHaveLength(32);
  expect(kew.every(r=>r.scopeReviewId==="scope-review:kew-orchids:2026-12-04:non-monday-hours"&&r.recheckStatus==="corroborated-conflict-scope-reviewed")).toBe(true);
- expect(s.scopedConflictReviewsCompleted).toBe(32);
+ expect(s.scopedConflictReviewsCompleted).toBe(68);
+ const adjudicated=queue.filter(r=>["treasureHouseFair","goldsmithsFair","southbankWinterLight"].includes(r.productionId));
+ expect(adjudicated).toHaveLength(36);
+ expect(adjudicated.every(r=>r.recheckStatus==="corroborated-conflict-scope-reviewed")).toBe(true);
+ const invalidObservation=recheckCoverage(db,rows,readRechecks(root));
+ invalidObservation.scopeReviews.find(r=>r.disposition==="selected-scope-supported").observationIds.push("missing-observation");
+ expect(()=>targetedReviewQueue(rows,invalidObservation)).toThrow("Missing scope review observation");
  expect(queue.filter(r=>r.productionId==="mcmLondonComicCon"&&r.date.startsWith("2027-10")).every(r=>r.recheckStatus==="current-source-conflict-review-required")).toBe(true);
  const invalid=recheckCoverage(db,rows,readRechecks(root));
  invalid.scopeReviews[0].factIds.push("nonexistent-fact");
  expect(()=>targetedReviewQueue(rows,invalid)).toThrow("Unknown conflict fact");
  expect(s.historicalQueueChanged).toBe(false);expect(s.productionChanged).toBe(false);
+ const conflictSlots=queue.filter(r=>["corroborated-conflict-review-still-required","current-source-conflict-review-required"].includes(r.recheckStatus));
+ const byId=new Map();
+ for(const row of conflictSlots){
+  const original=rows.find(r=>r.kind===row.kind&&r.productionId===row.productionId&&r.date===row.date&&r.field===row.field);
+  for(const f of original.atomicFieldLeads.filter(f=>["source-conflict","difference"].includes(f.status))){
+   const k=JSON.stringify([row.productionId,row.field,f.factId]);
+   if(!byId.has(k))byId.set(k,{productionId:row.productionId,field:row.field,...f,affectedDates:[]});
+   byId.get(k).affectedDates.push(row.date);
+  }
+ }
+ console.log("TARGETED_CONFLICT_FACT_CHECKPOINT "+JSON.stringify([...byId.values()]));
  console.log("TARGETED_QUEUE_CHECKPOINT "+JSON.stringify({...s,remainingByEvent:s.remainingByEvent.map(({productionId,slots,fields})=>({productionId,slots,fields}))}));
 });

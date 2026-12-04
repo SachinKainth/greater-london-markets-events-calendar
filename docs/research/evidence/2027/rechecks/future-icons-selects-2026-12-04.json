@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "future-icons-selects-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:future-icons-selects:2026-12-04:announcement",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "url": "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "publisher": "Future Icons",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–23,36–47",
+      "facts": "Organiser's application announcement explicitly lists 12–15 May 2027 at Shoreditch Tab Centre. One introductory sentence incorrectly refers to 2026; heading and key information both say 2027."
+    },
+    {
+      "id": "recheck:future-icons-selects:2026-12-04:tickets",
+      "sourceId": "source:https://www.futureicons.co.uk/booktickets",
+      "url": "https://www.futureicons.co.uk/booktickets",
+      "publisher": "Future Icons",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 8–21",
+      "facts": "Ticket page still describes 2026 dates, venue, hours and free admission. Not applicable to 2027."
+    },
+    {
+      "id": "recheck:future-icons-selects:2026-12-04:media-pack",
+      "sourceId": "source:https://www.futureicons.co.uk/s/Future-Icons-Selects-2027-Media-Pack.pdf",
+      "url": "https://www.futureicons.co.uk/s/Future-Icons-Selects-2027-Media-Pack.pdf",
+      "publisher": "Future Icons",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Linked media pack could not be opened; no page contents independently inspected."
+    },
+    {
+      "id": "recheck:future-icons-selects:2026-12-04:archived-media-url",
+      "sourceId": "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2",
+      "url": "https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=2",
+      "publisher": "Future Icons",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": null,
+      "facts": "Historical media-pack URL also failed direct retrieval; no PDF screenshot or text verified."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:future-icons-selects:2026-12-04:futureIconsSelects:archive-dates",
+      "productionId": "futureIconsSelects",
+      "candidateKey": "future-icons-selects",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-12",
+          "2027-05-13",
+          "2027-05-14",
+          "2027-05-15"
+        ]
+      },
+      "historicalDecisionId": "decision:futureIconsSelects:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-05-12",
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15"
+      ],
+      "observationIds": [
+        "recheck:future-icons-selects:2026-12-04:announcement"
+      ],
+      "note": "2027 event envelope directly corroborated; exact public session and private view terms not independently reverified."
+    }
+  ]
+}

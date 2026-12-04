@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-blackheath-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-blackheath:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
+      "url": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–58,72–79,98–100",
+      "facts": "13 Feb 2027; 11:00–15:30; Blackheath Halls, 23 Lee Road SE3 9RQ. Early online £5, noon/12:30 online £4, door noon £5, 13:00 £4, 14:30 £2, 15:00 free. Under 16 free, online fee extra."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-blackheath:2026-12-04:dates",
+      "productionId": "judysBlackheath",
+      "candidateKey": "judys-blackheath",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-blackheath:dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-13"
+      ],
+      "observationIds": [
+        "recheck:judys-blackheath:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-blackheath:2026-12-04:hours",
+      "productionId": "judysBlackheath",
+      "candidateKey": "judys-blackheath",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-blackheath:hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-blackheath:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-blackheath:2026-12-04:venue",
+      "productionId": "judysBlackheath",
+      "candidateKey": "judys-blackheath",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-blackheath:venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "23 Lee Road SE3 9RQ",
+      "observationIds": [
+        "recheck:judys-blackheath:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-blackheath:2026-12-04:publicEligibility",
+      "productionId": "judysBlackheath",
+      "candidateKey": "judys-blackheath",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-blackheath:publicEligibility:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-blackheath:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-blackheath:2026-12-04:admission",
+      "productionId": "judysBlackheath",
+      "candidateKey": "judys-blackheath",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-13"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-blackheath:admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "mixed",
+        "currency": "GBP",
+        "options": [
+          {
+            "amount": 5,
+            "channel": "online",
+            "label": "early"
+          },
+          {
+            "amount": 4,
+            "channel": "online",
+            "from": "12:00"
+          },
+          {
+            "amount": 5,
+            "channel": "door",
+            "from": "12:00"
+          },
+          {
+            "amount": 4,
+            "channel": "door",
+            "from": "13:00"
+          },
+          {
+            "amount": 2,
+            "channel": "door",
+            "from": "14:30"
+          },
+          {
+            "amount": 0,
+            "channel": "door",
+            "from": "15:00"
+          },
+          {
+            "amount": 0,
+            "eligibility": "under 16"
+          }
+        ],
+        "mandatoryFees": {
+          "online": "extra, amount unknown"
+        }
+      },
+      "observationIds": [
+        "recheck:judys-blackheath:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "new-game-plus-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted recheck; historical and publication decisions unchanged.",
+  "observations": [
+    {
+      "id": "recheck:new-game-plus:2026-12-04:schedule",
+      "sourceId": "source:https://festival.games.london/schedule",
+      "url": "https://festival.games.london/schedule",
+      "publisher": "Games London",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 18–33",
+      "facts": "16 and 17 April 2027; New Game Plus in BDC mezzanine, both days 10:00–18:00. Other festival sessions have separate timings."
+    },
+    {
+      "id": "recheck:new-game-plus:2026-12-04:venue",
+      "sourceId": "source:https://www.businessdesigncentre.co.uk/event/the-london-games-festival/",
+      "url": "https://www.businessdesigncentre.co.uk/event/the-london-games-festival/",
+      "publisher": "Business Design Centre",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 12–17,78",
+      "facts": "16–17 April 2027, venue's general London Games Festival listing says 09:00–17:00; not labelled New Game Plus."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:new-game-plus:2026-12-04:newGamePlus:archive-dates",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:newGamePlus:archive-dates:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-04-16",
+        "2027-04-17"
+      ],
+      "observationIds": [
+        "recheck:new-game-plus:2026-12-04:schedule",
+        "recheck:new-game-plus:2026-12-04:venue"
+      ],
+      "note": "Use organiser's programme-specific timings, not venue's umbrella festival listing; retain differing broader schedule."
+    },
+    {
+      "id": "recheck-claim:new-game-plus:2026-12-04:newGamePlus:archive-hours",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-04-16",
+          "2027-04-17"
+        ]
+      },
+      "historicalDecisionId": "decision:newGamePlus:archive-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "10:00–18:00",
+      "observationIds": [
+        "recheck:new-game-plus:2026-12-04:schedule",
+        "recheck:new-game-plus:2026-12-04:venue"
+      ],
+      "note": "Use organiser's programme-specific timings, not venue's umbrella festival listing; retain differing broader schedule."
+    }
+  ]
+}

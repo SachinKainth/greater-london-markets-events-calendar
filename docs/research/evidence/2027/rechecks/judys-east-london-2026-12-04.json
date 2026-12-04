@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-east-london-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-east-london:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+      "url": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–55,73–77,97–99",
+      "facts": "17 Jan 2027; 11:00–15:30; Art Pavilion, Mile End Park, Clinton Road E3 4QY. Early £5 online/£6 door; noon £3/£4; 14:00 £2 online or door. Online booking fees additional; children free."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-east-london:2026-12-04:dates",
+      "productionId": "judysEastLondon",
+      "candidateKey": "judys-east-london",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-east-london:2027-01-17-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-01-17"
+      ],
+      "observationIds": [
+        "recheck:judys-east-london:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-east-london:2026-12-04:hours",
+      "productionId": "judysEastLondon",
+      "candidateKey": "judys-east-london",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-east-london:2027-01-17-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "15:30"
+      },
+      "observationIds": [
+        "recheck:judys-east-london:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-east-london:2026-12-04:venue",
+      "productionId": "judysEastLondon",
+      "candidateKey": "judys-east-london",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-east-london:2027-01-17-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Art Pavilion, Mile End Park, Clinton Road E3 4QY",
+      "observationIds": [
+        "recheck:judys-east-london:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-east-london:2026-12-04:publicEligibility",
+      "productionId": "judysEastLondon",
+      "candidateKey": "judys-east-london",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-east-london:2027-01-17-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-east-london:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-east-london:2026-12-04:admission",
+      "productionId": "judysEastLondon",
+      "candidateKey": "judys-east-london",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-01-17"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-east-london:2027-01-17-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "Early £5 online/£6 door; general noon £3/£4; £2 from 14:00; online fees extra; children free",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-east-london:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    }
+  ]
+}
