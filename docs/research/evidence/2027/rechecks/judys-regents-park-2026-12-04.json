@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-regents-park-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-regents-park:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+      "url": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–31,48–52,76–78",
+      "facts": "6 Mar 2027; 10:30–16:00; Cecil Sharp House, 2 Regent's Park Road NW1 7AY. Online £5 early, £3 from 11:30; additional online booking fees, under 16 free."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-regents-park:2026-12-04:dates",
+      "productionId": "judysRegentsPark",
+      "candidateKey": "judys-regents-park",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-regents-park:2027-03-06-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-03-06"
+      ],
+      "observationIds": [
+        "recheck:judys-regents-park:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-regents-park:2026-12-04:hours",
+      "productionId": "judysRegentsPark",
+      "candidateKey": "judys-regents-park",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-regents-park:2027-03-06-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "10:30",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:judys-regents-park:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-regents-park:2026-12-04:venue",
+      "productionId": "judysRegentsPark",
+      "candidateKey": "judys-regents-park",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-regents-park:2027-03-06-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Cecil Sharp House, 2 Regent’s Park Road NW1 7AY",
+      "observationIds": [
+        "recheck:judys-regents-park:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-regents-park:2026-12-04:publicEligibility",
+      "productionId": "judysRegentsPark",
+      "candidateKey": "judys-regents-park",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-regents-park:2027-03-06-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-regents-park:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-regents-park:2026-12-04:admission",
+      "productionId": "judysRegentsPark",
+      "candidateKey": "judys-regents-park",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-03-06"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-regents-park:2027-03-06-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "£5 early 10:30 online; £3 general 11:30 online; online fees extra; under 16 free",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-regents-park:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    }
+  ]
+}
