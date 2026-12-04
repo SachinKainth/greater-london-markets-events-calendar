@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "judys-chelsea-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only edition-specific source recheck; no historical or calendar changes.",
+  "observations": [
+    {
+      "id": "recheck:judys-chelsea:2026-12-04:event",
+      "sourceId": "source:https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
+      "url": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
+      "publisher": "Judy's Vintage Fair",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 6–37,52–56,77–79",
+      "facts": "21 Feb 2027; 11:00–16:00; Chelsea Town Hall, King's Road SW3 5EE. Online £10 at 11:00, £9 at 11:30, £8 noon; booking fees unconfirmed. Under 16 free. Early tickets unavailable at door."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:judys-chelsea:2026-12-04:dates",
+      "productionId": "judysChelsea",
+      "candidateKey": "judys-chelsea",
+      "field": "dates",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-chelsea:2027-02-21-date:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": [
+        "2027-02-21"
+      ],
+      "observationIds": [
+        "recheck:judys-chelsea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-chelsea:2026-12-04:hours",
+      "productionId": "judysChelsea",
+      "candidateKey": "judys-chelsea",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-chelsea:2027-02-21-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "16:00"
+      },
+      "observationIds": [
+        "recheck:judys-chelsea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-chelsea:2026-12-04:venue",
+      "productionId": "judysChelsea",
+      "candidateKey": "judys-chelsea",
+      "field": "venue",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-chelsea:2027-02-21-venue:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "Chelsea Town Hall, King’s Road SW3 5EE",
+      "observationIds": [
+        "recheck:judys-chelsea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-chelsea:2026-12-04:publicEligibility",
+      "productionId": "judysChelsea",
+      "candidateKey": "judys-chelsea",
+      "field": "publicEligibility",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-chelsea:2027-02-21-public:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "public-ticketed",
+      "observationIds": [
+        "recheck:judys-chelsea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    },
+    {
+      "id": "recheck-claim:judys-chelsea:2026-12-04:admission",
+      "productionId": "judysChelsea",
+      "candidateKey": "judys-chelsea",
+      "field": "admission",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-02-21"
+        ]
+      },
+      "historicalDecisionId": "decision:judys-chelsea:2027-02-21-admission:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "status": "published-options",
+        "currency": "GBP",
+        "rawOptions": "Online £10 from 11:00; £9 11:30; £8 noon; fees not confirmed",
+        "mandatoryFees": "retain recorded fee qualification",
+        "amount": null
+      },
+      "observationIds": [
+        "recheck:judys-chelsea:2026-12-04:event"
+      ],
+      "note": "Edition-specific organiser source corroborates historical decision; extra concessions and price qualifications retained in observation."
+    }
+  ]
+}
