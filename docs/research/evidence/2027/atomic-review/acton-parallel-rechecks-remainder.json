@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "batch": "acton-parallel-rechecks-remainder",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition and frozen date comparison; preserve conflicting sources and held candidates. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/6/observation",
+      "sourceId": "source:https://fliphtml5.com/HALIPublications/HALI-229_Autumn-2026_Preview/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "Publisher issue 229 ad confirms fair 21–24 Oct 2027, conference 20–21 Oct and wider programme 18–24; no fair venue/public access in excerpt.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-10-21",
+            "2027-10-22",
+            "2027-10-23",
+            "2027-10-24"
+          ],
+          "scope": "HALI fair",
+          "disposition": "historical-only",
+          "rationale": "Publisher ad specifies fair days; candidate remains held."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-10-20",
+            "2027-10-21"
+          ],
+          "scope": "conference",
+          "disposition": "historical-only",
+          "rationale": "Conference is separate from fair."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-10-18",
+            "2027-10-24"
+          ],
+          "scope": "programme envelope",
+          "disposition": "historical-only",
+          "rationale": "Envelope endpoints, not daily fair dates."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-4",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Specific fair venue absent."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/6/observation#atomic-5",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Fair visitor access not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/7/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/7/observation",
+      "sourceId": "source:https://www.hali.com/editorial/hali-london-returns-to-celebrate-50-years-of-hali-magazine",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": null,
+      "candidateKey": "hali-london",
+      "rawValue": "July 30 2026 announcement for multi-venue anniversary programme, registration of interest only.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-1",
+          "field": "publicationDate",
+          "value": "2026-07-30",
+          "scope": "announcement",
+          "disposition": "historical-only",
+          "rationale": "Archived announcement date, not event date."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-2",
+          "field": "venue",
+          "value": "Multiple venues",
+          "scope": "anniversary programme",
+          "disposition": "historical-only",
+          "rationale": "Archived location; no independent geographical verification."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/7/observation#atomic-3",
+          "field": "publicEligibility",
+          "value": "Registration of interest only",
+          "scope": "announcement",
+          "disposition": "unresolved",
+          "rationale": "Not proof of public admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/8/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/8/observation",
+      "sourceId": "source:https://dulwichfestival.co.uk/fairs/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "access challenge",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "Direct retrieval challenge; indexed fair application text explicitly 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/8/observation#atomic-1",
+          "field": "retrieval",
+          "value": "Direct retrieval challenge",
+          "scope": "fair page",
+          "disposition": "historical-only",
+          "rationale": "No direct content retrieved."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/8/observation#atomic-2",
+          "field": "dates",
+          "value": "2026 application text",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not evidence for 2027 fair dates or open-house schedule."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/9/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/9/observation",
+      "sourceId": "source:https://dulwichfestival.co.uk/artists-open-house/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": "dulwichFestivalOpenHouse",
+      "candidateKey": "dulwich-festival",
+      "rawValue": "2027 8–9 and 15–16 May 11–18, already integrated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/9/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-08",
+            "2027-05-09",
+            "2027-05-15",
+            "2027-05-16"
+          ],
+          "scope": "dated public edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Exact archived dates occur in frozen inventory; historical comparison only.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-05-08",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-09",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-15",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-05-16",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/9/observation#atomic-2",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "dated public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived hours retained; not independently recertified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/10/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/10/observation",
+      "sourceId": "source:https://www.balhamcarboot.com/balhamcarboot",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "Next Balham carboot February 2027, no exact anchor.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/10/observation#atomic-1",
+          "field": "dates",
+          "value": "February 2027",
+          "scope": "reopening month",
+          "disposition": "unresolved",
+          "rationale": "No anchor day for fortnightly recurrence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/11/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/11/observation",
+      "sourceId": "source:https://carbootdirectory.co.uk/listings/balham-carboot/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "balham-carboot",
+      "rawValue": "21 February marked expected, not organiser-confirmed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/11/observation#atomic-1",
+          "field": "dates",
+          "value": "21 February (expected)",
+          "scope": "forecast",
+          "disposition": "unresolved",
+          "rationale": "Not organiser-confirmed; do not generate schedule."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/12/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/12/observation",
+      "sourceId": "source:https://carbootdirectory.co.uk/listings/peckham-carboot-sale/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "peckham-carboot",
+      "rawValue": "Next date described as expected rather than published; seasonal Feb–Dec.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/12/observation#atomic-1",
+          "field": "dates",
+          "value": "Expected, not published",
+          "scope": "next edition",
+          "disposition": "unresolved",
+          "rationale": "No confirmed anchor."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/12/observation#atomic-2",
+          "field": "exceptions",
+          "value": "February–December",
+          "scope": "season",
+          "disposition": "historical-only",
+          "rationale": "Season window not enough for dated occurrences."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/13/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/13/observation",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "Programme includes guided walks and book swap; snapshot has coming-soon wording conflicting with later book-swap detail; no extra in-scope session established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-1",
+          "field": "programme",
+          "value": "Guided walks and book swap",
+          "scope": "festival programme",
+          "disposition": "historical-only",
+          "rationale": "Different activities, not extra scheduled sessions."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-2",
+          "field": "programme",
+          "value": "Coming-soon wording conflicts with later swap detail",
+          "scope": "snapshot",
+          "disposition": "conflict",
+          "rationale": "Preserve historical version; later detail is separate."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/13/observation#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "additional sessions",
+          "disposition": "unresolved",
+          "rationale": "No extra in-scope session established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/14/observation",
+      "sourceId": "source:https://festival.games.london/schedule",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full result",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "rawValue": "New Game Plus 16–17 Apr 10–18; other items finance market and Screen Play. More events forthcoming.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-04-16",
+            "2027-04-17"
+          ],
+          "scope": "dated public edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Exact archived dates occur in frozen inventory; historical comparison only.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-04-16"
+              },
+              {
+                "date": "2027-04-17"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14/observation#atomic-2",
+          "field": "hours",
+          "value": "10:00–18:00",
+          "scope": "dated public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived hours retained; not independently recertified."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14/observation#atomic-3",
+          "field": "programme",
+          "value": [
+            "Finance market",
+            "Screen Play"
+          ],
+          "scope": "other activities",
+          "disposition": "historical-only",
+          "rationale": "Not automatically public expo sessions."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/14/observation#atomic-4",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "More events forthcoming."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/15/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/15/observation",
+      "sourceId": "source:https://festival.games.london/ensemble",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "newGamePlus",
+      "candidateKey": "london-games-festival",
+      "rawValue": "2027 festival heading but Ensemble 2026 text; no new edition dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/15/observation#atomic-1",
+          "field": "dates",
+          "value": "2027 festival heading; Ensemble text 2026",
+          "scope": "programme edition",
+          "disposition": "conflict",
+          "rationale": "No target-year Ensemble dates established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/16/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/16/observation",
+      "sourceId": "source:https://londondesignfestival.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": "london-design-festival",
+      "rawValue": "18–26 Sep 2027 anniversary envelope only.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/16/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-09-18",
+            "2027-09-26"
+          ],
+          "scope": "festival envelope",
+          "disposition": "historical-only",
+          "rationale": "Held candidate; envelope not individual events."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/17/observation",
+      "sourceId": "source:https://www.london.gov.uk/events/st-patricks-day",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full official result",
+      "productionId": "stPatricksFestival",
+      "candidateKey": "st-patricks-festival",
+      "rawValue": "14 March 2027 12–18 Trafalgar Square, free, stall applications; already integrated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-14"
+          ],
+          "scope": "dated public edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Exact archived dates occur in frozen inventory; historical comparison only.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-03-14",
+                "overrides": {
+                  "time": "12:00–18:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation#atomic-2",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "dated public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived hours retained; not independently recertified."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation#atomic-3",
+          "field": "venue",
+          "value": "Trafalgar Square",
+          "scope": "edition",
+          "disposition": "historical-only",
+          "rationale": "Archived location; no independent geographical verification."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived free entry."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/17/observation#atomic-5",
+          "field": "programme",
+          "value": "Stall applications",
+          "scope": "trader",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor eligibility evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/18/observation",
+      "sourceId": "source:https://www.london.gov.uk/events/vaisakhi-square-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full official result",
+      "productionId": "vaisakhiSquare",
+      "candidateKey": "vaisakhi-square",
+      "rawValue": "17 April 2027 12–18 Trafalgar Square, free, stall applications; already integrated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-04-17"
+          ],
+          "scope": "dated public edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Exact archived dates occur in frozen inventory; historical comparison only.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-04-17",
+                "overrides": {
+                  "time": "12:00–18:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation#atomic-2",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "dated public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived hours retained; not independently recertified."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation#atomic-3",
+          "field": "venue",
+          "value": "Trafalgar Square",
+          "scope": "edition",
+          "disposition": "historical-only",
+          "rationale": "Archived location; no independent geographical verification."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived free entry."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/18/observation#atomic-5",
+          "field": "programme",
+          "value": "Stall applications",
+          "scope": "trader",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor eligibility evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation",
+      "observationId": "observation:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19",
+      "archive": "docs/research/verification/2027-acton-and-parallel-rechecks-2026-12-03.json",
+      "pointer": "/observations/19/observation",
+      "sourceId": "source:https://www.london.gov.uk/events/eid",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": null,
+        "timezone": null
+      },
+      "recordedOutcome": "indexed full official result",
+      "productionId": "eidSquare",
+      "candidateKey": "eid-square",
+      "rawValue": "22 May 2027 12–18 Trafalgar Square, free, community stalls; already integrated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-22"
+          ],
+          "scope": "dated public edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Exact archived dates occur in frozen inventory; historical comparison only.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-05-22",
+                "overrides": {
+                  "time": "12:00–18:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation#atomic-2",
+          "field": "hours",
+          "value": "12:00–18:00",
+          "scope": "dated public edition",
+          "disposition": "historical-only",
+          "rationale": "Archived hours retained; not independently recertified."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation#atomic-3",
+          "field": "venue",
+          "value": "Trafalgar Square",
+          "scope": "edition",
+          "disposition": "historical-only",
+          "rationale": "Archived location; no independent geographical verification."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived free entry."
+        },
+        {
+          "id": "claim:2027-acton-and-parallel-rechecks-2026-12-03.json#/observations/19/observation#atomic-5",
+          "field": "programme",
+          "value": "Community stalls",
+          "scope": "programme",
+          "disposition": "historical-only",
+          "rationale": "Archived programme component."
+        }
+      ]
+    }
+  ]
+}
