@@ -1,0 +1,2068 @@
+{
+  "schemaVersion": 1,
+  "batch": "normal-schedules-batch-two",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal schedules, identity boundaries, access failures, prior editions and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "catfordMarket",
+      "candidateKey": "catford",
+      "rawValue": {
+        "name": "Catford Market",
+        "location": "Catford Broadway, London",
+        "borough": "Lewisham",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Council-run outdoor market; exclude separate covered market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-1",
+          "field": "event-name",
+          "value": "Catford Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-2",
+          "field": "venue",
+          "value": "Catford Broadway, London",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-3",
+          "field": "borough",
+          "value": "Lewisham",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-8",
+          "field": "operator",
+          "value": "Council-run outdoor market",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/0/facts#atomic-9",
+          "field": "identity",
+          "value": "Separate covered market excluded",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "deptfordMarket",
+      "candidateKey": "deptford",
+      "rawValue": {
+        "name": "Deptford Market",
+        "location": "Deptford High Street and Douglas Way, London",
+        "borough": "Lewisham",
+        "normalHours": [
+          [
+            [
+              3,
+              5,
+              6
+            ],
+            "09:00",
+            "17:30"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Council identifies high street goods and Douglas Way second-hand goods as parts of same market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-1",
+          "field": "event-name",
+          "value": "Deptford Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-2",
+          "field": "venue",
+          "value": "Deptford High Street and Douglas Way, London",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-3",
+          "field": "borough",
+          "value": "Lewisham",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            3,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "17:30"
+          },
+          "scope": "weekdays 3,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/1/facts#atomic-8",
+          "field": "identity",
+          "value": "High street goods and Douglas Way second-hand goods are parts of same market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "brockleyMarket",
+      "candidateKey": "brockley",
+      "rawValue": {
+        "name": "Brockley Market",
+        "location": "Lewisham College car park, Lewisham Way, London SE4 1UT",
+        "borough": "Lewisham",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "14:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Council visitor directory identifies private operator."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-1",
+          "field": "event-name",
+          "value": "Brockley Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-2",
+          "field": "venue",
+          "value": "Lewisham College car park, Lewisham Way, London SE4 1UT",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-3",
+          "field": "borough",
+          "value": "Lewisham",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "14:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/2/facts#atomic-8",
+          "field": "operator",
+          "value": "Private operator identified in council directory",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "beckenhamPlaceFarmers",
+      "candidateKey": "beckenham-place",
+      "rawValue": {
+        "name": "Food & Farmers Market at Beckenham Place Park",
+        "location": "Beckenham Place Park, Beckenham Hill Road BR3 1SY",
+        "borough": "Lewisham",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Park page corroborates weekly market and location; not individually confirmed dates."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-1",
+          "field": "event-name",
+          "value": "Food & Farmers Market at Beckenham Place Park",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-2",
+          "field": "venue",
+          "value": "Beckenham Place Park, Beckenham Hill Road BR3 1SY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-3",
+          "field": "borough",
+          "value": "Lewisham",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-8",
+          "field": "source-context",
+          "value": "Park page corroborates weekly market and location",
+          "scope": "source relationship",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/3/facts#atomic-9",
+          "field": "dates",
+          "value": null,
+          "scope": "individual 2027 dates",
+          "disposition": "unresolved",
+          "rationale": "Normal rule only."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "eastStreetMarket",
+      "candidateKey": "east-street",
+      "rawValue": {
+        "name": "East Street Market",
+        "location": "East Street, Walworth Road, London SE17 1EL",
+        "borough": "Southwark",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5
+            ],
+            "08:00",
+            "17:00"
+          ],
+          [
+            [
+              6
+            ],
+            "08:00",
+            "18:30"
+          ],
+          [
+            [
+              0
+            ],
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Monday closed; Saturday and Sunday differ."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-1",
+          "field": "event-name",
+          "value": "East Street Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-2",
+          "field": "venue",
+          "value": "East Street, Walworth Road, London SE17 1EL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-3",
+          "field": "borough",
+          "value": "Southwark",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 2,3,4,5",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-6",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "18:30"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-8",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-9",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-10",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-11",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/4/facts#atomic-12",
+          "field": "exceptions",
+          "value": "Monday closed",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "camberwellGreenMarket",
+      "candidateKey": "camberwell-green",
+      "rawValue": {
+        "name": "Camberwell Green Market",
+        "location": "Camberwell Green, London SE5 7AN",
+        "borough": "Southwark",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Council lists food and arts/crafts market; older update date, recheck for changes."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-1",
+          "field": "event-name",
+          "value": "Camberwell Green Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-2",
+          "field": "venue",
+          "value": "Camberwell Green, London SE5 7AN",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-3",
+          "field": "borough",
+          "value": "Southwark",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-8",
+          "field": "programme",
+          "value": "Food and arts/crafts",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/5/facts#atomic-9",
+          "field": "source-context",
+          "value": "Older update date; recheck for changes",
+          "scope": "review trigger",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/church-street-nw8",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "churchStreetMarket",
+      "candidateKey": "church-street",
+      "rawValue": {
+        "name": "Church Street Market",
+        "location": "Church Street, London NW8",
+        "borough": "Westminster",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "08:00",
+            "18:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Separate from Alfies Antique Market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-1",
+          "field": "event-name",
+          "value": "Church Street Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "Church Street, London NW8",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-3",
+          "field": "borough",
+          "value": "Westminster",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "18:00"
+          },
+          "scope": "weekdays 1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/6/facts#atomic-8",
+          "field": "identity",
+          "value": "Separate from Alfies Antique Market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "chatsworthRoadMarket",
+      "candidateKey": "chatsworth-road",
+      "rawValue": {
+        "name": "Chatsworth Road Market",
+        "location": "Chatsworth Road between Dunlace Road and Lockhurst Street, London E5 0LH",
+        "borough": "Hackney",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "17:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Do not confuse market service office hours with market."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-1",
+          "field": "event-name",
+          "value": "Chatsworth Road Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Chatsworth Road between Dunlace Road and Lockhurst Street, London E5 0LH",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-3",
+          "field": "borough",
+          "value": "Hackney",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/7/facts#atomic-8",
+          "field": "hours",
+          "value": "Market service office hours",
+          "scope": "office",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not market hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.bromley.gov.uk/markets/bromley-charter-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "bromleyCharterMarket",
+      "candidateKey": "bromley-charter",
+      "rawValue": {
+        "name": "Bromley Charter Market",
+        "location": "High Street pedestrian area, Bromley",
+        "borough": "Bromley",
+        "normalHours": [
+          [
+            [
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "17:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Daily festive operation 10–24 December 2026 only; do not extrapolate to 2027."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-1",
+          "field": "event-name",
+          "value": "Bromley Charter Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-2",
+          "field": "venue",
+          "value": "High Street pedestrian area, Bromley",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-3",
+          "field": "borough",
+          "value": "Bromley",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "17:00"
+          },
+          "scope": "weekdays 4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/8/facts#atomic-8",
+          "field": "recurrence",
+          "value": "Daily festive operation 10–24 December 2026",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://enfieldmarket.co.uk/visit/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "enfieldMarket",
+      "candidateKey": "enfield",
+      "rawValue": {
+        "name": "Enfield Market",
+        "location": "Church Street, Enfield EN2 6LN",
+        "borough": "Enfield",
+        "normalHours": [
+          [
+            [
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "16:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Standing market distinct from nearly-new sale."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-1",
+          "field": "event-name",
+          "value": "Enfield Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-2",
+          "field": "venue",
+          "value": "Church Street, Enfield EN2 6LN",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-3",
+          "field": "borough",
+          "value": "Enfield",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/9/facts#atomic-8",
+          "field": "identity",
+          "value": "Distinct from nearly-new sale",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.crystalpalacefoodmarket.co.uk/getting-there/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "crystalPalaceFoodMarket",
+      "candidateKey": "crystal-palace-food",
+      "rawValue": {
+        "name": "Crystal Palace Food Market",
+        "location": "Haynes Lane / Bedwardine Road, London SE19 3AP",
+        "borough": "Croydon",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Separate from car boot sale; postcode boundary not independently checked."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-1",
+          "field": "event-name",
+          "value": "Crystal Palace Food Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-2",
+          "field": "venue",
+          "value": "Haynes Lane / Bedwardine Road, London SE19 3AP",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-3",
+          "field": "borough",
+          "value": "Croydon",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "weekdays 6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-8",
+          "field": "identity",
+          "value": "Separate from car boot sale",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/10/facts#atomic-9",
+          "field": "borough",
+          "value": null,
+          "scope": "postcode boundary",
+          "disposition": "unresolved",
+          "rationale": "Not independently checked."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "beresfordSquareMarket",
+      "candidateKey": "beresford-square",
+      "rawValue": {
+        "name": "Beresford Square Market",
+        "location": "Beresford Square, Woolwich SE18 6AY",
+        "borough": "Greenwich",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "08:00",
+            "16:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Council warns bank holiday hours can vary."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-1",
+          "field": "event-name",
+          "value": "Beresford Square Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-2",
+          "field": "venue",
+          "value": "Beresford Square, Woolwich SE18 6AY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-3",
+          "field": "borough",
+          "value": "Greenwich",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "16:00"
+          },
+          "scope": "weekdays 0,1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/11/facts#atomic-8",
+          "field": "hours",
+          "value": null,
+          "scope": "bank holidays",
+          "disposition": "unresolved",
+          "rationale": "Council warns hours can vary."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://camdenmarket.com/visit-us",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "camdenMarket",
+      "candidateKey": "camden-market",
+      "rawValue": {
+        "name": "Camden Market",
+        "location": "Camden Lock Place, London NW1 8AF",
+        "borough": "Camden",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "19:00"
+          ]
+        ],
+        "publicVisitorMarket": true,
+        "admission": "not stated",
+        "notes": "Estate opening including bank holidays; traders vary. Hawley Wharf has separate times, not included here. Festive dates conservatively withheld pending precise confirmation."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-1",
+          "field": "event-name",
+          "value": "Camden Market",
+          "scope": "recorded identity",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-2",
+          "field": "venue",
+          "value": "Camden Lock Place, London NW1 8AF",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-3",
+          "field": "borough",
+          "value": "Camden",
+          "scope": "recorded borough",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-4",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "19:00"
+          },
+          "scope": "weekdays 0,1,2,3,4,5,6",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-6",
+          "field": "public-access",
+          "value": true,
+          "scope": "visitor market",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor",
+          "disposition": "unresolved",
+          "rationale": "Not stated; not free evidence."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-8",
+          "field": "exceptions",
+          "value": "Bank holidays included; individual traders vary",
+          "scope": "estate",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-9",
+          "field": "identity",
+          "value": "Hawley Wharf separate times",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/12/facts#atomic-10",
+          "field": "dates",
+          "value": null,
+          "scope": "festive dates",
+          "disposition": "unresolved",
+          "rationale": "Withheld pending precise confirmation."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/13/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/13",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.brockleymarket.com/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; image-heavy",
+      "productionId": "brockleyMarket",
+      "candidateKey": "brockley",
+      "rawValue": "Homepage and visiting link render no hours in text; council evidence used.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/13/facts#atomic-1",
+          "field": "hours",
+          "value": null,
+          "scope": "operator homepage and visiting link",
+          "disposition": "unresolved",
+          "rationale": "Not exposed in text; council evidence used."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/14/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/14",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.brockleymarket.com/?59a53b40=",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; image-heavy",
+      "productionId": "brockleyMarket",
+      "candidateKey": "brockley",
+      "rawValue": "Linked homepage does not expose hours in retrieved text.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/14/facts#atomic-1",
+          "field": "hours",
+          "value": null,
+          "scope": "linked homepage",
+          "disposition": "unresolved",
+          "rationale": "Not exposed."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/15/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/15",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.beckenhamplacepark.com/events/food-and-farmers-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "beckenhamPlaceFarmers",
+      "candidateKey": "beckenham-place",
+      "rawValue": "Weekly market at park address; listing envelope 2022–2028, not a daily event.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/15/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Weekly market",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/15/facts#atomic-2",
+          "field": "venue",
+          "value": "Park address corroborated",
+          "scope": "not repeated in extract",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/15/facts#atomic-3",
+          "field": "dates",
+          "value": "2022–2028 listing envelope",
+          "scope": "programme span",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not daily event."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/16/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/16",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "East Street IG11 8EU, Monday–Saturday 09:00–17:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/16/facts#atomic-1",
+          "field": "venue",
+          "value": "East Street IG11 8EU",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/16/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/16/facts#atomic-3",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/17/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/17",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Lists Mon, Tue, Thu, Fri, Sat; contradicts Wednesday; pitch rent is trader fee.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/17/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Mon/Tue/Thu/Fri/Sat",
+          "scope": "normal rule",
+          "disposition": "conflict",
+          "rationale": "Wednesday omitted; other source includes it."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/17/facts#atomic-2",
+          "field": "seller-fee",
+          "value": "Pitch rent",
+          "scope": "trader charge",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/18/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/18",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Unable to verify operator schedule.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/18/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "operator schedule",
+          "disposition": "unresolved",
+          "rationale": "Unable to verify."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/19/facts",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "chaltonStreetMarket",
+      "candidateKey": "chalton-street",
+      "rawValue": "Wed–Fri normal; Mon–Fri trial from 19 October 2026; permitted 07–19; most active 10–16.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Wednesday–Friday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Monday–Friday",
+          "scope": "trial from 19 October 2026",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19/facts#atomic-3",
+          "field": "hours",
+          "value": "07:00–19:00",
+          "scope": "permitted trading",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor hours."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/19/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "most active",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/20/facts",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "elthamProducersMarket",
+      "candidateKey": "eltham-producers",
+      "rawValue": "Passey Place SE9 5DA; second/fourth Saturdays except December, 10–15.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20/facts#atomic-1",
+          "field": "venue",
+          "value": "Passey Place SE9 5DA",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Second/fourth Saturdays",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20/facts#atomic-3",
+          "field": "exceptions",
+          "value": "December",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/20/facts#atomic-4",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/21/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "rawValue": "West Handyside Canopy N1C 4BH; Wed 12–19, Thu/Fri 12–20, Sat/Sun 11–18; bank holiday Mondays 11–18; Wed/Thu street food only.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-1",
+          "field": "venue",
+          "value": "West Handyside Canopy N1C 4BH",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-2",
+          "field": "hours",
+          "value": "12:00–19:00",
+          "scope": "Wednesday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00–20:00",
+          "scope": "Thursday/Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-4",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "Saturday/Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–18:00",
+          "scope": "bank holiday Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/21/facts#atomic-6",
+          "field": "programme",
+          "value": "Street food only",
+          "scope": "Wednesday/Thursday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/22/facts",
+      "sourceId": "source:https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Mon 08–18, Tue–Sun 08–23:30; individual traders vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–23:30",
+          "scope": "Tuesday–Sunday",
+          "disposition": "conflict",
+          "rationale": "Other source says midnight."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/22/facts#atomic-3",
+          "field": "exceptions",
+          "value": "Individual traders vary",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/23/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/23",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/23/facts",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Monday 08–18; individual shop hours vary; other closing times not directly checked.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/23/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/23/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Individual shop hours vary",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/23/facts#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "other closing times",
+          "disposition": "unresolved",
+          "rationale": "Not directly checked."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/24/facts",
+      "observationId": "observation:2027-normal-schedules-batch-two-2026-12-01.json#/observations/24",
+      "archive": "docs/research/verification/2027-normal-schedules-batch-two-2026-12-01.json",
+      "pointer": "/observations/24/facts",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/35659195-brixton-village",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "brixtonVillageMarketRow",
+      "candidateKey": "brixton-village-market-row",
+      "rawValue": "Mon 08–18; Tue–Sun 08–midnight, conflicts with trader association.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/24/facts#atomic-1",
+          "field": "hours",
+          "value": "08:00–18:00",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-normal-schedules-batch-two-2026-12-01.json#/observations/24/facts#atomic-2",
+          "field": "hours",
+          "value": "08:00–00:00",
+          "scope": "Tuesday–Sunday; midnight next day",
+          "disposition": "conflict",
+          "rationale": "Trader association says 23:30."
+        }
+      ]
+    }
+  ]
+}
