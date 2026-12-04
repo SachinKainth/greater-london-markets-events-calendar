@@ -16,9 +16,9 @@ test("event-level priority queue recognises corroboration without discarding con
  const kew=queue.filter(r=>r.productionId==="kewOrchids");
  expect(kew).toHaveLength(32);
  expect(kew.every(r=>r.scopeReviewId==="scope-review:kew-orchids:2026-12-04:non-monday-hours"&&r.recheckStatus==="corroborated-conflict-scope-reviewed")).toBe(true);
- expect(s.scopedConflictReviewsCompleted).toBe(121);
- expect(s.corroboratedProvenanceGapSlots).toBeGreaterThanOrEqual(467);
- expect(s.remainingPrioritySlots).toBeLessThanOrEqual(38);
+ expect(s.scopedConflictReviewsCompleted).toBe(131);
+ expect(s.corroboratedProvenanceGapSlots).toBeGreaterThanOrEqual(477);
+ expect(s.remainingPrioritySlots).toBeLessThanOrEqual(28);
  const checked=queue.filter(r=>["collectFair","dulwichBeerCiderFestival","hydeParkWinterWonderland","peckhamSalvageYard","vipRecordRussellSquare","motorsportExpoCarCulture"].includes(r.productionId));
  expect(checked).toHaveLength(16);
  expect(checked.every(r=>["corroborated-provenance-gap","corroborated-conflict-scope-reviewed"].includes(r.recheckStatus))).toBe(true);
@@ -28,7 +28,7 @@ test("event-level priority queue recognises corroboration without discarding con
  expect(normal).toHaveLength(20);
  expect(normal.every(r=>r.recheckStatus!=="not-yet-corroborated")).toBe(true);
  const newlyReviewed=queue.filter(r=>r.recheckStatus==="corroborated-conflict-scope-reviewed"&&!["kewOrchids","treasureHouseFair","goldsmithsFair","southbankWinterLight"].includes(r.productionId));
- expect(newlyReviewed).toHaveLength(53);
+ expect(newlyReviewed).toHaveLength(63);
  expect(queue.filter(r=>r.recheckStatus==="current-source-conflict-review-required").every(r=>r.scopeReviewId===null)).toBe(true);
  const adjudicated=queue.filter(r=>["treasureHouseFair","goldsmithsFair","southbankWinterLight"].includes(r.productionId));
  expect(adjudicated).toHaveLength(36);
