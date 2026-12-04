@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "ceramic-art-london-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted source review; no production or historical changes.",
+  "observations": [
+    {
+      "id": "recheck:ceramic-art-london:2026-12-04:organiser",
+      "sourceId": "source:https://www.ceramicartlondon.com/visitor-information/",
+      "url": "https://www.ceramicartlondon.com/visitor-information/",
+      "publisher": "Ceramic Art London",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 24–45",
+      "facts": "Private view 6 May 18:00–21:00; 7–8 May 10:00–18:00; 9 May 10:00–17:00. Timed entry 10:00 or 13:00, limited preview tickets."
+    },
+    {
+      "id": "recheck:ceramic-art-london:2026-12-04:venue",
+      "sourceId": "source:https://www.olympia.co.uk/events/ceramic-art-london",
+      "url": "https://www.olympia.co.uk/events/ceramic-art-london",
+      "publisher": "Olympia",
+      "role": "venue",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 64–109",
+      "facts": "6–9 May 2027. Venue listing says Thursday private view 06:00–21:00, differing from organiser's 18:00 start. Friday–Sunday agree; ticket price TBC."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-preview",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-06"
+        ]
+      },
+      "historicalDecisionId": "decision:ceramicArtLondon:archive-hours-preview:v1",
+      "status": "conflicting-selected-review",
+      "normalizedValue": "06:00–21:00 (venue private-view listing)",
+      "observationIds": [
+        "recheck:ceramic-art-london:2026-12-04:organiser",
+        "recheck:ceramic-art-london:2026-12-04:venue"
+      ],
+      "note": "Organiser supports 18:00 start, venue says 06:00; likely AM/PM error but retain explicit conflict and prefer organiser for provisional visitor schedule."
+    },
+    {
+      "id": "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-2027-05-07",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-07",
+          "2027-05-08"
+        ]
+      },
+      "historicalDecisionId": "decision:ceramicArtLondon:archive-hours-2027-05-07:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "10:00–18:00 (timed entry)",
+      "observationIds": [
+        "recheck:ceramic-art-london:2026-12-04:organiser",
+        "recheck:ceramic-art-london:2026-12-04:venue"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    },
+    {
+      "id": "recheck-claim:ceramic-art-london:2026-12-04:ceramicArtLondon:archive-hours-2027-05-09",
+      "productionId": "ceramicArtLondon",
+      "candidateKey": "ceramic-art-london",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-05-09"
+        ]
+      },
+      "historicalDecisionId": "decision:ceramicArtLondon:archive-hours-2027-05-09:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": "10:00–17:00 (timed entry)",
+      "observationIds": [
+        "recheck:ceramic-art-london:2026-12-04:organiser",
+        "recheck:ceramic-art-london:2026-12-04:venue"
+      ],
+      "note": "Directly retrieved page text supports existing scoped decision."
+    }
+  ]
+}
