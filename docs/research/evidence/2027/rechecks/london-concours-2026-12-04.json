@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "batch": "london-concours-2026-12-04",
+  "consultedOn": "2026-12-04",
+  "purpose": "Append-only targeted recheck; historical and publication decisions unchanged.",
+  "observations": [
+    {
+      "id": "recheck:london-concours:2026-12-04:hours",
+      "sourceId": "source:https://londonconcours.co.uk/event/opening-times/",
+      "url": "https://londonconcours.co.uk/event/opening-times/",
+      "publisher": "Thorough Events / London Concours",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 58–71",
+      "facts": "8 and 9 June 11:00–20:00, 10 June 11:00–19:30."
+    },
+    {
+      "id": "recheck:london-concours:2026-12-04:tickets",
+      "sourceId": "source:https://londonconcours.co.uk/tickets/",
+      "url": "https://londonconcours.co.uk/tickets/",
+      "publisher": "Thorough Events / London Concours",
+      "role": "organiser",
+      "consultedOn": "2026-12-04",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 58–71",
+      "facts": "2027 ticket dates 8–10 June; generic afternoon/evening ticket descriptions give 20:00 end across all three dates. No specific Thursday exception in ticket copy."
+    }
+  ],
+  "claims": [
+    {
+      "id": "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-08-hours",
+      "productionId": "londonConcours",
+      "candidateKey": "london-concours",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-08"
+        ]
+      },
+      "historicalDecisionId": "decision:london-concours:2027-06-08-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "observationIds": [
+        "recheck:london-concours:2026-12-04:hours",
+        "recheck:london-concours:2026-12-04:tickets"
+      ],
+      "note": "Specific opening-times page supports selected hours; generic ticket descriptions do not distinguish Thursday."
+    },
+    {
+      "id": "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-09-hours",
+      "productionId": "londonConcours",
+      "candidateKey": "london-concours",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-09"
+        ]
+      },
+      "historicalDecisionId": "decision:london-concours:2027-06-09-hours:v1",
+      "status": "corroborates-selected",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "observationIds": [
+        "recheck:london-concours:2026-12-04:hours",
+        "recheck:london-concours:2026-12-04:tickets"
+      ],
+      "note": "Specific opening-times page supports selected hours; generic ticket descriptions do not distinguish Thursday."
+    },
+    {
+      "id": "recheck-claim:london-concours:2026-12-04:london-concours:2027-06-10-hours",
+      "productionId": "londonConcours",
+      "candidateKey": "london-concours",
+      "field": "hours",
+      "scope": {
+        "year": 2027,
+        "kind": "date-set",
+        "dates": [
+          "2027-06-10"
+        ]
+      },
+      "historicalDecisionId": "decision:london-concours:2027-06-10-hours:v1",
+      "status": "conflicting-selected-review",
+      "normalizedValue": {
+        "opens": "11:00",
+        "closes": "20:00"
+      },
+      "observationIds": [
+        "recheck:london-concours:2026-12-04:hours",
+        "recheck:london-concours:2026-12-04:tickets"
+      ],
+      "note": "Specific opening-times page states 19:30; generic ticket terms say 20:00. Alternative closing value recorded for review, not replacement."
+    }
+  ]
+}
