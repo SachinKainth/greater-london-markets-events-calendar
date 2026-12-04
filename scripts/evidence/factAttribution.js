@@ -20,7 +20,7 @@ export function factAttribution(db,reviews,overlays){
   return r.facts.map(f=>{
    const overlay=byFact.get(f.id),candidate=candidateKeys.length===1?candidates.get(candidateKeys[0]):null;
    let attribution;
-   if(overlay) attribution={status:overlay.status,productionId:overlay.productionId,candidateKey:overlay.candidateKey,basis:"explicit-fact-crosswalk"};
+   if(overlay) attribution={status:overlay.status,productionId:overlay.productionId,candidateKey:overlay.candidateKey,basis:"explicit-fact-crosswalk",contextKind:overlay.contextKind??null,contextProductionIds:overlay.contextProductionIds??[]};
    else if(productionIds.length===1) attribution={status:"production-attributed",productionId:productionIds[0],candidateKey:candidate?.key??null,basis:"original-production-link"};
    else if(productionIds.length>1) attribution={status:"ambiguous-production",productionId:null,candidateKey:null,basis:"original-multiple-links"};
    else if(candidate?.recordedDisposition==="Held"&&candidate.productionIds.length===0) attribution={status:"held-candidate",productionId:null,candidateKey:candidate.key,basis:"original-held-candidate-link"};

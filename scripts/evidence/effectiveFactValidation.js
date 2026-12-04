@@ -14,9 +14,11 @@ export function effectiveFactValidation(db, reviews, overlays) {
     const out = {...row, originalStatus:row.status, originalReason:row.reason,
       attributionStatus:link.status, attributionBasis:link.basis,
       effectiveProductionId:link.productionId, effectiveCandidateKey:link.candidateKey,
-      pointer:link.pointer};
+      pointer:link.pointer,contextKind:link.contextKind??null,contextProductionIds:link.contextProductionIds??[]};
     // Conflict, source uncertainty and non-visitor classifications always take precedence.
     if (!["unlinked", "ambiguous-link"].includes(row.status)) return out;
+    if (link.status === "shared-context") return {...out, status:"shared-context",
+      reason:"Reviewed shared programme, policy or edition context; no individual production comparison."};
     if (link.status === "held-candidate") return {...out, status:"held-candidate",
       reason:"Historical fact belongs to an explicitly held candidate; no production comparison."};
     if (link.status !== "production-attributed" || link.basis !== "explicit-fact-crosswalk") return out;

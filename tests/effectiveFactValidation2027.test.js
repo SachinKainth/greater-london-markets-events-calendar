@@ -38,3 +38,12 @@ test("attributed dates use only their own event, and held and conflict facts are
   expect(rows.map(r=>r.status)).toEqual(["agreement","not-in-snapshot","held-candidate","source-conflict","manual-review"]);
   expect(subject.productionIds).toEqual([]);
 });
+
+test("shared parent programme dates never compare as individual occurrences",()=>{
+ const rows=effectiveFactValidation(db,reviews,overlays);
+ const shared=rows.filter(r=>r.attributionStatus==="shared-context");
+ expect(shared.length).toBeGreaterThan(0);
+ expect(shared.every(r=>r.effectiveProductionId===null&&r.contextProductionIds.length>1)).toBe(true);
+ expect(shared.filter(r=>r.originalStatus==="ambiguous-link").every(r=>r.status==="shared-context"&&r.comparison===null)).toBe(true);
+ expect(shared.some(r=>r.scope.includes("parent")&&r.field==="dates"&&r.status==="shared-context")).toBe(true);
+});
