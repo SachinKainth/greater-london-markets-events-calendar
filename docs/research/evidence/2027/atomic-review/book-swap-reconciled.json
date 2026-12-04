@@ -1,0 +1,1361 @@
+{
+  "schemaVersion": 1,
+  "batch": "book-swap-reconciled",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; preserve source-specific conflicts, old editions, held candidates and uncertainty. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "13 February 2027, 13:30–15:30 book swap at Feminist Library; pay as you feel from £1, bring unwanted books.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-13"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-13"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "13:30–15:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "Feminist Library",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": "Pay as you feel from £1",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/0/facts#atomic-5",
+          "field": "publicEligibility",
+          "value": "Bring unwanted books",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://ko-fi.com/s/e28da45323",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct organiser ticket text",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "Saturday 13 February, 13:30–15:30, Sojourner Truth Community Centre SE15 6JL. Description contains both pay-as-you-feel from £1 and free-ticket wording; dynamic stock markup not reliable. No price/availability asserted in production.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-13"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-13"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "13:30–15:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts#atomic-3",
+          "field": "venue",
+          "value": "Sojourner Truth Community Centre SE15 6JL",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts#atomic-4",
+          "field": "admission",
+          "value": "Pay as you feel from £1 vs free ticket",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Competing price wording; production price withheld."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/1/facts#atomic-5",
+          "field": "availability",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Dynamic stock markup unreliable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://feministlibrary.co.uk/contact-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "161 Sumner Road, Peckham, London SE15 6JL, Sojourner Truth Community Centre.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "161 Sumner Road, Peckham, London SE15 6JL, Sojourner Truth Community Centre",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Reopens Saturday 9 January 2027. Saturday 10:30–17:00, Sunday 11–16; festive Fridays 17:30–21.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-09"
+          ],
+          "scope": "reopening",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-09"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/3/facts#atomic-4",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "festive Friday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/welcome",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "maltbyStreetMarket",
+      "candidateKey": "maltby-street",
+      "rawValue": "Saturday 10–17 conflicts with homepage; Sunday 11–16; summer Fridays 17:30–21, no exact season limits.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "hours",
+          "value": "Saturday 10:00–17:00",
+          "scope": "Saturday",
+          "disposition": "conflict",
+          "rationale": "Conflicts with homepage 10:30 start."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "summer Friday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/4/facts#atomic-4",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Exact summer season boundaries missing."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "full indexed official timetable retrieved; direct open failed",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "24 February invitation preview 14–21, 25 February preview 11–21; public dates 26 Feb 11–20, 27 Feb 11–18, 28 Feb 11–17. Explicit 2027 timetable follows older 2026 heading.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "publicEligibility",
+          "value": "24 February invitation preview 14:00–21:00",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not public admission."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": "25 February preview 11:00–21:00",
+          "scope": "preview",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-02-26",
+            "2027-02-27",
+            "2027-02-28"
+          ],
+          "scope": "public",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-02-26",
+                "overrides": {
+                  "time": "11:00–20:00"
+                }
+              },
+              {
+                "date": "2027-02-27",
+                "overrides": {
+                  "time": "11:00–18:00"
+                }
+              },
+              {
+                "date": "2027-02-28",
+                "overrides": {
+                  "time": "11:00–17:00"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "2027-02-26": "11:00–20:00",
+            "2027-02-27": "11:00–18:00",
+            "2027-02-28": "11:00–17:00"
+          },
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/5/facts#atomic-5",
+          "field": "dates",
+          "value": "Older 2026 heading",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Explicit 2027 timetable controls."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "futureIconsSelects",
+      "candidateKey": "future-icons-selects",
+      "rawValue": "2027 dates 12–15 May, Shoreditch Tab Centre, 3 Godfrey Place; earlier 2026 venue wording conflicts with 2027 header; media pack linked.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15"
+          ],
+          "scope": "show envelope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "Shoreditch Tab Centre, 3 Godfrey Place",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "dates",
+          "value": "2026 venue wording vs 2027 header",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Preserve stale year distinction."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/6/facts#atomic-4",
+          "field": "metadata",
+          "value": "Media pack linked",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=9",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed PDF opened and full extracted text retrieved; screenshots p2 and p9 failed",
+      "productionId": "futureIconsSelects",
+      "candidateKey": "future-icons-selects",
+      "rawValue": "Show 12–15 May 2027; private view 11 May; planned anniversary party details not announced. No visitor hours or price.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15"
+          ],
+          "scope": "show",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-05-12"
+              },
+              {
+                "date": "2027-05-13"
+              },
+              {
+                "date": "2027-05-14"
+              },
+              {
+                "date": "2027-05-15"
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": "11 May private view",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Separate from public show."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Anniversary party details pending."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Visitor hours absent."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/7/facts#atomic-5",
+          "field": "admission",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Visitor price absent."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "sevenSistersMarket",
+      "candidateKey": "seven-sisters",
+      "rawValue": "Mon–Sat 09–20, Sunday/bank holidays 10–16. Indoor/outdoor combined venue; individual traders vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Mon–Sat",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday/bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": "Combined indoor/outdoor market",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/8/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Individual traders vary",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://consult.rbkc.gov.uk/communities/sunday-trading-26/consult_view/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "direct text",
+      "productionId": "portobelloRoadMarket",
+      "candidateKey": "portobello-road",
+      "rawValue": "Current 11 Sundays per year, eight summer and three December; proposed changes, consultation closes 16 December 2026. No approved 2027 dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "recurrence",
+          "value": {
+            "annualSundays": 11,
+            "summer": 8,
+            "December": 3
+          },
+          "scope": "current rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Proposed changes not approved",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/9/facts#atomic-3",
+          "field": "dates",
+          "value": "2026-12-16",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Consultation deadline, not event date."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/9/facts#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No approved 2027 Sundays."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "full indexed secondary event text",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "9 Jan 2027 11:30–15:30, swap from noon; stale Halloween wording; mirrors organiser description but not independent primary confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-09"
+          ],
+          "scope": "2027 edition",
+          "disposition": "supports-frozen-date",
+          "rationale": "Archived date agrees with frozen inventory; not fresh certification.",
+          "comparison": {
+            "path": [
+              "explicitOccurrences"
+            ],
+            "expectedFrozenValue": [
+              {
+                "date": "2027-01-09",
+                "overrides": {
+                  "time": "11:30–15:30 (drop-off from 11:30; swap from 12:00)"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "hours",
+          "value": "12:00",
+          "scope": "swap starts",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/10/facts#atomic-4",
+          "field": "programme",
+          "value": "Stale Halloween wording",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Secondary mirror does not independently confirm organiser."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "full indexed secondary event text",
+      "productionId": "loanhoodBarkingClothesSwap",
+      "candidateKey": "loanhood-barking",
+      "rawValue": "Same date, hours, location and stale text; apparent common source, not independent corroboration.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "metadata",
+          "value": "Same date, hours, location and stale text",
+          "scope": "secondary mirror",
+          "disposition": "historical-only",
+          "rationale": "Common underlying source; not independent corroboration."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/0/facts",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "2027 programme; Saturday 13 February book swap at Feminist Library 13:30–15:30; pay as you feel from £1.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-13"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "13:30–15:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "Feminist Library",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": "Pay as you feel from £1",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/1/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/1",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/1/facts",
+      "sourceId": "source:https://ko-fi.com/s/e28da45323",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct open failed; following link 49 from organiser programme succeeded",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Same Saturday session and venue postcode; description says both minimum £1 and free ticket. Dynamic availability placeholders not reliable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/1/facts#atomic-1",
+          "field": "admission",
+          "value": "Minimum £1 vs free ticket",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Contradictory wording; no tariff selected."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/1/facts#atomic-2",
+          "field": "availability",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Dynamic placeholders unreliable."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/1/facts#atomic-3",
+          "field": "metadata",
+          "value": "Same Saturday session and postcode",
+          "scope": "cross-reference",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/2/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/2",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/2/facts",
+      "sourceId": "source:https://feministlibrary.co.uk/contact-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road, Peckham SE15 6JL.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road, Peckham SE15 6JL",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/3/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Reopens Saturday 9 January 2027; current Saturday 10:30–17:00, Sunday 11:00–16:00; festive Fridays 17:30–21:00.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-09"
+          ],
+          "scope": "reopening",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/3/facts#atomic-4",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "festive Friday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/4/facts",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/welcome",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Saturday 10:00–17:00 conflicts with homepage; Sunday 11:00–16:00, summer Fridays 17:30–21:00, no defined season boundaries.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts#atomic-1",
+          "field": "hours",
+          "value": "Saturday 10:00–17:00",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Conflicts with homepage."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": "17:30–21:00",
+          "scope": "summer Friday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/4/facts#atomic-4",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Season boundaries undefined."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/5/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct open failed; official indexed text returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "24 February invitation-only preview 14–21, 25 February preview 11–21; 26 February 11–20, 27 February 11–18, 28 February 11–17. Ticket sales forthcoming; stale 2026 heading also present.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-1",
+          "field": "publicEligibility",
+          "value": "24 February invitation-only preview 14:00–21:00",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not ordinary public dates."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": "25 February preview 11:00–21:00",
+          "scope": "preview",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "2027-02-26": "11:00–20:00",
+            "2027-02-27": "11:00–18:00",
+            "2027-02-28": "11:00–17:00"
+          },
+          "scope": "public dates",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-4",
+          "field": "availability",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Ticket sales forthcoming."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/5/facts#atomic-5",
+          "field": "dates",
+          "value": "Stale 2026 heading",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Do not transfer old heading."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/6/facts",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "12–15 May 2027 at Shoreditch Tab Centre, 3 Godfrey Place; earlier introductory year typo; media pack linked.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "Shoreditch Tab Centre, 3 Godfrey Place",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts#atomic-3",
+          "field": "dates",
+          "value": "Introductory year typo",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "2027 key dates control."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/6/facts#atomic-4",
+          "field": "metadata",
+          "value": "Media pack linked",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/7/facts",
+      "sourceId": "source:https://static1.squarespace.com/static/67a0d0acea1ab779cc6726d4/t/6ae333e120a87f2d2d0bf69f/1793274849561/Future%2BIcons%2BSelects%2B2027%2BMedia%2BPack.pdf#page=9",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Organiser short URL and bare PDF direct access failed; indexed page-9 result opened with extracted PDF text; page 2 and 9 screenshots failed",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Show 12–15 May 2027; private view 11 May; VIP anniversary party details pending. Exhibitor charges not visitor prices.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-12",
+            "2027-05-13",
+            "2027-05-14",
+            "2027-05-15"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7/facts#atomic-2",
+          "field": "publicEligibility",
+          "value": "11 May private view",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Separate access."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7/facts#atomic-3",
+          "field": "programme",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "VIP anniversary party pending."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/7/facts#atomic-4",
+          "field": "admission",
+          "value": "Exhibitor charges",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor tariff."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/8/facts",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Mon–Sat 09–20; Sun and bank holidays 10–16. Combined market, individual traders vary.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–20:00",
+          "scope": "Mon–Sat",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday/bank holidays",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8/facts#atomic-3",
+          "field": "venue",
+          "value": "Combined market",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/8/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Individual traders vary",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/9/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/9",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/9/facts",
+      "sourceId": "source:https://consult.rbkc.gov.uk/communities/sunday-trading-26/consult_view/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Current 11 Sundays per year, proposed changes not approved; consultation closes 16 December 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/9/facts#atomic-1",
+          "field": "recurrence",
+          "value": "11 Sundays per year",
+          "scope": "current rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/9/facts#atomic-2",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Proposed changes not approved."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/9/facts#atomic-3",
+          "field": "dates",
+          "value": "2026-12-16",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Consultation deadline."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/10/facts",
+      "sourceId": "source:https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct secondary HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "9 January 2027 11:30–15:30, drop 11:30, swap noon, last drop 15:00; stale Halloween wording, secondary mirror.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-01-09"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": "11:30–15:30",
+          "scope": "event",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-3",
+          "field": "hours",
+          "value": "11:30",
+          "scope": "drop starts",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-4",
+          "field": "hours",
+          "value": "12:00",
+          "scope": "swap starts",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-5",
+          "field": "hours",
+          "value": "15:00",
+          "scope": "last drop",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/10/facts#atomic-6",
+          "field": "programme",
+          "value": "Stale Halloween wording",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Secondary mirror, not independent organiser."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/11/facts",
+      "observationId": "observation:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/11",
+      "archive": "docs/research/verification/2027-book-swap-reconciled-2026-12-03.json",
+      "pointer": "/freshVerification/observations/11/facts",
+      "sourceId": "source:https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "Direct secondary HTML returned",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Same event date, hours, address and stale Halloween wording; likely common underlying listing, not independent primary confirmation.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-book-swap-reconciled-2026-12-03.json#/freshVerification/observations/11/facts#atomic-1",
+          "field": "metadata",
+          "value": "Same date, hours, address and stale Halloween wording",
+          "scope": "secondary mirror",
+          "disposition": "historical-only",
+          "rationale": "Likely common listing; no independent primary confirmation."
+        }
+      ]
+    }
+  ]
+}
