@@ -1,0 +1,2819 @@
+{
+  "schemaVersion": 1,
+  "batch": "february-source-rechecks",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, session-specific hours, prices, parent programme scope, metadata, disagreements and unknowns. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/0",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/0/fields",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "date, venue, public eligibility, hours, admission",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public eligibility, hours, admission",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/0",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "2027-02-05 and 06, public event West Hall; both days 09:00–17:00; tickets from £25",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-05",
+            "2027-02-06"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-2",
+          "field": "venue",
+          "value": "West Hall",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-3",
+          "field": "public-access",
+          "value": "Public event",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "both days; venue listing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-5",
+          "field": "admission",
+          "value": "From £25",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": "17:00",
+          "scope": "Saturday closing",
+          "disposition": "conflict",
+          "rationale": "Organiser reports 16:00."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/1",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/1/fields",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "date, venue, public eligibility; contradicts Saturday closing; stale header",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public eligibility; contradicts Saturday closing; stale header",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/1",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "2027-02-05 09:00–17:00 and 06 09:00–16:00; West Hall, Blythe Road W14 0JQ; public tickets on sale; member benefit two tickets; stale 2026 header also present",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-05",
+            "2027-02-06"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-4",
+          "field": "venue",
+          "value": "West Hall, Blythe Road W14 0JQ",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-5",
+          "field": "public-access",
+          "value": "Public tickets on sale",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-6",
+          "field": "admission",
+          "value": "Two tickets",
+          "scope": "member benefit",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/1/facts#atomic-7",
+          "field": "page-heading",
+          "value": "2026",
+          "scope": "stale header",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target edition."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/2",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/2/fields",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "date, hours, admission, locality, public eligibility",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, hours, admission, locality, public eligibility",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/2",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "13–14 February 2027 11:00–17:00, free, donations welcome; Brentford art trail",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-13",
+            "2027-02-14"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "both days",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts#atomic-3",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts#atomic-4",
+          "field": "donations",
+          "value": "Welcome",
+          "scope": "optional",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/2/facts#atomic-5",
+          "field": "venue",
+          "value": "Brentford art trail",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/3",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/3/fields",
+      "sourceId": "source:https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "date indexed only",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date indexed only",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/3",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/whats-on/collect-open-2027-q-and-a-session",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "Direct retrieval forbidden; indexed result supports 26–28 February, previews 24–25",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/facts#atomic-1",
+          "field": "source-access",
+          "value": "Direct retrieval forbidden; indexed result only",
+          "scope": "source observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/facts#atomic-2",
+          "field": "dates",
+          "value": "26–28 February",
+          "scope": "indexed public dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/3/facts#atomic-3",
+          "field": "dates",
+          "value": "24–25 February",
+          "scope": "previews; indexed only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/4",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/4/fields",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "date, venue, preview distinction",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, preview distinction",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/4",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://craftscouncil.smapply.io/prog/collect_2027_exhibitor_portal/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "Somerset House, 26–28 February 2027; previews 24–25 February; exhibitor fees not visitor prices",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Somerset House",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/facts#atomic-2",
+          "field": "dates",
+          "value": "26–28 February 2027",
+          "scope": "public dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/facts#atomic-3",
+          "field": "dates",
+          "value": "24–25 February",
+          "scope": "preview dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/4/facts#atomic-4",
+          "field": "seller-fee",
+          "value": "Exhibitor fees",
+          "scope": "exhibitors",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor prices."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/5",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/5/fields",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403; indexed result readable",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "public ticket intent, incomplete hours; not directly verified",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/fields#atomic-1",
+          "field": "field-labels",
+          "value": "public ticket intent, incomplete hours; not directly verified",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/5",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403; indexed result readable",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "Tickets coming soon; indexed Friday 11:00–20:00 and Sunday 11:00–17:00; incomplete Saturday details",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/facts#atomic-1",
+          "field": "ticket-release",
+          "value": "Coming soon",
+          "scope": "public tickets",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–20:00",
+          "scope": "Friday; indexed",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "Sunday; indexed",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/5/facts#atomic-4",
+          "field": "hours",
+          "value": null,
+          "scope": "Saturday",
+          "disposition": "unresolved",
+          "rationale": "Incomplete indexed detail."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/6",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/6/fields",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "dates, public eligibility, variable admission; multi-venue programme",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, public eligibility, variable admission; multi-venue programme",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/6",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "12–14 February 2027; London-wide routes, guided sessions separately priced; Friday Bunk Off & Book Shop £13/£18 general; Saturday sessions including Kew/Chiswick £18 general; Sunday Bloomsbury £13 general",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-1",
+          "field": "dates",
+          "value": "12–14 February 2027",
+          "scope": "London-wide crawl programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-2",
+          "field": "venue",
+          "value": "London-wide routes",
+          "scope": "parent programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-3",
+          "field": "admission",
+          "value": "£13/£18 general",
+          "scope": "Friday Bunk Off & Book Shop",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-4",
+          "field": "admission",
+          "value": "£18 general",
+          "scope": "Saturday Kew/Chiswick sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-5",
+          "field": "admission",
+          "value": "£13 general",
+          "scope": "Sunday Bloomsbury",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/6/facts#atomic-6",
+          "field": "ticketing",
+          "value": "Guided sessions separately priced",
+          "scope": "parent programme; not individual swap",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/7",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/7/fields",
+      "sourceId": "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "date and event envelope; spectator times/eligibility unknown",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date and event envelope; spectator times/eligibility unknown",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/7",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "9 February 2027, Guildhall, 10:00–17:00; Poulters organiser; check with organiser",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-02-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Guildhall",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "event envelope, not race schedule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts#atomic-4",
+          "field": "organiser",
+          "value": "Poulters",
+          "scope": "event",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/7/facts#atomic-5",
+          "field": "public-access",
+          "value": null,
+          "scope": "spectator eligibility",
+          "disposition": "unresolved",
+          "rationale": "Check with organiser."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/8/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/8",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/8/fields",
+      "sourceId": "source:https://liverycompanies.info/livery-committee/pancake-races.html",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "date, venue; spectator eligibility not verified",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/8/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue; spectator eligibility not verified",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/8/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/8",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://liverycompanies.info/livery-committee/pancake-races.html",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "Guildhall Yard, 9 February 2027",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/8/facts#atomic-1",
+          "field": "dates",
+          "value": "2027-02-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/8/facts#atomic-2",
+          "field": "venue",
+          "value": "Guildhall Yard",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/9",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/9/fields",
+      "sourceId": "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "spectator eligibility and hours lead; not primary",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/fields#atomic-1",
+          "field": "field-labels",
+          "value": "spectator eligibility and hours lead; not primary",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/9",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "Races from noon, spectators welcome, source check reported 24 November 2026",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/facts#atomic-1",
+          "field": "hours",
+          "value": "From noon",
+          "scope": "races; secondary lead",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/facts#atomic-2",
+          "field": "public-access",
+          "value": "Spectators welcome",
+          "scope": "secondary lead",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/9/facts#atomic-3",
+          "field": "reported-source-check",
+          "value": "24 November 2026",
+          "scope": "archived report; not a new check",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/10/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/10",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/10/fields",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "empty direct; indexed only",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "partial date evidence; hold",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/10/fields#atomic-1",
+          "field": "field-labels",
+          "value": "partial date evidence; hold",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/10/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/10",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "empty direct; indexed only",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "Indexed text includes 6 March, 3 April and 3 July 2027; separate market pattern second/fourth Saturday not safely attributable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/10/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-06",
+            "2027-04-03",
+            "2027-07-03"
+          ],
+          "scope": "indexed partial dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/10/facts#atomic-2",
+          "field": "recurrence",
+          "value": null,
+          "scope": "second/fourth Saturday",
+          "disposition": "unresolved",
+          "rationale": "Pattern not safely attributable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/11/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/11",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/11/fields",
+      "sourceId": "source:https://www.goodapples.london/about-the-walled-garden",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "venue and scope lead",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/11/fields#atomic-1",
+          "field": "field-labels",
+          "value": "venue and scope lead",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/11/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/11",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.goodapples.london/about-the-walled-garden",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "Walled Garden in Boston Manor Park hosts public markets and community activity",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/11/facts#atomic-1",
+          "field": "venue",
+          "value": "Walled Garden in Boston Manor Park",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/11/facts#atomic-2",
+          "field": "programme",
+          "value": "Public markets and community activity",
+          "scope": "venue programme; not specific 2027 dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/12",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/12/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "dates, venue, hours, admission, age and public eligibility; accessibility paragraph references 2026, do not reuse",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, venue, hours, admission, age and public eligibility; accessibility paragraph references 2026, do not reuse",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/12",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "12,13,19,20,26,27 Feb 2027; timed entry 18:30,19:15,20:15, finish 22:00; last entry 21:00; Princess of Wales Conservatory; Jodrell Gate; adult early bird £20, members £16; 18+ only, separate from daytime entry",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-12",
+            "2027-02-13",
+            "2027-02-19",
+            "2027-02-20",
+            "2027-02-26",
+            "2027-02-27"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-2",
+          "field": "entry-times",
+          "value": [
+            "18:30",
+            "19:15",
+            "20:15"
+          ],
+          "scope": "timed entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-3",
+          "field": "hours",
+          "value": "22:00",
+          "scope": "finish",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-4",
+          "field": "last-entry",
+          "value": "21:00",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-5",
+          "field": "venue",
+          "value": "Princess of Wales Conservatory",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-6",
+          "field": "entrance",
+          "value": "Jodrell Gate",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-7",
+          "field": "admission",
+          "value": "£20",
+          "scope": "adult early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-8",
+          "field": "admission",
+          "value": "£16",
+          "scope": "member",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-9",
+          "field": "eligibility",
+          "value": "18+",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/12/facts#atomic-10",
+          "field": "ticketing",
+          "value": "Separate from daytime entry",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/13",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/13/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "dates, venue, start; closing and admission not verified in inspected excerpt",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, venue, start; closing and admission not verified in inspected excerpt",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/13",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "6 February–14 March 2027, daily from 10:30; Princess of Wales Conservatory; last gardens entry 16:00 through Feb, 17:00 March, not necessarily festival closing",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts#atomic-1",
+          "field": "dates",
+          "value": "6 February–14 March 2027",
+          "scope": "daily programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": "From 10:30",
+          "scope": "general festival opening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts#atomic-3",
+          "field": "venue",
+          "value": "Princess of Wales Conservatory",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts#atomic-4",
+          "field": "last-entry",
+          "value": "16:00 through February; 17:00 March",
+          "scope": "garden entry",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not exhibition closing."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/13/facts#atomic-5",
+          "field": "hours",
+          "value": null,
+          "scope": "festival closing",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/14/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/14",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/14/fields",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/imagine/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "timeout; indexed result readable",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "programme envelope only",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/14/fields#atomic-1",
+          "field": "field-labels",
+          "value": "programme envelope only",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/14/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/14",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/imagine/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "timeout; indexed result readable",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "10–20 February 2027 family festival",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/14/facts#atomic-1",
+          "field": "dates",
+          "value": "10–20 February 2027",
+          "scope": "parent Imagine festival only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/15",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/15/fields",
+      "sourceId": "source:https://www.southbankcentre.co.uk/press/celebrating-25-years-of-southbank-centres-imagine/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "programme audience, session distinction; not fully inspected",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/fields#atomic-1",
+          "field": "field-labels",
+          "value": "programme audience, session distinction; not fully inspected",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/15",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/press/celebrating-25-years-of-southbank-centres-imagine/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed only",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "25th edition for children 0–11 and adults; separate individual performances",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/facts#atomic-1",
+          "field": "edition",
+          "value": "25th",
+          "scope": "parent festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/facts#atomic-2",
+          "field": "eligibility",
+          "value": "Children 0–11 and adults",
+          "scope": "parent festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/15/facts#atomic-3",
+          "field": "programme",
+          "value": "Separate individual performances",
+          "scope": "parent festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/16",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/16/fields",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "dates, access, hours, admission and conflicts where applicable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, access, hours, admission and conflicts where applicable",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/16",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "5–6 February 2027, West Hall, public event, 09:00–17:00 both days, admission from £25.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-1",
+          "field": "dates",
+          "value": "5–6 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-2",
+          "field": "venue",
+          "value": "West Hall",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-3",
+          "field": "public-access",
+          "value": "Public event",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-4",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "both days; venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-5",
+          "field": "admission",
+          "value": "From £25",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/16/facts#atomic-6",
+          "field": "hours",
+          "value": "17:00",
+          "scope": "Saturday closing",
+          "disposition": "conflict",
+          "rationale": "Organiser reports 16:00."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/17",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/17/fields",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "dates, access, hours, admission and conflicts where applicable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, access, hours, admission and conflicts where applicable",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/17",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "2027 section confirms Friday 09–17 and Saturday 09–16; stale 2026 title remains. Choose event-specific organiser hours over venue; flag conflict.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-1",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-3",
+          "field": "page-heading",
+          "value": "2026",
+          "scope": "stale title",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target edition."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/17/facts#atomic-4",
+          "field": "hours",
+          "value": "16:00",
+          "scope": "Saturday closing",
+          "disposition": "conflict",
+          "rationale": "Venue reports 17:00; archive prefers organiser."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/18",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/18/fields",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "dates, access, hours, admission and conflicts where applicable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, access, hours, admission and conflicts where applicable",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/18",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "13–14 February 2027, 11–17, free; donations optional. Brentford art trail with multiple participating venues.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts#atomic-1",
+          "field": "dates",
+          "value": "13–14 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "both days",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts#atomic-3",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts#atomic-4",
+          "field": "donations",
+          "value": "Optional",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/18/facts#atomic-5",
+          "field": "venue",
+          "value": "Multiple participating venues, Brentford",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/19",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/19/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "dates, access, hours, admission and conflicts where applicable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, access, hours, admission and conflicts where applicable",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/19",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/19/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "6 Feb–14 Mar 2027 daily from 10:30, included with garden admission; timed slot compulsory. Garden last-entry times are not festival closing times. Monday quiet sessions 11–12 on 8,15,22 Feb and 1,8 Mar described as before public opening, conflicting with general 10:30 statement; do not apply 10:30 to these Mondays without clarifying. Members 10:00 slots.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-1",
+          "field": "dates",
+          "value": "6 February–14 March 2027",
+          "scope": "daily programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-2",
+          "field": "hours",
+          "value": "From 10:30",
+          "scope": "general opening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-3",
+          "field": "admission",
+          "value": "Included with garden admission",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-4",
+          "field": "ticketing",
+          "value": "Timed slot compulsory",
+          "scope": "daytime",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-5",
+          "field": "last-entry",
+          "value": "Garden last-entry times",
+          "scope": "garden",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not festival closing."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-6",
+          "field": "dates",
+          "value": [
+            "2027-02-08",
+            "2027-02-15",
+            "2027-02-22",
+            "2027-03-01",
+            "2027-03-08"
+          ],
+          "scope": "Monday quiet sessions",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-7",
+          "field": "hours",
+          "value": "11:00–12:00 before public opening",
+          "scope": "quiet Mondays",
+          "disposition": "conflict",
+          "rationale": "Conflicts with general 10:30 opening."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/19/facts#atomic-8",
+          "field": "entry-times",
+          "value": "10:00",
+          "scope": "members",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/20",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/20/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "dates, access, hours, admission and conflicts where applicable",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/fields#atomic-1",
+          "field": "field-labels",
+          "value": "dates, access, hours, admission and conflicts where applicable",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/20",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/20/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-01",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved; independent recheck",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "12–13,19–20,26–27 February, timed entry 18:30,19:15,20:15; closes 22:00, last entry 21:00. Adult early bird £20, member £16. 18+ only, separate ticket from daytime; conservatory plus Hive, entry Jodrell Gate. Accessibility paragraph references 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-1",
+          "field": "dates",
+          "value": "12–13, 19–20, 26–27 February",
+          "scope": "evening dates",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-2",
+          "field": "entry-times",
+          "value": [
+            "18:30",
+            "19:15",
+            "20:15"
+          ],
+          "scope": "timed entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-3",
+          "field": "hours",
+          "value": "22:00",
+          "scope": "closing",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-4",
+          "field": "last-entry",
+          "value": "21:00",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-5",
+          "field": "admission",
+          "value": "£20",
+          "scope": "adult early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-6",
+          "field": "admission",
+          "value": "£16",
+          "scope": "member",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-7",
+          "field": "eligibility",
+          "value": "18+",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-8",
+          "field": "ticketing",
+          "value": "Separate from daytime",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-9",
+          "field": "venue",
+          "value": "Conservatory plus Hive",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-10",
+          "field": "entrance",
+          "value": "Jodrell Gate",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/20/facts#atomic-11",
+          "field": "accessibility",
+          "value": "2026 paragraph",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/21",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/21/fields",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/21",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/21/facts",
+      "sourceId": "source:https://www.olympia.co.uk/events/the-listed-property-show",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "5–6 February 2027, public, West Hall, both days 09–17, from £25; conflicts with organiser Saturday closing.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-1",
+          "field": "dates",
+          "value": "5–6 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-2",
+          "field": "public-access",
+          "value": "Public",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-3",
+          "field": "venue",
+          "value": "West Hall",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-4",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "both days; venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-5",
+          "field": "admission",
+          "value": "From £25",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/21/facts#atomic-6",
+          "field": "hours",
+          "value": "17:00",
+          "scope": "Saturday closing",
+          "disposition": "conflict",
+          "rationale": "Conflicts with organiser."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/22",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/22/fields",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/22",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/22/facts",
+      "sourceId": "source:https://www.lpoc.co.uk/the-listed-property-show-london/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "listedPropertyShow",
+      "candidateKey": "listed-property",
+      "rawValue": "2027 section confirms 5–6 February, Friday 09–17, Saturday 09–16, West Hall Blythe Road W14 0JQ, tickets on sale. Stale 2026 header.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-1",
+          "field": "dates",
+          "value": "5–6 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-3",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-4",
+          "field": "venue",
+          "value": "West Hall, Blythe Road W14 0JQ",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-5",
+          "field": "ticket-release",
+          "value": "On sale",
+          "scope": "public",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/22/facts#atomic-6",
+          "field": "page-heading",
+          "value": "2026",
+          "scope": "stale header",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target edition."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/23",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/23/fields",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/23",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/23/facts",
+      "sourceId": "source:https://www.creativemile.org/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "creativeMileLove",
+      "candidateKey": "creative-mile-love",
+      "rawValue": "13–14 February 2027, 11–17, free, optional donations. Multiple venues around Brentford.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts#atomic-1",
+          "field": "dates",
+          "value": "13–14 February 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts#atomic-2",
+          "field": "hours",
+          "value": "11:00–17:00",
+          "scope": "both days",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts#atomic-3",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts#atomic-4",
+          "field": "donations",
+          "value": "Optional",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/23/facts#atomic-5",
+          "field": "venue",
+          "value": "Multiple Brentford venues",
+          "scope": "event venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/24",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/24/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/24",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/24/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchids",
+      "candidateKey": "kew-orchids",
+      "rawValue": "Daily 6 February–14 March 2027; 10:30 general opening, timed slot, included in garden admission; member-only 10:00 slots. Five Monday 11–12 quiet sessions stated before public opening; conflict. Garden last entry 16:00 February, 17:00 March is not exhibition closing.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-1",
+          "field": "dates",
+          "value": "6 February–14 March 2027",
+          "scope": "daily programme",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-2",
+          "field": "hours",
+          "value": "10:30",
+          "scope": "general opening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-3",
+          "field": "ticketing",
+          "value": "Timed slot",
+          "scope": "daytime",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-4",
+          "field": "admission",
+          "value": "Included in garden admission",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-5",
+          "field": "entry-times",
+          "value": "10:00",
+          "scope": "member-only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-6",
+          "field": "hours",
+          "value": "Five Monday quiet sessions 11:00–12:00 before public opening",
+          "scope": "quiet Mondays",
+          "disposition": "conflict",
+          "rationale": "Conflicts with general 10:30 opening."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/24/facts#atomic-7",
+          "field": "last-entry",
+          "value": "16:00 February; 17:00 March",
+          "scope": "gardens",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not exhibition closing."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/25",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/25/fields",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/25",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/25/facts",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kewOrchidsAfterHours",
+      "candidateKey": "kew-orchids-after-hours",
+      "rawValue": "Six dates 12–13, 19–20, 26–27 February 2027; timed entries 18:30/19:15/20:15, ends 22:00; last entry 21:00; adult early bird £20/member £16; 18+ only. Daytime ticket not included. Stale 2026 accessibility paragraph.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-12",
+            "2027-02-13",
+            "2027-02-19",
+            "2027-02-20",
+            "2027-02-26",
+            "2027-02-27"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-2",
+          "field": "entry-times",
+          "value": [
+            "18:30",
+            "19:15",
+            "20:15"
+          ],
+          "scope": "timed entry",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-3",
+          "field": "hours",
+          "value": "22:00",
+          "scope": "finish",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-4",
+          "field": "last-entry",
+          "value": "21:00",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-5",
+          "field": "admission",
+          "value": "£20",
+          "scope": "adult early bird",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-6",
+          "field": "admission",
+          "value": "£16",
+          "scope": "member",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-7",
+          "field": "eligibility",
+          "value": "18+",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-8",
+          "field": "ticketing",
+          "value": "Daytime ticket not included",
+          "scope": "evening",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/25/facts#atomic-9",
+          "field": "accessibility",
+          "value": "2026 paragraph",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not 2027 evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/26",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/26/fields",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/26",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/26/facts",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "londonBookshopCrawlSwap",
+      "candidateKey": "london-bookshop-crawl",
+      "rawValue": "12–14 February 2027; self-guided resources and individually ticketed group routes, quiz, book swaps; different prices/venues and times.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/facts#atomic-1",
+          "field": "dates",
+          "value": "12–14 February 2027",
+          "scope": "parent crawl",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/facts#atomic-2",
+          "field": "programme",
+          "value": "Self-guided resources, group routes, quiz, book swaps",
+          "scope": "parent crawl",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/facts#atomic-3",
+          "field": "ticketing",
+          "value": "Individually ticketed group routes",
+          "scope": "parent crawl",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/26/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "individual sessions",
+          "disposition": "unresolved",
+          "rationale": "Prices, venues and times vary."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/27/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/27",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/27/fields",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403 forbidden",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/27/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/27/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/27",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/27/facts",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "403 forbidden",
+      "productionId": "collectFair",
+      "candidateKey": "collect-fair",
+      "rawValue": "No fresh visitor evidence available.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/27/facts#atomic-1",
+          "field": "visitor-evidence",
+          "value": null,
+          "scope": "Collect",
+          "disposition": "unresolved",
+          "rationale": "No fresh visitor evidence available in archived report."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/28",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/28/fields",
+      "sourceId": "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/28",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/28/facts",
+      "sourceId": "source:https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "guildhallPancakeRaces",
+      "candidateKey": "guildhall-pancake-races",
+      "rawValue": "Last updated 13 September 2026; 9 February 2027 event 10–17, organised by Poulters; spectator access and race schedule not specified.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-1",
+          "field": "page-updated",
+          "value": "13 September 2026",
+          "scope": "source metadata",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-2",
+          "field": "dates",
+          "value": "2027-02-09",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "event envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-4",
+          "field": "organiser",
+          "value": "Poulters",
+          "scope": "event",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-5",
+          "field": "public-access",
+          "value": null,
+          "scope": "spectators",
+          "disposition": "unresolved",
+          "rationale": "Not specified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/28/facts#atomic-6",
+          "field": "hours",
+          "value": null,
+          "scope": "race schedule",
+          "disposition": "unresolved",
+          "rationale": "Not specified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/29/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/29",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/29/fields",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "no readable text",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/29/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/29/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/29",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/29/facts",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "no readable text",
+      "productionId": "bostonManorFarmers",
+      "candidateKey": "boston-manor-farmers",
+      "rawValue": "No dates/hours retrievable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/29/facts#atomic-1",
+          "field": "dates",
+          "value": null,
+          "scope": "Boston Manor",
+          "disposition": "unresolved",
+          "rationale": "No dates retrievable."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/29/facts#atomic-2",
+          "field": "hours",
+          "value": null,
+          "scope": "Boston Manor",
+          "disposition": "unresolved",
+          "rationale": "No hours retrievable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/fields",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/30",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/30/fields",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/imagine/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "date, venue, public access, hours, admission, scope and conflicts where available",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/fields#atomic-1",
+          "field": "field-labels",
+          "value": "date, venue, public access, hours, admission, scope and conflicts where available",
+          "scope": "archive field annotation",
+          "disposition": "not-visitor-fact",
+          "rationale": "Metadata identifying reviewed fields; not an independent event fact."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/facts",
+      "observationId": "observation:2027-february-source-rechecks-2026-12-01.json#/observations/30",
+      "archive": "docs/research/verification/2027-february-source-rechecks-2026-12-01.json",
+      "pointer": "/observations/30/facts",
+      "sourceId": "source:https://www.southbankcentre.co.uk/events/imagine/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "imagineSouthbankStoryNook",
+      "candidateKey": "imagine-southbank",
+      "rawValue": "10–20 February 2027; mixed free and paid public family performances, workshops and trails at multiple Southbank venues. Individual session details differ; prior timeout resolved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/facts#atomic-1",
+          "field": "dates",
+          "value": "10–20 February 2027",
+          "scope": "parent Imagine festival",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/facts#atomic-2",
+          "field": "programme",
+          "value": "Family performances, workshops and trails",
+          "scope": "multiple venues",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/facts#atomic-3",
+          "field": "admission",
+          "value": "Mixed free and paid",
+          "scope": "parent programme; individual sessions differ",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-february-source-rechecks-2026-12-01.json#/observations/30/facts#atomic-4",
+          "field": "source-access",
+          "value": "Prior timeout resolved",
+          "scope": "archived observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
