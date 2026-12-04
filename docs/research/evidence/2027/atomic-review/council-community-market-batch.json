@@ -1,0 +1,2486 @@
+{
+  "schemaVersion": 1,
+  "batch": "council-community-market-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve exact archived evidence, normal rules, conflicts, prior venues, seller fees and unresolved visitor claims. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "dealPorterSquareMarket",
+      "candidateKey": "deal-porter-square",
+      "rawValue": {
+        "location": "21 Surrey Quays Road, London SE16 7AR",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "10:00",
+            "20:00"
+          ]
+        ],
+        "notes": "Food market near Canada Water station; source update date retained.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "21 Surrey Quays Road, London SE16 7AR",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 1",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "1"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-8",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "20:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "20:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-10",
+          "field": "market-type",
+          "value": "Food market",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/0/facts#atomic-11",
+          "field": "location-context",
+          "value": "Near Canada Water station",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/north-cross-road",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "northCrossRoadMarket",
+      "candidateKey": "north-cross-road",
+      "rawValue": {
+        "location": "North Cross Road, East Dulwich, London SE22 9ET",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "08:00",
+            "17:00"
+          ]
+        ],
+        "notes": "Food, crafts, vintage and household goods.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "North Cross Road, East Dulwich, London SE22 9ET",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "08:00",
+            "closes": "17:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "08:00",
+              "closes": "17:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "market-type",
+          "value": "Food, crafts, vintage and household goods",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "lewishamMarket",
+      "candidateKey": "lewisham",
+      "rawValue": {
+        "location": "In front of Lewisham Shopping Centre, London",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ],
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Sunday general non-perishable goods market; distinct hours.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "In front of Lewisham Shopping Centre, London",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 1",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "1"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-8",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/2/facts#atomic-10",
+          "field": "market-type",
+          "value": "Sunday general non-perishable goods",
+          "scope": "Sunday programme",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "hornimanMarket",
+      "candidateKey": "horniman",
+      "rawValue": {
+        "location": "Horniman Museum, 100 London Road, Forest Hill, SE23 3PQ",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "notes": "Council visitor directory identifies venue and weekly hours.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "Horniman Museum, 100 London Road, Forest Hill, SE23 3PQ",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "source-context",
+          "value": "Council visitor directory identifies weekly hours and venue",
+          "scope": "source scope",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/herne-hill/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "herneHillMarket",
+      "candidateKey": "herne-hill",
+      "rawValue": {
+        "location": "Station Square, Herne Hill, London",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Food, arts and crafts.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "Station Square, Herne Hill, London",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "market-type",
+          "value": "Food, arts and crafts",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/oval/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "ovalFarmersMarket",
+      "candidateKey": "oval-farmers",
+      "rawValue": {
+        "location": "St Mark's Churchyard, opposite Oval station, London",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "15:00"
+          ]
+        ],
+        "notes": "Public market in churchyard.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "St Mark's Churchyard, opposite Oval station, London",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "public-access",
+          "value": "Public market in churchyard",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.primrosehillfoodmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "primroseHillFoodMarket",
+      "candidateKey": "primrose-hill-food",
+      "rawValue": {
+        "location": "St Paul's CE school, Elsworthy Road, London",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "09:30",
+            "14:30"
+          ]
+        ],
+        "notes": "Trader-run community market.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "venue",
+          "value": "St Paul's CE school, Elsworthy Road, London",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:30",
+            "closes": "14:30"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:30",
+              "closes": "14:30"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "operator-type",
+          "value": "Trader-run community market",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.braymarkets.co.uk/new-addington-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "newAddingtonMarket",
+      "candidateKey": "new-addington-market",
+      "rawValue": {
+        "location": "Central Parade, New Addington, Croydon CR0 0JD",
+        "normalHours": [
+          [
+            [
+              2,
+              5
+            ],
+            "07:00",
+            "15:00"
+          ]
+        ],
+        "notes": "Quoted £40/£35 are stall fees, not visitor prices.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "venue",
+          "value": "Central Parade, New Addington, Croydon CR0 0JD",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "07:00",
+            "closes": "15:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "07:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "07:00",
+            "closes": "15:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "07:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-4",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/7/facts#atomic-5",
+          "field": "seller-fee",
+          "value": [
+            "£40",
+            "£35"
+          ],
+          "scope": "stall fees",
+          "disposition": "not-visitor-fact",
+          "rationale": "Trader charges are not admission prices."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/8",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.graysantiques.com/contact",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "graysAntiqueMarket",
+      "candidateKey": "grays-antiques",
+      "rawValue": {
+        "location": "58 Davies Street, Mayfair, London W1K 5LP",
+        "normalHours": [
+          [
+            [
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Closed weekends and bank holidays; listed December Saturday specials refer to 2026, not extrapolated. Official 2027 English bank holidays excluded.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-1",
+          "field": "venue",
+          "value": "58 Davies Street, Mayfair, London W1K 5LP",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 1",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "1"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-7",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-8",
+          "field": "exceptions",
+          "value": "Closed weekends and bank holidays",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-9",
+          "field": "exceptions",
+          "value": "December Saturday specials refer to 2026",
+          "scope": "prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Do not extrapolate to 2027."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/8/facts#atomic-10",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 specific holiday dates",
+          "disposition": "unresolved",
+          "rationale": "Closure policy requires separate holiday-date evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/9",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://jubileemarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "jubileeMarket",
+      "candidateKey": "jubilee-covent-garden",
+      "rawValue": {
+        "location": "Jubilee Hall, Covent Garden, London",
+        "normalHours": [
+          [
+            [
+              1
+            ],
+            "05:00",
+            "17:00"
+          ],
+          [
+            [
+              2,
+              3,
+              4,
+              5
+            ],
+            "10:30",
+            "19:00"
+          ],
+          [
+            [
+              0,
+              6
+            ],
+            "10:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Monday antiques; Tuesday–Friday general; weekend arts/crafts. Single physical market, distinct daily hours; day-specific category remains evidence-only.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-1",
+          "field": "venue",
+          "value": "Jubilee Hall, Covent Garden, London",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "05:00",
+            "closes": "17:00"
+          },
+          "scope": "normal rule; weekday 1",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "1"
+            ],
+            "expectedFrozenValue": {
+              "opens": "05:00",
+              "closes": "17:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "19:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:30",
+              "closes": "19:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "19:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:30",
+              "closes": "19:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "19:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:30",
+              "closes": "19:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "19:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:30",
+              "closes": "19:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-8",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-10",
+          "field": "market-type",
+          "value": "Antiques",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-11",
+          "field": "market-type",
+          "value": "General",
+          "scope": "Tuesday–Friday",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-12",
+          "field": "market-type",
+          "value": "Arts/crafts",
+          "scope": "Weekend",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/9/facts#atomic-13",
+          "field": "identity",
+          "value": "Single physical market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/10",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/3",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "queensMarket",
+      "candidateKey": "queens-market",
+      "rawValue": {
+        "location": "Green Street, Upton Park E13 9BA",
+        "normalHours": [
+          [
+            [
+              2,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Separate from Sunday programme and adjacent square.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-1",
+          "field": "venue",
+          "value": "Green Street, Upton Park E13 9BA",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/10/facts#atomic-7",
+          "field": "identity",
+          "value": "Separate from Sunday programme and adjacent square",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/11",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/5",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "queensSquareMarket",
+      "candidateKey": "queens-square",
+      "rawValue": {
+        "location": "Green Street, Upton Park E13 9BA",
+        "normalHours": [
+          [
+            [
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ],
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Adjacent open-air square, not duplicate of Queen's Market.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-1",
+          "field": "venue",
+          "value": "Green Street, Upton Park E13 9BA",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-8",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/11/facts#atomic-9",
+          "field": "identity",
+          "value": "Adjacent open-air square; not duplicate of Queen's Market",
+          "scope": "series",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/12",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "queensSundayMarket",
+      "candidateKey": "queens-sunday",
+      "rawValue": {
+        "location": "Green Street, Upton Park E13 9BA",
+        "normalHours": [
+          [
+            [
+              0
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Separate Sunday casual trader programme; applications temporarily paused, visitor market still advertised.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-1",
+          "field": "venue",
+          "value": "Green Street, Upton Park E13 9BA",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-4",
+          "field": "identity",
+          "value": "Separate Sunday casual trader programme",
+          "scope": "Sunday programme",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-5",
+          "field": "seller-applications",
+          "value": "Temporarily paused",
+          "scope": "trader access",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not a visitor closure."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/12/facts#atomic-6",
+          "field": "public-access",
+          "value": "Visitor market still advertised",
+          "scope": "Sunday programme",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/13",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/2",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "pilgrimsWayMarket",
+      "candidateKey": "pilgrims-way",
+      "rawValue": {
+        "location": "Pilgrim's Way, East Ham E6",
+        "normalHours": [
+          [
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Council warns Christmas/New Year hours vary.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-1",
+          "field": "venue",
+          "value": "Pilgrim's Way, East Ham E6",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 0",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "0"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 1",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "1"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 3",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "3"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-6",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-7",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-8",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/13/facts#atomic-10",
+          "field": "exceptions",
+          "value": null,
+          "scope": "Christmas/New Year",
+          "disposition": "unresolved",
+          "rationale": "Council warns hours vary; specific dates and hours unstated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/14",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "kellandRoadMarket",
+      "candidateKey": "kelland-road",
+      "rawValue": {
+        "location": "Kelland Road, Plaistow E13",
+        "normalHours": [
+          [
+            [
+              2,
+              4,
+              5,
+              6
+            ],
+            "09:00",
+            "18:00"
+          ]
+        ],
+        "notes": "Small chartered market.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-1",
+          "field": "venue",
+          "value": "Kelland Road, Plaistow E13",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 2",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "2"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 4",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "4"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-4",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 5",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "5"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-5",
+          "field": "hours",
+          "value": {
+            "opens": "09:00",
+            "closes": "18:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "09:00",
+              "closes": "18:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-6",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/14/facts#atomic-7",
+          "field": "market-type",
+          "value": "Small chartered market",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/15/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/15",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "woodgrangeMarket",
+      "candidateKey": "woodgrange",
+      "rawValue": {
+        "location": "Woodgrange Road, London E7",
+        "normalHours": [
+          [
+            [
+              6
+            ],
+            "10:00",
+            "16:00"
+          ]
+        ],
+        "notes": "Council spells side road Serbert; location displayed as Woodgrange Road only to avoid unsupported spelling.",
+        "visitorAdmission": "not specified"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-1",
+          "field": "venue",
+          "value": "Woodgrange Road, London E7",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "16:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-3",
+          "field": "admission",
+          "value": null,
+          "scope": "visitor admission",
+          "disposition": "unresolved",
+          "rationale": "Source does not specify visitor price; not evidence of free admission."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/15/facts#atomic-4",
+          "field": "venue-spelling",
+          "value": "Serbert",
+          "scope": "side-road spelling",
+          "disposition": "unresolved",
+          "rationale": "Archived spelling was not adopted as verified address."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/16/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/16",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "graysAntiqueMarket",
+      "candidateKey": "grays-antiques",
+      "rawValue": {
+        "England2027BankHolidays": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-27",
+          "2027-12-28"
+        ],
+        "notes": "Use in conjunction with Grays' explicit bank holiday closure policy."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/16/facts#atomic-1",
+          "field": "bank-holiday-dates",
+          "value": [
+            "2027-01-01",
+            "2027-03-26",
+            "2027-03-29",
+            "2027-05-03",
+            "2027-05-31",
+            "2027-08-30",
+            "2027-12-27",
+            "2027-12-28"
+          ],
+          "scope": "England 2027",
+          "disposition": "historical-only",
+          "rationale": "Government holiday dates are not independent evidence that a market closes."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/16/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Use dates with Grays explicit closure policy",
+          "scope": "2027",
+          "disposition": "historical-only",
+          "rationale": "Separate policy and holiday date evidence."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/17/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/17",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/stepney/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "candidateKey": "stepney-farm",
+      "rawValue": {
+        "day": 6,
+        "opens": "10:00",
+        "closes": "15:00",
+        "notes": "Free farm admission; donations welcome."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/17/facts#atomic-1",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "15:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "supports-frozen-rule",
+          "rationale": "Matches frozen normal hours; not fresh source verification.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/17/facts#atomic-2",
+          "field": "admission",
+          "value": "Free farm admission",
+          "scope": "farm access",
+          "disposition": "historical-only",
+          "rationale": "Applies to farm access; do not infer separate event ticket terms."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/17/facts#atomic-3",
+          "field": "donations",
+          "value": "Welcome",
+          "scope": "farm access",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/18/facts",
+      "observationId": "observation:2027-council-community-market-batch-2026-12-02.json#/observations/18",
+      "archive": "docs/research/verification/2027-council-community-market-batch-2026-12-02.json",
+      "pointer": "/observations/18/facts",
+      "sourceId": "source:https://stepneycityfarm.org/at-the-farm/farmers-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "candidateKey": "stepney-farm",
+      "rawValue": {
+        "day": 6,
+        "opens": "10:00",
+        "closes": "16:00",
+        "location": "North drive off Stepney Green",
+        "notes": "Host lists 16:00 close, contradicts operator."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/18/facts#atomic-1",
+          "field": "venue",
+          "value": "North drive off Stepney Green",
+          "scope": "normal venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/18/facts#atomic-2",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "16:00"
+          },
+          "scope": "normal rule; weekday 6",
+          "disposition": "conflict",
+          "rationale": "Archived hours differ from frozen normal rule; retain source-specific conflict.",
+          "comparison": {
+            "path": [
+              "normalRule",
+              "days",
+              "6"
+            ],
+            "expectedFrozenValue": {
+              "opens": "10:00",
+              "closes": "15:00"
+            }
+          }
+        },
+        {
+          "id": "claim:2027-council-community-market-batch-2026-12-02.json#/observations/18/facts#atomic-3",
+          "field": "hours-conflict",
+          "value": "Host lists 16:00 versus operator 15:00",
+          "scope": "Saturday closing",
+          "disposition": "conflict",
+          "rationale": "Preserve both source values."
+        }
+      ]
+    }
+  ]
+}
