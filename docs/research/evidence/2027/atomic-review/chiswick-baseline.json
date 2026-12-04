@@ -1,0 +1,898 @@
+{
+  "schemaVersion": 1,
+  "batch": "chiswick-baseline",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; preserve source-specific conflicts, old editions, held candidates and uncertainty. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/0/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/0/factualExtract",
+      "sourceId": "source:https://chiswickflowermarket.com/calendar/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "2027 dates explicitly listed: 7 Feb, 7 Mar, 4 Apr, 2 May, 6 Jun, 4 Jul, 1 Aug, 5 Sep, 3 Oct, 7 Nov, 5 Dec. No January market. May–September 09:00–16:00; October–April 09:00–15:30.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/0/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-07",
+            "2027-03-07",
+            "2027-04-04",
+            "2027-05-02",
+            "2027-06-06",
+            "2027-07-04",
+            "2027-08-01",
+            "2027-09-05",
+            "2027-10-03",
+            "2027-11-07",
+            "2027-12-05"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/0/factualExtract#atomic-2",
+          "field": "exceptions",
+          "value": "No January market",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/0/factualExtract#atomic-3",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "May–September",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/0/factualExtract#atomic-4",
+          "field": "hours",
+          "value": "09:00–15:30",
+          "scope": "October–April",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/1/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/1/factualExtract",
+      "sourceId": "source:https://chiswickflowermarket.com/frequently-asked-questions-visitors/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Confirms both seasonal timetables and Old Market Place, Chiswick High Road W4 2DR.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/1/factualExtract#atomic-1",
+          "field": "hours",
+          "value": "09:00–16:00",
+          "scope": "May–September",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/1/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "09:00–15:30",
+          "scope": "October–April",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/1/factualExtract#atomic-3",
+          "field": "venue",
+          "value": "Old Market Place, Chiswick High Road W4 2DR",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/2/factualExtract",
+      "sourceId": "source:https://duckpondmarket.com/chiswick",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "First Sunday monthly 10:00–16:00, free entry, Chiswick House & Gardens, Burlington Lane W4 2RP. Listed festive dates 5,6,19–24 December explicitly 2026; separate festive hours 10–15. No individually published 2027 dates on page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "First Sunday monthly",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-3",
+          "field": "admission",
+          "value": "Free",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-4",
+          "field": "venue",
+          "value": "Chiswick House & Gardens, Burlington Lane W4 2RP",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-5",
+          "field": "dates",
+          "value": "5, 6, 19–24 December 2026",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Festive dates prior year."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-6",
+          "field": "hours",
+          "value": "10:00–15:00 festive",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not normal 2027 hours."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/2/factualExtract#atomic-7",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No individually published target-year dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/3/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/3/factualExtract",
+      "sourceId": "source:https://chiswickhouseandgardens.org.uk/plan-your-visit/eat-drink-shop/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Venue confirms Duck Pond and Lazy Flea monthly markets; refers visitors to What's On for actual dates.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/3/factualExtract#atomic-1",
+          "field": "programme",
+          "value": "Duck Pond and Lazy Flea monthly markets",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/3/factualExtract#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "What's On required for actual dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/4/factualExtract",
+      "sourceId": "source:https://chiswickcarbootsale.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "First Sunday except January, Staveley Road entrance W4 3UN. Explicit no January 2027 and 7 Feb, 7 Mar, 4 Apr 2027; later dates not listed. 06:30–12:30 includes early buyer 06:30–07:30 £5; standard entry from 07:30 £2; under 12 free. Current rates not guaranteed for all future editions.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "First Sunday except January",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Staveley Road entrance W4 3UN",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-02-07",
+            "2027-03-07",
+            "2027-04-04"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-4",
+          "field": "exceptions",
+          "value": "No January 2027",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-5",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Later dates not listed."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-6",
+          "field": "hours",
+          "value": "06:30–12:30",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-7",
+          "field": "admission",
+          "value": {
+            "GBP": 5,
+            "from": "06:30",
+            "until": "07:30"
+          },
+          "scope": "early buyer",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-8",
+          "field": "admission",
+          "value": {
+            "GBP": 2,
+            "from": "07:30",
+            "under12": "free"
+          },
+          "scope": "standard",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/4/factualExtract#atomic-9",
+          "field": "admission",
+          "value": null,
+          "scope": "later editions",
+          "disposition": "unresolved",
+          "rationale": "Rates not guaranteed for all future editions."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/5/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/5/factualExtract",
+      "sourceId": "source:https://chiswickcarbootsale.com/buyers",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Separate parking and early buyer rates; current information explicitly headed 6 December 2026.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/5/factualExtract#atomic-1",
+          "field": "admission",
+          "value": "Parking charge separate",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not admission."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/5/factualExtract#atomic-2",
+          "field": "admission",
+          "value": "Early buyer rates headed 6 December 2026",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not independently 2027 rates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/6/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/6/factualExtract",
+      "sourceId": "source:https://www.chiswickhighroadantiqueandvintagemarket.com/information",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Public hours 09:00–15:00, Chiswick High Road W4 2DU.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/6/factualExtract#atomic-1",
+          "field": "hours",
+          "value": "09:00–15:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/6/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Chiswick High Road W4 2DU",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/7/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/7/factualExtract",
+      "sourceId": "source:https://www.chiswickhighroadantiqueandvintagemarket.com/dates",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Dates page only lists 2026 second Sundays; weather-dependent; no 2027 announcement.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/7/factualExtract#atomic-1",
+          "field": "dates",
+          "value": "2026 second Sundays",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not target-year date list."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/7/factualExtract#atomic-2",
+          "field": "exceptions",
+          "value": "Weather dependent",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/7/factualExtract#atomic-3",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No 2027 announcement."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/8/factualExtract",
+      "sourceId": "source:https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?Id=20263",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "15 October 2025 decision describes temporary licensing, 09:00–15:00 second Sunday, adjacent 123–211 Chiswick High Road; does not establish 2027 permission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract#atomic-1",
+          "field": "publicationDate",
+          "value": "2025-10-15",
+          "scope": "licensing decision",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract#atomic-2",
+          "field": "recurrence",
+          "value": "Second Sunday",
+          "scope": "temporary licence",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract#atomic-3",
+          "field": "hours",
+          "value": "09:00–15:00",
+          "scope": "temporary licence",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract#atomic-4",
+          "field": "venue",
+          "value": "Adjacent 123–211 Chiswick High Road",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/8/factualExtract#atomic-5",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "2027 permission not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/9/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/9/factualExtract",
+      "sourceId": "source:https://www.hounslow.gov.uk/downloads/download/2129/pending-street-trading-applications",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Index includes pending applications for antiques and cheese markets. Application listing is not approval; latest licence periods not established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/9/factualExtract#atomic-1",
+          "field": "metadata",
+          "value": "Pending antiques and cheese applications",
+          "scope": "licensing index",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/9/factualExtract#atomic-2",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Applications not approvals; latest licence periods unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/10/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/10/factualExtract",
+      "sourceId": "source:https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Second Sunday 09:00–15:00, Old Market Place and along High Road.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/10/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "Second Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/10/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "09:00–15:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/10/factualExtract#atomic-3",
+          "field": "venue",
+          "value": "Old Market Place and along High Road",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/11/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/11/factualExtract",
+      "sourceId": "source:https://www.chiswickcheesemarket.uk/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": "cheese",
+      "candidateKey": null,
+      "rawValue": "Every third Sunday 09:30–15:00, Old Market Place W4 2DR; no individual 2027 dates in consulted page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/11/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "Third Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/11/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "09:30–15:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/11/factualExtract#atomic-3",
+          "field": "venue",
+          "value": "Old Market Place W4 2DR",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/11/factualExtract#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No individual 2027 dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/12/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/12/factualExtract",
+      "sourceId": "source:https://www.foodst.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Venue 167–211 Chiswick High Road W4 2DR; no dates on homepage.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/12/factualExtract#atomic-1",
+          "field": "venue",
+          "value": "167–211 Chiswick High Road W4 2DR",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/12/factualExtract#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Homepage no dates."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/13/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/13/factualExtract",
+      "sourceId": "source:https://www.foodst.co.uk/about-our-markets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "22 November 2026 event and 11:00–16:00; no 2027 dates or general recurrence on page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/13/factualExtract#atomic-1",
+          "field": "dates",
+          "value": "2026-11-22",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/13/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "11:00–16:00",
+          "scope": "nonvisitor/prior edition",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition, no normal rule."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/13/factualExtract#atomic-3",
+          "field": "recurrence",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No general recurrence on page."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/14/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/14/factualExtract",
+      "sourceId": "source:https://www.discoverchiswick.co.uk/markets/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Fourth Sunday Food St; also incorrectly calls car boot weekly, contradicted by car boot organiser, so do not use guide as sole source for other schedules.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/14/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "Fourth Sunday Food St",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/14/factualExtract#atomic-2",
+          "field": "recurrence",
+          "value": "Car boot described as weekly",
+          "scope": "car boot",
+          "disposition": "conflict",
+          "rationale": "Contradicted by operator; guide not sole authority."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/15/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/15/factualExtract",
+      "sourceId": "source:https://thefoodmarketchiswick.com/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Weekly Sunday 10:00–14:00; no explicit 2027 exception list.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/15/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "Weekly Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/15/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/15/factualExtract#atomic-3",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No explicit 2027 exception list."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/16/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/16/factualExtract",
+      "sourceId": "source:https://thefoodmarketchiswick.com/find-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Pavilion, Market Drive W4 2RX.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/16/factualExtract#atomic-1",
+          "field": "venue",
+          "value": "Pavilion, Market Drive W4 2RX",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/17/factualExtract",
+      "observationId": "observation:2027-chiswick-baseline-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-chiswick-baseline-2026-12-03.json",
+      "pointer": "/observations/17/factualExtract",
+      "sourceId": "source:https://chiswickcalendar.co.uk/chiswick-food-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable web text",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Weekly Sunday 10:00–14:00; exceptional Easter and historic cycling-event closures described, not 2027 dated list.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/17/factualExtract#atomic-1",
+          "field": "recurrence",
+          "value": "Weekly Sunday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/17/factualExtract#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:00",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/17/factualExtract#atomic-3",
+          "field": "exceptions",
+          "value": "Easter and historic cycling-event closures",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Historical reported evidence; not freshly verified."
+        },
+        {
+          "id": "claim:2027-chiswick-baseline-2026-12-03.json#/observations/17/factualExtract#atomic-4",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No 2027 dated exception list."
+        }
+      ]
+    }
+  ]
+}
