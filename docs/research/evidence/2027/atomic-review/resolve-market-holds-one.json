@@ -1,0 +1,794 @@
+{
+  "schemaVersion": 1,
+  "batch": "resolve-market-holds-one",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve original archived evidence, normal schedules, identity boundaries, access failures, prior editions and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/0/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/stepney/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "candidateKey": "stepney-farm",
+      "rawValue": "Saturday 10–15, Stepney Green E1 3DG, free farm entry.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/0/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/0/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/0/facts#atomic-3",
+          "field": "venue",
+          "value": "Stepney Green E1 3DG",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/0/facts#atomic-4",
+          "field": "admission",
+          "value": "Free",
+          "scope": "farm entry only",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/1/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://stepneycityfarm.org/at-the-farm/events/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "candidateKey": "stepney-farm",
+      "rawValue": "Saturday market 10–15.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/1/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/1/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/2/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://stepneycityfarm.org/at-the-farm/farmers-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stepneyCityFarmFarmersMarket",
+      "candidateKey": "stepney-farm",
+      "rawValue": "Saturday 10–16, conflicts with operator and host weekly timetable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/2/facts#atomic-1",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Saturday",
+          "disposition": "conflict",
+          "rationale": "Operator and host weekly timetable say 10:00–15:00."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/3/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://growingcommunities.org/market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stokeNewingtonFarmersMarket",
+      "candidateKey": "stoke-newington-farmers",
+      "rawValue": "Saturday 10–14:30, St Paul's Church N16 7UY.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/3/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/3/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–14:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/3/facts#atomic-3",
+          "field": "venue",
+          "value": "St Paul's Church N16 7UY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/4/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://growingcommunities.org/blog/2026/05/why-shopping-stoke-newington-farmers-market-something-you-dont-want-miss",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "stokeNewingtonFarmersMarket",
+      "candidateKey": "stoke-newington-farmers",
+      "rawValue": "Saturday, St Paul's Church, postcode N16 7UE conflicts with dedicated visitor page.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/4/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/4/facts#atomic-2",
+          "field": "venue",
+          "value": "St Paul's Church N16 7UE",
+          "scope": "postcode",
+          "disposition": "conflict",
+          "rationale": "Dedicated visitor page says N16 7UY."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/5/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://www.soleshare.net/market-stall",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "stokeNewingtonFarmersMarket",
+      "candidateKey": "stoke-newington-farmers",
+      "rawValue": "Saturday at St Paul's Church, 182 Stoke Newington Road, N16 7UY.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/5/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/5/facts#atomic-2",
+          "field": "venue",
+          "value": "St Paul's Church, 182 Stoke Newington Road, N16 7UY",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/6/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "candidateKey": "elephant-passage",
+      "rawValue": "Saturday year-round 10–16, Liverpool Grove SE17.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday year round",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/6/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/6/facts#atomic-3",
+          "field": "venue",
+          "value": "Liverpool Grove SE17",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/7/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://sites.google.com/elephantpassage.co.uk/elephantpassage/home",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "candidateKey": "elephant-passage",
+      "rawValue": "Street market every Saturday at Liverpool Grove. Separate 5K event price/hours not market admission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/7/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Every Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/7/facts#atomic-2",
+          "field": "venue",
+          "value": "Liverpool Grove",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/7/facts#atomic-3",
+          "field": "admission",
+          "value": "Separate 5K event price/hours",
+          "scope": "other event",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not market admission."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/8/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/8/facts",
+      "sourceId": "source:https://www.timeout.com/london/news/the-capitals-newest-latin-american-market-has-landed-in-south-london-022425",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "candidateKey": "elephant-passage",
+      "rawValue": "Launch-era article dated February 2025 describes Sat/Sun 10–16; current council/operator Saturday preferred.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/8/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Saturday/Sunday",
+          "scope": "launch-era February 2025 article",
+          "disposition": "conflict",
+          "rationale": "Current council/operator Saturday preferred."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/8/facts#atomic-2",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "launch-era article",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/9/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/9/facts",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southHarrowIndoorMarket",
+      "candidateKey": "south-harrow-indoor",
+      "rawValue": "Northolt Road HA2 0EU; Mon–Sat 07:30–19:30; Sun closed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/9/facts#atomic-1",
+          "field": "venue",
+          "value": "Northolt Road HA2 0EU",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/9/facts#atomic-2",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/9/facts#atomic-3",
+          "field": "hours",
+          "value": "07:30–19:30",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/9/facts#atomic-4",
+          "field": "exceptions",
+          "value": "Sunday closed",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/10/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/10/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/south-harrow-indoor-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "southHarrowIndoorMarket",
+      "candidateKey": "south-harrow-indoor",
+      "rawValue": "General indoor retail Mon–Sat, operator New South Harrow Indoor Markets.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/10/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/10/facts#atomic-2",
+          "field": "programme",
+          "value": "General indoor retail",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/10/facts#atomic-3",
+          "field": "operator",
+          "value": "New South Harrow Indoor Markets",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/11/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/11/facts",
+      "sourceId": "source:https://www.southharrowmarket.co.uk/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "southHarrowIndoorMarket",
+      "candidateKey": "south-harrow-indoor",
+      "rawValue": "Direct website inaccessible; no facts extracted.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/11/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "direct website",
+          "disposition": "unresolved",
+          "rationale": "Inaccessible; no facts extracted."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/12/facts",
+      "sourceId": "source:https://boroughmarket.org.uk/visit-us/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "boroughMarket",
+      "candidateKey": "borough-market",
+      "rawValue": "Current table explicitly festive Mon–Fri 10–17 Sat 09–17 Sun 10–16; 8 Southwark Street SE1 1TL; free admission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts#atomic-1",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "festive Monday–Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "festive Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "festive Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts#atomic-4",
+          "field": "venue",
+          "value": "8 Southwark Street SE1 1TL",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/12/facts#atomic-5",
+          "field": "admission",
+          "value": "Free",
+          "scope": "visitor admission",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/13/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/13",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/13/facts",
+      "sourceId": "source:https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "boroughMarket",
+      "candidateKey": "borough-market",
+      "rawValue": "1 Jan 2027 closed; normal hours resume 2 Jan; 2026 festive exceptions not extrapolated.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/13/facts#atomic-1",
+          "field": "exceptions",
+          "value": "Closed",
+          "scope": "2027-01-01",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/13/facts#atomic-2",
+          "field": "dates",
+          "value": "2027-01-02",
+          "scope": "normal hours resume",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/13/facts#atomic-3",
+          "field": "exceptions",
+          "value": "2026 festive exceptions",
+          "scope": "prior year",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not extrapolated."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/14",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/14/facts",
+      "sourceId": "source:https://www.guide-to-london.net/food-and-drink/borough-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "boroughMarket",
+      "candidateKey": "borough-market",
+      "rawValue": "Published 18 Sep 2026; operator checked same date: Mon closed Tue–Fri 10–17 Sat 09–17 Sun 10–16. 2027 bank holiday/December exception list not established.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-1",
+          "field": "source-publication",
+          "value": "2026-09-18",
+          "scope": "published and operator checked in archive",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-2",
+          "field": "exceptions",
+          "value": "Monday closed",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-3",
+          "field": "hours",
+          "value": "10:00–17:00",
+          "scope": "Tuesday–Friday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-4",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "Saturday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-5",
+          "field": "hours",
+          "value": "10:00–16:00",
+          "scope": "Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/14/facts#atomic-6",
+          "field": "exceptions",
+          "value": null,
+          "scope": "2027 bank holidays/December",
+          "disposition": "unresolved",
+          "rationale": "Not established."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/15/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/15",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/15/facts",
+      "sourceId": "source:https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Mon–Sat 09–17 East Street IG11 8EU.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/15/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Monday–Saturday",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/15/facts#atomic-2",
+          "field": "hours",
+          "value": "09:00–17:00",
+          "scope": "public hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/15/facts#atomic-3",
+          "field": "venue",
+          "value": "East Street IG11 8EU",
+          "scope": "venue",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/16/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/16",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/16/facts",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Mon Tue Thu Fri Sat, omits Wed; council operator listed.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/16/facts#atomic-1",
+          "field": "recurrence",
+          "value": "Mon/Tue/Thu/Fri/Sat",
+          "scope": "normal rule",
+          "disposition": "conflict",
+          "rationale": "Wednesday omitted."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/16/facts#atomic-2",
+          "field": "operator",
+          "value": "Council operator listed",
+          "scope": "normal rule",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/17/facts",
+      "observationId": "observation:2027-resolve-market-holds-one-2026-12-03.json#/observations/17",
+      "archive": "docs/research/verification/2027-resolve-market-holds-one-2026-12-03.json",
+      "pointer": "/observations/17/facts",
+      "sourceId": "source:https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieval failed",
+      "productionId": "barkingMarket",
+      "candidateKey": "barking",
+      "rawValue": "Direct page inaccessible; Wednesday conflict remains unresolved.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/17/facts#atomic-1",
+          "field": "source-access",
+          "value": null,
+          "scope": "direct page",
+          "disposition": "unresolved",
+          "rationale": "Inaccessible."
+        },
+        {
+          "id": "claim:2027-resolve-market-holds-one-2026-12-03.json#/observations/17/facts#atomic-2",
+          "field": "recurrence",
+          "value": null,
+          "scope": "Wednesday",
+          "disposition": "unresolved",
+          "rationale": "Conflict unresolved."
+        }
+      ]
+    }
+  ]
+}
