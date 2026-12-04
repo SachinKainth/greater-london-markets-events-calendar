@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "batch": "venue-operator-batch",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; preserve archived evidence, recurrence boundaries, access tiers, next-event-specific prices and unresolved conflicts. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/0",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/0/facts",
+      "sourceId": "source:https://www.coventgarden.london/about/faqs",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "coventGardenAppleMarket",
+      "candidateKey": "apple-market-covent-garden",
+      "rawValue": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "opens": "10:00",
+        "closes": "18:00",
+        "location": "Market Building, Covent Garden, London",
+        "note": "Daily market, Monday antiques and Tuesday–Sunday crafts. Generic market identity retained; day-dependent category not implemented."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-1",
+          "field": "venue",
+          "value": "Market Building, Covent Garden, London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:00",
+            "closes": "18:00"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-4",
+          "field": "programme",
+          "value": "antiques",
+          "scope": "Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-5",
+          "field": "programme",
+          "value": "crafts",
+          "scope": "Tuesday–Sunday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/0/facts#atomic-6",
+          "field": "identity",
+          "value": "generic market identity; day-specific category not implemented",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/1/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/1",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/1/facts",
+      "sourceId": "source:https://www.coventgarden.london/about/faqs",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "coventGardenEastColonnadeMarket",
+      "candidateKey": "east-colonnade-covent-garden",
+      "rawValue": {
+        "days": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "opens": "10:30",
+        "closes": "19:00",
+        "location": "East Colonnade, Covent Garden, London",
+        "note": "Distinct daily market, not a duplicate of Apple or Jubilee."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/1/facts#atomic-1",
+          "field": "venue",
+          "value": "East Colonnade, Covent Garden, London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/1/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/1/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "19:00"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/1/facts#atomic-4",
+          "field": "identity",
+          "value": "separate daily market; not Apple or Jubilee",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/2",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/2/facts",
+      "sourceId": "source:https://duckpondmarket.com/richmond",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "richmondDuckPondMarket",
+      "candidateKey": "duck-pond-richmond",
+      "rawValue": {
+        "days": [
+          0,
+          6
+        ],
+        "opens": "10:30",
+        "closes": "16:00",
+        "location": "Heron Square, Richmond TW9 1EP",
+        "note": "Operator states every weekend; six upcoming December 2026 editions have identical hours. Hours marked approximate as no 2027 edition listed."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts#atomic-1",
+          "field": "venue",
+          "value": "Heron Square, Richmond TW9 1EP",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "10:30",
+            "closes": "16:00"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts#atomic-4",
+          "field": "source-context",
+          "value": "six December 2026 editions have identical hours",
+          "scope": "historical corroboration",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/2/facts#atomic-5",
+          "field": "hours",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "2027 edition not listed; approximate recurring hours only"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/3",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/3/facts",
+      "sourceId": "source:https://www.islingtonsquare.com/all-events/saturday-market",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "islingtonSquareSaturdayMarket",
+      "candidateKey": "islington-square-saturday",
+      "rawValue": {
+        "days": [
+          6
+        ],
+        "opens": "11:00",
+        "closes": "17:00",
+        "location": "The Boulevard, 116 Upper Street, London N1 1AB",
+        "note": "Recurring prose 11:00–17:00, free entry; 5 December 2026 metadata 11:00–12:00 conflicts, use recurring prose only, not dated metadata."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-1",
+          "field": "venue",
+          "value": "The Boulevard, 116 Upper Street, London N1 1AB",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "11:00",
+            "closes": "17:00"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-4",
+          "field": "admission",
+          "value": "free",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/3/facts#atomic-5",
+          "field": "hours",
+          "value": "11:00–12:00",
+          "scope": "5 December 2026 metadata conflicts with recurring prose 11:00–17:00",
+          "disposition": "conflict",
+          "rationale": "5 December 2026 metadata conflicts with recurring prose 11:00–17:00"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/4/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/4",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/4/facts",
+      "sourceId": "source:https://www.tandtmarkets.com/leadenhallbuilding",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "leadenhallStreetFoodLunch",
+      "candidateKey": "leadenhall-lunch",
+      "rawValue": {
+        "days": [
+          2,
+          3,
+          4
+        ],
+        "opens": "11:30",
+        "closes": "14:30",
+        "location": "The Leadenhall Building, City of London",
+        "note": "Operator explicitly specifies Tuesday, Wednesday, Thursday, 11:30–14:30; not Leadenhall Market's general retail opening hours."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/4/facts#atomic-1",
+          "field": "venue",
+          "value": "The Leadenhall Building, City of London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/4/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            2,
+            3,
+            4
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/4/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "11:30",
+            "closes": "14:30"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/4/facts#atomic-4",
+          "field": "identity",
+          "value": "street food lunch distinct from general Leadenhall Market retail hours",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/5",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/5/facts",
+      "sourceId": "source:https://hackneybridge.org/em_event/weekend-flea-market/",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "fleaLondonHackneyBridge",
+      "candidateKey": "flea-hackney-bridge",
+      "rawValue": {
+        "days": [
+          0,
+          6
+        ],
+        "opens": "11:00",
+        "closes": "17:00",
+        "location": "Hackney Bridge, Queen Elizabeth Olympic Park, London",
+        "note": "Venue specifies Saturday/Sunday 11:00–17:00; current park page bounds series through 28 March 2027; older query-string cached copy displayed April–August 2026, canonical current page preferred. No inferred dates after March.",
+        "until": "2027-03-28"
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-1",
+          "field": "venue",
+          "value": "Hackney Bridge, Queen Elizabeth Olympic Park, London",
+          "scope": "recorded location",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-2",
+          "field": "recurrence",
+          "value": [
+            0,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-3",
+          "field": "hours",
+          "value": {
+            "opens": "11:00",
+            "closes": "17:00"
+          },
+          "scope": "recorded recurring hours",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-4",
+          "field": "dates",
+          "value": "2027-03-28",
+          "scope": "series end",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-5",
+          "field": "dates",
+          "value": "April–August 2026",
+          "scope": "older cached query-string copy, not current series",
+          "disposition": "not-visitor-fact",
+          "rationale": "older cached query-string copy, not current series"
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-6",
+          "field": "source-context",
+          "value": "canonical park page preferred",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/5/facts#atomic-7",
+          "field": "dates",
+          "value": null,
+          "scope": "recorded observation",
+          "disposition": "unresolved",
+          "rationale": "after 28 March 2027 not inferred"
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/6/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/6",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/6/facts",
+      "sourceId": "source:https://www.queenelizabetholympicpark.co.uk/whats-on/flea-london-hackney-bridge",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "fleaLondonHackneyBridge",
+      "candidateKey": "flea-hackney-bridge",
+      "rawValue": {
+        "from": "2026-11-01",
+        "until": "2027-03-28",
+        "days": [
+          0,
+          6
+        ]
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/6/facts#atomic-1",
+          "field": "recurrence",
+          "value": [
+            0,
+            6
+          ],
+          "scope": "weekday numbers; Sunday=0",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/6/facts#atomic-2",
+          "field": "dates",
+          "value": "2026-11-01",
+          "scope": "series start",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/6/facts#atomic-3",
+          "field": "dates",
+          "value": "2027-03-28",
+          "scope": "series end",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/6/facts#atomic-4",
+          "field": "source-context",
+          "value": "bounded weekend series dates from park page",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/7/facts",
+      "observationId": "observation:2027-venue-operator-batch-2026-12-02.json#/observations/7",
+      "archive": "docs/research/verification/2027-venue-operator-batch-2026-12-02.json",
+      "pointer": "/observations/7/facts",
+      "sourceId": "source:https://www.coventgarden.london/Shop/markets",
+      "consultation": {
+        "value": "2026-12-02",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "retrieved",
+      "productionId": "coventGardenAppleMarket",
+      "candidateKey": "apple-market-covent-garden",
+      "rawValue": {
+        "note": "Separate named Apple and East Colonnade markets; Apple antiques on Monday and crafts on other days."
+      },
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/7/facts#atomic-1",
+          "field": "identity",
+          "value": "Apple and East Colonnade separate",
+          "scope": "recorded observation",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/7/facts#atomic-2",
+          "field": "programme",
+          "value": "antiques",
+          "scope": "Apple Monday",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        },
+        {
+          "id": "claim:2027-venue-operator-batch-2026-12-02.json#/observations/7/facts#atomic-3",
+          "field": "programme",
+          "value": "crafts",
+          "scope": "Apple other days",
+          "disposition": "historical-only",
+          "rationale": "Archived reported fact; not freshly verified."
+        }
+      ]
+    }
+  ]
+}
