@@ -1,3 +1,7 @@
 # Held-candidate evidence partitions
 
 These three JSON partitions retain field-level historical claims for all 19 candidates held outside the published calendar. Each observation reference resolves to the exact archived record and source URL; the archived record preserves the original raw facts, retrieval outcome, consultation date and locator. Programme envelopes, announcement dates, normal recurrence patterns, booking availability, conflicting dates and actual edition dates are distinct. A historical supporting claim is not a new verification or a decision to publish. The publication decision records the frozen review trigger and references the original editorial decision. No source was re-retrieved in this migration. Use `node scripts/evidence/report.js --event <candidate-key>` or `node scripts/evidence/report.js --csv held-candidates` to query. Further field-level review and missing source-attribution reconciliation remain required.
+
+## Field-disposition checkpoint (4 December 2026)
+
+All 114 slots (19 candidates × six fields) now have a historical claim or explicit non-establishment claim. This review adds 63 missing slots: 45 festival/fair, 13 market, and five scope-review slots. Five have qualified programme/standing context, 58 remain unknown. These are archival assessments, not new source retrieval or publication decisions. All 19 original holds and review triggers remain unchanged. A null value or a qualified programme-level claim does not establish specific edition details.

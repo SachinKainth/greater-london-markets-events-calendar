@@ -118,6 +118,86 @@
           ],
           "note": "Screening timetable absent",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Individual screening schedule, venues and public ticket details not established in archived festival index/press release. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Individual screening schedule, venues and public ticket details not established in archived festival index/press release. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Individual screening schedule, venues and public ticket details not established in archived festival index/press release. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Individual screening schedule, venues and public ticket details not established in archived festival index/press release. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-flare:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-flare:1",
+            "held-observation:bfi-flare:3"
+          ],
+          "note": "Individual screening schedule, venues and public ticket details not established in archived festival index/press release. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -130,7 +210,12 @@
           "held-claim:bfi-flare:2",
           "held-claim:bfi-flare:3",
           "held-claim:bfi-flare:4",
-          "held-claim:bfi-flare:5"
+          "held-claim:bfi-flare:5",
+          "held-claim:bfi-flare:field-hours:v2",
+          "held-claim:bfi-flare:field-venue:v2",
+          "held-claim:bfi-flare:field-borough:v2",
+          "held-claim:bfi-flare:field-publicEligibility:v2",
+          "held-claim:bfi-flare:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -234,6 +319,86 @@
           ],
           "note": "No target-year screenings",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated next-festival announcement has no individual screening schedule, venue or visitor terms. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated next-festival announcement has no individual screening schedule, venue or visitor terms. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated next-festival announcement has no individual screening schedule, venue or visitor terms. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated next-festival announcement has no individual screening schedule, venue or visitor terms. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:bfi-london-film-festival:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:bfi-london-film-festival:1",
+            "held-observation:bfi-london-film-festival:3"
+          ],
+          "note": "Dated next-festival announcement has no individual screening schedule, venue or visitor terms. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -244,7 +409,12 @@
         "claimIds": [
           "held-claim:bfi-london-film-festival:1",
           "held-claim:bfi-london-film-festival:2",
-          "held-claim:bfi-london-film-festival:3"
+          "held-claim:bfi-london-film-festival:3",
+          "held-claim:bfi-london-film-festival:field-hours:v2",
+          "held-claim:bfi-london-film-festival:field-venue:v2",
+          "held-claim:bfi-london-film-festival:field-borough:v2",
+          "held-claim:bfi-london-film-festival:field-publicEligibility:v2",
+          "held-claim:bfi-london-film-festival:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -307,6 +477,81 @@
           ],
           "note": "Empty/loading bar results; no individual venues, access or hours",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Archived bar results were empty/loading; headline dates do not establish individual venue, hours or visitor terms. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Archived bar results were empty/loading; headline dates do not establish individual venue, hours or visitor terms. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Archived bar results were empty/loading; headline dates do not establish individual venue, hours or visitor terms. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Archived bar results were empty/loading; headline dates do not establish individual venue, hours or visitor terms. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-cocktail-week:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-cocktail-week:1"
+          ],
+          "note": "Archived bar results were empty/loading; headline dates do not establish individual venue, hours or visitor terms. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -316,7 +561,12 @@
         "selectedValue": null,
         "claimIds": [
           "held-claim:london-cocktail-week:1",
-          "held-claim:london-cocktail-week:2"
+          "held-claim:london-cocktail-week:2",
+          "held-claim:london-cocktail-week:field-hours:v2",
+          "held-claim:london-cocktail-week:field-venue:v2",
+          "held-claim:london-cocktail-week:field-borough:v2",
+          "held-claim:london-cocktail-week:field-publicEligibility:v2",
+          "held-claim:london-cocktail-week:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -379,6 +629,81 @@
           ],
           "note": "Programme links still 2026",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Anniversary dates announced but programme links still 2026; do not carry prior-year details forward. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Anniversary dates announced but programme links still 2026; do not carry prior-year details forward. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Anniversary dates announced but programme links still 2026; do not carry prior-year details forward. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Anniversary dates announced but programme links still 2026; do not carry prior-year details forward. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-design-festival:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-design-festival:1"
+          ],
+          "note": "Anniversary dates announced but programme links still 2026; do not carry prior-year details forward. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -388,7 +713,12 @@
         "selectedValue": null,
         "claimIds": [
           "held-claim:london-design-festival:1",
-          "held-claim:london-design-festival:2"
+          "held-claim:london-design-festival:2",
+          "held-claim:london-design-festival:field-hours:v2",
+          "held-claim:london-design-festival:field-venue:v2",
+          "held-claim:london-design-festival:field-borough:v2",
+          "held-claim:london-design-festival:field-publicEligibility:v2",
+          "held-claim:london-design-festival:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -490,6 +820,86 @@
           ],
           "note": "Await programme",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "City-wide envelope and launch dates only; await public activity programme. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "City-wide envelope and launch dates only; await public activity programme. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "City-wide envelope and launch dates only; await public activity programme. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "City-wide envelope and launch dates only; await public activity programme. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:london-festival-architecture:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:london-festival-architecture:1",
+            "held-observation:london-festival-architecture:2"
+          ],
+          "note": "City-wide envelope and launch dates only; await public activity programme. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -501,7 +911,12 @@
           "held-claim:london-festival-architecture:1",
           "held-claim:london-festival-architecture:2",
           "held-claim:london-festival-architecture:3",
-          "held-claim:london-festival-architecture:4"
+          "held-claim:london-festival-architecture:4",
+          "held-claim:london-festival-architecture:field-hours:v2",
+          "held-claim:london-festival-architecture:field-venue:v2",
+          "held-claim:london-festival-architecture:field-borough:v2",
+          "held-claim:london-festival-architecture:field-publicEligibility:v2",
+          "held-claim:london-festival-architecture:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -628,6 +1043,70 @@
           ],
           "note": "2026 programme remains displayed",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1",
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Individual buildings, hours and boroughs are not established by festival envelope or stale programme. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1",
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Individual buildings, hours and boroughs are not established by festival envelope or stale programme. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1",
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Individual buildings, hours and boroughs are not established by festival envelope or stale programme. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:open-house-festival:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": "Public building visits; ticketed bookings for some visits; individual access terms not established.",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "programme-or-standing-context"
+          },
+          "observationIds": [
+            "held-observation:open-house-festival:1",
+            "held-observation:open-house-festival:2"
+          ],
+          "note": "Programme-level access only, not every building or booking.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -640,7 +1119,11 @@
           "held-claim:open-house-festival:2",
           "held-claim:open-house-festival:3",
           "held-claim:open-house-festival:4",
-          "held-claim:open-house-festival:5"
+          "held-claim:open-house-festival:5",
+          "held-claim:open-house-festival:field-hours:v2",
+          "held-claim:open-house-festival:field-venue:v2",
+          "held-claim:open-house-festival:field-borough:v2",
+          "held-claim:open-house-festival:field-publicEligibility:v2"
         ],
         "editorialRefs": [
           {
@@ -726,6 +1209,66 @@
           ],
           "note": "No day-level programme",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Exhibition Road multi-venue area only; individual public programme and terms not established. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Exhibition Road multi-venue area only; individual public programme and terms not established. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Exhibition Road multi-venue area only; individual public programme and terms not established. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:serendipity-arts:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:serendipity-arts:1"
+          ],
+          "note": "Exhibition Road multi-venue area only; individual public programme and terms not established. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -736,7 +1279,11 @@
         "claimIds": [
           "held-claim:serendipity-arts:1",
           "held-claim:serendipity-arts:2",
-          "held-claim:serendipity-arts:3"
+          "held-claim:serendipity-arts:3",
+          "held-claim:serendipity-arts:field-hours:v2",
+          "held-claim:serendipity-arts:field-borough:v2",
+          "held-claim:serendipity-arts:field-publicEligibility:v2",
+          "held-claim:serendipity-arts:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -823,6 +1370,85 @@
           ],
           "note": "Individual programme pending",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Borough-wide envelope; public programme and sales scheduled for 5 May 2027. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:field-venue:v2",
+          "field": "venue",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Borough-wide envelope; public programme and sales scheduled for 5 May 2027. Missing field: venue; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": "Wandsworth",
+          "relation": "qualifies",
+          "scope": {
+            "year": 2027,
+            "kind": "programme-or-standing-context"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1"
+          ],
+          "note": "Borough-wide festival envelope, not a specific venue attribution.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Borough-wide envelope; public programme and sales scheduled for 5 May 2027. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:wandsworth-arts-fringe:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:wandsworth-arts-fringe:1",
+            "held-observation:wandsworth-arts-fringe:2"
+          ],
+          "note": "Borough-wide envelope; public programme and sales scheduled for 5 May 2027. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -833,7 +1459,12 @@
         "claimIds": [
           "held-claim:wandsworth-arts-fringe:1",
           "held-claim:wandsworth-arts-fringe:2",
-          "held-claim:wandsworth-arts-fringe:3"
+          "held-claim:wandsworth-arts-fringe:3",
+          "held-claim:wandsworth-arts-fringe:field-hours:v2",
+          "held-claim:wandsworth-arts-fringe:field-venue:v2",
+          "held-claim:wandsworth-arts-fringe:field-borough:v2",
+          "held-claim:wandsworth-arts-fringe:field-publicEligibility:v2",
+          "held-claim:wandsworth-arts-fringe:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -968,6 +1599,57 @@
           ],
           "note": "Opening night and public dates unresolved",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:3",
+            "held-observation:other-art-fair:5"
+          ],
+          "note": "Truman Brewery headline; public/preview split and target-year ticket details not established; 2026 footer not transferable. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:3",
+            "held-observation:other-art-fair:5"
+          ],
+          "note": "Truman Brewery headline; public/preview split and target-year ticket details not established; 2026 footer not transferable. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:other-art-fair:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:other-art-fair:1",
+            "held-observation:other-art-fair:3",
+            "held-observation:other-art-fair:5"
+          ],
+          "note": "Truman Brewery headline; public/preview split and target-year ticket details not established; 2026 footer not transferable. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -979,7 +1661,10 @@
           "held-claim:other-art-fair:1",
           "held-claim:other-art-fair:2",
           "held-claim:other-art-fair:3",
-          "held-claim:other-art-fair:4"
+          "held-claim:other-art-fair:4",
+          "held-claim:other-art-fair:field-borough:v2",
+          "held-claim:other-art-fair:field-publicEligibility:v2",
+          "held-claim:other-art-fair:field-admission:v2"
         ],
         "editorialRefs": [
           {
@@ -1130,6 +1815,74 @@
           ],
           "note": "Public access and hours absent",
           "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:field-hours:v2",
+          "field": "hours",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Fair and conference dates distinguished; fair venue, public hours and visitor terms not established. Missing field: hours; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:field-borough:v2",
+          "field": "borough",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Fair and conference dates distinguished; fair venue, public hours and visitor terms not established. Missing field: borough; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:field-publicEligibility:v2",
+          "field": "publicEligibility",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Fair and conference dates distinguished; fair venue, public hours and visitor terms not established. Missing field: publicEligibility; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
+        },
+        {
+          "id": "held-claim:hali-london:field-admission:v2",
+          "field": "admission",
+          "normalizedValue": null,
+          "relation": "does-not-establish",
+          "scope": {
+            "year": 2027,
+            "kind": "held-candidate-field-review"
+          },
+          "observationIds": [
+            "held-observation:hali-london:1",
+            "held-observation:hali-london:3",
+            "held-observation:hali-london:5"
+          ],
+          "note": "Fair and conference dates distinguished; fair venue, public hours and visitor terms not established. Missing field: admission; retain existing review trigger.",
+          "verificationState": "curated-historical-not-fresh"
         }
       ],
       "decision": {
@@ -1142,7 +1895,11 @@
           "held-claim:hali-london:2",
           "held-claim:hali-london:3",
           "held-claim:hali-london:4",
-          "held-claim:hali-london:5"
+          "held-claim:hali-london:5",
+          "held-claim:hali-london:field-hours:v2",
+          "held-claim:hali-london:field-borough:v2",
+          "held-claim:hali-london:field-publicEligibility:v2",
+          "held-claim:hali-london:field-admission:v2"
         ],
         "editorialRefs": [
           {
