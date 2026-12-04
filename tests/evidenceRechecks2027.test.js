@@ -36,7 +36,7 @@ test("targeted rechecks append corroboration and unknowns without rewriting arch
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="corroborates-selected")).map(r=>r.date).sort()).toEqual(["2027-05-28","2027-05-29","2027-05-30"]);
  expect(mcm.filter(r=>r.rechecks.some(c=>c.status==="conflicting-selected-review")).map(r=>r.date).sort()).toEqual(["2027-10-22","2027-10-23","2027-10-24"]);
  const badConflict=JSON.parse(JSON.stringify(b));
- badConflict.flatMap(x=>x.claims).find(c=>c.status==="conflicting-selected-review").normalizedValue=["2027-10-22","2027-10-23","2027-10-24"];
+ badConflict.flatMap(x=>x.claims).find(c=>c.productionId==="mcmLondonComicCon"&&c.status==="conflicting-selected-review").normalizedValue=["2027-10-22","2027-10-23","2027-10-24"];
  expect(()=>recheckCoverage(db,rows,badConflict)).toThrow("Conflict review must supply");
  const badProposal=JSON.parse(JSON.stringify(b));
  badProposal.flatMap(x=>x.claims).find(c=>c.status==="new-evidence-review").normalizedValue=null;
