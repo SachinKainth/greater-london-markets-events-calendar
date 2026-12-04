@@ -12,7 +12,12 @@ test("attribution overlays refer to original facts and valid frozen identities, 
   const {r}=facts.get(o.factId),c=claims.get(r.legacyClaimId);
   expect(o.legacyClaimId).toBe(r.legacyClaimId);
   expect(o.sourceId).toBe(r.sourceId);expect(o.archive).toBe(r.archive);expect(o.pointer).toBe(r.pointer);
-  expect(c.subject.productionIds).toHaveLength(0);
+  // For a multi-event subject, the reviewed identity must be one of its original links.
+  if(c.subject.productionIds.length>0){
+   expect(c.subject.productionIds.length).toBeGreaterThan(1);
+   expect(o.status).toBe("production-attributed");
+   expect(c.subject.productionIds).toContain(o.productionId);
+  }
   expect(o.rationale).toBeTruthy();
   if(o.status==="production-attributed"){
    const p=db.inventory.production.find(p=>p.id===o.productionId);
@@ -39,4 +44,14 @@ test("attribution report preserves all original fact dispositions and distinguis
 test("VIP diary dates map individually, not to a single arbitrary series",()=>{
  const rows=factAttribution(db,reviews,overlays).filter(r=>r.archive.includes("vip-record-fair-recovery")&&r.pointer==="/observations/0/factualExtract"&&r.field==="dates");
  expect(rows.map(r=>r.productionId)).toEqual(["vipRecordVictoria","vipRecordWembley","vipRecordRussellSquare"]);
+});
+
+test("multi-event observations attribute only their named installation or market edition",()=>{
+ const rows=factAttribution(db,reviews,overlays);
+ const imagine=rows.filter(r=>r.archive.includes("imagine-public-installations")&&r.pointer==="/observations/2/facts");
+ expect(imagine).toHaveLength(7);
+ expect(imagine.every(r=>r.productionId==="imagineSouthbankChalkboard"&&r.originalProductionIds.length===3)).toBe(true);
+ const canopy=rows.filter(r=>r.archive.includes("resolve-market-holds-two")&&r.pointer==="/observations/4/facts");
+ expect(canopy.filter(r=>r.status==="production-attributed").map(r=>r.productionId)).toEqual(["canopyMarket","canopyMarket","canopyMarket","canopyStreetFood","canopyStreetFood","canopyStreetFood"]);
+ expect(canopy.filter(r=>r.field==="venue"||r.field==="admission").every(r=>r.status==="ambiguous-production")).toBe(true);
 });

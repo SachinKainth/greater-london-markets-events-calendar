@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-04",
+  "snapshotCommit": "9155ede4162b3c03bd5af66e2abb36b1320c49e1",
+  "method": "Explicit single-event fact crosswalk selected only from existing multi-event subject links; shared facts remain separate and unassigned.",
+  "records": [
+    {
+      "factId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/19/facts#atomic-1",
+      "legacyClaimId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/19/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "archive": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+      "pointer": "/observations/19/facts",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "status": "production-attributed",
+      "rationale": "Archived fact explicitly scopes the full market or street-food-only weekday(s); shared hours, venue, admission and unresolved holiday exceptions are not assigned to one edition.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "factId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/19/facts#atomic-2",
+      "legacyClaimId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/19/facts",
+      "sourceId": "source:https://www.kingscross.co.uk/the-canopy-market",
+      "archive": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+      "pointer": "/observations/19/facts",
+      "productionId": "canopyStreetFood",
+      "candidateKey": "canopy",
+      "status": "production-attributed",
+      "rationale": "Archived fact explicitly scopes the full market or street-food-only weekday(s); shared hours, venue, admission and unresolved holiday exceptions are not assigned to one edition.",
+      "reviewedOn": "2026-12-04"
+    },
+    {
+      "factId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/20/facts#atomic-2",
+      "legacyClaimId": "claim:2027-spitalfields-pancake-and-review-triggers-2026-12-03.json#/observations/20/facts",
+      "sourceId": "source:https://canopymarket.co.uk/about/",
+      "archive": "docs/research/verification/2027-spitalfields-pancake-and-review-triggers-2026-12-03.json",
+      "pointer": "/observations/20/facts",
+      "productionId": "canopyMarket",
+      "candidateKey": "canopy",
+      "status": "production-attributed",
+      "rationale": "Archived fact explicitly scopes the full market or street-food-only weekday(s); shared hours, venue, admission and unresolved holiday exceptions are not assigned to one edition.",
+      "reviewedOn": "2026-12-04"
+    }
+  ]
+}
