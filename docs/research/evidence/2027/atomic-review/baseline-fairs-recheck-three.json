@@ -1,0 +1,800 @@
+{
+  "schemaVersion": 1,
+  "batch": "baseline-fairs-recheck-three",
+  "reviewedOn": "2026-12-04",
+  "method": "Historical fact-level decomposition; frozen dates checked only for explicit production links; unlinked original labels retained through source references. No fresh retrieval or production changes.",
+  "records": [
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/0/factualExtract",
+      "sourceId": "source:https://www.cotswolds-antiques-art.com/cada-fairs",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "18–21 March 2027, Chelsea Old Town Hall SW3 5EE; Thu 12–20, Fri/Sat 11–18, Sun 11–17; £10 valid all four days; public reception sales.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-18",
+            "2027-03-19",
+            "2027-03-20",
+            "2027-03-21"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Chelsea Old Town Hall SW3 5EE",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract#atomic-3",
+          "field": "hours",
+          "value": {
+            "Thu": "12:00–20:00",
+            "FriSat": "11:00–18:00",
+            "Sun": "11:00–17:00"
+          },
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract#atomic-4",
+          "field": "admission",
+          "value": {
+            "GBP": 10,
+            "valid": "all four days"
+          },
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/0/factualExtract#atomic-5",
+          "field": "publicEligibility",
+          "value": "Public reception sales",
+          "scope": "public access",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/1/factualExtract",
+      "sourceId": "source:https://foodiesfestival.com/events/syon-park-london-2/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "29–31 May 2027, Syon Park TW8 8JF; Sat/Sun 11–21, Mon 11–20; adult from £27, young adult £8, family £59; weekend multi-day price from £15/day. Stage timetable still shows 2026 dates: disregard. Dates/times subject to licence and landlord consent.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-29",
+            "2027-05-30",
+            "2027-05-31"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Syon Park TW8 8JF",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-3",
+          "field": "hours",
+          "value": {
+            "SatSun": "11:00–21:00",
+            "Mon": "11:00–20:00"
+          },
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-4",
+          "field": "admission",
+          "value": {
+            "adultFromGBP": 27,
+            "youngAdultGBP": 8,
+            "familyGBP": 59,
+            "multiDayFromGBPPerDay": 15
+          },
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-5",
+          "field": "programme",
+          "value": "2026 stage timetable",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Stale programme not applicable."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/1/factualExtract#atomic-6",
+          "field": "exceptions",
+          "value": "Subject to licence and landlord consent",
+          "scope": "edition",
+          "disposition": "unresolved",
+          "rationale": "Dates and times conditional."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/2/factualExtract",
+      "sourceId": "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "30 May 2027, Kensington Town Hall W8 7NX; public 10–15 £6, early bird/trade 09–15 £10. Event metadata 09–15 includes early access; existing 10:30–15:30 conflicts.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-30"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Kensington Town Hall W8 7NX",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-3",
+          "field": "hours",
+          "value": "10:00–15:00",
+          "scope": "general public",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-4",
+          "field": "admission",
+          "value": 6,
+          "scope": "general public GBP",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-5",
+          "field": "hours",
+          "value": "09:00–15:00",
+          "scope": "early/trade",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-6",
+          "field": "admission",
+          "value": 10,
+          "scope": "early/trade GBP",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/2/factualExtract#atomic-7",
+          "field": "hours",
+          "value": "10:30–15:30",
+          "scope": "2027 edition",
+          "disposition": "conflict",
+          "rationale": "Archived existing hours conflict with general public ticket times."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/3/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/3",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/3/factualExtract",
+      "sourceId": "source:https://affordableartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Battersea Spring 3–7 March, Hampstead 5–9 May, Battersea Autumn 13–17 October 2027.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/3/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-03",
+            "2027-03-04",
+            "2027-03-05",
+            "2027-03-06",
+            "2027-03-07"
+          ],
+          "scope": "Battersea spring",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/3/factualExtract#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-05-05",
+            "2027-05-06",
+            "2027-05-07",
+            "2027-05-08",
+            "2027-05-09"
+          ],
+          "scope": "Hampstead",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/3/factualExtract#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-10-13",
+            "2027-10-14",
+            "2027-10-15",
+            "2027-10-16",
+            "2027-10-17"
+          ],
+          "scope": "Battersea autumn",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/4/factualExtract",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-battersea-spring/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Evolution London, Battersea Park; 3–7 March; 2027 opening times not announced. Artwork prices not admission.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-03",
+            "2027-03-04",
+            "2027-03-05",
+            "2027-03-06",
+            "2027-03-07"
+          ],
+          "scope": "Battersea spring",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Evolution London, Battersea Park",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4/factualExtract#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Not announced."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/4/factualExtract#atomic-4",
+          "field": "admission",
+          "value": "Artwork prices",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not entry prices."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/5/factualExtract",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-hampstead/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "5–9 May 2027, Lower Fairground Site NW3 1TH; hours heading stale 2026; next hours not announced. Shuttle schedule not visitor hours.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-05-05",
+            "2027-05-06",
+            "2027-05-07",
+            "2027-05-08",
+            "2027-05-09"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Lower Fairground Site NW3 1TH",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5/factualExtract#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Heading 2026; next hours not announced."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/5/factualExtract#atomic-4",
+          "field": "hours",
+          "value": "Shuttle schedule",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not public fair hours."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/6/factualExtract",
+      "sourceId": "source:https://affordableartfair.com/fairs/london-battersea-autumn/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable partial",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Edition landing page retrieved; rely on London index for exact 2027 dates; do not infer day-level hours/access.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6/factualExtract#atomic-1",
+          "field": "retrieval",
+          "value": "Edition landing page retrieved",
+          "scope": "retrieval",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6/factualExtract#atomic-2",
+          "field": "dates",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Exact dates depend on index in separate observation."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6/factualExtract#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No day-level hours."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/6/factualExtract#atomic-4",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "No day-level access."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/7/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/7",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/7/factualExtract",
+      "sourceId": "source:https://localmakers.uk/markets",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result; direct page zero readable lines",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "2027 calendar and London venues listed in search extract; no full direct page text.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/7/factualExtract#atomic-1",
+          "field": "dates",
+          "value": "2027 calendar listed in search extract",
+          "scope": "indexed listing",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/7/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "London venues listed in search extract",
+          "scope": "indexed listing",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/7/factualExtract#atomic-3",
+          "field": "retrieval",
+          "value": "No full direct page text",
+          "scope": "retrieval",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/8/factualExtract",
+      "sourceId": "source:https://localmakers.uk/apply",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result; direct page zero readable lines",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Trader application schedule confirms all 11 London dates: 6–7 Feb and 20–21 Nov Abney; 3 Apr, 1 May, 5 Jun, 3 Jul, 7 Aug, 4 Sep Corner Corner; 27 Nov Christchurch Hall. Trader fees are not public admission. Other locations outside London.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-02-06",
+            "2027-02-07",
+            "2027-11-20",
+            "2027-11-21"
+          ],
+          "scope": "Abney",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-04-03",
+            "2027-05-01",
+            "2027-06-05",
+            "2027-07-03",
+            "2027-08-07",
+            "2027-09-04"
+          ],
+          "scope": "Corner Corner",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract#atomic-3",
+          "field": "dates",
+          "value": [
+            "2027-11-27"
+          ],
+          "scope": "Christchurch Hall",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract#atomic-4",
+          "field": "admission",
+          "value": "Trader fees",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not visitor tariff."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/8/factualExtract#atomic-5",
+          "field": "venue",
+          "value": "Other locations outside London",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Outside project scope."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/9/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/9",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/9/factualExtract",
+      "sourceId": "source:https://localmakers.uk/market-locations/corner-corner",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result; direct page zero readable lines",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Canada Water and 3 July 2027 corroborated; visitor hours unavailable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/9/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-07-03"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/9/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Canada Water",
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/9/factualExtract#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Visitor hours unavailable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/10/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/10",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/10/factualExtract",
+      "sourceId": "source:https://localmakers.uk/market-locations/wanstead",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result; direct page zero readable lines",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Public browsing of indoor/outdoor stalls described; 27 Nov 2027 corroborated; hours unavailable.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/10/factualExtract#atomic-1",
+          "field": "publicEligibility",
+          "value": "Public browsing indoor/outdoor stalls",
+          "scope": "visitor",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/10/factualExtract#atomic-2",
+          "field": "dates",
+          "value": [
+            "2027-11-27"
+          ],
+          "scope": "2027 edition",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/10/factualExtract#atomic-3",
+          "field": "hours",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Visitor hours unavailable."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/11/factualExtract",
+      "sourceId": "source:https://www.theotherartfair.com/london/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "readable",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "11–14 March 2027 header at Truman Brewery; venue details marked coming soon. Footer opening-night/public times are 8–11 October 2026, not March 2027. Hold pending public-day access details.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract#atomic-1",
+          "field": "dates",
+          "value": [
+            "2027-03-11",
+            "2027-03-12",
+            "2027-03-13",
+            "2027-03-14"
+          ],
+          "scope": "headline envelope",
+          "disposition": "historical-only",
+          "rationale": "Archived dates; no production identity assigned by original record."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract#atomic-2",
+          "field": "venue",
+          "value": "Truman Brewery",
+          "scope": "headline",
+          "disposition": "historical-only",
+          "rationale": "Recorded historical assertion; not freshly verified."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract#atomic-3",
+          "field": "venue",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Detailed venue information coming soon."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract#atomic-4",
+          "field": "hours",
+          "value": "8–11 October 2026 footer",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior-year hours not transferable."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/11/factualExtract#atomic-5",
+          "field": "publicEligibility",
+          "value": null,
+          "scope": "2027 edition",
+          "disposition": "unresolved",
+          "rationale": "Public-day versus opening-night split unknown."
+        }
+      ]
+    },
+    {
+      "legacyClaimId": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/12/factualExtract",
+      "observationId": "observation:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/12",
+      "archive": "docs/research/verification/2027-baseline-fairs-recheck-three-2026-12-03.json",
+      "pointer": "/observations/12/factualExtract",
+      "sourceId": "source:https://www.theotherartfair.com/london/visiting/visiting-info/",
+      "consultation": {
+        "value": "2026-12-03",
+        "precision": "day",
+        "basis": "record",
+        "recordedPrecision": "date",
+        "timezone": null
+      },
+      "recordedOutcome": "indexed result",
+      "productionId": null,
+      "candidateKey": null,
+      "rawValue": "Page title explicitly 8–11 October 2026; stale access and tariff not copied.",
+      "reviewStatus": "historical-atomic-reviewed",
+      "facts": [
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/12/factualExtract#atomic-1",
+          "field": "dates",
+          "value": "8–11 October 2026",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Prior edition."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/12/factualExtract#atomic-2",
+          "field": "publicEligibility",
+          "value": "Stale access terms",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not copied."
+        },
+        {
+          "id": "claim:2027-baseline-fairs-recheck-three-2026-12-03.json#/observations/12/factualExtract#atomic-3",
+          "field": "admission",
+          "value": "Stale tariff",
+          "scope": "nonvisitor",
+          "disposition": "not-visitor-fact",
+          "rationale": "Not copied."
+        }
+      ]
+    }
+  ]
+}
