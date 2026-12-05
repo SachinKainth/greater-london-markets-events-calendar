@@ -106,6 +106,19 @@
       "outcome": "retrieved-page-text",
       "locator": "Lines 61–83",
       "facts": "Myddelton House Gardens, Bulls Cross, Enfield EN2 9HG. Ordinary garden hours not event hours."
+    },
+    {
+      "id": "published:2026-12-05:specialist:excel-contact",
+      "sourceId": "source:https://www.excel.london/contact-us",
+      "url": "https://www.excel.london/contact-us",
+      "publisher": "Excel London",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Contact us, lines 66–75",
+      "facts": "Full visitor venue address includes One Western Gateway, Royal Victoria Dock, London E16 1XL; car park postcode differs."
     }
   ],
   "checks": [
@@ -335,12 +348,13 @@
         "2027-01-23",
         "2027-01-24"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist:mega",
-        "published:2026-12-05:specialist:excel"
+        "published:2026-12-05:specialist:excel",
+        "published:2026-12-05:specialist:excel-contact"
       ],
-      "rationale": "Organiser identifies Excel London and venue confirms One Western Gateway E16 1XL; Royal Victoria Dock wording not independently established in these pages."
+      "rationale": "Organiser identifies Excel London; official venue contact page confirms all displayed address components, with number One rendered as 1."
     },
     {
       "productionId": "megaConLiveLondon",
