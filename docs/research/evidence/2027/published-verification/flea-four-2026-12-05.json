@@ -1,0 +1,715 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Directly inspected live claim checks with source locators and preserved conflicts.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:flea-four:hackney",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Programme lines 71–128, 136–219, 240–284, 318–336, 383–427; venue directory 488–496",
+      "facts": "Hackney Flea Market: Jan 9–10, Feb 13–14, Mar 13–14, Apr 3–4, May 8–9, Jun 12–13, Jul 10–11, Aug 28–29, Sep 11–12, Oct 16–17, Nov 27–28, 2027, 10:00–17:00, Abney Hall 73a Stoke Newington Church Street N16 0AS. Big South: Jan 16, Apr 10, Oct 23; Peckham Salvage: Jan 16–17, Apr 11, Oct 24, all 10:00–17:00 at Unit 8, Copeland Park 133 Copeland Road SE15 3SN. January Peckham range conflicts with linked Sunday-only ticket. Giant Jan 3 homepage incorrectly ends 05:00; Feb 7 ends 17:00; malformed March 7–February 7 listing is not validated here."
+    },
+    {
+      "id": "published:2026-12-05:flea-four:peckham",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639?aff=oddtdtcreator",
+      "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639?aff=oddtdtcreator",
+      "publisher": "Hackney Flea Market via Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "117–137, 158–176",
+      "facts": "Linked ticket specifically lists Sunday 17 January 2027, 10:00–17:00, Unit 8, 133 Copeland Road, Copeland Park SE15 3SN. Header incorrectly labels locality Londonderry; detailed address and description identify Peckham."
+    },
+    {
+      "id": "published:2026-12-05:flea-four:giantjan",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "publisher": "Hackney Flea Market via Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "117–145, 167–185",
+      "facts": "3 January 2027, 10:00–17:00 in heading and description, Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ; contradicts homepage 05:00 close. £2 entry, under 16 free."
+    },
+    {
+      "id": "published:2026-12-05:flea-four:giantfeb",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "publisher": "Hackney Flea Market via Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "117–148, 169–187",
+      "facts": "7 February 2027, 10:00–17:00, same car park at 3 Lesney Avenue E15 2GZ. £2 entry, under 16 free."
+    },
+    {
+      "id": "published:2026-12-05:flea-four:goeast",
+      "sourceId": "source:https://www.goeast.uk/",
+      "url": "https://www.goeast.uk/",
+      "publisher": "Go East Vintage",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "50–56",
+      "facts": "Go East Vintage & Creatives Market at Eastway Baths, 23 January 2027, 14:00–19:00, 80 Eastway, Hackney Wick, London E9 5JH, free entry."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Editorial category based on described event activity."
+    },
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Published dates appear in the inspected event programme."
+    },
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Inspected source supports the displayed hours in the relevant edition scope."
+    },
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Big South London Flea",
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Event identified by organiser; descriptive naming normalisation retained."
+    },
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Organiser location and address support the displayed venue."
+    },
+    {
+      "productionId": "bigSouthLondonFlea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://hackneyfleamarket.com/",
+      "dates": [
+        "2027-01-16",
+        "2027-04-10",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:giantjan",
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Editorial category based on described event activity."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:giantjan",
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Published dates appear in the inspected event programme."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:giantjan",
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Both linked edition tickets explicitly give 10:00–17:00. January homepage has erroneous 05:00 close; prefer edition-specific tickets and retain contradiction."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "name",
+      "value": "The Giant London Flea",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:giantjan",
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Event identified by organiser; descriptive naming normalisation retained."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:giantjan",
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Organiser location and address support the displayed venue."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?keep_tld=true",
+      "dates": [
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:giantjan"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    },
+    {
+      "productionId": "giantLondonFlea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/the-giant-london-flea-market-tickets-2002796056920",
+      "dates": [
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:giantfeb"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Editorial category based on described event activity."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-23"
+      ],
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Published dates appear in the inspected event programme."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "14:00–19:00",
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Inspected source supports the displayed hours in the relevant edition scope."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Go East Vintage & Creatives Market",
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Event identified by organiser; descriptive naming normalisation retained."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Eastway Baths, 80 Eastway, Hackney Wick, London E9 5JH",
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Organiser location and address support the displayed venue."
+    },
+    {
+      "productionId": "goEastVintage",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.goeast.uk/",
+      "dates": [
+        "2027-01-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:goeast"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Editorial category based on described event activity."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Published dates appear in the inspected event programme."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Inspected source supports the displayed hours in the relevant edition scope."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Hackney Flea Market",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Event identified by organiser; descriptive naming normalisation retained."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Organiser location and address support the displayed venue."
+    },
+    {
+      "productionId": "hackneyFlea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://hackneyfleamarket.com/",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-03-13",
+        "2027-03-14",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-12",
+        "2027-06-13",
+        "2027-07-10",
+        "2027-07-11",
+        "2027-08-28",
+        "2027-08-29",
+        "2027-09-11",
+        "2027-09-12",
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "Editorial category based on described event activity."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "All three displayed dates supported. January homepage includes Saturday 16 too, but the linked edition ticket confirms Sunday 17 only; Saturday is separately advertised Big South London Flea. Do not add Saturday without confirmation."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "Inspected source supports the displayed hours in the relevant edition scope."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Peckham Salvage Yard",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "Event identified by organiser; descriptive naming normalisation retained."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "Organiser location and address support the displayed venue."
+    },
+    {
+      "productionId": "peckhamSalvageYard",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://hackneyfleamarket.com/",
+      "dates": [
+        "2027-01-17",
+        "2027-04-11",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:flea-four:hackney",
+        "published:2026-12-05:flea-four:peckham"
+      ],
+      "rationale": "Exact published URL retrieved and relevant event or programme identified."
+    }
+  ]
+}
