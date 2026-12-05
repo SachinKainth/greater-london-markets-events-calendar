@@ -1,0 +1,675 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct council and operator inspections; actual holiday scope and conflicts retained.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:greenwich-lewisham-nine:beresford",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "31–49; index crawled today",
+      "facts": "Beresford Square Market, Woolwich SE18 6AY, daily 08:00–16:00. Bank holiday times may vary; no exact closure dates."
+    },
+    {
+      "id": "published:2026-12-05:greenwich-lewisham-nine:eltham",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "31–54; index crawled today",
+      "facts": "Eltham Producers' Market at Passey Place, Eltham High Street SE9 5DA. Second and fourth Saturday of each month except December; 10:00–15:00. Run by CC Events."
+    },
+    {
+      "id": "published:2026-12-05:greenwich-lewisham-nine:greenwich",
+      "sourceId": "source:https://greenwichmarket.london/visit-us/",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "publisher": "Greenwich Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "66–88; index crawled today",
+      "facts": "Daily 10:00–17:30 including bank holidays, whole market closed Christmas Day. Market stalls closed Mondays 4 January to 8 February 2027 inclusive, reopening 15 February; shops/pubs/cafes remain open. Separate arts/crafts and antiques trading days. No special New Year's Day or Boxing Day closure stated; general bank-holiday opening contradicts blanket exclusions."
+    },
+    {
+      "id": "published:2026-12-05:greenwich-lewisham-nine:lewisham",
+      "sourceId": "source:https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "url": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "publisher": "Lewisham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-04",
+      "outcome": "retrieved-page-text",
+      "locator": "40–93, 161; index crawled today",
+      "facts": "Catford street market Mon–Sat 09:00–17:00 at Catford Broadway, distinct from covered market. Deptford High Street/Douglas Way Wed/Fri/Sat 09:00–17:30. Lewisham market in front of shopping centre Mon–Sat 09:00–18:00 and Sun 10:00–16:00. Published 4 November 2026; no exact 2027 holiday closure list."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Council explicitly says bank-holiday hours may vary; this is not a closure announcement for the three dates."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Beresford Square Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Beresford Square, Woolwich SE18 6AY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "beresfordSquareMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:beresford"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Catford Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Catford Broadway, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "catfordMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Deptford Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Deptford High Street and Douglas Way, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "deptfordMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          12
+        ],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Council explicitly excludes December. All separately listed dates are redundant for second/fourth Saturday pattern (Jan 1 Friday; Dec 25 and 26 already inside excluded month); no additional actual closure claim inferred. Consider removing redundant entries in cleanup."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Eltham Producers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinals": [
+          2,
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Passey Place, Eltham High Street SE9 5DA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "elthamProducersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.royalgreenwich.gov.uk/directory_record/2682/eltham_producers_market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:eltham"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-01-04",
+          "2027-01-11",
+          "2027-01-18",
+          "2027-01-25",
+          "2027-02-01",
+          "2027-02-08",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Operator expressly confirms Christmas Day and the six Mondays Jan 4/11/18/25 and Feb 1/8 2027 (stalls only). General daily bank-holiday opening contradicts unsupported Jan 1 and Dec 26 omissions; obtain edition-specific exception or remove exclusions in correction pass."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Greenwich Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Greenwich Market, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "greenwichMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://greenwichmarket.london/visit-us/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Council Mon–Sat hours match actual weekday map."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Council Sunday hours match actual Sunday slot."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Lewisham Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "In front of Lewisham Shopping Centre, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "lewishamMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://lewisham.gov.uk/inmyarea/markets/deptford-markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:greenwich-lewisham-nine:lewisham"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    }
+  ]
+}
