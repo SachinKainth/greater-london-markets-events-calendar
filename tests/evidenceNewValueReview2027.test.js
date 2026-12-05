@@ -1,0 +1,30 @@
+/** @jest-environment node */
+import {readEvidenceDatabase} from "../scripts/evidence/database.js";
+import {readAtomicReviews} from "../scripts/evidence/atomicReview.js";
+import {readAttributionReviews} from "../scripts/evidence/factAttribution.js";
+import {fieldProvenance} from "../scripts/evidence/fieldProvenance.js";
+import {readRechecks,recheckCoverage} from "../scripts/evidence/rechecks.js";
+import {newValueReviewReport} from "../scripts/evidence/newValueReview.js";
+const root=process.cwd(),db=readEvidenceDatabase(root),rows=fieldProvenance(db,readAtomicReviews(root),readAttributionReviews(root));
+test("all newly evidenced admission slots have qualified editorial decisions without publication",()=>{
+ const batches=readRechecks(root),result=recheckCoverage(db,rows,batches),report=newValueReviewReport(rows,result,batches);
+ expect(report.reviews).toHaveLength(2);
+ expect(report.slots).toHaveLength(4);
+ expect(report.totalProposalSlots).toBe(4);
+ expect(report.unreviewed).toHaveLength(0);
+ expect(report.slots.filter(s=>s.productionId==="londonFilmFair").map(s=>s.date).sort()).toEqual(["2027-09-05","2027-11-07"]);
+ expect(report.slots.filter(s=>s.productionId==="adventureTravelShow").map(s=>s.date).sort()).toEqual(["2027-01-09","2027-01-10"]);
+ expect(report.slots.every(s=>s.certainty==="qualified"&&s.publicationAction==="none"&&s.qualifications.length>0)).toBe(true);
+ expect(report.productionChanged).toBe(false);
+ const first=batches.find(b=>b.newValueReviews).newValueReviews[0];
+ first.observationIds.push("missing-observation");
+ expect(()=>newValueReviewReport(rows,result,batches)).toThrow("Invalid new value observations");
+ first.observationIds.pop();
+ const original=first.acceptedValue;
+ first.acceptedValue={status:"free"};
+ expect(()=>newValueReviewReport(rows,result,batches)).toThrow("Invalid new value claim");
+ first.acceptedValue=original;
+ first.publicationAction="publish";
+ expect(()=>newValueReviewReport(rows,result,batches)).toThrow("Invalid new value review");
+ console.log("NEW_VALUE_EDITORIAL_CHECKPOINT "+JSON.stringify({reviewed:report.slots.length,unreviewed:report.unreviewed.length,productionChanged:report.productionChanged}));
+});
