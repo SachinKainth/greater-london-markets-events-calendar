@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Directly consulted council schedules and England bank holiday table; preserve ordinary vs individual-date distinction.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:tower-eight",
+      "sourceId": "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "publisher": "Tower Hamlets Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Individual sections: 61–71, 81–92, 103–117, 127–141, 145–156, 161–172, 183–194, 205–215, 226–237, 248–259; index crawled today.",
+      "facts": "Brick Lane Market, Sunday 10:00–15:00, Brick Lane E1.\nColumbia Road Flower Market, Sunday 08:00–14:00, Columbia Road E2.\nPetticoat Lane Market, Sunday 09:00–15:00, Middlesex Street E1 plus surrounding streets.\nPetticoat Lane Street Food, Mon–Fri 08:00–16:00, Wentworth Street E1, around Goulston Street and Bell Lane junctions.\nWhitechapel Market, Mon–Sat 08:00–18:00, Whitechapel Road E1.\nChrisp Street Market, Mon–Sat 08:00–18:00, Chrisp Street E14.\nRoman Road Market, Tue/Thu/Sat 08:00–18:00, Roman Road E3.\nRoman Road Square Market (Globe Town), Mon–Sat 08:00–18:00, Roman Road Square E2 0RN.\nWatney Market, Mon–Sat 08:30–18:00, Watney Street E1.\nBethnal Green Market, Mon–Sat 08:00–18:00, Bethnal Green Road E2.\nNo specific 2027 holiday closures stated. Whitechapel description includes outdated development context; ordinary schedule is current published council listing, not a 2027 dated guarantee."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Bethnal Green Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Bethnal Green Road, London E2",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "bethnalGreenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Brick Lane Sunday Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Brick Lane, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "brickLaneStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Chrisp Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chrisp Street, London E14",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "chrispStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Columbia Road Flower Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Columbia Road, London E2",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "columbiaRoadFlowerMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Petticoat Lane Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Middlesex Street and surrounding streets, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "petticoatLaneMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "name",
+      "value": "Petticoat Lane Street Food",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Wentworth Street, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "petticoatLaneStreetFood",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Roman Road Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          4,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Roman Road, London E3",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "romanRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Roman Road Square Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Roman Road Square, London E2 0RN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "romanRoadSquareMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:30–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Watney Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Watney Street, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "watneyMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Whitechapel Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Whitechapel Road, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "whitechapelMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:tower-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    }
+  ]
+}
