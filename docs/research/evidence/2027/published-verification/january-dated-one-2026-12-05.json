@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct source rechecks of six January event identities, exact live claim values and edition dates.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:jan-one:adventure",
+      "sourceId": "source:https://www.adventureshow.com/whenandwhere",
+      "url": "https://www.adventureshow.com/whenandwhere",
+      "publisher": "Adventure Travel Show",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "When and Where / Visitor Information, lines 108–123",
+      "facts": "Both Adventure Travel Show and Gravel & Adventure Bike Expo at Business Design Centre, 52 Upper Street, Islington N1 0QH, on 9–10 January 2027. Saturday 09:30–17:30, Sunday 09:30–16:00."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:age",
+      "sourceId": "source:https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "publisher": "Age Exchange",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Book Sales, lines 29–47; address lines 70–71",
+      "facts": "Monthly second-hand book sale at Bakehouse, dates 9 January and 6 February 2027; address 11 Blackheath Village SE3 9LA. January is an exception to usual first Saturday. Hours not specified."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:canary",
+      "sourceId": "source:https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "url": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "publisher": "Canary Wharf Group",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": "2026-10-08",
+      "outcome": "retrieved-page-text",
+      "locator": "Press release, lines 6–16",
+      "facts": "Winter Lights public light art festival across Canary Wharf district, 19–30 January 2027, free entry; installation lineup to follow in January; hours not specified."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:destinations",
+      "sourceId": "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+      "url": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "publisher": "Destinations: The Holiday & Travel Show",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Plan your visit, lines 75–92",
+      "facts": "Olympia, Olympia Way W14 8UX, 28–31 January 2027, 10:00–17:30; Grand Hall described as entrance, not as the entire exhibition location."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:fresh",
+      "sourceId": "source:https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "url": "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "publisher": "Fresh: Art Fair",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Where / When / Tickets, lines 6–49",
+      "facts": "West Hall Alexandra Palace, Alexandra Palace Way N22 7AY; public dates 29–31 January 2027, Friday 11:00–19:00, Saturday 11:00–18:00, Sunday 11:00–17:00. Separate private view 28 January; adult prices not yet published."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:halljan",
+      "sourceId": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "publisher": "Hall Place & Gardens / London Borough of Bexley",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Event listing, lines 49–61, 74–92",
+      "facts": "Farmers market 3 January 2027 10:00–14:00, free; outside Visitor Centre, Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ. December-specific relocation does not apply."
+    },
+    {
+      "id": "published:2026-12-05:jan-one:hallfeb",
+      "sourceId": "source:https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "publisher": "Hall Place & Gardens / London Borough of Bexley",
+      "role": "primary-organiser-or-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Event listing, lines 49–61, 74–92",
+      "facts": "Farmers market 7 February 2027 10:00–14:00, free; outside Visitor Centre, Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ. December-specific relocation does not apply."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "dates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–16:00",
+      "dates": [
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–17:30",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Adventure Travel Show & Gravel and Adventure Bike Expo",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Business Design Centre, 52 Upper Street, London N1 0QH",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Organiser identifies the same venue and address or geographic site."
+    },
+    {
+      "productionId": "adventureTravelShow",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.adventureshow.com/whenandwhere",
+      "dates": [
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:adventure"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "ageExchangeBookSale",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:age"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "ageExchangeBookSale",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "dates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:age"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "ageExchangeBookSale",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Age Exchange Monthly Book Sale",
+      "dates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:age"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "ageExchangeBookSale",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "dates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:age"
+      ],
+      "rationale": "Organiser identifies the same venue and address or geographic site."
+    },
+    {
+      "productionId": "ageExchangeBookSale",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+      "dates": [
+        "2027-01-09",
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:age"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "canaryWharfWinterLights",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:canary"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "canaryWharfWinterLights",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:canary"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "canaryWharfWinterLights",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Canary Wharf Winter Lights",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:canary"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "canaryWharfWinterLights",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Canary Wharf estate, London",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:canary"
+      ],
+      "rationale": "Organiser identifies the same venue and address or geographic site."
+    },
+    {
+      "productionId": "canaryWharfWinterLights",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+      "dates": [
+        "2027-01-19",
+        "2027-01-20",
+        "2027-01-21",
+        "2027-01-22",
+        "2027-01-23",
+        "2027-01-24",
+        "2027-01-25",
+        "2027-01-26",
+        "2027-01-27",
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:canary"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:30",
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Destinations: The Holiday & Travel Show",
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Olympia and address are supported; Grand Hall is explicitly the entrance rather than confirmed exhibition hall. Exact displayed venue wording requires qualification or correction."
+    },
+    {
+      "productionId": "destinationsTravelShow",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "dates": [
+        "2027-01-28",
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:destinations"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-01-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–19:00",
+      "dates": [
+        "2027-01-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Fresh: Art Fair Alexandra Palace",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Organiser identifies the same venue and address or geographic site."
+    },
+    {
+      "productionId": "freshArtFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+      "dates": [
+        "2027-01-29",
+        "2027-01-30",
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:fresh"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan",
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Editorial classification based on the organiser's description; not a claim about the organiser's taxonomy."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan",
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Organiser's public listing explicitly covers every displayed date; no additional dates inferred."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan",
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Published public hours match the applicable dated scope, not a private preview."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Hall Place Farmers' Market",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan",
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Organiser identifies the event; harmless punctuation or descriptive name normalisation retained."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "dates": [
+        "2027-01-03",
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan",
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Organiser identifies the same venue and address or geographic site."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+      "dates": [
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:halljan"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    },
+    {
+      "productionId": "hallPlaceFarmers",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+      "dates": [
+        "2027-02-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:jan-one:hallfeb"
+      ],
+      "rationale": "Exact visitor link successfully retrieved; page identifies the correct edition."
+    }
+  ]
+}
