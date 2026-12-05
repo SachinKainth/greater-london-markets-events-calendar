@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Fresh retrieved source checks of ordinary market patterns, not confirmation of individual 2027 dates.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:five-independent:primroseHillFoodMarket",
+      "sourceId": "source:https://www.primrosehillfoodmarket.co.uk/",
+      "url": "https://www.primrosehillfoodmarket.co.uk/",
+      "publisher": "Primrose Hill Food Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–4,62–72",
+      "facts": "Trader-run community market at St Paul's CE on Elsworthy Road, Saturdays 09:30–14:30; footer NW3 3DS."
+    },
+    {
+      "id": "published:2026-12-05:five-independent:netilMarket",
+      "sourceId": "source:https://eatworkart.com/netil-market",
+      "url": "https://eatworkart.com/netil-market",
+      "publisher": "Eat Work Art",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–40",
+      "facts": "Site open Sunday–Tuesday 09:00–18:00 and Wednesday–Saturday 09:00–22:00 at 13–23 Westgate Street E8 3RL; individual traders vary."
+    },
+    {
+      "id": "published:2026-12-05:five-independent:northEndRoadMarket",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "url": "https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "publisher": "Visit London",
+      "role": "secondary-official-tourism",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "93–124",
+      "facts": "North End Road Market, Fulham SW6 1NN; street food and produce; Monday–Saturday 08:00–18:00."
+    },
+    {
+      "id": "published:2026-12-05:five-independent:shepherdsBushMarket",
+      "sourceId": "source:https://shepherdsbushmarket.org/visiting/",
+      "url": "https://shepherdsbushmarket.org/visiting/",
+      "publisher": "Shepherd's Bush Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "27–47,152–162",
+      "facts": "Market open Monday–Saturday 09:00–18:00; both entrances and W12 8DF confirmed; generally closes on bank holidays, exceptions on social media."
+    },
+    {
+      "id": "published:2026-12-05:five-independent:portobelloGreenMarket",
+      "sourceId": "source:https://www.portobellofashionmarket.com/index.html",
+      "url": "https://www.portobellofashionmarket.com/index.html",
+      "publisher": "Portobello Green Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "9–40,50",
+      "facts": "Friday–Sunday 09:00–17:00 under Westway, W10; vintage, fashion and antiques."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Primrose Hill Food Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St Paul's CE school, Elsworthy Road, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.primrosehillfoodmarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+    },
+    {
+      "productionId": "primroseHillFoodMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:primroseHillFoodMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Netil Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "13–23 Westgate Street, London E8 3RL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://eatworkart.com/netil-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Operator gives this market-wide time; individual trader hours may vary."
+    },
+    {
+      "productionId": "netilMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–22:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:netilMarket"
+      ],
+      "rationale": "Operator gives this market-wide time; individual trader hours may vary."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "North End Road Outdoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "North End Road, Fulham, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.visitlondon.com/things-to-do/place/43248475-north-end-road-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+    },
+    {
+      "productionId": "northEndRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:northEndRoadMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Shepherd's Bush Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://shepherdsbushmarket.org/visiting/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Operator states general bank-holiday closure with possible exceptions, not the exact 2027 exclusion list; weekend non-bank-holiday dates also require evidence."
+    },
+    {
+      "productionId": "shepherdsBushMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:shepherdsBushMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Portobello Green Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Under the Westway, Portobello Road, London W10",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.portobellofashionmarket.com/index.html",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+    },
+    {
+      "productionId": "portobelloGreenMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:five-independent:portobelloGreenMarket"
+      ],
+      "rationale": "Retrieved page supports published value, with ordinary title/address normalisation where applicable."
+    }
+  ]
+}
