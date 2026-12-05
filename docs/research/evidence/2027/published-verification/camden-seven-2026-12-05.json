@@ -1,0 +1,793 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Council source inspections of current ordinary trading patterns, preserving uncertain 2027 exceptions.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:camden-seven",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "url": "https://www.camden.gov.uk/markets-in-camden",
+      "publisher": "Camden Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "sourceLastUpdated": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 40–62; individual sections 63–81, 99–118, 138–157, 180–199, 220–238, 258–277, 303–321, 348–368; retrieved index crawled today.",
+      "facts": "chaltonStreetMarket: NW1 1JH; Wed–Fri baseline; Mon–Fri trial from 19 October 2026, duration unspecified; usually active 10:00–16:00, weather dependent.\nearlhamStreetMarket: WC2H 9LN; Mon–Sat; usual activity 10:00–19:00, weather dependent.\ngoodgePlaceMarket: W1T 4LZ; Mon–Fri; usual activity 10:00–15:00, weather dependent.\ninvernessStreetMarket: NW1 7HJ; daily; usual activity 10:00–18:00, weather dependent.\nleatherLaneMarket: EC1N 7TJ; Mon–Fri; usual activity 10:00–16:00, weather dependent.\nplenderStreetMarket: NW1 0JL; Mon–Sat; usual activity 10:00–16:00, weather dependent.\nqueensCrescentMarket: NW5 4ED; Thu/Sat except Christmas and New Year's Day; usual activity 10:00–16:30, summer until 19:00; no exact summer bounds.\nswissCottageMarket: Eton Avenue NW3 3EP; Tue–Sat; usual activity 10:00–17:00, weather dependent; separate Wednesday farmers market 10:00–15:00."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Chalton Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Wed–Fri baseline agrees but council announces Mon–Fri trial starting 19 October 2026 without an end date. Need confirmation of trial continuation or reversion in 2027."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chalton Street, London NW1 1JH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "chaltonStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–19:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Earlham Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Earlham Street, London WC2H 9LN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "earlhamStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Goodge Place Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Goodge Place, London W1T 4LZ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "goodgePlaceMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Inverness Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Inverness Street, London NW1 7HJ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "invernessStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Leather Lane Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Leather Lane, London EC1N 7TJ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "leatherLaneMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Plender Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Plender Street, London NW1 0JL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "plenderStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Christmas Day and New Year's Day are explicitly excluded by standing council policy. Boxing Day 2027 is a Sunday, outside the Thu/Sat schedule; no additional closure inferred. The exact list includes a redundant date that needs removal or documented policy."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Queen's Crescent Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          4,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Queen's Crescent, London NW5 4ED",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "queensCrescentMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes a street market; category editorial."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Typical visitor activity hours match, explicitly approximate and weather dependent, not permitted trader hours."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Swiss Cottage Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the named market."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council describes ordinary trading weekdays; not individual 2027 opening confirmations."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Eton Avenue, London NW3 3EP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Council identifies the street and postcode district or full postcode; locality wording normalised."
+    },
+    {
+      "productionId": "swissCottageMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.camden.gov.uk/markets-in-camden",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:camden-seven"
+      ],
+      "rationale": "Exact published council URL retrieved and includes the relevant market."
+    }
+  ]
+}
