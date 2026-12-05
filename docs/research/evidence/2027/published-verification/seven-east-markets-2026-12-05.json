@@ -1,0 +1,765 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct primary source reviews for seven eastern London markets; preserve uncertainty around exact exclusions.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:seven-east:pilgrimsWayMarket",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/2",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/2",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "80–110",
+      "facts": "Daily 09:00–18:00, Pilgrim’s Way East Ham E6; festive hours differ."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:kellandRoadMarket",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "82–88",
+      "facts": "Plaistow E13; Tuesday, Thursday, Friday and Saturday, 09:00–18:00."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:woodgrangeMarket",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–95",
+      "facts": "Community market at Woodgrange Road near Serbert Road E7; Saturday 10:00–16:00."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:theGroveMarket",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "78–117",
+      "facts": "The Broadway, Stratford E15 1NG; Tuesday–Saturday 09:00–18:00. Separate casual pitch charges are not visitor opening days."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:westGreenMarket",
+      "sourceId": "source:https://westgreenmarket.com/",
+      "url": "https://westgreenmarket.com/",
+      "publisher": "West Green Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "18–43",
+      "facts": "First Saturday monthly at stated school playground. No specific hours given."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:southWoodfordMarket",
+      "sourceId": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "url": "https://www.aceeventsltd.co.uk/our-markets",
+      "publisher": "Ace Events",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "15–21",
+      "facts": "George Lane E18 1AY, third Sunday monthly, 10:00–16:00."
+    },
+    {
+      "id": "published:2026-12-05:seven-east:wansteadMarket",
+      "sourceId": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "url": "https://www.aceeventsltd.co.uk/our-markets",
+      "publisher": "Ace Events",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–12",
+      "facts": "Wanstead High Street E11 2AE, first Sunday monthly 10:00–16:00; no September exception stated."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Pilgrim's Way Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Pilgrim's Way, East Ham E6",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/2",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "pilgrimsWayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:pilgrimsWayMarket"
+      ],
+      "rationale": "Council warns festive hours differ but exact 2027 exclusions not given."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Kelland Road Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Kelland Road, Plaistow E13",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "kellandRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:kellandRoadMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Woodgrange Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Woodgrange Road, London E7",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "woodgrangeMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:woodgrangeMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "The Grove Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Broadway, Stratford, London E15 1NG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/8",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "theGroveMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:theGroveMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "West Green Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Harris Primary School Playground, West Green Road, Tottenham, London N15 3QR",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://westgreenmarket.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "westGreenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:westGreenMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "South Woodford Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "George Lane, South Woodford, London E18 1AY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Operator states 10:00–16:00; published approximation is conservative."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 3
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.aceeventsltd.co.uk/our-markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "southWoodfordMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:southWoodfordMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Wanstead Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Wanstead High Street, London E11 2AE",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 dates."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.aceeventsltd.co.uk/our-markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Retrieved primary page corroborates value, allowing ordinary address/title normalisation."
+    },
+    {
+      "productionId": "wansteadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ],
+        "months": [
+          9
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-east:wansteadMarket"
+      ],
+      "rationale": "Operator says first Sunday every month; September exception not established, nor exact holiday exclusions."
+    }
+  ]
+}
