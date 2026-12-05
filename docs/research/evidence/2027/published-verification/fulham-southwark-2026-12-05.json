@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Fresh direct source checks of normal market patterns; holiday dates are not confirmed.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:fulham-southwark:fulhamFarmersMarket",
+      "sourceId": "source:https://www.fulhamfarmersmarket.com/",
+      "url": "https://www.fulhamfarmersmarket.com/",
+      "publisher": "Fulham Farmers' Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–17,37–49",
+      "facts": "Saturday market 09:30–15:00 at New Kings Road School, SW6 4LY; independent food producers."
+    },
+    {
+      "id": "published:2026-12-05:fulham-southwark:dealPorterSquareMarket",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–36,45–55",
+      "facts": "Daily food market 10:00–20:00 at 21 Surrey Quays Road SE16 7AR. Page updated 15 October 2024."
+    },
+    {
+      "id": "published:2026-12-05:fulham-southwark:eastStreetMarket",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–44,71",
+      "facts": "Tuesday–Friday 08:00–17:00; Saturday 08:00–18:30; Sunday 08:00–16:00; Monday closed. East Street, Walworth Road SE17 1EL. Page updated 3 June 2025."
+    },
+    {
+      "id": "published:2026-12-05:fulham-southwark:camberwellGreenMarket",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–41,49–55",
+      "facts": "Street food and crafts market at Camberwell Green SE5 7AN, Saturdays 10:00–15:00. Page updated 9 October 2024."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Fulham Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "New Kings Road School, New Kings Road, SW6 4LY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.fulhamfarmersmarket.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+    },
+    {
+      "productionId": "fulhamFarmersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Deal Porter Square Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "21 Surrey Quays Road, London SE16 7AR",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+    },
+    {
+      "productionId": "dealPorterSquareMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–20:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:dealPorterSquareMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "East Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "East Street, Walworth Road, London SE17 1EL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/east-street",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Council supports this time on Sunday."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Council supports this time on Tuesday through Friday."
+    },
+    {
+      "productionId": "eastStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:eastStreetMarket"
+      ],
+      "rationale": "Council supports this time on Saturday."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Source describes market activity; category is editorial."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Camberwell Green Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Camberwell Green, London SE5 7AN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/camberwell",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+    },
+    {
+      "productionId": "camberwellGreenMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
+      ],
+      "rationale": "Retrieved primary page supports published value, with ordinary title/address normalisation where applicable."
+    }
+  ]
+}
