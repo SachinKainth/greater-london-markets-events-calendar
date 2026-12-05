@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct operator source reviews of six ordinary market patterns; preserve schedule metadata conflict.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:six-local:stJamesStreetFoodMarket",
+      "sourceId": "source:https://www.sjp.org.uk/whats-on/street-food-market/",
+      "url": "https://www.sjp.org.uk/whats-on/street-food-market/",
+      "publisher": "St James's Church",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "153–173",
+      "facts": "Church address and weekday lunch market confirmed; 11:00–15:00 Monday to Friday."
+    },
+    {
+      "id": "published:2026-12-05:six-local:ryeLaneIndoorMarket",
+      "sourceId": "source:https://ryelanemarket.com/visit",
+      "url": "https://ryelanemarket.com/visit",
+      "publisher": "Rye Lane Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "14–26",
+      "facts": "Indoor market at stated address; Monday–Saturday 09:30–20:00, Sunday 11:00–17:00."
+    },
+    {
+      "id": "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket",
+      "sourceId": "source:https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "url": "https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "publisher": "Hampstead Community Centre",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–55",
+      "facts": "Saturday indoor market operates every Saturday 10:00–17:00 at stated address."
+    },
+    {
+      "id": "published:2026-12-05:six-local:hampsteadCommunityMarket",
+      "sourceId": "source:https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "url": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "publisher": "Hampstead Community Centre",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6,24–97",
+      "facts": "Daily outdoor market with variable individual trader hours; florist daily, other traders vary. Centre address stated."
+    },
+    {
+      "id": "published:2026-12-05:six-local:islingtonSquareSaturdayMarket",
+      "sourceId": "source:https://www.islingtonsquare.com/all-events/saturday-market",
+      "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+      "publisher": "Islington Square",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "3–15",
+      "facts": "Event dated 5 December 2026; calendar metadata 11:00–12:00 contradicts description stating weekly Saturday market 11:00–17:00; address confirmed."
+    },
+    {
+      "id": "published:2026-12-05:six-local:leadenhallStreetFoodLunch",
+      "sourceId": "source:https://www.tandtmarkets.com/leadenhallbuilding",
+      "url": "https://www.tandtmarkets.com/leadenhallbuilding",
+      "publisher": "T&T Street Food Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "25–33,68–74",
+      "facts": "Operator describes street food lunch at Leadenhall Building every Tuesday–Thursday 11:30–14:30; expanded Trash & Treasure name not explicit in retrieved text."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "St James's Piccadilly Street Food Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.sjp.org.uk/whats-on/street-food-market/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "stJamesStreetFoodMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Rye Lane Market (indoor)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "48 Rye Lane, Peckham, London SE15 5BY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://ryelanemarket.com/visit",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–20:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "ryeLaneIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:ryeLaneIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Hampstead Saturday Indoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "78 Hampstead High Street, London NW3 1RE",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "hampsteadSaturdayIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Hampstead Community Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "78 Hampstead High Street, London NW3 1RE",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "hampsteadCommunityMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:hampsteadCommunityMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Islington Square Saturday Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Boulevard, 116 Upper Street, London N1 1AB",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islingtonsquare.com/all-events/saturday-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "islingtonSquareSaturdayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+      ],
+      "rationale": "Body states 11:00–17:00 but event metadata ends at noon; preserve conflict."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "name",
+      "value": "Trash & Treasure Street Food Lunchtimes",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Expanded operator name not explicit in retrieved text."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Leadenhall Building, City of London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Standing pattern only, not confirmed individual 2027 openings."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.tandtmarkets.com/leadenhallbuilding",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Exact 2027 holiday exclusion list not established."
+    },
+    {
+      "productionId": "leadenhallStreetFoodLunch",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:30–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-local:leadenhallStreetFoodLunch"
+      ],
+      "rationale": "Retrieved operator page supports value with ordinary title/address normalisation."
+    }
+  ]
+}
