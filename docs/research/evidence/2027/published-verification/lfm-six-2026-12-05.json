@@ -1,0 +1,1883 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct operator/council inspections; normal patterns distinguished from individual openings and holiday exceptions.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:lfm-six:directory",
+      "sourceId": "source:https://www.lfm.org.uk/markets-home/",
+      "url": "https://www.lfm.org.uk/markets-home/",
+      "publisher": "London Farmers' Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Market directory, lines 2–20; ordinary weekly trading; retrieved text marked crawled today.",
+      "facts": "Balham: Sat, 09:00–13:00, Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA.\nBlackheath: Sun, 10:00–14:00, Station car park, SE3 9LA.\nBloomsburyLunch: Wed/Thu, 09:00–14:00, Woburn Square behind SOAS, WC1H 0AA.\nEaling: Sat, 09:00–13:00, Leeland Road W13 9HH.\nHighburyFields: Sun, 10:00–14:00, Highbury Crescent N5 1RR; commenced 26 July 2026.\nHighStreetKensington: Sun, 10:00–14:00, Phillimore Walk W8 7RX.\nIslington: Sun, 10:00–14:00, Chapel Market between Penton and Baron Streets N1 9PZ.\nMarylebone: Sun, 10:00–14:00, St Vincent and Aybrook Streets W1U 4DF.\nNottingHill: Sat, 10:00–14:00, Fox Primary School, Edge Street W8 7PP.\nParliamentHill: Sat, 10:00–14:00, Heath entrance by tennis courts, William Ellis School, off Highgate Road NW5 1RN.\nPimlicoRoad: Sat, 09:00–14:00, Orange Square, Pimlico Road/Ebury Street SW1W 8UT.\nQueensPark: Sun, 10:00–14:00, Salusbury Primary School, Salusbury Road NW6 6RG.\nSouthKensington: Sat, 09:00–14:00, Bute Street SW7 3EX.\nSwissCottage: Wed, 10:00–15:00, Eton Avenue NW3 3EU.\nTwickenham: Sat, 09:00–13:00, Holly Road Car Park TW1 4HF.\nWalthamstow: Sun, 10:00–14:00, Town Square at 17 & Central, off High Street E17 7JN.\nWestHampstead: Sat, 10:00–14:00, Thameslink station forecourt, Iverson Road NW6 1PF.\nWestminsterBridgeLunch: Thu, 10:00–15:00, St Thomas' Hospital Gardens, Westminster Bridge Road SE1 7EP.\nWimbledon: Sat, 09:00–13:00, Wimbledon Park Primary School, Havana Road off Durnsford Road SW19 8EJ.\nDirectory describes trading 51 weeks a year, without exact 2027 closures."
+    },
+    {
+      "id": "published:2026-12-05:lfm-six:ealing",
+      "sourceId": "source:https://www.lfm.org.uk/markets/ealing/",
+      "url": "https://www.lfm.org.uk/markets/ealing/",
+      "publisher": "London Farmers' Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 8–17, 32–34; retrieved text marked crawled today.",
+      "facts": "Ealing market has returned to Leeland Road; Saturday 09:00–13:00."
+    },
+    {
+      "id": "published:2026-12-05:lfm-six:islington",
+      "sourceId": "source:https://www.lfm.org.uk/markets/islington/",
+      "url": "https://www.lfm.org.uk/markets/islington/",
+      "publisher": "London Farmers' Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 7–24, 44–45, 59–61; retrieved text marked crawled today.",
+      "facts": "Sunday 10:00–14:00, Chapel Market between Penton and Baron Streets; farmers' market occupies Penton Street end, distinct from regular street market."
+    },
+    {
+      "id": "published:2026-12-05:lfm-six:news",
+      "sourceId": "source:https://www.lfm.org.uk/producer-farmer-news/",
+      "url": "https://www.lfm.org.uk/producer-farmer-news/",
+      "publisher": "London Farmers' Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 131–156 (2026 additional Christmas markets), 234–238 and 282–293 (earlier holiday schedule); retrieved text marked crawled today.",
+      "facts": "Producer notices describe 2026 extra December dates and 2025/26 winter break, not exact December 2027 closure dates. Marylebone temporary servicing and stall-space changes noted; earlier Blackheath redevelopment discussed at lines 350–362; not confirmation of new venue."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "name",
+      "value": "Balham Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Henry Cavendish Primary School, Hydethorpe Road, SW12 0JA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmBalham",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "name",
+      "value": "Blackheath Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Blackheath Station car park, SE3 9LA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained. Future redevelopment may necessitate a temporary site; directory still lists station car park as current ordinary venue."
+    },
+    {
+      "productionId": "lfmBlackheath",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "name",
+      "value": "Bloomsbury Lunch Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Woburn Square, behind SOAS, WC1H 0AA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmBloomsburyLunch",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "name",
+      "value": "Ealing Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Leeland Road, W13 9HH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmEaling",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets/ealing/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:ealing"
+      ],
+      "rationale": "Exact Ealing page retrieved and identifies market; return to Leeland Road explicitly stated."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "name",
+      "value": "Highbury Fields Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Highbury Crescent, N5 1RR",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmHighburyFields",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "name",
+      "value": "High Street Kensington Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Phillimore Walk, W8 7RX",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmHighStreetKensington",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "name",
+      "value": "Islington Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chapel Market, between Penton Street and Baron Street, N1 9PZ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmIslington",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets/islington/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:islington"
+      ],
+      "rationale": "Exact Islington page retrieved; identifies market and location."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "name",
+      "value": "Marylebone Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St Vincent Street and Aybrook Street, W1U 4DF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained. Temporary works may affect stall layout; no relocation established in inspected text."
+    },
+    {
+      "productionId": "lfmMarylebone",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "name",
+      "value": "Notting Hill Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Fox Primary School, Edge Street, W8 7PP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmNottingHill",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "name",
+      "value": "Parliament Hill Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Heath entrance by tennis courts, William Ellis School, off Highgate Road, NW5 1RN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmParliamentHill",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "name",
+      "value": "Pimlico Road Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Orange Square, Pimlico Road and Ebury Street, SW1W 8UT",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmPimlicoRoad",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "name",
+      "value": "Queens Park Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Salusbury Primary School, Salusbury Road, NW6 6RG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmQueensPark",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "name",
+      "value": "South Kensington Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Bute Street, SW7 3EX",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmSouthKensington",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "name",
+      "value": "Swiss Cottage Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Eton Avenue, NW3 3EU",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmSwissCottage",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "name",
+      "value": "Twickenham Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Holly Road Car Park, TW1 4HF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmTwickenham",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "name",
+      "value": "Walthamstow Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Town Square by 17 & Central, off High Street, E17 7JN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmWalthamstow",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "name",
+      "value": "West Hampstead Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "venue",
+      "value": "West Hampstead Thameslink station forecourt, Iverson Road, NW6 1PF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmWestHampstead",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "name",
+      "value": "Westminster Bridge Lunch Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St Thomas' Hospital Gardens, Westminster Bridge Road, SE1 7EP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmWestminsterBridgeLunch",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator describes farmers' markets; project category is editorial."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory",
+        "published:2026-12-05:lfm-six:news"
+      ],
+      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the same hours for the ordinary weekly pattern."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "name",
+      "value": "Wimbledon Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator lists the named market; descriptive expansion Farmers' Market is consistent with its directory."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact ordinary weekday pattern is listed; no individual 2027 dates certified."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Wimbledon Park Primary School, Havana Road, off Durnsford Road, SW19 8EJ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Operator directory identifies equivalent venue/address, with abbreviated locality retained."
+    },
+    {
+      "productionId": "lfmWimbledon",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lfm.org.uk/markets-home/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:lfm-six:directory"
+      ],
+      "rationale": "Exact operator directory retrieved and contains this market."
+    }
+  ]
+}
