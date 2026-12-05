@@ -39,7 +39,36 @@ export function recheckCoverage(db,rows,batches){
    }
   }
  }
- return {observations:[...observations.values()],slots:[...slots.values()],scopeReviews};
+ const validatedRepresentationReviewIds=[];
+ for(const review of scopeReviews.filter(r=>r.representationReview)){
+  const proof=review.representationReview,invalid=()=>fail("Invalid representation review "+review.id);
+  if(review.kind!=="normal-rule"||review.field!=="hours"||review.disposition!=="selected-scope-supported"||!proof.note||!Array.isArray(proof.weekdayDecisionIds)||!proof.weekdayDecisionIds.length||!Array.isArray(proof.exceptionDecisions))invalid();
+  const row=rows.find(r=>r.kind==="normal-rule"&&r.productionId===review.productionId&&r.date===null&&r.field===review.field);
+  const ids=[proof.aggregateDecisionId,...proof.weekdayDecisionIds,...proof.exceptionDecisions.map(e=>e.decisionId)];
+  if(!row||!row.reviewReasons.includes("multiple-selected-representations")||new Set(ids).size!==ids.length||JSON.stringify([...ids].sort())!==JSON.stringify([...row.decisionIds].sort()))invalid();
+  const get=id=>{const d=decisions.get(id);if(!d||d.status!=="selected"||d.productionId!==review.productionId||d.field!==review.field||d.scope.year!==2027)invalid();return d;};
+  const aggregate=get(proof.aggregateDecisionId);
+  if(aggregate.scope.kind!=="normal-series"||aggregate.scope.weekdays!==undefined||!aggregate.selectedValue||typeof aggregate.selectedValue!=="object"||Array.isArray(aggregate.selectedValue))invalid();
+  const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+  const covered=new Set();
+  for(const id of proof.weekdayDecisionIds){
+   const d=get(id);
+   if(d.scope.kind!=="normal-series"||!Array.isArray(d.scope.weekdays)||!d.scope.weekdays.length)invalid();
+   for(const day of d.scope.weekdays){
+    if(!Number.isInteger(day)||day<0||day>6||covered.has(String(day))||!same(d.selectedValue,aggregate.selectedValue[day]))invalid();
+    covered.add(String(day));
+   }
+  }
+  if(!same([...covered].sort(),Object.keys(aggregate.selectedValue).sort()))invalid();
+  for(const e of proof.exceptionDecisions){
+   const d=get(e.decisionId);
+   if(d.scope.kind!=="exception"||!Array.isArray(e.dates)||!e.dates.length||!same(e.dates,d.scope.dates)||!same(e.value,d.selectedValue))invalid();
+  }
+  const slot=slots.get(JSON.stringify([review.productionId,null,review.field]));
+  if(!slot?.rechecks.some(c=>review.corroboratingClaimIds.includes(c.claimId)&&c.status==="corroborates-selected"&&same(c.normalizedValue,aggregate.selectedValue)))invalid();
+  validatedRepresentationReviewIds.push(review.id);
+ }
+ return {observations:[...observations.values()],slots:[...slots.values()],scopeReviews,validatedRepresentationReviewIds};
 }
 export function recheckSummary(result){
  return {observations:result.observations.length,retrieved:result.observations.filter(o=>o.outcome==="retrieved-page-text").length,slots:result.slots.length,corroboratedSelected:result.slots.filter(s=>s.rechecks.some(c=>c.status==="corroborates-selected")).length,stillUnknown:result.slots.filter(s=>s.rechecks.some(c=>c.status==="still-unknown")).length,newEvidenceReview:result.slots.filter(s=>s.rechecks.some(c=>c.status==="new-evidence-review")).length,conflictingSelectedReview:result.slots.filter(s=>s.rechecks.some(c=>c.status==="conflicting-selected-review")).length,productionChanged:false};
