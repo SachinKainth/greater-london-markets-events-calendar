@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Assess eleven exact unreviewed claims inspected in outstanding-claims.csv of PR347 CI artifact 15959937379. Six official pages directly opened on 5 December 2026. Distinguish standing bank holiday hours and unsupported date-specific closures. Actual 2027 flower overrides already match current organiser times.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:flower-calendar",
+      "sourceId": "source:https://chiswickflowermarket.com/calendar/",
+      "url": "https://chiswickflowermarket.com/calendar/",
+      "publisher": "Chiswick Flower Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "36–59",
+      "facts": "Calendar states summer hours 09:00–16:00 May–September and winter hours 09:00–15:30 October–April; explicitly lists all eleven February–December 2027 dates and no January market."
+    },
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:flower-home",
+      "sourceId": "source:https://chiswickflowermarket.com/",
+      "url": "https://chiswickflowermarket.com/",
+      "publisher": "Chiswick Flower Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "36–49",
+      "facts": "Flower and plant market in Old Market Place, Chiswick High Road, W4 2DR; December 2026 next market starts at 09:00."
+    },
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:acton",
+      "sourceId": "source:https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "url": "https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "publisher": "Acton Market / Action West London",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–36",
+      "facts": "Standing closure policy states market closes around Christmas from last trading day before Christmas and reopens in third week of January; no exact 2027–28 closure dates listed."
+    },
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:maltby",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/about",
+      "url": "https://www.maltbystreetmarket.co.uk/about",
+      "publisher": "Maltby Street Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–30",
+      "facts": "Current notice says open until 20 December and reopening Saturday 9 January 2027; December 2027 holiday timetable not given. Weekend market hours and address stated."
+    },
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:seven",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "url": "https://sevensisters.market/visit-us/",
+      "publisher": "Seven Sisters Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "28–42,182–184",
+      "facts": "Standing hours Mon–Sat 09:00–20:00, Sunday and bank holidays 10:00–16:00. No specific Christmas or New Year closures identified."
+    },
+    {
+      "id": "published:2026-12-05:final-flowers-holidays:bank-holidays",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "secondary-source",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79",
+      "facts": "England and Wales 2027 bank holidays: 1 January, 26 March, 29 March, 3 May, 31 May, 30 August, 27 and 28 December. Government calendar establishes holiday dates, not market closures."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-home"
+      ],
+      "rationale": "Editorial market classification consistent with organiser description."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
+      ],
+      "rationale": "All eleven dates explicitly listed for 2027, excluding January."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:00–15:30",
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
+      ],
+      "rationale": "Official calendar confirms winter hours; actual 2027 overrides already match, although shared catalog defaults differ."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:00–16:00",
+      "dates": [
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
+      ],
+      "rationale": "Official calendar gives these hours May–September."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Flowers",
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-home"
+      ],
+      "rationale": "Short display label refers to the identified Chiswick Flower Market."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Old Market Place",
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-home"
+      ],
+      "rationale": "Organiser explicitly identifies Old Market Place."
+    },
+    {
+      "productionId": "flowers",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://chiswickflowermarket.com/calendar/",
+      "dates": [
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02",
+        "2027-06-06",
+        "2027-07-04",
+        "2027-08-01",
+        "2027-09-05",
+        "2027-10-03",
+        "2027-11-07",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
+      ],
+      "rationale": "Retrieved official calendar with 2027 dates and hours."
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:acton"
+      ],
+      "rationale": "Standing Christmas/New Year closure policy supports general seasonal closure, but exact 2027–28 dates not announced; all three listed dates already fall outside the normal rule bounds 27 January to 18 December. Do not equate redundant exclusions with individually confirmed cancellations."
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:maltby"
+      ],
+      "rationale": "Current notice confirms 9 January 2027 reopening, so New Year exclusion is redundant under rule bounds. No December 2027 closure schedule published; do not extrapolate the December 2026 closing date."
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "exceptionHours",
+      "value": {
+        "2027-03-26": {
+          "opens": "10:00",
+          "closes": "16:00"
+        },
+        "2027-03-29": {
+          "opens": "10:00",
+          "closes": "16:00"
+        },
+        "2027-05-03": {
+          "opens": "10:00",
+          "closes": "16:00"
+        },
+        "2027-05-31": {
+          "opens": "10:00",
+          "closes": "16:00"
+        },
+        "2027-08-30": {
+          "opens": "10:00",
+          "closes": "16:00"
+        }
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:seven",
+        "published:2026-12-05:final-flowers-holidays:bank-holidays"
+      ],
+      "rationale": "Market publishes standing Sunday/bank-holiday hours 10:00–16:00 and government confirms these five dates are bank holidays. This supports the standing pattern only, not confirmation of future individual dates."
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:final-flowers-holidays:seven",
+        "published:2026-12-05:final-flowers-holidays:bank-holidays"
+      ],
+      "rationale": "General Sunday/bank-holiday hours are published but no specific closure notice for these dates. The generic timetable does not establish Christmas/New Year exclusions; verify with operator closer to date."
+    }
+  ]
+}
