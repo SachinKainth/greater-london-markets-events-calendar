@@ -31,6 +31,18 @@ test("event-level priority queue recognises corroboration without discarding con
  expect(normal.every(r=>r.recheckStatus!=="not-yet-corroborated")).toBe(true);
  expect(normal.filter(r=>r.recheckStatus==="corroborated-conflict-scope-reviewed")).toHaveLength(13);
  expect(normal.filter(r=>r.recheckStatus==="current-source-conflict-review-required")).toHaveLength(7);
+ const representations=recheckCoverage(db,rows,readRechecks(root));
+ const seven=representations.scopeReviews.find(r=>r.productionId==="sevenSistersMarket"&&r.representationReview);
+ expect(representations.validatedRepresentationReviewIds).toEqual([seven.id]);
+ expect(normal.find(r=>r.productionId==="sevenSistersMarket"&&r.field==="hours").recheckStatus).toBe("corroborated-conflict-scope-reviewed");
+ const noProof={...representations,validatedRepresentationReviewIds:[]};
+ expect(targetedReviewQueue(rows,noProof).find(r=>r.productionId==="sevenSistersMarket"&&r.field==="hours").recheckStatus).toBe("corroborated-conflict-review-still-required");
+ const tampered=readRechecks(root);
+ tampered.flatMap(b=>b.scopeReviews??[]).find(r=>r.id===seven.id).representationReview.exceptionDecisions[0].dates.pop();
+ expect(()=>recheckCoverage(db,rows,tampered)).toThrow("Invalid representation review");
+ const missingWeekday=readRechecks(root);
+ missingWeekday.flatMap(b=>b.scopeReviews??[]).find(r=>r.id===seven.id).representationReview.weekdayDecisionIds.pop();
+ expect(()=>recheckCoverage(db,rows,missingWeekday)).toThrow("Invalid representation review");
  const badNormal=recheckCoverage(db,rows,readRechecks(root));
  badNormal.scopeReviews.find(r=>r.kind==="normal-rule").dates=["2027-01-02"];
  expect(()=>targetedReviewQueue(rows,badNormal)).toThrow("Invalid normal-rule scope review");
