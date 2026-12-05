@@ -41,7 +41,7 @@ export function targetedReviewQueue(rows,result){
   const newConflict=s?.rechecks.some(c=>c.status==="conflicting-selected-review")??false;
   const hasConflict=r.reviewReasons.some(x=>["event-field-conflict-lead","multiple-selected-representations","mixed-review","decision-claim-missing"].includes(x));
   const scopeReviewId=reviewed.get(key(r));
-  const scoped=scopeReviewId&&!r.reviewReasons.some(x=>["multiple-selected-representations","mixed-review","decision-claim-missing"].includes(x));
+  const scoped=scopeReviewId&&!r.reviewReasons.some(x=>["mixed-review","decision-claim-missing"].includes(x)||(x==="multiple-selected-representations"&&!result.validatedRepresentationReviewIds?.includes(scopeReviewId)));
   return {...r,scopeReviewId:scopeReviewId??null,recheckStatus:newConflict?"current-source-conflict-review-required":corroborated?(scoped?"corroborated-conflict-scope-reviewed":hasConflict?"corroborated-conflict-review-still-required":"corroborated-provenance-gap"):"not-yet-corroborated",recheckClaimIds:s?.rechecks.map(c=>c.claimId)??[]};
  });
 }
