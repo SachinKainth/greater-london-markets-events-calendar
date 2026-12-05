@@ -1,0 +1,737 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Directly retrieved council and organiser sources for seven recurring markets, distinguishing ordinary patterns and exact dates.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:seven-local:queensSquareMarket",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/5",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/5",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "81–100",
+      "facts": "Open air market next to Queens Market; address matches; Tue–Sat 09:00–18:00, Sun 10:00–16:00."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:ridleyRoadSundayCollective",
+      "sourceId": "source:https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": "2026-03-18",
+      "outcome": "retrieved-page-text",
+      "locator": "2–20",
+      "facts": "Council announcement dated 18 March 2026; Sunday Collective every Sunday 10:00–16:00; postcode not provided."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:carBoot",
+      "sourceId": "source:https://chiswickcarbootsale.com/",
+      "url": "https://chiswickcarbootsale.com/",
+      "publisher": "Chiswick School PTA",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–13,24–43",
+      "facts": "First Sunday except January; Chiswick School; early buyers 06:30, standard 07:30, close 12:30; February–April 2027 explicitly listed; May onwards standing pattern only."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:antiques",
+      "sourceId": "source:https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+      "url": "https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+      "publisher": "The Chiswick Calendar",
+      "role": "secondary-local-guide",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "1–4,39",
+      "facts": "Chiswick antiques and vintage market second Sunday, Old Market Place, 09:00–15:00; secondary local guide."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:cheese",
+      "sourceId": "source:https://www.chiswickcheesemarket.uk/",
+      "url": "https://www.chiswickcheesemarket.uk/",
+      "publisher": "Chiswick Cheese Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–8,93–116",
+      "facts": "Third Sunday, Old Market Place, 09:30–15:00; displayed edition dates are 2026 only."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:foodSt",
+      "sourceId": "source:https://www.foodst.co.uk/",
+      "url": "https://www.foodst.co.uk/",
+      "publisher": "Food St",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–24",
+      "facts": "Homepage identifies Food St and Chiswick High Road address, but no recurrence or hours or explicit Old Market Place wording."
+    },
+    {
+      "id": "published:2026-12-05:seven-local:foodMarket",
+      "sourceId": "source:https://thefoodmarketchiswick.com/",
+      "url": "https://thefoodmarketchiswick.com/",
+      "publisher": "The Food Market Chiswick",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–17",
+      "facts": "Every Sunday 10:00–14:00; Grove Park Farm House setting; exact Pavilion, Market Drive wording not on homepage."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Queens Square Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Green Street, Upton Park E13 9BA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/5",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Exact 2027 closure list not established by this page."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "queensSquareMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:queensSquareMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "name",
+      "value": "Ridley Road Sunday Collective",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Ridley Road, London E8 2NP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Exact published venue wording not established by retrieved page."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Exact 2027 closure list not established by this page."
+    },
+    {
+      "productionId": "ridleyRoadSundayCollective",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "name",
+      "value": "Car Boot Sale",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chiswick School",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://chiswickcarbootsale.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "bounds",
+      "value": {
+        "from": "2027-05-01",
+        "until": null
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "May boundary reflects transition from individually listed dates, not an operator season boundary."
+    },
+    {
+      "productionId": "carBoot",
+      "scope": "normal",
+      "field": "hours",
+      "value": "06:30–12:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:carBoot"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "name",
+      "value": "Antiques",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Old Market Place",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 2
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "antiques",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:antiques"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "name",
+      "value": "Cheese",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Old Market Place",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 3
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.chiswickcheesemarket.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "cheese",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:cheese"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "name",
+      "value": "FoodSt",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Old Market Place",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Exact published venue wording not established by retrieved page."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 4
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Homepage does not establish this schedule."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.foodst.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Exact 2027 closure list not established by this page."
+    },
+    {
+      "productionId": "foodSt",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodSt"
+      ],
+      "rationale": "Homepage does not establish this schedule."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "The Food Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Pavilion, Market Drive",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Exact published venue wording not established by retrieved page."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Standing pattern only; not confirmation of individual 2027 editions."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://thefoodmarketchiswick.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Editorial market classification."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-03-28",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Exact 2027 closure list not established by this page."
+    },
+    {
+      "productionId": "foodMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven-local:foodMarket"
+      ],
+      "rationale": "Retrieved text supports value allowing ordinary display name normalisation."
+    }
+  ]
+}
