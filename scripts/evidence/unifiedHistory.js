@@ -28,7 +28,7 @@ export function unifiedEventHistory(db,index,key){
  const ids=new Set([historical.production?.id,...(historical.candidate?.productionIds??[])].filter(Boolean));
  const records=index.records.filter(r=>ids.has(r.productionId)||r.candidateKey===key);
  const observationIds=new Set(records.flatMap(r=>r.observationIds));
- return {historical,laterReviews:records,laterObservations:index.observations.filter(o=>observationIds.has(o.id)),note:"Only explicitly linked later observations are attributed to this event; use source history for other attempts. Historical evidence is not recertified."};
+ return {...historical,laterReviews:records,laterObservations:index.observations.filter(o=>observationIds.has(o.id)),laterEvidenceNote:"Only explicitly linked later observations are attributed to this event; use source history for other attempts. Historical evidence is not recertified."};
 }
 export function unifiedSourceHistory(registry,index,url){
  const id=url.startsWith("source:")?url:"source:"+url;
