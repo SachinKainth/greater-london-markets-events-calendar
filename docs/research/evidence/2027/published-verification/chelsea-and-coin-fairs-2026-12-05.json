@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "28 unreviewed claims from artifact 15941270479; seven directly retrieved organiser pages, preserving conflicting older schedule and frequency wording.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:chelsea-coin:rhs",
+      "sourceId": "source:https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+      "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+      "publisher": "Royal Horticultural Society",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–12,237–274",
+      "facts": "18–22 May 2027; members 18–19 May, public 20–22 May. 08:00–20:00 except Saturday closes 17:30; Friday late 17:30–22:00. Royal Hospital Road, Royal Hospital Chelsea SW3 4SR."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:treasure",
+      "sourceId": "source:https://www.treasurehousefair.com/visitors",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "publisher": "Treasure House Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "18–98,128",
+      "facts": "23–29 June 2027, South Grounds Royal Hospital Chelsea SW3 4SR; preview 23 June 11–21, public 24/25/28/29 June 11–20, 26/27 June 11–19. Second schedule shows 24–30 June without year, consistent with old 2026 exhibition dates at line 128. Preview £100, general £25."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:coin",
+      "sourceId": "source:https://www.coinfairs.co.uk/london-coin-fair/",
+      "url": "https://www.coinfairs.co.uk/london-coin-fair/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–14,42–55",
+      "facts": "Novotel London West, 1 Shortlands W6 8DR; £5 entry, 10–15. Text says four annual fairs but dated 2027 table lists five: 6 Feb, 3 Apr, 5 Jun, 4 Sep, 6 Nov."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:coin-0",
+      "sourceId": "source:https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+      "url": "https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–22",
+      "facts": "London Coin Fair 2027-02-06, 10:00–15:00, Novotel London West."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:coin-1",
+      "sourceId": "source:https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+      "url": "https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–22",
+      "facts": "London Coin Fair 2027-04-03, 10:00–15:00, Novotel London West."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:coin-3",
+      "sourceId": "source:https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+      "url": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–22",
+      "facts": "London Coin Fair 2027-09-04, 10:00–15:00, Novotel London West."
+    },
+    {
+      "id": "published:2026-12-05:chelsea-coin:coin-4",
+      "sourceId": "source:https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/",
+      "url": "https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/",
+      "publisher": "Coin and Medal Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–22",
+      "facts": "London Coin Fair 2027-11-06, 10:00–15:00, Novotel London West."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Editorial classification consistent with event activities."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "name",
+      "value": "RHS Chelsea Flower Show",
+      "dates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Royal Hospital Chelsea, Royal Hospital Road, London SW3 4SR",
+      "dates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/plan-your-visit",
+      "dates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "dates": [
+        "2027-05-18",
+        "2027-05-19",
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "08:00–17:30",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Edition-specific schedule, including member and late session distinctions."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "08:00–20:00 (RHS members' days)",
+      "dates": [
+        "2027-05-18",
+        "2027-05-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Edition-specific schedule, including member and late session distinctions."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "08:00–20:00; Chelsea Late 17:30–22:00 (separate session)",
+      "dates": [
+        "2027-05-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Edition-specific schedule, including member and late session distinctions."
+    },
+    {
+      "productionId": "rhsChelseaFlowerShow",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "08:00–20:00",
+      "dates": [
+        "2027-05-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:rhs"
+      ],
+      "rationale": "Edition-specific schedule, including member and late session distinctions."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "Editorial classification consistent with event activities."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Royal Hospital Chelsea, South Grounds, London SW3 4SR",
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.treasurehousefair.com/visitors",
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "dates": [
+        "2027-06-23",
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "The Treasure House Fair — Preview Day",
+      "dates": [
+        "2027-06-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "2027 preview explicitly labelled."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "The Treasure House Fair",
+      "dates": [
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-26",
+        "2027-06-27",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "Organiser title and general admission dates."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–19:00",
+      "dates": [
+        "2027-06-26",
+        "2027-06-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "First timetable matches explicit 2027 dates; second undated timetable aligns with 2026 dates elsewhere on page."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–20:00",
+      "dates": [
+        "2027-06-24",
+        "2027-06-25",
+        "2027-06-28",
+        "2027-06-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "First timetable matches explicit 2027 dates; second undated timetable aligns with 2026 dates elsewhere on page."
+    },
+    {
+      "productionId": "treasureHouseFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–21:00",
+      "dates": [
+        "2027-06-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:treasure"
+      ],
+      "rationale": "First timetable matches explicit 2027 dates; second undated timetable aligns with 2026 dates elsewhere on page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.coinfairs.co.uk/events/london-coin-fair-2027-02-06/",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin-0"
+      ],
+      "rationale": "Retrieved relevant dated listing or series page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.coinfairs.co.uk/events/london-coin-fair-3-2027-04-03/",
+      "dates": [
+        "2027-04-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin-1"
+      ],
+      "rationale": "Retrieved relevant dated listing or series page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.coinfairs.co.uk/london-coin-fair/",
+      "dates": [
+        "2027-06-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin"
+      ],
+      "rationale": "Retrieved relevant dated listing or series page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.coinfairs.co.uk/events/london-show-2027-09-04/",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin-3"
+      ],
+      "rationale": "Retrieved relevant dated listing or series page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.coinfairs.co.uk/events/london-show-2-2027-11-06/",
+      "dates": [
+        "2027-11-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Retrieved relevant dated listing or series page."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin",
+        "published:2026-12-05:chelsea-coin:coin-0",
+        "published:2026-12-05:chelsea-coin:coin-1",
+        "published:2026-12-05:chelsea-coin:coin-3",
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Editorial classification consistent with event activities."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "London Coin & Banknote Fair",
+      "dates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin",
+        "published:2026-12-05:chelsea-coin:coin-0",
+        "published:2026-12-05:chelsea-coin:coin-1",
+        "published:2026-12-05:chelsea-coin:coin-3",
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Novotel London West, 1 Shortlands, London W6 8DR",
+      "dates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin",
+        "published:2026-12-05:chelsea-coin:coin-0",
+        "published:2026-12-05:chelsea-coin:coin-1",
+        "published:2026-12-05:chelsea-coin:coin-3",
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "dates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin",
+        "published:2026-12-05:chelsea-coin:coin-0",
+        "published:2026-12-05:chelsea-coin:coin-1",
+        "published:2026-12-05:chelsea-coin:coin-3",
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    },
+    {
+      "productionId": "londonCoinFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "dates": [
+        "2027-02-06",
+        "2027-04-03",
+        "2027-06-05",
+        "2027-09-04",
+        "2027-11-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:chelsea-coin:coin",
+        "published:2026-12-05:chelsea-coin:coin-0",
+        "published:2026-12-05:chelsea-coin:coin-1",
+        "published:2026-12-05:chelsea-coin:coin-3",
+        "published:2026-12-05:chelsea-coin:coin-4"
+      ],
+      "rationale": "Exact 2027 organiser listing supports value."
+    }
+  ]
+}
