@@ -28,6 +28,22 @@ jobs:
       - name: Run tests with coverage
         run: npm run test:coverage
 
+      - name: Generate published 2027 claim audit
+        run: |
+          mkdir -p evidence-audit
+          node scripts/evidence/publishedClaimReport.js --json > evidence-audit/published-claims.json
+          node scripts/evidence/publishedClaimReport.js --outstanding-csv > evidence-audit/outstanding-claims.csv
+          node scripts/evidence/publishedClaimReport.js > evidence-audit/summary.json
+          node --input-type=module -e 'import {readFileSync} from "node:fs"; const s=JSON.parse(readFileSync("evidence-audit/summary.json","utf8")); const satisfied=s.totalClaims-s.outstanding; console.log("Published 2027 claim audit: "+satisfied+"/"+s.totalClaims+" satisfied ("+(100*satisfied/s.totalClaims).toFixed(2)+"%), "+s.outstanding+" outstanding."); console.log(JSON.stringify(s,null,2));' | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload published claim audit
+        uses: actions/upload-artifact@v7
+        with:
+          name: published-claim-audit-${{ github.run_attempt }}
+          path: evidence-audit/
+          if-no-files-found: error
+          retention-days: 14
+
       - name: Upload coverage report
         if: always()
         uses: actions/upload-artifact@v7
