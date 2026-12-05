@@ -1,0 +1,427 @@
+{
+  "year": 2027,
+  "schemaVersion": 1,
+  "purpose": "Direct operator checks against live rendered claims, not historical-only review.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:seven",
+      "sourceId": "source:https://sevensisters.market/visit-us/",
+      "url": "https://sevensisters.market/visit-us/",
+      "publisher": "Seven Sisters Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Visit Us, opening hours and directions (lines 28–60, 121–140)",
+      "facts": "Market opposite station; Monday–Saturday 09:00–20:00; Sunday/bank holiday 10:00–16:00; combined address 245–253 High Road N15 5BT; separate outdoor postcode N15 5JX; public food/shopping market."
+    },
+    {
+      "id": "published:2026-12-05:acton-hours",
+      "sourceId": "source:https://www.actonmarket.co.uk/opening-times",
+      "url": "https://www.actonmarket.co.uk/opening-times",
+      "publisher": "Action West London / Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Opening Times, lines 24–46",
+      "facts": "Wednesday–Saturday 10:00–16:30 weekly, subject to adverse weather; The Mount, King Street, Acton W3 9NW."
+    },
+    {
+      "id": "published:2026-12-05:acton-closures",
+      "sourceId": "source:https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "url": "https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "publisher": "Action West London / Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Bad Weather and Acton Market Closures, lines 24–36",
+      "facts": "Wednesday–Thursday 10:00–17:00 and Saturday 10:00–16:00 stated, contradicting dedicated hours page; winter closure until third week of January, no exact 2027 reopening or final date."
+    },
+    {
+      "id": "published:2026-12-05:maltby",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "url": "https://www.maltbystreetmarket.co.uk/",
+      "publisher": "Maltby Street Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Home, lines 8–30",
+      "facts": "Reopens Saturday 9 January 2027; Saturday 10:30–17:00, Sunday 11:00–16:00; festive Fridays distinct; Arch 46, Ropewalk, Maltby Street SE1 3PA."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Seven Sisters Market",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Source identifies this named market.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "245–253 High Road, London N15 5BT",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Operator address agrees; London wording is geographic context.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://sevensisters.market/visit-us/",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Market classification is editorial, supported by operator description.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Acton Market",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:acton-hours"
+      ],
+      "rationale": "Source identifies this named market.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Mount, King Street, Acton, London W3 9NW",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:acton-hours"
+      ],
+      "rationale": "Operator address agrees; London wording is geographic context.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.actonmarket.co.uk/opening-times",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:acton-hours"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:acton-hours"
+      ],
+      "rationale": "Market classification is editorial, supported by operator description.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Maltby Street Market",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Source identifies this named market.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Arch 46, Ropewalk, Maltby Street, London SE1 3PA",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator address agrees; London wording is geographic context.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.maltbystreetmarket.co.uk/",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Market classification is editorial, supported by operator description.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Maltby Street Market",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Source identifies this named market.",
+      "dates": [
+        "2027-01-09"
+      ]
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Arch 46, Ropewalk, Maltby Street, London SE1 3PA",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator address agrees; London wording is geographic context.",
+      "dates": [
+        "2027-01-09"
+      ]
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.maltbystreetmarket.co.uk/",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event.",
+      "dates": [
+        "2027-01-09"
+      ]
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Market classification is editorial, supported by operator description.",
+      "dates": [
+        "2027-01-09"
+      ]
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Operator gives a seven-day standing schedule, not confirmed individual dates.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–20:00",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Ordinary Monday–Saturday opening hours; individual traders may vary.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "sevenSistersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:seven"
+      ],
+      "rationale": "Sunday and bank holiday general hours; exact holiday-date mapping separate.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:acton-hours",
+        "published:2026-12-05:acton-closures"
+      ],
+      "rationale": "Dedicated page lists Wednesday–Saturday; closure page omits Friday and differs in hours. Prefer dedicated page provisionally, not undisputed.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:30",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:acton-hours",
+        "published:2026-12-05:acton-closures"
+      ],
+      "rationale": "Dedicated page supports value but closure page differs.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "actonGeneralMarket",
+      "scope": "normal",
+      "field": "bounds",
+      "value": {
+        "from": "2027-01-27",
+        "until": "2027-12-18"
+      },
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:acton-closures"
+      ],
+      "rationale": "Winter break wording does not establish these exact bounds.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator describes usual weekend schedule; festive Fridays are separate.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:30–17:00 (approximate)",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator standing Saturday hours agree; conservative approximate label retained.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–16:00",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator standing Sunday hours agree.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "normal",
+      "field": "bounds",
+      "value": {
+        "from": "2027-01-09",
+        "until": null
+      },
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator explicitly announces reopening 9 January 2027; no closing date asserted.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates"
+    },
+    {
+      "productionId": "maltbyStreetMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:maltby"
+      ],
+      "rationale": "Operator explicitly announces reopening on this date.",
+      "dates": [
+        "2027-01-09"
+      ]
+    }
+  ]
+}
