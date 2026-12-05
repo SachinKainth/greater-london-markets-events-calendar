@@ -8,6 +8,7 @@ import {targetedReviewQueue,targetedQueueSummary} from "../scripts/evidence/rech
 const root=process.cwd(),db=readEvidenceDatabase(root);
 test("event-level priority queue recognises corroboration without discarding conflict leads",()=>{
  const rows=fieldProvenance(db,readAtomicReviews(root),readAttributionReviews(root)),queue=targetedReviewQueue(rows,recheckCoverage(db,rows,readRechecks(root))),s=targetedQueueSummary(queue);
+ console.log("NORMAL_SCOPE_DIAGNOSTIC "+JSON.stringify(queue.filter(r=>r.kind==="normal-rule").map(r=>({productionId:r.productionId,field:r.field,status:r.recheckStatus,scopeReviewId:r.scopeReviewId,reviewReasons:r.reviewReasons,decisionIds:r.decisionIds}))));
  expect(s.originalPrioritySlots).toBe(505);expect(s.originalPriorityEvents).toBe(67);
  expect(s.corroboratedProvenanceGapSlots+s.remainingPrioritySlots).toBe(s.originalPrioritySlots);
  expect(s.remainingByEvent.reduce((n,x)=>n+x.slots,0)).toBe(s.remainingPrioritySlots);
