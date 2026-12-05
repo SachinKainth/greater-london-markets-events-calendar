@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Source text inspected on stated consultation date. Separate normal patterns from confirmed dates and preserve conflicting values.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:chiswick",
+      "sourceId": "source:https://duckpondmarket.com/chiswick",
+      "url": "https://duckpondmarket.com/chiswick",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–104",
+      "facts": "Chiswick House & Gardens artisan food/craft market, first Sunday each month 10:00–16:00; free entry."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:richmond",
+      "sourceId": "source:https://duckpondmarket.com/richmond",
+      "url": "https://duckpondmarket.com/richmond",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–136,141–217",
+      "facts": "Richmond Duck Pond Market at Heron Square TW9 1EP, weekends. Listed December 2026 Saturday and Sunday events 10:30–16:00; no explicit 2027 holiday schedule on inspected page."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:aft",
+      "sourceId": "source:https://artisanfoodtrail.co.uk/events/locations/duck-pond-market-richmond/",
+      "url": "https://artisanfoodtrail.co.uk/events/locations/duck-pond-market-richmond/",
+      "publisher": "Artisan Food Trail",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "62–94",
+      "facts": "Third-party Richmond listings show Saturday 11:00–16:00 and Sunday 10:30–16:00, including Jan 2/3 and Jan 9/10 2027; postcode TW8 1EP differs from organiser. December 2026 weekend dates also listed that are absent from inspected organiser page."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:ruislip",
+      "sourceId": "source:https://duckpondmarket.com/ruislip",
+      "url": "https://duckpondmarket.com/ruislip",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–97,130–186",
+      "facts": "First and third Sundays monthly 10:00–15:00, Manor Farm, Great Barn HA4 7QL. December night markets are additional. No explicit January 2027 suspension stated."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:lloyd",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–29",
+      "facts": "Lloyd Park Market, Forest Road E17 4PP. Sat/Sun 10:00–16:00, Sunday hot food stalls only. Page updated 23 July 2026; no holiday schedule."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:victoria",
+      "sourceId": "source:https://victoriaparkmarket.com/",
+      "url": "https://victoriaparkmarket.com/",
+      "publisher": "Victoria Park Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–12",
+      "facts": "Sunday food market 10:00–16:00 on Nightwalk between Bonner and Gore gates, nearest postcode E2 9JW."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:venn",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/",
+      "url": "https://www.vennstreetmarket.co.uk/",
+      "publisher": "Venn Street Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Title,6–10",
+      "facts": "Homepage identifies Venn Street Market, Clapham Common SW4; advertised time 10:00–15:00; day not in retrieved text."
+    },
+    {
+      "id": "published:2026-12-05:duckpond-local-twelve:bid",
+      "sourceId": "source:https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "url": "https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "publisher": "This is Clapham BID",
+      "role": "BID",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–26,42",
+      "facts": "Local BID states Saturday food market, 10:00–16:00; links market's homepage which advertises 15:00 close."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "category",
+      "value": "makers-artisan",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Source supports this ordinary trading time."
+    },
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "name",
+      "value": "Duck Pond",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Source identifies this market; calendar title is a descriptive normalisation."
+    },
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+    },
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chiswick House & Gardens",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Source identifies equivalent location, with ordinary spelling and locality normalisation."
+    },
+    {
+      "productionId": "duckPond",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://duckpondmarket.com/chiswick",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:chiswick"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Source supports this ordinary trading time."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Lloyd Park Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Council calls this Lloyd Park Market but explicitly says Sunday is hot-food-only. The generic title fails to distinguish Sunday from Saturday produce stalls; propose scope qualification."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Forest Road, London E17 4PP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Source identifies equivalent location, with ordinary spelling and locality normalisation."
+    },
+    {
+      "productionId": "lloydParkMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:lloyd"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:30–16:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Operator December 2026 editions give 10:30–16:00 for both days; third-party January 2027 listings give 11:00 Saturday and 10:30 Sunday. Approximate published time retained pending 2027 operator-specific hours."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Richmond Duck Pond Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Source identifies this market; calendar title is a descriptive normalisation."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Heron Square, Richmond TW9 1EP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond",
+        "published:2026-12-05:duckpond-local-twelve:aft"
+      ],
+      "rationale": "Operator explicitly gives Heron Square TW9 1EP. Secondary directory's TW8 1EP conflicts; prefer direct operator's full address."
+    },
+    {
+      "productionId": "richmondDuckPondMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://duckpondmarket.com/richmond",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:richmond"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ],
+        "months": [
+          1
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Source supports this ordinary trading time."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Ruislip Duck Pond Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Source identifies this market; calendar title is a descriptive normalisation."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinals": [
+          1,
+          3
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Great Barn, Manor Farm, Ruislip HA4 7QL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Source identifies equivalent location, with ordinary spelling and locality normalisation."
+    },
+    {
+      "productionId": "ruislipDuckPondMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://duckpondmarket.com/ruislip",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:ruislip"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Direct market homepage gives 10:00–15:00, local BID 10:00–16:00. Prefer direct operator provisionally, but preserve conflicting close."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Venn Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Source identifies this market; calendar title is a descriptive normalisation."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Local BID explicitly says Saturdays; direct homepage only gives hours."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Venn Street, Clapham Common, London SW4",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn",
+        "published:2026-12-05:duckpond-local-twelve:bid"
+      ],
+      "rationale": "Source identifies equivalent location, with ordinary spelling and locality normalisation."
+    },
+    {
+      "productionId": "vennStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.vennstreetmarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:venn"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Market description supports the editorial category."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Source supports this ordinary trading time."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Victoria Park Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Source identifies this market; calendar title is a descriptive normalisation."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Current standing pattern supported; not confirmation of each 2027 opening."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Source identifies equivalent location, with ordinary spelling and locality normalisation."
+    },
+    {
+      "productionId": "victoriaParkMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://victoriaparkmarket.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:duckpond-local-twelve:victoria"
+      ],
+      "rationale": "Exact published visitor URL retrieved and identifies event."
+    }
+  ]
+}
