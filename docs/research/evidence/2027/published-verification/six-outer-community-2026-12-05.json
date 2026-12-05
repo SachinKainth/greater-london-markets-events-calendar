@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Retrieved source reviews of ordinary market patterns and closure exceptions.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:six-outer:hamParadeMarket",
+      "sourceId": "source:https://www.hamparademarket.org/find-us",
+      "url": "https://www.hamparademarket.org/find-us",
+      "publisher": "Ham Parade Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "25–29,63",
+      "facts": "First Saturday monthly, 10:00–14:00, Ham Parade KT2 5PU."
+    },
+    {
+      "id": "published:2026-12-05:six-outer:kewVillageMarket",
+      "sourceId": "source:https://kewvillagemarket.org/",
+      "url": "https://kewvillagemarket.org/",
+      "publisher": "Kew Village Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "1–18",
+      "facts": "First Sunday monthly 10:00–14:00; January excluded; village streets host food and craft traders."
+    },
+    {
+      "id": "published:2026-12-05:six-outer:royalArsenalProducersMarket",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "31–54",
+      "facts": "Artillery Square SE18 6ST; second and fourth Saturdays except December, 10:00–15:00."
+    },
+    {
+      "id": "published:2026-12-05:six-outer:kidbrookeVillageMarket",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "31–54",
+      "facts": "Fourth Sunday monthly except December, 10:00–15:00; Elford Close SE3 9FA."
+    },
+    {
+      "id": "published:2026-12-05:six-outer:westernInternationalSundayMarket",
+      "sourceId": "source:https://www.braymarkets.co.uk/western-international-sunday-market",
+      "url": "https://www.braymarkets.co.uk/western-international-sunday-market",
+      "publisher": "Bray Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–75",
+      "facts": "Sunday 08:30–15:00 at Hayes Road, Southall UB2 5XJ. Listed £65 is a stall fee, not visitor admission."
+    },
+    {
+      "id": "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket",
+      "sourceId": "source:https://growingcommunities.org/market",
+      "url": "https://growingcommunities.org/market",
+      "publisher": "Growing Communities",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–16,32–39,106–110",
+      "facts": "Saturday 10:00–14:30, St Paul's Church N16 7UY. Operator explicitly closes 2 January 2027 and announces reopening 9 January 2027; 26 December closure refers to 2026."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Ham Parade Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Ham Parade KT2 5PU",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hamparademarket.org/find-us",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "hamParadeMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          1
+        ],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-outer:hamParadeMarket"
+      ],
+      "rationale": "Retrieved location page does not establish January exclusion or exact holiday dates."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Kew Village Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Kew village, Richmond",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 1
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://kewvillagemarket.org/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kewVillageMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          1
+        ],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kewVillageMarket"
+      ],
+      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Royal Arsenal Producers Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Artillery Square, Woolwich",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinals": [
+          2,
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_riverside_farmers_market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "royalArsenalProducersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          12
+        ],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+      ],
+      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Kidbrooke Village Sunday Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Kidbrooke Village Centre, Elford Close, London SE3 9FA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 4
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "kidbrookeVillageMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [
+          12
+        ],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+      ],
+      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Western International Sunday Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Hayes Road, Southall UB2 5XJ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:30–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.braymarkets.co.uk/western-international-sunday-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "westernInternationalSundayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+      ],
+      "rationale": "Exact holiday exclusion list not established."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Market activity supports editorial category."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Stoke Newington Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St Paul's Church, Stoke Newington, London N16 7UY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Standing pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://growingcommunities.org/market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Retrieved source supports value with ordinary title/location normalisation."
+    },
+    {
+      "productionId": "stokeNewingtonFarmersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+      ],
+      "rationale": "Published list omits explicit 2 January 2027 closure; correct in separate production reconciliation."
+    }
+  ]
+}
