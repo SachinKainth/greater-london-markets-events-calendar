@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Nine unreviewed Baby Show claims selected from audit artifact 15941270479 and checked against directly retrieved organiser and venue pages.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:baby-show:excel",
+      "sourceId": "source:https://www.thebabyshow.co.uk/excel/visit/excel-faqs",
+      "url": "https://www.thebabyshow.co.uk/excel/visit/excel-faqs",
+      "publisher": "Clarion Events",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 8–29,35–37,52–54",
+      "facts": "Excel edition 5–7 March 2027; Friday and Sunday 09:30–17:00, Saturday 09:30–17:30. Also lists Olympia 22–24 October. Children aged 0–14 free with ticket; 2027 tickets not yet on sale."
+    },
+    {
+      "id": "published:2026-12-05:baby-show:olympia",
+      "sourceId": "source:https://www.thebabyshow.co.uk/olympia",
+      "url": "https://www.thebabyshow.co.uk/olympia",
+      "publisher": "Clarion Events",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 3–29,100–125,146–156,209–211",
+      "facts": "Olympia edition 22–24 October 2027; Friday and Sunday 09:30–17:00, Saturday 09:30–17:30. Postcode W14 8UX. Children aged 0–14 free with ticket. Tickets expected August 2027."
+    },
+    {
+      "id": "published:2026-12-05:baby-show:address",
+      "sourceId": "source:https://www.excel.london/contact-us",
+      "url": "https://www.excel.london/contact-us",
+      "publisher": "Excel London",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 66–75",
+      "facts": "Venue address includes One Western Gateway, Royal Victoria Dock, London E16 1XL."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Consumer exhibition and shopping event."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–17:00",
+      "dates": [
+        "2027-03-05",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–17:30",
+      "dates": [
+        "2027-03-06",
+        "2027-10-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "name",
+      "value": "The Baby Show London",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel",
+        "published:2026-12-05:baby-show:address"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Olympia London, Hammersmith Road, London W14 8UX",
+      "dates": [
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Organiser confirms venue and postcode but does not establish street wording."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.thebabyshow.co.uk/excel/visit/excel-faqs",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:excel"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    },
+    {
+      "productionId": "babyShowLondon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.thebabyshow.co.uk/olympia",
+      "dates": [
+        "2027-10-22",
+        "2027-10-23",
+        "2027-10-24"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:baby-show:olympia"
+      ],
+      "rationale": "Direct source text supports the published value for this scope."
+    }
+  ]
+}
