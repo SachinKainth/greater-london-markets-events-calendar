@@ -1,0 +1,418 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Four previously unreviewed explicit event identities selected directly from CI audit artifact 15938268465.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:audit-four:antiqueDollBearToy",
+      "sourceId": "source:https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "publisher": "London International Antique Doll, Bear & Toy Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–27,34–42,84–102",
+      "facts": "2027-10-10 at Kensington Town Hall, Hornton Street W8 7NX. General admission 10:30; early entry 08:30 or 09:30; closes 15:00. Event metadata starts 08:00, distinct from described visitor admission."
+    },
+    {
+      "id": "published:2026-12-05:audit-four:artistsAtHome",
+      "sourceId": "source:https://www.artistsathome.co.uk/p/124/the-event",
+      "url": "https://www.artistsathome.co.uk/p/124/the-event",
+      "publisher": "Artists At Home",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32,42–65",
+      "facts": "Open studios across Chiswick, Hammersmith and Shepherd's Bush; organiser map linked. 18 June 2027 18:00–21:00, 19 and 20 June 11:00–18:00."
+    },
+    {
+      "id": "published:2026-12-05:audit-four:barnesFair",
+      "sourceId": "source:https://www.barnes-ca.org/barnes-fair-stallholder-applications",
+      "url": "https://www.barnes-ca.org/barnes-fair-stallholder-applications",
+      "publisher": "Barnes Community Association",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "80–89,106–112,121",
+      "facts": "Organiser confirms Saturday 10 July 2027; annual community fair at Barnes Green with traders and entertainment. Current page is stallholder information, but includes public event description."
+    },
+    {
+      "id": "published:2026-12-05:audit-four:blackOnSquare",
+      "sourceId": "source:https://www.london.gov.uk/events/black-square-2027",
+      "url": "https://www.london.gov.uk/events/black-square-2027",
+      "publisher": "Greater London Authority",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–39",
+      "facts": "Saturday 4 September 2027, noon–18:00, Trafalgar Square Westminster WC2N 5DN; free cultural celebration with traders."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "name",
+      "value": "London International Antique Doll, Bear & Toy Fair",
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-10-10"
+      ],
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "antiqueDollBearToy",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:30–15:00 (general; early entry 08:30 or 09:30)",
+      "dates": [
+        "2027-10-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:antiqueDollBearToy"
+      ],
+      "rationale": "Visitor entry tiers and closing time explicitly established; metadata start is not general admission."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Artists At Home Open Studios",
+      "dates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Multiple studios across Chiswick, Hammersmith and Shepherd's Bush, London (see organiser map)",
+      "dates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.artistsathome.co.uk/p/124/the-event",
+      "dates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "dates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "artistsAtHome",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "18:00–21:00",
+      "dates": [
+        "2027-06-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:artistsAtHome"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "barnesFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Barnes Fair",
+      "dates": [
+        "2027-07-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:barnesFair"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "barnesFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Barnes Green, Barnes, London",
+      "dates": [
+        "2027-07-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:barnesFair"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "barnesFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-07-10"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:audit-four:barnesFair"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "barnesFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.barnes-ca.org/barnes-fair-stallholder-applications",
+      "dates": [
+        "2027-07-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:barnesFair"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "barnesFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-07-10"
+      ],
+      "dates": [
+        "2027-07-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:barnesFair"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Black On The Square",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Trafalgar Square, Westminster, London WC2N 5DN",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.london.gov.uk/events/black-square-2027",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-09-04"
+      ],
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    },
+    {
+      "productionId": "blackOnSquare",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–18:00",
+      "dates": [
+        "2027-09-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:audit-four:blackOnSquare"
+      ],
+      "rationale": "Direct organiser text corroborates published claim for the listed dates."
+    }
+  ]
+}
