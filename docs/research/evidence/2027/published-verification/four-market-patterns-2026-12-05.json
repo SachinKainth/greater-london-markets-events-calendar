@@ -1,0 +1,456 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Fresh primary source reviews of ordinary market patterns, not individual 2027 dates.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:four-patterns:barnesFarmers",
+      "sourceId": "source:https://barnesfarmersmarket.co.uk/about-us/",
+      "url": "https://barnesfarmersmarket.co.uk/about-us/",
+      "publisher": "Barnes Farmers Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–19",
+      "facts": "Saturday 08:30–14:00 at Essex House Surgery; food producers."
+    },
+    {
+      "id": "published:2026-12-05:four-patterns:brookGreenFarmers",
+      "sourceId": "source:https://www.brookgreenmarket.co.uk/",
+      "url": "https://www.brookgreenmarket.co.uk/",
+      "publisher": "Brook Green Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–28",
+      "facts": "Weekly Saturday market 09:30–15:00, Addison Primary School, Bolingbroke Road W14 0DT."
+    },
+    {
+      "id": "published:2026-12-05:four-patterns:bermondseyAntiqueMarket",
+      "sourceId": "source:https://bermondseyantiquemarket.co.uk/",
+      "url": "https://bermondseyantiquemarket.co.uk/",
+      "publisher": "Bermondsey Antique Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–16",
+      "facts": "Friday 06:00–14:00, 11 Bermondsey Square SE1 3UN."
+    },
+    {
+      "id": "published:2026-12-05:four-patterns:blueMarket",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–40,65",
+      "facts": "Council-managed market, Monday–Saturday 09:00–17:00, closed Sundays; exact published address. Page updated 29 September 2026."
+    },
+    {
+      "id": "published:2026-12-05:four-patterns:barnes-location",
+      "sourceId": "source:https://barnesfarmersmarket.co.uk/location/",
+      "url": "https://barnesfarmersmarket.co.uk/location/",
+      "publisher": "Barnes Farmers Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–13",
+      "facts": "Essex House Surgery, Station Road, Barnes, London SW13 0LW."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Source describes the market; category is editorial."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "name",
+      "value": "Barnes Farmers Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Essex House Surgery, Station Road, Barnes SW13 0LW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers",
+        "published:2026-12-05:four-patterns:barnes-location"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:30–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://barnesfarmersmarket.co.uk/about-us/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "barnesFarmers",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:barnesFarmers"
+      ],
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Source describes the market; category is editorial."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "name",
+      "value": "Brook Green Farmers Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Addison Primary School, Bolingbroke Road, London W14 0DT",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.brookgreenmarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "brookGreenFarmers",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:brookGreenFarmers"
+      ],
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Source describes the market; category is editorial."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Bermondsey Antique Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "11 Bermondsey Square, London SE1 3UN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "06:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://bermondseyantiquemarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "bermondseyAntiqueMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+      ],
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Source describes the market; category is editorial."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "The Blue Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "4 Market Place, Southwark Park Road, London SE16 3UQ",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Standing weekday pattern supported, not individual 2027 openings."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Inspected primary page supports published value."
+    },
+    {
+      "productionId": "blueMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:four-patterns:blueMarket"
+      ],
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+    }
+  ]
+}
