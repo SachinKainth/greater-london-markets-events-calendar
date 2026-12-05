@@ -1,0 +1,1207 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Directly consulted council schedules and England bank holiday table; preserve ordinary vs individual-date distinction.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:islington-eight",
+      "sourceId": "source:https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "url": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "publisher": "Islington Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Individual sections: 36–46, 47–58, 59–77, 78–98, 112–137, 153–163, 164–174, 175–192; index crawled today.",
+      "facts": "Archway Market, Sat 10:00–17:00, Navigator Square, Archway.\nCamden Passage in Angel; main market days Wed/Sat 08:00 to approximately 17:00. Other days may have stalls, subject to short-notice changes.\nChapel Market, Angel; Tue–Sat 09:00–18:00, Sun 08:30–16:00.\nExmouth Market, Clerkenwell; Mon–Fri 09:00–18:00.\nNag's Head indoor market, 22 Seven Sisters Road N7 6AG; Mon 08:00–20:30, Tue–Thu 08:00–21:30, Fri/Sat 08:00–22:30, Sun 08:00–20:00.\nStroud Green Market, Stroud Green Primary School; Sun 10:00–14:30.\nTuffnell Park Market (source spelling), Yerbury Primary School; Sat 10:00–14:30.\nWhitecross Street between Old Street and Fortune Street; Mon–Thu 11:00–14:00, Fri 09:00–18:00.\nNo specific 2027 holiday exclusions stated."
+    },
+    {
+      "id": "published:2026-12-05:hackney-eight:ridleyRoadMarket",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 29–44; index crawled today.",
+      "facts": "Ridley Road Market, Ridley Road E8 2NP; Mon–Sat 09:30–16:00. Closed on public/bank holidays except Good Friday."
+    },
+    {
+      "id": "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 29–58; index crawled today.",
+      "facts": "Hoxton Street Market, Hoxton Street N1; Sat 09:00–16:00. Closed on public/bank holidays except Good Friday."
+    },
+    {
+      "id": "published:2026-12-05:hackney-eight:chatsworthRoadMarket",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 29–54; index crawled today.",
+      "facts": "Chatsworth Road Market between Dunlace Road and Lockhurst Street, Lower Clapton E5 0LH; Sun 10:00–17:00. No holiday policy stated."
+    },
+    {
+      "id": "published:2026-12-05:hackney-eight:holidays",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "primary-government",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2027 England/Wales table, lines 69–79, substitute rule line 102; index crawled today.",
+      "facts": "2027 bank holidays: Jan 1, Mar 26, Mar 29, May 3, May 31, Aug 30, Dec 27 and Dec 28. Christmas Day and Boxing Day fall Sat/Sun; statutory substitute dates Monday/Tuesday."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Archway Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Navigator Square, Archway, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "archwayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–17:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Main market days open from 08:00 to approximately 17:00; approximate qualification preserved."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Camden Passage Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Wed/Sat are explicitly the main market days; Thu/Fri/Sun stalls may operate unpredictably, not assumed as standing dates."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Camden Passage, Angel, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "camdenPassageMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:30–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Chapel Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chapel Market, Angel, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "chapelMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Exmouth Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Exmouth Market, Clerkenwell, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "exmouthMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–20:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council's Sunday hours match the ordinary timetable."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–20:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council's Monday hours match the ordinary timetable."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–21:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council's Tuesday–Thursday hours match the ordinary timetable."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–22:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council's Friday–Saturday hours match the ordinary timetable."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Nag's Head Indoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "22 Seven Sisters Road, London N7 6AG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "nagsHeadIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Stroud Green Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Stroud Green Primary School, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "stroudGreenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Tufnell Park Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Yerbury Primary School, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "tufnellParkMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council Friday hours match actual rule's Friday slot."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council Monday–Thursday hours match actual rule's Monday–Thursday slots."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Whitecross Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Whitecross Street between Old Street and Fortune Street, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "whitecrossStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.islington.gov.uk/business/markets/market-information-for-customers",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:islington-eight"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Chatsworth Road Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Chatsworth Road between Dunlace Road and Lockhurst Street, London E5 0LH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "chatsworthRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/chatsworth-road-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
+        "published:2026-12-05:hackney-eight:holidays"
+      ],
+      "rationale": "Council closes public/bank holidays except Good Friday. All 2027 statutory bank holidays fall outside Saturday rule. Dec 25 is Saturday but actual-day closure not expressly confirmed (substitute holiday Dec 27); all other exclusions redundant for this rule. Retain exact full list as outstanding."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Hoxton Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Hoxton Street, London N1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "hoxtonStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:hoxtonStreetMarket"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Council describes a market; project category is editorial."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket",
+        "published:2026-12-05:hackney-eight:holidays"
+      ],
+      "rationale": "Council closes public/bank holidays except Good Friday; GOV.UK confirms Jan 1, Mar 29, May 3/31, Aug 30, Dec 27/28. Good Friday remains open. Exact Dec 25/26 calendar-day closures not expressly confirmed; Dec 26 is outside normal rule. Retain exact full exclusion list as outstanding."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:30–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Inspected council timetable supports this ordinary opening time; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Ridley Road Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Council heading identifies the market; harmless spelling or Sunday descriptor normalisation retained."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Council identifies the ordinary trading weekdays; not confirmation of individual 2027 dates."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Ridley Road, London E8 2NP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Council names the same venue/street and location; London wording is geographic context."
+    },
+    {
+      "productionId": "ridleyRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:hackney-eight:ridleyRoadMarket"
+      ],
+      "rationale": "Exact published council URL retrieved and identifies the market."
+    }
+  ]
+}
