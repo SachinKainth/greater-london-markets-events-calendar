@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Five retrieved sources and one blocked attempt; verify ordinary patterns, retain conflicts.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:mixed:rathbone-council",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "95–99",
+      "facts": "Names Rathbone Market near Barking Road in Canning Town and links to its private operator."
+    },
+    {
+      "id": "published:2026-12-05:mixed:rathbone-operator",
+      "sourceId": "source:https://tudormarkets.com/markets/rathbone/",
+      "url": "https://tudormarkets.com/markets/rathbone/",
+      "publisher": "Tudor Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–18,42–55",
+      "facts": "Trading Tue, Thu, Fri and Sat 09:00–17:00; location off Barking Road in Canning Town E16 1EH."
+    },
+    {
+      "id": "published:2026-12-05:mixed:calthorpe",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "url": "https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "publisher": "Calthorpe Community Garden via Eventbrite",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "120–139,158–164",
+      "facts": "Organiser lists flea market third Sunday monthly 10:00–14:00 at Calthorpe Community Garden, 258–274 Grays Inn Road WC1X 8LH; £15 is seller pitch charge."
+    },
+    {
+      "id": "published:2026-12-05:mixed:elephant",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "35–86",
+      "facts": "Description states Saturday year-round 10:00–16:00 at Liverpool Grove SE17; dated calendar entries instead show 09:55–15:55, including 2 January 2027."
+    },
+    {
+      "id": "published:2026-12-05:mixed:portobello",
+      "sourceId": "source:https://kensingtonandchelsea.london/events/portobello-road-market",
+      "url": "https://kensingtonandchelsea.london/events/portobello-road-market",
+      "publisher": "Kensington and Chelsea local guide",
+      "role": "secondary-guide",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–28",
+      "facts": "Full street market Fri and Sat; usual trader hours 08:30–18:00, broader market hours 08:00–19:00; Portobello and Golborne Roads, Notting Hill."
+    },
+    {
+      "id": "published:2026-12-05:mixed:hackney-blocked",
+      "sourceId": "source:https://hackneybridge.org/em_event/weekend-flea-market/",
+      "url": "https://hackneybridge.org/em_event/weekend-flea-market/",
+      "publisher": "Hackney Bridge",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "access-blocked",
+      "locator": "Access challenge",
+      "facts": "Page returned verification challenge; no event facts retrieved."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Rathbone Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Barking Road, Canning Town, London E16 1EH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Standing pattern only; not individually confirmed dates."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/9",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Editorial category consistent with market activity."
+    },
+    {
+      "productionId": "rathboneMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:mixed:rathbone-council",
+        "published:2026-12-05:mixed:rathbone-operator"
+      ],
+      "rationale": "Exact holiday exclusions not established."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Calthorpe's Flea Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Calthorpe Community Garden, 258–274 Gray's Inn Road, London WC1X 8LH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ],
+        "ordinal": 3
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Standing pattern only; not individually confirmed dates."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Editorial category consistent with market activity."
+    },
+    {
+      "productionId": "calthorpeFleaMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:mixed:calthorpe"
+      ],
+      "rationale": "Exact holiday exclusions not established."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Elephant Passage Latin American Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Liverpool Grove, Walworth, London SE17",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Liverpool Grove SE17 supported, Walworth locality not explicitly stated in retrieved text."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Council description and dated entries differ by five minutes."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Standing pattern only; not individually confirmed dates."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Editorial category consistent with market activity."
+    },
+    {
+      "productionId": "elephantPassageLatinAmericanMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:mixed:elephant"
+      ],
+      "rationale": "Exact holiday exclusions not established."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Portobello Road Market — full street market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Portobello Road and Golborne Road, Notting Hill, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:30–18:00 (approximate)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Standing pattern only; not individually confirmed dates."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://kensingtonandchelsea.london/events/portobello-road-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Retrieved text corroborates value, allowing ordinary title/address normalisation."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Editorial category consistent with market activity."
+    },
+    {
+      "productionId": "portobelloRoadMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:mixed:portobello"
+      ],
+      "rationale": "Exact holiday exclusions not established."
+    }
+  ]
+}
