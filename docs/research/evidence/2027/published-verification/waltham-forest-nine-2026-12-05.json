@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct council and operator inspections; actual holiday scope and conflicts retained.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:street",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–33; index crawled yesterday",
+      "facts": "Walthamstow High Street E17 7JX. Tue–Fri 08:00–17:00; Sat 08:00–17:30; Mon/Sun closed. Page updated 17 November 2026."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:sunday",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–28; index crawled today",
+      "facts": "Walthamstow Sunday Social Market on High Street E17 7JY every Sunday 10:00–16:00. Updated 25 September 2026."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:wood",
+      "sourceId": "source:https://woodstreetindoormarket.co.uk/visit.html",
+      "url": "https://woodstreetindoormarket.co.uk/visit.html",
+      "publisher": "Wood Street Indoor Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–49; index crawled today",
+      "facts": "98 and 102 Wood Street, Walthamstow E17 3HX. Tue–Sat 10:00–17:30; Mon/Sun closed. Special closure list Thu Dec 24, Fri Dec 25, Sat Dec 26, Thu Dec 31, Fri Jan 1 aligns with 2026/27 holiday season, not Dec 2027. Individual shops vary."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:social",
+      "sourceId": "source:https://walthamstowsundaysocial.com/",
+      "url": "https://walthamstowsundaysocial.com/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "160–211; index crawled today",
+      "facts": "Visitor homepage: Walthamstow Saturday Social Food Market every Saturday at Town Square 11:00–17:00. Chingford Saturday Market on Station Road E4, second Saturday monthly 09:00–17:00."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:trader",
+      "sourceId": "source:https://walthamstowsundaysocial.com/become-a-trader/",
+      "url": "https://walthamstowsundaysocial.com/become-a-trader/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator-trader-information",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "71–103; index crawled today",
+      "facts": "Trader trading hours: Walthamstow Saturday Social 11:00–18:00 Town Square every Saturday, conflicting with visitor homepage close; Chingford second Saturday monthly 09:00–17:00."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:sat-trader",
+      "sourceId": "source:https://walthamstowsundaysocial.com/saturday-town-square-market/",
+      "url": "https://walthamstowsundaysocial.com/saturday-town-square-market/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator-trader-information",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "64–68; index crawled today",
+      "facts": "Saturday Town Square Market trader information states weekly 11:00–18:00."
+    },
+    {
+      "id": "published:2026-12-05:waltham-forest-nine:chingford",
+      "sourceId": "source:https://www.walthamforest.gov.uk/regeneration-and-growth/regeneration-projects-and-developments/regeneration-north-chingford/about-north-chingford",
+      "url": "https://www.walthamforest.gov.uk/regeneration-and-growth/regeneration-projects-and-developments/regeneration-north-chingford/about-north-chingford",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–25; index crawled last month",
+      "facts": "Council calls it North Chingford Village Market; Station Road E4, second Saturday monthly; names Social Street Markets and Ace Events as contacts. Last updated 4 June 2026."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "North Chingford Village Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinal": 2
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Station Road, Chingford, London E4",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:chingford"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "chingfordSaturdayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://walthamstowsundaysocial.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Council Tue–Fri hours match actual weekday map."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–17:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Council Saturday hours match actual Saturday slot."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Walthamstow Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "High Street, London E17 7JX",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "walthamstowMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:street"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "Public homepage states 11:00–17:00, trader pages state 11:00–18:00. Public scope provisionally preferred but exact visitor close remains unresolved."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "name",
+      "value": "Walthamstow Saturday Social Food Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Walthamstow Town Square, London E17",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social",
+        "published:2026-12-05:waltham-forest-nine:trader",
+        "published:2026-12-05:waltham-forest-nine:sat-trader"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "walthamstowSaturdaySocial",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://walthamstowsundaysocial.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:social"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Walthamstow Sunday Social Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "High Street, London E17 7JY",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "walthamstowSundaySocialMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/walthamstow-sunday-social-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:sunday"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Market classification supported by source description; editorial taxonomy."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Operator or council states these normal public hours."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Wood Street Indoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Responsible authority or operator identifies named market."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Ordinary weekday and monthly pattern supported; not a dated confirmation."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "98 and 102 Wood Street, Walthamstow E17 3HX",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Inspected source identifies matching address/locality."
+    },
+    {
+      "productionId": "woodStreetIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://woodstreetindoormarket.co.uk/visit.html",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:waltham-forest-nine:wood"
+      ],
+      "rationale": "Exact published visitor link retrieved and identifies this market."
+    }
+  ]
+}
