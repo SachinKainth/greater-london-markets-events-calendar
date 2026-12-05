@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "year": 2027,
-  "purpose": "40 exact unreviewed claims from locally opened outstanding-claims.csv in CI artifact 15953387930; 11 readable source pages consulted 5 December 2026. Hampton Court postal and administrative geography require further reconciliation.",
+  "purpose": "40 exact unreviewed claims from locally opened outstanding-claims.csv in CI artifact 15953387930; 11 readable source pages consulted 5 December 2026. Hampton Court postal and administrative geography require further reconciliation. Follow-up source recheck resolves Hampton Court administrative geography using statutory Historic England entry 1002009.",
   "observations": [
     {
       "id": "published:2026-12-05:wedding-cultural-wellbeing:nmm",
@@ -145,6 +145,19 @@
       "outcome": "retrieved-page-text",
       "locator": "93–98",
       "facts": "Venue address Alexandra Palace, Alexandra Palace Way, London N22 7AY."
+    },
+    {
+      "id": "published:2026-12-05:wedding-cultural-wellbeing:hampton-boundary",
+      "sourceId": "source:https://historicengland.org.uk/listing/the-list/list-entry/1002009",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1002009",
+      "publisher": "Historic England",
+      "role": "secondary-source",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "156–174",
+      "facts": "Statutory scheduled monument register, entry 1002009, identifies the palace and gardens in the Greater London Authority area and London Borough of Richmond upon Thames. This administrative location is compatible with the Surrey postal address."
     }
   ],
   "checks": [
@@ -656,12 +669,13 @@
         "2027-08-29",
         "2027-08-30"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:wedding-cultural-wellbeing:hampton",
-        "published:2026-12-05:wedding-cultural-wellbeing:hampton-address"
+        "published:2026-12-05:wedding-cultural-wellbeing:hampton-address",
+        "published:2026-12-05:wedding-cultural-wellbeing:hampton-boundary"
       ],
-      "rationale": "Palace and East Molesey locality are established; council gives Surrey postal address, while the published display says Greater London. Administrative boundary and postal wording should be reconciled before marking full displayed value supported."
+      "rationale": "Historic England statutory register confirms Greater London and Richmond upon Thames administrative location; the organiser identifies the palace and Richmond Council establishes East Molesey postal locality. Surrey postal wording does not contradict the administrative geography."
     },
     {
       "productionId": "hamptonCourtFoodFestival",
