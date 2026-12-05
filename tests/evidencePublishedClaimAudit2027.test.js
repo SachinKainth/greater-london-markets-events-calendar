@@ -20,10 +20,25 @@ test("live rendered values and dates are enumerated, not inferred from the froze
  console.log("PUBLISHED_VERIFICATION_CHECKPOINT "+JSON.stringify(report.summary));
  for(const r of report.outstanding)console.log("PUBLISHED_VERIFICATION_SLOT "+JSON.stringify({productionId:r.productionId,scope:r.scope,field:r.field,value:r.value,status:r.status,dates:r.scope==="explicit"?r.dates:undefined}));
 });
-test("reject stale values, wrong date scope, duplicate reviews and unsuccessful retrieval as support",()=>{
- const mutate=fn=>{const copy=JSON.parse(JSON.stringify(batches));fn(copy);return copy;};
- expect(()=>auditPublishedClaims(inventory,mutate(b=>b[0].checks[0].value="Changed name"))).toThrow("stale");
- expect(()=>auditPublishedClaims(inventory,mutate(b=>b[0].checks.find(c=>c.scope==="explicit").dates=[]))).toThrow("Explicit scope mismatch");
- expect(()=>auditPublishedClaims(inventory,mutate(b=>b[0].checks.push(b[0].checks[0])))).toThrow("Invalid or stale");
- expect(()=>auditPublishedClaims(inventory,mutate(b=>b[0].observations[0].outcome="blocked"))).toThrow("Unretrieved source");
+test.each([false,true])("reject stale values, wrong date scope, duplicate reviews and unsuccessful retrieval as support (reverse batches: %s)",reverse=>{
+ const mutate=fn=>{
+  const copy=JSON.parse(JSON.stringify(batches));
+  if(reverse)copy.reverse();
+  fn(copy);
+  return copy;
+ };
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{
+  b.flatMap(batch=>batch.checks).find(c=>c.field==="name").value="Changed name";
+ }))).toThrow("stale");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{
+  b.flatMap(batch=>batch.checks).find(c=>c.scope==="explicit").dates=[];
+ }))).toThrow("Explicit scope mismatch");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{
+  const batch=b.find(x=>x.checks.length);
+  batch.checks.push(batch.checks[0]);
+ }))).toThrow("Invalid or stale");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{
+  const id=b.flatMap(batch=>batch.checks).find(c=>c.status==="supported").observationIds[0];
+  b.flatMap(batch=>batch.observations).find(o=>o.id===id).outcome="blocked";
+ }))).toThrow("Unretrieved source");
 });
