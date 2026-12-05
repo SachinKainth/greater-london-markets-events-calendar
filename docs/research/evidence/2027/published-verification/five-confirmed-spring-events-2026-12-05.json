@@ -1,0 +1,671 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Five unreviewed explicit event identities from CI artifact 15941270479; six directly retrieved organiser sources.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:spring-five:cada",
+      "sourceId": "source:https://www.cotswolds-antiques-art.com/cada-fairs",
+      "url": "https://www.cotswolds-antiques-art.com/cada-fairs",
+      "publisher": "Cotswold Art & Antiques Dealers' Association",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "39–65,88",
+      "facts": "2027 fair at Chelsea Old Town Hall, King's Road SW3 5EE, March 18–21. Thursday noon to 20:00, Friday and Saturday 11:00–18:00, Sunday 11:00–17:00. Admission £10 valid all four days."
+    },
+    {
+      "id": "published:2026-12-05:spring-five:ceramic",
+      "sourceId": "source:https://www.ceramicartlondon.com/visitor-information/",
+      "url": "https://www.ceramicartlondon.com/visitor-information/",
+      "publisher": "Craft Potters Association",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–45",
+      "facts": "Olympia West Hall, 12 Blythe Road W14 8UX. May 6 private view 18:00–21:00, May 7–8 10:00–18:00, May 9 10:00–17:00. Entry slots 10:00 or 13:00; limited private view tickets."
+    },
+    {
+      "id": "published:2026-12-05:spring-five:ceramic-year",
+      "sourceId": "source:https://www.ceramicartlondon.com/",
+      "url": "https://www.ceramicartlondon.com/",
+      "publisher": "Craft Potters Association",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "18–33",
+      "facts": "Main body explicitly announces Ceramic Art London 6–9 May 2027 at Olympia West Hall; HTML title still mentions 2026. Contemporary ceramic art showcase and sale."
+    },
+    {
+      "id": "published:2026-12-05:spring-five:classic",
+      "sourceId": "source:https://www.classiccarbootsale.co.uk/about/",
+      "url": "https://www.classiccarbootsale.co.uk/about/",
+      "publisher": "Classic Car Boot Sale",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "23–36",
+      "facts": "Organiser explicitly announces King's Cross London edition on 24 and 25 April 2027, with vintage goods, food and vehicles."
+    },
+    {
+      "id": "published:2026-12-05:spring-five:eid",
+      "sourceId": "source:https://www.london.gov.uk/events/eid",
+      "url": "https://www.london.gov.uk/events/eid",
+      "publisher": "Greater London Authority",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–38",
+      "facts": "Eid on the Square, 22 May 2027 noon to 18:00, Trafalgar Square, Westminster WC2N 5DN. Free cultural festival with stalls."
+    },
+    {
+      "id": "published:2026-12-05:spring-five:firsts",
+      "sourceId": "source:https://www.firstslondon.com/about/general-information",
+      "url": "https://www.firstslondon.com/about/general-information",
+      "publisher": "Antiquarian Booksellers' Association",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–31",
+      "facts": "Firsts rare book fair at Saatchi Gallery in Chelsea, 20–23 May 2027. Ticketed preview Thursday 17:00–21:00; Friday 11:00–20:00; Saturday 11:00–18:00; Sunday 11:00–17:00. Sunday free, other days ticketed."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "CADA Art & Antiques Fair",
+      "dates": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "dates": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.cotswolds-antiques-art.com/cada-fairs",
+      "dates": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "dates": [
+        "2027-03-18",
+        "2027-03-19",
+        "2027-03-20",
+        "2027-03-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-03-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-03-19",
+        "2027-03-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "cadaFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–20:00",
+      "dates": [
+        "2027-03-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:cada"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "category",
+      "value": "makers-artisan",
+      "dates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Ceramic Art London",
+      "dates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Olympia West Hall, 12 Blythe Road, London W14 8UX",
+      "dates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.ceramicartlondon.com/visitor-information/",
+      "dates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "dates": [
+        "2027-05-06",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00 (timed entry)",
+      "dates": [
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–18:00 (timed entry)",
+      "dates": [
+        "2027-05-07",
+        "2027-05-08"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "ceramicArtLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "18:00–21:00 (limited private-view tickets)",
+      "dates": [
+        "2027-05-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:ceramic",
+        "published:2026-12-05:spring-five:ceramic-year"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "classicCarBootKingsCross",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spring-five:classic"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "classicCarBootKingsCross",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Classic Car Boot Sale — King's Cross",
+      "dates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:classic"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "classicCarBootKingsCross",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "King's Cross, London",
+      "dates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:classic"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "classicCarBootKingsCross",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.classiccarbootsale.co.uk/about/",
+      "dates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:classic"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "classicCarBootKingsCross",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "dates": [
+        "2027-04-24",
+        "2027-04-25"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:classic"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Eid on the Square",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Trafalgar Square, Westminster, London WC2N 5DN",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.london.gov.uk/events/eid",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-22"
+      ],
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "eidSquare",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–18:00",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:eid"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Editorial category based on described activities."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Firsts: London's Rare Book Fair",
+      "dates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Saatchi Gallery, Chelsea, London",
+      "dates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.firstslondon.com/about/general-information",
+      "dates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "dates": [
+        "2027-05-20",
+        "2027-05-21",
+        "2027-05-22",
+        "2027-05-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-05-23"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-05-22"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–20:00",
+      "dates": [
+        "2027-05-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    },
+    {
+      "productionId": "firstsLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "17:00–21:00 (ticketed preview)",
+      "dates": [
+        "2027-05-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spring-five:firsts"
+      ],
+      "rationale": "Direct organiser text corroborates the exact edition claim; ordinary display-name/address normalisation retained."
+    }
+  ]
+}
