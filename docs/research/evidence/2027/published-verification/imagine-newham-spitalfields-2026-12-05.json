@@ -1,0 +1,789 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Review 30 exact unreviewed claims from locally opened outstanding-claims.csv in main audit artifact 15956853112. Five official pages directly consulted on 5 December 2026. Distinguish individual family trail duration from opening window, chalkboard final-day exception and swap drop-off versus swapping times. No hours inferred for Spitalfields.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:imagine-newham-spitalfields:story",
+      "sourceId": "source:https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "publisher": "Southbank Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–79,100–113,137–172",
+      "facts": "Imagine pop-up reading space 10–12 February 2027, 11:00, approximately four hours; free admission. Sunley Pavilion in Royal Festival Hall; venue address Belvedere Road, London SE1 8XX."
+    },
+    {
+      "id": "published:2026-12-05:imagine-newham-spitalfields:chalk",
+      "sourceId": "source:https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/",
+      "publisher": "Southbank Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–90,98–115,138–162",
+      "facts": "Imagine participatory drawing installation in Queen Elizabeth Hall Foyer, 12–20 February 2027, from 10:30, approximately five and a half hours; explicitly closes at 15:00 on 20 February. Free admission. Southbank Centre, Belvedere Road, SE1 8XX."
+    },
+    {
+      "id": "published:2026-12-05:imagine-newham-spitalfields:trail",
+      "sourceId": "source:https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/",
+      "publisher": "Southbank Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "65–91,108–126,149–177",
+      "facts": "Imagine interactive art trail across site, 13–19 February 2027 from 10:30, advertised approximate run time five and a half hours. Individual trail takes approximately 30 minutes; free drop-in. Visitor section identifies Riverside Terrace and Belvedere Road address SE1 8XX."
+    },
+    {
+      "id": "published:2026-12-05:imagine-newham-spitalfields:swap",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+      "publisher": "LOANHOOD EVENTS (organiser listing on Eventbrite)",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "103–137",
+      "facts": "Newham clothes swap with East London Waste Authority and Newham Council, 13 March 2027 11:30–15:30 at East Ham Library, 328 Barking Road E6 2RT. Drop-off starts 11:30 and ends 15:00; swapping starts noon and ends 15:30."
+    },
+    {
+      "id": "published:2026-12-05:imagine-newham-spitalfields:arts",
+      "sourceId": "source:https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "publisher": "Spitalfields Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "40–73",
+      "facts": "Market Street arts market explicitly lists 2027 weekends: 5–7 March, 2–4 April, 7–9 May, 4–6 June, 2–4 July, 6–8 August, 3–5 September, 1–3 October, 5–7 November, 3–5 December. Visitors buy art directly from artists. Older 2026 dates separately listed; no daily hours specified."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "category",
+      "value": "pop-ups",
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Editorial classification based on the described activities."
+    },
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Imagine — Little Readers’ Story Nook",
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Sunley Pavilion, Royal Festival Hall, Southbank Centre, Belvedere Road, London SE1 8XX",
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankStoryNook",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "From 11:00 (approx. 4 hours)",
+      "dates": [
+        "2027-02-10",
+        "2027-02-11",
+        "2027-02-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:story"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "Editorial classification based on the described activities."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Imagine — Giant Chalkboard",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Queen Elizabeth Hall Foyer, Southbank Centre, Belvedere Road, London SE1 8XX",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.southbankcentre.co.uk/whats-on/giant-chalkboard/",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19",
+        "2027-02-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "Editorial classification based on the described activities."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Imagine — The Many: Family Trail",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Southbank Centre sitewide, Riverside Terrace, Belvedere Road, London SE1 8XX",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.southbankcentre.co.uk/whats-on/the-many-family-trail/",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankFamilyTrail",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "From 10:30 (approx. 5 hours 30 minutes)",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:trail"
+      ],
+      "rationale": "The advertised availability window is distinct from the approximately 30-minute individual trail."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "category",
+      "value": "pop-ups",
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Editorial classification based on the described activities."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-13"
+      ],
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "name",
+      "value": "LOANHOOD Newham Clothes Swap",
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "East Ham Library, 328 Barking Road, London E6 2RT",
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "loanhoodNewhamClothesSwap",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:30–15:30 (drop-off from 11:30; swap from 12:00)",
+      "dates": [
+        "2027-03-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:swap"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:arts"
+      ],
+      "rationale": "Editorial classification based on the described activities."
+    },
+    {
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:arts"
+      ],
+      "rationale": "Each of the ten three-day weekends is explicitly listed under 2027."
+    },
+    {
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Spitalfields Arts Market",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:arts"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Market Street, Spitalfields, London E1",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:arts"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "spitalfieldsArtsMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "dates": [
+        "2027-03-05",
+        "2027-03-06",
+        "2027-03-07",
+        "2027-04-02",
+        "2027-04-03",
+        "2027-04-04",
+        "2027-05-07",
+        "2027-05-08",
+        "2027-05-09",
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06",
+        "2027-07-02",
+        "2027-07-03",
+        "2027-07-04",
+        "2027-08-06",
+        "2027-08-07",
+        "2027-08-08",
+        "2027-09-03",
+        "2027-09-04",
+        "2027-09-05",
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03",
+        "2027-11-05",
+        "2027-11-06",
+        "2027-11-07",
+        "2027-12-03",
+        "2027-12-04",
+        "2027-12-05"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:arts"
+      ],
+      "rationale": "Retrieved official listing corroborates the displayed claim, allowing ordinary title and address normalisation."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "From 10:30 (approx. 5 hours 30 minutes)",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-14",
+        "2027-02-15",
+        "2027-02-16",
+        "2027-02-17",
+        "2027-02-18",
+        "2027-02-19"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "The venue explicitly states the usual approximate duration and the 20 February closing exception."
+    },
+    {
+      "productionId": "imagineSouthbankChalkboard",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:30–15:00",
+      "dates": [
+        "2027-02-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:imagine-newham-spitalfields:chalk"
+      ],
+      "rationale": "The venue explicitly states the usual approximate duration and the 20 February closing exception."
+    }
+  ]
+}
