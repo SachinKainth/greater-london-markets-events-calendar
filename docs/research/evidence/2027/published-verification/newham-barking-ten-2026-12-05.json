@@ -1,0 +1,614 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct market source checks; preserve conflict, failed retrieval and holiday uncertainty.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:newham-barking-ten:queens",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/3",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/3",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "87–118",
+      "facts": "Queen's Market, Green Street Upton Park E13 9BA; Tue/Thu/Fri/Sat 09:00–18:00; general retail and produce."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:sunday",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "78–114",
+      "facts": "Queen's Sunday Market, same Green Street address E13 9BA; Sunday 10:00–16:00; casual traders, second-hand and new goods."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:indoor",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "78–109",
+      "facts": "Stratford Indoor Market, Stratford Shopping Centre, Broadway E15 1NG; Mon–Sat 09:00–18:00, Sun 10:00–16:00."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:outdoor",
+      "sourceId": "source:https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "78–116",
+      "facts": "Stratford Outdoor Market, The Broadway Stratford E15 1NG; Tue–Sat plus casual Sunday market; general hours 09:00–18:00."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:redbridge",
+      "sourceId": "source:https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "url": "https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "publisher": "Discover Redbridge / Redbridge Council",
+      "role": "council-directory",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–21",
+      "facts": "Barking Market, East Street Barking IG11 8EU. Lists Monday through Saturday 09:00–17:00, including Wednesday by implication."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:nmtf",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "url": "https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "publisher": "National Market Traders Federation",
+      "role": "trade-directory",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–35",
+      "facts": "Barking Outdoor Market lists Mon/Tue/Thu/Fri/Sat; names Barking and Dagenham Council as operator. Wednesday not listed; disagrees with Redbridge directory."
+    },
+    {
+      "id": "published:2026-12-05:newham-barking-ten:operator-failed",
+      "sourceId": "source:https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market",
+      "url": "https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market",
+      "publisher": "Barking and Dagenham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval of URL linked by NMTF",
+      "facts": "No page content retrieved."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Barking Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf",
+        "published:2026-12-05:newham-barking-ten:operator-failed"
+      ],
+      "rationale": "NMTF lists the exact published five days but Discover Redbridge says Mon–Sat, implying Wednesday. Operator URL inaccessible. Preserve conflict and resolve with direct operator confirmation."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "East Street, Barking, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge",
+        "published:2026-12-05:newham-barking-ten:nmtf"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "barkingMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.redbridge.gov.uk/discover/directory/barking-market/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:redbridge"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Queen's Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Green Street, Upton Park E13 9BA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "queensMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/3",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:queens"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Queen's Sunday Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Green Street, Upton Park E13 9BA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "queensSundayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/4",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:sunday"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Council confirms Mon–Sat 09:00–18:00; matches weekday map."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Council confirms Sun 10:00–16:00; matches Sunday slot."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Stratford Indoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Stratford Shopping Centre, Broadway, London E15 1NG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "stratfordIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:indoor"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Stratford Outdoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "The Broadway, Stratford, London E15 1NG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "stratfordOutdoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/7",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:newham-barking-ten:outdoor"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    }
+  ]
+}
