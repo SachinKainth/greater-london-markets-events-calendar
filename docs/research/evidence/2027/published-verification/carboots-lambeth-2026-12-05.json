@@ -1,0 +1,695 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct operator evidence for six market identities; preserve admission timing and combined venue ambiguities.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:carboots-lambeth:princessMayCarBoot",
+      "sourceId": "source:https://www.londoncarboot.com/shopping/princess-may-school/",
+      "url": "https://www.londoncarboot.com/shopping/princess-may-school/",
+      "publisher": "The London Car Boot Co",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–20,27–29",
+      "facts": "School in Stoke Newington N16 8DF; weekend trading; early buyer entry 07:30, standard entry 09:00, close 14:00."
+    },
+    {
+      "id": "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot",
+      "sourceId": "source:https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "publisher": "The London Car Boot Co",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–25,36",
+      "facts": "Saturday at St Augustine's School NW6 5SN; early entry 07:30, standard entry 10:30, close 14:00."
+    },
+    {
+      "id": "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/",
+      "url": "https://www.crystalpalaceboot.co.uk/",
+      "publisher": "Crystal Palace Boot",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "15–18,43–45,63–74",
+      "facts": "Wednesday only, coach park off Anerley Hill SE19 2GA; general page states 07:00–12:00 including seller setup; buyer-specific opening not established by this page."
+    },
+    {
+      "id": "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "url": "https://www.capitalcarboot.com/",
+      "publisher": "Capital Carboot",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–15,32–44,88–101",
+      "facts": "Sunday throughout year subject to holiday exceptions; also first two Saturdays monthly. Prebooked buyer entry 10:00, walk-up 10:15, close 14:30. Pimlico Academy address matches."
+    },
+    {
+      "id": "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "url": "https://brixtonvillage.com/visit/",
+      "publisher": "Brixton Village",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32–56",
+      "facts": "Brixton Village at published address; Monday 08:00–18:00, other days 08:00–midnight; individual shops vary. Page does not separately establish Market Row scope."
+    },
+    {
+      "id": "published:2026-12-05:carboots-lambeth:lowerMarshMarket",
+      "sourceId": "source:https://www.lowermarshmarket.com/visit",
+      "url": "https://www.lowermarshmarket.com/visit",
+      "publisher": "Lower Marsh Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "19–27,53–72,85–106",
+      "facts": "Weekdays 11:00–15:00; weekends shut; address matches. Undated festive notice says closed from 25 December until 4 January; exact year not printed."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "name",
+      "value": "Princess May School Car Boot",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Princess May School, Stoke Newington, London N16 8DF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.londoncarboot.com/shopping/princess-may-school/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Exact 2027 exclusion list is not established."
+    },
+    {
+      "productionId": "princessMayCarBoot",
+      "scope": "normal",
+      "field": "hours",
+      "value": "07:30–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "name",
+      "value": "St Augustine's School Car Boot",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "venue",
+      "value": "St Augustine's School, Kilburn, London NW6 5SN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "School and postcode match; Kilburn locality not explicitly stated in this source."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Exact 2027 exclusion list is not established."
+    },
+    {
+      "productionId": "stAugustinesCarBoot",
+      "scope": "normal",
+      "field": "hours",
+      "value": "07:30–14:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "name",
+      "value": "Crystal Palace Car Boot Sale",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Crystal Palace Coach Park, off Anerley Hill, London SE19 2GA",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.crystalpalaceboot.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "Exact 2027 exclusion list is not established."
+    },
+    {
+      "productionId": "crystalPalaceCarBoot",
+      "scope": "normal",
+      "field": "hours",
+      "value": "07:30–12:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+      ],
+      "rationale": "General opening includes seller setup at 07:00; 07:30 buyer opening not established by retrieved page."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "name",
+      "value": "Capital Carboot Sale — Sunday",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Pimlico Academy, Chichester Street entrance, Lupus Street, London SW1V 3AT",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.capitalcarboot.com/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-03-28",
+          "2027-08-29"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:15–14:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Walk-up buyer window matches; prebooked early entry begins 10:00."
+    },
+    {
+      "productionId": "capitalCarbootSunday",
+      "scope": "normal",
+      "field": "bounds",
+      "value": {
+        "from": "2027-02-01",
+        "until": "2027-11-30"
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+      ],
+      "rationale": "Operator states year-round trading with holiday exceptions, not exact February–November bounds; review scope in reconciliation."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "name",
+      "value": "Brixton Village / Market Row",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Coldharbour Lane, Brixton, London SW9 8PS",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://brixtonvillage.com/visit/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Exact 2027 exclusion list is not established."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+    },
+    {
+      "productionId": "brixtonVillageMarketRow",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–24:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+      ],
+      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Editorial grouping of market activity."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Lower Marsh Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Lower Marsh, Waterloo, London SE1 7RG",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.lowermarshmarket.com/visit",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Festive closure notice lacks year; exact exclusion list not established and may omit dates."
+    },
+    {
+      "productionId": "lowerMarshMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+      ],
+      "rationale": "Retrieved operator page supports published value within ordinary schedule scope."
+    }
+  ]
+}
