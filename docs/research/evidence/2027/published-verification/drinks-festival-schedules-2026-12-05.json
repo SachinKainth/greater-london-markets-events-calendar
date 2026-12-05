@@ -1,0 +1,520 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Assess 28 exact unreviewed claims read from outstanding-claims.csv in main CI artifact 15950512812. Six source pages retrieved and examined on 5 December 2026; retain conditional Dulwich closing and distinguish last pours from event close.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:drinks-festivals:dulwich",
+      "sourceId": "source:https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "url": "https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "publisher": "CAMRA",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "401–453",
+      "facts": "Fourth festival at Dulwich Hamlet FC, Champion Hill Stadium, East Dulwich SE22 8BD, 27–29 May 2027. Noon to 22:30 each day; Saturday may finish early if drinks run out. CAMRA identifies this as its own event."
+    },
+    {
+      "id": "published:2026-12-05:drinks-festivals:welcome",
+      "sourceId": "source:https://www.thewhiskyexchange.com/about/events",
+      "url": "https://www.thewhiskyexchange.com/about/events",
+      "publisher": "The Whisky Exchange",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "148–158",
+      "facts": "Welcome to Whisky at Glaziers Hall on 26 February 2027, 17:30–21:30, and 27 February 2027, noon–17:00. Organiser describes an introductory whisky experience."
+    },
+    {
+      "id": "published:2026-12-05:drinks-festivals:welcome-detail",
+      "sourceId": "source:https://whiskyshow.com/welcome-to-whisky/",
+      "url": "https://whiskyshow.com/welcome-to-whisky/",
+      "publisher": "The Whisky Exchange",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "5–25",
+      "facts": "Navigation gives 26–27 February 2027 and identifies Glaziers Hall as the venue; programme includes guided tours and demonstrations."
+    },
+    {
+      "id": "published:2026-12-05:drinks-festivals:show",
+      "sourceId": "source:https://whiskyshow.com/london/about-the-show/",
+      "url": "https://whiskyshow.com/london/about-the-show/",
+      "publisher": "The Whisky Exchange",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "30–96,108",
+      "facts": "London Whisky Show dates 1–3 October 2027; Friday 16:00–21:00, Saturday 11:30–18:00, Sunday 11:30–17:30. Last pours are 30 minutes before each finish. Old Billingsgate named as venue."
+    },
+    {
+      "id": "published:2026-12-05:drinks-festivals:show-venue",
+      "sourceId": "source:https://whiskyshow.com/london/about-the-show/venue-information/",
+      "url": "https://whiskyshow.com/london/about-the-show/venue-information/",
+      "publisher": "The Whisky Exchange",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "20–28",
+      "facts": "Old Billingsgate full address: 1 Old Billingsgate Walk, London EC3R 6DX."
+    },
+    {
+      "id": "published:2026-12-05:drinks-festivals:wine",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313?aff=ebdssbdestsearch",
+      "publisher": "Manya (organiser listing on Eventbrite)",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "100–116,158–164",
+      "facts": "Wine Tribe Festival: African Wine Exhibition, Saturday 27 March 2027, noon–18:00, The Africa Centre, 66 Great Suffolk Street, London SE1 0BL. Listing attributes event to Manya."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Editorial category consistent with advertised festival or exhibition."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Dulwich Beer & Cider Festival",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Dulwich Hamlet FC, Champion Hill Stadium, East Dulwich, London",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28",
+        "2027-05-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–22:30",
+      "dates": [
+        "2027-05-27",
+        "2027-05-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "dulwichBeerCiderFestival",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–22:30 (may close earlier if stock runs out)",
+      "dates": [
+        "2027-05-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:dulwich"
+      ],
+      "rationale": "Organiser explicitly states earlier Saturday closure if beer and cider run out."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Editorial category consistent with advertised festival or exhibition."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Welcome to Whisky",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Glaziers Hall, London Bridge, London",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome",
+        "published:2026-12-05:drinks-festivals:welcome-detail"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.thewhiskyexchange.com/about/events",
+      "dates": [
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "17:30–21:30",
+      "dates": [
+        "2027-02-26"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "welcomeToWhisky",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–17:00",
+      "dates": [
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:welcome"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Editorial category consistent with advertised festival or exhibition."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "dates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "name",
+      "value": "The Whisky Exchange Whisky Show",
+      "dates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Old Billingsgate, 1 Old Billingsgate Walk, London EC3R 6DX",
+      "dates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show",
+        "published:2026-12-05:drinks-festivals:show-venue"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://whiskyshow.com/london/about-the-show/",
+      "dates": [
+        "2027-10-01",
+        "2027-10-02",
+        "2027-10-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "16:00–21:00",
+      "dates": [
+        "2027-10-01"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:30–18:00",
+      "dates": [
+        "2027-10-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "whiskyShowLondon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:30–17:30",
+      "dates": [
+        "2027-10-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:show"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Editorial category consistent with advertised festival or exhibition."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-27"
+      ],
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Wine Tribe Festival: African Wine Exhibition",
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "The Africa Centre, 66 Great Suffolk Street, London SE1 0BL",
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313?aff=ebdssbdestsearch",
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Retrieved organiser listing corroborates this edition's displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "wineTribeAfricanWineExhibition",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–18:00",
+      "dates": [
+        "2027-03-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:drinks-festivals:wine"
+      ],
+      "rationale": "Edition-specific organiser timetable supports the published hours."
+    }
+  ]
+}
