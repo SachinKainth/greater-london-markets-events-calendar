@@ -1,0 +1,300 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct operator/council inspections; normal patterns distinguished from individual openings and holiday exceptions.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:borough-broadway-six:borough",
+      "sourceId": "source:https://boroughmarket.org.uk/visit-us/",
+      "url": "https://boroughmarket.org.uk/visit-us/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 85–117; retrieved text marked crawled today.",
+      "facts": "Market and address 8 Southwark Street SE1 1TL. Current festive timetable Mon–Fri 10:00–17:00, Sat 09:00–17:00, Sun 10:00–16:00; explicitly festive, not independently labelled as ordinary non-festive hours."
+    },
+    {
+      "id": "published:2026-12-05:borough-broadway-six:faq",
+      "sourceId": "source:https://boroughmarket.org.uk/frequently-asked-questions/",
+      "url": "https://boroughmarket.org.uk/frequently-asked-questions/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 93–95; retrieved text marked crawled today.",
+      "facts": "Ordinary trading six days, closed Mondays; December seven days for festive shopping."
+    },
+    {
+      "id": "published:2026-12-05:borough-broadway-six:festive",
+      "sourceId": "source:https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "url": "https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 85–122; retrieved text marked crawled today.",
+      "facts": "2026 festive exceptions and 1 January 2027 closure; ordinary hours return 2 January 2027. No December 2027 specific closures announced."
+    },
+    {
+      "id": "published:2026-12-05:borough-broadway-six:broadway",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 29–36, 52–58; retrieved text marked crawled today.",
+      "facts": "Broadway Market, E8 off Lansdowne Drive by London Fields. Saturday 09:00–17:00, Sunday 10:00–17:00. Produce, food, crafts and clothes. No specific 2027 holiday closures stated."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough"
+      ],
+      "rationale": "Project market category supported by operator description."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough",
+        "published:2026-12-05:borough-broadway-six:festive"
+      ],
+      "rationale": "1 January 2027 closure explicit, but December 2027 closures not established; 2026 dates are not portable."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough",
+        "published:2026-12-05:borough-broadway-six:festive",
+        "published:2026-12-05:borough-broadway-six:faq"
+      ],
+      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough",
+        "published:2026-12-05:borough-broadway-six:festive",
+        "published:2026-12-05:borough-broadway-six:faq"
+      ],
+      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough",
+        "published:2026-12-05:borough-broadway-six:festive",
+        "published:2026-12-05:borough-broadway-six:faq"
+      ],
+      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Borough Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough"
+      ],
+      "rationale": "Exact event name confirmed."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough",
+        "published:2026-12-05:borough-broadway-six:faq",
+        "published:2026-12-05:borough-broadway-six:festive"
+      ],
+      "rationale": "FAQ explicitly confirms ordinary six-day schedule, closed Mondays. December festive Mondays are a separate seasonal exception and 2027 edition details require monitoring."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "8 Southwark Street, London SE1 1TL",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough"
+      ],
+      "rationale": "Address or location agrees with responsible authority."
+    },
+    {
+      "productionId": "boroughMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://boroughmarket.org.uk/visit-us/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:borough"
+      ],
+      "rationale": "Exact published visitor page retrieved."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Project market category supported by operator description."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "No year-specific holiday exception in council page; active-date exclusions require independent support."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Ordinary hours agree with council's Saturday/Sunday timetable."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Ordinary hours agree with council's Saturday/Sunday timetable."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Broadway Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Exact event name confirmed."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Usual weekend pattern supported, not individual dates."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Broadway Market, London Fields, London E8",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Address or location agrees with responsible authority."
+    },
+    {
+      "productionId": "broadwayMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/broadway-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:borough-broadway-six:broadway"
+      ],
+      "rationale": "Exact published visitor page retrieved."
+    }
+  ]
+}
