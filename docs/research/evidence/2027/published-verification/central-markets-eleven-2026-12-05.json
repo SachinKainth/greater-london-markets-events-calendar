@@ -1,0 +1,767 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Operator page text inspected on stated date; ordinary patterns, holiday policies and conflicting scope preserved.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:central-markets-eleven:alfies",
+      "sourceId": "source:https://alfiesantiques.com/faqs/",
+      "url": "https://alfiesantiques.com/faqs/",
+      "publisher": "Alfies Antique Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–24,55–56",
+      "facts": "Antiques market at 13–25 Church Street NW8 8DT; Tue–Sat 10:00–18:00; some public holiday closures, no exact 2027 list."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:camden",
+      "sourceId": "source:https://camdenmarket.com/visit-us",
+      "url": "https://camdenmarket.com/visit-us",
+      "publisher": "Camden Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–99,131",
+      "facts": "Camden Market at Camden Lock Place NW1 8AF; daily 10:00–19:00 including bank holidays; individual traders may differ."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:camdenfaq",
+      "sourceId": "source:https://camdenmarket.com/faqs/when-are-you-open",
+      "url": "https://camdenmarket.com/faqs/when-are-you-open",
+      "publisher": "Camden Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–76",
+      "facts": "Market open daily including bank holidays; Christmas Day sole annual closure. Typical individual trader hours 10:00–18:00, distinct from venue hours."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:coventfaq",
+      "sourceId": "source:https://www.coventgarden.london/about/faqs",
+      "url": "https://www.coventgarden.london/about/faqs",
+      "publisher": "Covent Garden",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "38–47",
+      "facts": "Apple Market daily 10:00–18:00; East Colonnade 10:30–19:00; market building public space distinct from stall trading."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:coventmarkets",
+      "sourceId": "source:https://www.coventgarden.london/Shop/Markets",
+      "url": "https://www.coventgarden.london/Shop/Markets",
+      "publisher": "Covent Garden",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–29",
+      "facts": "Apple Market inside Market Building, antiques Monday, crafts Tuesday–Sunday. East Colonnade inside building toward East Piazza, daily. Jubilee Monday 05:00–17:00, Tuesday–Friday 10:30–19:30, weekends 10:00–18:00; weekday closing differs from Jubilee's own site."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:jubilee",
+      "sourceId": "source:https://jubileemarket.co.uk/",
+      "url": "https://jubileemarket.co.uk/",
+      "publisher": "Jubilee Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "19–35,52–58,64–86",
+      "facts": "Jubilee Hall in Covent Garden; antiques Monday 05:00–17:00; general Tue–Fri 10:30–19:00; weekend crafts 10:00–18:00. No 2027-specific holiday schedule."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:grays",
+      "sourceId": "source:https://www.graysantiques.com/contact",
+      "url": "https://www.graysantiques.com/contact",
+      "publisher": "Grays Antique Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–8,26–34,44",
+      "facts": "58 Davies Street Mayfair W1K 5LP. Mon–Fri 10:00–18:00; normal weekend and bank-holiday closures. Special Saturday openings 5/12/19 December and closure 24 Dec–4 Jan are weekday-compatible with 2026/27 season, not December 2027."
+    },
+    {
+      "id": "published:2026-12-05:central-markets-eleven:gov",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "primary-government",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79,102",
+      "facts": "2027 England/Wales bank holidays Jan 1, Mar 26, Mar 29, May 3, May 31, Aug 30, Dec 27, Dec 28. Christmas actual dates Sat/Sun."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "name",
+      "value": "Alfies Antique Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "venue",
+      "value": "13–25 Church Street, London NW8 8DT",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "alfiesAntiques",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://alfiesantiques.com/faqs/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:alfies"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Operator FAQ explicitly says Christmas Day is the only annual closure; New Year's Day and Boxing Day exclusions conflict with this policy. Retain for correction pass."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–19:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Visit page gives market-wide 10:00–19:00; FAQ describes typical trader hours 10:00–18:00. Displayed value reflects venue schedule, not guaranteed individual trader availability."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Camden Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Camden Lock Place, London NW1 8AF",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden",
+        "published:2026-12-05:central-markets-eleven:camdenfaq"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "camdenMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://camdenmarket.com/visit-us",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:camden"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Apple Market (Covent Garden)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Market Building, Covent Garden, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "coventGardenAppleMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.coventgarden.london/about/faqs",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:30–19:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "East Colonnade Market (Covent Garden)",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "East Colonnade, Covent Garden, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "coventGardenEastColonnadeMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.coventgarden.london/about/faqs",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:coventfaq"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-03-26",
+          "2027-03-29",
+          "2027-05-03",
+          "2027-05-31",
+          "2027-08-30",
+          "2027-12-25",
+          "2027-12-26",
+          "2027-12-27",
+          "2027-12-28"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays",
+        "published:2026-12-05:central-markets-eleven:gov"
+      ],
+      "rationale": "Operator's normal closure policy covers bank holidays and weekends. GOV.UK confirms every listed weekday holiday; 25/26 December are weekends outside ordinary pattern. No new festive exceptions asserted."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Grays Antique Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "58 Davies Street, Mayfair, London W1K 5LP",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "graysAntiqueMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.graysantiques.com/contact",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:grays"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "05:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Both sources confirm Monday antiques hours."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Both sources confirm weekend arts and crafts hours."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:30–19:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Direct market operator supports 19:00 close Tue–Fri but Covent Garden directory states 19:30. Direct operator preferred provisionally; contradiction retained."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Jubilee Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Jubilee Hall, Covent Garden, London",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee",
+        "published:2026-12-05:central-markets-eleven:coventmarkets"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "jubileeMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://jubileemarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:central-markets-eleven:jubilee"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    }
+  ]
+}
