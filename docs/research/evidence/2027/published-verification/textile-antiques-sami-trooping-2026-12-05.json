@@ -1,0 +1,433 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Review 24 unreviewed explicit claims selected from CI artifact 15949212945. Six directly retrieved official pages. Record visitor vs priority admission and official ballot holding page.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:textile",
+      "sourceId": "source:https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+      "url": "https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+      "publisher": "The Textile Society",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "46–82",
+      "facts": "London collectors' textile fair on 17 October 2027 at Chelsea Old Town Hall, Kings Road, London SW3 5EE. General/student entry 11:30–16:30; priority entry from 10:00. Advertised ticket range £5–£15."
+    },
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:antiques",
+      "sourceId": "source:https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "url": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "publisher": "Kensington Antiques Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–29,35–43,79–85,102–115",
+      "facts": "30 May 2027 at Kensington Town Hall, Hornton Street, London W8 7NX. Public entry 10:00, closing 15:00; early bird/trade from 09:00. Public £6, early bird £10."
+    },
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:sami",
+      "sourceId": "source:https://www.somersethouse.org.uk/whats-on/sami-national-day",
+      "url": "https://www.somersethouse.org.uk/whats-on/sami-national-day",
+      "publisher": "Somerset House",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "68–94",
+      "facts": "Sámi National Day on 6 February 2027, noon to 18:30. Programme comprises separately scheduled workshops, curator tour and film screenings."
+    },
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:sami-venue",
+      "sourceId": "source:https://www.somersethouse.org.uk/visit-us/getting-here",
+      "url": "https://www.somersethouse.org.uk/visit-us/getting-here",
+      "publisher": "Somerset House",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "66–75",
+      "facts": "Somerset House visitor address is Strand, London WC2R 1LA."
+    },
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:trooping",
+      "sourceId": "source:https://www.army.mod.uk/events/trooping-the-colour/",
+      "url": "https://www.army.mod.uk/events/trooping-the-colour/",
+      "publisher": "British Army",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "81–90,99–105",
+      "facts": "Official event listing names Trooping the Colour, gives 12 June 2027 and Horse Guards Parade, Whitehall, London, and provides a ballot link."
+    },
+    {
+      "id": "published:2026-12-05:textile-antiques-sami-trooping:trooping-ballot",
+      "sourceId": "source:https://kbp.army.mod.uk/holding.htm",
+      "url": "https://kbp.army.mod.uk/holding.htm",
+      "publisher": "British Army",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–28",
+      "facts": "Official ballot link leads to holding page saying 2026 events have ended; no 2027 ballot schedule or spectator details yet provided in retrieved page."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Calendar editorial category reflects the advertised activity."
+    },
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-10-17"
+      ],
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:30–16:30 (general; priority from 10:00)",
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Edition-specific general admission or programme hours, with priority and individual session distinctions where relevant."
+    },
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "name",
+      "value": "London Antique & Vintage Textile Fair",
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "londonAntiqueTextile",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+      "dates": [
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:textile"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Calendar editorial category reflects the advertised activity."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-30"
+      ],
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–15:00",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Edition-specific general admission or programme hours, with priority and individual session distinctions where relevant."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Kensington Antiques Fair",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "kensingtonAntiques",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "dates": [
+        "2027-05-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:antiques"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami"
+      ],
+      "rationale": "Calendar editorial category reflects the advertised activity."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-06"
+      ],
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "12:00–18:30 (programme; check individual sessions)",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami"
+      ],
+      "rationale": "Edition-specific general admission or programme hours, with priority and individual session distinctions where relevant."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Sámi National Day",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Somerset House, Strand, London",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami",
+        "published:2026-12-05:textile-antiques-sami-trooping:sami-venue"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "samiNationalDay",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.somersethouse.org.uk/whats-on/sami-national-day",
+      "dates": [
+        "2027-02-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:sami"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping"
+      ],
+      "rationale": "Calendar editorial category reflects the advertised activity."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-12"
+      ],
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "Check spectator access and ballot details",
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping",
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping-ballot"
+      ],
+      "rationale": "Official event links to a ballot but the linked portal remains on its 2026 closing notice; cautious instruction to check spectator access and ballot details is justified, not a confirmed 2027 opening time."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Trooping the Colour",
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Horse Guards Parade, Whitehall, London",
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    },
+    {
+      "productionId": "troopingTheColour",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.army.mod.uk/events/trooping-the-colour/",
+      "dates": [
+        "2027-06-12"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:textile-antiques-sami-trooping:trooping"
+      ],
+      "rationale": "Retrieved official source corroborates the displayed value, with ordinary address normalisation."
+    }
+  ]
+}
