@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "28 unreviewed exact claims selected from actual CSV in CI artifact 15949212945, disjoint from PRs #331–335. Seven directly retrieved pages; preserve explicit conflicting anime standard admission wording and schools opening schedules.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:anime-summer",
+      "sourceId": "source:https://summer.londonanimecon.com/key-info",
+      "url": "https://summer.londonanimecon.com/key-info",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "London at a glance, lines 54–68; ticket types 79–99; footer 112–115",
+      "facts": "27–29 August 2027 at Novotel London West, Shortlands, W6 8DR. Detailed standard admission 11:30am, Friday 12:30pm; early bird 10am, Friday 11am. Overview instead says standard 11:30PM and priority 10AM without Friday qualification. Both descriptions retained."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:anime-winter",
+      "sourceId": "source:https://winter.londonanimecon.com/key-info",
+      "url": "https://winter.londonanimecon.com/key-info",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "London at a glance, lines 56–70; ticket types 81–101; footer 115–118",
+      "facts": "19–21 February 2027 at same hotel/address. Detailed standard admission 11:30am, Friday 12:30pm; early bird 10am, Friday 11am. Overview instead says standard 11:30PM and priority 10AM without Friday qualification."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:motor",
+      "sourceId": "source:https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "url": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "publisher": "CarShowCo",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 17–21,28–60,102–117",
+      "facts": "Combined general admission sold for Saturday 27 and Sunday 28 February 2027 at Excel London; Car Culture UK only on those days; Motorsport Expo also on Friday 26 February. Sat 09:30–17:00, Sun 09:30–16:00. Adult day £30 or weekend £50; accompanied under-14 free."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:excel",
+      "sourceId": "source:https://www.excel.london/contact-us",
+      "url": "https://www.excel.london/contact-us",
+      "publisher": "Excel London",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 66–75",
+      "facts": "Venue address includes One Western Gateway, Royal Victoria Dock, London E16 1XL."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:art",
+      "sourceId": "source:https://www.wimbledonartfair.com/",
+      "url": "https://www.wimbledonartfair.com/",
+      "publisher": "Wimbledon Art Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 66–97,103–106",
+      "facts": "Free art fair at Wimbledon Art Studios, 10 Riverside Yard SW17 0BB, 13–16 May 2027. Thursday 14:00–21:00 including launch 18:00–21:00; Friday through Sunday 11:00–18:00. Artists sell original art directly."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+      "sourceId": "source:https://schoolsshow.co.uk/tickets",
+      "url": "https://schoolsshow.co.uk/tickets",
+      "publisher": "Independent Schools Show",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 66–85",
+      "facts": "Spring edition at RHS Lindley Hall, London SW1, 4 March 2027. Ticket page lists 09:15–15:30. Admissions teams and educational talks."
+    },
+    {
+      "id": "published:2026-12-05:anime-motor-schools-art:schools-home",
+      "sourceId": "source:https://schoolsshow.co.uk/",
+      "url": "https://schoolsshow.co.uk/",
+      "publisher": "Independent Schools Show",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "lines 63–96",
+      "facts": "Homepage for 4 March 2027 at RHS Lindley Hall gives 10:00–15:30, different from ticket schedule."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Editorial classification based on described event activities."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "name",
+      "value": "London Anime & Gaming Con",
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Novotel London West, Shortlands, London W6 8DR",
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://winter.londonanimecon.com/key-info",
+      "dates": [
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-21"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://summer.londonanimecon.com/key-info",
+      "dates": [
+        "2027-08-27",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "From 11:30 (standard; early entry 10:00)",
+      "dates": [
+        "2027-02-20",
+        "2027-02-21",
+        "2027-08-28",
+        "2027-08-29"
+      ],
+      "status": "disputed",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Detailed ticket descriptions support AM times, but both overview sections explicitly print 11:30PM for standard entry. Likely typo; preserve contradiction and recheck ticket timetable."
+    },
+    {
+      "productionId": "londonAnimeGamingCon",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "From 12:30 (standard; early entry 11:00)",
+      "dates": [
+        "2027-02-19",
+        "2027-08-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:anime-summer",
+        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+      ],
+      "rationale": "Specific Friday ticket conditions explicitly state these times; generic overview does not distinguish Friday."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Editorial classification based on described event activities."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Motorsport Expo & Car Culture UK",
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://carshowco.com/motorsport/motorsport-expo-tickets/general-admission/",
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "dates": [
+        "2027-02-27",
+        "2027-02-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor",
+        "published:2026-12-05:anime-motor-schools-art:excel"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–17:00 (general admission)",
+      "dates": [
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "motorsportExpoCarCulture",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:30–16:00 (general admission)",
+      "dates": [
+        "2027-02-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:motor"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Editorial classification based on described event activities."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Wimbledon Art Fair",
+      "dates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Wimbledon Art Studios, 10 Riverside Yard, London SW17 0BB",
+      "dates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.wimbledonartfair.com/",
+      "dates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "dates": [
+        "2027-05-13",
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "14:00–21:00",
+      "dates": [
+        "2027-05-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "wimbledonArtFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-05-14",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:art"
+      ],
+      "rationale": "Retrieved source supports the displayed value for the stated edition."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Editorial classification based on described event activities."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Independent Schools Show — Spring",
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "RHS Lindley Hall, London SW1",
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://schoolsshow.co.uk/tickets",
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-04"
+      ],
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Retrieved primary source supports the displayed value, with normalised name and address."
+    },
+    {
+      "productionId": "independentSchoolsShowSpring",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:15–15:30 (ticket schedule; homepage lists 10:00 opening)",
+      "dates": [
+        "2027-03-04"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:anime-motor-schools-art:schools-ticket",
+        "published:2026-12-05:anime-motor-schools-art:schools-home"
+      ],
+      "rationale": "Displayed claim explicitly preserves both differing organiser schedules; both were retrieved and match."
+    }
+  ]
+}
