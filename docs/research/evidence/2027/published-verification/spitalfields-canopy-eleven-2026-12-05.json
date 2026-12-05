@@ -1,0 +1,704 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Operator page text inspected on stated date; ordinary patterns, holiday policies and conflicting scope preserved.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:spitalfields-canopy-eleven:canopy",
+      "sourceId": "source:https://canopymarket.co.uk/about/",
+      "url": "https://canopymarket.co.uk/about/",
+      "publisher": "Canopy Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–24,74–99,119–126",
+      "facts": "West Handyside Canopy King's Cross N1C 4BH. Regular full market Friday 12:00–20:00, weekend 11:00–18:00. Street-food-only Wed 12:00–19:00, Thu 12:00–20:00. Festive 20 Nov–23 Dec expanded Tue–Sun plus Mon 21 Dec; not a 2027 ordinary pattern."
+    },
+    {
+      "id": "published:2026-12-05:spitalfields-canopy-eleven:daily",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/daily-market",
+      "url": "https://oldspitalfieldsmarket.com/events/daily-market",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–37",
+      "facts": "Daily market except Thursday; Mon–Wed, Fri and Sun 10:00–17:00, Sat 10:00–18:00. 16 Horner Square E1 6EW."
+    },
+    {
+      "id": "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/antiques-market",
+      "url": "https://oldspitalfieldsmarket.com/events/antiques-market",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–32",
+      "facts": "Antiques Market every Thursday 08:00–17:00; specialist vintage/antiques stalls at Old Spitalfields."
+    },
+    {
+      "id": "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "url": "https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–30",
+      "facts": "Vinyl market first and third Friday monthly 10:00–17:00 at Old Spitalfields Market; record dealers."
+    },
+    {
+      "id": "published:2026-12-05:spitalfields-canopy-eleven:urban",
+      "sourceId": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "url": "https://urbanmakers.co.uk/info-for-visitors",
+      "publisher": "Urban Makers",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "11–29",
+      "facts": "Guest markets at Old Spitalfields every Wednesday and last weekend monthly. Wednesday 11:00–17:00 north side; weekend dates linked separately. No exact 2027 weekend list in this page."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Regular Saturday and Sunday hours."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "12:00–20:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Regular Friday hours, distinct from festive extended programme."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Canopy Market — full market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "West Handyside Canopy, King's Cross, London N1C 4BH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "canopyMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://canopymarket.co.uk/about/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "hours",
+      "value": "12:00–19:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Regular Wednesday street-food-only hours."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "hours",
+      "value": "12:00–20:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Regular Thursday street-food-only hours."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "name",
+      "value": "Canopy Market — street food only",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "venue",
+      "value": "West Handyside Canopy, King's Cross, London N1C 4BH",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "canopyStreetFood",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://canopymarket.co.uk/about/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "08:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Old Spitalfields Antiques Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          4
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "16 Horner Square, London E1 6EW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "oldSpitalfieldsAntiquesMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://oldspitalfieldsmarket.com/events/antiques-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:antiques"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Monday–Wednesday, Friday and Sunday hours confirmed."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Saturday-only hours confirmed."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Old Spitalfields Daily Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "16 Horner Square, London E1 6EW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "oldSpitalfieldsDailyMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://oldspitalfieldsmarket.com/events/daily-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Old Spitalfields Vinyl Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          5
+        ],
+        "ordinals": [
+          1,
+          3
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Ordinary weekday pattern supported, not individual 2027 dates."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "16 Horner Square, London E1 6EW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "oldSpitalfieldsVinylMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:vinyl"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Editorial market classification follows operator description."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator's ordinary hours match the displayed value."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "name",
+      "value": "Urban Makers at Old Spitalfields Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies market; descriptive suffix or venue prefix distinguishes this edition."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Wednesday weekly pattern supported, but generic event identity also covers advertised last-weekend markets not included by this rule. Clarify Wednesday-only scope or add separately verified weekend dates."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Old Spitalfields Market, London E1",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban",
+        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+      ],
+      "rationale": "Operator identifies venue and matching location/address."
+    },
+    {
+      "productionId": "urbanMakersSpitalfields",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://urbanmakers.co.uk/info-for-visitors",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:spitalfields-canopy-eleven:urban"
+      ],
+      "rationale": "Exact published URL retrieved; identifies relevant market."
+    }
+  ]
+}
