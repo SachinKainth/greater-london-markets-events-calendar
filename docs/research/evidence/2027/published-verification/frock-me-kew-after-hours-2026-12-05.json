@@ -1,0 +1,444 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "24 previously unreviewed claims selected from audit artifact 15944994467; three actually retrieved organiser pages. Disjoint from PRs #331, #332 and #334.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:frock-kew:fair-dates",
+      "sourceId": "source:https://frockmevintagefair.squarespace.com/fair-dates",
+      "url": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "publisher": "Frock Me! Vintage Fashion Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–88",
+      "facts": "2027 Chelsea editions on 7 February, 11 April and 9 May; Kensington edition on 14 March; Victoria edition at Lindley Hall on 6 June. Each lists 11:00–17:30 and vintage/antique fashion dealers."
+    },
+    {
+      "id": "published:2026-12-05:frock-kew:venues",
+      "sourceId": "source:https://frockmevintagefair.squarespace.com/get-in-touch",
+      "url": "https://frockmevintagefair.squarespace.com/get-in-touch",
+      "publisher": "Frock Me! Vintage Fashion Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "16–39",
+      "facts": "Chelsea Old Town Hall on King's Road SW3 5EE; Kensington Town Hall on Hornton Street W8 7NX; Lindley Hall on Elverton Street SW1P 2PB."
+    },
+    {
+      "id": "published:2026-12-05:frock-kew:after-hours",
+      "sourceId": "source:https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "url": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "publisher": "Royal Botanic Gardens, Kew",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–38,46–55",
+      "facts": "2027 evening event on 12–13, 19–20 and 26–27 February. Entry slots 18:30, 19:15, 20:15; ends 22:00, final admission 21:00. Princess of Wales Conservatory, Jodrell Gate entry; experience also extends to The Hive. Adults only; early-bird prices £20 adult, £16 member. Accessibility text retains a 2026 reference; explicit 2027 schedule is separate."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Editorial classification consistent with the advertised event."
+    },
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:30",
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Frock Me! Chelsea",
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates",
+        "published:2026-12-05:frock-kew:venues"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeChelsea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "dates": [
+        "2027-02-07",
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Editorial classification consistent with the advertised event."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-14"
+      ],
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:30",
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Frock Me! Kensington",
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates",
+        "published:2026-12-05:frock-kew:venues"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeKensington",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "dates": [
+        "2027-03-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Editorial classification consistent with the advertised event."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-06"
+      ],
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:30",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Frock Me! Victoria",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Lindley Hall, Elverton Street, London SW1P 2PB",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates",
+        "published:2026-12-05:frock-kew:venues"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "frockMeVictoria",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://frockmevintagefair.squarespace.com/fair-dates",
+      "dates": [
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:fair-dates"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Editorial classification consistent with the advertised event."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "Entry slots 18:30 / 19:15 / 20:15; ends 22:00",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Explicit entry slots and finish time; separate last admission 21:00."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Kew Orchids After Hours (18+)",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Princess of Wales Conservatory, Kew Gardens; entry via Jodrell Gate",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Conservatory and Jodrell Gate entry explicitly stated; the experience also includes The Hive."
+    },
+    {
+      "productionId": "kewOrchidsAfterHours",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.kew.org/kew-gardens/whats-on/orchids-after-hours",
+      "dates": [
+        "2027-02-12",
+        "2027-02-13",
+        "2027-02-19",
+        "2027-02-20",
+        "2027-02-26",
+        "2027-02-27"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:frock-kew:after-hours"
+      ],
+      "rationale": "Direct organiser listing corroborates the displayed claim, with ordinary name/address normalisation."
+    }
+  ]
+}
