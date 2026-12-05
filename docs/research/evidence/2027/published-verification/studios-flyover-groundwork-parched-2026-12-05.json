@@ -1,0 +1,664 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Review 36 exact unreviewed claims read from outstanding-claims.csv in CI artifact 15958221699 (PR 343); six directly retrieved organiser listings. No hours inferred for Deptford. Local Makers excluded because its pages returned no readable text.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:dulwich",
+      "sourceId": "source:https://dulwichfestival.co.uk/artists-open-house/",
+      "url": "https://dulwichfestival.co.uk/artists-open-house/",
+      "publisher": "Dulwich Festival",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–44",
+      "facts": "2027 Artists’ Open House takes place 8–9 and 15–16 May, 11:00–18:00. Postcode filters span SE5, SE15, SE21–24, SE26–27. Artist and venue registration updates and detailed listings are forthcoming."
+    },
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:groundwork",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872",
+      "url": "https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872",
+      "publisher": "Truman Markets (organiser-authored Eventbrite listing)",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "123–155,169–175,195–197",
+      "facts": "2027 Valentine weekend flower market on 13–14 February at Dray Walk Gallery, Truman Brewery, Brick Lane E1 6QL. Saturday 11:00–17:00 and Sunday 10:00–16:00; free entry; independent florists, plant sellers and makers."
+    },
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:parched",
+      "sourceId": "source:https://www.parchedevent.com/",
+      "url": "https://www.parchedevent.com/",
+      "publisher": "PARCHED",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–31,53–59,187–194",
+      "facts": "Non-alcoholic drinks tasting on 29 September 2027 at Mare Street Market, King's Cross, London; consumer ticket session 18:00–20:30. Separate trade and press registration."
+    },
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:deptford",
+      "sourceId": "source:https://www.secondfloor.co.uk/open-studios",
+      "url": "https://www.secondfloor.co.uk/open-studios",
+      "publisher": "Second Floor Studios & Arts",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "49–55",
+      "facts": "2027 open studios diary lists Deptford Foundry and Foreshore on 15–16 May. Visitors meet artists and makers and can buy directly. No daily visitor hours stated in the retrieved diary."
+    },
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:woolwich",
+      "sourceId": "source:https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+      "url": "https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+      "publisher": "Thames-Side Studios",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "131–146",
+      "facts": "Woolwich Open Studios 5–6 June 2027, 11:00–17:00. Visitors can explore studio practices, exhibitions, workshops and food; office and print studio address Harrington Way, Warspite Road, London SE18 5NR."
+    },
+    {
+      "id": "published:2026-12-05:studios-flyover-groundwork-parched:flyover",
+      "sourceId": "source:https://hackneyfleamarket.com/",
+      "url": "https://hackneyfleamarket.com/",
+      "publisher": "Hackney Flea Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "227–238,266–277,305–316,344–355",
+      "facts": "Under The Flyover Flea at Hammersmith London W6 9PJ on 1 May, 19 June, 7 August and 18 September 2027; all four listed 10:00–17:00. Each edition has a ticket link."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Dulwich Festival — Artists' Open House",
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Participating studios and venues in Dulwich and surrounding areas, London",
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Organiser lists participating venues across multiple south London postcodes; specific studio addresses are not yet announced."
+    },
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://dulwichfestival.co.uk/artists-open-house/",
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "dulwichFestivalOpenHouse",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–18:00",
+      "dates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:dulwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "dates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Groundwork Flower Market",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Dray Walk Gallery, Truman Brewery, Brick Lane, London E1 6QL",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872",
+      "dates": [
+        "2027-02-13",
+        "2027-02-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-09-29"
+      ],
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "name",
+      "value": "PARCHED — non-alcoholic drinks tasting",
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Mare Street Market, King's Cross, London",
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.parchedevent.com/",
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "parched",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "18:00–20:30 (consumer session)",
+      "dates": [
+        "2027-09-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:parched"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "secondFloorDeptford",
+      "scope": "explicit",
+      "field": "category",
+      "value": "art-markets",
+      "dates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:deptford"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "secondFloorDeptford",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "dates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:deptford"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "secondFloorDeptford",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Second Floor Studios & Arts Deptford Open Studios",
+      "dates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:deptford"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "secondFloorDeptford",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Deptford Foundry and Deptford Foreshore, London",
+      "dates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:deptford"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "secondFloorDeptford",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.secondfloor.co.uk/open-studios",
+      "dates": [
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:deptford"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Thames-Side Studios Woolwich Open Studios",
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "thamesSideWoolwich",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:woolwich"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Editorial category consistent with the organiser description."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Under the Flyover Flea",
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Hammersmith Flyover, London W6 9PJ",
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Named flyover event and Hammersmith postcode corroborate the displayed location."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://hackneyfleamarket.com/",
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "underFlyoverFlea",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–17:00",
+      "dates": [
+        "2027-05-01",
+        "2027-06-19",
+        "2027-08-07",
+        "2027-09-18"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:flyover"
+      ],
+      "rationale": "Directly retrieved organiser page corroborates the displayed value."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-02-13"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "The organiser ticket listing explicitly gives separate Saturday and Sunday hours."
+    },
+    {
+      "productionId": "groundworkFlowerMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–16:00",
+      "dates": [
+        "2027-02-14"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:studios-flyover-groundwork-parched:groundwork"
+      ],
+      "rationale": "The organiser ticket listing explicitly gives separate Saturday and Sunday hours."
+    }
+  ]
+}
