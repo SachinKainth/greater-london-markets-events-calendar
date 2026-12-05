@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Live source inspection with exact field/date scope, source access failures and limitations preserved.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:january-local-five:wedding",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+      "url": "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+      "publisher": "wedding-Exhibitions-UK via Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "103–119, 135–154",
+      "facts": "Hampstead and Regents Park Wedding Fair Sunday 31 January 2027, 11:00–15:00; London Marriott Hotel Regents Park, 128 King Henry's Road NW3 3ST. Free entry."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:myddleton",
+      "sourceId": "source:https://www.myddletonroadmarket.co.uk/markets",
+      "url": "https://www.myddletonroadmarket.co.uk/markets",
+      "publisher": "Myddleton Road Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "36–89",
+      "facts": "Five listed markets 2 January (Saturday), 7 February, 7 March, 4 April and 2 May 2027, each 11:00–16:00. Individual event names and food/crafts traders."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:myddleton-home",
+      "sourceId": "source:https://www.myddletonroadmarket.co.uk/",
+      "url": "https://www.myddletonroadmarket.co.uk/",
+      "publisher": "Myddleton Road Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "52–117, 128–136",
+      "facts": "Community market in Bowes Park, North London on Myddleton Road; usual first Sunday 11:00–16:00 but January explicitly Saturday 2 January 2027."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:surbiton-dated",
+      "sourceId": "source:https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "url": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "publisher": "Surbiton Town Centre Partnership",
+      "role": "local-partnership",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "42–78",
+      "facts": "First 2027 farmers' market Saturday 16 January 09:00–13:00, free, Maple Road, Surbiton KT6 4AW; identifies organiser site."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:surbiton-home",
+      "sourceId": "source:https://www.surbitonfarmersmarket.co.uk/",
+      "url": "https://www.surbitonfarmersmarket.co.uk/",
+      "publisher": "Surbiton Farmers' Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–25",
+      "facts": "Third Saturday of each month, 09:00–13:00, Maple Road; standing pattern, not an independently confirmed full 2027 schedule. No 2027 holiday exclusion notice in retrieved text."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:loanhood-failed",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "publisher": "LOANHOOD via Eventbrite",
+      "role": "organiser-ticketing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "No content retrieved."
+    },
+    {
+      "id": "published:2026-12-05:january-local-five:loanhood-mirror",
+      "sourceId": "source:https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "url": "https://happeningnext.com/event/loanhood-barking-andamp-dagenham-clothes-swap-eid1ef0l9pehtga",
+      "publisher": "HappeningNext / LOANHOOD EVENTS",
+      "role": "secondary-listing",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–43, 119–137",
+      "facts": "Listing credits LOANHOOD EVENTS; 9 January 2027 11:30–15:30, Barking Learning Centre 2 Town Square IG11 7NB; drop-off 11:30–15:00, swapping 12:00–15:30. Text refers to upcoming Halloween despite January date, suggesting reused description. Original ticket unavailable."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-31"
+      ],
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–15:00",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Hampstead and Regents Park Wedding Fair",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "London Marriott Hotel Regents Park, 128 King Henry's Road, London NW3 3ST",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "hampsteadRegentsWeddingFair",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+      "dates": [
+        "2027-01-31"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:wedding"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "category",
+      "value": "pop-ups",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror"
+      ],
+      "rationale": "Editorial category supported by secondary listing describing clothes swap."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-09"
+      ],
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror",
+        "published:2026-12-05:january-local-five:loanhood-failed"
+      ],
+      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:30–15:30 (drop-off from 11:30; swap from 12:00)",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror",
+        "published:2026-12-05:january-local-five:loanhood-failed"
+      ],
+      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "name",
+      "value": "LOANHOOD Barking & Dagenham Clothes Swap",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror",
+        "published:2026-12-05:january-local-five:loanhood-failed"
+      ],
+      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror",
+        "published:2026-12-05:january-local-five:loanhood-failed"
+      ],
+      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+    },
+    {
+      "productionId": "loanhoodBarkingClothesSwap",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "dates": [
+        "2027-01-09"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:loanhood-mirror",
+        "published:2026-12-05:january-local-five:loanhood-failed"
+      ],
+      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton",
+        "published:2026-12-05:january-local-five:myddleton-home"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton",
+        "published:2026-12-05:january-local-five:myddleton-home"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–16:00",
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton",
+        "published:2026-12-05:january-local-five:myddleton-home"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Myddleton Road Market",
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton",
+        "published:2026-12-05:january-local-five:myddleton-home"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Myddleton Road, Bowes Park, London",
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton",
+        "published:2026-12-05:january-local-five:myddleton-home"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "myddletonRoadMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.myddletonroadmarket.co.uk/markets",
+      "dates": [
+        "2027-01-02",
+        "2027-02-07",
+        "2027-03-07",
+        "2027-04-04",
+        "2027-05-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:myddleton"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-16"
+      ],
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Surbiton Farmers' Market",
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Maple Road, Surbiton KT6 4AW",
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://surbitonpartnership.co.uk/event/surbiton-farmers-market-3/",
+      "dates": [
+        "2027-01-16"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "months": [],
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "No published exception policy establishes these dates. All three are nonmatching weekdays for a third-Saturday rule in 2027, so exclusion list is redundant and may be removed after review."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–13:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Surbiton Farmers' Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          6
+        ],
+        "ordinal": 3
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Operator explicitly describes the normal recurring pattern; not individual dates."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Maple Road, Surbiton KT6 4AW",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-dated",
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "surbitonFarmersMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.surbitonfarmersmarket.co.uk/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:january-local-five:surbiton-home"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    }
+  ]
+}
