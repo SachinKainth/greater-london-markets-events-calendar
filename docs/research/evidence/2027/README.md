@@ -85,3 +85,23 @@ The archive is frozen; new reviews are append-only. The final review gate checks
 Run `node scripts/evidence/integratedEvidenceReport.js --require-reviewed` for the gate, or add `--json` for the underlying worklist. The strict test locks the frozen checkpoint; future snapshots must version rather than silently overwrite this baseline. The original unknown/held queue (1,825 fields) remains accessible, alongside unresolved current disagreements, qualified price proposals and residual findings. Historic source metadata and URL-only gaps are not fabricated; later consultations must be appended with their actual dates and outcomes.
 
 Before treating a proposed change as published, make a separate evidence-linked data PR. Prioritise held or disputed visitor dates, hours, access and admission; check the organiser before publication, preserve alternative claims, and distinguish seasonal/exception schedules from recurring rules. Unknown is not free, closed, or disproved. Source-level monitoring and year-rollover automation are separate integrations (#49, #39, #40, #42, #43). The 2027 hosted preview (#37) must not change the active production year. Full claim-level verification and end-to-end year-rollover demonstration are not established by this checkpoint.
+
+## Unified history and maintenance handoff
+
+The existing event report now includes explicitly linked subsequent observations and reviews alongside the original archive and curated decisions. Source history includes all recorded later attempts for the exact URL, including failed or unlinked attempts; it does not infer event-level attribution. Export later observations, reviews and links separately from the frozen historical CSVs.
+
+```sh
+node scripts/evidence/report.js --event mcmLondonComicCon
+node scripts/evidence/report.js --event londonFilmFair
+node scripts/evidence/report.js --source https://www.mcmcomiccon.com/
+node scripts/evidence/report.js --later-csv observations
+node scripts/evidence/report.js --later-csv reviews
+node scripts/evidence/report.js --later-csv source-links
+node scripts/evidence/integratedEvidenceReport.js --require-reviewed
+```
+
+For an in-year change, look up the event and source history, check only material gaps or changed sources, append a dated observation (including access failure), scope a claim to the affected edition or rule, and record a review/decision with rationale and next trigger. Publish separately only when the evidence supports the change. The frozen 2027 gate is not a mandate to rewrite history; future snapshots must version their baseline and retain existing identifiers.
+
+For annual preparation (#39), reuse existing source, organiser and stable event identities, retain 2027 evidence as historical context, and create new year-scoped claims only when supported. The synthetic lifecycle test demonstrates the query index can append mid-year and next-year entries without modifying prior observations; it is not a real 2028 research run or end-to-end annual automation.
+
+Handoff: #49 consumes exact source histories and access failures for monitoring; #42 consumes event/candidate histories for deduplication and gap-aware discovery; #43 consumes validated field/decision references; future #40/#59-style updates append evidence before publication. These integrations are interfaces and workflow guidance, not completed automation in those separate issues.
