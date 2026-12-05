@@ -71,3 +71,5 @@ Eight scope reviews cover ten corroborated dated priority fields using existing 
 ## Recurring-market scope reconciliation (4 December 2026)
 
 Thirteen aggregate normal-rule scope reviews across eleven markets link existing dated observations and claims to all recorded historical conflict fact IDs. They preserve disputed postcodes, prior addresses, seasonal and holiday exceptions, separate Saturday/Sunday strands and historical opening-hour alternatives. The recurring rule is not evidence of an individually confirmed 2027 occurrence. Seven current normal-rule conflicts and eight dated conflict slots remain open. No new consultation asserted; no production or frozen archive changes. Validation expects 490/505 priority slots completed and zero remaining corroborated historical conflict reviews, subject to CI.
+
+Scope reviews and current-conflict editorial decisions are separate: the former must not suppress a later contradictory observation. The historical queue and selected production values remain unchanged.
