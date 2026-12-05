@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Direct market source checks; preserve conflict, failed retrieval and holiday uncertainty.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:outer-borough-ten:addington",
+      "sourceId": "source:https://www.braymarkets.co.uk/new-addington-market",
+      "url": "https://www.braymarkets.co.uk/new-addington-market",
+      "publisher": "Bray Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–65",
+      "facts": "New Addington Market, Central Parade, New Addington, Croydon CR0 0JD; Tue/Fri 07:00–15:00."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:hounslow",
+      "sourceId": "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "publisher": "Bray Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–72",
+      "facts": "Hounslow West Market and Car Boot, underground station car park TW3 3DH; Sat/Sun 06:00–15:00."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:station",
+      "sourceId": "source:https://www.checklondon.com/london/station/hounslow-west-station",
+      "url": "https://www.checklondon.com/london/station/hounslow-west-station",
+      "publisher": "CheckLondon",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "11–19, 58",
+      "facts": "Station listing identifies Bath Road, Hounslow TW3 3DH, cites TfL Open Data. Operator market page independently identifies same station and postcode."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:tfl-failed",
+      "sourceId": "source:https://tfl.gov.uk/tube/stop/940GZZLUHWT/hounslow-west-underground-station/",
+      "url": "https://tfl.gov.uk/tube/stop/940GZZLUHWT/hounslow-west-underground-station/",
+      "publisher": "Transport for London",
+      "role": "primary-transport-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct page attempt",
+      "facts": "No page content retrieved."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:surrey",
+      "sourceId": "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "publisher": "Croydon Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "34–60",
+      "facts": "Surrey Street Market, Surrey Street Croydon; Mon–Sat 06:00–18:00 and Sun 10:30–17:00."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:romford",
+      "sourceId": "source:https://www.havering.gov.uk/romford",
+      "url": "https://www.havering.gov.uk/romford",
+      "publisher": "Havering Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "65–69",
+      "facts": "Romford Market Wed/Fri/Sat; additional Christmas trading dates not specified for 2027. Links dedicated market page."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:romford-detail",
+      "sourceId": "source:https://www.havering.gov.uk/business-havering/romford-market-1",
+      "url": "https://www.havering.gov.uk/business-havering/romford-market-1",
+      "publisher": "Havering Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "47–79",
+      "facts": "Romford Market at Market Place RM1 3ER; Wed/Fri 09:00–16:30, Sat 09:00–17:00."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:bromley",
+      "sourceId": "source:https://www.bromley.gov.uk/markets/bromley-charter-market",
+      "url": "https://www.bromley.gov.uk/markets/bromley-charter-market",
+      "publisher": "Bromley Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "28–40",
+      "facts": "Bromley Charter Market in High Street pedestrian area; regular Thu/Fri/Sat 09:00–17:00. Additional daily trading 10–24 December 2026 only."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:enfield",
+      "sourceId": "source:https://enfieldmarket.co.uk/visit/",
+      "url": "https://enfieldmarket.co.uk/visit/",
+      "publisher": "Enfield Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "14–27",
+      "facts": "Enfield Market, Church Street EN2 6LN; Thu/Fri/Sat 09:00–16:00. Page timestamp 24 November 2026."
+    },
+    {
+      "id": "published:2026-12-05:outer-borough-ten:harrow-failed",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "publisher": "AccessAble",
+      "role": "accessibility-guide",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Initial open returned cookie text; follow-up at opening times and line 224 failed",
+      "facts": "Search index snippet identifies South Harrow Market, Northolt Road HA2 0EU, Monday 07:30–19:30 only. Full relevant page section could not be retrieved; no entire week schedule confirmed."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Bromley Charter Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "High Street pedestrian area, Bromley",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "bromleyCharterMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.bromley.gov.uk/markets/bromley-charter-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:bromley"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–16:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Enfield Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Church Street, Enfield EN2 6LN",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "enfieldMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://enfieldmarket.co.uk/visit/",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:enfield"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "hours",
+      "value": "06:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "name",
+      "value": "Hounslow West Market and Car Boot",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow",
+        "published:2026-12-05:outer-borough-ten:station"
+      ],
+      "rationale": "Operator identifies station car park TW3 3DH; station directory gives matching Bath Road address and postcode."
+    },
+    {
+      "productionId": "hounslowWestMarketCarBoot",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:hounslow"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "07:00–15:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Source supports matching ordinary trading hours."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "New Addington Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          2,
+          5
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Central Parade, New Addington, Croydon CR0 0JD",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "newAddingtonMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.braymarkets.co.uk/new-addington-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:addington"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–16:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Dedicated council page confirms Wed/Fri 09:00–16:30; matches current weekday map."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "09:00–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Dedicated council page confirms Sat 09:00–17:00; matches current Saturday slot."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Romford Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          3,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Market Place, Romford",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford",
+        "published:2026-12-05:outer-borough-ten:romford-detail"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "romfordMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.havering.gov.uk/romford",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:romford"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "07:30–19:30",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "South Harrow Indoor Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Northolt Road, South Harrow HA2 0EU",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "southHarrowIndoorMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:harrow-failed"
+      ],
+      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "category",
+      "value": "markets",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Project category follows description of retail market; editorial classification."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "exclusions",
+      "value": {
+        "dates": [
+          "2027-01-01",
+          "2027-12-25",
+          "2027-12-26"
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "06:00–18:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Council confirms Mon–Sat 06:00–18:00; matches weekday map."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "hours",
+      "value": "10:30–17:00",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Council confirms Sunday 10:30–17:00; matches Sunday slot."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "name",
+      "value": "Surrey Street Market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Named event is identified by source."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "recurrence",
+      "value": {
+        "weekdays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Source states matching standing weekday pattern, not every 2027 date."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "venue",
+      "value": "Surrey Street, Croydon",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Source gives matching street/venue and locality."
+    },
+    {
+      "productionId": "surreyStreetMarket",
+      "scope": "normal",
+      "field": "visitorLink",
+      "value": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:outer-borough-ten:surrey"
+      ],
+      "rationale": "Exact published URL retrieved and identifies relevant market."
+    }
+  ]
+}
