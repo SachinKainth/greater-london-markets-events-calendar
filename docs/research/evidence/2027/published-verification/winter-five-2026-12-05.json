@@ -1,0 +1,980 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "Live source inspection with exact field/date scope, source access failures and limitations preserved.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:winter-five:hyde",
+      "sourceId": "source:https://hydeparkwinterwonderland.com/tickets-guide/",
+      "url": "https://hydeparkwinterwonderland.com/tickets-guide/",
+      "publisher": "Hyde Park Winter Wonderland",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Opening dates and hours, lines 65–89",
+      "facts": "Season 19 November 2026–3 January 2027, daily except Christmas Day. 1 January opens at 11:00; default start 10:00 on 2–3 January; all close 22:00. Entry requires a ticket."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:kings",
+      "sourceId": "source:https://www.kingscross.co.uk/event/kings-cross-winter-market",
+      "url": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
+      "publisher": "King's Cross estate",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "58–68, 79–110",
+      "facts": "Market at Granary Square from 26 November 2026 to 3 January 2027; closed 1 January; 2 and 3 January 11:00–22:00; free entry. Weather-related changes possible."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:kingston-bid",
+      "sourceId": "source:https://kingstonuponthames.info/christmas",
+      "url": "https://kingstonuponthames.info/christmas",
+      "publisher": "Kingston First",
+      "role": "BID",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "73–77",
+      "facts": "Christmas market is part of Kingston festivities; page links separate market website; no January-specific dates or hours in this section."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:kingston-press",
+      "sourceId": "source:https://kingstonwire.co.uk/kingston-christmas-market/",
+      "url": "https://kingstonwire.co.uk/kingston-christmas-market/",
+      "publisher": "Kingston Wire",
+      "role": "local-press",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": "2026-09-05",
+      "outcome": "retrieved-page-text",
+      "locator": "32–39, 49–75",
+      "facts": "Updated 3 December 2026. Ancient Market Place KT1 1JS runs to 3 January 2027; All Saints ends 24 December. Gift stalls Sunday–Wednesday 10:00–18:00, Thursday–Saturday 10:00–20:00; bar, food and entertainment close later. Newspaper attributes hours to market. No stage on New Year's Day."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:kingston-failed",
+      "sourceId": "source:https://www.kingstonchristmasmarket.co.uk/",
+      "url": "https://www.kingstonchristmasmarket.co.uk/",
+      "publisher": "Kingston Christmas Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval via BID link",
+      "facts": "No content retrieved."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:kingston-plan-failed",
+      "sourceId": "source:https://www.kingstonchristmasmarket.co.uk/plan-your-visit/",
+      "url": "https://www.kingstonchristmasmarket.co.uk/plan-your-visit/",
+      "publisher": "Kingston Christmas Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval via local newspaper link",
+      "facts": "No content retrieved."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:leicester",
+      "sourceId": "source:https://skateleicestersquare.co.uk/",
+      "url": "https://skateleicestersquare.co.uk/",
+      "publisher": "Underbelly / Skate Leicester Square",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26, 42–59, 68–70",
+      "facts": "Skating at Leicester Square 31 October 2026–3 January 2027, daily except Christmas Day; market stalls described alongside rink. London WC2H 7LU. Rink's schedule not necessarily stalls' schedule."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:light",
+      "sourceId": "source:https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "publisher": "Southbank Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "66–77, 178–185",
+      "facts": "Outdoor light artworks from 5 December 2026 to 10 January 2027; Riverside Terrace Level 2, Southbank Centre SE1 8XX. Free, no ticket."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:market",
+      "sourceId": "source:https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047",
+      "url": "https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047",
+      "publisher": "Southbank Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "63–84",
+      "facts": "Winter Market on Queen's Walk below Hungerford Bridge; stalls 11:00–22:00, bars 11:00–23:00; closed Friday 25 and Thursday 31 December, Friday 1 January and from Sunday 3 January onward; Saturday 2 January is last ordinary trading date."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:trafalgar",
+      "sourceId": "source:https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+      "url": "https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+      "publisher": "Underbelly",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–27",
+      "facts": "Christmas in Trafalgar Square market, 6 November 2026–3 January 2027; craft and festive food stalls at Trafalgar Square. No separate daily hours stated."
+    },
+    {
+      "id": "published:2026-12-05:winter-five:river",
+      "sourceId": "source:https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+      "url": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+      "publisher": "London Bridge City",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–34",
+      "facts": "Winter by the River 10 November 2026–3 January 2027. Daily 11:00–22:00 except listed festive exceptions; 3 January 11:00–17:00. Riverside market stalls at London Bridge City."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–22:00",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–22:00",
+      "dates": [
+        "2027-01-01"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Hyde Park Winter Wonderland",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Hyde Park, London",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "hydeParkWinterWonderland",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://hydeparkwinterwonderland.com/tickets-guide/",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:hyde"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–22:00",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "King's Cross Winter Market",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Granary Square, King's Cross, London",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "kingsCrossWinterMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kings"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press",
+        "published:2026-12-05:winter-five:kingston-failed",
+        "published:2026-12-05:winter-five:kingston-plan-failed"
+      ],
+      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–18:00",
+      "dates": [
+        "2027-01-03"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press",
+        "published:2026-12-05:winter-five:kingston-failed",
+        "published:2026-12-05:winter-five:kingston-plan-failed"
+      ],
+      "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "10:00–20:00",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press",
+        "published:2026-12-05:winter-five:kingston-failed",
+        "published:2026-12-05:winter-five:kingston-plan-failed"
+      ],
+      "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Kingston Christmas Market",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press",
+        "published:2026-12-05:winter-five:kingston-failed",
+        "published:2026-12-05:winter-five:kingston-plan-failed"
+      ],
+      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid",
+        "published:2026-12-05:winter-five:kingston-press",
+        "published:2026-12-05:winter-five:kingston-failed",
+        "published:2026-12-05:winter-five:kingston-plan-failed"
+      ],
+      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+    },
+    {
+      "productionId": "kingstonChristmasMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://kingstonuponthames.info/christmas",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:kingston-bid"
+      ],
+      "rationale": "Published BID Christmas page is accessible and links the market site."
+    },
+    {
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:leicester"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:winter-five:leicester"
+      ],
+      "rationale": "Skating season explicitly covers all three dates; accompanying stalls are described but their individual operating dates are not stated separately. Need market-scope confirmation."
+    },
+    {
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Leicester Square Christmas Market & Skate Leicester Square",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:leicester"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Leicester Square, London",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:leicester"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "leicesterSquareChristmasMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://skateleicestersquare.co.uk/",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:leicester"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "southbankWinterLight",
+      "scope": "explicit",
+      "field": "category",
+      "value": "exhibitions",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:light"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "southbankWinterLight",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:light"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "southbankWinterLight",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Southbank Centre Winter Light",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:light"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "southbankWinterLight",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Riverside Terrace, Southbank Centre, London SE1 8XX",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:light"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "southbankWinterLight",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03",
+        "2027-01-04",
+        "2027-01-05",
+        "2027-01-06",
+        "2027-01-07",
+        "2027-01-08",
+        "2027-01-09",
+        "2027-01-10"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:light"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-02"
+      ],
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–22:00",
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Southbank Centre Winter Market",
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Queen's Walk under Hungerford Bridge, London SE1",
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "southbankWinterMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.southbankcentre.co.uk/activity/winter-market/?eventId=925047",
+      "dates": [
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:market"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "trafalgarChristmasMarket",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:trafalgar"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "trafalgarChristmasMarket",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:trafalgar"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "trafalgarChristmasMarket",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Christmas in Trafalgar Square",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:trafalgar"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "trafalgarChristmasMarket",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Trafalgar Square, London",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:trafalgar"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "trafalgarChristmasMarket",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:trafalgar"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "category",
+      "value": "markets",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Editorial classification based on the described event activity."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Source announces the date set or continuous season covering the displayed dates."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–17:00",
+      "dates": [
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "11:00–22:00",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Source supports the hours for these dates or standing pattern."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Winter by the River",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Source identifies the event; descriptive normalisation retained."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "London Bridge City, riverside, London SE1",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Source supports displayed location."
+    },
+    {
+      "productionId": "winterByRiver",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:winter-five:river"
+      ],
+      "rationale": "Exact displayed visitor link retrieved and identifies relevant event."
+    }
+  ]
+}
