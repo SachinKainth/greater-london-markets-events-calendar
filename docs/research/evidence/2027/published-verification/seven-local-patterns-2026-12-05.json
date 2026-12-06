@@ -93,6 +93,71 @@
       "outcome": "retrieved-page-text",
       "locator": "0–17",
       "facts": "Every Sunday 10:00–14:00; Grove Park Farm House setting; exact Pavilion, Market Drive wording not on homepage."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:foodSt:licence",
+      "sourceId": "source:https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?ID=20362",
+      "url": "https://democraticservices.hounslow.gov.uk/ieDecisionDetails.aspx?ID=20362",
+      "publisher": "Hounslow Council",
+      "role": "primary-licensing-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-07-27",
+      "outcome": "retrieved-page-text",
+      "locator": "179–197, 267–268, 285–286",
+      "facts": "Decision dated 20 July 2026 and published 27 July grants premises licence for Food Street Market on Chiswick High Road, opening Sunday 11:00–16:00; entertainment limited to fourth Sunday while street trading licence remains in effect. This is a premises-licensing decision, not independent confirmation of every trading date."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:foodSt:calendar",
+      "sourceId": "source:https://chiswickcalendar.co.uk/event/foodst-old-market-place/2027-06-27/",
+      "url": "https://chiswickcalendar.co.uk/event/foodst-old-market-place/2027-06-27/",
+      "publisher": "The Chiswick Calendar",
+      "role": "secondary-local-calendar",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–16, 28–32, 63",
+      "facts": "Lists FoodSt at Old Market Place and ordinary fourth Sunday 11:00–16:00 pattern, including projected June 2027 listing. Contains stale December boilerplate and advises checking organiser."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:foodSt:flower",
+      "sourceId": "source:https://chiswickflowermarket.com/about/",
+      "url": "https://chiswickflowermarket.com/about/",
+      "publisher": "Chiswick Flower Market",
+      "role": "secondary-neighbouring-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "40–42, 59–66",
+      "facts": "Describes shared Old Market Place location and Food St as fourth Sunday market."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:foodMarket:directions",
+      "sourceId": "source:https://thefoodmarketchiswick.com/find-us/",
+      "url": "https://thefoodmarketchiswick.com/find-us/",
+      "publisher": "The Food Market Chiswick",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–12",
+      "facts": "Visitor directions explicitly identify Pavilion, Market Drive, Chiswick W4 2RX."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:foodMarket:trust",
+      "sourceId": "source:https://dukesmeadowstrust.org/food-market-chiswick/",
+      "url": "https://dukesmeadowstrust.org/food-market-chiswick/",
+      "publisher": "Dukes Meadows Trust",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–11",
+      "facts": "Market is held by Grove Park Farm House; directions give Pavilion, Market Drive, Chiswick W4 2RX."
     }
   ],
   "checks": [
@@ -565,11 +630,27 @@
       "field": "venue",
       "value": "Old Market Place",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:foodSt"
+        "published:2026-12-05:seven-local:foodSt",
+        "published:2026-12-06:local-recheck:foodSt:licence",
+        "published:2026-12-06:local-recheck:foodSt:calendar",
+        "published:2026-12-06:local-recheck:foodSt:flower"
       ],
-      "rationale": "Exact published venue wording not established by retrieved page."
+      "rationale": "Council licensing decision supplies authorised hours and conditional fourth-Sunday entertainment scope; local calendar explicitly gives ordinary market hours, recurrence and venue, and neighbouring market corroborates the fourth-Sunday pattern. This supports the standing pattern, not guaranteed individual dates or December closures.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Old Market Place",
+          "observationIds": [
+            "published:2026-12-05:seven-local:foodSt"
+          ],
+          "rationale": "Exact published venue wording not established by retrieved page."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's trading licence and specific 2027 dates; no inference of Boxing Day closure."
     },
     {
       "productionId": "foodSt",
@@ -582,11 +663,32 @@
         "ordinal": 4
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:foodSt"
+        "published:2026-12-05:seven-local:foodSt",
+        "published:2026-12-06:local-recheck:foodSt:licence",
+        "published:2026-12-06:local-recheck:foodSt:calendar",
+        "published:2026-12-06:local-recheck:foodSt:flower"
       ],
-      "rationale": "Homepage does not establish this schedule."
+      "rationale": "Council licensing decision supplies authorised hours and conditional fourth-Sunday entertainment scope; local calendar explicitly gives ordinary market hours, recurrence and venue, and neighbouring market corroborates the fourth-Sunday pattern. This supports the standing pattern, not guaranteed individual dates or December closures.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "weekdays": [
+              0
+            ],
+            "ordinal": 4
+          },
+          "observationIds": [
+            "published:2026-12-05:seven-local:foodSt"
+          ],
+          "rationale": "Homepage does not establish this schedule."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's trading licence and specific 2027 dates; no inference of Boxing Day closure."
     },
     {
       "productionId": "foodSt",
@@ -634,11 +736,27 @@
       "field": "hours",
       "value": "11:00–16:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:foodSt"
+        "published:2026-12-05:seven-local:foodSt",
+        "published:2026-12-06:local-recheck:foodSt:licence",
+        "published:2026-12-06:local-recheck:foodSt:calendar",
+        "published:2026-12-06:local-recheck:foodSt:flower"
       ],
-      "rationale": "Homepage does not establish this schedule."
+      "rationale": "Council licensing decision supplies authorised hours and conditional fourth-Sunday entertainment scope; local calendar explicitly gives ordinary market hours, recurrence and venue, and neighbouring market corroborates the fourth-Sunday pattern. This supports the standing pattern, not guaranteed individual dates or December closures.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "11:00–16:00",
+          "observationIds": [
+            "published:2026-12-05:seven-local:foodSt"
+          ],
+          "rationale": "Homepage does not establish this schedule."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's trading licence and specific 2027 dates; no inference of Boxing Day closure."
     },
     {
       "productionId": "foodMarket",
@@ -658,11 +776,26 @@
       "field": "venue",
       "value": "Pavilion, Market Drive",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:foodMarket"
+        "published:2026-12-05:seven-local:foodMarket",
+        "published:2026-12-06:local-recheck:foodMarket:directions",
+        "published:2026-12-06:local-recheck:foodMarket:trust"
       ],
-      "rationale": "Exact published venue wording not established by retrieved page."
+      "rationale": "Operator and trust visitor directions both establish the exact short displayed venue wording.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Pavilion, Market Drive",
+          "observationIds": [
+            "published:2026-12-05:seven-local:foodMarket"
+          ],
+          "rationale": "Exact published venue wording not established by retrieved page."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's location and any holiday-specific notices."
     },
     {
       "productionId": "foodMarket",
