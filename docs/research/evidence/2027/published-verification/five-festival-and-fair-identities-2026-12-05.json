@@ -119,6 +119,45 @@
       "outcome": "retrieved-page-text",
       "locator": "134–171",
       "facts": "Ribbon dance workshop in same festival, various times on 6–7 February 2027, advance booking required; tickets free."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:goldsmithsFair:apply",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/apply/",
+      "url": "https://www.goldsmithsfair.co.uk/apply/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–16, 22–26",
+      "facts": "2027 applications open in January; first week 21–26 September, second 28 September–3 October; applicants must attend their stand for the full week."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:goldsmithsFair:home",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/",
+      "url": "https://www.goldsmithsfair.co.uk/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–13",
+      "facts": "Homepage gives 21–26 September and 28 September–3 October 2027."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:goldsmithsFair:about",
+      "sourceId": "source:https://www.goldsmithsfair.co.uk/about-us/",
+      "url": "https://www.goldsmithsfair.co.uk/about-us/",
+      "publisher": "Goldsmiths' Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–18",
+      "facts": "About page still gives 21–27 September 2027 for first week and 28 September–3 October for second."
     }
   ],
   "checks": [
@@ -258,12 +297,42 @@
         "2027-10-02",
         "2027-10-03"
       ],
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:five-festival:gold",
-        "published:2026-12-05:five-festival:gold-about"
+        "published:2026-12-05:five-festival:gold-about",
+        "published:2026-12-06:second-dispute:goldsmithsFair:apply",
+        "published:2026-12-06:second-dispute:goldsmithsFair:home",
+        "published:2026-12-06:second-dispute:goldsmithsFair:about"
       ],
-      "rationale": "Homepage supports published dates, but About page includes 27 September. Retain disagreement pending organiser clarification; recheck when 2027 ticket schedule published."
+      "rationale": "The 2027 exhibitor application schedule and homepage both give 21–26 September and 28 September–3 October. The application requires exhibitors to attend the full week and is operationally specific; prefer it over the About page's 27 September endpoint. Preserve the inconsistency; no 27 September opening inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": [
+            "2027-09-21",
+            "2027-09-22",
+            "2027-09-23",
+            "2027-09-24",
+            "2027-09-25",
+            "2027-09-26",
+            "2027-09-28",
+            "2027-09-29",
+            "2027-09-30",
+            "2027-10-01",
+            "2027-10-02",
+            "2027-10-03"
+          ],
+          "observationIds": [
+            "published:2026-12-05:five-festival:gold",
+            "published:2026-12-05:five-festival:gold-about"
+          ],
+          "rationale": "Homepage supports published dates, but About page includes 27 September. Retain disagreement pending organiser clarification; recheck when 2027 ticket schedule published."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck public ticket dates when the 2027 ticket programme is released."
     },
     {
       "productionId": "grandDesignsLive",
