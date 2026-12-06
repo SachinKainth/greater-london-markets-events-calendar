@@ -171,6 +171,32 @@
       "outcome": "retrieved-page-text",
       "locator": "88–94,152–175,200–204,227–247",
       "facts": "2027 dates 13–16 May; Thursday and Friday are industry days, public event Saturday and Sunday. Entrance listed at F Block G1 Ely's Yard E1 6QR and 15 Hanbury Street E1 6QR. Session hours explicitly refer to 2026, not 2027."
+    },
+    {
+      "id": "published:2026-12-06:gardens-hours:home",
+      "sourceId": "source:https://londongardenstrust.org/events/london-open-gardens/",
+      "url": "https://londongardenstrust.org/events/london-open-gardens/",
+      "publisher": "London Parks & Gardens",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "76–84",
+      "facts": "2027 participating garden list will be announced in early 2027; no individual opening timetable published in retrieved page."
+    },
+    {
+      "id": "published:2026-12-06:gardens-hours:ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/london-open-gardens-5-6-june-2027-unlocking-100-secret-gardens-tickets-2004809097980?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.co.uk/e/london-open-gardens-5-6-june-2027-unlocking-100-secret-gardens-tickets-2004809097980?aff=ebdssbdestsearch",
+      "publisher": "London Parks & Gardens via Eventbrite",
+      "role": "primary-organiser-ticketing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "132–150,189–195",
+      "facts": "Weekend ticket envelope 5 June 09:00 to 6 June 19:00, multi-location event. Organiser repeats participant list will be announced in early 2027; no individual garden times supplied. Do not apply envelope to each garden."
     }
   ],
   "checks": [
@@ -569,11 +595,26 @@
         "2027-06-05",
         "2027-06-06"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-cultural:gardens"
+        "published:2026-12-05:seven-cultural:gardens",
+        "published:2026-12-06:gardens-hours:home",
+        "published:2026-12-06:gardens-hours:ticket"
       ],
-      "rationale": "Participating garden list due early 2027; source does not explicitly announce when individual opening hours will be published. Recheck when garden list is released."
+      "rationale": "The displayed text is a pending-information qualification, not a numerical opening-hour claim. Both organiser announcement and authorised ticket page say garden participants have yet to be announced. Individual opening times therefore remain to be announced; no specific publication date or universal 09:00–19:00 opening is asserted.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Individual garden opening times to be announced",
+          "observationIds": [
+            "published:2026-12-05:seven-cultural:gardens"
+          ],
+          "rationale": "Participating garden list due early 2027; source does not explicitly announce when individual opening hours will be published. Recheck when garden list is released."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check early 2027 participating-garden list and subsequent individual opening-time listings."
     },
     {
       "productionId": "londonOpenGardens",
