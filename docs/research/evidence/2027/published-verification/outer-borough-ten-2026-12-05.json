@@ -275,6 +275,58 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct open",
       "facts": "Indexed hours 07:30–19:30 not retrieved as page text."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:enfield",
+      "sourceId": "source:https://enfieldmarket.co.uk/visit/",
+      "url": "https://enfieldmarket.co.uk/visit/",
+      "publisher": "Enfield Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "14–27,70–77",
+      "facts": "Updated 24 November 2026; Thursday–Saturday 09:00–16:00; no festive closure policy."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:romford",
+      "sourceId": "source:https://www.havering.gov.uk/romford",
+      "url": "https://www.havering.gov.uk/romford",
+      "publisher": "Havering Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "65–69",
+      "facts": "Wednesday, Friday, Saturday with extra trading days before Christmas; no 2027 closure list."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:surrey-visitor",
+      "sourceId": "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/surrey-street-market",
+      "publisher": "Croydon Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "34–60",
+      "facts": "Daily public market; Christmas-themed events noted but no closure dates."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:surrey-trader",
+      "sourceId": "source:https://www.croydon.gov.uk/business-licences-and-tenders/markets/surrey-street-market",
+      "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/surrey-street-market",
+      "publisher": "Croydon Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–55,80–90",
+      "facts": "Council pitch application page says seven days weekly, gives market-inspector contact; no blanket festive closure policy."
     }
   ],
   "checks": [
@@ -393,16 +445,34 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:enfield"
+        "published:2026-12-05:outer-borough-ten:enfield",
+        "published:2026-12-06:market-specific-late:enfield"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Current operator visit page establishes ordinary days but not festive dates. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-12-26. Remaining dates are not promoted.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:enfield"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "enfieldMarket",
@@ -681,17 +751,36 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:outer-borough-ten:romford",
-        "published:2026-12-05:outer-borough-ten:romford-detail"
+        "published:2026-12-05:outer-borough-ten:romford-detail",
+        "published:2026-12-06:market-specific-late:romford"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Council town-centre guide mentions extra pre-Christmas trading only. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-12-26. Remaining dates are not promoted.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:romford",
+            "published:2026-12-05:outer-borough-ten:romford-detail"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "romfordMarket",
@@ -1187,9 +1276,29 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:surrey"
+        "published:2026-12-05:outer-borough-ten:surrey",
+        "published:2026-12-06:market-specific-late:surrey-visitor",
+        "published:2026-12-06:market-specific-late:surrey-trader"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Visitor and stall application pages establish no complete festive policy.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:surrey"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "surreyStreetMarket",

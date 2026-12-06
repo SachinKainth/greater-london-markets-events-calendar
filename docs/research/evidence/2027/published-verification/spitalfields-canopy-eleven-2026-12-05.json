@@ -145,6 +145,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct open from indexed holiday notice",
       "facts": "Indexed notice refers to 2026 Christmas and 2027 New Year, with apparent year typos; direct retrieval failed. No source text relied upon."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:canopy",
+      "sourceId": "source:https://canopymarket.co.uk/",
+      "url": "https://canopymarket.co.uk/",
+      "publisher": "Canopy Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "38–76,161–171",
+      "facts": "Normal Friday–Sunday full market; 2026 Christmas Under the Canopy 20 November–23 December with different schedule; no 2027 festive closure list."
     }
   ],
   "checks": [
@@ -174,9 +187,28 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+        "published:2026-12-05:spitalfields-canopy-eleven:canopy",
+        "published:2026-12-06:market-specific-late:canopy"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Seasonal 2026 programme cannot establish 2027 holiday exceptions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:canopy"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "canopyMarket",

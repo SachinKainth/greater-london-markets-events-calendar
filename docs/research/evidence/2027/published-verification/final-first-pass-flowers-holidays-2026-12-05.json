@@ -106,6 +106,32 @@
       "outcome": "access-blocked",
       "locator": "Direct page retrieval, line 0",
       "facts": "Verification challenge returned instead of homepage text. Alternative organiser directions and calendar pages were readable."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:maltby",
+      "sourceId": "source:https://www.maltbystreetmarket.co.uk/",
+      "url": "https://www.maltbystreetmarket.co.uk/",
+      "publisher": "Maltby Street Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–30",
+      "facts": "Reopens Saturday 9 January 2027 after last trading on 20 December 2026; published weekend rule already starts 9 January."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:goeast",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market",
+      "url": "https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market",
+      "publisher": "Southwark Presents",
+      "role": "secondary-community-submitted-listing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "35–52,87–125",
+      "facts": "Publicly contributed listing for distinct Go East vintage/ makers market along Maltby Street includes 2 and 3 January. Does not establish Ropewalk food market trading."
     }
   ],
   "checks": [
@@ -304,7 +330,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -312,9 +337,29 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:final-flowers-holidays:maltby"
+        "published:2026-12-05:final-flowers-holidays:maltby",
+        "published:2026-12-06:market-specific-late:maltby",
+        "published:2026-12-06:market-specific-late:goeast"
       ],
-      "rationale": "Current notice confirms 9 January 2027 reopening, so New Year exclusion is redundant under rule bounds. No December 2027 closure schedule published; do not extrapolate the December 2026 closing date."
+      "rationale": "Current notice confirms 9 January 2027 reopening, so New Year exclusion is redundant under rule bounds. No December 2027 closure schedule published; do not extrapolate the December 2026 closing date. Fresh operator announcement reconfirms reopening bound; separate Go East listing must not be conflated with the food market. Removed only non-operative dates (outside the normal rule's weekdays or bounds): 2027-01-01. Remaining dates are not promoted.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:final-flowers-holidays:maltby"
+          ],
+          "rationale": "Current notice confirms 9 January 2027 reopening, so New Year exclusion is redundant under rule bounds. No December 2027 closure schedule published; do not extrapolate the December 2026 closing date."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "sevenSistersMarket",

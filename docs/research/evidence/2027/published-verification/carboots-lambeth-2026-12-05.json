@@ -262,6 +262,32 @@
       "outcome": "retrieved-page-text",
       "locator": "69–79",
       "facts": "England and Wales 2027 Good Friday 26 March, Easter Monday 29 March, summer bank holiday Monday 30 August. Intervening Easter Sunday 28 March and Sunday of August bank holiday weekend 29 August."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:brixton-visit",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "url": "https://brixtonvillage.com/visit/",
+      "publisher": "Brixton Village",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "49–56",
+      "facts": "Open seven days, individual stores and restaurants vary."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:brixton-festive",
+      "sourceId": "source:https://brixtonvillage.com/gift-brixton/",
+      "url": "https://brixtonvillage.com/gift-brixton/",
+      "publisher": "Brixton Village",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "255–289",
+      "facts": "2026 festive programme explicitly opens 27–30 December and New Year's Eve party; no complete 2027 holiday closure policy."
     }
   ],
   "checks": [
@@ -893,9 +919,36 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:market-specific-late:brixton-visit",
+        "published:2026-12-06:market-specific-late:brixton-festive"
       ],
-      "rationale": "Exact 2027 exclusion list is not established."
+      "rationale": "Exact 2027 exclusion list is not established. Ordinary and 2026 festive sources do not support withholding all 2027 bank holidays; review with operator before changing public exception scope.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-26",
+              "2027-03-29",
+              "2027-05-03",
+              "2027-05-31",
+              "2027-08-30",
+              "2027-12-25",
+              "2027-12-26",
+              "2027-12-27",
+              "2027-12-28"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Exact 2027 exclusion list is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "brixtonVillageMarketRow",

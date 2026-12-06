@@ -76,3 +76,10 @@ test("Portobello full street market follows its standing holiday policy",()=>{
  expect(rule.exclude.dates).toEqual(["2027-01-01","2027-12-25"]);
  expect(calendarData.holidayReviewEventIds).not.toContain(rule.eventId);
 });
+
+test.each([["shepherdsBushMarket",["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"],["2027-12-26"]],["enfieldMarket",["2027-01-01","2027-12-25"],["2027-12-26"]],["romfordMarket",["2027-01-01","2027-12-25"],["2027-12-26"]],["barkingMarket",["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"],["2027-12-26"]],["woodStreetIndoorMarket",["2027-01-01","2027-12-25"],["2027-12-26"]],["maltbyStreetMarket",["2027-12-25","2027-12-26"],["2027-01-01"]]])("%s retains operative unresolved festive dates only",(id,dates,removed)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+ for(const date of removed)expect(rule.exclude.dates).not.toContain(date);
+});
