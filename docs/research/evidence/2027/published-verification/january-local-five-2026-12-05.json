@@ -93,6 +93,58 @@
       "outcome": "retrieved-page-text",
       "locator": "0–43, 119–137",
       "facts": "Listing credits LOANHOOD EVENTS; 9 January 2027 11:30–15:30, Barking Learning Centre 2 Town Square IG11 7NB; drop-off 11:30–15:00, swapping 12:00–15:30. Text refers to upcoming Halloween despite January date, suggesting reused description. Original ticket unavailable."
+    },
+    {
+      "id": "published:2026-12-06:loanhood-retrieval:directory",
+      "sourceId": "source:https://www.eventbrite.co.uk/d/united-kingdom--london/clothes-swap/?page=0",
+      "url": "https://www.eventbrite.co.uk/d/united-kingdom--london/clothes-swap/?page=0",
+      "publisher": "Eventbrite",
+      "role": "primary-ticket-platform",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "228–241, link 63",
+      "facts": "Directory lists LOANHOOD Barking & Dagenham Clothes Swap, Saturday 9 January at 11:30, Barking Learning Centre. Clicking the event link yielded the full listing."
+    },
+    {
+      "id": "published:2026-12-06:loanhood-retrieval:ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbdestsearch",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbdestsearch",
+      "publisher": "LOANHOOD EVENTS via Eventbrite",
+      "role": "primary-organiser-ticketing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "103–150, 187–193",
+      "facts": "Organiser-authored listing for Saturday 9 January 2027, 11:30–15:30; Barking Learning Centre (Library), 2 Town Square, IG11 7NB; drop-off 11:30–15:00, swap 12:00–15:30. Reused Halloween wording remains in description."
+    },
+    {
+      "id": "published:2026-12-06:loanhood-retrieval:mirror",
+      "sourceId": "source:https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+      "url": "https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+      "publisher": "StayHappening",
+      "role": "secondary-event-mirror",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "5–16,25–52,125–131",
+      "facts": "Mirror credits organiser and matches venue and drop/swap times; not independent of ticket copy."
+    },
+    {
+      "id": "published:2026-12-06:loanhood-retrieval:bare-failed",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "publisher": "Eventbrite",
+      "role": "primary-ticket-platform",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Bare canonical URL returned inaccessible; the same stable Eventbrite event ID with directory affiliate query was retrieved in full."
     }
   ],
   "checks": [
@@ -206,12 +258,30 @@
       "dates": [
         "2027-01-09"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:january-local-five:loanhood-mirror",
-        "published:2026-12-05:january-local-five:loanhood-failed"
+        "published:2026-12-06:loanhood-retrieval:directory",
+        "published:2026-12-06:loanhood-retrieval:ticket",
+        "published:2026-12-06:loanhood-retrieval:mirror"
       ],
-      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+      "rationale": "The Eventbrite directory led to the organiser-authored edition-specific ticket page with explicit 2027 date, name, full address and separate drop/swap times. Reused Halloween prose is retained as a warning but does not contradict structured date or event details.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-01-09"
+          ],
+          "observationIds": [
+            "published:2026-12-05:january-local-five:loanhood-mirror",
+            "published:2026-12-05:january-local-five:loanhood-failed"
+          ],
+          "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser ticket listing and current event details before 9 January; copied Halloween prose is stale."
     },
     {
       "productionId": "loanhoodBarkingClothesSwap",
@@ -221,12 +291,28 @@
       "dates": [
         "2027-01-09"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:january-local-five:loanhood-mirror",
-        "published:2026-12-05:january-local-five:loanhood-failed"
+        "published:2026-12-06:loanhood-retrieval:directory",
+        "published:2026-12-06:loanhood-retrieval:ticket",
+        "published:2026-12-06:loanhood-retrieval:mirror"
       ],
-      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+      "rationale": "The Eventbrite directory led to the organiser-authored edition-specific ticket page with explicit 2027 date, name, full address and separate drop/swap times. Reused Halloween prose is retained as a warning but does not contradict structured date or event details.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "11:30–15:30 (drop-off from 11:30; swap from 12:00)",
+          "observationIds": [
+            "published:2026-12-05:january-local-five:loanhood-mirror",
+            "published:2026-12-05:january-local-five:loanhood-failed"
+          ],
+          "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser ticket listing and current event details before 9 January; copied Halloween prose is stale."
     },
     {
       "productionId": "loanhoodBarkingClothesSwap",
@@ -236,12 +322,28 @@
       "dates": [
         "2027-01-09"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:january-local-five:loanhood-mirror",
-        "published:2026-12-05:january-local-five:loanhood-failed"
+        "published:2026-12-06:loanhood-retrieval:directory",
+        "published:2026-12-06:loanhood-retrieval:ticket",
+        "published:2026-12-06:loanhood-retrieval:mirror"
       ],
-      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+      "rationale": "The Eventbrite directory led to the organiser-authored edition-specific ticket page with explicit 2027 date, name, full address and separate drop/swap times. Reused Halloween prose is retained as a warning but does not contradict structured date or event details.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "LOANHOOD Barking & Dagenham Clothes Swap",
+          "observationIds": [
+            "published:2026-12-05:january-local-five:loanhood-mirror",
+            "published:2026-12-05:january-local-five:loanhood-failed"
+          ],
+          "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser ticket listing and current event details before 9 January; copied Halloween prose is stale."
     },
     {
       "productionId": "loanhoodBarkingClothesSwap",
@@ -251,12 +353,28 @@
       "dates": [
         "2027-01-09"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:january-local-five:loanhood-mirror",
-        "published:2026-12-05:january-local-five:loanhood-failed"
+        "published:2026-12-06:loanhood-retrieval:directory",
+        "published:2026-12-06:loanhood-retrieval:ticket",
+        "published:2026-12-06:loanhood-retrieval:mirror"
       ],
-      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+      "rationale": "The Eventbrite directory led to the organiser-authored edition-specific ticket page with explicit 2027 date, name, full address and separate drop/swap times. Reused Halloween prose is retained as a warning but does not contradict structured date or event details.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+          "observationIds": [
+            "published:2026-12-05:january-local-five:loanhood-mirror",
+            "published:2026-12-05:january-local-five:loanhood-failed"
+          ],
+          "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser ticket listing and current event details before 9 January; copied Halloween prose is stale."
     },
     {
       "productionId": "loanhoodBarkingClothesSwap",
@@ -269,9 +387,27 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:january-local-five:loanhood-mirror",
-        "published:2026-12-05:january-local-five:loanhood-failed"
+        "published:2026-12-05:january-local-five:loanhood-failed",
+        "published:2026-12-06:loanhood-retrieval:directory",
+        "published:2026-12-06:loanhood-retrieval:ticket",
+        "published:2026-12-06:loanhood-retrieval:mirror",
+        "published:2026-12-06:loanhood-retrieval:bare-failed"
       ],
-      "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+      "rationale": "The published bare event link remains inaccessible in direct retrieval; the same event ID with the query supplied by Eventbrite directory was retrieved. Link correction is separately required; do not mark exact bare URL supported.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+          "observationIds": [
+            "published:2026-12-05:january-local-five:loanhood-mirror",
+            "published:2026-12-05:january-local-five:loanhood-failed"
+          ],
+          "rationale": "Secondary mirror supports the value but original organiser ticket page is inaccessible; reused seasonal wording limits confidence. Do not mark as independently verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser ticket listing and current event details before 9 January; copied Halloween prose is stale."
     },
     {
       "productionId": "myddletonRoadMarket",
