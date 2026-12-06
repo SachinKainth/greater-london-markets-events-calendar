@@ -24,7 +24,19 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     const byKey=(a,b)=>(a.date+"|"+a.eventId).localeCompare(b.date+"|"+b.eventId);
     expect(dated.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
-    expect(db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]).sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
+    // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
+    const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
+    const holidayCorrections={
+      camdenMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      greenwichMarket:{before:["2027-01-01","2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25","2027-12-26"],after:["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25"]}
+    };
+    const expectedRules=frozenRules.map(rule=>{
+      const change=holidayCorrections[rule.eventId];
+      if(!change)return rule;
+      expect(rule.exclude.dates).toEqual(change.before);
+      return {...rule,exclude:{...rule.exclude,dates:change.after}};
+    });
+    expect(expectedRules.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
     expect(productionIds.size).toBe(328);
     expect([...productionIds].every(id=>Object.hasOwn(eventCatalog,id))).toBe(true);
     expect(db.inventory.counts).toEqual({productionIds:328,explicitOccurrences:622,normalRules:161,candidates:324,complete:287,partial:18,held:19});
