@@ -132,6 +132,32 @@
       "outcome": "retrieved-page-text",
       "locator": "28–39,48–51",
       "facts": "Stepney Farmers' Market Saturday 10:00–15:00 at Stepney City Farm, Stepney Green E1 3DG."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:southwark-community-food-twelve",
+      "sourceId": "source:https://moderngov.southwark.gov.uk/documents/g8565/Public%20reports%20pack%20Thursday%2025-Jun-2026%2010.00%20Licensing%20Sub-Committee.pdf?T=10",
+      "url": "https://moderngov.southwark.gov.uk/documents/g8565/Public%20reports%20pack%20Thursday%2025-Jun-2026%2010.00%20Licensing%20Sub-Committee.pdf?T=10",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-06-16",
+      "outcome": "retrieved-page-text",
+      "locator": "25 June 2026 agenda pp.1,6,25; PDF pages 4,9,28; Appendix B clause 36, visually inspected",
+      "facts": "2026 licensing report states standard conditions apply to scheduled markets. Appendix A explicitly lists Bermondsey Antiques Friday, East Street Tue–Sun, Blue Mon–Sat, North Cross Road Mon–Sat permitted, Camberwell Green and Canada Water Mon–Sat. Clause 36 prohibits Christmas Day, Boxing Day and New Year's Day trading on a market day unless prior agreement is reached. Standing default, not announcement of 2027 closure."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:north-cross-road",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/north-cross-road",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/north-cross-road",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "33–35",
+      "facts": "Council visitor page confirms Saturday market; licensing schedule permits Mon–Sat, so use narrower public pattern."
     }
   ],
   "checks": [
@@ -729,17 +755,35 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:community-food-twelve:northcross"
+        "published:2026-12-06:standing-holiday:southwark-community-food-twelve",
+        "published:2026-12-06:standing-holiday:north-cross-road"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "The June 2026 licensing report explicitly applies its standard conditions to the named market schedule, and clause 36 prohibits holiday trading unless specially agreed. The listed dates are the operative intersections with the narrower published ordinary schedule. This establishes a default standing exclusion, not confirmation that no exception will be agreed in 2027. Redundant nontrading dates are removed where applicable.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:community-food-twelve:northcross"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck 2027 market-specific festive notices and any agreed exception to the standing licence conditions."
     },
     {
       "productionId": "northCrossRoadMarket",

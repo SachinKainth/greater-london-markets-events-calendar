@@ -87,6 +87,9 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
     const holidayCorrections={
+      northCrossRoadMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      bermondseyAntiqueMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
+      blueMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
       lfmHighStreetKensington:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
       lfmIslington:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
       lfmMarylebone:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},

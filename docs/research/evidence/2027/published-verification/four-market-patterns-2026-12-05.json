@@ -67,6 +67,32 @@
       "outcome": "retrieved-page-text",
       "locator": "8–13",
       "facts": "Essex House Surgery, Station Road, Barnes, London SW13 0LW."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:southwark-four-market-patterns",
+      "sourceId": "source:https://moderngov.southwark.gov.uk/documents/g8565/Public%20reports%20pack%20Thursday%2025-Jun-2026%2010.00%20Licensing%20Sub-Committee.pdf?T=10",
+      "url": "https://moderngov.southwark.gov.uk/documents/g8565/Public%20reports%20pack%20Thursday%2025-Jun-2026%2010.00%20Licensing%20Sub-Committee.pdf?T=10",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-06-16",
+      "outcome": "retrieved-page-text",
+      "locator": "25 June 2026 agenda pp.1,6,25; PDF pages 4,9,28; Appendix B clause 36, visually inspected",
+      "facts": "2026 licensing report states standard conditions apply to scheduled markets. Appendix A explicitly lists Bermondsey Antiques Friday, East Street Tue–Sun, Blue Mon–Sat, North Cross Road Mon–Sat permitted, Camberwell Green and Canada Water Mon–Sat. Clause 36 prohibits Christmas Day, Boxing Day and New Year's Day trading on a market day unless prior agreement is reached. Standing default, not announcement of 2027 closure."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:blue-market",
+      "sourceId": "source:https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–40",
+      "facts": "Council markets team manages the market; public visitor schedule Monday–Saturday."
     }
   ],
   "checks": [
@@ -341,17 +367,34 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+        "published:2026-12-06:standing-holiday:southwark-four-market-patterns"
       ],
-      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+      "rationale": "The June 2026 licensing report explicitly applies its standard conditions to the named market schedule, and clause 36 prohibits holiday trading unless specially agreed. The listed dates are the operative intersections with the narrower published ordinary schedule. This establishes a default standing exclusion, not confirmation that no exception will be agreed in 2027. Redundant nontrading dates are removed where applicable.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:four-patterns:bermondseyAntiqueMarket"
+          ],
+          "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck 2027 market-specific festive notices and any agreed exception to the standing licence conditions."
     },
     {
       "productionId": "blueMarket",
@@ -441,16 +484,35 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:four-patterns:blueMarket"
+        "published:2026-12-06:standing-holiday:southwark-four-market-patterns",
+        "published:2026-12-06:standing-holiday:blue-market"
       ],
-      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+      "rationale": "The June 2026 licensing report explicitly applies its standard conditions to the named market schedule, and clause 36 prohibits holiday trading unless specially agreed. The listed dates are the operative intersections with the narrower published ordinary schedule. This establishes a default standing exclusion, not confirmation that no exception will be agreed in 2027. Redundant nontrading dates are removed where applicable.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:four-patterns:blueMarket"
+          ],
+          "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck 2027 market-specific festive notices and any agreed exception to the standing licence conditions."
     }
   ]
 }
