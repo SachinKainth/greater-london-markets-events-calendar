@@ -327,6 +327,58 @@
       "outcome": "retrieved-page-text",
       "locator": "29–55,80–90",
       "facts": "Council pitch application page says seven days weekly, gives market-inspector contact; no blanket festive closure policy."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:bromley-trader",
+      "sourceId": "source:https://www.bromley.gov.uk/markets/bromley-charter-market/2",
+      "url": "https://www.bromley.gov.uk/markets/bromley-charter-market/2",
+      "publisher": "Bromley Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "34,79–95",
+      "facts": "Trader guidance states ordinary Thursday to Saturday 09:00–17:00 year round; cancellation guidance concerns weather, not a complete festive schedule."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:bromley-festive",
+      "sourceId": "source:https://www.bromley.gov.uk/events/event/860/bromley-charter-market-extended-christmas-trading",
+      "url": "https://www.bromley.gov.uk/events/event/860/bromley-charter-market-extended-christmas-trading",
+      "publisher": "Bromley Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "27–42",
+      "facts": "Council announces additional daily Christmas trading 10–24 December 2026; does not establish ordinary Christmas or New Year 2027 closures."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:bray-hounslow",
+      "sourceId": "source:https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+      "publisher": "Bray Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–65",
+      "facts": "Operator confirms Saturday and Sunday 06:00–15:00 at Hounslow West station; no festive exception stated."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:bray-addington",
+      "sourceId": "source:https://www.braymarkets.co.uk/new-addington-market",
+      "url": "https://www.braymarkets.co.uk/new-addington-market",
+      "publisher": "Bray Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–65",
+      "facts": "Operator confirms Tuesday and Friday 07:00–15:00 at Central Parade; no festive exception stated."
     }
   ],
   "checks": [
@@ -349,16 +401,36 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:bromley"
+        "published:2026-12-05:outer-borough-ten:bromley",
+        "published:2026-12-06:outer-local-operative:bromley-trader",
+        "published:2026-12-06:outer-local-operative:bromley-festive"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished. Newly retrieved operator/council material does not establish the retained festive dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:bromley"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "bromleyCharterMarket",
@@ -558,7 +630,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -566,9 +637,29 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:hounslow"
+        "published:2026-12-05:outer-borough-ten:hounslow",
+        "published:2026-12-06:outer-local-operative:bray-hounslow"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01; these cannot suppress a normal occurrence. Retained dates remain unestablished. Newly retrieved operator/council material does not establish the retained festive dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:hounslow"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "hounslowWestMarketCarBoot",
@@ -654,17 +745,35 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:addington"
+        "published:2026-12-05:outer-borough-ten:addington",
+        "published:2026-12-06:outer-local-operative:bray-addington"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-12-25, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished. Newly retrieved operator/council material does not establish the retained festive dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:addington"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "newAddingtonMarket",
@@ -908,8 +1017,7 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -925,7 +1033,7 @@
         "published:2026-12-06:harrow-visitor-scope:trade",
         "published:2026-12-06:harrow-visitor-scope:access"
       ],
-      "rationale": "Trade-association directory establishes indoor general retail and a Monday–Saturday standing schedule; no individual 2027 dates are claimed. Registered office matches current postcode but visitor postcode differs in tourism listing. Exact access guide and operator site remain inaccessible. Freshly retrieved tourism and trade pages still do not establish exact daily hours or festive exceptions; AccessAble direct retrieval again failed.",
+      "rationale": "Trade-association directory establishes indoor general retail and a Monday–Saturday standing schedule; no individual 2027 dates are claimed. Registered office matches current postcode but visitor postcode differs in tourism listing. Exact access guide and operator site remain inaccessible. Freshly retrieved tourism and trade pages still do not establish exact daily hours or festive exceptions; AccessAble direct retrieval again failed. Structural reconciliation against supported ordinary weekdays removes only 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -960,10 +1068,33 @@
             "published:2026-12-06:evening-operator:harrow-operator"
           ],
           "rationale": "Trade-association directory establishes indoor general retail and a Monday–Saturday standing schedule; no individual 2027 dates are claimed. Registered office matches current postcode but visitor postcode differs in tourism listing. Exact access guide and operator site remain inaccessible."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed",
+            "published:2026-12-06:evening-operator:harrow-nmtf",
+            "published:2026-12-06:evening-operator:harrow-register",
+            "published:2026-12-06:evening-operator:harrow-access",
+            "published:2026-12-06:evening-operator:harrow-operator",
+            "published:2026-12-06:harrow-visitor-scope:tourism",
+            "published:2026-12-06:harrow-visitor-scope:register",
+            "published:2026-12-06:harrow-visitor-scope:trade",
+            "published:2026-12-06:harrow-visitor-scope:access"
+          ],
+          "rationale": "Trade-association directory establishes indoor general retail and a Monday–Saturday standing schedule; no individual 2027 dates are claimed. Registered office matches current postcode but visitor postcode differs in tourism listing. Exact access guide and operator site remain inaccessible. Freshly retrieved tourism and trade pages still do not establish exact daily hours or festive exceptions; AccessAble direct retrieval again failed."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Seek a current operator or accessible entrance guide for exact postcode, hours and 2027 holiday exceptions."
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "southHarrowIndoorMarket",

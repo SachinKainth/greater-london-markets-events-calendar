@@ -91,6 +91,20 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
     const holidayCorrections={
+      bromleyCharterMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      hounslowWestMarketCarBoot:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
+      newAddingtonMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
+      southHarrowIndoorMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      stJamesStreetFoodMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
+      hampsteadSaturdayIndoorMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      islingtonSquareSaturdayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      rathboneMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      elephantPassageLatinAmericanMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      fulhamFarmersMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      camberwellGreenMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      catfordMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      deptfordMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      westernInternationalSundayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
       ridleyRoadSundayCollective:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
       bethnalGreenMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
       brickLaneStreetMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},

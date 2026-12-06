@@ -158,6 +158,32 @@
       "outcome": "retrieved-page-text",
       "locator": "56–71",
       "facts": "Identifies the lunchtime market at Leadenhall Building, organised by Trash & Treasure Markets."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:hampstead-indoor",
+      "sourceId": "source:https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "url": "https://www.hampsteadcommunitycentre.co.uk/saturday-market",
+      "publisher": "Hampstead Community Centre",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "26–45",
+      "facts": "Operator states every Saturday 10:00–17:00; does not explicitly establish Christmas Day 2027 closure."
+    },
+    {
+      "id": "published:2026-12-06:outer-local-operative:islington-festive",
+      "sourceId": "source:https://www.islingtonsquare.com/christmas-at-islington-square",
+      "url": "https://www.islingtonsquare.com/christmas-at-islington-square",
+      "publisher": "Islington Square",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "20–27",
+      "facts": "Venue festive programme lists 5 and 12 December Saturday Christmas markets with Urban Food Fest; no 2027 Christmas Day closure policy."
     }
   ],
   "checks": [
@@ -235,9 +261,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -245,7 +269,26 @@
       "observationIds": [
         "published:2026-12-05:six-local:stJamesStreetFoodMarket"
       ],
-      "rationale": "Exact 2027 holiday exclusion list not established."
+      "rationale": "Exact 2027 holiday exclusion list not established. Structural reconciliation against supported ordinary weekdays removes only 2027-12-25, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-local:stJamesStreetFoodMarket"
+          ],
+          "rationale": "Exact 2027 holiday exclusion list not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "stJamesStreetFoodMarket",
@@ -441,17 +484,35 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+        "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket",
+        "published:2026-12-06:outer-local-operative:hampstead-indoor"
       ],
-      "rationale": "Exact 2027 holiday exclusion list not established."
+      "rationale": "Exact 2027 holiday exclusion list not established. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished. Newly retrieved operator/council material does not establish the retained festive dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-local:hampsteadSaturdayIndoorMarket"
+          ],
+          "rationale": "Exact 2027 holiday exclusion list not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "hampsteadSaturdayIndoorMarket",
@@ -623,17 +684,35 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket",
+        "published:2026-12-06:outer-local-operative:islington-festive"
       ],
-      "rationale": "Exact 2027 holiday exclusion list not established."
+      "rationale": "Exact 2027 holiday exclusion list not established. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished. Newly retrieved operator/council material does not establish the retained festive dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+          ],
+          "rationale": "Exact 2027 holiday exclusion list not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "islingtonSquareSaturdayMarket",
