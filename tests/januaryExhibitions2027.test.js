@@ -114,7 +114,7 @@ const cases = [
     "2027-09-05",
     "London Film Fair",
     "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
-    "08:00–16:00",
+    "08:00–16:00 (standard entry from 10:00)",
     "https://londonfilmconvention.co.uk/event/september-2027/",
     "fairs"
   ],
@@ -123,7 +123,7 @@ const cases = [
     "2027-11-07",
     "London Film Fair",
     "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
-    "08:00–16:00",
+    "08:00–16:00 (standard entry from 10:00)",
     "https://londonfilmconvention.co.uk/event/november-2027/",
     "fairs"
   ],
