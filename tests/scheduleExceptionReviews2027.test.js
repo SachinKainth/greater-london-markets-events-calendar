@@ -64,3 +64,9 @@ test.each(["lfmHighStreetKensington","lfmIslington","lfmMarylebone","lfmQueensPa
  expect(rule.exclude.dates).toEqual(["2027-12-26"]);
  expect(calendarData.holidayReviewEventIds).not.toContain(id);
 });
+
+test.each([["eastStreetMarket",["2027-01-01","2027-12-25","2027-12-26"]],["northCrossRoadMarket",["2027-12-25"]],["bermondseyAntiqueMarket",["2027-01-01"]],["blueMarket",["2027-01-01","2027-12-25"]],["capitalCarbootSunday",["2027-03-28","2027-08-29"]]])("%s standing holiday exceptions are distinct from unresolved reviews",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).not.toContain(id);
+});

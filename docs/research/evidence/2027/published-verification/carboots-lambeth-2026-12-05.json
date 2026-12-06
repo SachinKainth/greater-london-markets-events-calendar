@@ -223,6 +223,45 @@
       "outcome": "retrieved-page-text",
       "locator": "3–8",
       "facts": "Every Sunday except Christmas, Easter and late-August bank holiday. Exact 2027 dates not stated."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:capital-home",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "url": "https://www.capitalcarboot.com/",
+      "publisher": "Capital Carboot",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "125–138",
+      "facts": "Every Sunday throughout year except Easter, Christmas, New Year and last August bank holiday; check availability."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:capital-about",
+      "sourceId": "source:https://www.capitalcarboot.com/about",
+      "url": "https://www.capitalcarboot.com/about",
+      "publisher": "Capital Carboot",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–42",
+      "facts": "Standing Sunday policy explicitly excepts Easter, Christmas and last August bank holiday."
+    },
+    {
+      "id": "published:2026-12-06:standing-holiday:bank-holidays",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "official-public-holiday-calendar",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79",
+      "facts": "England and Wales 2027 Good Friday 26 March, Easter Monday 29 March, summer bank holiday Monday 30 August. Intervening Easter Sunday 28 March and Sunday of August bank holiday weekend 29 August."
     }
   ],
   "checks": [
@@ -615,13 +654,13 @@
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
-        "published:2026-12-06:evening-operator:capital-home",
-        "published:2026-12-06:evening-operator:capital-about"
+        "published:2026-12-06:standing-holiday:capital-home",
+        "published:2026-12-06:standing-holiday:capital-about",
+        "published:2026-12-06:standing-holiday:bank-holidays"
       ],
-      "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation. Rechecked both operator pages; Sunday standing pattern is expressly year-round with named holiday exceptions and no exact seasonal boundary. The homepage also names New Year, absent from the About page. Keep unresolved pending specific 2027 season dates.",
+      "rationale": "The standing operator exceptions include Easter and the late-August bank holiday. The operative Sundays are 28 March and 29 August 2027, corroborated by the official calendar; Christmas/New Year fall outside the separately unresolved published February–November bound. This supports the two operative exclusions within the published rule, not a complete annual schedule or individual date announcement.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -636,10 +675,26 @@
             "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
           ],
           "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-03-28",
+              "2027-08-29"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
+            "published:2026-12-06:evening-operator:capital-home",
+            "published:2026-12-06:evening-operator:capital-about"
+          ],
+          "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation. Rechecked both operator pages; Sunday standing pattern is expressly year-round with named holiday exceptions and no exact seasonal boundary. The homepage also names New Year, absent from the About page. Keep unresolved pending specific 2027 season dates."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check operator's edition-specific booking calendar, especially February restart, Christmas and Easter/August closures."
+      "nextReviewTrigger": "Recheck operator's exact 2027 Easter/August booking calendar and separately reconcile unresolved season bounds."
     },
     {
       "productionId": "capitalCarbootSunday",
