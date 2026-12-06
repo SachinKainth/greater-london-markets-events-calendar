@@ -598,7 +598,7 @@ const individualEvents = [
     "date": "2027-01-16",
     "eventId": "judysMarylebone",
     "overrides": {
-      "time": "10:30–15:30",
+      "time": "10:30–15:30 (early entry; general entry from 11:30)",
       "link": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3"
     }
   },
@@ -625,7 +625,7 @@ const individualEvents = [
     "date": "2027-01-17",
     "eventId": "judysEastLondon",
     "overrides": {
-      "time": "11:00–15:30",
+      "time": "11:00–15:30 (early entry; general entry from 12:00)",
       "link": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891"
     }
   },
@@ -724,7 +724,7 @@ const individualEvents = [
     "date": "2027-01-23",
     "eventId": "judysHampstead",
     "overrides": {
-      "time": "10:30–15:30",
+      "time": "10:30–15:30 (advertised hours; check entry ticket times)",
       "link": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037"
     }
   },
@@ -812,7 +812,7 @@ const individualEvents = [
     "date": "2027-01-29",
     "eventId": "judysHydePark",
     "overrides": {
-      "time": "18:00–21:30",
+      "time": "18:00–21:30 (early entry; general entry from 19:00)",
       "link": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
       "name": "Judy's Hyde Park Twilight Market"
     }
@@ -1093,7 +1093,7 @@ const individualEvents = [
     "date": "2027-02-13",
     "eventId": "judysBlackheath",
     "overrides": {
-      "time": "11:00–15:30",
+      "time": "11:00–15:30 (early entry; general entry from 12:00)",
       "link": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0"
     }
   },
@@ -1154,7 +1154,7 @@ const individualEvents = [
     "date": "2027-02-14",
     "eventId": "judysBattersea",
     "overrides": {
-      "time": "10:30–15:30",
+      "time": "10:30–15:30 (advertised hours; check entry ticket times)",
       "link": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec"
     }
   },
@@ -1272,7 +1272,7 @@ const individualEvents = [
     "date": "2027-02-21",
     "eventId": "judysChelsea",
     "overrides": {
-      "time": "11:00–16:00",
+      "time": "11:00–16:00 (early entry; general entry from 12:00)",
       "link": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db"
     }
   },
@@ -1390,7 +1390,7 @@ const individualEvents = [
     "date": "2027-02-28",
     "eventId": "judysWandsworth",
     "overrides": {
-      "time": "11:00–16:00",
+      "time": "11:00–16:00 (advertised hours; check entry ticket times)",
       "link": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346"
     }
   },
@@ -1508,7 +1508,7 @@ const individualEvents = [
     "date": "2027-03-06",
     "eventId": "judysRegentsPark",
     "overrides": {
-      "time": "10:30–16:00",
+      "time": "10:30–16:00 (early entry; general entry from 11:30)",
       "link": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98"
     }
   },
@@ -1756,7 +1756,7 @@ const individualEvents = [
     "date": "2027-03-20",
     "eventId": "judysHydePark",
     "overrides": {
-      "time": "10:30–16:00",
+      "time": "10:30–16:00 (advertised hours; check entry ticket times)",
       "link": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-03-20-9acd52ae"
     }
   },
@@ -2020,7 +2020,7 @@ const individualEvents = [
     "date": "2027-04-17",
     "eventId": "judysMarylebone",
     "overrides": {
-      "time": "10:30–15:30",
+      "time": "10:30–15:30 (early entry; general entry from 11:30)",
       "link": "https://judysvintagefair.com/markets/judys-marylebone-market-2027-04-17-e2995870"
     }
   },
@@ -2195,7 +2195,7 @@ const individualEvents = [
     "date": "2027-05-08",
     "eventId": "judysHydePark",
     "overrides": {
-      "time": "10:30–16:00",
+      "time": "10:30–16:00 (advertised hours; check entry ticket times)",
       "link": "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-05-08-d901dd44"
     }
   },
