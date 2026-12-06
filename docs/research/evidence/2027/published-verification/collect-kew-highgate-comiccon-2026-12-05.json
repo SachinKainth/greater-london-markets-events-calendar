@@ -171,6 +171,45 @@
       "outcome": "access-blocked",
       "locator": "Direct retrieval attempt",
       "facts": "Trailing-slash variant inaccessible."
+    },
+    {
+      "id": "published:2026-12-06:evening-material:collect-ticket",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open from current search result",
+      "facts": "Direct page retrieval failed again; indexed opening-hours text is not a retrieved source."
+    },
+    {
+      "id": "published:2026-12-06:evening-material:collect-venue",
+      "sourceId": "source:https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights",
+      "url": "https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights",
+      "publisher": "Somerset House",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "299–306",
+      "facts": "Venue programme confirms 26–28 February 2027, site-wide fair, tickets due from December 2026; no daily public opening hours or direct ticket URL."
+    },
+    {
+      "id": "published:2026-12-06:evening-material:collect-news",
+      "sourceId": "source:https://www.craftscouncil.org.uk/stories/collect-announces-artists-for-collect-open-2027",
+      "url": "https://www.craftscouncil.org.uk/stories/collect-announces-artists-for-collect-open-2027",
+      "publisher": "Crafts Council",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open from search result",
+      "facts": "Organiser artist announcement inaccessible."
     }
   ],
   "checks": [
@@ -890,9 +929,12 @@
         "published:2026-12-06:collect-recheck-2:archup",
         "published:2026-12-06:collect-recheck-2:bare",
         "published:2026-12-06:collect-recheck-2:no-www",
-        "published:2026-12-06:collect-recheck-2:slash"
+        "published:2026-12-06:collect-recheck-2:slash",
+        "published:2026-12-06:evening-material:collect-ticket",
+        "published:2026-12-06:evening-material:collect-venue",
+        "published:2026-12-06:evening-material:collect-news"
       ],
-      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence.",
+      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence. Venue's freshly retrieved 2027 programme confirms public fair dates and ticket release month but does not establish exact hours or ticket URL. Organiser ticket and artist-news pages remain inaccessible.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -914,10 +956,25 @@
             "published:2026-12-06:access-recheck:ticket-attempt"
           ],
           "rationale": "Direct organiser ticket page remains inaccessible despite indexed results. Do not certify visitor link solely from index."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary",
+            "published:2026-12-06:access-recheck:ticket-attempt",
+            "published:2026-12-06:collect-recheck-2:archup",
+            "published:2026-12-06:collect-recheck-2:bare",
+            "published:2026-12-06:collect-recheck-2:no-www",
+            "published:2026-12-06:collect-recheck-2:slash"
+          ],
+          "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser ticket page when Collect 2027 ticket sales open, or retrieve venue-specific 2027 public timetable."
+      "nextReviewTrigger": "Recheck the public Somerset House edition listing and Crafts Council booking page during December 2026 and before 26 February."
     },
     {
       "productionId": "collectFair",
@@ -935,9 +992,12 @@
         "published:2026-12-06:collect-recheck-2:archup",
         "published:2026-12-06:collect-recheck-2:bare",
         "published:2026-12-06:collect-recheck-2:no-www",
-        "published:2026-12-06:collect-recheck-2:slash"
+        "published:2026-12-06:collect-recheck-2:slash",
+        "published:2026-12-06:evening-material:collect-ticket",
+        "published:2026-12-06:evening-material:collect-venue",
+        "published:2026-12-06:evening-material:collect-news"
       ],
-      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence.",
+      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence. Venue's freshly retrieved 2027 programme confirms public fair dates and ticket release month but does not establish exact hours or ticket URL. Organiser ticket and artist-news pages remain inaccessible.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -959,10 +1019,25 @@
             "published:2026-12-06:access-recheck:ticket-attempt"
           ],
           "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "11:00–20:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary",
+            "published:2026-12-06:access-recheck:ticket-attempt",
+            "published:2026-12-06:collect-recheck-2:archup",
+            "published:2026-12-06:collect-recheck-2:bare",
+            "published:2026-12-06:collect-recheck-2:no-www",
+            "published:2026-12-06:collect-recheck-2:slash"
+          ],
+          "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser ticket page when Collect 2027 ticket sales open, or retrieve venue-specific 2027 public timetable."
+      "nextReviewTrigger": "Recheck the public Somerset House edition listing and Crafts Council booking page during December 2026 and before 26 February."
     },
     {
       "productionId": "collectFair",
@@ -980,9 +1055,12 @@
         "published:2026-12-06:collect-recheck-2:archup",
         "published:2026-12-06:collect-recheck-2:bare",
         "published:2026-12-06:collect-recheck-2:no-www",
-        "published:2026-12-06:collect-recheck-2:slash"
+        "published:2026-12-06:collect-recheck-2:slash",
+        "published:2026-12-06:evening-material:collect-ticket",
+        "published:2026-12-06:evening-material:collect-venue",
+        "published:2026-12-06:evening-material:collect-news"
       ],
-      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence.",
+      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence. Venue's freshly retrieved 2027 programme confirms public fair dates and ticket release month but does not establish exact hours or ticket URL. Organiser ticket and artist-news pages remain inaccessible.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1004,10 +1082,25 @@
             "published:2026-12-06:access-recheck:ticket-attempt"
           ],
           "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "11:00–18:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary",
+            "published:2026-12-06:access-recheck:ticket-attempt",
+            "published:2026-12-06:collect-recheck-2:archup",
+            "published:2026-12-06:collect-recheck-2:bare",
+            "published:2026-12-06:collect-recheck-2:no-www",
+            "published:2026-12-06:collect-recheck-2:slash"
+          ],
+          "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser ticket page when Collect 2027 ticket sales open, or retrieve venue-specific 2027 public timetable."
+      "nextReviewTrigger": "Recheck the public Somerset House edition listing and Crafts Council booking page during December 2026 and before 26 February."
     },
     {
       "productionId": "collectFair",
@@ -1025,9 +1118,12 @@
         "published:2026-12-06:collect-recheck-2:archup",
         "published:2026-12-06:collect-recheck-2:bare",
         "published:2026-12-06:collect-recheck-2:no-www",
-        "published:2026-12-06:collect-recheck-2:slash"
+        "published:2026-12-06:collect-recheck-2:slash",
+        "published:2026-12-06:evening-material:collect-ticket",
+        "published:2026-12-06:evening-material:collect-venue",
+        "published:2026-12-06:evening-material:collect-news"
       ],
-      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence.",
+      "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence. Venue's freshly retrieved 2027 programme confirms public fair dates and ticket release month but does not establish exact hours or ticket URL. Organiser ticket and artist-news pages remain inaccessible.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1049,10 +1145,25 @@
             "published:2026-12-06:access-recheck:ticket-attempt"
           ],
           "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "11:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary",
+            "published:2026-12-06:access-recheck:ticket-attempt",
+            "published:2026-12-06:collect-recheck-2:archup",
+            "published:2026-12-06:collect-recheck-2:bare",
+            "published:2026-12-06:collect-recheck-2:no-www",
+            "published:2026-12-06:collect-recheck-2:slash"
+          ],
+          "rationale": "Three direct organiser URL variants failed. Retrieved secondary listing repeats exact 2027 public hours and links ticket page but declares AI-assisted checking, and may derive from the same inaccessible page. Do not promote exact hours or URL solely on this evidence."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser ticket page when Collect 2027 ticket sales open, or retrieve venue-specific 2027 public timetable."
+      "nextReviewTrigger": "Recheck the public Somerset House edition listing and Crafts Council booking page during December 2026 and before 26 February."
     }
   ]
 }

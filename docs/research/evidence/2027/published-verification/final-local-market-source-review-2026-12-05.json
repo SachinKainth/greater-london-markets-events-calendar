@@ -249,6 +249,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct retrieval",
       "facts": "Alternative public programme page returned zero readable lines."
+    },
+    {
+      "id": "published:2026-12-06:evening-material:goodapples-markets",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open; zero readable lines",
+      "facts": "Current search index points to 2027 programme; opened page returned zero readable lines. No exact content independently verified."
     }
   ],
   "checks": [
@@ -698,9 +711,10 @@
         "published:2026-12-06:access-recheck:garden-attempt",
         "published:2026-12-06:evening-link-recheck:goodapples",
         "published:2026-12-06:evening-link-recheck:goodapples-alt",
-        "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
+        "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
+        "published:2026-12-06:evening-material:goodapples-markets"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -723,10 +737,25 @@
             "published:2026-12-06:access-recheck:garden-attempt"
           ],
           "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt",
+            "published:2026-12-06:evening-link-recheck:goodapples",
+            "published:2026-12-06:evening-link-recheck:goodapples-alt",
+            "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Retry organiser visitor page or seek a readable authoritative venue listing before the first relevant 2027 market."
+      "nextReviewTrigger": "Seek readable operator page or edition-specific venue visitor page before market dates."
     },
     {
       "productionId": "brentfordProjectMarket",
@@ -886,9 +915,10 @@
         "published:2026-12-06:access-recheck:garden-attempt",
         "published:2026-12-06:evening-link-recheck:goodapples",
         "published:2026-12-06:evening-link-recheck:goodapples-alt",
-        "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
+        "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
+        "published:2026-12-06:evening-material:goodapples-markets"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -911,10 +941,25 @@
             "published:2026-12-06:access-recheck:garden-attempt"
           ],
           "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt",
+            "published:2026-12-06:evening-link-recheck:goodapples",
+            "published:2026-12-06:evening-link-recheck:goodapples-alt",
+            "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Retry organiser visitor page or seek a readable authoritative venue listing before the first relevant 2027 market."
+      "nextReviewTrigger": "Seek readable operator page or edition-specific venue visitor page before market dates."
     }
   ]
 }
