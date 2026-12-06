@@ -354,7 +354,8 @@ describe("normal schedules: validation and independent publication assertions", 
     expect(find(date(2,1),"Nag's Head Indoor Market").time).toBe("08:00–20:30");
     expect(find(date(2,5),"Nag's Head Indoor Market").time).toBe("08:00–22:30");
     expect(find(date(2,7),"Nag's Head Indoor Market").time).toBe("08:00–20:00");
-    for(const d of [date(1,1),date(12,25),date(12,26)]) expect(getNormalScheduleEvents(d,calendarData)).toEqual([]);
+    expect(getNormalScheduleEvents(date(12,25),calendarData)).toEqual([]);
+    for(const d of [date(1,1),date(12,26)]) expect(getNormalScheduleEvents(d,calendarData).map(e=>e.name).sort()).toEqual(["Camden Market","Greenwich Market"]);
   });
   test("batch two preserves weekday-specific hours and distinct neighbouring markets", () => {
     const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
