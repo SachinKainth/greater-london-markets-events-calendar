@@ -132,6 +132,32 @@
       "outcome": "retrieved-page-text",
       "locator": "71–94",
       "facts": "Trader recruitment page repeats 11:00–18:00 for Saturday market."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:wf-link",
+      "sourceId": "source:https://www.walthamforest.gov.uk/businesses/licences-and-street-trading/street-trading-licence",
+      "url": "https://www.walthamforest.gov.uk/businesses/licences-and-street-trading/street-trading-licence",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "19–24,56–68",
+      "facts": "Current licence page links standard licence conditions."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:wf-conditions",
+      "sourceId": "source:https://www.walthamforest.gov.uk/sites/default/files/2023-06/License%20Conditions%20Final%202013.pdf",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-06/License%20Conditions%20Final%202013.pdf",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF p.3 clauses 3.6–3.7 visually inspected; full text search Christmas",
+      "facts": "Trading restricted to licensed days/times; no generic Christmas date rule found."
     }
   ],
   "checks": [
@@ -268,9 +294,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:waltham-forest-nine:street"
+        "published:2026-12-05:waltham-forest-nine:street",
+        "published:2026-12-06:policy-sweep:wf-link",
+        "published:2026-12-06:policy-sweep:wf-conditions"
       ],
-      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:street"
+          ],
+          "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "walthamstowMarket",
@@ -382,9 +429,32 @@
       "observationIds": [
         "published:2026-12-05:waltham-forest-nine:social",
         "published:2026-12-05:waltham-forest-nine:trader",
-        "published:2026-12-05:waltham-forest-nine:sat-trader"
+        "published:2026-12-05:waltham-forest-nine:sat-trader",
+        "published:2026-12-06:policy-sweep:wf-link",
+        "published:2026-12-06:policy-sweep:wf-conditions"
       ],
-      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:social",
+            "published:2026-12-05:waltham-forest-nine:trader",
+            "published:2026-12-05:waltham-forest-nine:sat-trader"
+          ],
+          "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "walthamstowSaturdaySocial",
@@ -502,9 +572,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:waltham-forest-nine:sunday"
+        "published:2026-12-05:waltham-forest-nine:sunday",
+        "published:2026-12-06:policy-sweep:wf-link",
+        "published:2026-12-06:policy-sweep:wf-conditions"
       ],
-      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+      "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:sunday"
+          ],
+          "rationale": "No complete 2027 closure policy establishes exact listed exclusions; active dates need confirmation and redundant dates can be removed later."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "walthamstowSundaySocialMarket",
@@ -596,9 +687,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:waltham-forest-nine:wood"
+        "published:2026-12-05:waltham-forest-nine:wood",
+        "published:2026-12-06:policy-sweep:wf-link",
+        "published:2026-12-06:policy-sweep:wf-conditions"
       ],
-      "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed."
+      "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed. Current linked licence conditions lack an exact blanket closure rule; applicability to independently operated markets not assumed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:wood"
+          ],
+          "rationale": "Weekday-labelled holiday notice establishes Jan 1 2027 closure but Dec 25/26 refer to 2026, not 2027. Later December closures unconfirmed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "woodStreetIndoorMarket",

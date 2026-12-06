@@ -171,6 +171,45 @@
       "outcome": "retrieved-page-text",
       "locator": "20–29",
       "facts": "Directory retains 10:30–19:30 Tuesday–Friday."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:alfies",
+      "sourceId": "source:https://alfiesantiques.com/faqs/",
+      "url": "https://alfiesantiques.com/faqs/",
+      "publisher": "Alfies Antique Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "55–56",
+      "facts": "Tuesday–Saturday 10–18; closes on certain public holidays but does not specify which."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:covent",
+      "sourceId": "source:https://www.coventgarden.london/about/faqs",
+      "url": "https://www.coventgarden.london/about/faqs",
+      "publisher": "Covent Garden",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–47",
+      "facts": "Apple and East Colonnade daily trading times, public piazza access distinct from stalls; no holiday exceptions specified."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:jubilee",
+      "sourceId": "source:https://jubileemarket.co.uk/",
+      "url": "https://jubileemarket.co.uk/",
+      "publisher": "Jubilee Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "53–62",
+      "facts": "Three market types across week; no exact festive schedule established."
     }
   ],
   "checks": [
@@ -200,9 +239,31 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:central-markets-eleven:alfies"
+        "published:2026-12-05:central-markets-eleven:alfies",
+        "published:2026-12-06:policy-sweep:alfies",
+        "published:2026-12-06:policy-sweep:covent",
+        "published:2026-12-06:policy-sweep:jubilee"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:alfies"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "alfiesAntiques",
@@ -425,9 +486,32 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:central-markets-eleven:coventfaq",
-        "published:2026-12-05:central-markets-eleven:coventmarkets"
+        "published:2026-12-05:central-markets-eleven:coventmarkets",
+        "published:2026-12-06:policy-sweep:alfies",
+        "published:2026-12-06:policy-sweep:covent",
+        "published:2026-12-06:policy-sweep:jubilee"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:coventfaq",
+            "published:2026-12-05:central-markets-eleven:coventmarkets"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "coventGardenAppleMarket",
@@ -531,9 +615,32 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:central-markets-eleven:coventfaq",
-        "published:2026-12-05:central-markets-eleven:coventmarkets"
+        "published:2026-12-05:central-markets-eleven:coventmarkets",
+        "published:2026-12-06:policy-sweep:alfies",
+        "published:2026-12-06:policy-sweep:covent",
+        "published:2026-12-06:policy-sweep:jubilee"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:coventfaq",
+            "published:2026-12-05:central-markets-eleven:coventmarkets"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "coventGardenEastColonnadeMarket",
@@ -743,9 +850,32 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:central-markets-eleven:jubilee",
-        "published:2026-12-05:central-markets-eleven:coventmarkets"
+        "published:2026-12-05:central-markets-eleven:coventmarkets",
+        "published:2026-12-06:policy-sweep:alfies",
+        "published:2026-12-06:policy-sweep:covent",
+        "published:2026-12-06:policy-sweep:jubilee"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:jubilee",
+            "published:2026-12-05:central-markets-eleven:coventmarkets"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "jubileeMarket",
