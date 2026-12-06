@@ -652,6 +652,7 @@ const individualEvents = [
     "date": "2027-01-20",
     "eventId": "londonArtFair",
     "overrides": {
+      "link": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "time": "11:00–21:00"
     }
   },
@@ -671,6 +672,7 @@ const individualEvents = [
     "date": "2027-01-21",
     "eventId": "londonArtFair",
     "overrides": {
+      "link": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "time": "11:00–19:00"
     }
   },
@@ -690,6 +692,7 @@ const individualEvents = [
     "date": "2027-01-22",
     "eventId": "londonArtFair",
     "overrides": {
+      "link": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "time": "11:00–19:00"
     }
   },
@@ -709,6 +712,7 @@ const individualEvents = [
     "date": "2027-01-23",
     "eventId": "londonArtFair",
     "overrides": {
+      "link": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "time": "11:00–19:00"
     }
   },
@@ -751,6 +755,7 @@ const individualEvents = [
     "date": "2027-01-24",
     "eventId": "londonArtFair",
     "overrides": {
+      "link": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "time": "11:00–17:00"
     }
   },
@@ -1569,7 +1574,7 @@ const individualEvents = [
   },
   {
     "date": "2027-03-07",
-    "eventId": "slcNewCross"
+    "eventId": "slcNewCross", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-03-07",
@@ -1831,7 +1836,7 @@ const individualEvents = [
   },
   {
     "date": "2027-03-29",
-    "eventId": "slcMansion"
+    "eventId": "slcMansion", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-04-02",
@@ -2147,7 +2152,7 @@ const individualEvents = [
   },
   {
     "date": "2027-05-03",
-    "eventId": "slcMansion"
+    "eventId": "slcMansion", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-05-05",
@@ -2580,7 +2585,7 @@ const individualEvents = [
   },
   {
     "date": "2027-05-31",
-    "eventId": "slcMansion"
+    "eventId": "slcMansion", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-06-04",
@@ -2761,7 +2766,7 @@ const individualEvents = [
   },
   {
     "date": "2027-06-20",
-    "eventId": "slcDulwich"
+    "eventId": "slcDulwich", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-06-20",
@@ -2870,7 +2875,7 @@ const individualEvents = [
   },
   {
     "date": "2027-07-18",
-    "eventId": "slcMansion"
+    "eventId": "slcMansion", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-07-18",
@@ -2992,7 +2997,7 @@ const individualEvents = [
   },
   {
     "date": "2027-08-30",
-    "eventId": "slcMansion"
+    "eventId": "slcMansion", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-08-30",
@@ -3035,7 +3040,7 @@ const individualEvents = [
     "date": "2027-09-05",
     "eventId": "londonFilmFair",
     "overrides": {
-      "time": "08:00–16:00",
+      "time": "08:00–16:00 (standard entry from 10:00)",
       "link": "https://londonfilmconvention.co.uk/event/september-2027/"
     }
   },
@@ -3299,7 +3304,7 @@ const individualEvents = [
   },
   {
     "date": "2027-10-16",
-    "eventId": "slcCatford"
+    "eventId": "slcCatford", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-10-17",
@@ -3318,7 +3323,7 @@ const individualEvents = [
   },
   {
     "date": "2027-10-17",
-    "eventId": "slcCatford"
+    "eventId": "slcCatford", "overrides": {"link": "https://www.solastcenturyfair.co.uk/"}
   },
   {
     "date": "2027-10-17",
@@ -3481,7 +3486,7 @@ const individualEvents = [
     "date": "2027-11-07",
     "eventId": "londonFilmFair",
     "overrides": {
-      "time": "08:00–16:00",
+      "time": "08:00–16:00 (standard entry from 10:00)",
       "link": "https://londonfilmconvention.co.uk/event/november-2027/"
     }
   },
