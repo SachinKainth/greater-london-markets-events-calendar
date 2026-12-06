@@ -12,7 +12,11 @@ test("live rendered values and dates are enumerated, not inferred from the froze
  expect(new Set(inventory.claims.map(r=>r.claimKey)).size).toBe(inventory.claims.length);
  expect(inventory.claims.some(r=>r.productionId==="sevenSistersMarket"&&r.field==="exceptionHours")).toBe(true);
  expect(inventory.claims.some(r=>r.productionId==="maltbyStreetMarket"&&r.scope==="explicit"&&r.field==="hours")).toBe(false);
- expect(report.rows.find(r=>r.productionId==="actonGeneralMarket"&&r.field==="hours").status).toBe("disputed");
+ const actonHours=report.rows.find(r=>r.productionId==="actonGeneralMarket"&&r.field==="hours");
+ expect(actonHours.status).toBe("supported");
+ expect(actonHours.verification.reviewHistory.some(r=>r.status==="disputed")).toBe(true);
+ expect(report.rows.find(r=>r.productionId==="actonGeneralMarket"&&r.field==="recurrence").status).toBe("supported");
+ expect(report.rows.find(r=>r.productionId==="barkingMarket"&&r.field==="recurrence").status).toBe("supported");
  expect(report.rows.find(r=>r.productionId==="actonGeneralMarket"&&r.field==="bounds").status).toBe("not-established");
  expect(report.summary.complete).toBe(false);
  expect(report.summary.outstanding).toBeGreaterThan(0);
