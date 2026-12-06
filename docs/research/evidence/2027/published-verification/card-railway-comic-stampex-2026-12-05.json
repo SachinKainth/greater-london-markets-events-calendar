@@ -184,6 +184,58 @@
       "outcome": "retrieved-page-text",
       "locator": "25–45",
       "facts": "Lists 22–24 October at ExCeL without explicit year, so not sufficient to corroborate 2027."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:mcmLondonComicCon:global",
+      "sourceId": "source:https://www.mcmcomiccon.com/global/en-us.html",
+      "url": "https://www.mcmcomiccon.com/global/en-us.html",
+      "publisher": "MCM Comic Con",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "30–45",
+      "facts": "Official event announcements list ExCeL London 28–30 May and 22–24 October 2027."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:mcmLondonComicCon:faq-london",
+      "sourceId": "source:https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
+      "url": "https://www.mcmcomiccon.com/london/en-us/help/faqs.html",
+      "publisher": "MCM Comic Con",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "68–86",
+      "facts": "London FAQ gives 28–30 May and 24–26 October 2027; public opening times described for Friday, Saturday and Sunday."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:mcmLondonComicCon:faq-birmingham",
+      "sourceId": "source:https://www.mcmcomiccon.com/birmingham/en-us/help/faqs.html",
+      "url": "https://www.mcmcomiccon.com/birmingham/en-us/help/faqs.html",
+      "publisher": "MCM Comic Con",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "56–79",
+      "facts": "Birmingham FAQ repeats the 24–26 October London dates; not independent of London FAQ."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:mcmLondonComicCon:announcement-report",
+      "sourceId": "source:https://entertainthekids.com/days-out/2026/hayden-christensen-to-meet-fans-at-mcm-comic-con-london-in-may-2027/",
+      "url": "https://entertainthekids.com/days-out/2026/hayden-christensen-to-meet-fans-at-mcm-comic-con-london-in-may-2027/",
+      "publisher": "Entertain the Kids",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-30",
+      "outcome": "retrieved-page-text",
+      "locator": "15–25, 35–44",
+      "facts": "30 November 2026 report of new MCM guest announcement gives London 28–30 May and 22–24 October 2027; links official organiser. May tickets on sale; no October-specific ticket confirmation."
     }
   ],
   "checks": [
@@ -449,16 +501,20 @@
         "2027-10-23",
         "2027-10-24"
       ],
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:card-railway-comic-stampex:mcm",
         "published:2026-12-05:card-railway-comic-stampex:mcm-faq",
         "published:2026-12-06:dispute-recheck:mcmLondonComicCon:global",
         "published:2026-12-06:dispute-recheck:mcmLondonComicCon:faq",
         "published:2026-12-06:dispute-recheck:mcmLondonComicCon:roster",
-        "published:2026-12-06:dispute-recheck:mcmLondonComicCon:royal-docks"
+        "published:2026-12-06:dispute-recheck:mcmLondonComicCon:royal-docks",
+        "published:2026-12-06:final-dispute:mcmLondonComicCon:global",
+        "published:2026-12-06:final-dispute:mcmLondonComicCon:faq-london",
+        "published:2026-12-06:final-dispute:mcmLondonComicCon:faq-birmingham",
+        "published:2026-12-06:final-dispute:mcmLondonComicCon:announcement-report"
       ],
-      "rationale": "Organiser's global event announcement explicitly gives 28–30 May and 22–24 October 2027. Its London FAQ still gives 24–26 October 2027. Roster Con corroborates 22–24 October, but may derive its information from the same organiser announcement; Royal Docks listing lacks an explicit year and cannot establish the 2027 date. Retain disputed status until edition-specific ticket or dated venue listing settles the conflict. No change to production.",
+      "rationale": "Prefer the organiser's explicit public event announcement, corroborated by dated 30 November reporting of its latest guest announcement. 22–24 October 2027 is Friday–Sunday, consistent with the published weekend ticket structure; 24–26 October is Sunday–Tuesday. This calendar check supports the best-evidenced current announced dates, not an assurance that the FAQ is erroneous or that dates cannot change. The repeated FAQ conflict is retained, and the report may derive from the same announcement; independent ticket/venue confirmation remains desirable.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -468,10 +524,31 @@
             "published:2026-12-05:card-railway-comic-stampex:mcm-faq"
           ],
           "rationale": "Homepage confirms published dates, but FAQ lists 24–26 October rather than 22–24 October; May dates agree. Preserve discrepancy and recheck October-specific ticket launch."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "disputed",
+          "value": [
+            "2027-05-28",
+            "2027-05-29",
+            "2027-05-30",
+            "2027-10-22",
+            "2027-10-23",
+            "2027-10-24"
+          ],
+          "observationIds": [
+            "published:2026-12-05:card-railway-comic-stampex:mcm",
+            "published:2026-12-05:card-railway-comic-stampex:mcm-faq",
+            "published:2026-12-06:dispute-recheck:mcmLondonComicCon:global",
+            "published:2026-12-06:dispute-recheck:mcmLondonComicCon:faq",
+            "published:2026-12-06:dispute-recheck:mcmLondonComicCon:roster",
+            "published:2026-12-06:dispute-recheck:mcmLondonComicCon:royal-docks"
+          ],
+          "rationale": "Organiser's global event announcement explicitly gives 28–30 May and 22–24 October 2027. Its London FAQ still gives 24–26 October 2027. Roster Con corroborates 22–24 October, but may derive its information from the same organiser announcement; Royal Docks listing lacks an explicit year and cannot establish the 2027 date. Retain disputed status until edition-specific ticket or dated venue listing settles the conflict. No change to production."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Review the October-specific official ticket launch or explicit 2027 ExCeL listing; monitor organiser FAQ correction under #49."
+      "nextReviewTrigger": "High-priority #49 review when October-specific tickets or explicit ExCeL 2027 listing appear; revisit conflicting London and Birmingham FAQs before travel."
     },
     {
       "productionId": "mcmLondonComicCon",
