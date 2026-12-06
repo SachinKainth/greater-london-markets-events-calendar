@@ -25,6 +25,9 @@ jobs:
       - name: Lint JavaScript
         run: npx eslint .
 
+      - name: Validate annual event data
+        run: npm run validate:data
+
       - name: Run tests with coverage
         run: npm run test:coverage
 
