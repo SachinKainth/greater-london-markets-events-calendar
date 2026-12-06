@@ -80,6 +80,45 @@
       "outcome": "retrieved-page-text",
       "locator": "25–33,68–74",
       "facts": "Operator describes street food lunch at Leadenhall Building every Tuesday–Thursday 11:30–14:30; expanded Trash & Treasure name not explicit in retrieved text."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:market",
+      "sourceId": "source:https://www.islingtonsquare.com/market-in-islington",
+      "url": "https://www.islingtonsquare.com/market-in-islington",
+      "publisher": "Islington Square",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–13",
+      "facts": "Dedicated market page specifies weekly Saturday market 11:00–17:00."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:council",
+      "sourceId": "source:https://islingtonlife.london/things-to-do/upper-street-market/",
+      "url": "https://islingtonlife.london/things-to-do/upper-street-market/",
+      "publisher": "Islington Life",
+      "role": "secondary-local-guide",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "9–25, 33–41",
+      "facts": "Local guide lists Saturday 11:00–17:00 twice and links to Islington Square."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:event",
+      "sourceId": "source:https://www.islingtonsquare.com/all-events/saturday-market",
+      "url": "https://www.islingtonsquare.com/all-events/saturday-market",
+      "publisher": "Islington Square",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "3–15",
+      "facts": "5 December 2026 event metadata displays 11:00–12:00, whereas the description states weekly public market 11:00–17:00."
     }
   ],
   "checks": [
@@ -563,11 +602,27 @@
       "field": "hours",
       "value": "11:00–17:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+        "published:2026-12-05:six-local:islingtonSquareSaturdayMarket",
+        "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:market",
+        "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:council",
+        "published:2026-12-06:hours-venue:islingtonSquareSaturdayMarket:event"
       ],
-      "rationale": "Body states 11:00–17:00 but event metadata ends at noon; preserve conflict."
+      "rationale": "The dedicated market-specific visitor information and local guide agree with the event description on 11:00–17:00. This outweighs conflicting single-event calendar metadata for the ordinary recurring hours; retain conflict, not evidence of confirmed individual 2027 openings.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "11:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:six-local:islingtonSquareSaturdayMarket"
+          ],
+          "rationale": "Body states 11:00–17:00 but event metadata ends at noon; preserve conflict."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck the market-specific page and future dated event listings if operating times change."
     },
     {
       "productionId": "leadenhallStreetFoodLunch",

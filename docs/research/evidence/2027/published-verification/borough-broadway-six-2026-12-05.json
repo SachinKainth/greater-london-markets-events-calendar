@@ -54,6 +54,45 @@
       "outcome": "retrieved-page-text",
       "locator": "Lines 29–36, 52–58; retrieved text marked crawled today.",
       "facts": "Broadway Market, E8 off Lansdowne Drive by London Fields. Saturday 09:00–17:00, Sunday 10:00–17:00. Produce, food, crafts and clothes. No specific 2027 holiday closures stated."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:boroughMarket:trader-pack",
+      "sourceId": "source:https://boroughmarket.org.uk/wp-content/uploads/2024/12/New-Trader-Pack-2024.pdf",
+      "url": "https://boroughmarket.org.uk/wp-content/uploads/2024/12/New-Trader-Pack-2024.pdf",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF p.2, lines 28–32; page visually inspected",
+      "facts": "Operator trader handbook specifies Tuesday–Friday 10:00–17:00, Saturday 09:00–17:00 and Sunday 10:00–16:00; traders required to operate throughout these hours. Historical handbook, not a 2027 confirmation."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:boroughMarket:september-guide",
+      "sourceId": "source:https://www.guide-to-london.net/food-and-drink/borough-market",
+      "url": "https://www.guide-to-london.net/food-and-drink/borough-market",
+      "publisher": "Guide to London",
+      "role": "secondary-editorial",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-09-18",
+      "outcome": "retrieved-page-text",
+      "locator": "75, 94–101, 108–122",
+      "facts": "Article dated 18 September 2026 states its check of the market website that day gave ordinary hours Tuesday–Friday 10:00–17:00, Saturday 09:00–17:00, Sunday 10:00–16:00; Monday closed except festive and specified holiday openings."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:boroughMarket:festive",
+      "sourceId": "source:https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "url": "https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "93–122",
+      "facts": "Current festive page gives temporary December 2026 trading changes, New Year's Day 2027 closure and return to ordinary hours 2 January; December 2027 closures not established."
     }
   ],
   "checks": [
@@ -94,13 +133,31 @@
       "field": "hours",
       "value": "09:00–17:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:borough-broadway-six:borough",
         "published:2026-12-05:borough-broadway-six:festive",
-        "published:2026-12-05:borough-broadway-six:faq"
+        "published:2026-12-05:borough-broadway-six:faq",
+        "published:2026-12-06:hours-venue:boroughMarket:trader-pack",
+        "published:2026-12-06:hours-venue:boroughMarket:september-guide",
+        "published:2026-12-06:hours-venue:boroughMarket:festive"
       ],
-      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+      "rationale": "The operator's non-festive trader handbook explicitly gives this ordinary time pattern, corroborated by a dated September 2026 editorial account of operator hours. The current festive page says ordinary hours resume 2 January 2027; it is not used alone to infer regular hours. Support the standing schedule, not individual dates, special openings or December 2027 holidays.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "09:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:borough",
+            "published:2026-12-05:borough-broadway-six:festive",
+            "published:2026-12-05:borough-broadway-six:faq"
+          ],
+          "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck ordinary operator visitor timetable after 2 January 2027; monitor holiday-specific hours separately."
     },
     {
       "productionId": "boroughMarket",
@@ -108,13 +165,31 @@
       "field": "hours",
       "value": "10:00–16:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:borough-broadway-six:borough",
         "published:2026-12-05:borough-broadway-six:festive",
-        "published:2026-12-05:borough-broadway-six:faq"
+        "published:2026-12-05:borough-broadway-six:faq",
+        "published:2026-12-06:hours-venue:boroughMarket:trader-pack",
+        "published:2026-12-06:hours-venue:boroughMarket:september-guide",
+        "published:2026-12-06:hours-venue:boroughMarket:festive"
       ],
-      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+      "rationale": "The operator's non-festive trader handbook explicitly gives this ordinary time pattern, corroborated by a dated September 2026 editorial account of operator hours. The current festive page says ordinary hours resume 2 January 2027; it is not used alone to infer regular hours. Support the standing schedule, not individual dates, special openings or December 2027 holidays.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "10:00–16:00",
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:borough",
+            "published:2026-12-05:borough-broadway-six:festive",
+            "published:2026-12-05:borough-broadway-six:faq"
+          ],
+          "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck ordinary operator visitor timetable after 2 January 2027; monitor holiday-specific hours separately."
     },
     {
       "productionId": "boroughMarket",
@@ -122,13 +197,31 @@
       "field": "hours",
       "value": "10:00–17:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:borough-broadway-six:borough",
         "published:2026-12-05:borough-broadway-six:festive",
-        "published:2026-12-05:borough-broadway-six:faq"
+        "published:2026-12-05:borough-broadway-six:faq",
+        "published:2026-12-06:hours-venue:boroughMarket:trader-pack",
+        "published:2026-12-06:hours-venue:boroughMarket:september-guide",
+        "published:2026-12-06:hours-venue:boroughMarket:festive"
       ],
-      "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+      "rationale": "The operator's non-festive trader handbook explicitly gives this ordinary time pattern, corroborated by a dated September 2026 editorial account of operator hours. The current festive page says ordinary hours resume 2 January 2027; it is not used alone to infer regular hours. Support the standing schedule, not individual dates, special openings or December 2027 holidays.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "10:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:borough",
+            "published:2026-12-05:borough-broadway-six:festive",
+            "published:2026-12-05:borough-broadway-six:faq"
+          ],
+          "rationale": "Time matches currently displayed festive hours, but ordinary hours outside December are not independently established by this retrieved material. Do not silently apply festive table to entire year."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck ordinary operator visitor timetable after 2 January 2027; monitor holiday-specific hours separately."
     },
     {
       "productionId": "boroughMarket",

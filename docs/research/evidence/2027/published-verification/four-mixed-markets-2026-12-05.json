@@ -119,6 +119,32 @@
       "outcome": "retrieved-page-text",
       "locator": "34, 42–46",
       "facts": "Organiser confirms Saturday street market at Liverpool Grove; no separate regular trading hours stated."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:elephantPassageLatinAmericanMarket:council",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "publisher": "Southwark Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "35–40",
+      "facts": "Council places the Elephant Passage Latin American market at Liverpool Grove SE17."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:elephantPassageLatinAmericanMarket:press",
+      "sourceId": "source:https://www.timeout.com/london/news/the-capitals-newest-latin-american-market-has-landed-in-south-london-022425",
+      "url": "https://www.timeout.com/london/news/the-capitals-newest-latin-american-market-has-landed-in-south-london-022425",
+      "publisher": "Time Out",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2025-02-24",
+      "outcome": "retrieved-page-text",
+      "locator": "146–160",
+      "facts": "24 February 2025 report identifies the market's launch at Liverpool Grove in Walworth."
     }
   ],
   "checks": [
@@ -339,11 +365,26 @@
       "field": "venue",
       "value": "Liverpool Grove, Walworth, London SE17",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:mixed:elephant"
+        "published:2026-12-05:mixed:elephant",
+        "published:2026-12-06:hours-venue:elephantPassageLatinAmericanMarket:council",
+        "published:2026-12-06:hours-venue:elephantPassageLatinAmericanMarket:press"
       ],
-      "rationale": "Liverpool Grove SE17 supported, Walworth locality not explicitly stated in retrieved text."
+      "rationale": "Council listing confirms street and postcode district; contemporary local reporting confirms the Walworth locality. These support the combined public venue label; not a full unit postcode or confirmation of individual 2027 dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Liverpool Grove, Walworth, London SE17",
+          "observationIds": [
+            "published:2026-12-05:mixed:elephant"
+          ],
+          "rationale": "Liverpool Grove SE17 supported, Walworth locality not explicitly stated in retrieved text."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck if the council or operator relocates the market."
     },
     {
       "productionId": "elephantPassageLatinAmericanMarket",
