@@ -113,3 +113,9 @@ test.each([["hamParadeMarket",1],["kewVillageMarket",1],["royalArsenalProducersM
  expect(rule.exclude).toEqual({months:[month]});
  expect(calendarData.holidayReviewEventIds).not.toContain(id);
 });
+
+test.each([["bromleyCharterMarket",["2027-01-01","2027-12-25"]],["hounslowWestMarketCarBoot",["2027-12-25","2027-12-26"]],["newAddingtonMarket",["2027-01-01"]],["southHarrowIndoorMarket",["2027-01-01","2027-12-25"]],["stJamesStreetFoodMarket",["2027-01-01"]],["hampsteadSaturdayIndoorMarket",["2027-12-25"]],["islingtonSquareSaturdayMarket",["2027-12-25"]],["rathboneMarket",["2027-01-01","2027-12-25"]],["elephantPassageLatinAmericanMarket",["2027-12-25"]],["fulhamFarmersMarket",["2027-12-25"]],["camberwellGreenMarket",["2027-12-25"]],["catfordMarket",["2027-01-01","2027-12-25"]],["deptfordMarket",["2027-01-01","2027-12-25"]],["westernInternationalSundayMarket",["2027-12-26"]]])("%s retains only operative unresolved holiday dates after outer/local scope review",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+});

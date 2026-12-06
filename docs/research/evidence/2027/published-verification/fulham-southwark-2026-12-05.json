@@ -153,9 +153,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -163,7 +161,26 @@
       "observationIds": [
         "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
       ],
-      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:fulham-southwark:fulhamFarmersMarket"
+          ],
+          "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "fulhamFarmersMarket",
@@ -510,9 +527,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -521,7 +536,7 @@
         "published:2026-12-05:fulham-southwark:camberwellGreenMarket",
         "published:2026-12-06:standing-holiday:southwark-fulham-southwark"
       ],
-      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027. June 2026 licensed-location schedule lists Canada Water and Camberwell Green Mon–Sat, but exact visitor-facing market scope needs checking (Deal Porter public directory advertises daily trading; Camberwell Green may be independently operated). Do not automatically apply the street-trader licence condition to all market activity.",
+      "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027. June 2026 licensed-location schedule lists Canada Water and Camberwell Green Mon–Sat, but exact visitor-facing market scope needs checking (Deal Porter public directory advertises daily trading; Camberwell Green may be independently operated). Do not automatically apply the street-trader licence condition to all market activity. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Retained dates remain unestablished.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -537,10 +552,26 @@
             "published:2026-12-05:fulham-southwark:camberwellGreenMarket"
           ],
           "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:fulham-southwark:camberwellGreenMarket",
+            "published:2026-12-06:standing-holiday:southwark-fulham-southwark"
+          ],
+          "rationale": "Ordinary opening pattern does not establish exact holiday exclusions for 2027. June 2026 licensed-location schedule lists Canada Water and Camberwell Green Mon–Sat, but exact visitor-facing market scope needs checking (Deal Porter public directory advertises daily trading; Camberwell Green may be independently operated). Do not automatically apply the street-trader licence condition to all market activity."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck 2027 market-specific festive notices and any agreed exception to the standing licence conditions."
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "camberwellGreenMarket",

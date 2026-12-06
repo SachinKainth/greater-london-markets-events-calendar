@@ -719,8 +719,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
           "2027-12-26"
         ]
       },
@@ -729,7 +727,26 @@
       "observationIds": [
         "published:2026-12-05:six-outer:westernInternationalSundayMarket"
       ],
-      "rationale": "Exact holiday exclusion list not established."
+      "rationale": "Exact holiday exclusion list not established. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-25; these cannot suppress a normal occurrence. Retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:westernInternationalSundayMarket"
+          ],
+          "rationale": "Exact holiday exclusion list not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive trading notice or explicit standing exception policy when available."
     },
     {
       "productionId": "stokeNewingtonFarmersMarket",
