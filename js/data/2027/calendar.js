@@ -7253,6 +7253,7 @@ export const calendarData = {
   },
   {
     "eventId": "southHarrowIndoorMarket",
+    "overrides": {"location": "Northolt Road, South Harrow, London (check entrance postcode)", "link": "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"},
     "days": {
       "1": {
         "opens": "07:30",
