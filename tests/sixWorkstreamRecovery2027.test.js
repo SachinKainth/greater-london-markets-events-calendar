@@ -14,13 +14,13 @@ describe("six-workstream recovery",()=>{
     expect(find("2027-03-07","The Giant London Flea")).toEqual([]);
   });
   test.each(["2027-02-03","2027-02-04","2027-02-05"])("Chalton Street %s approximate normal hours",key=>{
-    const entries=getNormalScheduleEvents(date(key),calendarData).filter(e=>e.name==="Chalton Street Market");
+    const entries=getNormalScheduleEvents(date(key),calendarData).filter(e=>e.name==="Chalton Street Market (Mon/Tue trial — check council)");
     expect(entries).toHaveLength(1);
     expect(entries[0].time).toBe("10:00–16:00 (approximate)");
     expect(entries[0].scheduleStatus).toBe("normal");
   });
   test.each(["2027-02-01","2027-02-02","2027-02-06","2027-01-01","2027-03-26"])("Chalton Street %s withheld",key=>{
-    expect(find(key,"Chalton Street Market")).toEqual([]);
+    expect(find(key,"Chalton Street Market (Mon/Tue trial — check council)")).toEqual([]);
   });
   test("Treasure House paid preview distinguished from general days",()=>{
     expect(find("2027-06-23","The Treasure House Fair — Preview Day")[0].time).toBe("11:00–21:00");
