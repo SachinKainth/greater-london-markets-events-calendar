@@ -54,6 +54,19 @@
       "outcome": "retrieved-page-text",
       "locator": "40–93, 161; index crawled today",
       "facts": "Catford street market Mon–Sat 09:00–17:00 at Catford Broadway, distinct from covered market. Deptford High Street/Douglas Way Wed/Fri/Sat 09:00–17:30. Lewisham market in front of shopping centre Mon–Sat 09:00–18:00 and Sun 10:00–16:00. Published 4 November 2026; no exact 2027 holiday closure list."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:greenwichMarket:visit",
+      "sourceId": "source:https://greenwichmarket.london/visit-us/",
+      "url": "https://greenwichmarket.london/visit-us/",
+      "publisher": "Greenwich Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "77–88",
+      "facts": "Daily 10:00–17:30 including bank holidays; whole market closed Christmas Day; market stalls closed Mondays 4 January to 8 February 2027 inclusive, reopen 15 February; shops, pubs and cafes remain open."
     }
   ],
   "checks": [
@@ -471,23 +484,47 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-01-04",
           "2027-01-11",
           "2027-01-18",
           "2027-01-25",
           "2027-02-01",
           "2027-02-08",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+        "published:2026-12-05:greenwich-lewisham-nine:greenwich",
+        "published:2026-12-06:holiday-recheck:greenwichMarket:visit"
       ],
-      "rationale": "Operator expressly confirms Christmas Day and the six Mondays Jan 4/11/18/25 and Feb 1/8 2027 (stalls only). General daily bank-holiday opening contradicts unsupported Jan 1 and Dec 26 omissions; obtain edition-specific exception or remove exclusions in correction pass."
+      "rationale": "Operator's current visitor information explicitly states daily bank-holiday trading, Christmas Day closure, and six Monday stall closures from 4 January to 8 February 2027. Remove unsupported New Year's Day and Boxing Day exclusions; retain confirmed Monday exceptions and Christmas Day. Shops, pubs and cafes remain open on those Mondays; this calendar entry represents the market stalls, not surrounding shops. Normal holiday openings remain projected, not confirmed individual occurrences.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-01-04",
+              "2027-01-11",
+              "2027-01-18",
+              "2027-01-25",
+              "2027-02-01",
+              "2027-02-08",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:greenwich-lewisham-nine:greenwich"
+          ],
+          "rationale": "Operator expressly confirms Christmas Day and the six Mondays Jan 4/11/18/25 and Feb 1/8 2027 (stalls only). General daily bank-holiday opening contradicts unsupported Jan 1 and Dec 26 omissions; obtain edition-specific exception or remove exclusions in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review operator's holiday opening announcements before New Year and Christmas; retain six stated Monday stall closures unless superseded."
     },
     {
       "productionId": "greenwichMarket",
