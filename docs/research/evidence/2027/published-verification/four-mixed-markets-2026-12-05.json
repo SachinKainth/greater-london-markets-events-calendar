@@ -80,6 +80,45 @@
       "outcome": "access-blocked",
       "locator": "Access challenge",
       "facts": "Page returned verification challenge; no event facts retrieved."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:council-list",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "url": "https://www.southwark.gov.uk/southwark-presents/latin-american-market-liverpool-grove",
+      "publisher": "Southwark Council",
+      "role": "secondary-council",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "35–37, 53–94",
+      "facts": "Description says Saturdays 10:00–16:00 year-round; dated slots including 2 January 2027 display 09:55–15:55."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:council-evaluation",
+      "sourceId": "source:https://www.southwark.gov.uk/sites/default/files/2026-04/Walworth-low-emission-neighbourhood.pdf",
+      "url": "https://www.southwark.gov.uk/sites/default/files/2026-04/Walworth-low-emission-neighbourhood.pdf",
+      "publisher": "Southwark Council",
+      "role": "secondary-council",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF page 11 (visually inspected)",
+      "facts": "Neighbourhood evaluation describes weekly Elephant Passage market on Saturdays 10:00–16:00 in Liverpool Grove."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:organiser",
+      "sourceId": "source:https://sites.google.com/elephantpassage.co.uk/elephantpassage/home",
+      "url": "https://sites.google.com/elephantpassage.co.uk/elephantpassage/home",
+      "publisher": "Elephant Passage",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "34, 42–46",
+      "facts": "Organiser confirms Saturday street market at Liverpool Grove; no separate regular trading hours stated."
     }
   ],
   "checks": [
@@ -312,11 +351,27 @@
       "field": "hours",
       "value": "10:00–16:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:mixed:elephant"
+        "published:2026-12-05:mixed:elephant",
+        "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:council-list",
+        "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:council-evaluation",
+        "published:2026-12-06:second-dispute:elephantPassageLatinAmericanMarket:organiser"
       ],
-      "rationale": "Council description and dated entries differ by five minutes."
+      "rationale": "Southwark's public event description gives 10:00–16:00 every Saturday and its separate published neighbourhood evaluation confirms that public trading pattern. The calendar metadata remains five minutes earlier. Prefer the explicitly described operating hours over the conflicting structured slots; preserve discrepancy, and do not certify individual 2027 openings.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "10:00–16:00",
+          "observationIds": [
+            "published:2026-12-05:mixed:elephant"
+          ],
+          "rationale": "Council description and dated entries differ by five minutes."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck council event metadata and organiser announcements for changed trading hours."
     },
     {
       "productionId": "elephantPassageLatinAmericanMarket",
