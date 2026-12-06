@@ -379,6 +379,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct open, zero lines",
       "facts": "Alternative garden page no readable content."
+    },
+    {
+      "id": "published:2026-12-06:market-specific-late:brentford-venue",
+      "sourceId": "source:https://www.thebrentfordproject.com/journal/whats-on-december/",
+      "url": "https://www.thebrentfordproject.com/journal/whats-on-december/",
+      "publisher": "The Brentford Project",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–29",
+      "facts": "Retrieved navigation and contact footer only; no market event details in readable content."
     }
   ],
   "checks": [
@@ -1077,9 +1090,10 @@
         "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
         "published:2026-12-06:evening-material:goodapples-markets",
         "published:2026-12-06:late-material:goodapples",
-        "published:2026-12-06:late-material:goodapples-garden"
+        "published:2026-12-06:late-material:goodapples-garden",
+        "published:2026-12-06:market-specific-late:brentford-venue"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Alternative venue route returned navigation/footer only, insufficient to replace the market visitor page.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1133,6 +1147,37 @@
             "published:2026-12-06:evening-material:goodapples-markets"
           ],
           "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "dates": [
+            "2027-02-27",
+            "2027-03-13",
+            "2027-03-27",
+            "2027-04-10",
+            "2027-04-24",
+            "2027-05-08",
+            "2027-05-22",
+            "2027-06-12",
+            "2027-06-26",
+            "2027-07-10",
+            "2027-07-24"
+          ],
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt",
+            "published:2026-12-06:evening-link-recheck:goodapples",
+            "published:2026-12-06:evening-link-recheck:goodapples-alt",
+            "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
+            "published:2026-12-06:evening-material:goodapples-markets",
+            "published:2026-12-06:late-material:goodapples",
+            "published:2026-12-06:late-material:goodapples-garden"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion."
         }
       ],
       "reviewedOn": "2026-12-06",

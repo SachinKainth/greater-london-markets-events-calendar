@@ -91,6 +91,12 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
     const holidayCorrections={
+      shepherdsBushMarket:{before:["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"]},
+      enfieldMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      romfordMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      barkingMarket:{before:["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-01-01","2027-03-26","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"]},
+      woodStreetIndoorMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      maltbyStreetMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
       portobelloRoadMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
       northCrossRoadMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
       bermondseyAntiqueMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
