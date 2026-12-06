@@ -93,6 +93,19 @@
       "outcome": "retrieved-page-text",
       "locator": "93–122",
       "facts": "Current festive page gives temporary December 2026 trading changes, New Year's Day 2027 closure and return to ordinary hours 2 January; December 2027 closures not established."
+    },
+    {
+      "id": "published:2026-12-06:operator-holiday:borough-broadway-six:christmas",
+      "sourceId": "source:https://boroughmarket.org.uk/events/christmas-at-borough-market/",
+      "url": "https://boroughmarket.org.uk/events/christmas-at-borough-market/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "85–113",
+      "facts": "December 2026 festive timetable explicitly closes 25–27 December 2026 and Friday 1 January 2027. No December 2027 closure dates stated."
     }
   ],
   "checks": [
@@ -123,9 +136,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:borough-broadway-six:borough",
-        "published:2026-12-05:borough-broadway-six:festive"
+        "published:2026-12-05:borough-broadway-six:festive",
+        "published:2026-12-06:operator-holiday:borough-broadway-six:christmas"
       ],
-      "rationale": "1 January 2027 closure explicit, but December 2027 closures not established; 2026 dates are not portable."
+      "rationale": "New Year’s Day 2027 closure corroborated by the December 2026 Christmas article; 25 and 26 December 2027 remain unannounced. Article's 25–27 December closures are specifically 2026. Keep aggregate claim outstanding; all three dates affect normal trading.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:borough",
+            "published:2026-12-05:borough-broadway-six:festive"
+          ],
+          "rationale": "1 January 2027 closure explicit, but December 2027 closures not established; 2026 dates are not portable."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's December 2027 festive announcement; do not carry forward prior-year dates."
     },
     {
       "productionId": "boroughMarket",
