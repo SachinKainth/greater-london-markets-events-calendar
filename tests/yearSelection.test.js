@@ -2,8 +2,9 @@ import { ACTIVE_YEAR } from "../config/calendar.config.js";
 import { getCalendarData } from "../js/data/index.js";
 
 describe("annual calendar selection", () => {
-  test("keeps 2026 selected until the deliberate year switch", () => {
-    expect(ACTIVE_YEAR).toBe(2026);
+  test("selects 2027 on the isolated cutover preview branch", () => {
+    // Preview-only assertion: never merge this branch into main.
+    expect(ACTIVE_YEAR).toBe(2027);
   });
 
   test("loads annual datasets directly from their year folders", async () => {
