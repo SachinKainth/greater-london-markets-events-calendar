@@ -71,6 +71,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return e;
     });
     const visitorAddressCorrected=loanhoodLinkCorrected.map(e=>{
+      if(e.eventId==="collectFair"){
+        expect(e.overrides.link).toBeUndefined();
+        return {...e,overrides:{...e.overrides,link:"https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights"}};
+      }
       if(e.eventId==="londonParade"){
         expect(e.overrides.link).toBeUndefined();
         return {...e,overrides:{...e.overrides,link:"https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london"}};

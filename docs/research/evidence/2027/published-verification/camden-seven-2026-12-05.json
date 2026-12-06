@@ -81,6 +81,19 @@
       "outcome": "retrieved-page-text",
       "locator": "7–14,47–50,69–71",
       "facts": "Council directory updated 1 October 2026 corroborates Thursday and Saturday pattern; seasonal hours vary."
+    },
+    {
+      "id": "published:2026-12-06:late-material:chalton",
+      "sourceId": "source:https://prod-web-assets.camden.gov.uk/markets-in-camden",
+      "url": "https://prod-web-assets.camden.gov.uk/markets-in-camden",
+      "publisher": "Camden Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "63–78",
+      "facts": "Wednesday–Friday normal schedule; Monday–Friday trial from 19 October 2026; no trial end date. Typical hours 10:00–16:00."
     }
   ],
   "checks": [
@@ -154,9 +167,10 @@
         "published:2026-12-05:camden-seven",
         "published:2026-12-06:local-recheck:chaltonStreetMarket:directory",
         "published:2026-12-06:local-recheck:chaltonStreetMarket:visitor",
-        "published:2026-12-06:local-recheck:chaltonStreetMarket:news"
+        "published:2026-12-06:local-recheck:chaltonStreetMarket:news",
+        "published:2026-12-06:late-material:chalton"
       ],
-      "rationale": "Current council news promotes expanded Mon–Fri trading but visitor page calls it a trial. Older directory predates this change. Exact 2027 continuation or reversion remains unestablished.",
+      "rationale": "Current council news promotes expanded Mon–Fri trading but visitor page calls it a trial. Older directory predates this change. Exact 2027 continuation or reversion remains unestablished. Fresh official council visitor page still explicitly labels the expanded schedule a trial with no end date.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -172,10 +186,28 @@
             "published:2026-12-05:camden-seven"
           ],
           "rationale": "Wed–Fri baseline agrees but council announces Mon–Fri trial starting 19 October 2026 without an end date. Need confirmation of trial continuation or reversion in 2027."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "weekdays": [
+              3,
+              4,
+              5
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:camden-seven",
+            "published:2026-12-06:local-recheck:chaltonStreetMarket:directory",
+            "published:2026-12-06:local-recheck:chaltonStreetMarket:visitor",
+            "published:2026-12-06:local-recheck:chaltonStreetMarket:news"
+          ],
+          "rationale": "Current council news promotes expanded Mon–Fri trading but visitor page calls it a trial. Older directory predates this change. Exact 2027 continuation or reversion remains unestablished."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check council trial outcome or 2027 timetable before changing recurrence."
+      "nextReviewTrigger": "Recheck trial evaluation and confirmed 2027 schedule."
     },
     {
       "productionId": "chaltonStreetMarket",
