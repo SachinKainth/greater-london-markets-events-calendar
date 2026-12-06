@@ -314,6 +314,84 @@
       "outcome": "retrieved-page-text",
       "locator": "62–86",
       "facts": "Third-Sunday list includes 17 January 2027; may be recurrence-generated, not an operator-confirmed booking."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:venn-terms",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/wp-content/uploads/2025/01/Terms-Conditions-2025.pdf",
+      "url": "https://www.vennstreetmarket.co.uk/wp-content/uploads/2025/01/Terms-Conditions-2025.pdf",
+      "publisher": "Venn Street Market / Leafhouse Ltd",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF pp. 1–2, clauses 3.05, 6.12–6.13; visually checked",
+      "facts": "Saturday permitted trading, seasonal closing 15:00 November–April and 16:00 May–October; weather/emergency cancellation provisions. No specific festive closure in these clauses. Seasonal hours are a separate discrepancy lead."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:venn-traders",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/street-food/",
+      "url": "https://www.vennstreetmarket.co.uk/street-food/",
+      "publisher": "Venn Street Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–17",
+      "facts": "Trader roster has December and January dates (individual traders, year not explicit), not a complete market closure policy."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:ruislip-2024",
+      "sourceId": "source:https://duckpondmarket.com/events/2024/1/14/ruislip-artisan-market-e6474",
+      "url": "https://duckpondmarket.com/events/2024/1/14/ruislip-artisan-market-e6474",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "97–107",
+      "facts": "Archived organiser edition announces Sunday 21 January 2024, 10:00–15:00; historical January event, not confirmation of 2027."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:ruislip-2026",
+      "sourceId": "source:https://duckpondmarket.squarespace.com/events?category=Ruislip",
+      "url": "https://duckpondmarket.squarespace.com/events?category=Ruislip",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "495–507",
+      "facts": "Organiser archive lists Sunday 18 January 2026 at Ruislip, 10:00–15:00. Archive listing is not evidence of actual attendance or 2027 date."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:ruislip-council",
+      "sourceId": "source:https://pre.hillingdon.gov.uk/manor-farm",
+      "url": "https://pre.hillingdon.gov.uk/manor-farm",
+      "publisher": "Hillingdon Council",
+      "role": "primary-venue-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32–38",
+      "facts": "Venue authority states first and third Sunday of each month, 10:00–15:00; no January exception stated."
+    },
+    {
+      "id": "published:2026-12-06:weekend-scope:ruislip-current",
+      "sourceId": "source:https://duckpondmarket.com/ruislip",
+      "url": "https://duckpondmarket.com/ruislip",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–96, 101–141",
+      "facts": "Standing first and third Sunday monthly schedule and separate Christmas night markets. Current dated cards go through December 2026; no 2027 January dates in retrieved section."
     }
   ],
   "checks": [
@@ -412,7 +490,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -422,7 +499,26 @@
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:lloyd"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:lloyd"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "lloydParkMarket",
@@ -547,7 +643,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -558,7 +653,27 @@
         "published:2026-12-05:duckpond-local-twelve:richmond",
         "published:2026-12-05:duckpond-local-twelve:aft"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:richmond",
+            "published:2026-12-05:duckpond-local-twelve:aft"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "richmondDuckPondMarket",
@@ -685,11 +800,6 @@
       "scope": "normal",
       "field": "exclusions",
       "value": {
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
-        ],
         "months": [
           1
         ]
@@ -699,9 +809,13 @@
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:ruislip",
         "published:2026-12-06:hackney-public-holiday:ruislip-operator",
-        "published:2026-12-06:hackney-public-holiday:ruislip-trail"
+        "published:2026-12-06:hackney-public-holiday:ruislip-trail",
+        "published:2026-12-06:weekend-scope:ruislip-2024",
+        "published:2026-12-06:weekend-scope:ruislip-2026",
+        "published:2026-12-06:weekend-scope:ruislip-council",
+        "published:2026-12-06:weekend-scope:ruislip-current"
       ],
-      "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception. Secondary January 17 listing is a contrary lead to the current January exclusion; operator repeats monthly pattern but does not confirm dated 2027 editions. Keep unresolved and seek operator's January programme.",
+      "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception. Secondary January 17 listing is a contrary lead to the current January exclusion; operator repeats monthly pattern but does not confirm dated 2027 editions. Keep unresolved and seek operator's January programme. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-25, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. The organiser archives specifically list third-Sunday January editions in 2024 and 2026; organiser and council standing monthly wording has no blanket January closure. This is material contrary evidence against the current January suppression, but exact January 2027 programme is not established. Retain the existing month hold pending a deliberate publication correction, not as verified policy.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -720,9 +834,30 @@
             "published:2026-12-05:duckpond-local-twelve:ruislip"
           ],
           "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ],
+            "months": [
+              1
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:ruislip",
+            "published:2026-12-06:hackney-public-holiday:ruislip-operator",
+            "published:2026-12-06:hackney-public-holiday:ruislip-trail"
+          ],
+          "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception. Secondary January 17 listing is a contrary lead to the current January exclusion; operator repeats monthly pattern but does not confirm dated 2027 editions. Keep unresolved and seek operator's January programme."
         }
       ],
-      "reviewedOn": "2026-12-06"
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Obtain organiser January 2027 booking programme; prioritize third Sunday 17 January and distinguish the first Sunday holiday period."
     },
     {
       "productionId": "ruislipDuckPondMarket",
@@ -811,18 +946,38 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:venn",
-        "published:2026-12-05:duckpond-local-twelve:bid"
+        "published:2026-12-05:duckpond-local-twelve:bid",
+        "published:2026-12-06:weekend-scope:venn-terms",
+        "published:2026-12-06:weekend-scope:venn-traders"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Trader terms and roster do not establish a 2027 Christmas Day closure; trader terms also reveal a seasonal summer closing-time discrepancy requiring separate hours review.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:venn",
+            "published:2026-12-05:duckpond-local-twelve:bid"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser festive timetable and reconcile seasonal visitor hours with trader conditions."
     },
     {
       "productionId": "vennStreetMarket",
@@ -927,8 +1082,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
           "2027-12-26"
         ]
       },
@@ -937,7 +1090,26 @@
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:victoria"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-25; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:victoria"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "victoriaParkMarket",

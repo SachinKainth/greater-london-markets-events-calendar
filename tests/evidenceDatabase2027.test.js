@@ -91,6 +91,17 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
     const holidayCorrections={
+      lloydParkMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
+      richmondDuckPondMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
+      vennStreetMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      victoriaParkMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
+      broadwayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
+      primroseHillFoodMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      barnesFarmers:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      brookGreenFarmers:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      queensMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
+      queensSundayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
+      oldSpitalfieldsVinylMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
       hoxtonStreetMarket:{before:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-12-25"]},
       ridleyRoadMarket:{before:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"]},
       archwayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
@@ -187,6 +198,7 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       greenwichMarket:{before:["2027-01-01","2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25","2027-12-26"],after:["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25"]}
     };
     const monthOnlyCorrections={
+      ruislipDuckPondMarket:1,
       hamParadeMarket:1,
       kewVillageMarket:1,
       royalArsenalProducersMarket:12,
