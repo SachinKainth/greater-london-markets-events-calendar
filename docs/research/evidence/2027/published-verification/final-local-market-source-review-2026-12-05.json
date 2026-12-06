@@ -184,6 +184,71 @@
       "outcome": "access-blocked",
       "locator": "Direct open returned zero readable lines",
       "facts": "No readable direct page content; not used as confirmation."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:makers",
+      "sourceId": "source:https://localmakers.uk/markets",
+      "url": "https://localmakers.uk/markets",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "Page returned zero readable lines despite search index."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:makers-www",
+      "sourceId": "source:https://www.localmakers.uk/markets",
+      "url": "https://www.localmakers.uk/markets",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "Alternate www host inaccessible."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:goodapples",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "Market page returned zero readable lines."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:goodapples-alt",
+      "sourceId": "source:https://goodapples.london/markets",
+      "url": "https://goodapples.london/markets",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "Non-www host inaccessible."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
+      "sourceId": "source:https://www.goodapples.london/whats-on",
+      "url": "https://www.goodapples.london/whats-on",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "Alternative public programme page returned zero readable lines."
     }
   ],
   "checks": [
@@ -427,9 +492,24 @@
       ],
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:local-market-review:makers-live"
+        "published:2026-12-05:local-market-review:makers-live",
+        "published:2026-12-06:evening-link-recheck:makers",
+        "published:2026-12-06:evening-link-recheck:makers-www"
       ],
-      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified."
+      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://localmakers.uk/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:makers-live"
+          ],
+          "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retry organiser visitor page or seek a readable authoritative venue listing before the first relevant 2027 market."
     },
     {
       "productionId": "localMakers",
@@ -615,9 +695,12 @@
         "published:2026-12-05:local-market-review:good-live",
         "published:2026-12-05:local-market-review:good-index",
         "published:2026-12-06:access-recheck:market-attempt",
-        "published:2026-12-06:access-recheck:garden-attempt"
+        "published:2026-12-06:access-recheck:garden-attempt",
+        "published:2026-12-06:evening-link-recheck:goodapples",
+        "published:2026-12-06:evening-link-recheck:goodapples-alt",
+        "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -628,10 +711,22 @@
             "published:2026-12-05:local-market-review:good-index"
           ],
           "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
+      "nextReviewTrigger": "Retry organiser visitor page or seek a readable authoritative venue listing before the first relevant 2027 market."
     },
     {
       "productionId": "brentfordProjectMarket",
@@ -788,9 +883,12 @@
         "published:2026-12-05:local-market-review:good-live",
         "published:2026-12-05:local-market-review:good-index",
         "published:2026-12-06:access-recheck:market-attempt",
-        "published:2026-12-06:access-recheck:garden-attempt"
+        "published:2026-12-06:access-recheck:garden-attempt",
+        "published:2026-12-06:evening-link-recheck:goodapples",
+        "published:2026-12-06:evening-link-recheck:goodapples-alt",
+        "published:2026-12-06:evening-link-recheck:goodapples-whats-on"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -801,10 +899,22 @@
             "published:2026-12-05:local-market-review:good-index"
           ],
           "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
+      "nextReviewTrigger": "Retry organiser visitor page or seek a readable authoritative venue listing before the first relevant 2027 market."
     }
   ]
 }

@@ -63,7 +63,14 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }
       return e;
     });
-    expect(publicVisitorCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const loanhoodLinkCorrected=publicVisitorCorrected.map(e=>{
+      if(e.eventId==="loanhoodBarkingClothesSwap"&&e.date==="2027-01-09"){
+        expect(e.overrides.link).toBeUndefined();
+        return {...e,overrides:{...e.overrides,link:"https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbdestsearch"}};
+      }
+      return e;
+    });
+    expect(loanhoodLinkCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
