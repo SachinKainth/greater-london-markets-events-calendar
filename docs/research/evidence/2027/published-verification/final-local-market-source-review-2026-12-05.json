@@ -262,6 +262,58 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct open; zero readable lines",
       "facts": "Current search index points to 2027 programme; opened page returned zero readable lines. No exact content independently verified."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:park-visitor",
+      "sourceId": "source:https://www.hounslow.gov.uk/bostonmanorpark",
+      "url": "https://www.hounslow.gov.uk/bostonmanorpark",
+      "publisher": "London Borough of Hounslow",
+      "role": "primary-venue-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "87–101,128–136",
+      "facts": "Council public park visitor address is Boston Manor Road, Brentford TW8 9JU; page identifies restored Walled Garden."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:park-trader",
+      "sourceId": "source:https://horsenden.org/tales-from-the-farm-april-2026/",
+      "url": "https://horsenden.org/tales-from-the-farm-april-2026/",
+      "publisher": "Friends of Horsenden",
+      "role": "secondary-participating-trader",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-04-30",
+      "outcome": "retrieved-page-text",
+      "locator": "29–37,53–54",
+      "facts": "Participating farm stall describes the market specifically in the Walled Garden of Boston Manor Park, Brentford TW8 9JU, monthly first Saturday in 2026."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:park-hire",
+      "sourceId": "source:https://www.goodapples.london/hire",
+      "url": "https://www.goodapples.london/hire",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "No readable lines; indexed alternative postcode is not treated as retrieved evidence."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:park-theatre",
+      "sourceId": "source:https://wgsummerseason.co.uk/plan-your-visit",
+      "url": "https://wgsummerseason.co.uk/plan-your-visit",
+      "publisher": "Walled Garden Summer Season",
+      "role": "secondary-venue-event",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval",
+      "facts": "No readable lines; indexed alternative postcode not treated as retrieved evidence."
     }
   ],
   "checks": [
@@ -596,7 +648,7 @@
       "productionId": "bostonManorFarmers",
       "scope": "explicit",
       "field": "venue",
-      "value": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+      "value": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)",
       "dates": [
         "2027-03-06",
         "2027-04-03",
@@ -604,17 +656,12 @@
         "2027-06-05",
         "2027-07-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:local-market-review:good-index",
-        "published:2026-12-05:local-market-review:good-address",
-        "published:2026-12-05:local-market-review:boston-trader",
-        "published:2026-12-06:access-recheck:park-plan",
-        "published:2026-12-06:access-recheck:park-visitor",
-        "published:2026-12-06:access-recheck:market-attempt",
-        "published:2026-12-06:access-recheck:garden-attempt"
+        "published:2026-12-06:visitor-correction:park-visitor",
+        "published:2026-12-06:visitor-correction:park-trader"
       ],
-      "rationale": "Council 2026 management plan explicitly supports TW8 9JX for the park, whereas its public visitor page and participating trader give TW8 9JU. Walled Garden identity is established; exact visitor entrance postcode remains unresolved. Preserve both council values and avoid presenting administrative address as verified navigation guidance.",
+      "rationale": "Council public visitor address and participating market trader agree on TW8 9JU for park access. Label this explicitly as park visitor postcode, not exact Walled Garden entrance. Preserve conflicting TW8 9JX in prior observations and history; no change to published edition dates.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -626,10 +673,25 @@
             "published:2026-12-05:local-market-review:boston-trader"
           ],
           "rationale": "Walled Garden and Boston Manor Park established, but trader gives TW8 9JU while operator indexed contact address gives TW8 9JX; exact entrance postcode requires clarification."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-05:local-market-review:good-address",
+            "published:2026-12-05:local-market-review:boston-trader",
+            "published:2026-12-06:access-recheck:park-plan",
+            "published:2026-12-06:access-recheck:park-visitor",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt"
+          ],
+          "rationale": "Council 2026 management plan explicitly supports TW8 9JX for the park, whereas its public visitor page and participating trader give TW8 9JU. Walled Garden identity is established; exact visitor entrance postcode remains unresolved. Preserve both council values and avoid presenting administrative address as verified navigation guidance."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
+      "nextReviewTrigger": "Seek organiser's exact Walled Garden entrance instructions before first 2027 edition."
     },
     {
       "productionId": "bostonManorFarmers",

@@ -170,23 +170,28 @@ const individualEvents = [
   },
   {
     "date": "2027-03-06",
-    "eventId": "bostonManorFarmers"
+    "eventId": "bostonManorFarmers",
+    "overrides": {"location": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}
   },
   {
     "date": "2027-04-03",
-    "eventId": "bostonManorFarmers"
+    "eventId": "bostonManorFarmers",
+    "overrides": {"location": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}
   },
   {
     "date": "2027-05-01",
-    "eventId": "bostonManorFarmers"
+    "eventId": "bostonManorFarmers",
+    "overrides": {"location": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}
   },
   {
     "date": "2027-06-05",
-    "eventId": "bostonManorFarmers"
+    "eventId": "bostonManorFarmers",
+    "overrides": {"location": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}
   },
   {
     "date": "2027-07-03",
-    "eventId": "bostonManorFarmers"
+    "eventId": "bostonManorFarmers",
+    "overrides": {"location": "Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}
   },
   {
     "date": "2027-02-27",
@@ -430,7 +435,8 @@ const individualEvents = [
     "date": "2027-01-01",
     "eventId": "londonParade",
     "overrides": {
-      "time": "From 13:00"
+      "time": "From 13:00",
+      "link": "https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london"
     }
   },
   {
