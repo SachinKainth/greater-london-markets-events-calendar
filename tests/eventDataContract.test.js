@@ -28,7 +28,7 @@ test("checks explicit identity and calendar date",()=>{
   expect(result.errors[0]).toMatchObject({year:2027,eventId:"unknown"});
 });
 test("allows absent times and explicit null overrides, contextual session text",()=>{
-  expect(validateEventData(catalog,[annual({individualEvents:[explicit({overrides:{link:null,time:null}}),explicit({date:"2027-03-01",overrides:{time:"Various sessions; check programme"}})]})]).toEqual({errors:[],warnings:[]});
+  expect(validateEventData(catalog,[annual({individualEvents:[explicit({overrides:{link:null,time:null}}),explicit({date:"2027-03-01",overrides:{time:"Various sessions; check programme"}})]})])).toEqual({errors:[],warnings:[]});
 });
 test("rejects wrong-year override, unknown exclusion key and invalid month",()=>{
   const result=validateEventData(catalog,[annual({weeklyEvents:[{eventId:"example",overridesByDate:{"2026-01-01":{time:"10:00–12:00"}},exclude:{months:[13],extra:[]}}]})]);
