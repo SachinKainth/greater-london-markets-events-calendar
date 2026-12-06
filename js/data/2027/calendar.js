@@ -4756,13 +4756,6 @@ export const calendarData = {
         "opens": "09:00",
         "closes": "14:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -4932,13 +4925,6 @@ export const calendarData = {
         "opens": "10:00",
         "closes": "15:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -4996,13 +4982,6 @@ export const calendarData = {
         "opens": "10:00",
         "closes": "15:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -6415,13 +6394,6 @@ export const calendarData = {
         "opens": "07:30",
         "closes": "12:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -6713,15 +6685,7 @@ export const calendarData = {
         "closes": "13:00"
       }
     },
-    "ordinal": 3,
-    "exclude": {
-      "months": [],
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    }
+    "ordinal": 3
   },
   {
     "eventId": "coventGardenAppleMarket",
@@ -6856,13 +6820,6 @@ export const calendarData = {
         "opens": "11:30",
         "closes": "14:30"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -6876,13 +6833,6 @@ export const calendarData = {
         "opens": "11:00",
         "closes": "17:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     },
     "until": "2027-03-28"
   },
@@ -6973,13 +6923,6 @@ export const calendarData = {
         "opens": "08:00",
         "closes": "17:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -7128,14 +7071,7 @@ export const calendarData = {
         "closes": "14:00"
       }
     },
-    "ordinal": 3,
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    }
+    "ordinal": 3
   },
   {
     "eventId": "chingfordSaturdayMarket",
@@ -7145,28 +7081,14 @@ export const calendarData = {
         "closes": "17:00"
       }
     },
-    "ordinal": 2,
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    }
+    "ordinal": 2
   },
   {
     "eventId": "westGreenMarket",
     "days": {
       "6": null
     },
-    "ordinal": 1,
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    }
+    "ordinal": 1
   },
   {
     "eventId": "walthamstowSaturdaySocial",
@@ -7193,14 +7115,7 @@ export const calendarData = {
         "approximate": true
       }
     },
-    "ordinal": 3,
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    }
+    "ordinal": 3
   },
   {
     "eventId": "wansteadMarket",
@@ -7252,13 +7167,6 @@ export const calendarData = {
         "opens": "11:00",
         "closes": "17:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
@@ -7423,13 +7331,6 @@ export const calendarData = {
         "closes": "16:30"
       }
     },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
-    },
     "from": "2027-01-27",
     "until": "2027-12-18"
   },
@@ -7468,13 +7369,6 @@ export const calendarData = {
         "opens": "12:00",
         "closes": "20:00"
       }
-    },
-    "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ]
     }
   },
   {
