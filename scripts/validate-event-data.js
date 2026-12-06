@@ -5,7 +5,7 @@ import {getCalendarData} from "../js/data/index.js";
 import {validateEventData} from "./validation/eventData.js";
 
 const years=readdirSync(new URL("../js/data/",import.meta.url),{withFileTypes:true})
-  .filter(entry=>entry.isDirectory() && /^\\d{4}$/.test(entry.name))
+  .filter(entry=>entry.isDirectory() && /^\d{4}$/.test(entry.name))
   .map(entry=>Number(entry.name)).sort((a,b)=>a-b);
 if (!years.length) throw new Error("No annual datasets found");
 const result=validateEventData(eventCatalog,await Promise.all(years.map(getCalendarData)));
