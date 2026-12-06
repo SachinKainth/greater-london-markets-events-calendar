@@ -106,6 +106,71 @@
       "outcome": "retrieved-page-text",
       "locator": "69–79,102",
       "facts": "2027 England/Wales bank holidays Jan 1, Mar 26, Mar 29, May 3, May 31, Aug 30, Dec 27, Dec 28. Christmas actual dates Sat/Sun."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:camdenMarket:faq",
+      "sourceId": "source:https://camdenmarket.com/faqs/when-are-you-open",
+      "url": "https://camdenmarket.com/faqs/when-are-you-open",
+      "publisher": "Camden Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–76",
+      "facts": "Operator states daily trading including bank holidays; only annual closure is Christmas Day; individual traders may vary."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:jubileeMarket:homepage",
+      "sourceId": "source:https://jubileemarket.co.uk/",
+      "url": "https://jubileemarket.co.uk/",
+      "publisher": "Jubilee Market Hall",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "19–35, 74–78",
+      "facts": "Tuesday–Friday general market 10:30–19:00."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:jubileeMarket:general",
+      "sourceId": "source:https://jubileemarket.co.uk/our-markets-stalls/general-market/",
+      "url": "https://jubileemarket.co.uk/our-markets-stalls/general-market/",
+      "publisher": "Jubilee Market Hall",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "52–54",
+      "facts": "Dedicated general market page specifies Tuesday–Friday 10:30–19:00."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:jubileeMarket:trader",
+      "sourceId": "source:https://jubileemarket.co.uk/become-a-trader/",
+      "url": "https://jubileemarket.co.uk/become-a-trader/",
+      "publisher": "Jubilee Market Hall",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "61–65",
+      "facts": "Trader recruitment page explicitly states general market operates Tuesday–Friday 10:30–19:00."
+    },
+    {
+      "id": "published:2026-12-06:holiday-recheck:jubileeMarket:directory",
+      "sourceId": "source:https://www.coventgarden.london/Shop/Markets",
+      "url": "https://www.coventgarden.london/Shop/Markets",
+      "publisher": "Covent Garden",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "20–29",
+      "facts": "Directory retains 10:30–19:30 Tuesday–Friday."
     }
   ],
   "checks": [
@@ -226,18 +291,37 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:central-markets-eleven:camden",
-        "published:2026-12-05:central-markets-eleven:camdenfaq"
+        "published:2026-12-05:central-markets-eleven:camdenfaq",
+        "published:2026-12-06:holiday-recheck:camdenMarket:faq"
       ],
-      "rationale": "Operator FAQ explicitly says Christmas Day is the only annual closure; New Year's Day and Boxing Day exclusions conflict with this policy. Retain for correction pass."
+      "rationale": "Operator FAQ explicitly describes Christmas Day as the only annual closure and trading on bank holidays. Remove the unsupported New Year's Day and Boxing Day exclusions from the normal schedule; this is not confirmation of individual holiday opening hours. Preserve the old exclusion claim in reviewHistory.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:camden",
+            "published:2026-12-05:central-markets-eleven:camdenfaq"
+          ],
+          "rationale": "Operator FAQ explicitly says Christmas Day is the only annual closure; New Year's Day and Boxing Day exclusions conflict with this policy. Retain for correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck the operator's holiday announcements before Christmas and New Year."
     },
     {
       "productionId": "camdenMarket",
@@ -695,12 +779,30 @@
       "field": "hours",
       "value": "10:30–19:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:central-markets-eleven:jubilee",
-        "published:2026-12-05:central-markets-eleven:coventmarkets"
+        "published:2026-12-05:central-markets-eleven:coventmarkets",
+        "published:2026-12-06:holiday-recheck:jubileeMarket:homepage",
+        "published:2026-12-06:holiday-recheck:jubileeMarket:general",
+        "published:2026-12-06:holiday-recheck:jubileeMarket:trader",
+        "published:2026-12-06:holiday-recheck:jubileeMarket:directory"
       ],
-      "rationale": "Direct market operator supports 19:00 close Tue–Fri but Covent Garden directory states 19:30. Direct operator preferred provisionally; contradiction retained."
+      "rationale": "The operator homepage, dedicated general market page and operational trader information independently within the operator site consistently state 10:30–19:00 Tue–Fri. Prefer these direct trading instructions over the Covent Garden directory's 19:30 close. Preserve the disagreement and standing-pattern qualification.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "10:30–19:00",
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:jubilee",
+            "published:2026-12-05:central-markets-eleven:coventmarkets"
+          ],
+          "rationale": "Direct market operator supports 19:00 close Tue–Fri but Covent Garden directory states 19:30. Direct operator preferred provisionally; contradiction retained."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review operator hours and directory discrepancy before any future schedule change."
     },
     {
       "productionId": "jubileeMarket",
