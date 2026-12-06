@@ -48,7 +48,22 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }
       return e;
     });
-    expect(festiveCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const publicVisitorCorrected=festiveCorrected.map(e=>{
+      if(e.eventId==="londonFilmFair"&&["2027-09-05","2027-11-07"].includes(e.date)){
+        expect(e.overrides.time).toBe("08:00–16:00");
+        return {...e,overrides:{...e.overrides,time:"08:00–16:00 (standard entry from 10:00)"}};
+      }
+      if(e.eventId==="londonArtFair"){
+        expect(e.overrides.link).toBeUndefined();
+        return {...e,overrides:{...e.overrides,link:"https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/"}};
+      }
+      if(["slcCatford","slcDulwich","slcMansion","slcNewCross"].includes(e.eventId)){
+        expect(e.overrides).toBeUndefined();
+        return {...e,overrides:{link:"https://www.solastcenturyfair.co.uk/"}};
+      }
+      return e;
+    });
+    expect(publicVisitorCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
