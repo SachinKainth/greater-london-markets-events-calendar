@@ -119,7 +119,7 @@ const expected = [
         "date": "2027-07-03"
       }
     ],
-    "link": "https://events.prideinlondon.org/parade2027/rta",
+    "link": "https://prideinlondon.org/",
     "category": "fairs"
   }
 ];

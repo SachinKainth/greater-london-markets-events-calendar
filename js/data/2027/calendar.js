@@ -2830,7 +2830,10 @@ const individualEvents = [
   },
   {
     "date": "2027-07-03",
-    "eventId": "prideLondonParade"
+    "eventId": "prideLondonParade",
+    "overrides": {
+      "link": "https://prideinlondon.org/"
+    }
   },
   {
     "date": "2027-07-04",

@@ -223,6 +223,32 @@
       "outcome": "retrieved-page-text",
       "locator": "22–46",
       "facts": "Next fair explicitly Sunday 4 April 2027, with public entry from 10:00. Listing links organiser site; origin of date is not independently established."
+    },
+    {
+      "id": "published:2026-12-06:pride-link:homepage",
+      "sourceId": "source:https://prideinlondon.org/",
+      "url": "https://prideinlondon.org/",
+      "publisher": "Pride in London",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–14,62–72",
+      "facts": "Public organiser homepage explicitly announces return on 3 July 2027 and links to planning a visit, parade, accessibility and travel information."
+    },
+    {
+      "id": "published:2026-12-06:pride-link:registration",
+      "sourceId": "source:https://events.prideinlondon.org/parade2027/rta",
+      "url": "https://events.prideinlondon.org/parade2027/rta",
+      "publisher": "Pride in London",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "1–5,24–68",
+      "facts": "Form explicitly concerns group participation applications for 3 July 2027; it is not a spectator visitor information page."
     }
   ],
   "checks": [
@@ -669,15 +695,30 @@
       "productionId": "prideLondonParade",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://events.prideinlondon.org/parade2027/rta",
+      "value": "https://prideinlondon.org/",
       "dates": [
         "2027-07-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:antiques-parades-festive:pride"
+        "published:2026-12-05:antiques-parades-festive:pride",
+        "published:2026-12-06:pride-link:homepage",
+        "published:2026-12-06:pride-link:registration"
       ],
-      "rationale": "Live official participant registration form verifies event but does not serve as general spectator visitor information. Review link choice in reconciliation."
+      "rationale": "Public homepage explicitly names the 2027 date and is the appropriate visitor information hub. Replace participant application form in 2027 only; no implication that linked 2026 travel and route information applies in 2027.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://events.prideinlondon.org/parade2027/rta",
+          "observationIds": [
+            "published:2026-12-05:antiques-parades-festive:pride"
+          ],
+          "rationale": "Live official participant registration form verifies event but does not serve as general spectator visitor information. Review link choice in reconciliation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck 2027-specific spectator route and visit information once published."
     },
     {
       "productionId": "lordMayorsShow",

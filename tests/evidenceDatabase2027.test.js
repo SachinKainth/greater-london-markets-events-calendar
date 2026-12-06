@@ -32,7 +32,11 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       expect(event.overrides.time).toBe(change.before);
       return {...event,overrides:{...event.overrides,time:change.after}};
     });
-    expect(correctedDated.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const pride=correctedDated.find(e=>e.eventId==="prideLondonParade"&&e.date==="2027-07-03");
+    expect(pride).toBeDefined();
+    expect(pride.overrides).toBeUndefined();
+    const visitorCorrected=correctedDated.map(e=>e===pride?{...e,overrides:{link:"https://prideinlondon.org/"}}:e);
+    expect(visitorCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

@@ -132,6 +132,58 @@
       "consultedOn": "2026-12-05",
       "timePrecision": "date",
       "publicationDate": null
+    },
+    {
+      "id": "published:2026-12-06:access-recheck:park-plan",
+      "sourceId": "source:https://www.hounslow.gov.uk/downloads/file/13297/boston-manor-management-plan-2026",
+      "url": "https://www.hounslow.gov.uk/downloads/file/13297/boston-manor-management-plan-2026",
+      "publisher": "Hounslow Council",
+      "role": "primary-venue-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF p.6 (printed p.4), site information table; visually inspected",
+      "facts": "2026 park management plan identifies Walled Garden as a facility and lists park address Boston Manor Road, Brentford TW8 9JX."
+    },
+    {
+      "id": "published:2026-12-06:access-recheck:park-visitor",
+      "sourceId": "source:https://www.hounslow.gov.uk/bostonmanorpark",
+      "url": "https://www.hounslow.gov.uk/bostonmanorpark",
+      "publisher": "Hounslow Council",
+      "role": "primary-venue-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "87–99, 117–134",
+      "facts": "Council public visitor page gives park postcode TW8 9JU and describes redesigned Walled Garden."
+    },
+    {
+      "id": "published:2026-12-06:access-recheck:market-attempt",
+      "sourceId": "source:https://www.goodapples.london/markets",
+      "url": "https://www.goodapples.london/markets",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "access-blocked",
+      "locator": "Direct open returned zero readable lines",
+      "facts": "Search index shows market timetable but current direct page has no readable text. Do not treat snippet as evidence of live content."
+    },
+    {
+      "id": "published:2026-12-06:access-recheck:garden-attempt",
+      "sourceId": "source:https://www.goodapples.london/about-the-walled-garden",
+      "url": "https://www.goodapples.london/about-the-walled-garden",
+      "publisher": "Good Apples",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "access-blocked",
+      "locator": "Direct open returned zero readable lines",
+      "facts": "No readable direct page content; not used as confirmation."
     }
   ],
   "checks": [
@@ -463,9 +515,28 @@
       "observationIds": [
         "published:2026-12-05:local-market-review:good-index",
         "published:2026-12-05:local-market-review:good-address",
-        "published:2026-12-05:local-market-review:boston-trader"
+        "published:2026-12-05:local-market-review:boston-trader",
+        "published:2026-12-06:access-recheck:park-plan",
+        "published:2026-12-06:access-recheck:park-visitor",
+        "published:2026-12-06:access-recheck:market-attempt",
+        "published:2026-12-06:access-recheck:garden-attempt"
       ],
-      "rationale": "Walled Garden and Boston Manor Park established, but trader gives TW8 9JU while operator indexed contact address gives TW8 9JX; exact entrance postcode requires clarification."
+      "rationale": "Council 2026 management plan explicitly supports TW8 9JX for the park, whereas its public visitor page and participating trader give TW8 9JU. Walled Garden identity is established; exact visitor entrance postcode remains unresolved. Preserve both council values and avoid presenting administrative address as verified navigation guidance.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Walled Garden, Boston Manor Park, Brentford TW8 9JX",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-05:local-market-review:good-address",
+            "published:2026-12-05:local-market-review:boston-trader"
+          ],
+          "rationale": "Walled Garden and Boston Manor Park established, but trader gives TW8 9JU while operator indexed contact address gives TW8 9JX; exact entrance postcode requires clarification."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
     },
     {
       "productionId": "bostonManorFarmers",
@@ -542,9 +613,25 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:local-market-review:good-live",
-        "published:2026-12-05:local-market-review:good-index"
+        "published:2026-12-05:local-market-review:good-index",
+        "published:2026-12-06:access-recheck:market-attempt",
+        "published:2026-12-06:access-recheck:garden-attempt"
       ],
-      "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index"
+          ],
+          "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
     },
     {
       "productionId": "brentfordProjectMarket",
@@ -699,9 +786,25 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:local-market-review:good-live",
-        "published:2026-12-05:local-market-review:good-index"
+        "published:2026-12-05:local-market-review:good-index",
+        "published:2026-12-06:access-recheck:market-attempt",
+        "published:2026-12-06:access-recheck:garden-attempt"
       ],
-      "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index"
+          ],
+          "rationale": "Direct retrieval returned no readable lines; indexed timetable available, but live visitor link not independently confirmed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's readable market pages and Walled Garden visitor entrance postcode before the first market."
     }
   ]
 }
