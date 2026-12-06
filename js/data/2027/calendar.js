@@ -255,21 +255,24 @@ const individualEvents = [
     "date": "2027-02-26",
     "eventId": "collectFair",
     "overrides": {
-      "time": "11:00–20:00"
+      "time": "11:00–20:00",
+      "link": "https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights"
     }
   },
   {
     "date": "2027-02-27",
     "eventId": "collectFair",
     "overrides": {
-      "time": "11:00–18:00"
+      "time": "11:00–18:00",
+      "link": "https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights"
     }
   },
   {
     "date": "2027-02-28",
     "eventId": "collectFair",
     "overrides": {
-      "time": "11:00–17:00"
+      "time": "11:00–17:00",
+      "link": "https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights"
     }
   },
   {
