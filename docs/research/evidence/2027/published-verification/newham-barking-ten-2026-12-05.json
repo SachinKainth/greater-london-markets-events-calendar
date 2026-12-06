@@ -93,6 +93,32 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct retrieval of URL linked by NMTF",
       "facts": "No page content retrieved."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:barkingMarket:nmtf",
+      "sourceId": "source:https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "url": "https://www.nmtf.co.uk/market-near-me/barking-outdoor-market",
+      "publisher": "NMTF",
+      "role": "secondary-trade-association",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–34, 43–45",
+      "facts": "Lists Monday, Tuesday, Thursday, Friday and Saturday; identifies Barking and Dagenham Council as operator. Some rent detail omits Monday."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:barkingMarket:access",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-barking-dagenham/london-borough-of-barking-dagenham/access-guides/barking-market",
+      "url": "https://www.accessable.co.uk/london-borough-of-barking-dagenham/london-borough-of-barking-dagenham/access-guides/barking-market",
+      "publisher": "AccessAble",
+      "role": "secondary-accessibility-guide",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "53–59, 88–98",
+      "facts": "Barking and Dagenham accessibility guide explicitly lists Monday, Tuesday, Thursday, Friday and Saturday, twice."
     }
   ],
   "checks": [
@@ -175,13 +201,37 @@
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:newham-barking-ten:redbridge",
         "published:2026-12-05:newham-barking-ten:nmtf",
-        "published:2026-12-05:newham-barking-ten:operator-failed"
+        "published:2026-12-06:acton-barking:barkingMarket:nmtf",
+        "published:2026-12-06:acton-barking:barkingMarket:access"
       ],
-      "rationale": "NMTF lists the exact published five days but Discover Redbridge says Mon–Sat, implying Wednesday. Operator URL inaccessible. Preserve conflict and resolve with direct operator confirmation."
+      "rationale": "The detailed market trade-association record and the independently published accessibility guide under Barking and Dagenham both specify the same five trading weekdays. These are more market-specific than a neighbouring borough's general Mon–Sat directory. Retain Redbridge contradiction and the failed operator retrieval in historical observations and review history; no assertion that operator directly confirmed or that any bank holiday is open.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": {
+            "weekdays": [
+              1,
+              2,
+              4,
+              5,
+              6
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:newham-barking-ten:redbridge",
+            "published:2026-12-05:newham-barking-ten:nmtf",
+            "published:2026-12-05:newham-barking-ten:operator-failed"
+          ],
+          "rationale": "NMTF lists the exact published five days but Discover Redbridge says Mon–Sat, implying Wednesday. Operator URL inaccessible. Preserve conflict and resolve with direct operator confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck Barking and Dagenham's own market information when accessible and resolve holiday opening separately."
     },
     {
       "productionId": "barkingMarket",

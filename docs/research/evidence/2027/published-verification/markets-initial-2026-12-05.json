@@ -54,6 +54,71 @@
       "outcome": "retrieved-page-text",
       "locator": "Home, lines 8–30",
       "facts": "Reopens Saturday 9 January 2027; Saturday 10:30–17:00, Sunday 11:00–16:00; festive Fridays distinct; Arch 46, Ropewalk, Maltby Street SE1 3PA."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:actonGeneralMarket:opening",
+      "sourceId": "source:https://www.actonmarket.co.uk/opening-times",
+      "url": "https://www.actonmarket.co.uk/opening-times",
+      "publisher": "Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–46",
+      "facts": "Dedicated opening times lists each of Wednesday, Thursday, Friday and Saturday separately, all 10:00–16:30; closures possible for bad weather."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:actonGeneralMarket:project",
+      "sourceId": "source:https://actionwestlondon.org.uk/projects/acton-market/",
+      "url": "https://actionwestlondon.org.uk/projects/acton-market/",
+      "publisher": "Action West London",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "15–22, 48–62",
+      "facts": "Operating charity identifies partnership with Ealing Council and specifies Wednesday–Saturday trading."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:actonGeneralMarket:contact",
+      "sourceId": "source:https://www.actonmarket.co.uk/contact-us",
+      "url": "https://www.actonmarket.co.uk/contact-us",
+      "publisher": "Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–28",
+      "facts": "Public contact page states Wednesday–Saturday 10:00–16:30 at The Mount."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:actonGeneralMarket:home",
+      "sourceId": "source:https://www.actonmarket.co.uk/",
+      "url": "https://www.actonmarket.co.uk/",
+      "publisher": "Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "27–37, 46–65, 90",
+      "facts": "Homepage headline lists Wednesday–Saturday 10:00–16:30; lower paragraph gives Wednesday–Friday. Separate trader spotlights identify Saturday and Friday traders. Winter break late December to late January."
+    },
+    {
+      "id": "published:2026-12-06:acton-barking:actonGeneralMarket:closure",
+      "sourceId": "source:https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "url": "https://www.actonmarket.co.uk/market-closures-and-bad-weather",
+      "publisher": "Acton Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–35",
+      "facts": "Closure page instead lists Wednesday–Thursday 10:00–17:00 and Saturday 10:00–16:00, omitting Friday. Weather closures possible."
     }
   ],
   "checks": [
@@ -315,26 +380,71 @@
           6
         ]
       },
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:acton-hours",
-        "published:2026-12-05:acton-closures"
+        "published:2026-12-05:acton-closures",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:opening",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:project",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:contact",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:home",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:closure"
       ],
-      "rationale": "Dedicated page lists Wednesday–Saturday; closure page omits Friday and differs in hours. Prefer dedicated page provisionally, not undisputed.",
-      "scopeBasis": "standing-pattern-not-confirmed-dates"
+      "rationale": "Prefer the market's dedicated day-by-day trading timetable, corroborated by the visitor contact page, homepage headline and operator's own project page (days). Homepage trader spotlights also establish Friday and Saturday trading. The lower homepage paragraph and bad-weather page remain contradictory; retain those observations, but the more specific public timetable is stronger for ordinary operating days and hours. This is not individual 2027 confirmation; exact seasonal bounds remain not-established.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": {
+            "weekdays": [
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:acton-hours",
+            "published:2026-12-05:acton-closures"
+          ],
+          "rationale": "Dedicated page lists Wednesday–Saturday; closure page omits Friday and differs in hours. Prefer dedicated page provisionally, not undisputed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck the operator's actual January 2027 reopening notice and seasonal dates, and conflicting closure-page wording."
     },
     {
       "productionId": "actonGeneralMarket",
       "scope": "normal",
       "field": "hours",
       "value": "10:00–16:30",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:acton-hours",
-        "published:2026-12-05:acton-closures"
+        "published:2026-12-05:acton-closures",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:opening",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:project",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:contact",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:home",
+        "published:2026-12-06:acton-barking:actonGeneralMarket:closure"
       ],
-      "rationale": "Dedicated page supports value but closure page differs.",
-      "scopeBasis": "standing-pattern-not-confirmed-dates"
+      "rationale": "Prefer the market's dedicated day-by-day trading timetable, corroborated by the visitor contact page, homepage headline and operator's own project page (days). Homepage trader spotlights also establish Friday and Saturday trading. The lower homepage paragraph and bad-weather page remain contradictory; retain those observations, but the more specific public timetable is stronger for ordinary operating days and hours. This is not individual 2027 confirmation; exact seasonal bounds remain not-established.",
+      "scopeBasis": "standing-pattern-not-confirmed-dates",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "10:00–16:30",
+          "observationIds": [
+            "published:2026-12-05:acton-hours",
+            "published:2026-12-05:acton-closures"
+          ],
+          "rationale": "Dedicated page supports value but closure page differs."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck the operator's actual January 2027 reopening notice and seasonal dates, and conflicting closure-page wording."
     },
     {
       "productionId": "actonGeneralMarket",
