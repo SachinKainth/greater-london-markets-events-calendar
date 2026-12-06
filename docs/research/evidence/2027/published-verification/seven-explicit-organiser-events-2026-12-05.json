@@ -132,6 +132,32 @@
       "outcome": "retrieved-page-text",
       "locator": "37–50",
       "facts": "Gallery lists its address at Duke of York's HQ, King's Road, London SW3 4RY."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:crouchEndOpenStudios:application",
+      "sourceId": "source:https://crouchendopenstudios.org.uk/apply-ceos-2027/",
+      "url": "https://crouchendopenstudios.org.uk/apply-ceos-2027/",
+      "publisher": "Crouch End Open Studios",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "16–26",
+      "facts": "2027 art trail 15–16 May, alongside group exhibition; participant selection not final until end of December 2026."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:crouchEndOpenStudios:trail",
+      "sourceId": "source:https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+      "url": "https://artscalendar.co.uk/open-studios/crouch-end-open-studios-2027/",
+      "publisher": "Arts Calendar",
+      "role": "secondary-event-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "28–45",
+      "facts": "2027 event describes multi-site art trail in Crouch End including studios, shops and local venues; no specific studios announced yet."
     }
   ],
   "checks": [
@@ -689,11 +715,26 @@
         "2027-05-15",
         "2027-05-16"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-explicit:crouch"
+        "published:2026-12-05:seven-explicit:crouch",
+        "published:2026-12-06:dated-recheck:crouchEndOpenStudios:application",
+        "published:2026-12-06:dated-recheck:crouchEndOpenStudios:trail"
       ],
-      "rationale": "2027 trail date confirmed; homepage artist list relates to 2026, not explicit 2027 venue scope."
+      "rationale": "The organiser's edition-specific application confirms the art trail format and the specialist directory confirms its multi-venue geography. The generic venue label makes no claim about individual 2027 studio addresses, which remain unannounced.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Multiple art trail venues, Crouch End, London",
+          "observationIds": [
+            "published:2026-12-05:seven-explicit:crouch"
+          ],
+          "rationale": "2027 trail date confirmed; homepage artist list relates to 2026, not explicit 2027 venue scope."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser's 2027 trail map after participant selection."
     },
     {
       "productionId": "crouchEndOpenStudios",
