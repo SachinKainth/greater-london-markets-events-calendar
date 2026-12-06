@@ -91,6 +91,18 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
     const holidayCorrections={
+      hoxtonStreetMarket:{before:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-12-25"]},
+      ridleyRoadMarket:{before:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-26","2027-12-27","2027-12-28"],after:["2027-01-01","2027-03-29","2027-05-03","2027-05-31","2027-08-30","2027-12-25","2027-12-27","2027-12-28"]},
+      archwayMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      camdenPassageMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      exmouthMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
+      stroudGreenMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
+      tufnellParkMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      whitecrossStreetMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
+      chatsworthRoadMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-26"]},
+      princessMayCarBoot:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
+      stAugustinesCarBoot:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
+      lowerMarshMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},
       bromleyCharterMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01","2027-12-25"]},
       hounslowWestMarketCarBoot:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25","2027-12-26"]},
       newAddingtonMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-01-01"]},

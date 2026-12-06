@@ -106,6 +106,58 @@
       "outcome": "retrieved-page-text",
       "locator": "69–79, 102",
       "facts": "England/Wales statutory 2027 holidays: 1 January, 26/29 March, 3/31 May, 30 August, 27/28 December. Christmas and Boxing Day substitute dates are Monday and Tuesday."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:commons",
+      "sourceId": "source:https://commonslibrary.parliament.uk/research-briefings/sn06170/",
+      "url": "https://commonslibrary.parliament.uk/research-briefings/sn06170/",
+      "publisher": "House of Commons Library",
+      "role": "primary-parliamentary-research",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2025-03-14",
+      "outcome": "retrieved-page-text",
+      "locator": "30–38",
+      "facts": "Christmas Day and Good Friday are common-law public holidays in England and Wales, distinct from statutory bank holidays."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:hoxton",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "53–58",
+      "facts": "Saturday trading; closure on public and bank holidays except Good Friday."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:ridley",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "38–44",
+      "facts": "Monday to Saturday trading; closure on public and bank holidays except Good Friday. Does not establish separate Sunday Collective."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:gov",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "primary-government",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79, 102",
+      "facts": "England and Wales 2027 statutory holiday table includes 1 January, 29 March, 3 and 31 May, 30 August, 27 and 28 December; Good Friday is 26 March. Substitute dates are distinct from actual Christmas Day."
     }
   ],
   "checks": [
@@ -127,9 +179,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -137,7 +187,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "archwayMarket",
@@ -221,9 +290,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -231,7 +298,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "camdenPassageMarket",
@@ -427,9 +513,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -437,7 +521,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-12-25, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "exmouthMarket",
@@ -661,8 +764,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
           "2027-12-26"
         ]
       },
@@ -671,7 +772,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-25; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "stroudGreenMarket",
@@ -755,9 +875,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -765,7 +883,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "tufnellParkMarket",
@@ -849,9 +986,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -859,7 +994,26 @@
       "observationIds": [
         "published:2026-12-05:islington-eight"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-12-25, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:islington-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "whitecrossStreetMarket",
@@ -959,8 +1113,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
           "2027-12-26"
         ]
       },
@@ -969,7 +1121,26 @@
       "observationIds": [
         "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-25; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:hackney-eight:chatsworthRoadMarket"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "chatsworthRoadMarket",
@@ -1053,26 +1224,17 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-03-29",
-          "2027-05-03",
-          "2027-05-31",
-          "2027-08-30",
-          "2027-12-25",
-          "2027-12-26",
-          "2027-12-27",
-          "2027-12-28"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
-        "published:2026-12-05:hackney-eight:holidays",
-        "published:2026-12-06:operator-holiday:islington-hackney-eight:hoxton",
-        "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
+        "published:2026-12-06:hackney-public-holiday:commons",
+        "published:2026-12-06:hackney-public-holiday:hoxton",
+        "published:2026-12-06:hackney-public-holiday:gov"
       ],
-      "rationale": "All listed dates other than Saturday 25 December are redundant for the Saturday rule. Council general holiday policy and government substitute-day table do not expressly settle actual Christmas Day 2027 trading. Keep outstanding rather than assume closure.",
+      "rationale": "Council standing policy expressly covers public AND bank holidays except Good Friday. Commons Library distinguishes actual Christmas Day as a common-law public holiday; government calendar supplies substitute and other statutory dates. Intersect with the supported ordinary trading weekdays. Former dates outside the rule are redundant, not closure assertions. Standing policy, not individual 2027 announcements; separate Ridley Road Sunday Collective is not covered.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1095,10 +1257,34 @@
             "published:2026-12-05:hackney-eight:holidays"
           ],
           "rationale": "Council closes public/bank holidays except Good Friday. All 2027 statutory bank holidays fall outside Saturday rule. Dec 25 is Saturday but actual-day closure not expressly confirmed (substitute holiday Dec 27); all other exclusions redundant for this rule. Retain exact full list as outstanding."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-29",
+              "2027-05-03",
+              "2027-05-31",
+              "2027-08-30",
+              "2027-12-25",
+              "2027-12-26",
+              "2027-12-27",
+              "2027-12-28"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
+            "published:2026-12-05:hackney-eight:holidays",
+            "published:2026-12-06:operator-holiday:islington-hackney-eight:hoxton",
+            "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
+          ],
+          "rationale": "All listed dates other than Saturday 25 December are redundant for the Saturday rule. Council general holiday policy and government substitute-day table do not expressly settle actual Christmas Day 2027 trading. Keep outstanding rather than assume closure."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Ask or recheck Hackney Markets Service's 2027 Christmas trading announcement for actual-day closure as distinct from substitute days."
+      "nextReviewTrigger": "Review any council 2027 holiday-specific notice or change to standing policy."
     },
     {
       "productionId": "hoxtonStreetMarket",
@@ -1188,20 +1374,18 @@
           "2027-05-31",
           "2027-08-30",
           "2027-12-25",
-          "2027-12-26",
           "2027-12-27",
           "2027-12-28"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:hackney-eight:ridleyRoadMarket",
-        "published:2026-12-05:hackney-eight:holidays",
-        "published:2026-12-06:operator-holiday:islington-hackney-eight:ridley",
-        "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
+        "published:2026-12-06:hackney-public-holiday:commons",
+        "published:2026-12-06:hackney-public-holiday:ridley",
+        "published:2026-12-06:hackney-public-holiday:gov"
       ],
-      "rationale": "Seven effective exclusions (1 January, 29 March, 3/31 May, 30 August, 27/28 December) are supported by council standing bank-holiday policy and government calendar. 25 December actual-day closure not expressly established; 26 December is redundant (Sunday). Good Friday is expressly excepted. Full exact exclusion list still not established.",
+      "rationale": "Council standing policy expressly covers public AND bank holidays except Good Friday. Commons Library distinguishes actual Christmas Day as a common-law public holiday; government calendar supplies substitute and other statutory dates. Intersect with the supported ordinary trading weekdays. Former dates outside the rule are redundant, not closure assertions. Standing policy, not individual 2027 announcements; separate Ridley Road Sunday Collective is not covered.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1224,10 +1408,34 @@
             "published:2026-12-05:hackney-eight:holidays"
           ],
           "rationale": "Council closes public/bank holidays except Good Friday; GOV.UK confirms Jan 1, Mar 29, May 3/31, Aug 30, Dec 27/28. Good Friday remains open. Exact Dec 25/26 calendar-day closures not expressly confirmed; Dec 26 is outside normal rule. Retain exact full exclusion list as outstanding."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-29",
+              "2027-05-03",
+              "2027-05-31",
+              "2027-08-30",
+              "2027-12-25",
+              "2027-12-26",
+              "2027-12-27",
+              "2027-12-28"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:hackney-eight:ridleyRoadMarket",
+            "published:2026-12-05:hackney-eight:holidays",
+            "published:2026-12-06:operator-holiday:islington-hackney-eight:ridley",
+            "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
+          ],
+          "rationale": "Seven effective exclusions (1 January, 29 March, 3/31 May, 30 August, 27/28 December) are supported by council standing bank-holiday policy and government calendar. 25 December actual-day closure not expressly established; 26 December is redundant (Sunday). Good Friday is expressly excepted. Full exact exclusion list still not established."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Ask or recheck Hackney Markets Service's 2027 Christmas trading announcement for actual-day closure as distinct from substitute days."
+      "nextReviewTrigger": "Review any council 2027 holiday-specific notice or change to standing policy."
     },
     {
       "productionId": "ridleyRoadMarket",
