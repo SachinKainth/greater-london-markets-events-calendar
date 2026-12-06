@@ -93,6 +93,45 @@
       "outcome": "retrieved-page-text",
       "locator": "17–25; index crawled last month",
       "facts": "Council calls it North Chingford Village Market; Station Road E4, second Saturday monthly; names Social Street Markets and Ace Events as contacts. Last updated 4 June 2026."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:visitor",
+      "sourceId": "source:https://walthamstowsundaysocial.com/",
+      "url": "https://walthamstowsundaysocial.com/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "180–190",
+      "facts": "Named public Saturday food market visitor section specifies 11:00–17:00 every Saturday."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:trader-application",
+      "sourceId": "source:https://walthamstowsundaysocial.com/saturday-town-square-market/",
+      "url": "https://walthamstowsundaysocial.com/saturday-town-square-market/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–77",
+      "facts": "Trader application and stall fees page states trading hours 11:00–18:00 every Saturday."
+    },
+    {
+      "id": "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:trader-directory",
+      "sourceId": "source:https://walthamstowsundaysocial.com/become-a-trader/",
+      "url": "https://walthamstowsundaysocial.com/become-a-trader/",
+      "publisher": "Social Street Markets",
+      "role": "primary-operator-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "71–94",
+      "facts": "Trader recruitment page repeats 11:00–18:00 for Saturday market."
     }
   ],
   "checks": [
@@ -353,13 +392,31 @@
       "field": "hours",
       "value": "11:00–17:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:waltham-forest-nine:social",
         "published:2026-12-05:waltham-forest-nine:trader",
-        "published:2026-12-05:waltham-forest-nine:sat-trader"
+        "published:2026-12-05:waltham-forest-nine:sat-trader",
+        "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:visitor",
+        "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:trader-application",
+        "published:2026-12-06:final-dispute:walthamstowSaturdaySocial:trader-directory"
       ],
-      "rationale": "Public homepage states 11:00–17:00, trader pages state 11:00–18:00. Public scope provisionally preferred but exact visitor close remains unresolved."
+      "rationale": "The audited field is public-facing opening hours, so prefer the operator's named visitor-facing Opening Hours section (11:00–17:00) over trader recruitment and stall application instructions (11:00–18:00). Both are operator statements and remain in the evidence. The different audience is the basis for preferring the visitor timetable; it does not prove the extra hour is private or settle the contradiction for traders. Standing pattern only.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "11:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:waltham-forest-nine:social",
+            "published:2026-12-05:waltham-forest-nine:trader",
+            "published:2026-12-05:waltham-forest-nine:sat-trader"
+          ],
+          "rationale": "Public homepage states 11:00–17:00, trader pages state 11:00–18:00. Public scope provisionally preferred but exact visitor close remains unresolved."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck public timetable and seek operator clarification of conflicting trader hours before changing published visitor closing time."
     },
     {
       "productionId": "walthamstowSaturdaySocial",
