@@ -253,7 +253,7 @@ const names = {
   "theGroveMarket": "The Grove Market",
   "walthamstowMarket": "Walthamstow Market",
   "walthamstowSundaySocialMarket": "Walthamstow Sunday Social Market",
-  "lloydParkMarket": "Lloyd Park Market",
+  "lloydParkMarket": "Lloyd Park Market (Sunday: hot food stalls only)",
   "dealPorterSquareMarket": "Deal Porter Square Market",
   "northCrossRoadMarket": "North Cross Road Market",
   "lewishamMarket": "Lewisham Market",
@@ -493,7 +493,7 @@ describe("normal schedules: validation and independent publication assertions", 
     const find = (d,name) => getNormalScheduleEvents(d,calendarData).find(e=>e.name===name);
     expect(find(date(2,1),"Apple Market (Covent Garden)").time).toBe("10:00–18:00");
     expect(find(date(2,1),"East Colonnade Market (Covent Garden)").time).toBe("10:30–19:00");
-    expect(find(date(2,6),"Richmond Duck Pond Market").time).toBe("10:30–16:00 (approximate)");
+    expect(find(date(2,6),"Richmond Duck Pond Market").time).toBe("Hours vary seasonally; check organiser");
     expect(find(date(2,5),"Richmond Duck Pond Market")).toBeUndefined();
     expect(find(date(2,6),"Islington Square Saturday Market").time).toBe("11:00–17:00");
     expect(find(date(2,2),"Trash & Treasure Street Food Lunchtimes").time).toBe("11:30–14:30");
@@ -628,4 +628,15 @@ test("Stoke Newington Farmers Market honours the announced January break",()=>{
  expect(find("2027-01-02")).toBeUndefined();
  expect(find("2027-01-09")).toMatchObject({time:"10:00–14:30",scheduleStatus:"normal"});
  expect(find("2027-12-25")).toBeUndefined();
+});
+
+test("market scope and seasonal hours are visible without changing recurrence",()=>{
+ for(const d of [new Date(2027,1,6,12),new Date(2027,1,7,12),new Date(2027,7,7,12)]){
+  const events=getNormalScheduleEvents(d,calendarData);
+  expect(events.find(e=>e.name==="Lloyd Park Market (Sunday: hot food stalls only)")?.time).toBe("10:00–16:00");
+  expect(events.find(e=>e.name==="Richmond Duck Pond Market")?.time).toBe("Hours vary seasonally; check organiser");
+ }
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="richmondDuckPondMarket");
+ const invalid={...calendarData,normalSchedules:[{...rule,days:{"6":{variable:true,opens:"10:30",closes:"16:00"}}}]};
+ expect(()=>getNormalScheduleEvents(new Date(2027,1,6,12),invalid)).toThrow("Invalid normal schedule hours");
 });

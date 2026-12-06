@@ -5934,6 +5934,7 @@ export const calendarData = {
   },
   {
     "eventId": "lloydParkMarket",
+    "overrides": {"name": "Lloyd Park Market (Sunday: hot food stalls only)"},
     "days": {
       "0": {
         "opens": "10:00",
@@ -6774,16 +6775,8 @@ export const calendarData = {
   {
     "eventId": "richmondDuckPondMarket",
     "days": {
-      "0": {
-        "opens": "10:30",
-        "closes": "16:00",
-        "approximate": true
-      },
-      "6": {
-        "opens": "10:30",
-        "closes": "16:00",
-        "approximate": true
-      }
+      "0": {"variable": true},
+      "6": {"variable": true}
     },
     "exclude": {
       "dates": [
