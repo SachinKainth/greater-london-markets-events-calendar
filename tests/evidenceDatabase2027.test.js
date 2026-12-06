@@ -81,7 +81,8 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }
       return e;
     });
-    expect(visitorAddressCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const newlyAnnouncedCarBoot=["2027-05-02","2027-06-06","2027-07-04","2027-08-01"].map(date=>({date,eventId:"carBoot"}));
+    expect([...visitorAddressCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
@@ -116,7 +117,12 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       expect(exclude).toBeDefined();
       return rest;
     });
-    expect(correctedRules.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
+    const carBootBoundCorrected=correctedRules.map(rule=>{
+      if(rule.eventId!=="carBoot")return rule;
+      expect(rule.from).toBe("2027-05-01");
+      return {...rule,from:"2027-02-07"};
+    });
+    expect(carBootBoundCorrected.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
     expect(productionIds.size).toBe(328);
     expect([...productionIds].every(id=>Object.hasOwn(eventCatalog,id))).toBe(true);
     expect(db.inventory.counts).toEqual({productionIds:328,explicitOccurrences:622,normalRules:161,candidates:324,complete:287,partial:18,held:19});

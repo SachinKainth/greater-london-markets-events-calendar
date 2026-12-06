@@ -406,6 +406,22 @@ const individualEvents = [
     "eventId": "carBoot"
   },
   {
+    "date": "2027-05-02",
+    "eventId": "carBoot"
+  },
+  {
+    "date": "2027-06-06",
+    "eventId": "carBoot"
+  },
+  {
+    "date": "2027-07-04",
+    "eventId": "carBoot"
+  },
+  {
+    "date": "2027-08-01",
+    "eventId": "carBoot"
+  },
+  {
     "date": "2027-01-01",
     "eventId": "hydeParkWinterWonderland",
     "overrides": {
@@ -7474,7 +7490,7 @@ export const calendarData = {
         "closes": "12:30"
       }
     },
-    "from": "2027-05-01"
+    "from": "2027-02-07"
   },
   {
     "eventId": "antiques",

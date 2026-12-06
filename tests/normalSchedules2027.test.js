@@ -7,7 +7,7 @@ const expected = {
   brixtonVillageMarketRow: 355,
   chaltonStreetMarket: 155,
   duckPond: 12,
-  carBoot: 8,
+  carBoot: 4,
   antiques: 12,
   cheese: 12,
   foodSt: 11,

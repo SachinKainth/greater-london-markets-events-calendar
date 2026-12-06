@@ -477,15 +477,32 @@
       "scope": "normal",
       "field": "bounds",
       "value": {
-        "from": "2027-05-01",
+        "from": "2027-02-07",
         "until": null
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:carBoot"
+        "published:2026-12-05:seven-local:carBoot",
+        "published:2026-12-06:chiswick-carboot-extended-dates"
       ],
-      "rationale": "May boundary reflects transition from individually listed dates, not an operator season boundary."
+      "rationale": "The actual 2027 first trading date is explicitly 7 February, no January sale, and the standing first-Sunday pattern has no advertised year-end cutoff. Use this evidenced start boundary rather than an arbitrary May transition. Explicit editions take precedence over normal dates; remaining September–December projections are not confirmations.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "from": "2027-05-01",
+            "until": null
+          },
+          "observationIds": [
+            "published:2026-12-05:seven-local:carBoot"
+          ],
+          "rationale": "May boundary reflects transition from individually listed dates, not an operator season boundary."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's first-Sunday rule and forthcoming announced dates."
     },
     {
       "productionId": "carBoot",
