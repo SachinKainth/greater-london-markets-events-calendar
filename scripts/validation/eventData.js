@@ -1,25 +1,18 @@
 // Build-time validation only. Do not import this module from the browser.
+import {validDate,validUrl as url} from "./primitives.js";
+import {validateAdmission} from "./admission.js";
+export {validDate} from "./primitives.js";
 const categories = new Set(["markets", "makers-artisan", "art-markets", "fairs", "exhibitions", "pop-ups"]);
 const record = value => value !== null && typeof value === "object" && !Array.isArray(value);
 const nonblank = value => typeof value === "string" && value.trim().length > 0;
 const integer = (value, min, max) => Number.isInteger(value) && value >= min && value <= max;
 const monthKey = key => /^(?:[1-9]|1[0-2])$/.test(key);
 
-export function validDate(value, year) {
-  if (typeof value !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return false;
-  const [y,m,d] = value.split("-").map(Number);
-  if (!integer(y,1900,9999) || (year !== undefined && y !== year) || !integer(m,1,12)) return false;
-  const leap = y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0);
-  return integer(d,1,[31,leap?29:28,31,30,31,30,31,31,30,31,30,31][m-1]);
-}
+
 function clock(value, end = false) {
   return typeof value === "string" && (/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(value) || (end && value === "24:00"));
 }
-function url(value) {
-  if (!nonblank(value) || !/^https?:\/\//i.test(value) || /\s/.test(value)) return false;
-  try { const parsed = new URL(value); return Boolean(parsed.hostname) && !parsed.username && !parsed.password; }
-  catch { return false; }
-}
+
 export function validateEventData(catalog, calendars) {
   const errors = [], warnings = [];
   const report = (severity, year, eventId, field, message) =>
@@ -35,6 +28,9 @@ export function validateEventData(catalog, calendars) {
     if (Object.hasOwn(value,"area") && !nonblank(value.area)) error(y,id,path+".area","Expected a nonempty area");
     // An absent link/time or an explicit null override is allowed; do not invent values.
     if (Object.hasOwn(value,"link") && value.link !== null && !url(value.link)) error(y,id,path+".link","Expected an absolute HTTP(S) URL without credentials or whitespace");
+    if (Object.hasOwn(value,"admission")) {
+      for (const issue of validateAdmission(value.admission)) error(y,id,path+".admission"+issue.field,issue.message);
+    }
     if (Object.hasOwn(value,"appendDateToLink") && typeof value.appendDateToLink !== "boolean") error(y,id,path+".appendDateToLink","Expected a boolean");
     if (Object.hasOwn(value,"time") && value.time !== null) {
       if (!nonblank(value.time)) error(y,id,path+".time","Expected nonempty display text");
