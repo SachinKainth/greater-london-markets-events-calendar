@@ -197,6 +197,32 @@
       "outcome": "retrieved-page-text",
       "locator": "15–32",
       "facts": "Wednesday buyer entry: 07:00–07:30 exclusive VIP dealers; first non-VIP buyer early bird 07:30–08:00; further tiers to 11:45. Last admission tariff ends at 11:45."
+    },
+    {
+      "id": "published:2026-12-06:evening-operator:capital-home",
+      "sourceId": "source:https://www.capitalcarboot.com/",
+      "url": "https://www.capitalcarboot.com/",
+      "publisher": "Capital Carboot",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "14–19,92–105",
+      "facts": "Sunday trading all year except Easter, Christmas, New Year and late-August bank holiday; advises checking availability. No exact 2027 season end."
+    },
+    {
+      "id": "published:2026-12-06:evening-operator:capital-about",
+      "sourceId": "source:https://www.capitalcarboot.com/about",
+      "url": "https://www.capitalcarboot.com/about",
+      "publisher": "Capital Carboot",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "3–8",
+      "facts": "Every Sunday except Christmas, Easter and late-August bank holiday. Exact 2027 dates not stated."
     }
   ],
   "checks": [
@@ -591,9 +617,29 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
+        "published:2026-12-06:evening-operator:capital-home",
+        "published:2026-12-06:evening-operator:capital-about"
       ],
-      "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation."
+      "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation. Rechecked both operator pages; Sunday standing pattern is expressly year-round with named holiday exceptions and no exact seasonal boundary. The homepage also names New Year, absent from the About page. Keep unresolved pending specific 2027 season dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-03-28",
+              "2027-08-29"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+          ],
+          "rationale": "General Easter and August holiday exceptions support rationale but exact 2027 dates and complete list require confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check operator's edition-specific booking calendar, especially February restart, Christmas and Easter/August closures."
     },
     {
       "productionId": "capitalCarbootSunday",
@@ -618,9 +664,27 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+        "published:2026-12-05:carboots-lambeth:capitalCarbootSunday",
+        "published:2026-12-06:evening-operator:capital-home",
+        "published:2026-12-06:evening-operator:capital-about"
       ],
-      "rationale": "Operator states year-round trading with holiday exceptions, not exact February–November bounds; review scope in reconciliation."
+      "rationale": "Operator states year-round trading with holiday exceptions, not exact February–November bounds; review scope in reconciliation. Rechecked both operator pages; Sunday standing pattern is expressly year-round with named holiday exceptions and no exact seasonal boundary. The homepage also names New Year, absent from the About page. Keep unresolved pending specific 2027 season dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "from": "2027-02-01",
+            "until": "2027-11-30"
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:capitalCarbootSunday"
+          ],
+          "rationale": "Operator states year-round trading with holiday exceptions, not exact February–November bounds; review scope in reconciliation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check operator's edition-specific booking calendar, especially February restart, Christmas and Easter/August closures."
     },
     {
       "productionId": "brixtonVillageMarketRow",
