@@ -223,6 +223,58 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct retrieval attempt",
       "facts": "Direct current retrieval unsuccessful; prior retrieved official text preserved."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordVictoria:diary",
+      "sourceId": "source:https://vip-24.com/events-diary/",
+      "url": "https://vip-24.com/events-diary/",
+      "publisher": "VIP Record Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "59–72,87–96",
+      "facts": "Victoria entries for 30 January, 10 April, 4 September and 27 November 2027, linked to Victoria venue page."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordVictoria:venue",
+      "sourceId": "source:https://vip-24.com/venues/london-victoria/",
+      "url": "https://vip-24.com/venues/london-victoria/",
+      "publisher": "VIP Record Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "51–67,96–105",
+      "facts": "Linked Victoria venue page repeatedly specifies Lindley Hall at Royal Horticultural Halls; next fair after current one listed as 10 April 2027."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordVictoria:rhs",
+      "sourceId": "source:https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/rhs-chelsea-unearthed",
+      "url": "https://www.rhs.org.uk/shows-events/rhs-chelsea-flower-show/rhs-chelsea-unearthed",
+      "publisher": "Royal Horticultural Society",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–33",
+      "facts": "RHS own public visitor event page (19 March 2026) gives Lindley Hall, 80 Vincent Square, London SW1P 2PB; address only, not record-fair dates."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordVictoria:fsa",
+      "sourceId": "source:https://ratings.food.gov.uk/business/411264",
+      "url": "https://ratings.food.gov.uk/business/411264",
+      "publisher": "Food Standards Agency",
+      "role": "primary-public-register",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "195–214",
+      "facts": "Food hygiene record for Lindley Hall lists Old Horticultural Hall, 80 Vincent Square, SW1P 2PE; inspection 20 July 2023. Alternate postcode retained."
     }
   ],
   "checks": [
@@ -1041,13 +1093,32 @@
         "2027-09-04",
         "2027-11-27"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist-four:vipdiary",
         "published:2026-12-05:specialist-four:vipvenue",
-        "published:2026-12-05:specialist-four:vipticket"
+        "published:2026-12-05:specialist-four:vipticket",
+        "published:2026-12-06:vip-diary:vipRecordVictoria:diary",
+        "published:2026-12-06:vip-diary:vipRecordVictoria:venue",
+        "published:2026-12-06:vip-diary:vipRecordVictoria:rhs",
+        "published:2026-12-06:vip-diary:vipRecordVictoria:fsa"
       ],
-      "rationale": "Organiser venue page specifies Lindley Hall, ticket platform names both halls. Address agrees but exact hall scope needs clarification."
+      "rationale": "Venue-specific organiser page identifies Lindley Hall repeatedly and is linked for the four 2027 diary dates; prefer it over generic ticket-platform hall label. RHS public event instructions corroborate visitor postcode SW1P 2PB; older food-hygiene listing has 2PE, preserved as alternate. This supports the currently advertised visitor venue, not a guarantee against later hall changes.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Lindley Hall, Royal Horticultural Halls, 80 Vincent Square, London SW1P 2PB",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:vipdiary",
+            "published:2026-12-05:specialist-four:vipvenue",
+            "published:2026-12-05:specialist-four:vipticket"
+          ],
+          "rationale": "Organiser venue page specifies Lindley Hall, ticket platform names both halls. Address agrees but exact hall scope needs clarification."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck edition ticket and venue visitor instructions if hall or postcode changes."
     },
     {
       "productionId": "vipRecordVictoria",
