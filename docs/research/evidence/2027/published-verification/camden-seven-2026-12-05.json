@@ -55,6 +55,32 @@
       "outcome": "retrieved-page-text",
       "locator": "93–102",
       "facts": "News states expansion to Mon–Fri 10:00–16:00 from 19 October 2026; more information forthcoming."
+    },
+    {
+      "id": "published:2026-12-06:queens-closure:visitor",
+      "sourceId": "source:https://www.camden.gov.uk/markets-in-camden",
+      "url": "https://www.camden.gov.uk/markets-in-camden",
+      "publisher": "Camden Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "303–323, especially 314",
+      "facts": "Queen's Crescent Market normally trades Thursday and Saturday, with Christmas Day and New Year's Day expressly excepted. Hours vary with weather and season; separate independent shops and cafes trade seven days."
+    },
+    {
+      "id": "published:2026-12-06:queens-closure:cindex",
+      "sourceId": "source:https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=VZ9yZHjhe-c",
+      "url": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=VZ9yZHjhe-c",
+      "publisher": "Camden Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–14,47–50,69–71",
+      "facts": "Council directory updated 1 October 2026 corroborates Thursday and Saturday pattern; seasonal hours vary."
     }
   ],
   "checks": [
@@ -687,17 +713,36 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:camden-seven"
+        "published:2026-12-05:camden-seven",
+        "published:2026-12-06:queens-closure:visitor",
+        "published:2026-12-06:queens-closure:cindex"
       ],
-      "rationale": "Christmas Day and New Year's Day are explicitly excluded by standing council policy. Boxing Day 2027 is a Sunday, outside the Thu/Sat schedule; no additional closure inferred. The exact list includes a redundant date that needs removal or documented policy."
+      "rationale": "Council standing visitor policy expressly excludes Christmas Day and New Year's Day. In 2027 Christmas Day falls Saturday, the only effective exclusion in the old list. New Year's Day Friday and Boxing Day Sunday are non-operative for Thursday/Saturday recurrence. Retain Christmas Day exclusion as standing pattern rather than edition-specific announcement; remove redundant dates. Separate permanent shops/cafes not covered by this market rule.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:camden-seven"
+          ],
+          "rationale": "Christmas Day and New Year's Day are explicitly excluded by standing council policy. Boxing Day 2027 is a Sunday, outside the Thu/Sat schedule; no additional closure inferred. The exact list includes a redundant date that needs removal or documented policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck council visitor policy and any festive special market programme before Christmas 2027."
     },
     {
       "productionId": "queensCrescentMarket",
