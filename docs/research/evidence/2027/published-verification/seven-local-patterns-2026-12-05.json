@@ -184,6 +184,71 @@
       "outcome": "retrieved-page-text",
       "locator": "29–44",
       "facts": "Market location Ridley Road, London E8 2NP, opposite Dalston Kingsland station. Regular Mon–Sat opening section predates or excludes distinct Sunday offer; do not apply its bank-holiday policy automatically to Sunday Collective."
+    },
+    {
+      "id": "published:2026-12-06:chiswick-holiday:form",
+      "sourceId": "source:https://www.surveymonkey.com/r/FoodMarketChiswick",
+      "url": "https://www.surveymonkey.com/r/FoodMarketChiswick",
+      "publisher": "The Food Market Chiswick / Dukes Meadows Trust",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Question 6 lines 44–56; Q11 line 82",
+      "facts": "Trader application identifies weekly trading except Easter Sunday and the Sunday after Christmas; contact domain is Dukes Meadows Trust."
+    },
+    {
+      "id": "published:2026-12-06:chiswick-holiday:announcement",
+      "sourceId": "source:https://www.chiswickw4.com/trading/addukesmeadows026.htm",
+      "url": "https://www.chiswickw4.com/trading/addukesmeadows026.htm",
+      "publisher": "Dukes Meadows Trust via ChiswickW4",
+      "role": "primary-organiser-announcement",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2023-12-14",
+      "outcome": "retrieved-page-text",
+      "locator": "12–20",
+      "facts": "Dated market announcement explicitly states the ordinary exceptions are Easter Sunday and the Sunday between Christmas and New Year; 2023 closure example is historical."
+    },
+    {
+      "id": "published:2026-12-06:chiswick-holiday:news",
+      "sourceId": "source:https://www.chiswickw4.com/info/evdukesmeadows2407b.htm",
+      "url": "https://www.chiswickw4.com/info/evdukesmeadows2407b.htm",
+      "publisher": "ChiswickW4",
+      "role": "secondary-local-news",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2024-07-26",
+      "outcome": "retrieved-page-text",
+      "locator": "6–8",
+      "facts": "2024 market coverage independently repeats Sunday schedule and Easter/post-Christmas exceptions."
+    },
+    {
+      "id": "published:2026-12-06:chiswick-holiday:trust",
+      "sourceId": "source:https://dukesmeadowstrust.org/food-market-chiswick/",
+      "url": "https://dukesmeadowstrust.org/food-market-chiswick/",
+      "publisher": "Dukes Meadows Trust",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "0–11",
+      "facts": "Trust visitor page identifies the food market, ordinary Sunday 10:00–14:00 schedule and Pavilion address."
+    },
+    {
+      "id": "published:2026-12-06:chiswick-holiday:calendar",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "official-public-holiday-calendar",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79",
+      "facts": "England and Wales 2027 Good Friday 26 March, Easter Monday 29 March, so Easter Sunday 28 March; Christmas 25 December Saturday, following Sunday 26 December (distinct from substitute bank holidays)."
     }
   ],
   "checks": [
@@ -383,8 +448,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
           "2027-12-26"
         ]
       },
@@ -393,7 +456,25 @@
       "observationIds": [
         "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
       ],
-      "rationale": "Exact 2027 closure list not established by this page."
+      "rationale": "Exact 2027 closure list not established by this page. Structural scope reconciliation against the supported ordinary weekday pattern removes only non-operative dates: 2027-01-01, 2027-12-25. No new closure evidence or promotion; remaining operative dates require review.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+          ],
+          "rationale": "Exact 2027 closure list not established by this page."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "ridleyRoadSundayCollective",
@@ -906,11 +987,33 @@
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:foodMarket"
+        "published:2026-12-06:chiswick-holiday:form",
+        "published:2026-12-06:chiswick-holiday:announcement",
+        "published:2026-12-06:chiswick-holiday:news",
+        "published:2026-12-06:chiswick-holiday:trust",
+        "published:2026-12-06:chiswick-holiday:calendar"
       ],
-      "rationale": "Exact 2027 closure list not established by this page."
+      "rationale": "Operator trader application specifically states Easter Sunday and the Sunday after Christmas are exceptions. Dated operator announcement and independent local coverage corroborate the standing policy; trust visitor page identifies the same market. Calendar mapping gives 28 March and 26 December 2027. Standing pattern only, not a dated 2027 announcement.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-03-28",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:seven-local:foodMarket"
+          ],
+          "rationale": "Exact 2027 closure list not established by this page."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator for any special 2027 Easter or festive trading announcements."
     },
     {
       "productionId": "foodMarket",

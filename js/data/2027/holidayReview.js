@@ -35,7 +35,6 @@ export const holidayReviewEventIds = [
   "elephantPassageLatinAmericanMarket",
   "enfieldMarket",
   "exmouthMarket",
-  "foodMarket",
   "foodSt",
   "fulhamFarmersMarket",
   "goodgePlaceMarket",

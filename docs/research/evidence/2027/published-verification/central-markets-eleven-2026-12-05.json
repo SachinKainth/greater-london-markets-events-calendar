@@ -232,8 +232,7 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -244,7 +243,7 @@
         "published:2026-12-06:policy-sweep:covent",
         "published:2026-12-06:policy-sweep:jubilee"
       ],
-      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set.",
+      "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set. Structural scope reconciliation against the supported ordinary weekday pattern removes only non-operative dates: 2027-12-26. No new closure evidence or promotion; remaining operative dates require review.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -260,6 +259,24 @@
             "published:2026-12-05:central-markets-eleven:alfies"
           ],
           "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:central-markets-eleven:alfies",
+            "published:2026-12-06:policy-sweep:alfies",
+            "published:2026-12-06:policy-sweep:covent",
+            "published:2026-12-06:policy-sweep:jubilee"
+          ],
+          "rationale": "Inspected sources do not establish all listed 2027 closure dates. Fresh operator pages establish ordinary trading and unspecified public holiday exceptions only; no exact 2027 closure set."
         }
       ],
       "reviewedOn": "2026-12-06",
