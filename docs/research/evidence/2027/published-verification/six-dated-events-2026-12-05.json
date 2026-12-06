@@ -171,6 +171,45 @@
       "outcome": "retrieved-page-text",
       "locator": "8–20",
       "facts": "Full venue address: 52 Upper Street, Islington, London N1 0QH."
+    },
+    {
+      "id": "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:programme",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/lbsc",
+      "url": "https://www.bookshopcrawl.co.uk/lbsc",
+      "publisher": "Bookshop Crawl UK",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "148–163",
+      "facts": "2027 programme identifies book swap at Feminist Library, 13:30–15:30."
+    },
+    {
+      "id": "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:directory",
+      "sourceId": "source:https://www.bookshopcrawl.co.uk/biglist",
+      "url": "https://www.bookshopcrawl.co.uk/biglist",
+      "publisher": "Bookshop Crawl UK",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "478–480",
+      "facts": "Organiser's bookshop directory lists Feminist Library Bookshop, Sojourner Truth Community Centre, 161 Sumner Road, SE15 6JL."
+    },
+    {
+      "id": "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:council",
+      "sourceId": "source:https://www.southwark.gov.uk/southwark-presents/untangling-love-0",
+      "url": "https://www.southwark.gov.uk/southwark-presents/untangling-love-0",
+      "publisher": "Southwark Council",
+      "role": "secondary-public-event-listing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "88–92,108–116",
+      "facts": "Publicly contributed listing for a separate 2026 event identifies the library in Sojourner Truth Centre, 161 Sumner Road, Peckham SE15 6JL. This corroborates the venue address only, not the 2027 book swap date."
     }
   ],
   "checks": [
@@ -683,12 +722,29 @@
       "dates": [
         "2027-02-13"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:six-dated:book-programme",
-        "published:2026-12-05:six-dated:book-ticket"
+        "published:2026-12-05:six-dated:book-ticket",
+        "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:programme",
+        "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:directory",
+        "published:2026-12-06:venue-recheck:londonBookshopCrawlSwap:council"
       ],
-      "rationale": "Venue and postcode confirmed; street address not printed."
+      "rationale": "Edition-specific programme and ticket establish the venue identity; the same organiser's directory and council-hosted public listing corroborate the street address and Peckham locality. The separate event listing is used only for the address.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "The Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road, Peckham, London SE15 6JL",
+          "observationIds": [
+            "published:2026-12-05:six-dated:book-programme",
+            "published:2026-12-05:six-dated:book-ticket"
+          ],
+          "rationale": "Venue and postcode confirmed; street address not printed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck edition ticket information if the venue changes."
     },
     {
       "productionId": "londonBookshopCrawlSwap",
