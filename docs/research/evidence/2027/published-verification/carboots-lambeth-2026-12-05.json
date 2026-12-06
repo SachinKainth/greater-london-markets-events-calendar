@@ -80,6 +80,58 @@
       "outcome": "retrieved-page-text",
       "locator": "19–27,53–72,85–106",
       "facts": "Weekdays 11:00–15:00; weekends shut; address matches. Undated festive notice says closed from 25 December until 4 January; exact year not printed."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+      "sourceId": "source:https://brixtonvillage.com/about/",
+      "url": "https://brixtonvillage.com/about/",
+      "publisher": "Brixton Village",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32–35",
+      "facts": "Operator explicitly defines Brixton Village as including Market Row and Granville Arcade."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+      "sourceId": "source:https://brixtonvillage.com/visit/",
+      "url": "https://brixtonvillage.com/visit/",
+      "publisher": "Brixton Village",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32–56",
+      "facts": "Venue address Coldharbour Lane, Brixton, London SW9 8PS; seven days, Monday 08:00–18:00, Tuesday–Sunday 08:00–midnight. Individual stores and restaurants differ."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/35659195-brixton-village",
+      "url": "https://www.visitlondon.com/things-to-do/place/35659195-brixton-village",
+      "publisher": "Visit London",
+      "role": "secondary-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "98–120",
+      "facts": "Both arcades are collectively known as Brixton Village; same address and ordinary hours as operator."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders",
+      "sourceId": "source:https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "url": "https://www.wearebrixtonvillage.co.uk/plan-your-visit/",
+      "publisher": "We are Brixton Village & Market Row",
+      "role": "primary-trader-group",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "21–32, 45–62, 93–97",
+      "facts": "Trader-group site identifies Market Row entrance on Coldharbour Lane and gives Monday 08:00–18:00, other days 08:00–23:30. Footer copyright 2021, no explicit update date. This conflicts with operator's midnight closing."
     }
   ],
   "checks": [
@@ -492,11 +544,28 @@
       "field": "name",
       "value": "Brixton Village / Market Row",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders"
       ],
-      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+      "rationale": "Operator's About page expressly includes Market Row in the Brixton Village identity; its current visitor page therefore supports the combined venue, daily recurrence and ordinary hours. Visit London corroborates all five values. Retain the trader group's earlier-footer 23:30 closing wording as conflicting evidence; prefer current operator visitor information for venue-wide hours, not individual shops. No exact holiday closures established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Brixton Village / Market Row",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator trading hours and holiday opening announcements; individual shops may differ."
     },
     {
       "productionId": "brixtonVillageMarketRow",
@@ -504,11 +573,28 @@
       "field": "venue",
       "value": "Coldharbour Lane, Brixton, London SW9 8PS",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders"
       ],
-      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+      "rationale": "Operator's About page expressly includes Market Row in the Brixton Village identity; its current visitor page therefore supports the combined venue, daily recurrence and ordinary hours. Visit London corroborates all five values. Retain the trader group's earlier-footer 23:30 closing wording as conflicting evidence; prefer current operator visitor information for venue-wide hours, not individual shops. No exact holiday closures established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Coldharbour Lane, Brixton, London SW9 8PS",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator trading hours and holiday opening announcements; individual shops may differ."
     },
     {
       "productionId": "brixtonVillageMarketRow",
@@ -526,11 +612,38 @@
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders"
       ],
-      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+      "rationale": "Operator's About page expressly includes Market Row in the Brixton Village identity; its current visitor page therefore supports the combined venue, daily recurrence and ordinary hours. Visit London corroborates all five values. Retain the trader group's earlier-footer 23:30 closing wording as conflicting evidence; prefer current operator visitor information for venue-wide hours, not individual shops. No exact holiday closures established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "weekdays": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator trading hours and holiday opening announcements; individual shops may differ."
     },
     {
       "productionId": "brixtonVillageMarketRow",
@@ -575,11 +688,28 @@
       "field": "hours",
       "value": "08:00–18:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders"
       ],
-      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+      "rationale": "Operator's About page expressly includes Market Row in the Brixton Village identity; its current visitor page therefore supports the combined venue, daily recurrence and ordinary hours. Visit London corroborates all five values. Retain the trader group's earlier-footer 23:30 closing wording as conflicting evidence; prefer current operator visitor information for venue-wide hours, not individual shops. No exact holiday closures established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "08:00–18:00",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator trading hours and holiday opening announcements; individual shops may differ."
     },
     {
       "productionId": "brixtonVillageMarketRow",
@@ -587,11 +717,28 @@
       "field": "hours",
       "value": "08:00–24:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+        "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:about",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:visit",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:tourism",
+        "published:2026-12-06:brixton-icons:brixtonVillageMarketRow:traders"
       ],
-      "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+      "rationale": "Operator's About page expressly includes Market Row in the Brixton Village identity; its current visitor page therefore supports the combined venue, daily recurrence and ordinary hours. Visit London corroborates all five values. Retain the trader group's earlier-footer 23:30 closing wording as conflicting evidence; prefer current operator visitor information for venue-wide hours, not individual shops. No exact holiday closures established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "08:00–24:00",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:brixtonVillageMarketRow"
+          ],
+          "rationale": "Brixton Village is supported but combined Market Row scope not independently established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator trading hours and holiday opening announcements; individual shops may differ."
     },
     {
       "productionId": "lowerMarshMarket",
