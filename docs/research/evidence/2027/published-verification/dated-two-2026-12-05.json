@@ -807,34 +807,38 @@
       "dates": [
         "2027-01-24",
         "2027-04-04",
-        "2027-06-06"
-      ],
-      "status": "supported",
-      "observationIds": [
-        "published:2026-12-05:dated-two:film-january",
-        "published:2026-12-05:dated-two:film-april",
-        "published:2026-12-05:dated-two:film-june"
-      ],
-      "rationale": "Source lists the displayed public opening hours for the applicable edition scope."
-    },
-    {
-      "productionId": "londonFilmFair",
-      "scope": "explicit",
-      "field": "hours",
-      "value": "08:00–16:00 (standard entry from 10:00)",
-      "dates": [
+        "2027-06-06",
         "2027-09-05",
         "2027-11-07"
       ],
       "status": "supported",
       "observationIds": [
+        "published:2026-12-05:dated-two:film-january",
+        "published:2026-12-05:dated-two:film-april",
+        "published:2026-12-05:dated-two:film-june",
         "published:2026-12-05:dated-two:film-september",
         "published:2026-12-05:dated-two:film-november",
         "published:2026-12-06:visitor-scope:dated-two:sep",
         "published:2026-12-06:visitor-scope:dated-two:nov"
       ],
-      "rationale": "Both edition-specific organiser pages establish the same opening envelope and standard entry from 10:00. Use the same admission qualification already displayed for the three earlier editions.",
+      "rationale": "The five edition-specific organiser pages establish the same qualified opening envelope and standard entry from 10:00. The revised late-edition value now equals the existing January/April/June value, so the audit requires one merged exact claim covering all five dates. The two previous scopes and old unqualified late-edition value are preserved in review history.",
       "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "supported",
+          "value": "08:00–16:00 (standard entry from 10:00)",
+          "dates": [
+            "2027-01-24",
+            "2027-04-04",
+            "2027-06-06"
+          ],
+          "observationIds": [
+            "published:2026-12-05:dated-two:film-january",
+            "published:2026-12-05:dated-two:film-april",
+            "published:2026-12-05:dated-two:film-june"
+          ],
+          "rationale": "Source lists the displayed public opening hours for the applicable edition scope."
+        },
         {
           "reviewedOn": "2026-12-05",
           "status": "not-established",
@@ -843,7 +847,11 @@
             "published:2026-12-05:dated-two:film-september",
             "published:2026-12-05:dated-two:film-november"
           ],
-          "rationale": "The event envelope 08:00–16:00 is correct but standard entry begins at 10:00. Display lacks the material early-entry qualification present on the other three editions; propose matching qualified hours in a separate correction PR."
+          "rationale": "The event envelope 08:00–16:00 is correct but standard entry begins at 10:00. Display lacks the material early-entry qualification present on the other three editions; propose matching qualified hours in a separate correction PR.",
+          "dates": [
+            "2027-09-05",
+            "2027-11-07"
+          ]
         }
       ],
       "reviewedOn": "2026-12-06",
