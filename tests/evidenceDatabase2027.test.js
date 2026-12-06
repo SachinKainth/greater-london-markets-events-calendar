@@ -160,7 +160,18 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       camdenMarket:{before:["2027-01-01","2027-12-25","2027-12-26"],after:["2027-12-25"]},
       greenwichMarket:{before:["2027-01-01","2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25","2027-12-26"],after:["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25"]}
     };
+    const monthOnlyCorrections={
+      hamParadeMarket:1,
+      kewVillageMarket:1,
+      royalArsenalProducersMarket:12,
+      kidbrookeVillageMarket:12
+    };
     const expectedRules=frozenRules.map(rule=>{
+      if(Object.hasOwn(monthOnlyCorrections,rule.eventId)){
+        const month=monthOnlyCorrections[rule.eventId];
+        expect(rule.exclude).toEqual({months:[month],dates:["2027-01-01","2027-12-25","2027-12-26"]});
+        return {...rule,exclude:{months:[month]}};
+      }
       const change=holidayCorrections[rule.eventId];
       if(!change)return rule;
       expect(rule.exclude.dates).toEqual(change.before);

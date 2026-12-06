@@ -119,6 +119,58 @@
       "outcome": "retrieved-page-text",
       "locator": "43–47",
       "facts": "Participating farm describes standing Saturday market pattern except Christmas and New Year; no specific December 2027 holiday announcement."
+    },
+    {
+      "id": "published:2026-12-06:monthly-seasonal:ham",
+      "sourceId": "source:https://www.hamparademarket.org/term-and-conditions",
+      "url": "https://www.hamparademarket.org/term-and-conditions",
+      "publisher": "Ham Parade Market",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Section 4, lines 54–55",
+      "facts": "Organiser terms state first Saturday of every month except January, 10:00–14:00."
+    },
+    {
+      "id": "published:2026-12-06:monthly-seasonal:kew",
+      "sourceId": "source:https://kewvillagemarket.org/faqs/",
+      "url": "https://kewvillagemarket.org/faqs/",
+      "publisher": "Kew Village Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "FAQ lines 2–8",
+      "facts": "Organiser FAQ states first Sunday monthly except January, 10:00–14:00, outside Kew Gardens station."
+    },
+    {
+      "id": "published:2026-12-06:monthly-seasonal:arsenal",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_woolwich_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/168707/royal_arsenal_woolwich_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 31–54",
+      "facts": "Council names CC Events and ordinary second and fourth Saturday schedule except December, 10:00–15:00. This is the regular schedule, not a statement about separate festive events."
+    },
+    {
+      "id": "published:2026-12-06:monthly-seasonal:kidbrooke",
+      "sourceId": "source:https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "url": "https://www.royalgreenwich.gov.uk/directory_record/352644/kidbrooke_village_farmers_market",
+      "publisher": "Royal Borough of Greenwich",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "Lines 31–54",
+      "facts": "Council names CC Events and ordinary fourth Sunday monthly except December, 10:00–15:00."
     }
   ],
   "checks": [
@@ -206,19 +258,36 @@
       "value": {
         "months": [
           1
-        ],
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-outer:hamParadeMarket"
+        "published:2026-12-06:monthly-seasonal:ham"
       ],
-      "rationale": "Retrieved location page does not establish January exclusion or exact holiday dates."
+      "rationale": "Retrieved Ham Parade Market explicitly establishes the standing January exception for this ordinary monthly market schedule. The three former exact-date exclusions cannot affect an ordinary occurrence: they either fall outside the supported weekday/ordinal or inside the excluded month. Removed them as structurally redundant, not as verified closures. Standing pattern only; separate festive or special editions are not ruled out.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "months": [
+              1
+            ],
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:hamParadeMarket"
+          ],
+          "rationale": "Retrieved location page does not establish January exclusion or exact holiday dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser for annual programme or changes to the standing monthly schedule; separately review any special editions."
     },
     {
       "productionId": "kewVillageMarket",
@@ -304,19 +373,36 @@
       "value": {
         "months": [
           1
-        ],
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-outer:kewVillageMarket"
+        "published:2026-12-06:monthly-seasonal:kew"
       ],
-      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+      "rationale": "Retrieved Kew Village Market explicitly establishes the standing January exception for this ordinary monthly market schedule. The three former exact-date exclusions cannot affect an ordinary occurrence: they either fall outside the supported weekday/ordinal or inside the excluded month. Removed them as structurally redundant, not as verified closures. Standing pattern only; separate festive or special editions are not ruled out.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "months": [
+              1
+            ],
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:kewVillageMarket"
+          ],
+          "rationale": "Source supports month exclusion but not complete exact holiday date list."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser for annual programme or changes to the standing monthly schedule; separately review any special editions."
     },
     {
       "productionId": "royalArsenalProducersMarket",
@@ -405,19 +491,36 @@
       "value": {
         "months": [
           12
-        ],
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+        "published:2026-12-06:monthly-seasonal:arsenal"
       ],
-      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+      "rationale": "Retrieved Royal Borough of Greenwich explicitly establishes the standing December exception for this ordinary monthly market schedule. The three former exact-date exclusions cannot affect an ordinary occurrence: they either fall outside the supported weekday/ordinal or inside the excluded month. Removed them as structurally redundant, not as verified closures. Standing pattern only; separate festive or special editions are not ruled out.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "months": [
+              12
+            ],
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:royalArsenalProducersMarket"
+          ],
+          "rationale": "Source supports month exclusion but not complete exact holiday date list."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser for annual programme or changes to the standing monthly schedule; separately review any special editions."
     },
     {
       "productionId": "kidbrookeVillageMarket",
@@ -503,19 +606,36 @@
       "value": {
         "months": [
           12
-        ],
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+        "published:2026-12-06:monthly-seasonal:kidbrooke"
       ],
-      "rationale": "Source supports month exclusion but not complete exact holiday date list."
+      "rationale": "Retrieved Royal Borough of Greenwich explicitly establishes the standing December exception for this ordinary monthly market schedule. The three former exact-date exclusions cannot affect an ordinary occurrence: they either fall outside the supported weekday/ordinal or inside the excluded month. Removed them as structurally redundant, not as verified closures. Standing pattern only; separate festive or special editions are not ruled out.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "months": [
+              12
+            ],
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:kidbrookeVillageMarket"
+          ],
+          "rationale": "Source supports month exclusion but not complete exact holiday date list."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser for annual programme or changes to the standing monthly schedule; separately review any special editions."
     },
     {
       "productionId": "westernInternationalSundayMarket",
