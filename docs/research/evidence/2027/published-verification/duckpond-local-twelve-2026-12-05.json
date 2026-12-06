@@ -392,6 +392,45 @@
       "outcome": "retrieved-page-text",
       "locator": "89–96, 101–141",
       "facts": "Standing first and third Sunday monthly schedule and separate Christmas night markets. Current dated cards go through December 2026; no 2027 January dates in retrieved section."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:venn-2026-terms",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/wp-content/uploads/2026/01/Terms-Conditions-2026.pdf",
+      "url": "https://www.vennstreetmarket.co.uk/wp-content/uploads/2026/01/Terms-Conditions-2026.pdf",
+      "publisher": "Leafhouse Ltd / Venn Street Market",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF clause 3.05 p.1 (visually inspected); clauses 6 and 7.10, lines 25–32,50–51",
+      "facts": "2026-labelled agreement specifies 15:00 market closing with pack-up from 14:45, no seasonal closing distinction. Permitted Saturday trading window in clause 7.10 remains 10:00–16:00, distinct from actual market closing. Gazebo returns occur after close between 15:00 and 16:00. No explicit Christmas closure."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:venn-visitor",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/",
+      "url": "https://www.vennstreetmarket.co.uk/",
+      "publisher": "Venn Street Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "7–10",
+      "facts": "Current public homepage gives 10:00–15:00."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:venn-bid",
+      "sourceId": "source:https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "url": "https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "publisher": "This is Clapham BID",
+      "role": "secondary-local-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "21–26",
+      "facts": "BID states Saturdays 10:00–16:00, in conflict with current public homepage and newer agreement."
     }
   ],
   "checks": [
@@ -955,9 +994,10 @@
         "published:2026-12-05:duckpond-local-twelve:venn",
         "published:2026-12-05:duckpond-local-twelve:bid",
         "published:2026-12-06:weekend-scope:venn-terms",
-        "published:2026-12-06:weekend-scope:venn-traders"
+        "published:2026-12-06:weekend-scope:venn-traders",
+        "published:2026-12-06:trader-policy-reconciliation:venn-2026-terms"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Trader terms and roster do not establish a 2027 Christmas Day closure; trader terms also reveal a seasonal summer closing-time discrepancy requiring separate hours review.",
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Trader terms and roster do not establish a 2027 Christmas Day closure; trader terms also reveal a seasonal summer closing-time discrepancy requiring separate hours review. Newer 2026 agreement resolves the standing-hours conflict separately; does not establish Christmas Day closure.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -974,10 +1014,26 @@
             "published:2026-12-05:duckpond-local-twelve:bid"
           ],
           "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-12-25"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:venn",
+            "published:2026-12-05:duckpond-local-twelve:bid",
+            "published:2026-12-06:weekend-scope:venn-terms",
+            "published:2026-12-06:weekend-scope:venn-traders"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Trader terms and roster do not establish a 2027 Christmas Day closure; trader terms also reveal a seasonal summer closing-time discrepancy requiring separate hours review."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check organiser festive timetable and reconcile seasonal visitor hours with trader conditions."
+      "nextReviewTrigger": "Review 2027 festive timetable; ordinary hours conflict reconciled in hours check."
     },
     {
       "productionId": "vennStreetMarket",
@@ -991,9 +1047,12 @@
         "published:2026-12-05:duckpond-local-twelve:bid",
         "published:2026-12-06:second-dispute:vennStreetMarket:operator",
         "published:2026-12-06:second-dispute:vennStreetMarket:bid",
-        "published:2026-12-06:second-dispute:vennStreetMarket:directory"
+        "published:2026-12-06:second-dispute:vennStreetMarket:directory",
+        "published:2026-12-06:trader-policy-reconciliation:venn-2026-terms",
+        "published:2026-12-06:trader-policy-reconciliation:venn-visitor",
+        "published:2026-12-06:trader-policy-reconciliation:venn-bid"
       ],
-      "rationale": "The current market operator homepage explicitly states 10:00–15:00, corroborated by Thatsup's Saturday listing. The BID gives a later close, but the direct operator is the stronger authority for its own trading hours. Retain the BID conflict and treat the time as a standing pattern, not confirmation of specific 2027 dates.",
+      "rationale": "The current market operator homepage explicitly states 10:00–15:00, corroborated by Thatsup's Saturday listing. The BID gives a later close, but the direct operator is the stronger authority for its own trading hours. Retain the BID conflict and treat the time as a standing pattern, not confirmation of specific 2027 dates. The 2025 seasonal wording is preserved in the separate prior observation and is superseded for this standing-hours assessment by the 2026-labelled agreement's explicit 15:00 closing clause, corroborated by the current public homepage. The permitted trading window to 16:00 is not a promise of public opening until 16:00. BID discrepancy retained. No new 2027 date-specific guarantee or summer extension assumed.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -1004,10 +1063,23 @@
             "published:2026-12-05:duckpond-local-twelve:bid"
           ],
           "rationale": "Direct market homepage gives 10:00–15:00, local BID 10:00–16:00. Prefer direct operator provisionally, but preserve conflicting close."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "supported",
+          "value": "10:00–15:00",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:venn",
+            "published:2026-12-05:duckpond-local-twelve:bid",
+            "published:2026-12-06:second-dispute:vennStreetMarket:operator",
+            "published:2026-12-06:second-dispute:vennStreetMarket:bid",
+            "published:2026-12-06:second-dispute:vennStreetMarket:directory"
+          ],
+          "rationale": "The current market operator homepage explicitly states 10:00–15:00, corroborated by Thatsup's Saturday listing. The BID gives a later close, but the direct operator is the stronger authority for its own trading hours. Retain the BID conflict and treat the time as a standing pattern, not confirmation of specific 2027 dates."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck operator hours before 2027 trading and ask operator if the BID discrepancy persists."
+      "nextReviewTrigger": "Recheck current visitor page and 2027 trader agreement when published, especially before May."
     },
     {
       "productionId": "vennStreetMarket",

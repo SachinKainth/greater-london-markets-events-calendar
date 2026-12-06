@@ -132,6 +132,32 @@
       "outcome": "retrieved-page-text",
       "locator": "13–29",
       "facts": "Lists Monday–Saturday 09:00–17:00, differing from the published ordinary five-day schedule; no festive exception policy."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:newham-2025-festive",
+      "sourceId": "source:https://www.newham.gov.uk/council/revised-dates-times-services-christmas-new-year-202526/10",
+      "url": "https://www.newham.gov.uk/council/revised-dates-times-services-christmas-new-year-202526/10",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "114–150",
+      "facts": "Historical 2025/26 schedule: Christmas Day and 1 January 2026 all listed markets closed; Boxing Day Queen's and Queen's Square closed, Stratford indoor/outdoor, Grove and Pilgrims Way open 10:00–16:00. Sunday casual trading is separately listed, not an actual 2027 Boxing Day decision."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:newham-policy",
+      "sourceId": "source:https://www.newham.gov.uk/downloads/file/2247/newham-markets-policy",
+      "url": "https://www.newham.gov.uk/downloads/file/2247/newham-markets-policy",
+      "publisher": "Newham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "PDF p.6 visually inspected; policy text searched for holiday",
+      "facts": "Lists designated markets, including Queen's and Stratford indoor/outdoor, and licence principles. No holiday-specific standing closure found."
     }
   ],
   "checks": [
@@ -322,9 +348,11 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:newham-barking-ten:queens"
+        "published:2026-12-05:newham-barking-ten:queens",
+        "published:2026-12-06:trader-policy-reconciliation:newham-2025-festive",
+        "published:2026-12-06:trader-policy-reconciliation:newham-policy"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Historical council schedule distinguishes Queen's general trading and Sunday casual trading; does not establish 2027 festive closures. Council market policy is not a holiday timetable.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -340,10 +368,24 @@
             "published:2026-12-05:newham-barking-ten:queens"
           ],
           "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:newham-barking-ten:queens"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
+      "nextReviewTrigger": "Check council Christmas 2026/27 and 2027/28 market-specific schedules; distinguish Sunday casual trading."
     },
     {
       "productionId": "queensMarket",
@@ -436,9 +478,11 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:newham-barking-ten:sunday"
+        "published:2026-12-05:newham-barking-ten:sunday",
+        "published:2026-12-06:trader-policy-reconciliation:newham-2025-festive",
+        "published:2026-12-06:trader-policy-reconciliation:newham-policy"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-25; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-25; these cannot suppress a normal occurrence. Operative exclusion remains unestablished. Historical council schedule distinguishes Queen's general trading and Sunday casual trading; does not establish 2027 festive closures. Council market policy is not a holiday timetable.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -454,10 +498,23 @@
             "published:2026-12-05:newham-barking-ten:sunday"
           ],
           "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:newham-barking-ten:sunday"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-25; these cannot suppress a normal occurrence. Operative exclusion remains unestablished."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
+      "nextReviewTrigger": "Check council Christmas 2026/27 and 2027/28 market-specific schedules; distinguish Sunday casual trading."
     },
     {
       "productionId": "queensSundayMarket",
@@ -549,9 +606,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:newham-barking-ten:indoor"
+        "published:2026-12-05:newham-barking-ten:indoor",
+        "published:2026-12-06:trader-policy-reconciliation:newham-2025-festive",
+        "published:2026-12-06:trader-policy-reconciliation:newham-policy"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Historical council schedule explicitly allowed Boxing Day trading at Stratford, contrary to assuming universal festive closure; it concerns 2025 only. Council policy does not establish a 2027 closure. Retain unresolved.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:newham-barking-ten:indoor"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check council Christmas 2026/27 and 2027/28 market-specific schedules; distinguish Sunday casual trading."
     },
     {
       "productionId": "stratfordIndoorMarket",
@@ -661,9 +739,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:newham-barking-ten:outdoor"
+        "published:2026-12-05:newham-barking-ten:outdoor",
+        "published:2026-12-06:trader-policy-reconciliation:newham-2025-festive",
+        "published:2026-12-06:trader-policy-reconciliation:newham-policy"
       ],
-      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+      "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone. Historical council schedule explicitly allowed Boxing Day trading at Stratford, contrary to assuming universal festive closure; it concerns 2025 only. Council policy does not establish a 2027 closure. Retain unresolved.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:newham-barking-ten:outdoor"
+          ],
+          "rationale": "No exact 2027 holiday closure policy in inspected pages; no assumption of closure from holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check council Christmas 2026/27 and 2027/28 market-specific schedules; distinguish Sunday casual trading."
     },
     {
       "productionId": "stratfordOutdoorMarket",

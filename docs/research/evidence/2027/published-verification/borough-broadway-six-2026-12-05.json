@@ -158,6 +158,19 @@
       "outcome": "retrieved-page-text",
       "locator": "55–59",
       "facts": "Secondary 2026 guide states Christmas Day, Boxing Day and New Year's Day closures in generic wording. Official annual announcements are date-specific; do not substitute secondary generalization for a 2027 operator announcement."
+    },
+    {
+      "id": "published:2026-12-06:trader-policy-reconciliation:borough-festive",
+      "sourceId": "source:https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "url": "https://boroughmarket.org.uk/events/bank-holiday-opening-times/",
+      "publisher": "Borough Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "85–122",
+      "facts": "Official festive notice expressly closes 1 January 2027 and resumes normal trading 2 January. Christmas 25–27 December closures refer to 2026 only."
     }
   ],
   "checks": [
@@ -193,9 +206,10 @@
         "published:2026-12-06:late-material:borough-festive",
         "published:2026-12-06:operative-scope:borough-2023",
         "published:2026-12-06:operative-scope:borough-2026",
-        "published:2026-12-06:operative-scope:borough-secondary"
+        "published:2026-12-06:operative-scope:borough-secondary",
+        "published:2026-12-06:trader-policy-reconciliation:borough-festive"
       ],
-      "rationale": "New Year’s Day 2027 closure corroborated by the December 2026 Christmas article; 25 and 26 December 2027 remain unannounced. Article's 25–27 December closures are specifically 2026. Keep aggregate claim outstanding; all three dates affect normal trading. Current official opening-hours notice directly confirms 1 January 2027; later Christmas dates remain outstanding. Historical 2023 notice and current 2026 schedule corroborate common festive practice, and secondary guide generalizes it; December 2027 remains unannounced. Retain Jan 1 2027 confirmed within aggregate outstanding claim.",
+      "rationale": "New Year’s Day 2027 closure corroborated by the December 2026 Christmas article; 25 and 26 December 2027 remain unannounced. Article's 25–27 December closures are specifically 2026. Keep aggregate claim outstanding; all three dates affect normal trading. Current official opening-hours notice directly confirms 1 January 2027; later Christmas dates remain outstanding. Historical 2023 notice and current 2026 schedule corroborate common festive practice, and secondary guide generalizes it; December 2027 remains unannounced. Retain Jan 1 2027 confirmed within aggregate outstanding claim. Current direct festive timetable reconfirms January 1 2027; December 2027 remains unestablished. Do not promote the full aggregate.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -247,10 +261,31 @@
             "published:2026-12-06:late-material:borough-festive"
           ],
           "rationale": "New Year’s Day 2027 closure corroborated by the December 2026 Christmas article; 25 and 26 December 2027 remain unannounced. Article's 25–27 December closures are specifically 2026. Keep aggregate claim outstanding; all three dates affect normal trading. Current official opening-hours notice directly confirms 1 January 2027; later Christmas dates remain outstanding."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:borough",
+            "published:2026-12-05:borough-broadway-six:festive",
+            "published:2026-12-06:operator-holiday:borough-broadway-six:christmas",
+            "published:2026-12-06:late-material:borough-festive",
+            "published:2026-12-06:operative-scope:borough-2023",
+            "published:2026-12-06:operative-scope:borough-2026",
+            "published:2026-12-06:operative-scope:borough-secondary"
+          ],
+          "rationale": "New Year’s Day 2027 closure corroborated by the December 2026 Christmas article; 25 and 26 December 2027 remain unannounced. Article's 25–27 December closures are specifically 2026. Keep aggregate claim outstanding; all three dates affect normal trading. Current official opening-hours notice directly confirms 1 January 2027; later Christmas dates remain outstanding. Historical 2023 notice and current 2026 schedule corroborate common festive practice, and secondary guide generalizes it; December 2027 remains unannounced. Retain Jan 1 2027 confirmed within aggregate outstanding claim."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck December 2027 festive schedule; January 1 already confirmed."
+      "nextReviewTrigger": "Review December 2027 festive programme when published."
     },
     {
       "productionId": "boroughMarket",
