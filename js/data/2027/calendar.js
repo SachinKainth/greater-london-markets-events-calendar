@@ -157,7 +157,7 @@ const individualEvents = [
     "eventId": "kingstonChristmasMarket",
     "overrides": {
       "location": "Ancient Market Place, Kingston upon Thames KT1 1JS",
-      "time": "10:00–20:00"
+      "time": "10:00–20:00 (gift stalls; food and bar hours vary)"
     }
   },
   {
@@ -454,7 +454,7 @@ const individualEvents = [
   {
     "date": "2027-01-02",
     "eventId": "kingstonChristmasMarket",
-    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–20:00"}
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–20:00 (gift stalls; food and bar hours vary)"}
   },
   {
     "date": "2027-01-02",
@@ -506,7 +506,7 @@ const individualEvents = [
   {
     "date": "2027-01-03",
     "eventId": "kingstonChristmasMarket",
-    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–18:00"}
+    "overrides": {"location":"Ancient Market Place, Kingston upon Thames KT1 1JS","time":"10:00–18:00 (gift stalls; food and bar hours vary)"}
   },
   {
     "date": "2027-01-03",
@@ -801,6 +801,7 @@ const individualEvents = [
     "date": "2027-01-28",
     "eventId": "destinationsTravelShow",
     "overrides": {
+      "location": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
       "time": "10:00–17:30"
     }
   },
@@ -821,6 +822,7 @@ const individualEvents = [
     "date": "2027-01-29",
     "eventId": "destinationsTravelShow",
     "overrides": {
+      "location": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
       "time": "10:00–17:30"
     }
   },
@@ -847,6 +849,7 @@ const individualEvents = [
     "date": "2027-01-30",
     "eventId": "destinationsTravelShow",
     "overrides": {
+      "location": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
       "time": "10:00–17:30"
     }
   },
@@ -892,6 +895,7 @@ const individualEvents = [
     "date": "2027-01-31",
     "eventId": "destinationsTravelShow",
     "overrides": {
+      "location": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
       "time": "10:00–17:30"
     }
   },
