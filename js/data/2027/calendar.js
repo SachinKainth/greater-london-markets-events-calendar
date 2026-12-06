@@ -6973,11 +6973,6 @@ export const calendarData = {
     },
     "ordinal": 1,
     "exclude": {
-      "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
-      ],
       "months": [
         9
       ]
