@@ -36,7 +36,19 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       expect(rule.exclude.dates).toEqual(change.before);
       return {...rule,exclude:{...rule.exclude,dates:change.after}};
     });
-    expect(expectedRules.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
+    const retirementPath="docs/research/evidence/2027/published-verification/non-operative-exclusions-2026-12-06.json";
+    const retirements=json(retirementPath).retirements;
+    const byRetiredId=new Map(retirements.map(r=>[r.productionId,r]));
+    expect(byRetiredId.size).toBe(retirements.length);
+    const correctedRules=expectedRules.map(rule=>{
+      const retirement=byRetiredId.get(rule.eventId);
+      if(!retirement)return rule;
+      expect(rule.exclude).toEqual(retirement.value);
+      const {exclude,...rest}=rule;
+      expect(exclude).toBeDefined();
+      return rest;
+    });
+    expect(correctedRules.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
     expect(productionIds.size).toBe(328);
     expect([...productionIds].every(id=>Object.hasOwn(eventCatalog,id))).toBe(true);
     expect(db.inventory.counts).toEqual({productionIds:328,explicitOccurrences:622,normalRules:161,candidates:324,complete:287,partial:18,held:19});
