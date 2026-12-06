@@ -65,15 +65,20 @@ const atDate=key=>new Date(key+"T12:00:00");
 const same=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
 
 export function reviewCalendarSemantics(data) {
-  const warnings=[],byDate=new Map(),pairs=new Map(),days=allDays(data.year);
+  const errors=[],warnings=[],byDate=new Map(),pairs=new Map(),days=allDays(data.year);
   const warn=(eventId,field,message,details={})=>warnings.push({year:data.year,eventId,field,message,...details});
   for(const group of ["individualEvents","monthlyEvents","weeklyEvents","normalSchedules"]) {
     for(const [index,rule] of (data[group]??[]).entries()) {
       const path=group+"["+index+"]";
       const dates=group==="individualEvents"?[atDate(rule.date)]:days;
+      let missingLocationReported=false;
       for(const date of dates) {
         const key=formatDate(date);
         for(const event of render(data,group,rule,date)) {
+          if(!missingLocationReported && (typeof event.location!=="string" || !event.location.trim())) {
+            errors.push({year:data.year,eventId:rule.eventId,field:path+".resolved.location",message:"Rendered occurrence requires a venue",date:key});
+            missingLocationReported=true;
+          }
           if(!byDate.has(key)) byDate.set(key,[]);
           byDate.get(key).push({eventId:rule.eventId,group,event});
         }
@@ -121,5 +126,5 @@ export function reviewCalendarSemantics(data) {
     warn(key,"possibleDuplicate","Possible duplicate: "+p.names.join(" / ")+" at "+p.venue+" ("+[...p.reasons].sort().join("; ")+")",
       {eventIds:p.ids,dateCount:dates.length,dates});
   }
-  return warnings;
+  return {errors,warnings};
 }

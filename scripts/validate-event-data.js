@@ -11,7 +11,11 @@ const years=readdirSync(new URL("../js/data/",import.meta.url),{withFileTypes:tr
 if (!years.length) throw new Error("No annual datasets found");
 const calendars=await Promise.all(years.map(getCalendarData));
 const result=validateEventData(eventCatalog,calendars);
-if (!result.errors.length) for (const calendar of calendars) result.warnings.push(...reviewCalendarSemantics(calendar));
+if (!result.errors.length) for (const calendar of calendars) {
+  const resolved=reviewCalendarSemantics(calendar);
+  result.errors.push(...resolved.errors);
+  result.warnings.push(...resolved.warnings);
+}
 for(const [severity,issues] of [["ERROR",result.errors],["WARNING",result.warnings]]) {
   for(const issue of issues) process.stdout.write(severity+" "+(issue.year??"shared")+" "+(issue.eventId??"(dataset)")+" "+issue.field+": "+issue.message+(issue.date?" ["+issue.date+"]":issue.month?" [month "+issue.month+"]":issue.dates?" ["+issue.dateCount+" shared dates: "+issue.dates.join(", ")+"]":"")+"\n");
 }

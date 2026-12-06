@@ -29,7 +29,7 @@ export function validateEventData(catalog, calendars) {
   function fields(value,y,id,path,required=false) {
     if (!record(value)) { error(y,id,path,"Expected an object"); return; }
     for (const key of ["name","location","class"]) {
-      if ((required || Object.hasOwn(value,key)) && !nonblank(value[key])) error(y,id,path+"."+key,"Expected a nonempty string");
+      if (((required && key!=="location") || Object.hasOwn(value,key)) && !nonblank(value[key])) error(y,id,path+"."+key,"Expected a nonempty string");
     }
     if ((required || Object.hasOwn(value,"category")) && !categories.has(value.category)) error(y,id,path+".category","Unsupported category");
     if (Object.hasOwn(value,"area") && !nonblank(value.area)) error(y,id,path+".area","Expected a nonempty area");

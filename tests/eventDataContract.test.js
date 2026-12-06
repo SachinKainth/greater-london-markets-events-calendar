@@ -54,3 +54,9 @@ test("both committed annual datasets meet the hard validation contract",async()=
   const result=validateEventData(eventCatalog,await Promise.all([2026,2027].map(getCalendarData)));
   expect(result.errors).toEqual([]);
 });
+
+test("catalogue may omit a default location for travelling editions",()=>{
+  const {location,...travelling}=catalog.example;
+  expect(location).toBe("Venue");
+  expect(validateEventData({example:travelling},[]).errors).toEqual([]);
+});
