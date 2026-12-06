@@ -592,7 +592,7 @@ const editions = [
     "London New Year's Day Parade",
     "Central London, Westminster",
     "From 13:00",
-    "https://londonparade.com/",
+    "https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london",
     "fairs"
   ]
 ];
