@@ -80,6 +80,84 @@
       "outcome": "retrieved-page-text",
       "locator": "291–295",
       "facts": "Notting Hill Carnival 28–30 August 2027 with street celebrations in west London."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:public",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/",
+      "url": "https://www.solastcenturyfair.co.uk/",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–22,29–45",
+      "facts": "Public visitor homepage identifies all four venues (Beckenham, Catford, New Cross, Dulwich), describes vintage fairs and links Next Events and Locations. Featured event is December 2026; does not claim 2027 visitor timetable is published."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:dates",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/traders",
+      "url": "https://www.solastcenturyfair.co.uk/traders",
+      "publisher": "So Last Century",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "50–87",
+      "facts": "Official 2027 advance trader schedule lists 7 March New Cross; 29 March, 3/31 May, 18 July, 30 August Beckenham; 20 June Dulwich; 16–17 October Catford. Trader bookings not open yet."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:catford",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/catford",
+      "url": "https://www.solastcenturyfair.co.uk/catford",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–25",
+      "facts": "Public Catford location page supplies St Dunstan's College visitor travel/access guidance."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:newcross",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/newcross",
+      "url": "https://www.solastcenturyfair.co.uk/newcross",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–24",
+      "facts": "Public New Cross location page describes Goldsmiths Great Hall and venue link."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:mismatch",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/the-mansion",
+      "url": "https://www.solastcenturyfair.co.uk/the-mansion",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–19",
+      "facts": "Linked Mansion URL unexpectedly displays Dulwich Picture Gallery visitor directions, so avoid this mismatched direct venue link."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:carnival-so-last-century:dulwich-fail",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/dulwich-picture-gallery",
+      "url": "https://www.solastcenturyfair.co.uk/dulwich-picture-gallery",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Linked Dulwich location URL inaccessible."
     }
   ],
   "checks": [
@@ -150,16 +228,34 @@
       "productionId": "slcCatford",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "value": "https://www.solastcenturyfair.co.uk/",
       "dates": [
         "2027-10-16",
         "2027-10-17"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carnival-slc:slc"
+        "published:2026-12-05:carnival-slc:slc",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:public",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:dates",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:catford",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:newcross",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:mismatch"
       ],
-      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+      "rationale": "Replace trader application link with the retrieved public organiser homepage, which provides visitor information and navigation for all four named venues. This is a general public hub, not an edition-specific visitor listing; exact 2027 dates remain evidenced by the separately linked trader schedule. Do not imply tickets or precise 2027 visitor hours are announced. Mismatched or inaccessible venue subpages retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.solastcenturyfair.co.uk/traders",
+          "observationIds": [
+            "published:2026-12-05:carnival-slc:slc"
+          ],
+          "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Replace general hub with edition-specific public visitor listing when the 2027 event is advertised."
     },
     {
       "productionId": "slcDulwich",
@@ -223,15 +319,33 @@
       "productionId": "slcDulwich",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "value": "https://www.solastcenturyfair.co.uk/",
       "dates": [
         "2027-06-20"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carnival-slc:slc"
+        "published:2026-12-05:carnival-slc:slc",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:public",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:dates",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:catford",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:newcross",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:mismatch"
       ],
-      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+      "rationale": "Replace trader application link with the retrieved public organiser homepage, which provides visitor information and navigation for all four named venues. This is a general public hub, not an edition-specific visitor listing; exact 2027 dates remain evidenced by the separately linked trader schedule. Do not imply tickets or precise 2027 visitor hours are announced. Mismatched or inaccessible venue subpages retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.solastcenturyfair.co.uk/traders",
+          "observationIds": [
+            "published:2026-12-05:carnival-slc:slc"
+          ],
+          "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Replace general hub with edition-specific public visitor listing when the 2027 event is advertised."
     },
     {
       "productionId": "slcMansion",
@@ -315,7 +429,7 @@
       "productionId": "slcMansion",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "value": "https://www.solastcenturyfair.co.uk/",
       "dates": [
         "2027-03-29",
         "2027-05-03",
@@ -323,11 +437,29 @@
         "2027-07-18",
         "2027-08-30"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carnival-slc:slc"
+        "published:2026-12-05:carnival-slc:slc",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:public",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:dates",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:catford",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:newcross",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:mismatch"
       ],
-      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+      "rationale": "Replace trader application link with the retrieved public organiser homepage, which provides visitor information and navigation for all four named venues. This is a general public hub, not an edition-specific visitor listing; exact 2027 dates remain evidenced by the separately linked trader schedule. Do not imply tickets or precise 2027 visitor hours are announced. Mismatched or inaccessible venue subpages retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.solastcenturyfair.co.uk/traders",
+          "observationIds": [
+            "published:2026-12-05:carnival-slc:slc"
+          ],
+          "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Replace general hub with edition-specific public visitor listing when the 2027 event is advertised."
     },
     {
       "productionId": "slcNewCross",
@@ -391,15 +523,33 @@
       "productionId": "slcNewCross",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "value": "https://www.solastcenturyfair.co.uk/",
       "dates": [
         "2027-03-07"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carnival-slc:slc"
+        "published:2026-12-05:carnival-slc:slc",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:public",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:dates",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:catford",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:newcross",
+        "published:2026-12-06:visitor-scope:carnival-so-last-century:mismatch"
       ],
-      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+      "rationale": "Replace trader application link with the retrieved public organiser homepage, which provides visitor information and navigation for all four named venues. This is a general public hub, not an edition-specific visitor listing; exact 2027 dates remain evidenced by the separately linked trader schedule. Do not imply tickets or precise 2027 visitor hours are announced. Mismatched or inaccessible venue subpages retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.solastcenturyfair.co.uk/traders",
+          "observationIds": [
+            "published:2026-12-05:carnival-slc:slc"
+          ],
+          "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Replace general hub with edition-specific public visitor listing when the 2027 event is advertised."
     },
     {
       "productionId": "nottingHillCarnival",
