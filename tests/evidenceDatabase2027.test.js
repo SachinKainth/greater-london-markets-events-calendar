@@ -22,7 +22,17 @@ describe("2027 provenance database frozen inventory and migration",()=>{
   test("all published date pairs, full overrides, normal rules and IDs match the calendar",()=>{
     const dated=db.inventory.production.flatMap(p=>p.explicitOccurrences.map(e=>({eventId:p.id,...e})));
     const byKey=(a,b)=>(a.date+"|"+a.eventId).localeCompare(b.date+"|"+b.eventId);
-    expect(dated.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    // Exact live admission qualifications, with the original archival values retained.
+    const judysChecks=json("docs/research/evidence/2027/published-verification/judys-2026-12-05.json").checks.filter(c=>c.field==="hours"&&c.reviewHistory?.some(h=>h.status==="not-established"&&h.value!==c.value));
+    const admissionChanges=new Map(judysChecks.flatMap(c=>c.dates.map(date=>[date+"|"+c.productionId,{before:c.reviewHistory.find(h=>h.status==="not-established"&&h.value!==c.value).value,after:c.value}])));
+    expect(admissionChanges.size).toBe(12);
+    const correctedDated=dated.map(event=>{
+      const change=admissionChanges.get(event.date+"|"+event.eventId);
+      if(!change)return event;
+      expect(event.overrides.time).toBe(change.before);
+      return {...event,overrides:{...event.overrides,time:change.after}};
+    });
+    expect(correctedDated.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

@@ -7,28 +7,28 @@ const editions = [
   [
     "judysMarylebone",
     "2027-01-16",
-    "10:30–15:30",
+    "10:30–15:30 (early entry; general entry from 11:30)",
     "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3",
     "Judy's Marylebone Market"
   ],
   [
     "judysEastLondon",
     "2027-01-17",
-    "11:00–15:30",
+    "11:00–15:30 (early entry; general entry from 12:00)",
     "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
     "Judy's East London Market"
   ],
   [
     "judysHampstead",
     "2027-01-23",
-    "10:30–15:30",
+    "10:30–15:30 (advertised hours; check entry ticket times)",
     "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
     "Judy's Hampstead Market"
   ],
   [
     "judysHydePark",
     "2027-01-29",
-    "18:00–21:30",
+    "18:00–21:30 (early entry; general entry from 19:00)",
     "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
     "Judy's Hyde Park Twilight Market"
   ],
@@ -49,42 +49,42 @@ const editions = [
   [
     "judysBlackheath",
     "2027-02-13",
-    "11:00–15:30",
+    "11:00–15:30 (early entry; general entry from 12:00)",
     "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
     "Judy's Blackheath Market"
   ],
   [
     "judysBattersea",
     "2027-02-14",
-    "10:30–15:30",
+    "10:30–15:30 (advertised hours; check entry ticket times)",
     "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec",
     "Judy's Battersea Market"
   ],
   [
     "judysChelsea",
     "2027-02-21",
-    "11:00–16:00",
+    "11:00–16:00 (early entry; general entry from 12:00)",
     "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
     "Judy's Chelsea Market"
   ],
   [
     "judysWandsworth",
     "2027-02-28",
-    "11:00–16:00",
+    "11:00–16:00 (advertised hours; check entry ticket times)",
     "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
     "Judy's Wandsworth Market"
   ],
   [
     "judysRegentsPark",
     "2027-03-06",
-    "10:30–16:00",
+    "10:30–16:00 (early entry; general entry from 11:30)",
     "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
     "Judy's Regent's Park Market"
   ],
   [
     "judysHydePark",
     "2027-03-20",
-    "10:30–16:00",
+    "10:30–16:00 (advertised hours; check entry ticket times)",
     "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-03-20-9acd52ae",
     "Judy's Hyde Park Market"
   ],
@@ -98,14 +98,14 @@ const editions = [
   [
     "judysMarylebone",
     "2027-04-17",
-    "10:30–15:30",
+    "10:30–15:30 (early entry; general entry from 11:30)",
     "https://judysvintagefair.com/markets/judys-marylebone-market-2027-04-17-e2995870",
     "Judy's Marylebone Market"
   ],
   [
     "judysHydePark",
     "2027-05-08",
-    "10:30–16:00",
+    "10:30–16:00 (advertised hours; check entry ticket times)",
     "https://judysvintagefair.com/markets/judys-hyde-park-market-2027-05-08-d901dd44",
     "Judy's Hyde Park Market"
   ]
