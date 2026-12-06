@@ -114,6 +114,45 @@
       "outcome": "retrieved-page-text",
       "locator": "Lines 45–56, 106; index crawled last week.",
       "facts": "Fernhead Road and Walterton Road pedestrianisation; market square infrastructure. Project page older than current trading timetable."
+    },
+    {
+      "id": "published:2026-12-06:trial-and-westminster:westminster-agenda",
+      "sourceId": "source:https://westminster.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=7019&Ver=4",
+      "url": "https://westminster.moderngov.co.uk/ieListDocuments.aspx?CId=129&MId=7019&Ver=4",
+      "publisher": "Westminster City Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–62",
+      "facts": "21 October 2026 licensing committee discussed revised 2027 standard conditions and proposed policy/strategy; final appendices linked. Agenda does not specify blanket holiday closure dates."
+    },
+    {
+      "id": "published:2026-12-06:trial-and-westminster:westminster-conditions",
+      "sourceId": "source:https://westminster.moderngov.co.uk/documents/s75094/Appendix%20A%20-%20Standard%20Conditions.pdf",
+      "url": "https://westminster.moderngov.co.uk/documents/s75094/Appendix%20A%20-%20Standard%20Conditions.pdf",
+      "publisher": "Westminster City Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Followed agenda item 5 link 30",
+      "facts": "Final standard conditions PDF inaccessible; no content inferred."
+    },
+    {
+      "id": "published:2026-12-06:trial-and-westminster:westminster-casual",
+      "sourceId": "source:https://westminster.moderngov.co.uk/documents/s75096/Appendix%20B%20-%20Casual%20Trader%20Conditions.pdf",
+      "url": "https://westminster.moderngov.co.uk/documents/s75096/Appendix%20B%20-%20Casual%20Trader%20Conditions.pdf",
+      "publisher": "Westminster City Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Followed agenda item 5 link 31",
+      "facts": "Casual trader conditions PDF inaccessible; no content inferred."
     }
   ],
   "checks": [
@@ -136,16 +175,37 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:berwickStreetMarket"
+        "published:2026-12-05:west-seven:berwickStreetMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures. Removed only dates that cannot match the published ordinary weekdays. Remaining dates are outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:berwickStreetMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "berwickStreetMarket",
@@ -235,16 +295,37 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:churchStreetMarket"
+        "published:2026-12-05:west-seven:churchStreetMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures. Removed only dates that cannot match the published ordinary weekdays. Remaining dates are outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:churchStreetMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "churchStreetMarket",
@@ -341,9 +422,31 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:maidaHillMarket"
+        "published:2026-12-05:west-seven:maidaHillMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-26",
+              "2027-12-25"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:maidaHillMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "maidaHillMarket",
@@ -431,16 +534,37 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:rupertStreetMarket"
+        "published:2026-12-05:west-seven:rupertStreetMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures. Removed only dates that cannot match the published ordinary weekdays. Remaining dates are outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:rupertStreetMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "rupertStreetMarket",
@@ -529,17 +653,37 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:struttonGroundMarket"
+        "published:2026-12-05:west-seven:struttonGroundMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures. Removed only dates that cannot match the published ordinary weekdays. Remaining dates are outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:struttonGroundMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "struttonGroundMarket",
@@ -628,16 +772,37 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:west-seven:tachbrookStreetMarket"
+        "published:2026-12-05:west-seven:tachbrookStreetMarket",
+        "published:2026-12-06:trial-and-westminster:westminster-agenda",
+        "published:2026-12-06:trial-and-westminster:westminster-conditions",
+        "published:2026-12-06:trial-and-westminster:westminster-casual"
       ],
-      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+      "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy. Newly located October 2026 committee agenda identifies revised 2027 conditions; final standard/casual appendices could not be retrieved and the agenda itself does not establish blanket festive closures. Removed only dates that cannot match the published ordinary weekdays. Remaining dates are outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:west-seven:tachbrookStreetMarket"
+          ],
+          "rationale": "Inspected page does not establish all listed 2027 exceptions. Nonmatching weekdays are redundant; applicable closure dates need source support or a separate explicit editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Retrieve final Westminster 2027 standard conditions or market-specific holiday notices; check new policy/strategy adoption after 7 December 2026."
     },
     {
       "productionId": "tachbrookStreetMarket",

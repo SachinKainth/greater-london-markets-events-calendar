@@ -83,3 +83,9 @@ test.each([["shepherdsBushMarket",["2027-01-01","2027-03-26","2027-03-29","2027-
  expect(calendarData.holidayReviewEventIds).toContain(id);
  for(const date of removed)expect(rule.exclude.dates).not.toContain(date);
 });
+
+test.each([["berwickStreetMarket",["2027-01-01","2027-12-25"]],["churchStreetMarket",["2027-01-01","2027-12-25"]],["rupertStreetMarket",["2027-01-01","2027-12-25"]],["struttonGroundMarket",["2027-01-01"]],["tachbrookStreetMarket",["2027-01-01","2027-12-25"]]])("%s removes redundant festive dates without promoting the remaining review",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+});
