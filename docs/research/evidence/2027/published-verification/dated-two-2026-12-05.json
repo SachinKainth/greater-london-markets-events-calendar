@@ -158,6 +158,32 @@
       "outcome": "retrieved-page-text",
       "locator": "lines 12–34",
       "facts": "January Show 2027, model railway exhibition at Harris Garrard Academy, Yarnton Way, Thamesmead near Erith DA18 4DW. Jan 30 10:00–17:00, Jan 31 10:00–16:00. Public tickets; advance purchase available."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:dated-two:sep",
+      "sourceId": "source:https://londonfilmconvention.co.uk/event/september-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/september-2027/",
+      "publisher": "London Film Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "18–43",
+      "facts": "5 September 2027 08:00–16:00; early-bird entry from 08:00, adult and other standard admission from 10:00."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:dated-two:nov",
+      "sourceId": "source:https://londonfilmconvention.co.uk/event/november-2027/",
+      "url": "https://londonfilmconvention.co.uk/event/november-2027/",
+      "publisher": "London Film Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "18–43",
+      "facts": "7 November 2027 08:00–16:00; early-bird entry from 08:00, adult and other standard admission from 10:00."
     }
   ],
   "checks": [
@@ -795,17 +821,33 @@
       "productionId": "londonFilmFair",
       "scope": "explicit",
       "field": "hours",
-      "value": "08:00–16:00",
+      "value": "08:00–16:00 (standard entry from 10:00)",
       "dates": [
         "2027-09-05",
         "2027-11-07"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:dated-two:film-september",
-        "published:2026-12-05:dated-two:film-november"
+        "published:2026-12-05:dated-two:film-november",
+        "published:2026-12-06:visitor-scope:dated-two:sep",
+        "published:2026-12-06:visitor-scope:dated-two:nov"
       ],
-      "rationale": "The event envelope 08:00–16:00 is correct but standard entry begins at 10:00. Display lacks the material early-entry qualification present on the other three editions; propose matching qualified hours in a separate correction PR."
+      "rationale": "Both edition-specific organiser pages establish the same opening envelope and standard entry from 10:00. Use the same admission qualification already displayed for the three earlier editions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "08:00–16:00",
+          "observationIds": [
+            "published:2026-12-05:dated-two:film-september",
+            "published:2026-12-05:dated-two:film-november"
+          ],
+          "rationale": "The event envelope 08:00–16:00 is correct but standard entry begins at 10:00. Display lacks the material early-entry qualification present on the other three editions; propose matching qualified hours in a separate correction PR."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck edition-specific admission tiers before each fair."
     },
     {
       "productionId": "londonFilmFair",
