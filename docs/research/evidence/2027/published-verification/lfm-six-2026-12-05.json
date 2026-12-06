@@ -54,6 +54,19 @@
       "outcome": "retrieved-page-text",
       "locator": "Lines 131–156 (2026 additional Christmas markets), 234–238 and 282–293 (earlier holiday schedule); retrieved text marked crawled today.",
       "facts": "Producer notices describe 2026 extra December dates and 2025/26 winter break, not exact December 2027 closure dates. Marylebone temporary servicing and stall-space changes noted; earlier Blackheath redevelopment discussed at lines 350–362; not confirmation of new venue."
+    },
+    {
+      "id": "published:2026-12-06:operator-holiday:lfm-six:2025-notice",
+      "sourceId": "source:https://www.lfm.org.uk/news/market-opening-times-over-christmas-new-year/",
+      "url": "https://www.lfm.org.uk/news/market-opening-times-over-christmas-new-year/",
+      "publisher": "London Farmers' Markets",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2025-11-25",
+      "outcome": "retrieved-page-text",
+      "locator": "7–23",
+      "facts": "Notice dated 25 November 2025: no markets between Christmas and New Year for the 2025 festive period, with separate final trading dates for lunch markets. Does not announce December 2027 closures."
     }
   ],
   "checks": [
@@ -84,9 +97,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmBalham",
@@ -179,9 +213,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmBlackheath",
@@ -373,9 +428,31 @@
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
         "published:2026-12-05:lfm-six:ealing",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:ealing",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmEaling",
@@ -473,9 +550,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmHighburyFields",
@@ -568,9 +666,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmHighStreetKensington",
@@ -665,9 +784,31 @@
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
         "published:2026-12-05:lfm-six:islington",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:islington",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmIslington",
@@ -765,9 +906,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmMarylebone",
@@ -861,9 +1023,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmNottingHill",
@@ -956,9 +1139,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmParliamentHill",
@@ -1051,9 +1255,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmPimlicoRoad",
@@ -1146,9 +1371,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmQueensPark",
@@ -1241,9 +1487,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmSouthKensington",
@@ -1431,9 +1698,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmTwickenham",
@@ -1526,9 +1814,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 26 December (Sunday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmWalthamstow",
@@ -1621,9 +1930,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmWestHampstead",
@@ -1811,9 +2141,30 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:lfm-six:directory",
-        "published:2026-12-05:lfm-six:news"
+        "published:2026-12-05:lfm-six:news",
+        "published:2026-12-06:operator-holiday:lfm-six:2025-notice"
       ],
-      "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+      "rationale": "Operator's 2025 notice documents historical festive closure policy, and directory states 51 trading weeks. Neither establishes this exact December 2027 date. Only 25 December (Saturday) affects this rule; other two exclusions are redundant. Keep not-established; no December 2027 announcement inferred.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:lfm-six:directory",
+            "published:2026-12-05:lfm-six:news"
+          ],
+          "rationale": "Directory indicates 51 trading weeks, but inspected holiday notices concern other years, not these exact 2027 exclusion dates. Nonmatching weekdays are redundant; active-date exceptions need confirmation or explicit provisional editorial policy."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Shared LFM operator monitoring: recheck 2027 Christmas/New Year trading notice when issued, then reconcile the effective holiday date for this market."
     },
     {
       "productionId": "lfmWimbledon",
