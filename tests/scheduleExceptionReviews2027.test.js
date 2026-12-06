@@ -106,3 +106,10 @@ test.each([["ridleyRoadSundayCollective",["2027-12-26"]],["bethnalGreenMarket",[
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds).toContain(id);
 });
+
+// Month exclusions are supported standing policy; redundant dates do not imply exact-date closures.
+test.each([["hamParadeMarket",1],["kewVillageMarket",1],["royalArsenalProducersMarket",12],["kidbrookeVillageMarket",12]])("%s has a supported month-only exception and no unresolved holiday marker",(id,month)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude).toEqual({months:[month]});
+ expect(calendarData.holidayReviewEventIds).not.toContain(id);
+});
