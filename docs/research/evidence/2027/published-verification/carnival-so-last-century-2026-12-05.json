@@ -1,0 +1,575 @@
+{
+  "schemaVersion": 1,
+  "year": 2027,
+  "purpose": "31 exact unreviewed claims selected from outstanding-claims.csv in main audit artifact 15956853112, after excluding pending batches. Six directly retrieved pages on 5 December 2026. Distinguish Carnival free street days from ticketed Panorama and optional grandstands; So Last Century trader links are not dedicated visitor listings.",
+  "observations": [
+    {
+      "id": "published:2026-12-05:carnival-slc:slc",
+      "sourceId": "source:https://www.solastcenturyfair.co.uk/traders",
+      "url": "https://www.solastcenturyfair.co.uk/traders",
+      "publisher": "So Last Century",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–32,50–87",
+      "facts": "Trader application page specifies 7 March 2027 at Goldsmiths New Cross SE14 6NW; Beckenham Place Park BR3 1SY Mansion markets on 29 March, 3 May, 31 May, 18 July and 30 August; Dulwich Picture Gallery SE21 7AD summer market on 20 June; St Dunstan's College Catford SE6 4TY on 16–17 October. Vintage and antique goods criteria; trader booking not yet open. No visitor hours."
+    },
+    {
+      "id": "published:2026-12-05:carnival-slc:overview",
+      "sourceId": "source:https://nhcarnival.org/carnival-info",
+      "url": "https://nhcarnival.org/carnival-info",
+      "publisher": "Notting Hill Carnival Ltd",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "25–62",
+      "facts": "2027 dates 28–30 August. Saturday steelband competition ticket-only, Sunday family and children's day and Monday adults' day free to all."
+    },
+    {
+      "id": "published:2026-12-05:carnival-slc:sat",
+      "sourceId": "source:https://nhcarnival.org/saturday",
+      "url": "https://nhcarnival.org/saturday",
+      "publisher": "Notting Hill Carnival Ltd",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "27–46",
+      "facts": "Saturday 28 August 2027 UK National Panorama competition, 16:00 to midnight, Emslie Horniman's Pleasance Park W10 3DH, ticket link. Descriptive copy retains a reference to 2026 champions; date heading explicitly 2027."
+    },
+    {
+      "id": "published:2026-12-05:carnival-slc:sun",
+      "sourceId": "source:https://nhcarnival.org/sunday",
+      "url": "https://nhcarnival.org/sunday",
+      "publisher": "Notting Hill Carnival Ltd",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–56",
+      "facts": "Sunday 29 August 2027 children's parade and street activities, several different session times; optional ticketed judging grandstand."
+    },
+    {
+      "id": "published:2026-12-05:carnival-slc:mon",
+      "sourceId": "source:https://nhcarnival.org/monday",
+      "url": "https://nhcarnival.org/monday",
+      "publisher": "Notting Hill Carnival Ltd",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–46",
+      "facts": "Monday 30 August 2027 adult parade and street activities with differing session times; optional ticketed judging grandstand."
+    },
+    {
+      "id": "published:2026-12-05:carnival-slc:visit",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/whats-on/special-events/london-events-calendar",
+      "url": "https://www.visitlondon.com/things-to-do/whats-on/special-events/london-events-calendar",
+      "publisher": "Visit London",
+      "role": "secondary-source",
+      "consultedOn": "2026-12-05",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "291–295",
+      "facts": "Notting Hill Carnival 28–30 August 2027 with street celebrations in west London."
+    }
+  ],
+  "checks": [
+    {
+      "productionId": "slcCatford",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Vintage fair classification matches the organiser's description."
+    },
+    {
+      "productionId": "slcCatford",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "dates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcCatford",
+      "scope": "explicit",
+      "field": "name",
+      "value": "So Last Century Vintage Fair — Catford",
+      "dates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Series name and edition descriptions support normalised display name."
+    },
+    {
+      "productionId": "slcCatford",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "St Dunstan's College, Catford, London SE6 4TY",
+      "dates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcCatford",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "dates": [
+        "2027-10-16",
+        "2027-10-17"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+    },
+    {
+      "productionId": "slcDulwich",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-06-20"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Vintage fair classification matches the organiser's description."
+    },
+    {
+      "productionId": "slcDulwich",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-06-20"
+      ],
+      "dates": [
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcDulwich",
+      "scope": "explicit",
+      "field": "name",
+      "value": "So Last Century Summer Vintage Market — Dulwich",
+      "dates": [
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Series name and edition descriptions support normalised display name."
+    },
+    {
+      "productionId": "slcDulwich",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Dulwich Picture Gallery, London SE21 7AD",
+      "dates": [
+        "2027-06-20"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcDulwich",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "dates": [
+        "2027-06-20"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+    },
+    {
+      "productionId": "slcMansion",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Vintage fair classification matches the organiser's description."
+    },
+    {
+      "productionId": "slcMansion",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "dates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcMansion",
+      "scope": "explicit",
+      "field": "name",
+      "value": "So Last Century Vintage Market at the Mansion",
+      "dates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Series name and edition descriptions support normalised display name."
+    },
+    {
+      "productionId": "slcMansion",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Beckenham Place Park, London BR3 1SY",
+      "dates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcMansion",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "dates": [
+        "2027-03-29",
+        "2027-05-03",
+        "2027-05-31",
+        "2027-07-18",
+        "2027-08-30"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+    },
+    {
+      "productionId": "slcNewCross",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-03-07"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Vintage fair classification matches the organiser's description."
+    },
+    {
+      "productionId": "slcNewCross",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-03-07"
+      ],
+      "dates": [
+        "2027-03-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcNewCross",
+      "scope": "explicit",
+      "field": "name",
+      "value": "So Last Century Vintage Fair — New Cross",
+      "dates": [
+        "2027-03-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Series name and edition descriptions support normalised display name."
+    },
+    {
+      "productionId": "slcNewCross",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "dates": [
+        "2027-03-07"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "slcNewCross",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://www.solastcenturyfair.co.uk/traders",
+      "dates": [
+        "2027-03-07"
+      ],
+      "status": "not-established",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:slc"
+      ],
+      "rationale": "Live official trader-facing page establishes dates and venue but is not a dedicated visitor listing; recheck public event information when published."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "category",
+      "value": "fairs",
+      "dates": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "status": "editorial-classification",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview"
+      ],
+      "rationale": "Editorial festival category based on advertised programme."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "dates",
+      "value": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "dates": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "name",
+      "value": "Notting Hill Carnival",
+      "dates": [
+        "2027-08-28",
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "16:00–midnight (ticketed Panorama)",
+      "dates": [
+        "2027-08-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview",
+        "published:2026-12-05:carnival-slc:sat"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "Family day (free; individual programme times vary)",
+      "dates": [
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview",
+        "published:2026-12-05:carnival-slc:sun"
+      ],
+      "rationale": "Free street day confirmed; optional grandstand tickets separately advertised."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "hours",
+      "value": "Adults' day (free; individual programme times vary)",
+      "dates": [
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:overview",
+        "published:2026-12-05:carnival-slc:mon"
+      ],
+      "rationale": "Free street day confirmed; optional grandstand tickets separately advertised."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Emslie Horniman's Pleasance Park, London W10 3DH",
+      "dates": [
+        "2027-08-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:sat"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "venue",
+      "value": "Notting Hill, London (street celebrations)",
+      "dates": [
+        "2027-08-29",
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:sun",
+        "published:2026-12-05:carnival-slc:mon",
+        "published:2026-12-05:carnival-slc:visit"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://nhcarnival.org/saturday",
+      "dates": [
+        "2027-08-28"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:sat"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://nhcarnival.org/sunday",
+      "dates": [
+        "2027-08-29"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:sun"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    },
+    {
+      "productionId": "nottingHillCarnival",
+      "scope": "explicit",
+      "field": "visitorLink",
+      "value": "https://nhcarnival.org/monday",
+      "dates": [
+        "2027-08-30"
+      ],
+      "status": "supported",
+      "observationIds": [
+        "published:2026-12-05:carnival-slc:mon"
+      ],
+      "rationale": "Retrieved official listing supports the displayed value."
+    }
+  ]
+}
