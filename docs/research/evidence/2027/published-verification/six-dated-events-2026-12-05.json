@@ -119,6 +119,32 @@
       "outcome": "retrieved-page-text",
       "locator": "32–40",
       "facts": "13 February, 13:30–15:30, Feminist Library at Sojourner Truth Community Centre SE15 6JL; exact street address not printed. Link retrieved by following official programme."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:futureIconsSelects:edition",
+      "sourceId": "source:https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "url": "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+      "publisher": "Future Icons",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–23",
+      "facts": "Heading and edition discussion establish new 2027 venue Shoreditch Tab Centre, 3 Godfrey Place, E2; introduction retains erroneous 2026/EC1 wording."
+    },
+    {
+      "id": "published:2026-12-06:brixton-icons:futureIconsSelects:address",
+      "sourceId": "source:https://www.tabcentre.com/contact",
+      "url": "https://www.tabcentre.com/contact",
+      "publisher": "Shoreditch Tab Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "70–74, 94–102",
+      "facts": "Venue explicitly gives Shoreditch Tab Centre, 3 Godfrey Place, London E2 7NT; church has a separate address."
     }
   ],
   "checks": [
@@ -330,11 +356,26 @@
         "2027-05-14",
         "2027-05-15"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-dated:icons"
+        "published:2026-12-05:six-dated:icons",
+        "published:2026-12-06:brixton-icons:futureIconsSelects:edition",
+        "published:2026-12-06:brixton-icons:futureIconsSelects:address"
       ],
-      "rationale": "Venue and street match; complete postcode not printed."
+      "rationale": "Edition-specific organiser heading and address agree with the venue's own complete postcode and street address. Preserve inconsistent introductory year/locality wording; it is outweighed by the explicit 2027 edition section and venue contact details.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Shoreditch Tab Centre, 3 Godfrey Place, London E2 7NT",
+          "observationIds": [
+            "published:2026-12-05:six-dated:icons"
+          ],
+          "rationale": "Venue and street match; complete postcode not printed."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check for organiser venue changes before the May fair."
     },
     {
       "productionId": "futureIconsSelects",
