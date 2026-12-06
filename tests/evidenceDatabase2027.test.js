@@ -116,7 +116,18 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       expect(exclude).toBeDefined();
       return rest;
     });
-    expect(correctedRules.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
+    const scopeCorrected=correctedRules.map(rule=>{
+      if(rule.eventId==="lloydParkMarket"){
+        expect(rule.overrides).toBeUndefined();
+        return {...rule,overrides:{name:"Lloyd Park Market (Sunday: hot food stalls only)"}};
+      }
+      if(rule.eventId==="richmondDuckPondMarket"){
+        expect(rule.days).toEqual({"0":{opens:"10:30",closes:"16:00",approximate:true},"6":{opens:"10:30",closes:"16:00",approximate:true}});
+        return {...rule,days:{"0":{variable:true},"6":{variable:true}}};
+      }
+      return rule;
+    });
+    expect(scopeCorrected.sort(byId)).toEqual([...calendarData.normalSchedules].sort(byId));
     expect(productionIds.size).toBe(328);
     expect([...productionIds].every(id=>Object.hasOwn(eventCatalog,id))).toBe(true);
     expect(db.inventory.counts).toEqual({productionIds:328,explicitOccurrences:622,normalRules:161,candidates:324,complete:287,partial:18,held:19});
