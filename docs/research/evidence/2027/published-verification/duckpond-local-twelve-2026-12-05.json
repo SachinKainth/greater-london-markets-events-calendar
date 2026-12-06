@@ -288,6 +288,32 @@
       "consultedOn": "2026-12-06",
       "timePrecision": "date",
       "outcome": "retrieved-page-text"
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:ruislip-operator",
+      "sourceId": "source:https://duckpondmarket.com/ruislip",
+      "url": "https://duckpondmarket.com/ruislip",
+      "publisher": "Duck Pond Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–96",
+      "facts": "Ordinary first and third Sundays every month; separate Christmas night markets. No January exception stated."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:ruislip-trail",
+      "sourceId": "source:https://artisanfoodtrail.co.uk/events/locations/the-great-barn/",
+      "url": "https://artisanfoodtrail.co.uk/events/locations/the-great-barn/",
+      "publisher": "The Artisan Food Trail",
+      "role": "secondary-trade-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "62–86",
+      "facts": "Third-Sunday list includes 17 January 2027; may be recurrence-generated, not an operator-confirmed booking."
     }
   ],
   "checks": [
@@ -671,9 +697,32 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:duckpond-local-twelve:ruislip"
+        "published:2026-12-05:duckpond-local-twelve:ruislip",
+        "published:2026-12-06:hackney-public-holiday:ruislip-operator",
+        "published:2026-12-06:hackney-public-holiday:ruislip-trail"
       ],
-      "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception."
+      "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception. Secondary January 17 listing is a contrary lead to the current January exclusion; operator repeats monthly pattern but does not confirm dated 2027 editions. Keep unresolved and seek operator's January programme.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ],
+            "months": [
+              1
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:ruislip"
+          ],
+          "rationale": "Operator says first/third Sundays each month but no explicit January 2027 closure or exclusion policy. January suppression needs evidence; general wording does not establish a January exception."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "ruislipDuckPondMarket",

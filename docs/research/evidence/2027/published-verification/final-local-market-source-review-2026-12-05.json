@@ -392,6 +392,19 @@
       "outcome": "retrieved-page-text",
       "locator": "0–29",
       "facts": "Retrieved navigation and contact footer only; no market event details in readable content."
+    },
+    {
+      "id": "published:2026-12-06:hackney-public-holiday:makers-apply",
+      "sourceId": "source:https://localmakers.uk/apply",
+      "url": "https://localmakers.uk/apply",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "No readable lines",
+      "facts": "Alternative trader application returned no readable text; does not verify visitor-facing URL."
     }
   ],
   "checks": [
@@ -640,9 +653,10 @@
         "published:2026-12-06:evening-link-recheck:makers-www",
         "published:2026-12-06:late-material:local-makers",
         "published:2026-12-06:late-material:local-makers-root",
-        "published:2026-12-06:late-material:local-makers-corner"
+        "published:2026-12-06:late-material:local-makers-corner",
+        "published:2026-12-06:hackney-public-holiday:makers-apply"
       ],
-      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion.",
+      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Alternative trader application also returned no readable lines; no visitor link promotion.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -663,6 +677,20 @@
             "published:2026-12-06:evening-link-recheck:makers-www"
           ],
           "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://localmakers.uk/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:makers-live",
+            "published:2026-12-06:evening-link-recheck:makers",
+            "published:2026-12-06:evening-link-recheck:makers-www",
+            "published:2026-12-06:late-material:local-makers",
+            "published:2026-12-06:late-material:local-makers-root",
+            "published:2026-12-06:late-material:local-makers-corner"
+          ],
+          "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion."
         }
       ],
       "reviewedOn": "2026-12-06",

@@ -362,7 +362,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -372,7 +371,26 @@
       "observationIds": [
         "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
       ],
-      "rationale": "Exact 2027 exclusion list is not established."
+      "rationale": "Exact 2027 exclusion list is not established. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:princessMayCarBoot"
+          ],
+          "rationale": "Exact 2027 exclusion list is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "princessMayCarBoot",
@@ -472,9 +490,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -482,7 +498,26 @@
       "observationIds": [
         "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
       ],
-      "rationale": "Exact 2027 exclusion list is not established."
+      "rationale": "Exact 2027 exclusion list is not established. Structural reconciliation against supported ordinary weekdays removes only 2027-01-01, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+          ],
+          "rationale": "Exact 2027 exclusion list is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "stAugustinesCarBoot",
@@ -1082,9 +1117,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -1092,7 +1125,26 @@
       "observationIds": [
         "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
       ],
-      "rationale": "Festive closure notice lacks year; exact exclusion list not established and may omit dates."
+      "rationale": "Festive closure notice lacks year; exact exclusion list not established and may omit dates. Structural reconciliation against supported ordinary weekdays removes only 2027-12-25, 2027-12-26; no new closure evidence, retained dates remain unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:lowerMarshMarket"
+          ],
+          "rationale": "Festive closure notice lacks year; exact exclusion list not established and may omit dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review organiser's standing exception policy or 2027 festive announcement."
     },
     {
       "productionId": "lowerMarshMarket",
