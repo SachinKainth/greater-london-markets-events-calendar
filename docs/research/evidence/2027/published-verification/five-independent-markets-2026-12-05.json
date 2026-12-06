@@ -93,6 +93,45 @@
       "outcome": "retrieved-page-text",
       "locator": "23–40,60",
       "facts": "Christmas notice says 2025 but lists weekdays corresponding to December 2024 and January 2025. Indicates historical Christmas Day, Boxing Day, New Year's Day closures, not a reliable exact 2027 announcement."
+    },
+    {
+      "id": "published:2026-12-06:operative-scope:hf-faq",
+      "sourceId": "source:https://www.lbhf.gov.uk/sites/default/files/section_attachments/markets_and_street_trading_faq.pdf#page=2",
+      "url": "https://www.lbhf.gov.uk/sites/default/files/section_attachments/markets_and_street_trading_faq.pdf#page=2",
+      "publisher": "Hammersmith & Fulham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–38, question 7; screenshot attempt blocked",
+      "facts": "Undated FAQ (legacy URLs) says markets are normally closed Sundays and bank holidays except Good Friday. PDF text retrieved; screenshot attempt hit anti-bot screen."
+    },
+    {
+      "id": "published:2026-12-06:operative-scope:hf-conditions",
+      "sourceId": "source:https://www.lbhf.gov.uk/sites/default/files/section_attachments/prescribed_standard_conditions_for_street_trading_licences.pdf#page=16",
+      "url": "https://www.lbhf.gov.uk/sites/default/files/section_attachments/prescribed_standard_conditions_for_street_trading_licences.pdf#page=16",
+      "publisher": "Hammersmith & Fulham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "925–943, appendix 1, page 16; screenshot attempt blocked",
+      "facts": "October 2023 prescribed conditions explicitly permit North End Road Monday–Saturday including bank holidays. PDF text retrieved; screenshot attempt hit anti-bot screen. Permitted trading days do not themselves guarantee opening."
+    },
+    {
+      "id": "published:2026-12-06:operative-scope:hf-2026-adoption",
+      "sourceId": "source:https://democracy.lbhf.gov.uk/ieListDocuments.aspx?CId=114&MId=8059",
+      "url": "https://democracy.lbhf.gov.uk/ieListDocuments.aspx?CId=114&MId=8059",
+      "publisher": "Hammersmith & Fulham Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open returned inaccessible",
+      "facts": "Search lead identifies July 2026 adoption of revised 2026–30 policy; full agenda could not be retrieved; no final policy content inferred."
     }
   ],
   "checks": [
@@ -378,16 +417,36 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:five-independent:northEndRoadMarket"
+        "published:2026-12-05:five-independent:northEndRoadMarket",
+        "published:2026-12-06:operative-scope:hf-faq",
+        "published:2026-12-06:operative-scope:hf-conditions",
+        "published:2026-12-06:operative-scope:hf-2026-adoption"
       ],
-      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+      "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions. Council FAQ and 2023 prescribed conditions conflict over bank-holiday trading; final 2026 policy agenda not directly accessible. Neither proves exact 2027 closures. Structural review against supported ordinary weekdays removes only 2027-12-26, which cannot suppress a rendered normal occurrence. Operative dates remain unconfirmed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:five-independent:northEndRoadMarket"
+          ],
+          "rationale": "Ordinary pattern does not establish exact 2027 holiday exclusions."
+        }
+      ],
+      "reviewedOn": "2026-12-06"
     },
     {
       "productionId": "northEndRoadMarket",

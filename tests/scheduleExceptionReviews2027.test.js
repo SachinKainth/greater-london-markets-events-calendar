@@ -89,3 +89,9 @@ test.each([["berwickStreetMarket",["2027-01-01","2027-12-25"]],["churchStreetMar
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds).toContain(id);
 });
+
+test.each([["lfmBalham",["2027-12-25"]],["lfmEaling",["2027-12-25"]],["lfmNottingHill",["2027-12-25"]],["lfmParliamentHill",["2027-12-25"]],["lfmPimlicoRoad",["2027-12-25"]],["lfmSouthKensington",["2027-12-25"]],["lfmTwickenham",["2027-12-25"]],["lfmWestHampstead",["2027-12-25"]],["lfmWimbledon",["2027-12-25"]],["alexandraPalaceFarmersMarket",["2027-12-26"]],["beckenhamPlaceFarmers",["2027-12-26"]],["brockleyMarket",["2027-12-25"]],["crystalPalaceFoodMarket",["2027-12-25"]],["herneHillMarket",["2027-12-26"]],["hornimanMarket",["2027-12-26"]],["ovalFarmersMarket",["2027-12-25"]],["stepneyCityFarmFarmersMarket",["2027-12-25"]],["telegraphHillMarket",["2027-12-25"]],["northEndRoadMarket",["2027-01-01","2027-12-25"]]])("%s retains only operative unresolved festive dates",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+});
