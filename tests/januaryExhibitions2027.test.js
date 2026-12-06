@@ -23,7 +23,7 @@ const cases = [
     "destinationsTravelShow",
     "2027-01-28",
     "Destinations: The Holiday & Travel Show",
-    "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+    "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
     "10:00–17:30",
     "https://www.destinationsshow.com/london/visiting/plan-visit",
     "fairs"
@@ -32,7 +32,7 @@ const cases = [
     "destinationsTravelShow",
     "2027-01-29",
     "Destinations: The Holiday & Travel Show",
-    "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+    "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
     "10:00–17:30",
     "https://www.destinationsshow.com/london/visiting/plan-visit",
     "fairs"
@@ -41,7 +41,7 @@ const cases = [
     "destinationsTravelShow",
     "2027-01-30",
     "Destinations: The Holiday & Travel Show",
-    "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+    "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
     "10:00–17:30",
     "https://www.destinationsshow.com/london/visiting/plan-visit",
     "fairs"
@@ -50,7 +50,7 @@ const cases = [
     "destinationsTravelShow",
     "2027-01-31",
     "Destinations: The Holiday & Travel Show",
-    "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+    "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
     "10:00–17:30",
     "https://www.destinationsshow.com/london/visiting/plan-visit",
     "fairs"

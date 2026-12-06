@@ -93,6 +93,32 @@
       "outcome": "retrieved-page-text",
       "locator": "Event listing, lines 49–61, 74–92",
       "facts": "Farmers market 7 February 2027 10:00–14:00, free; outside Visitor Centre, Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ. December-specific relocation does not apply."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:destinationsTravelShow:plan",
+      "sourceId": "source:https://www.destinationsshow.com/london/visiting/plan-visit",
+      "url": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "publisher": "Destinations: The Holiday & Travel Show",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "84–92",
+      "facts": "28–31 January 2027, Olympia, Olympia Way, London W14 8UX, Grand Hall designated as entrance."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:destinationsTravelShow:olympia",
+      "sourceId": "source:https://www.olympia.co.uk/events/destinations-the-holiday-travel-show",
+      "url": "https://www.olympia.co.uk/events/destinations-the-holiday-travel-show",
+      "publisher": "Olympia",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "64–90",
+      "facts": "Public event 28–31 January 2027; Grand Hall labelled entrance; organiser Clarion Events."
     }
   ],
   "checks": [
@@ -495,18 +521,33 @@
       "productionId": "destinationsTravelShow",
       "scope": "explicit",
       "field": "venue",
-      "value": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+      "value": "Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)",
       "dates": [
         "2027-01-28",
         "2027-01-29",
         "2027-01-30",
         "2027-01-31"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:jan-one:destinations"
+        "published:2026-12-05:jan-one:destinations",
+        "published:2026-12-06:festive-entrance:destinationsTravelShow:plan",
+        "published:2026-12-06:festive-entrance:destinationsTravelShow:olympia"
       ],
-      "rationale": "Olympia and address are supported; Grand Hall is explicitly the entrance rather than confirmed exhibition hall. Exact displayed venue wording requires qualification or correction."
+      "rationale": "Both organiser and venue label Grand Hall as the visitor entrance rather than establish the show occupies that hall alone. Explicitly qualify the displayed venue as Olympia with Grand Hall entrance.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Grand Hall, Olympia, Olympia Way, London W14 8UX",
+          "observationIds": [
+            "published:2026-12-05:jan-one:destinations"
+          ],
+          "rationale": "Olympia and address are supported; Grand Hall is explicitly the entrance rather than confirmed exhibition hall. Exact displayed venue wording requires qualification or correction."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser entrance instructions before travel."
     },
     {
       "productionId": "destinationsTravelShow",

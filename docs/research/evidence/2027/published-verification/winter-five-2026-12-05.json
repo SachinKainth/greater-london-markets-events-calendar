@@ -210,6 +210,84 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct URL retrieval attempt",
       "facts": "Non-www visitor page not accessible through retrieval tool."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:kingstonChristmasMarket:wire",
+      "sourceId": "source:https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "url": "https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "publisher": "Kingston Wire",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "32–39,49–75,109–114",
+      "facts": "Report updated 3 December 2026 explicitly attributes gift-stall schedule to market: Sun–Wed 10:00–18:00, Thu–Sat 10:00–20:00; food/bar later. No live stage on 1 January. Direct organiser response dated 20 November; separate home/visit/stage sources cited."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:kingstonChristmasMarket:nub",
+      "sourceId": "source:https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654",
+      "url": "https://kingston.nub.news/news/local-news/kingston-christmas-market-returns-with-live-music-and-food-stalls-despite-fire-concerns-314654",
+      "publisher": "Kingston Nub News",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-13",
+      "outcome": "retrieved-page-text",
+      "locator": "91–126",
+      "facts": "13 November 2026 report from launch: daily except Christmas Day through 3 January 2027; stalls close 18:00 Sun–Wed, 20:00 Thu–Sat, food/entertainment later."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:skate",
+      "sourceId": "source:https://skateleicestersquare.co.uk/",
+      "url": "https://skateleicestersquare.co.uk/",
+      "publisher": "Underbelly / Skate Leicester Square",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "24–50",
+      "facts": "Season 31 October 2026–3 January 2027; describes accompanying Christmas market stalls alongside rink."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:visitlondon",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london",
+      "url": "https://www.visitlondon.com/things-to-do/whats-on/christmas/best-christmas-markets-in-london",
+      "publisher": "Visit London",
+      "role": "secondary-official-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "109–115,138–151",
+      "facts": "Lists Leicester Square Christmas Market, explicitly 31 October 2026–3 January 2027, with traditional market stalls and separate skating."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:westminster",
+      "sourceId": "source:https://westminsterpost.co.uk/leicester-square-christmas-market/",
+      "url": "https://westminsterpost.co.uk/leicester-square-christmas-market/",
+      "publisher": "Westminster Post",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-09-25",
+      "outcome": "retrieved-page-text",
+      "locator": "19–38,53–66",
+      "facts": "Updated 13 November 2026. Explicitly states both Christmas market and rink open daily until 3 January 2027 except Christmas Day; 1 January has modified rink hours. No claim made about market-specific hours."
+    },
+    {
+      "id": "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:londonist",
+      "sourceId": "source:https://londonist.com/london/christmas-in-london/christmas-markets-festive-fairs-shopping-london",
+      "url": "https://londonist.com/london/christmas-in-london/christmas-markets-festive-fairs-shopping-london",
+      "publisher": "Londonist",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "47–52",
+      "facts": "Specifies accompanying Christmas market stalls for season 31 October 2026–3 January 2027."
     }
   ],
   "checks": [
@@ -484,23 +562,21 @@
       "productionId": "kingstonChristmasMarket",
       "scope": "explicit",
       "field": "hours",
-      "value": "10:00–18:00",
+      "value": "10:00–18:00 (gift stalls; food and bar hours vary)",
       "dates": [
         "2027-01-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
-        "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed",
         "published:2026-12-06:kingston-recheck:bid-release",
         "published:2026-12-06:kingston-recheck:bid-programme",
         "published:2026-12-06:kingston-recheck:local-report",
-        "published:2026-12-06:kingston-recheck:alternate-root",
-        "published:2026-12-06:kingston-recheck:alternate-plan"
+        "published:2026-12-06:festive-entrance:kingstonChristmasMarket:wire",
+        "published:2026-12-06:festive-entrance:kingstonChristmasMarket:nub"
       ],
-      "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding.",
+      "rationale": "Two contemporaneous local reports corroborate the ordinary stall hours through 3 January, including a report explicitly attributing gift-stall hours to the market. Qualified live value specifies gift-stall hours, not food/bar or stage. Direct organiser retrieval remains unavailable; no independent January-specific exception beyond the reported ordinary schedule is asserted.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -513,33 +589,48 @@
             "published:2026-12-05:winter-five:kingston-plan-failed"
           ],
           "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "10:00–18:00",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed",
+            "published:2026-12-06:kingston-recheck:bid-release",
+            "published:2026-12-06:kingston-recheck:bid-programme",
+            "published:2026-12-06:kingston-recheck:local-report",
+            "published:2026-12-06:kingston-recheck:alternate-root",
+            "published:2026-12-06:kingston-recheck:alternate-plan"
+          ],
+          "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
+      "nextReviewTrigger": "Recheck direct operator visitor timetable for January exceptions before 1 January."
     },
     {
       "productionId": "kingstonChristmasMarket",
       "scope": "explicit",
       "field": "hours",
-      "value": "10:00–20:00",
+      "value": "10:00–20:00 (gift stalls; food and bar hours vary)",
       "dates": [
         "2027-01-01",
         "2027-01-02"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
-        "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed",
         "published:2026-12-06:kingston-recheck:bid-release",
         "published:2026-12-06:kingston-recheck:bid-programme",
         "published:2026-12-06:kingston-recheck:local-report",
-        "published:2026-12-06:kingston-recheck:alternate-root",
-        "published:2026-12-06:kingston-recheck:alternate-plan"
+        "published:2026-12-06:festive-entrance:kingstonChristmasMarket:wire",
+        "published:2026-12-06:festive-entrance:kingstonChristmasMarket:nub"
       ],
-      "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding.",
+      "rationale": "Two contemporaneous local reports corroborate the ordinary stall hours through 3 January, including a report explicitly attributing gift-stall hours to the market. Qualified live value specifies gift-stall hours, not food/bar or stage. Direct organiser retrieval remains unavailable; no independent January-specific exception beyond the reported ordinary schedule is asserted.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -552,10 +643,27 @@
             "published:2026-12-05:winter-five:kingston-plan-failed"
           ],
           "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "10:00–20:00",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed",
+            "published:2026-12-06:kingston-recheck:bid-release",
+            "published:2026-12-06:kingston-recheck:bid-programme",
+            "published:2026-12-06:kingston-recheck:local-report",
+            "published:2026-12-06:kingston-recheck:alternate-root",
+            "published:2026-12-06:kingston-recheck:alternate-plan"
+          ],
+          "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
+      "nextReviewTrigger": "Recheck direct operator visitor timetable for January exceptions before 1 January."
     },
     {
       "productionId": "kingstonChristmasMarket",
@@ -675,11 +783,32 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:winter-five:leicester"
+        "published:2026-12-05:winter-five:leicester",
+        "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:skate",
+        "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:visitlondon",
+        "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:westminster",
+        "published:2026-12-06:festive-entrance:leicesterSquareChristmasMarket:londonist"
       ],
-      "rationale": "Skating season explicitly covers all three dates; accompanying stalls are described but their individual operating dates are not stated separately. Need market-scope confirmation."
+      "rationale": "Operator describes market stalls accompanying the dated rink season, and current official tourism and local press explicitly identify the market dates as well as the rink dates. The three January dates are supported; do not infer stall hours or access conditions from rink tickets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "observationIds": [
+            "published:2026-12-05:winter-five:leicester"
+          ],
+          "rationale": "Skating season explicitly covers all three dates; accompanying stalls are described but their individual operating dates are not stated separately. Need market-scope confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck event page for changes before January dates; keep stall-specific hours unknown."
     },
     {
       "productionId": "leicesterSquareChristmasMarket",
