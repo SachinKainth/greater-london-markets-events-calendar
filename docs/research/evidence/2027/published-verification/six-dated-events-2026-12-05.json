@@ -210,6 +210,45 @@
       "outcome": "retrieved-page-text",
       "locator": "88–92,108–116",
       "facts": "Publicly contributed listing for a separate 2026 event identifies the library in Sojourner Truth Centre, 161 Sumner Road, Peckham SE15 6JL. This corroborates the venue address only, not the 2027 book swap date."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordRussellSquare:diary",
+      "sourceId": "source:https://vip-24.com/events-diary/",
+      "url": "https://vip-24.com/events-diary/",
+      "publisher": "VIP Record Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "59–68,91–96",
+      "facts": "Retrieved full organiser diary: London Russell Square on 14 March and 10 October 2027; October tickets coming soon; diary links venue page."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordRussellSquare:venue",
+      "sourceId": "source:https://vip-24.com/venues/londonrussellsquare/",
+      "url": "https://vip-24.com/venues/londonrussellsquare/",
+      "publisher": "VIP Record Fairs",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "52–66,80–88,110–114",
+      "facts": "Venue page linked from diary specifies Royal National Hotel, 38–51 Bedford Way WC1H 0DG and 10 October 2027 next fair with tickets coming soon."
+    },
+    {
+      "id": "published:2026-12-06:vip-diary:vipRecordRussellSquare:march",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766?aff=ebdssbdestsearch&dsrp_item_id=1994794405766&dsrp_sid=ea1de5cc-fe44-41e2-b6ba-687bdebe7245",
+      "url": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766?aff=ebdssbdestsearch&dsrp_item_id=1994794405766&dsrp_sid=ea1de5cc-fe44-41e2-b6ba-687bdebe7245",
+      "publisher": "VIP Record Fairs Limited via Eventbrite",
+      "role": "primary-organiser-ticketing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "111–136,157–163",
+      "facts": "Organiser-authored 14 March 2027 ticket page confirms record fair at Royal National Hotel, 38–51 Bedford Way WC1H 0DG."
     }
   ],
   "checks": [
@@ -294,12 +333,28 @@
         "2027-03-14",
         "2027-10-10"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:six-dated:russell-march",
-        "published:2026-12-05:six-dated:vip-diary"
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:diary",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:venue",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:march"
       ],
-      "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+      "rationale": "Current organiser diary and linked venue page establish both editions and the venue identity and address; March ticket confirms same venue. October tickets not yet available, but the exact published visitor diary is now directly retrieved. Published descriptive name is accurate.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "VIP Record Fair Russell Square",
+          "observationIds": [
+            "published:2026-12-05:six-dated:russell-march",
+            "published:2026-12-05:six-dated:vip-diary"
+          ],
+          "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check October-specific ticket when released; do not infer October closing hours or prices."
     },
     {
       "productionId": "vipRecordRussellSquare",
@@ -310,12 +365,28 @@
         "2027-03-14",
         "2027-10-10"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:six-dated:russell-march",
-        "published:2026-12-05:six-dated:vip-diary"
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:diary",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:venue",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:march"
       ],
-      "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+      "rationale": "Current organiser diary and linked venue page establish both editions and the venue identity and address; March ticket confirms same venue. October tickets not yet available, but the exact published visitor diary is now directly retrieved. Published descriptive name is accurate.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+          "observationIds": [
+            "published:2026-12-05:six-dated:russell-march",
+            "published:2026-12-05:six-dated:vip-diary"
+          ],
+          "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check October-specific ticket when released; do not infer October closing hours or prices."
     },
     {
       "productionId": "vipRecordRussellSquare",
@@ -329,12 +400,31 @@
         "2027-03-14",
         "2027-10-10"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:six-dated:russell-march",
-        "published:2026-12-05:six-dated:vip-diary"
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:diary",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:venue",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:march"
       ],
-      "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+      "rationale": "Current organiser diary and linked venue page establish both editions and the venue identity and address; March ticket confirms same venue. October tickets not yet available, but the exact published visitor diary is now directly retrieved. Published descriptive name is accurate.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-03-14",
+            "2027-10-10"
+          ],
+          "observationIds": [
+            "published:2026-12-05:six-dated:russell-march",
+            "published:2026-12-05:six-dated:vip-diary"
+          ],
+          "rationale": "March is directly confirmed; October edition only indexed, so the complete two-date claim is not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check October-specific ticket when released; do not infer October closing hours or prices."
     },
     {
       "productionId": "vipRecordRussellSquare",
@@ -387,11 +477,26 @@
       "dates": [
         "2027-10-10"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-dated:vip-diary"
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:diary",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:venue",
+        "published:2026-12-06:vip-diary:vipRecordRussellSquare:march"
       ],
-      "rationale": "Direct retrieval inaccessible."
+      "rationale": "Current organiser diary and linked venue page establish both editions and the venue identity and address; March ticket confirms same venue. October tickets not yet available, but the exact published visitor diary is now directly retrieved. Published descriptive name is accurate.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://vip-24.com/events-diary/",
+          "observationIds": [
+            "published:2026-12-05:six-dated:vip-diary"
+          ],
+          "rationale": "Direct retrieval inaccessible."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check October-specific ticket when released; do not infer October closing hours or prices."
     },
     {
       "productionId": "futureIconsSelects",
