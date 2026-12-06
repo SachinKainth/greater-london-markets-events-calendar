@@ -275,6 +275,19 @@
       "outcome": "retrieved-page-text",
       "locator": "195–214",
       "facts": "Food hygiene record for Lindley Hall lists Old Horticultural Hall, 80 Vincent Square, SW1P 2PE; inspection 20 July 2023. Alternate postcode retained."
+    },
+    {
+      "id": "published:2026-12-06:evening-link-recheck:parade-root",
+      "sourceId": "source:https://londonparade.com/",
+      "url": "https://londonparade.com/",
+      "publisher": "London Parade",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–47,82–92,153–173",
+      "facts": "Retrieved cached public homepage explicitly announces London Parade 2027 on 1 January at 13:00 and links visitor/route and ticket information. Retrieval crawl age shown as six months; current live origin freshness cannot be established."
     }
   ],
   "checks": [
@@ -894,9 +907,10 @@
         "published:2026-12-06:dated-recheck:londonParade:ticketing",
         "published:2026-12-06:dated-recheck:londonParade:tourism",
         "published:2026-12-06:dated-recheck:londonParade:press",
-        "published:2026-12-06:dated-recheck:londonParade:direct"
+        "published:2026-12-06:dated-recheck:londonParade:direct",
+        "published:2026-12-06:evening-link-recheck:parade-root"
       ],
-      "rationale": "Current Visit London guide links organiser homepage, but direct current retrieval fails; retain outstanding exact visitor link despite older retrieved page and recent corroboration of the event itself.",
+      "rationale": "Exact homepage text is retrievable again via a six-month-old index and explicitly identifies 2027, but does not settle current origin accessibility. Preserve the prior current direct failure and do not promote on stale cache alone.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -907,10 +921,24 @@
             "published:2026-12-05:specialist-four:paraderoute"
           ],
           "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://londonparade.com/",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute",
+            "published:2026-12-06:dated-recheck:londonParade:ticketing",
+            "published:2026-12-06:dated-recheck:londonParade:tourism",
+            "published:2026-12-06:dated-recheck:londonParade:press",
+            "published:2026-12-06:dated-recheck:londonParade:direct"
+          ],
+          "rationale": "Current Visit London guide links organiser homepage, but direct current retrieval fails; retain outstanding exact visitor link despite older retrieved page and recent corroboration of the event itself."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
+      "nextReviewTrigger": "Check current organiser route and public visitor access before 1 January."
     },
     {
       "productionId": "saladDaysSampleSale",

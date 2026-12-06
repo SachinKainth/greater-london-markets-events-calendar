@@ -1,7 +1,7 @@
 import { calendarData } from "../js/data/2027/calendar.js";
 import { getEventsForDate } from "../js/core/eventEngine.js";
 const editions = [
-  ["loanhoodBarkingClothesSwap","2027-01-09","LOANHOOD Barking & Dagenham Clothes Swap","11:30–15:30 (drop-off from 11:30; swap from 12:00)","Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB","https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526"],
+  ["loanhoodBarkingClothesSwap","2027-01-09","LOANHOOD Barking & Dagenham Clothes Swap","11:30–15:30 (drop-off from 11:30; swap from 12:00)","Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB","https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbdestsearch"],
   [
     "goEastVintage",
     "2027-01-23",
