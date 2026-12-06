@@ -375,7 +375,7 @@ const editions = [
     "2027-01-01",
     "Kingston Christmas Market",
     "Ancient Market Place, Kingston upon Thames KT1 1JS",
-    "10:00–20:00",
+    "10:00–20:00 (gift stalls; food and bar hours vary)",
     "https://kingstonuponthames.info/christmas",
     "markets"
   ],
@@ -384,7 +384,7 @@ const editions = [
     "2027-01-02",
     "Kingston Christmas Market",
     "Ancient Market Place, Kingston upon Thames KT1 1JS",
-    "10:00–20:00",
+    "10:00–20:00 (gift stalls; food and bar hours vary)",
     "https://kingstonuponthames.info/christmas",
     "markets"
   ],
@@ -393,7 +393,7 @@ const editions = [
     "2027-01-03",
     "Kingston Christmas Market",
     "Ancient Market Place, Kingston upon Thames KT1 1JS",
-    "10:00–18:00",
+    "10:00–18:00 (gift stalls; food and bar hours vary)",
     "https://kingstonuponthames.info/christmas",
     "markets"
   ],
