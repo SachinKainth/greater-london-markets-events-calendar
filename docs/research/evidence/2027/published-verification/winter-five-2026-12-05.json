@@ -145,6 +145,71 @@
       "outcome": "retrieved-page-text",
       "locator": "24–34",
       "facts": "Winter by the River 10 November 2026–3 January 2027. Daily 11:00–22:00 except listed festive exceptions; 3 January 11:00–17:00. Riverside market stalls at London Bridge City."
+    },
+    {
+      "id": "published:2026-12-06:kingston-recheck:bid-release",
+      "sourceId": "source:https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/",
+      "url": "https://www.kingstonfirst.co.uk/christmas-in-kingston-2026-everyones-coming-to-ours/",
+      "publisher": "Kingston First",
+      "role": "primary-programme-partner",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-03",
+      "outcome": "retrieved-page-text",
+      "locator": "20–30",
+      "facts": "Dated 3 November 2026 announcement of 12 November to 3 January festivities; identifies Keston Events as organiser of traditional Christmas Market and separate church extension ending 24 December."
+    },
+    {
+      "id": "published:2026-12-06:kingston-recheck:bid-programme",
+      "sourceId": "source:https://kingstonuponthames.info/Christmas",
+      "url": "https://kingstonuponthames.info/Christmas",
+      "publisher": "Kingston First",
+      "role": "primary-programme-partner",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "130–135,170–174",
+      "facts": "Key dates explicitly state Christmas Market 12 November–3 January and church extension 12 November–24 December, both organised by Keston Events."
+    },
+    {
+      "id": "published:2026-12-06:kingston-recheck:local-report",
+      "sourceId": "source:https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "url": "https://www.kingstonwire.co.uk/kingston-christmas-market/",
+      "publisher": "Kingston Wire",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-09-05",
+      "outcome": "retrieved-page-text",
+      "locator": "22,32–38,49–75,109–114",
+      "facts": "Updated 3 December 2026; reports organiser-supplied information including Ancient Market Place KT1 1JS through Sunday 3 January 2027, gift stalls 10:00–18:00 Sun–Wed and 10:00–20:00 Thu–Sat; food/bar open later, Christmas Eve conflicting close times. No stage on New Year's Day. Sources include market response 20 November and linked market pages."
+    },
+    {
+      "id": "published:2026-12-06:kingston-recheck:alternate-root",
+      "sourceId": "source:https://kingstonchristmasmarket.co.uk/",
+      "url": "https://kingstonchristmasmarket.co.uk/",
+      "publisher": "Kingston Christmas Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct URL retrieval attempt",
+      "facts": "Non-www variant not accessible through retrieval tool."
+    },
+    {
+      "id": "published:2026-12-06:kingston-recheck:alternate-plan",
+      "sourceId": "source:https://kingstonchristmasmarket.co.uk/plan-your-visit/",
+      "url": "https://kingstonchristmasmarket.co.uk/plan-your-visit/",
+      "publisher": "Kingston Christmas Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct URL retrieval attempt",
+      "facts": "Non-www visitor page not accessible through retrieval tool."
     }
   ],
   "checks": [
@@ -385,14 +450,35 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
-        "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed"
+        "published:2026-12-06:kingston-recheck:bid-release",
+        "published:2026-12-06:kingston-recheck:bid-programme",
+        "published:2026-12-06:kingston-recheck:local-report"
       ],
-      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+      "rationale": "Kingston First's dated announcement and public programme provide primary programme-partner corroboration of the Christmas Market and its run to 3 January (church extension ends 24 December). Detailed local reporting, including an organiser response and source links, explicitly confirms Ancient Market Place, postcode and 3 January 2027 end date. The primary programme partner is not the market operator, and direct operator access remains unsuccessful. Taken together the retrieved sources support the specific name, venue and January occurrence set; failed accesses retained in historical review and observations.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-01-01",
+            "2027-01-02",
+            "2027-01-03"
+          ],
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed"
+          ],
+          "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
     },
     {
       "productionId": "kingstonChristmasMarket",
@@ -407,9 +493,30 @@
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
         "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed"
+        "published:2026-12-05:winter-five:kingston-plan-failed",
+        "published:2026-12-06:kingston-recheck:bid-release",
+        "published:2026-12-06:kingston-recheck:bid-programme",
+        "published:2026-12-06:kingston-recheck:local-report",
+        "published:2026-12-06:kingston-recheck:alternate-root",
+        "published:2026-12-06:kingston-recheck:alternate-plan"
       ],
-      "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+      "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "10:00–18:00",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed"
+          ],
+          "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
     },
     {
       "productionId": "kingstonChristmasMarket",
@@ -425,9 +532,30 @@
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
         "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed"
+        "published:2026-12-05:winter-five:kingston-plan-failed",
+        "published:2026-12-06:kingston-recheck:bid-release",
+        "published:2026-12-06:kingston-recheck:bid-programme",
+        "published:2026-12-06:kingston-recheck:local-report",
+        "published:2026-12-06:kingston-recheck:alternate-root",
+        "published:2026-12-06:kingston-recheck:alternate-plan"
       ],
-      "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+      "rationale": "Updated local report specifically attributes these times to gift stalls, with later food/bar hours; the market's own visitor information remains inaccessible on both hostname variants. Neither BID page establishes daily hours or exceptions on 1 January. Exact published hours need a gift-stall qualification and/or stronger operator confirmation; keep outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "10:00–20:00",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed"
+          ],
+          "rationale": "Local press attributes matching hours to gift stalls only, with food/bar hours later; direct organiser retrieval unavailable. Require precise scope and primary confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
     },
     {
       "productionId": "kingstonChristmasMarket",
@@ -439,14 +567,31 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
-        "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed"
+        "published:2026-12-06:kingston-recheck:bid-release",
+        "published:2026-12-06:kingston-recheck:bid-programme",
+        "published:2026-12-06:kingston-recheck:local-report"
       ],
-      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+      "rationale": "Kingston First's dated announcement and public programme provide primary programme-partner corroboration of the Christmas Market and its run to 3 January (church extension ends 24 December). Detailed local reporting, including an organiser response and source links, explicitly confirms Ancient Market Place, postcode and 3 January 2027 end date. The primary programme partner is not the market operator, and direct operator access remains unsuccessful. Taken together the retrieved sources support the specific name, venue and January occurrence set; failed accesses retained in historical review and observations.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Kingston Christmas Market",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed"
+          ],
+          "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
     },
     {
       "productionId": "kingstonChristmasMarket",
@@ -458,14 +603,31 @@
         "2027-01-02",
         "2027-01-03"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:winter-five:kingston-bid",
         "published:2026-12-05:winter-five:kingston-press",
-        "published:2026-12-05:winter-five:kingston-failed",
-        "published:2026-12-05:winter-five:kingston-plan-failed"
+        "published:2026-12-06:kingston-recheck:bid-release",
+        "published:2026-12-06:kingston-recheck:bid-programme",
+        "published:2026-12-06:kingston-recheck:local-report"
       ],
-      "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+      "rationale": "Kingston First's dated announcement and public programme provide primary programme-partner corroboration of the Christmas Market and its run to 3 January (church extension ends 24 December). Detailed local reporting, including an organiser response and source links, explicitly confirms Ancient Market Place, postcode and 3 January 2027 end date. The primary programme partner is not the market operator, and direct operator access remains unsuccessful. Taken together the retrieved sources support the specific name, venue and January occurrence set; failed accesses retained in historical review and observations.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Ancient Market Place, Kingston upon Thames KT1 1JS",
+          "observationIds": [
+            "published:2026-12-05:winter-five:kingston-bid",
+            "published:2026-12-05:winter-five:kingston-press",
+            "published:2026-12-05:winter-five:kingston-failed",
+            "published:2026-12-05:winter-five:kingston-plan-failed"
+          ],
+          "rationale": "Recent local press supports the value but direct organiser page retrieval failed; retain pending primary confirmation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's direct visitor page and any January-specific changes before 1 January 2027."
     },
     {
       "productionId": "kingstonChristmasMarket",
