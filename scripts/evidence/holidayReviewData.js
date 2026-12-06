@@ -1,3 +1,4 @@
+import process from "node:process";
 // Derive the browser's review-only index from exact current claim dispositions.
 // No source facts or calendar rules are duplicated in this generated module.
 import {publishedClaimInventory,readPublishedChecks,auditPublishedClaims} from "./publishedClaimAudit.js";
