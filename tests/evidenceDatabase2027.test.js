@@ -118,6 +118,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return rest;
     });
     const scopeCorrected=correctedRules.map(rule=>{
+      if(rule.eventId==="southHarrowIndoorMarket"){
+        expect(rule.overrides).toBeUndefined();
+        return {...rule,overrides:{location:"Northolt Road, South Harrow, London (check entrance postcode)",link:"https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"}};
+      }
       if(rule.eventId==="carBoot"){
         expect(rule.from).toBe("2027-05-01");
         return {...rule,from:"2027-02-07"};

@@ -640,3 +640,8 @@ test("market scope and seasonal hours are visible without changing recurrence",(
  const invalid={...calendarData,normalSchedules:[{...rule,days:{"6":{variable:true,opens:"10:30",closes:"16:00"}}}]};
  expect(()=>getNormalScheduleEvents(new Date(2027,1,6,12),invalid)).toThrow("Invalid normal schedule hours");
 });
+
+test("South Harrow market visitor information avoids disputed entrance postcode",()=>{
+ const e=getNormalScheduleEvents(new Date(2027,1,6,12),calendarData).find(x=>x.name==="South Harrow Indoor Market");
+ expect(e).toMatchObject({location:"Northolt Road, South Harrow, London (check entrance postcode)",link:"https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market",scheduleStatus:"normal"});
+});
