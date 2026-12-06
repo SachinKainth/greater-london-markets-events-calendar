@@ -67,6 +67,45 @@
       "outcome": "retrieved-page-text",
       "locator": "2027 England/Wales table, lines 69–79, substitute rule line 102; index crawled today.",
       "facts": "2027 bank holidays: Jan 1, Mar 26, Mar 29, May 3, May 31, Aug 30, Dec 27 and Dec 28. Christmas Day and Boxing Day fall Sat/Sun; statutory substitute dates Monday/Tuesday."
+    },
+    {
+      "id": "published:2026-12-06:operator-holiday:islington-hackney-eight:ridley",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "38–44",
+      "facts": "Monday–Saturday trading; policy closes public/bank holidays except Good Friday."
+    },
+    {
+      "id": "published:2026-12-06:operator-holiday:islington-hackney-eight:hoxton",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/hoxton-street-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "53–58",
+      "facts": "Saturday trading; policy closes public/bank holidays except Good Friday."
+    },
+    {
+      "id": "published:2026-12-06:operator-holiday:islington-hackney-eight:government",
+      "sourceId": "source:https://www.gov.uk/bank-holidays",
+      "url": "https://www.gov.uk/bank-holidays",
+      "publisher": "GOV.UK",
+      "role": "primary-government",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–79, 102",
+      "facts": "England/Wales statutory 2027 holidays: 1 January, 26/29 March, 3/31 May, 30 August, 27/28 December. Christmas and Boxing Day substitute dates are Monday and Tuesday."
     }
   ],
   "checks": [
@@ -1029,9 +1068,37 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
-        "published:2026-12-05:hackney-eight:holidays"
+        "published:2026-12-05:hackney-eight:holidays",
+        "published:2026-12-06:operator-holiday:islington-hackney-eight:hoxton",
+        "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
       ],
-      "rationale": "Council closes public/bank holidays except Good Friday. All 2027 statutory bank holidays fall outside Saturday rule. Dec 25 is Saturday but actual-day closure not expressly confirmed (substitute holiday Dec 27); all other exclusions redundant for this rule. Retain exact full list as outstanding."
+      "rationale": "All listed dates other than Saturday 25 December are redundant for the Saturday rule. Council general holiday policy and government substitute-day table do not expressly settle actual Christmas Day 2027 trading. Keep outstanding rather than assume closure.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-29",
+              "2027-05-03",
+              "2027-05-31",
+              "2027-08-30",
+              "2027-12-25",
+              "2027-12-26",
+              "2027-12-27",
+              "2027-12-28"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:hackney-eight:hoxtonStreetMarket",
+            "published:2026-12-05:hackney-eight:holidays"
+          ],
+          "rationale": "Council closes public/bank holidays except Good Friday. All 2027 statutory bank holidays fall outside Saturday rule. Dec 25 is Saturday but actual-day closure not expressly confirmed (substitute holiday Dec 27); all other exclusions redundant for this rule. Retain exact full list as outstanding."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Ask or recheck Hackney Markets Service's 2027 Christmas trading announcement for actual-day closure as distinct from substitute days."
     },
     {
       "productionId": "hoxtonStreetMarket",
@@ -1130,9 +1197,37 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:hackney-eight:ridleyRoadMarket",
-        "published:2026-12-05:hackney-eight:holidays"
+        "published:2026-12-05:hackney-eight:holidays",
+        "published:2026-12-06:operator-holiday:islington-hackney-eight:ridley",
+        "published:2026-12-06:operator-holiday:islington-hackney-eight:government"
       ],
-      "rationale": "Council closes public/bank holidays except Good Friday; GOV.UK confirms Jan 1, Mar 29, May 3/31, Aug 30, Dec 27/28. Good Friday remains open. Exact Dec 25/26 calendar-day closures not expressly confirmed; Dec 26 is outside normal rule. Retain exact full exclusion list as outstanding."
+      "rationale": "Seven effective exclusions (1 January, 29 March, 3/31 May, 30 August, 27/28 December) are supported by council standing bank-holiday policy and government calendar. 25 December actual-day closure not expressly established; 26 December is redundant (Sunday). Good Friday is expressly excepted. Full exact exclusion list still not established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-03-29",
+              "2027-05-03",
+              "2027-05-31",
+              "2027-08-30",
+              "2027-12-25",
+              "2027-12-26",
+              "2027-12-27",
+              "2027-12-28"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:hackney-eight:ridleyRoadMarket",
+            "published:2026-12-05:hackney-eight:holidays"
+          ],
+          "rationale": "Council closes public/bank holidays except Good Friday; GOV.UK confirms Jan 1, Mar 29, May 3/31, Aug 30, Dec 27/28. Good Friday remains open. Exact Dec 25/26 calendar-day closures not expressly confirmed; Dec 26 is outside normal rule. Retain exact full exclusion list as outstanding."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Ask or recheck Hackney Markets Service's 2027 Christmas trading announcement for actual-day closure as distinct from substitute days."
     },
     {
       "productionId": "ridleyRoadMarket",
