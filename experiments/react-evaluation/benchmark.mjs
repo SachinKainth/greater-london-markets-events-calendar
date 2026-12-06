@@ -7,6 +7,7 @@ import {fileURLToPath} from "node:url";
 import {gzipSync} from "node:zlib";
 import assert from "node:assert/strict";
 import process from "node:process";
+import {Buffer} from "node:buffer";
 const here=fileURLToPath(new URL(".",import.meta.url)),repo=resolve(here,"../.."),out=join(here,"evidence");
 await mkdir(out,{recursive:true});
 const mime={".html":"text/html",".js":"text/javascript",".css":"text/css",".png":"image/png"};
