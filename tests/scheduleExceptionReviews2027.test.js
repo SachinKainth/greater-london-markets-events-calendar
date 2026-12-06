@@ -95,3 +95,14 @@ test.each([["lfmBalham",["2027-12-25"]],["lfmEaling",["2027-12-25"]],["lfmNottin
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds).toContain(id);
 });
+
+test("Chiswick Food Market standing Easter and Christmas Sunday exclusions are supported",()=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="foodMarket");
+ expect(rule.exclude.dates).toEqual(["2027-03-28","2027-12-26"]);
+ expect(calendarData.holidayReviewEventIds).not.toContain("foodMarket");
+});
+test.each([["ridleyRoadSundayCollective",["2027-12-26"]],["bethnalGreenMarket",["2027-01-01","2027-12-25"]],["brickLaneStreetMarket",["2027-12-26"]],["chrispStreetMarket",["2027-01-01","2027-12-25"]],["columbiaRoadFlowerMarket",["2027-12-26"]],["petticoatLaneMarket",["2027-12-26"]],["petticoatLaneStreetFood",["2027-01-01"]],["romanRoadMarket",["2027-12-25"]],["romanRoadSquareMarket",["2027-01-01","2027-12-25"]],["watneyMarket",["2027-01-01","2027-12-25"]],["whitechapelMarket",["2027-01-01","2027-12-25"]],["earlhamStreetMarket",["2027-01-01","2027-12-25"]],["goodgePlaceMarket",["2027-01-01"]],["leatherLaneMarket",["2027-01-01"]],["plenderStreetMarket",["2027-01-01","2027-12-25"]],["swissCottageMarket",["2027-01-01","2027-12-25"]],["walthamstowMarket",["2027-01-01","2027-12-25"]],["walthamstowSaturdaySocial",["2027-12-25"]],["walthamstowSundaySocialMarket",["2027-12-26"]],["alfiesAntiques",["2027-01-01","2027-12-25"]],["kellandRoadMarket",["2027-01-01","2027-12-25"]],["woodgrangeMarket",["2027-12-25"]],["theGroveMarket",["2027-01-01","2027-12-25"]]])("%s retains operative unresolved holiday dates",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+});
