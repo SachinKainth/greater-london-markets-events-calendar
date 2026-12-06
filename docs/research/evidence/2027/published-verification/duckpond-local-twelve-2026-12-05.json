@@ -106,6 +106,71 @@
       "outcome": "retrieved-page-text",
       "locator": "17–26,42",
       "facts": "Local BID states Saturday food market, 10:00–16:00; links market's homepage which advertises 15:00 close."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:vennStreetMarket:operator",
+      "sourceId": "source:https://www.vennstreetmarket.co.uk/",
+      "url": "https://www.vennstreetmarket.co.uk/",
+      "publisher": "Venn Street Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–10",
+      "facts": "Market homepage advertises 10:00–15:00 at Clapham Common SW4."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:vennStreetMarket:bid",
+      "sourceId": "source:https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "url": "https://www.thisisclapham.co.uk/visit/venn-street-market/",
+      "publisher": "This is Clapham BID",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "21–26",
+      "facts": "BID describes Saturday market 10:00–16:00; links operator."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:vennStreetMarket:directory",
+      "sourceId": "source:https://thatsup.co.uk/london/market/venn-street-market",
+      "url": "https://thatsup.co.uk/london/market/venn-street-market",
+      "publisher": "Thatsup",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "159–174",
+      "facts": "Saturday hours 10:00–15:00; links operator. Directory's information origin is not established."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:richmondDuckPondMarket:operator",
+      "sourceId": "source:https://duckpondmarket.com/richmond",
+      "url": "https://duckpondmarket.com/richmond",
+      "publisher": "Duck Pond Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "89–155, 157–194",
+      "facts": "Weekend pattern; December 2026 Saturday and Sunday listed at 10:30–16:00; no 2027 event hours on inspected page."
+    },
+    {
+      "id": "published:2026-12-06:second-dispute:richmondDuckPondMarket:tourism",
+      "sourceId": "source:https://www.visitrichmond.co.uk/events/duck-pond-market-p1598451",
+      "url": "https://www.visitrichmond.co.uk/events/duck-pond-market-p1598451",
+      "publisher": "VisitRichmond",
+      "role": "secondary-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "214–226",
+      "facts": "2026 opening table gives Saturday 11:00–16:00 and Sunday 10:30–16:00; separate seasonal note gives summer 11:00–16:30 and winter 10:30–16:00."
     }
   ],
   "checks": [
@@ -322,9 +387,25 @@
       "status": "disputed",
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:richmond",
-        "published:2026-12-05:duckpond-local-twelve:aft"
+        "published:2026-12-05:duckpond-local-twelve:aft",
+        "published:2026-12-06:second-dispute:richmondDuckPondMarket:operator",
+        "published:2026-12-06:second-dispute:richmondDuckPondMarket:tourism"
       ],
-      "rationale": "Operator December 2026 editions give 10:30–16:00 for both days; third-party January 2027 listings give 11:00 Saturday and 10:30 Sunday. Approximate published time retained pending 2027 operator-specific hours."
+      "rationale": "Operator December 2026 editions show 10:30–16:00 on both weekend days, but VisitRichmond's 2026 timetable says Saturday 11:00 and Sunday 10:30, and its seasonal note separately says summer 11:00–16:30/winter 10:30–16:00. Earlier Artisan Food Trail 2027 Saturday listings also differ. Approximate published annual hours are not sufficiently supported for all seasons; retain dispute until operator releases 2027 hours.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "10:30–16:00 (approximate)",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:richmond",
+            "published:2026-12-05:duckpond-local-twelve:aft"
+          ],
+          "rationale": "Operator December 2026 editions give 10:30–16:00 for both days; third-party January 2027 listings give 11:00 Saturday and 10:30 Sunday. Approximate published time retained pending 2027 operator-specific hours."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check operator's 2027 listings and seasonal schedule before January and summer changes."
     },
     {
       "productionId": "richmondDuckPondMarket",
@@ -521,12 +602,29 @@
       "field": "hours",
       "value": "10:00–15:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:duckpond-local-twelve:venn",
-        "published:2026-12-05:duckpond-local-twelve:bid"
+        "published:2026-12-05:duckpond-local-twelve:bid",
+        "published:2026-12-06:second-dispute:vennStreetMarket:operator",
+        "published:2026-12-06:second-dispute:vennStreetMarket:bid",
+        "published:2026-12-06:second-dispute:vennStreetMarket:directory"
       ],
-      "rationale": "Direct market homepage gives 10:00–15:00, local BID 10:00–16:00. Prefer direct operator provisionally, but preserve conflicting close."
+      "rationale": "The current market operator homepage explicitly states 10:00–15:00, corroborated by Thatsup's Saturday listing. The BID gives a later close, but the direct operator is the stronger authority for its own trading hours. Retain the BID conflict and treat the time as a standing pattern, not confirmation of specific 2027 dates.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": "10:00–15:00",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:venn",
+            "published:2026-12-05:duckpond-local-twelve:bid"
+          ],
+          "rationale": "Direct market homepage gives 10:00–15:00, local BID 10:00–16:00. Prefer direct operator provisionally, but preserve conflicting close."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator hours before 2027 trading and ask operator if the BID discrepancy persists."
     },
     {
       "productionId": "vennStreetMarket",
