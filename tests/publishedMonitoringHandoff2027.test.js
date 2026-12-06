@@ -1,0 +1,40 @@
+/** @jest-environment node */
+import {publishedClaimInventory,readPublishedChecks,auditPublishedClaims,holidayExclusionImpact} from "../scripts/evidence/publishedClaimAudit.js";
+import {publishedMonitoringHandoff} from "../scripts/evidence/publishedMonitoringHandoff.js";
+const inventory=publishedClaimInventory(),batches=readPublishedChecks(process.cwd()),report=auditPublishedClaims(inventory,batches);
+const handoff=publishedMonitoringHandoff(inventory,report,batches);
+test("monitoring handoff covers every outstanding live claim and separately tracks supported review triggers",()=>{
+ expect(handoff.monitoringIssue).toBe(49);
+ expect(handoff.monitoringImplemented).toBe(false);
+ expect(handoff.summary.outstandingClaims).toBe(report.summary.outstanding);
+ expect(handoff.claims.filter(c=>c.outstanding).map(c=>c.claimKey).sort()).toEqual(report.outstanding.map(c=>c.claimKey).sort());
+ expect(handoff.claims.filter(c=>!c.outstanding).length).toBeGreaterThan(0);
+ expect(handoff.claims.filter(c=>!c.outstanding).every(c=>c.nextReviewTrigger)).toBe(true);
+ expect(handoff.claims.every(c=>!report.retiredExclusions.some(r=>r.productionId===c.productionId&&r.field===c.field))).toBe(true);
+});
+test("shared operator URLs are deduplicated and effective closure dates are separate from redundant dates",()=>{
+ const source=handoff.sources.find(s=>s.url==="https://www.lfm.org.uk/markets-home/");
+ expect(source.productionIds.filter(id=>id.startsWith("lfm")).length).toBeGreaterThanOrEqual(16);
+ expect(new Set(handoff.sources.map(s=>s.sourceId)).size).toBe(handoff.sources.length);
+ const impact=new Map(holidayExclusionImpact().map(r=>[r.productionId,r]));
+ for(const c of handoff.claims.filter(c=>c.field==="exclusions")){
+  expect(c.effectiveExcludedDates).toEqual(impact.get(c.productionId).active);
+  expect(c.redundantExcludedDates).toEqual(impact.get(c.productionId).redundant);
+  expect(c.excludedMonths).toEqual(impact.get(c.productionId).months);
+ }
+ const ealing=handoff.claims.find(c=>c.productionId==="lfmEaling"&&c.field==="exclusions");
+ expect(ealing.effectiveExcludedDates).toEqual(["2027-12-25"]);
+ expect(ealing.redundantExcludedDates).toEqual(["2027-01-01","2027-12-26"]);
+ expect(ealing.nextReviewTrigger).toBeTruthy();
+});
+test("historical failed retrievals remain visible without changing support status",()=>{
+ const barking=handoff.claims.find(c=>c.productionId==="barkingMarket"&&c.field==="recurrence");
+ expect(barking.status).toBe("supported");
+ expect(barking.outstanding).toBe(false);
+ const source=handoff.sources.find(s=>s.url==="https://www.lbbd.gov.uk/leisure-parks-history-and-culture/barking-market");
+ expect(source.claimKeys).toContain(barking.claimKey);
+ expect(source.observations.some(o=>o.outcome==="page-inaccessible-via-retrieval-tool")).toBe(true);
+ const noTrigger=handoff.claims.find(c=>c.nextReviewTrigger===null);
+ expect(noTrigger).toBeDefined();
+ expect(handoff.summary.claimsWithoutRecordedTrigger).toBeGreaterThan(0);
+});
