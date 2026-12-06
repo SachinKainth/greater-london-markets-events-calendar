@@ -36,7 +36,19 @@ describe("2027 provenance database frozen inventory and migration",()=>{
     expect(pride).toBeDefined();
     expect(pride.overrides).toBeUndefined();
     const visitorCorrected=correctedDated.map(e=>e===pride?{...e,overrides:{link:"https://prideinlondon.org/"}}:e);
-    expect(visitorCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const festiveCorrected=visitorCorrected.map(e=>{
+      if(e.eventId==="kingstonChristmasMarket"){
+        const expected=e.date==="2027-01-03"?"10:00–18:00":"10:00–20:00";
+        expect(e.overrides.time).toBe(expected);
+        return {...e,overrides:{...e.overrides,time:expected+" (gift stalls; food and bar hours vary)"}};
+      }
+      if(e.eventId==="destinationsTravelShow"){
+        expect(e.overrides.location).toBeUndefined();
+        return {...e,overrides:{...e.overrides,location:"Olympia, Olympia Way, London W14 8UX (Grand Hall entrance)"}};
+      }
+      return e;
+    });
+    expect(festiveCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
