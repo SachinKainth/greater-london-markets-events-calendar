@@ -57,3 +57,10 @@ test.each(["Blackheath","Highbury Fields"])("%s Sunday closure follows operator 
  expect(getScheduleExceptionReviews(date("2027-12-26"),calendarData).some(e=>e.name===name)).toBe(false);
  expect(getEventsForDate(date("2027-12-19"),calendarData).some(e=>e.name===name)).toBe(true);
 });
+
+test.each(["lfmHighStreetKensington","lfmIslington","lfmMarylebone","lfmQueensPark","lfmWalthamstow"])("%s uses the operator's standing Sunday festive exception",id=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(Object.keys(rule.days)).toEqual(["0"]);
+ expect(rule.exclude.dates).toEqual(["2027-12-26"]);
+ expect(calendarData.holidayReviewEventIds).not.toContain(id);
+});
