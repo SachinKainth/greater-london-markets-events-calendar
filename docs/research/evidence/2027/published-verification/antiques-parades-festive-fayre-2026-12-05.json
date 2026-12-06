@@ -171,6 +171,58 @@
       "outcome": "retrieved-page-text",
       "locator": "156–174",
       "facts": "Statutory scheduled monument record 1002009 for palace and gardens lists Greater London Authority as county and Richmond upon Thames London Borough as district. Surrey postal designation does not contradict administrative Greater London."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:wembleyAntiques:home",
+      "sourceId": "source:https://wembleyantiquesmarket.com/",
+      "url": "https://wembleyantiquesmarket.com/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–23",
+      "facts": "Organiser announces Sunday 4 April 2027, trade 08:00 and public 10:00."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:wembleyAntiques:stallholders",
+      "sourceId": "source:https://wembleyantiquesmarket.com/stallholders/",
+      "url": "https://wembleyantiquesmarket.com/stallholders/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "55–77",
+      "facts": "Four stallholder booking products are dated 4 April 2027."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:wembleyAntiques:tickets",
+      "sourceId": "source:https://wembleyantiquesmarket.com/buy-tickets/",
+      "url": "https://wembleyantiquesmarket.com/buy-tickets/",
+      "publisher": "Wembley Park Antiques & Vintage Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–35",
+      "facts": "Public ticket title still gives 4 April 2026; trade ticket title gives 4 April 2027. Public access from 10:00, close 15:00."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:wembleyAntiques:atlas",
+      "sourceId": "source:https://antiques-atlas.com/antique_fair/Wembley_Park_Antiques_Vintage_Market/af3672",
+      "url": "https://antiques-atlas.com/antique_fair/Wembley_Park_Antiques_Vintage_Market/af3672",
+      "publisher": "Antiques Atlas",
+      "role": "secondary-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "22–46",
+      "facts": "Next fair explicitly Sunday 4 April 2027, with public entry from 10:00. Listing links organiser site; origin of date is not independently established."
     }
   ],
   "checks": [
@@ -212,12 +264,29 @@
       "dates": [
         "2027-04-04"
       ],
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:antiques-parades-festive:wembley",
-        "published:2026-12-05:antiques-parades-festive:wembley-tickets"
+        "published:2026-12-05:antiques-parades-festive:wembley-tickets",
+        "published:2026-12-06:dispute-recheck:wembleyAntiques:home",
+        "published:2026-12-06:dispute-recheck:wembleyAntiques:stallholders",
+        "published:2026-12-06:dispute-recheck:wembleyAntiques:tickets",
+        "published:2026-12-06:dispute-recheck:wembleyAntiques:atlas"
       ],
-      "rationale": "Homepage and early-bird product corroborate 2027, but public ticket product title gives 2026. Likely stale label; retain conflicting wording until corrected."
+      "rationale": "The organiser homepage explicitly identifies Sunday 4 April 2027, stallholder bookings for this date are offered in four product types, trade ticket is dated 2027 and Antiques Atlas independently lists the same fair date. Public ticket title still states 2026 (4 April 2026 was Saturday). The single contradictory product title is outweighed for the event date, not evidence of a corrected checkout or validated public ticket purchase. Preserve the conflict.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "observationIds": [
+            "published:2026-12-05:antiques-parades-festive:wembley",
+            "published:2026-12-05:antiques-parades-festive:wembley-tickets"
+          ],
+          "rationale": "Homepage and early-bird product corroborate 2027, but public ticket product title gives 2026. Likely stale label; retain conflicting wording until corrected."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck public ticket product year before event; do not advise purchase through the inconsistent product until corrected."
     },
     {
       "productionId": "wembleyAntiques",

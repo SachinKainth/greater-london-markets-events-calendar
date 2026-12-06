@@ -93,6 +93,58 @@
       "outcome": "retrieved-page-text",
       "locator": "lines 63–96",
       "facts": "Homepage for 4 March 2027 at RHS Lindley Hall gives 10:00–15:30, different from ticket schedule."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:summer-ticket",
+      "sourceId": "source:https://summer.londonanimecon.com/tickets",
+      "url": "https://summer.londonanimecon.com/tickets",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "67–96",
+      "facts": "Summer 27–29 August 2027. Ticket selection gives standard entry 11:30 am and early entry 10 am, Friday 12:30 pm and 11 am respectively. Overview still incorrectly gives 11:30 PM for standard."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:winter-ticket",
+      "sourceId": "source:https://winter.londonanimecon.com/tickets?step=1",
+      "url": "https://winter.londonanimecon.com/tickets?step=1",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–98",
+      "facts": "Winter 19–21 February 2027. Ticket selection gives standard entry 11:30 am and early entry 10 am, Friday 12:30 pm and 11 am respectively. Overview still gives 11:30 PM."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:summer-faq",
+      "sourceId": "source:https://summer.londonanimecon.com/faq",
+      "url": "https://summer.londonanimecon.com/faq",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "369–375, 791–792",
+      "facts": "Admission FAQ says early and standard queues combine after 11:30 am; provisional timetable usually published about two months before event and final timetable two weeks before."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:winter-faq",
+      "sourceId": "source:https://winter.londonanimecon.com/faq",
+      "url": "https://winter.londonanimecon.com/faq",
+      "publisher": "Animeleague",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "371–377",
+      "facts": "Admission FAQ says early and standard queues combine after 11:30 am."
     }
   ],
   "checks": [
@@ -226,12 +278,29 @@
         "2027-08-28",
         "2027-08-29"
       ],
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:anime-motor-schools-art:anime-summer",
-        "published:2026-12-05:anime-motor-schools-art:anime-winter"
+        "published:2026-12-05:anime-motor-schools-art:anime-winter",
+        "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:summer-ticket",
+        "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:winter-ticket",
+        "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:summer-faq",
+        "published:2026-12-06:dispute-recheck:londonAnimeGamingCon:winter-faq"
       ],
-      "rationale": "Detailed ticket descriptions support AM times, but both overview sections explicitly print 11:30PM for standard entry. Likely typo; preserve contradiction and recheck ticket timetable."
+      "rationale": "The edition-specific ticket purchase controls explicitly give 11:30 morning standard and 10:00 early entry, with Friday exceptions that are outside these four Saturday/Sunday dates. Both edition FAQs confirm that queues combine at 11:30 in the morning. The overview PM wording persists, but the operational ticket controls and FAQ are more specific and coherent. Retain the contradictory overview in observations; no Friday dates are certified here.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "observationIds": [
+            "published:2026-12-05:anime-motor-schools-art:anime-summer",
+            "published:2026-12-05:anime-motor-schools-art:anime-winter"
+          ],
+          "rationale": "Detailed ticket descriptions support AM times, but both overview sections explicitly print 11:30PM for standard entry. Likely typo; preserve contradiction and recheck ticket timetable."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck edition-specific timetable when released and the contradictory overview before each edition."
     },
     {
       "productionId": "londonAnimeGamingCon",

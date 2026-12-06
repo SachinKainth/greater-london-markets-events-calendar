@@ -132,6 +132,32 @@
       "outcome": "retrieved-page-text",
       "locator": "175–186,292–303,357–381,435–458,494–511",
       "facts": "Drumsheds Spring Flea 6 June 2027 and Summer Flea 26 September 2027, each 10:00–16:00, 6 Glover Drive N18 3HF. Walthamstow Flea Market 18 July and 3 October 2027, each 11:00–17:00, Big Penny Social, 1 Priestley Way E17 6AL. Lists Unit 8 Copeland Park address and describes vintage/antique market traders."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:independentCeramicsPeckham:calendar",
+      "sourceId": "source:https://independentceramicsmarket.com/",
+      "url": "https://independentceramicsmarket.com/",
+      "publisher": "Independent Ceramics Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "55–124",
+      "facts": "Official dates list gives 11:00–17:00 for 14 February, 11 and 12 September, 4 and 5 December, with links to individual tickets."
+    },
+    {
+      "id": "published:2026-12-06:dispute-recheck:independentCeramicsPeckham:dec4-ticket",
+      "sourceId": "source:https://www.eventbrite.co.uk/e/christmas-independent-ceramics-market-tickets-2003501961299",
+      "url": "https://www.eventbrite.co.uk/e/christmas-independent-ceramics-market-tickets-2003501961299",
+      "publisher": "Hackney Flea Market (organiser-authored Eventbrite listing)",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "123–168",
+      "facts": "4 December 2027 ticket header shows 11:00–13:00, duration two hours; organiser-written overview explicitly states public opening 11:00–17:00. The two claims conflict within the same page."
     }
   ],
   "checks": [
@@ -374,16 +400,35 @@
         "2027-12-04",
         "2027-12-05"
       ],
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:art-ceramics-vegan-flea:ceramics",
         "published:2026-12-05:art-ceramics-vegan-flea:cer-feb",
         "published:2026-12-05:art-ceramics-vegan-flea:cer-sep11",
         "published:2026-12-05:art-ceramics-vegan-flea:cer-sep12",
         "published:2026-12-05:art-ceramics-vegan-flea:cer-dec4",
-        "published:2026-12-05:art-ceramics-vegan-flea:cer-dec5"
+        "published:2026-12-05:art-ceramics-vegan-flea:cer-dec5",
+        "published:2026-12-06:dispute-recheck:independentCeramicsPeckham:calendar",
+        "published:2026-12-06:dispute-recheck:independentCeramicsPeckham:dec4-ticket"
       ],
-      "rationale": "Organiser calendar gives 11:00–17:00 for all five dates, but linked ticket listing for 4 December specifies 11:00–13:00 with two-hour duration. Four other ticket listings agree. Preserve disputed aggregate hours claim pending clarification."
+      "rationale": "The organiser's calendar lists all five published days at 11:00–17:00. Four linked ticket pages previously corroborated the hours; the fifth, 4 December, explicitly states 11:00–17:00 in its organiser-authored event description, agreeing with the official calendar. Its structured header and duration still say 11:00–13:00/two hours. Prefer the explicit public opening statement and calendar for the selected hours, retaining the conflicting ticket metadata; no claim that the listing has been corrected.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "observationIds": [
+            "published:2026-12-05:art-ceramics-vegan-flea:ceramics",
+            "published:2026-12-05:art-ceramics-vegan-flea:cer-feb",
+            "published:2026-12-05:art-ceramics-vegan-flea:cer-sep11",
+            "published:2026-12-05:art-ceramics-vegan-flea:cer-sep12",
+            "published:2026-12-05:art-ceramics-vegan-flea:cer-dec4",
+            "published:2026-12-05:art-ceramics-vegan-flea:cer-dec5"
+          ],
+          "rationale": "Organiser calendar gives 11:00–17:00 for all five dates, but linked ticket listing for 4 December specifies 11:00–13:00 with two-hour duration. Four other ticket listings agree. Preserve disputed aggregate hours claim pending clarification."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck the 4 December Eventbrite header and organiser event calendar before the Christmas edition; seek organiser clarification if still contradictory."
     },
     {
       "productionId": "independentCeramicsPeckham",
