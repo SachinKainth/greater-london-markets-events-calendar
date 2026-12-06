@@ -31,7 +31,7 @@ const expected = {
   "wansteadMarket": 11,
   "ruislipDuckPondMarket": 22,
   "urbanMakersSpitalfields": 52,
-  "greenwichMarket": 356,
+  "greenwichMarket": 358,
   "oldSpitalfieldsDailyMarket": 310,
   "oldSpitalfieldsAntiquesMarket": 52,
   "oldSpitalfieldsVinylMarket": 23,
@@ -162,7 +162,7 @@ const expected = {
   "enfieldMarket": 155,
   "crystalPalaceFoodMarket": 51,
   "beresfordSquareMarket": 362,
-  "camdenMarket": 362
+  "camdenMarket": 364
 };
 const names = {
   maidaHillMarket: "Maida Hill Market",
@@ -608,4 +608,16 @@ describe("normal schedules: validation and independent publication assertions", 
     details.dispatchEvent(new Event("toggle"));
     expect(details.querySelectorAll(".event")).toHaveLength(1);
   });
+});
+
+// #48: operator policy supports the usual holiday pattern, not individual confirmation.
+test.each(["2027-01-01","2027-12-26"])("Camden and Greenwich retain usual opening pattern on %s", key => {
+  const events=getEventsForDate(new Date(key+"T12:00:00"),calendarData);
+  for(const name of ["Camden Market","Greenwich Market"]) expect(events.find(e=>e.name===name)).toMatchObject({scheduleStatus:"normal"});
+});
+test("Camden and Greenwich Christmas closures and Greenwich winter Monday stall closures are retained",()=>{
+  const on=key=>getEventsForDate(new Date(key+"T12:00:00"),calendarData);
+  for(const name of ["Camden Market","Greenwich Market"]) expect(on("2027-12-25").find(e=>e.name===name)).toBeUndefined();
+  for(const key of ["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08"]) expect(on(key).find(e=>e.name==="Greenwich Market")).toBeUndefined();
+  expect(on("2027-02-15").find(e=>e.name==="Greenwich Market")).toMatchObject({scheduleStatus:"normal"});
 });
