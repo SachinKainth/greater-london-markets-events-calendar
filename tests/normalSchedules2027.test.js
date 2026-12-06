@@ -168,7 +168,7 @@ const names = {
   maidaHillMarket: "Maida Hill Market",
   barkingMarket: "Barking Market",
   brixtonVillageMarketRow: "Brixton Village / Market Row",
-  chaltonStreetMarket: "Chalton Street Market",
+  chaltonStreetMarket: "Chalton Street Market (Mon/Tue trial — check council)",
   duckPond: "Duck Pond",
   carBoot: "Car Boot Sale",
   antiques: "Antiques",
@@ -644,4 +644,11 @@ test("market scope and seasonal hours are visible without changing recurrence",(
 test("South Harrow market visitor information avoids disputed entrance postcode",()=>{
  const e=getNormalScheduleEvents(new Date(2027,1,6,12),calendarData).find(x=>x.name==="South Harrow Indoor Market");
  expect(e).toMatchObject({location:"Northolt Road, South Harrow, London (check entrance postcode)",link:"https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market",scheduleStatus:"normal"});
+});
+
+test("Chalton publishes the ordinary Wed–Fri schedule with trial qualification",()=>{
+ const find=d=>getNormalScheduleEvents(d,calendarData).find(e=>e.name.startsWith("Chalton Street Market"));
+ expect(find(new Date(2027,1,3,12))?.name).toBe("Chalton Street Market (Mon/Tue trial — check council)");
+ expect(find(new Date(2027,1,1,12))).toBeUndefined();
+ expect(find(new Date(2027,1,2,12))).toBeUndefined();
 });

@@ -3787,6 +3787,7 @@ export const calendarData = {
   },
   {
     "eventId": "chaltonStreetMarket",
+    "overrides": {"name": "Chalton Street Market (Mon/Tue trial — check council)"},
     "days": {
       "3": {
         "opens": "10:00",
@@ -3920,8 +3921,7 @@ export const calendarData = {
     "exclude": {
       "dates": [
         "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
+        "2027-12-25"
       ]
     }
   },
@@ -4585,8 +4585,7 @@ export const calendarData = {
     "exclude": {
       "dates": [
         "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
+        "2027-12-25"
       ]
     }
   },
@@ -6135,8 +6134,7 @@ export const calendarData = {
     "exclude": {
       "dates": [
         "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
+        "2027-12-25"
       ]
     }
   },
@@ -6166,9 +6164,7 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
+        "2027-01-01"
       ]
     }
   },
@@ -6517,8 +6513,7 @@ export const calendarData = {
     "exclude": {
       "dates": [
         "2027-01-01",
-        "2027-12-25",
-        "2027-12-26"
+        "2027-12-25"
       ]
     }
   },
