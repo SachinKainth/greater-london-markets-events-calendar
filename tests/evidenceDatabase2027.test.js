@@ -70,7 +70,18 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }
       return e;
     });
-    expect(loanhoodLinkCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const visitorAddressCorrected=loanhoodLinkCorrected.map(e=>{
+      if(e.eventId==="londonParade"){
+        expect(e.overrides.link).toBeUndefined();
+        return {...e,overrides:{...e.overrides,link:"https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london"}};
+      }
+      if(e.eventId==="bostonManorFarmers"){
+        expect(e.overrides).toBeUndefined();
+        return {...e,overrides:{location:"Walled Garden, Boston Manor Park, Brentford TW8 9JU (park visitor postcode)"}};
+      }
+      return e;
+    });
+    expect(visitorAddressCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

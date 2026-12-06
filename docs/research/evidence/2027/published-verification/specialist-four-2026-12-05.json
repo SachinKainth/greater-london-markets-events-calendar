@@ -288,6 +288,45 @@
       "outcome": "retrieved-page-text",
       "locator": "37–47,82–92,153–173",
       "facts": "Retrieved cached public homepage explicitly announces London Parade 2027 on 1 January at 13:00 and links visitor/route and ticket information. Retrieval crawl age shown as six months; current live origin freshness cannot be established."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:parade-visit",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london",
+      "url": "https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london",
+      "publisher": "Visit London",
+      "role": "secondary-official-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "100–118,128–164",
+      "facts": "Current visitor guide last checked November 2026 gives 1 January 2027, 13:00–16:30, Piccadilly to Whitehall, free roadside viewing and access advice."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:parade-organiser-press",
+      "sourceId": "source:https://www.globenewswire.com/news-release/2026/11/04/3395024/0/en/london-parade-set-to-roll-in-2027.html",
+      "url": "https://www.globenewswire.com/news-release/2026/11/04/3395024/0/en/london-parade-set-to-roll-in-2027.html",
+      "publisher": "Destination Events Ltd via GlobeNewswire",
+      "role": "primary-organiser-press-release",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-04",
+      "outcome": "retrieved-page-text",
+      "locator": "52–64,75–95",
+      "facts": "Organiser release corroborates New Year's Day 2027 programme, route and 13:00–16:30 envelope, free public viewing and optional ticketed seating."
+    },
+    {
+      "id": "published:2026-12-06:visitor-correction:parade-news-failed",
+      "sourceId": "source:https://londonparade.com/news/london-parade-2027-celebrate-new-years-day-the-london-way/",
+      "url": "https://londonparade.com/news/london-parade-2027-celebrate-new-years-day-the-london-way/",
+      "publisher": "London Parade",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Edition-specific organiser news page unavailable to retrieval tool."
     }
   ],
   "checks": [
@@ -896,21 +935,16 @@
       "productionId": "londonParade",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://londonparade.com/",
+      "value": "https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london",
       "dates": [
         "2027-01-01"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute",
-        "published:2026-12-06:dated-recheck:londonParade:ticketing",
-        "published:2026-12-06:dated-recheck:londonParade:tourism",
-        "published:2026-12-06:dated-recheck:londonParade:press",
-        "published:2026-12-06:dated-recheck:londonParade:direct",
-        "published:2026-12-06:evening-link-recheck:parade-root"
+        "published:2026-12-06:visitor-correction:parade-visit",
+        "published:2026-12-06:visitor-correction:parade-organiser-press"
       ],
-      "rationale": "Exact homepage text is retrievable again via a six-month-old index and explicitly identifies 2027, but does not settle current origin accessibility. Preserve the prior current direct failure and do not promote on stale cache alone.",
+      "rationale": "Replace inaccessible organiser homepage with freshly retrieved official tourism visitor guide containing 2027-specific free public viewing, route and travel information. Organiser's dated release corroborates details; paid seating is optional. Original homepage and failed news link retained in evidence.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -935,10 +969,25 @@
             "published:2026-12-06:dated-recheck:londonParade:direct"
           ],
           "rationale": "Current Visit London guide links organiser homepage, but direct current retrieval fails; retain outstanding exact visitor link despite older retrieved page and recent corroboration of the event itself."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://londonparade.com/",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute",
+            "published:2026-12-06:dated-recheck:londonParade:ticketing",
+            "published:2026-12-06:dated-recheck:londonParade:tourism",
+            "published:2026-12-06:dated-recheck:londonParade:press",
+            "published:2026-12-06:dated-recheck:londonParade:direct",
+            "published:2026-12-06:evening-link-recheck:parade-root"
+          ],
+          "rationale": "Exact homepage text is retrievable again via a six-month-old index and explicitly identifies 2027, but does not settle current origin accessibility. Preserve the prior current direct failure and do not promote on stale cache alone."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check current organiser route and public visitor access before 1 January."
+      "nextReviewTrigger": "Check organiser route/visitor information before 1 January; restore direct organiser link if accessible."
     },
     {
       "productionId": "saladDaysSampleSale",
