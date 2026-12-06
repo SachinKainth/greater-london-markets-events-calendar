@@ -80,6 +80,45 @@
       "outcome": "retrieved-page-text",
       "locator": "12–16,32–39,106–110",
       "facts": "Saturday 10:00–14:30, St Paul's Church N16 7UY. Operator explicitly closes 2 January 2027 and announces reopening 9 January 2027; 26 December closure refers to 2026."
+    },
+    {
+      "id": "published:2026-12-06:stoke-holidays:market",
+      "sourceId": "source:https://growingcommunities.org/market",
+      "url": "https://growingcommunities.org/market",
+      "publisher": "Growing Communities",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–16, 32–39",
+      "facts": "Weekly Saturday market; explicitly closed 26 December 2026 and 2 January 2027; first 2027 market 9 January; explanation is to avoid requiring farmers to harvest on a bank holiday."
+    },
+    {
+      "id": "published:2026-12-06:stoke-holidays:christmas",
+      "sourceId": "source:https://www.gcvegscheme.org/christmas",
+      "url": "https://www.gcvegscheme.org/christmas",
+      "publisher": "Growing Communities",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "10–14, 100–103",
+      "facts": "December 2026 holiday announcement independently repeats farmers market closures 26 December and 2 January, reopening 9 January 2027."
+    },
+    {
+      "id": "published:2026-12-06:stoke-holidays:trader",
+      "sourceId": "source:https://ripplefarmorganics.co.uk/where-to-buy-our-produce",
+      "url": "https://ripplefarmorganics.co.uk/where-to-buy-our-produce",
+      "publisher": "Ripple Farm Organics",
+      "role": "primary-participating-trader",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "43–47",
+      "facts": "Participating farm describes standing Saturday market pattern except Christmas and New Year; no specific December 2027 holiday announcement."
     }
   ],
   "checks": [
@@ -654,17 +693,38 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-02",
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+        "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket",
+        "published:2026-12-06:stoke-holidays:market",
+        "published:2026-12-06:stoke-holidays:christmas",
+        "published:2026-12-06:stoke-holidays:trader"
       ],
-      "rationale": "Published list omits explicit 2 January 2027 closure; correct in separate production reconciliation."
+      "rationale": "Operator explicitly confirms 2 January 2027 closure and 9 January reopening. Remove Friday 1 January and Sunday 26 December because the market ordinarily trades Saturdays only. Participating grower's explicit standing Christmas/New Year exception supports the projected 25 December 2027 closure, not an edition-specific announcement. Distinguish confirmed January closure from projected Christmas policy; recheck Christmas announcement before December.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "disputed",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:six-outer:stokeNewingtonFarmersMarket"
+          ],
+          "rationale": "Published list omits explicit 2 January 2027 closure; correct in separate production reconciliation."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator holiday announcement for December 2027 and January 2028 when published."
     }
   ]
 }

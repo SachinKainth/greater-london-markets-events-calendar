@@ -18,7 +18,7 @@ const expected = {
   "sevenSistersMarket": 360,
   "capitalCarbootSunday": 41,
   "stepneyCityFarmFarmersMarket": 51,
-  "stokeNewingtonFarmersMarket": 51,
+  "stokeNewingtonFarmersMarket": 50,
   "elephantPassageLatinAmericanMarket": 51,
   "southHarrowIndoorMarket": 311,
   "boroughMarket": 310,
@@ -621,4 +621,11 @@ test("Camden and Greenwich Christmas closures and Greenwich winter Monday stall 
   for(const name of ["Camden Market","Greenwich Market"]) expect(on("2027-12-25").find(e=>e.name===name)).toBeUndefined();
   for(const key of ["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08"]) expect(on(key).find(e=>e.name==="Greenwich Market")).toBeUndefined();
   expect(on("2027-02-15").find(e=>e.name==="Greenwich Market")).toMatchObject({scheduleStatus:"normal"});
+});
+
+test("Stoke Newington Farmers Market honours the announced January break",()=>{
+ const find=key=>getEventsForDate(new Date(key+"T12:00:00"),calendarData).find(e=>e.name==="Stoke Newington Farmers' Market");
+ expect(find("2027-01-02")).toBeUndefined();
+ expect(find("2027-01-09")).toMatchObject({time:"10:00–14:30",scheduleStatus:"normal"});
+ expect(find("2027-12-25")).toBeUndefined();
 });
