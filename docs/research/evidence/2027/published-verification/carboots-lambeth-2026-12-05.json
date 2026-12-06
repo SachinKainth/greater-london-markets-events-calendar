@@ -171,6 +171,32 @@
       "outcome": "retrieved-page-text",
       "locator": "147–152",
       "facts": "School reception and postal address on Kilburn Park Road, Kilburn, London NW6 5SN."
+    },
+    {
+      "id": "published:2026-12-06:local-final:crystalPalaceCarBoot:opening",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/",
+      "url": "https://www.crystalpalaceboot.co.uk/",
+      "publisher": "Crystal Palace Boot",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–74",
+      "facts": "Ordinary Wednesday fair runs 07:00–12:00, seller setup begins 07:00."
+    },
+    {
+      "id": "published:2026-12-06:local-final:crystalPalaceCarBoot:buyer",
+      "sourceId": "source:https://www.crystalpalaceboot.co.uk/entry-prices",
+      "url": "https://www.crystalpalaceboot.co.uk/entry-prices",
+      "publisher": "Crystal Palace Boot",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "15–32",
+      "facts": "Wednesday buyer entry: 07:00–07:30 exclusive VIP dealers; first non-VIP buyer early bird 07:30–08:00; further tiers to 11:45. Last admission tariff ends at 11:45."
     }
   ],
   "checks": [
@@ -467,11 +493,26 @@
       "field": "hours",
       "value": "07:30–12:00",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+        "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot",
+        "published:2026-12-06:local-final:crystalPalaceCarBoot:opening",
+        "published:2026-12-06:local-final:crystalPalaceCarBoot:buyer"
       ],
-      "rationale": "General opening includes seller setup at 07:00; 07:30 buyer opening not established by retrieved page."
+      "rationale": "Dedicated buyer tariff establishes 07:30 first non-VIP public admission and home page confirms 12:00 fair closing. Earlier 07:00–07:30 is restricted to VIP dealers, not general visitors; last listed admission is 11:45. Displayed hours are ordinary visitor operating interval, not a promise of entry until closing or a single ticket price.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "07:30–12:00",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:crystalPalaceCarBoot"
+          ],
+          "rationale": "General opening includes seller setup at 07:00; 07:30 buyer opening not established by retrieved page."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck public buyer tiers and final admission; consider explicit access qualifier in future UI."
     },
     {
       "productionId": "capitalCarbootSunday",

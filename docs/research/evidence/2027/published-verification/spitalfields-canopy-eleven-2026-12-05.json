@@ -93,6 +93,45 @@
       "outcome": "retrieval-failed",
       "locator": "Direct retrieval attempt",
       "facts": "WWW version inaccessible via retrieval tool; alternate non-www page succeeded."
+    },
+    {
+      "id": "published:2026-12-06:local-final:urbanMakersSpitalfields:maker",
+      "sourceId": "source:https://urbanmakers.co.uk/info-for-visitors",
+      "url": "https://urbanmakers.co.uk/info-for-visitors",
+      "publisher": "Urban Makers",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "13–29",
+      "facts": "Guest markets every Wednesday and last weekend monthly, dedicated Wednesday section says 11:00–17:00 north side, separately links weekend dates."
+    },
+    {
+      "id": "published:2026-12-06:local-final:urbanMakersSpitalfields:host",
+      "sourceId": "source:https://oldspitalfieldsmarket.com/events/urban-makers-wednesdays",
+      "url": "https://oldspitalfieldsmarket.com/events/urban-makers-wednesdays",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–23,34–36",
+      "facts": "Dedicated Urban Makers Wednesdays event page specifies every Wednesday; lists 10:00–17:00, earlier than maker's own 11:00 opening."
+    },
+    {
+      "id": "published:2026-12-06:local-final:urbanMakersSpitalfields:www-failed",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/events/urban-makers-wednesdays",
+      "url": "https://www.oldspitalfieldsmarket.com/events/urban-makers-wednesdays",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "WWW version inaccessible; non-www version retrieved."
     }
   ],
   "checks": [
@@ -710,9 +749,25 @@
       "status": "supported",
       "observationIds": [
         "published:2026-12-05:spitalfields-canopy-eleven:urban",
-        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+        "published:2026-12-05:spitalfields-canopy-eleven:daily",
+        "published:2026-12-06:local-final:urbanMakersSpitalfields:maker",
+        "published:2026-12-06:local-final:urbanMakersSpitalfields:host"
       ],
-      "rationale": "Operator's ordinary hours match the displayed value."
+      "rationale": "Operator's ordinary hours match the displayed value. Host venue Wednesday listing says 10:00–17:00; prefer maker operator's dedicated visitor section giving 11:00–17:00 for its own stalls. Contradiction retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "supported",
+          "value": "11:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:urban",
+            "published:2026-12-05:spitalfields-canopy-eleven:daily"
+          ],
+          "rationale": "Operator's ordinary hours match the displayed value."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check maker-specific hours vs host listing and separately review last-weekend editions when 2027 dates are available."
     },
     {
       "productionId": "urbanMakersSpitalfields",
@@ -737,12 +792,32 @@
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:spitalfields-canopy-eleven:urban",
-        "published:2026-12-05:spitalfields-canopy-eleven:daily"
+        "published:2026-12-05:spitalfields-canopy-eleven:daily",
+        "published:2026-12-06:local-final:urbanMakersSpitalfields:maker",
+        "published:2026-12-06:local-final:urbanMakersSpitalfields:host"
       ],
-      "rationale": "Wednesday weekly pattern supported, but generic event identity also covers advertised last-weekend markets not included by this rule. Clarify Wednesday-only scope or add separately verified weekend dates."
+      "rationale": "Host venue explicitly publishes a distinct Wednesday event and organiser separates Wednesday visits from weekend dates. Recurrence claim specifies the Wednesday standing rule, not all Urban Makers events or a complete schedule; separate weekend dates need their own evidence and admission. Host's 10:00 start conflicts with maker-specific 11:00; record discrepancy, prefer maker-specific timetable for existing supported hours, review separately.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "weekdays": [
+              3
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:urban",
+            "published:2026-12-05:spitalfields-canopy-eleven:daily"
+          ],
+          "rationale": "Wednesday weekly pattern supported, but generic event identity also covers advertised last-weekend markets not included by this rule. Clarify Wednesday-only scope or add separately verified weekend dates."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check maker-specific hours vs host listing and separately review last-weekend editions when 2027 dates are available."
     },
     {
       "productionId": "urbanMakersSpitalfields",

@@ -158,6 +158,32 @@
       "outcome": "retrieved-page-text",
       "locator": "0–11",
       "facts": "Market is held by Grove Park Farm House; directions give Pavilion, Market Drive, Chiswick W4 2RX."
+    },
+    {
+      "id": "published:2026-12-06:local-final:ridleyRoadSundayCollective:launch",
+      "sourceId": "source:https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "url": "https://news.hackney.gov.uk/news/ridley-road-market-now-opens-on-sundays",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "11–20",
+      "facts": "Sunday Collective operates on existing Ridley Road Market street every Sunday, 10:00–16:00; first Sunday 8 March 2026."
+    },
+    {
+      "id": "published:2026-12-06:local-final:ridleyRoadSundayCollective:location",
+      "sourceId": "source:https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "url": "https://www.hackney.gov.uk/business-and-licensing/markets-and-street-trading/ridley-road-market",
+      "publisher": "Hackney Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–44",
+      "facts": "Market location Ridley Road, London E8 2NP, opposite Dalston Kingsland station. Regular Mon–Sat opening section predates or excludes distinct Sunday offer; do not apply its bank-holiday policy automatically to Sunday Collective."
     }
   ],
   "checks": [
@@ -290,11 +316,26 @@
       "field": "venue",
       "value": "Ridley Road, London E8 2NP",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+        "published:2026-12-05:seven-local:ridleyRoadSundayCollective",
+        "published:2026-12-06:local-final:ridleyRoadSundayCollective:launch",
+        "published:2026-12-06:local-final:ridleyRoadSundayCollective:location"
       ],
-      "rationale": "Exact published venue wording not established by retrieved page."
+      "rationale": "Council's Sunday launch explicitly links Sunday Collective to existing Ridley Road Market; council location section supplies exact street and postcode. Standing pattern only, no claim about individual 2027 holiday openings.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Ridley Road, London E8 2NP",
+          "observationIds": [
+            "published:2026-12-05:seven-local:ridleyRoadSundayCollective"
+          ],
+          "rationale": "Exact published venue wording not established by retrieved page."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck Sunday Collective launch/updates and its specific holiday policy."
     },
     {
       "productionId": "ridleyRoadSundayCollective",
