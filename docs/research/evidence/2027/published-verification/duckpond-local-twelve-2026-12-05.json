@@ -171,6 +171,45 @@
       "outcome": "retrieved-page-text",
       "locator": "214–226",
       "facts": "2026 opening table gives Saturday 11:00–16:00 and Sunday 10:30–16:00; separate seasonal note gives summer 11:00–16:30 and winter 10:30–16:00."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:lloydParkMarket:operator",
+      "sourceId": "source:https://www.thegoodmarketcompany.com/locations",
+      "url": "https://www.thegoodmarketcompany.com/locations",
+      "publisher": "The Good Market Company",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "17–21",
+      "facts": "Names Lloyd Park Market and describes Saturday 10:00–16:00."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:lloydParkMarket:find-us",
+      "sourceId": "source:https://www.lloydparkmarket.com/find-us",
+      "url": "https://www.lloydparkmarket.com/find-us",
+      "publisher": "Lloyd Park Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "2–9",
+      "facts": "Names market and states Saturday hours and location."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:lloydParkMarket:council",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-07-23",
+      "outcome": "retrieved-page-text",
+      "locator": "13–29",
+      "facts": "Page updated 23 July 2026 names market and distinguishes Saturday full produce market from Sunday hot-food-only stalls."
     }
   ],
   "checks": [
@@ -301,9 +340,25 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:duckpond-local-twelve:lloyd"
+        "published:2026-12-05:duckpond-local-twelve:lloyd",
+        "published:2026-12-06:local-recheck:lloydParkMarket:operator",
+        "published:2026-12-06:local-recheck:lloydParkMarket:find-us",
+        "published:2026-12-06:local-recheck:lloydParkMarket:council"
       ],
-      "rationale": "Council calls this Lloyd Park Market but explicitly says Sunday is hot-food-only. The generic title fails to distinguish Sunday from Saturday produce stalls; propose scope qualification."
+      "rationale": "Market identity is corroborated, but council expressly distinguishes Sunday hot-food-only from Saturday produce trading; operator pages advertise Saturdays only. The generic name on both days still needs a visitor-facing scope qualification.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Lloyd Park Market",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:lloyd"
+          ],
+          "rationale": "Council calls this Lloyd Park Market but explicitly says Sunday is hot-food-only. The generic title fails to distinguish Sunday from Saturday produce stalls; propose scope qualification."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Clarify Sunday food-only scope and continued Sunday operation with operator."
     },
     {
       "productionId": "lloydParkMarket",

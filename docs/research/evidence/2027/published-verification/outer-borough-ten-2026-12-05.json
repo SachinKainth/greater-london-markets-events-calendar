@@ -132,6 +132,32 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Initial open returned cookie text; follow-up at opening times and line 224 failed",
       "facts": "Search index snippet identifies South Harrow Market, Northolt Road HA2 0EU, Monday 07:30–19:30 only. Full relevant page section could not be retrieved; no entire week schedule confirmed."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market",
+      "url": "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market",
+      "publisher": "Visit London",
+      "role": "secondary-official-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "72–96",
+      "facts": "Lists South Harrow Market on Northolt Road, HA2 0LY, and links AccessAble. Does not state full indoor label, opening hours or days; postcode differs from current HA2 0EU."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt",
+      "sourceId": "source:https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+      "publisher": "AccessAble",
+      "role": "secondary-accessibility-guide",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Direct page inaccessible; no full page text retrieved."
     }
   ],
   "checks": [
@@ -641,9 +667,24 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "markets",
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "southHarrowIndoorMarket",
@@ -671,9 +712,24 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "07:30–19:30",
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "southHarrowIndoorMarket",
@@ -683,9 +739,24 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "South Harrow Indoor Market",
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "southHarrowIndoorMarket",
@@ -704,9 +775,33 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "weekdays": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "southHarrowIndoorMarket",
@@ -716,9 +811,24 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Northolt Road, South Harrow HA2 0EU",
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "southHarrowIndoorMarket",
@@ -728,9 +838,24 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:outer-borough-ten:harrow-failed"
+        "published:2026-12-05:outer-borough-ten:harrow-failed",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:tourism",
+        "published:2026-12-06:local-recheck:southHarrowIndoorMarket:access-attempt"
       ],
-      "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+      "rationale": "Retrieved official tourism directory confirms a market on Northolt Road but supplies a different postcode and no indoor designation or operating schedule. Exact accessibility page remains inaccessible. Do not infer a complete weekly schedule from snippets.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+          "observationIds": [
+            "published:2026-12-05:outer-borough-ten:harrow-failed"
+          ],
+          "rationale": "Exact source returned cookie text initially and relevant page retrieval failed; search snippet alone is not sufficient for complete verification. Retain outstanding for alternate authoritative evidence."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Find current operator or council confirmation of indoor market's address, days, hours and visitor information."
     },
     {
       "productionId": "surreyStreetMarket",
