@@ -81,7 +81,8 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }
       return e;
     });
-    expect(visitorAddressCorrected.sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const newlyAnnouncedCarBoot=["2027-05-02","2027-06-06","2027-07-04","2027-08-01"].map(date=>({date,eventId:"carBoot"}));
+    expect([...visitorAddressCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
@@ -117,6 +118,10 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return rest;
     });
     const scopeCorrected=correctedRules.map(rule=>{
+      if(rule.eventId==="carBoot"){
+        expect(rule.from).toBe("2027-05-01");
+        return {...rule,from:"2027-02-07"};
+      }
       if(rule.eventId==="lloydParkMarket"){
         expect(rule.overrides).toBeUndefined();
         return {...rule,overrides:{name:"Lloyd Park Market (Sunday: hot food stalls only)"}};

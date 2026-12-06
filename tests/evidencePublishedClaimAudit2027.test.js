@@ -5,7 +5,7 @@ import {getEventsForDate} from "../js/core/eventEngine.js";
 const inventory=publishedClaimInventory(),batches=readPublishedChecks(process.cwd()),report=auditPublishedClaims(inventory,batches);
 test("live rendered values and dates are enumerated, not inferred from the frozen archive",()=>{
  expect(inventory.identities).toBe(328);
- expect(inventory.renderedOccurrences.explicit).toBe(622);
+ expect(inventory.renderedOccurrences.explicit).toBe(626);
  expect(inventory.renderedOccurrences.legacy).toBe(0);
  const all=Array.from({length:365},(_,i)=>new Date(2027,0,i+1,12)).reduce((n,d)=>n+getEventsForDate(d,calendarData).length,0);
  expect(Object.values(inventory.renderedOccurrences).reduce((a,b)=>a+b,0)).toBe(all);
@@ -53,7 +53,7 @@ test("retired exclusion reviews retain original evidence and do not alter the 20
  expect(report.retiredExclusions).toHaveLength(batch.retirements.length);
  expect(report.summary.retiredExclusionClaims).toBe(batch.retirements.length);
  expect(report.retiredExclusions.every(r=>r.verification.status==="not-established"&&r.verification.observationIds.length>0)).toBe(true);
- expect(inventory.renderedOccurrences.normal).toBe(24381);
+ expect(inventory.renderedOccurrences.normal).toBe(24377);
  const impact=holidayExclusionImpact();
  for(const r of report.retiredExclusions){
   expect(impact.some(i=>i.productionId===r.productionId)).toBe(false);
