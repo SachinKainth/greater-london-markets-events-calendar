@@ -158,6 +158,32 @@
       "outcome": "retrieved-page-text",
       "locator": "278–279",
       "facts": "Explicitly lists Myddelton House Gardens Ultimate Snowdrop Sale Saturday 30 January 2027. Also reports times and donation which are not established by the event page; do not promote those fields."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:specialist-three:bdc",
+      "sourceId": "source:https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "url": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
+      "publisher": "Business Design Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "4–40",
+      "facts": "Official venue visitor listing names 19–24 January 2027 with VIP preview on 19 January; public hours 20–24 January; includes direct Book Tickets link and organiser website link."
+    },
+    {
+      "id": "published:2026-12-06:visitor-scope:specialist-three:failed",
+      "sourceId": "source:https://www.londonartfair.co.uk/",
+      "url": "https://www.londonartfair.co.uk/",
+      "publisher": "London Art Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Organiser homepage remains inaccessible in direct retrieval."
     }
   ],
   "checks": [
@@ -287,7 +313,7 @@
       "productionId": "londonArtFair",
       "scope": "explicit",
       "field": "visitorLink",
-      "value": "https://www.londonartfair.co.uk/",
+      "value": "https://www.businessdesigncentre.co.uk/event/london-art-fair-2027/",
       "dates": [
         "2027-01-20",
         "2027-01-21",
@@ -295,12 +321,26 @@
         "2027-01-23",
         "2027-01-24"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:specialist:laf-failed",
-        "published:2026-12-05:specialist:laf-bdc"
+        "published:2026-12-05:specialist:laf-bdc",
+        "published:2026-12-06:visitor-scope:specialist-three:bdc"
       ],
-      "rationale": "Published homepage inaccessible via retrieval tool; venue links it but cannot certify retrieval. Consider tested venue listing as alternative."
+      "rationale": "Use the successfully retrieved edition-specific venue visitor page with public dates, opening times and booking link rather than the inaccessible organiser root. Original link and access failures retained.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.londonartfair.co.uk/",
+          "observationIds": [
+            "published:2026-12-05:specialist:laf-failed",
+            "published:2026-12-05:specialist:laf-bdc"
+          ],
+          "rationale": "Published homepage inaccessible via retrieval tool; venue links it but cannot certify retrieval. Consider tested venue listing as alternative."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser website access and venue ticket link before 20 January."
     },
     {
       "productionId": "megaConLiveLondon",
