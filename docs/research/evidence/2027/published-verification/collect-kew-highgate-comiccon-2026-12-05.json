@@ -106,6 +106,19 @@
       "outcome": "retrieved-page-text",
       "locator": "14–30,36–44",
       "facts": "Secondary event listing gives 26–28 February 2027, Friday 11:00–20:00, Saturday 11:00–18:00, Sunday 11:00–17:00; links to Crafts Council ticket page. Site declares AI-assisted secondary review; independence of hours from original ticket page not established."
+    },
+    {
+      "id": "published:2026-12-06:access-recheck:ticket-attempt",
+      "sourceId": "source:https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "url": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+      "publisher": "Crafts Council",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "access-blocked",
+      "locator": "Direct open failed",
+      "facts": "Search index shows 2027 opening times but full page not accessible via retrieval tool; no new positive evidence from snippet."
     }
   ],
   "checks": [
@@ -820,9 +833,24 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:collect-kew-highgate:collect-ticket",
-        "published:2026-12-05:collect-kew-highgate:collect-secondary"
+        "published:2026-12-05:collect-kew-highgate:collect-secondary",
+        "published:2026-12-06:access-recheck:ticket-attempt"
       ],
-      "rationale": "Secondary listing links to this URL but direct retrieval failed; recheck ticket release."
+      "rationale": "Direct organiser ticket page remains inaccessible despite indexed results. Do not certify visitor link solely from index.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://www.craftscouncil.org.uk/collect-fair/book-tickets",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary"
+          ],
+          "rationale": "Secondary listing links to this URL but direct retrieval failed; recheck ticket release."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck direct ticket page when Collect 2027 tickets launch."
     },
     {
       "productionId": "collectFair",
@@ -835,9 +863,24 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:collect-kew-highgate:collect-ticket",
-        "published:2026-12-05:collect-kew-highgate:collect-secondary"
+        "published:2026-12-05:collect-kew-highgate:collect-secondary",
+        "published:2026-12-06:access-recheck:ticket-attempt"
       ],
-      "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+      "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "11:00–20:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary"
+          ],
+          "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck direct ticket page when Collect 2027 tickets launch."
     },
     {
       "productionId": "collectFair",
@@ -850,9 +893,24 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:collect-kew-highgate:collect-ticket",
-        "published:2026-12-05:collect-kew-highgate:collect-secondary"
+        "published:2026-12-05:collect-kew-highgate:collect-secondary",
+        "published:2026-12-06:access-recheck:ticket-attempt"
       ],
-      "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+      "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "11:00–18:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary"
+          ],
+          "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck direct ticket page when Collect 2027 tickets launch."
     },
     {
       "productionId": "collectFair",
@@ -865,9 +923,24 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:collect-kew-highgate:collect-ticket",
-        "published:2026-12-05:collect-kew-highgate:collect-secondary"
+        "published:2026-12-05:collect-kew-highgate:collect-secondary",
+        "published:2026-12-06:access-recheck:ticket-attempt"
       ],
-      "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+      "rationale": "Direct organiser ticket page still inaccessible. Indexed hours and prior AI-assisted secondary listing are not sufficient to establish independently retrieved daily visitor hours.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "11:00–17:00",
+          "observationIds": [
+            "published:2026-12-05:collect-kew-highgate:collect-ticket",
+            "published:2026-12-05:collect-kew-highgate:collect-secondary"
+          ],
+          "rationale": "Secondary listing matches the claimed time, but independent primary daily timetable could not be retrieved; recheck on ticket release."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck direct ticket page when Collect 2027 tickets launch."
     }
   ]
 }
