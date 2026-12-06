@@ -41,6 +41,19 @@
       "outcome": "retrieved-page-text",
       "locator": "Lines 66–75",
       "facts": "Venue address includes One Western Gateway, Royal Victoria Dock, London E16 1XL."
+    },
+    {
+      "id": "published:2026-12-06:venue-recheck:babyShowLondon:visit",
+      "sourceId": "source:https://www.thebabyshow.co.uk/olympia/visit",
+      "url": "https://www.thebabyshow.co.uk/olympia/visit",
+      "publisher": "The Baby Show",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "11–35",
+      "facts": "Edition-specific visitor information lists 22–24 October 2027, Grand Hall at Olympia, Hammersmith Road, London W14 8UX."
     }
   ],
   "checks": [
@@ -172,11 +185,25 @@
         "2027-10-23",
         "2027-10-24"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:baby-show:olympia"
+        "published:2026-12-05:baby-show:olympia",
+        "published:2026-12-06:venue-recheck:babyShowLondon:visit"
       ],
-      "rationale": "Organiser confirms venue and postcode but does not establish street wording."
+      "rationale": "The organiser's edition-specific visitor information directly establishes the displayed address and dates; the displayed venue is a less specific label for the named hall.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Olympia London, Hammersmith Road, London W14 8UX",
+          "observationIds": [
+            "published:2026-12-05:baby-show:olympia"
+          ],
+          "rationale": "Organiser confirms venue and postcode but does not establish street wording."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser's venue information if exhibition hall or entrance changes."
     },
     {
       "productionId": "babyShowLondon",
