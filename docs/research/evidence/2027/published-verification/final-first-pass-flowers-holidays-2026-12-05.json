@@ -80,6 +80,32 @@
       "outcome": "retrieved-page-text",
       "locator": "69–79",
       "facts": "England and Wales 2027 bank holidays: 1 January, 26 March, 29 March, 3 May, 31 May, 30 August, 27 and 28 December. Government calendar establishes holiday dates, not market closures."
+    },
+    {
+      "id": "published:2026-12-06:final-flowers-holidays:transport",
+      "sourceId": "source:https://chiswickflowermarket.com/transport-links/",
+      "url": "https://chiswickflowermarket.com/transport-links/",
+      "publisher": "Chiswick Flower Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "36–43",
+      "facts": "Organiser visitor directions identify the market at Old Market Place, Chiswick High Road, London W4 2DR."
+    },
+    {
+      "id": "published:2026-12-06:final-flowers-holidays:home-blocked",
+      "sourceId": "source:https://chiswickflowermarket.com/",
+      "url": "https://chiswickflowermarket.com/",
+      "publisher": "Chiswick Flower Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "access-blocked",
+      "locator": "Direct page retrieval, line 0",
+      "facts": "Verification challenge returned instead of homepage text. Alternative organiser directions and calendar pages were readable."
     }
   ],
   "checks": [
@@ -200,9 +226,10 @@
       ],
       "status": "supported",
       "observationIds": [
-        "published:2026-12-05:final-flowers-holidays:flower-home"
+        "published:2026-12-06:final-flowers-holidays:transport",
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
       ],
-      "rationale": "Short display label refers to the identified Chiswick Flower Market."
+      "rationale": "Readable official calendar and visitor directions corroborate the market identity and location; homepage blocked on 6 December recheck."
     },
     {
       "productionId": "flowers",
@@ -224,9 +251,10 @@
       ],
       "status": "supported",
       "observationIds": [
-        "published:2026-12-05:final-flowers-holidays:flower-home"
+        "published:2026-12-06:final-flowers-holidays:transport",
+        "published:2026-12-05:final-flowers-holidays:flower-calendar"
       ],
-      "rationale": "Organiser explicitly identifies Old Market Place."
+      "rationale": "Readable official calendar and visitor directions corroborate the market identity and location; homepage blocked on 6 December recheck."
     },
     {
       "productionId": "flowers",
