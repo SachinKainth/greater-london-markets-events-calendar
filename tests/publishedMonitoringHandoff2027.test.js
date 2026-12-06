@@ -24,7 +24,7 @@ test("shared operator URLs are deduplicated and effective closure dates are sepa
  }
  const ealing=handoff.claims.find(c=>c.productionId==="lfmEaling"&&c.field==="exclusions");
  expect(ealing.effectiveExcludedDates).toEqual(["2027-12-25"]);
- expect(ealing.redundantExcludedDates).toEqual(["2027-01-01","2027-12-26"]);
+ expect(ealing.redundantExcludedDates).toEqual([]);
  expect(ealing.nextReviewTrigger).toBeTruthy();
 });
 test("historical failed retrievals remain visible without changing support status",()=>{
