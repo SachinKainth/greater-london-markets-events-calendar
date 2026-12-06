@@ -125,3 +125,14 @@ test.each([["hoxtonStreetMarket",["2027-12-25"],true],["ridleyRoadMarket",["2027
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds.includes(id)).toBe(!supported);
 });
+
+test.each([["lloydParkMarket",["2027-12-25","2027-12-26"]],["richmondDuckPondMarket",["2027-12-25","2027-12-26"]],["vennStreetMarket",["2027-12-25"]],["victoriaParkMarket",["2027-12-26"]],["broadwayMarket",["2027-12-25","2027-12-26"]],["primroseHillFoodMarket",["2027-12-25"]],["barnesFarmers",["2027-12-25"]],["brookGreenFarmers",["2027-12-25"]],["queensMarket",["2027-01-01","2027-12-25"]],["queensSundayMarket",["2027-12-26"]],["oldSpitalfieldsVinylMarket",["2027-01-01"]]])("%s retains only operative unresolved holiday dates",(id,dates)=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId===id);
+ expect(rule.exclude.dates).toEqual(dates);
+ expect(calendarData.holidayReviewEventIds).toContain(id);
+});
+test("Ruislip keeps the unresolved January hold but removes non-operative exact dates",()=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="ruislipDuckPondMarket");
+ expect(rule.exclude).toEqual({months:[1]});
+ expect(calendarData.holidayReviewEventIds).toContain(rule.eventId);
+});

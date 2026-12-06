@@ -425,7 +425,6 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
           "2027-12-25",
           "2027-12-26"
         ]
@@ -435,7 +434,26 @@
       "observationIds": [
         "published:2026-12-05:borough-broadway-six:broadway"
       ],
-      "rationale": "No year-specific holiday exception in council page; active-date exclusions require independent support."
+      "rationale": "No year-specific holiday exception in council page; active-date exclusions require independent support. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:borough-broadway-six:broadway"
+          ],
+          "rationale": "No year-specific holiday exception in council page; active-date exclusions require independent support."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "broadwayMarket",

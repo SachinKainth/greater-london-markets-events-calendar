@@ -664,9 +664,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-01-01"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -678,7 +676,7 @@
         "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt",
         "published:2026-12-06:policy-sweep:spitalfields"
       ],
-      "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation. Current festive notice could not be opened; search index alone not sufficient.",
+      "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation. Current festive notice could not be opened; search index alone not sufficient. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-12-25, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -713,10 +711,29 @@
             "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt"
           ],
           "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+            "published:2026-12-05:spitalfields-canopy-eleven:daily",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:festive",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt",
+            "published:2026-12-06:policy-sweep:spitalfields"
+          ],
+          "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation. Current festive notice could not be opened; search index alone not sufficient."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "oldSpitalfieldsVinylMarket",

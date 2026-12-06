@@ -179,9 +179,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -189,7 +187,26 @@
       "observationIds": [
         "published:2026-12-05:four-patterns:barnesFarmers"
       ],
-      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:four-patterns:barnesFarmers"
+          ],
+          "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "brookGreenFarmers",
@@ -273,9 +290,7 @@
       "field": "exclusions",
       "value": {
         "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
@@ -283,7 +298,26 @@
       "observationIds": [
         "published:2026-12-05:four-patterns:brookGreenFarmers"
       ],
-      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+      "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately. Structural reconciliation against supported ordinary weekdays/ordinal removes only 2027-01-01, 2027-12-26; these cannot suppress a normal occurrence. Operative exclusion remains unestablished.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:four-patterns:brookGreenFarmers"
+          ],
+          "rationale": "Inspected ordinary schedule does not establish exact 2027 holiday exclusions; nonmatching weekdays should be reviewed separately."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Review authoritative 2027 festive notice or standing exception policy."
     },
     {
       "productionId": "bermondseyAntiqueMarket",
