@@ -106,6 +106,32 @@
       "outcome": "retrieved-page-text",
       "locator": "3–16,25–29,46–54",
       "facts": "Danish Fair 22 May 2027 at Danish Church and gardens, St Katharine's, 4 St Katharines Precinct NW1 4HH; stalls, food, raffle; no general opening hours stated."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:britishArtFair:fair",
+      "sourceId": "source:https://www.britishartfair.co.uk/fair-information",
+      "url": "https://www.britishartfair.co.uk/fair-information",
+      "publisher": "British Art Fair",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "21–30",
+      "facts": "2027 edition 23–26 September at Saatchi Gallery, London SW3 4RY."
+    },
+    {
+      "id": "published:2026-12-06:hours-venue:britishArtFair:venue",
+      "sourceId": "source:https://www.saatchigallery.com/visit",
+      "url": "https://www.saatchigallery.com/visit",
+      "publisher": "Saatchi Gallery",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "37–50",
+      "facts": "Gallery lists its address at Duke of York's HQ, King's Road, London SW3 4RY."
     }
   ],
   "checks": [
@@ -154,11 +180,26 @@
         "2027-09-25",
         "2027-09-26"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:seven-explicit:british"
+        "published:2026-12-05:seven-explicit:british",
+        "published:2026-12-06:hours-venue:britishArtFair:fair",
+        "published:2026-12-06:hours-venue:britishArtFair:venue"
       ],
-      "rationale": "Gallery and postcode confirmed; King's Road appears only in travel directions, not explicit address."
+      "rationale": "Edition-specific organiser information establishes Saatchi Gallery and postcode; the venue's own visitor information confirms the street address. No gallery opening times are attributed to the fair.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Saatchi Gallery, King's Road, London SW3 4RY",
+          "observationIds": [
+            "published:2026-12-05:seven-explicit:british"
+          ],
+          "rationale": "Gallery and postcode confirmed; King's Road appears only in travel directions, not explicit address."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck if the organiser announces a venue change."
     },
     {
       "productionId": "britishArtFair",
