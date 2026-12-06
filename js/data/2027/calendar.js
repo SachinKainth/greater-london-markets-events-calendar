@@ -4816,8 +4816,6 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
         "2027-12-26"
       ]
     }
@@ -4832,8 +4830,6 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
         "2027-12-26"
       ]
     }
@@ -4848,8 +4844,6 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
         "2027-12-26"
       ]
     }
@@ -4912,8 +4906,6 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
         "2027-12-26"
       ]
     }
@@ -4969,8 +4961,6 @@ export const calendarData = {
     },
     "exclude": {
       "dates": [
-        "2027-01-01",
-        "2027-12-25",
         "2027-12-26"
       ]
     }
