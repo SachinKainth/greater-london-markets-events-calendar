@@ -74,3 +74,10 @@ test("cannot retire an operative exclusion or silently discard or duplicate old 
  expect(()=>auditPublishedClaims(inventory,mutate(b=>{b.find(x=>x.retirements?.length).retirements.pop();}))).toThrow("stale");
  expect(()=>auditPublishedClaims(inventory,mutate(b=>{const m=b.find(x=>x.retirements?.length);m.retirements.push(m.retirements[0]);}))).toThrow("Duplicate or live exclusion retirement");
 });
+
+test("published evidence metadata rejects impossible dates, malformed URLs and missing historical references",()=>{
+ const mutate=fn=>{const copy=JSON.parse(JSON.stringify(batches));fn(copy);return copy;};
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{b.flatMap(x=>x.observations)[0].consultedOn="2026-02-30";}))).toThrow("consultation date");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{const o=b.flatMap(x=>x.observations)[0];o.url="https://";o.sourceId="source:"+o.url;}))).toThrow("URL");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{b.flatMap(x=>x.checks).find(c=>c.reviewHistory?.length).reviewHistory[0].observationIds=["missing"]; }))).toThrow("historical review");
+});

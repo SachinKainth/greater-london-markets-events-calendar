@@ -4,6 +4,7 @@ import {formatDate} from "../../js/core/dateUtils.js";
 import {calendarData} from "../../js/data/2027/calendar.js";
 import {readFileSync,readdirSync} from "node:fs";
 import {join} from "node:path";
+import {validatePublishedObservation,validateReviewMetadata} from "../validation/publishedEvidence.js";
 const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==="object"?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
 const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 const key=r=>JSON.stringify(canonical([r.productionId,r.scope,r.field,r.value]));
@@ -93,6 +94,8 @@ export function auditPublishedClaims(inventory,batches){
   if(b.year!==2027||b.schemaVersion!==1)throw Error("Invalid published check schema");
   for(const o of b.observations){
    if(!o.id||observations.has(o.id)||o.sourceId!=="source:"+o.url||!/^https?:\/\//.test(o.url)||!/^\d{4}-\d{2}-\d{2}$/.test(o.consultedOn)||!o.publisher||!o.locator||!o.facts||!o.outcome)throw Error("Invalid published observation "+o.id);
+   const metadataError=validatePublishedObservation(o);
+   if(metadataError)throw Error("Invalid published observation metadata "+o.id+": "+metadataError);
    observations.set(o.id,o);
   }
   for(const c of b.checks){
@@ -111,6 +114,10 @@ export function auditPublishedClaims(inventory,batches){
   }
  }
  if(retired.size!==retirements.size)throw Error("Exclusion retirement without original review");
+ for(const b of batches)for(const c of b.checks){
+  const metadataError=validateReviewMetadata(c,observations);
+  if(metadataError)throw Error("Invalid published review metadata "+c.productionId+": "+metadataError);
+ }
  const rows=inventory.claims.map(r=>({...r,verification:checks.get(r.claimKey)??null,status:checks.get(r.claimKey)?.status??"unreviewed"}));
  const byStatus={},byField={};
  for(const r of rows){byStatus[r.status]=(byStatus[r.status]??0)+1;byField[r.field]??={};byField[r.field][r.status]=(byField[r.field][r.status]??0)+1;}
