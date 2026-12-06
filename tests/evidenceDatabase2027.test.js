@@ -198,6 +198,7 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       greenwichMarket:{before:["2027-01-01","2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25","2027-12-26"],after:["2027-01-04","2027-01-11","2027-01-18","2027-01-25","2027-02-01","2027-02-08","2027-12-25"]}
     };
     const monthOnlyCorrections={
+      wansteadMarket:9,
       ruislipDuckPondMarket:1,
       hamParadeMarket:1,
       kewVillageMarket:1,

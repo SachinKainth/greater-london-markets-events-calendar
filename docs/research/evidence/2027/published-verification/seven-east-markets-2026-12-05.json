@@ -93,6 +93,45 @@
       "outcome": "retrieved-page-text",
       "locator": "6–12",
       "facts": "Wanstead High Street E11 2AE, first Sunday monthly 10:00–16:00; no September exception stated."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:redbridge",
+      "sourceId": "source:https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences/",
+      "url": "https://www.redbridge.gov.uk/business/licences-and-permits/street-trading-licences/",
+      "publisher": "Redbridge Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "163–166",
+      "facts": "Wanstead first Sunday, South Woodford third Sunday, operator Ace Events. September market moved to 13 September to align with festival, matching 2026 calendar; extra third Saturday December. No 2027 specific festival date."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:wanstead-guide",
+      "sourceId": "source:https://madeinwanstead.com/posts/wanstead-market",
+      "url": "https://madeinwanstead.com/posts/wanstead-market",
+      "publisher": "Made in Wanstead",
+      "role": "secondary-local-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "69–91",
+      "facts": "Guide explicitly says 2027 dates computed from recurrence, not organiser confirmed. Describes September 2026 festival-related change; no dated 2027 announcement. Guide also incorrectly labels 4 April 2027 Easter Sunday, so do not rely on its holiday computations."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:ace",
+      "sourceId": "source:https://www.aceeventsltd.co.uk/our-markets",
+      "url": "https://www.aceeventsltd.co.uk/our-markets",
+      "publisher": "Ace Events",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "6–21",
+      "facts": "Wanstead first Sunday monthly 10:00–16:00, South Woodford third Sunday; no 2027 dated exception in ordinary rule."
     }
   ],
   "checks": [
@@ -795,11 +834,6 @@
       "scope": "normal",
       "field": "exclusions",
       "value": {
-        "dates": [
-          "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
-        ],
         "months": [
           9
         ]
@@ -807,9 +841,34 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:seven-east:wansteadMarket"
+        "published:2026-12-05:seven-east:wansteadMarket",
+        "published:2026-12-06:venue-scope:redbridge",
+        "published:2026-12-06:venue-scope:wanstead-guide",
+        "published:2026-12-06:venue-scope:ace"
       ],
-      "rationale": "Operator says first Sunday every month; September exception not established, nor exact holiday exclusions."
+      "rationale": "Operator says first Sunday every month; September exception not established, nor exact holiday exclusions. Council explains the festival-related September displacement in 2026, but not a 2027 September date or an indefinite month closure. The first-Sunday ordinary pattern makes all three prior exact festive dates non-operative. Preserve September hold pending 2027 operator or council festival timetable; no promotion.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ],
+            "months": [
+              9
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:seven-east:wansteadMarket"
+          ],
+          "rationale": "Operator says first Sunday every month; September exception not established, nor exact holiday exclusions."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck Ace Events and Redbridge 2027 September festival and market notices."
     }
   ]
 }

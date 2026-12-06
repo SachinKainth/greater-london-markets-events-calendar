@@ -136,3 +136,9 @@ test("Ruislip keeps the unresolved January hold but removes non-operative exact 
  expect(rule.exclude).toEqual({months:[1]});
  expect(calendarData.holidayReviewEventIds).toContain(rule.eventId);
 });
+
+test("Wanstead keeps unresolved September festival hold but removes three non-operative exact dates",()=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="wansteadMarket");
+ expect(rule.exclude).toEqual({months:[9]});
+ expect(calendarData.holidayReviewEventIds).toContain(rule.eventId);
+});

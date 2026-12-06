@@ -405,6 +405,45 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "No readable lines",
       "facts": "Alternative trader application returned no readable text; does not verify visitor-facing URL."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:makers-archive",
+      "sourceId": "source:https://www.localmakers.uk/markets/2026",
+      "url": "https://www.localmakers.uk/markets/2026",
+      "publisher": "Local Makers Market",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open: zero readable lines",
+      "facts": "Local guide points to historical market URL; direct extraction gives no readable text."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:makers-setup",
+      "sourceId": "source:https://www.localmakers.uk/setup-information",
+      "url": "https://www.localmakers.uk/setup-information",
+      "publisher": "Local Makers Market",
+      "role": "primary-organiser-trader-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open: zero readable lines",
+      "facts": "Alternative setup information returns no readable text; not a visitor timetable."
+    },
+    {
+      "id": "published:2026-12-06:venue-scope:boston-news",
+      "sourceId": "source:https://postcodepress.co.uk/p/brentford/issues/2026-11-05",
+      "url": "https://postcodepress.co.uk/p/brentford/issues/2026-11-05",
+      "publisher": "Brentford Bun",
+      "role": "secondary-local-directory",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-05",
+      "outcome": "retrieved-page-text",
+      "locator": "51–53",
+      "facts": "Dated newsletter identifies Good Apples farmer market at Boston Manor and links operator, but historical November 2026 item cannot certify live 2027 timetable or exact current page."
     }
   ],
   "checks": [
@@ -654,9 +693,11 @@
         "published:2026-12-06:late-material:local-makers",
         "published:2026-12-06:late-material:local-makers-root",
         "published:2026-12-06:late-material:local-makers-corner",
-        "published:2026-12-06:hackney-public-holiday:makers-apply"
+        "published:2026-12-06:hackney-public-holiday:makers-apply",
+        "published:2026-12-06:venue-scope:makers-archive",
+        "published:2026-12-06:venue-scope:makers-setup"
       ],
-      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Alternative trader application also returned no readable lines; no visitor link promotion.",
+      "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Alternative trader application also returned no readable lines; no visitor link promotion. Alternative archive and trader setup links from independently retrieved local guide did not yield readable text; not a substitute for verifying live visitor URL.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -691,10 +732,25 @@
             "published:2026-12-06:late-material:local-makers-corner"
           ],
           "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://localmakers.uk/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:makers-live",
+            "published:2026-12-06:evening-link-recheck:makers",
+            "published:2026-12-06:evening-link-recheck:makers-www",
+            "published:2026-12-06:late-material:local-makers",
+            "published:2026-12-06:late-material:local-makers-root",
+            "published:2026-12-06:late-material:local-makers-corner",
+            "published:2026-12-06:hackney-public-holiday:makers-apply"
+          ],
+          "rationale": "Direct page extraction returned no readable lines; indexed visitor timetable is available but live page content not verified. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Alternative trader application also returned no readable lines; no visitor link promotion."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Seek directly readable operator or edition-specific venue visitor information."
+      "nextReviewTrigger": "Seek accessible current operator visitor page."
     },
     {
       "productionId": "localMakers",
@@ -896,9 +952,10 @@
         "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
         "published:2026-12-06:evening-material:goodapples-markets",
         "published:2026-12-06:late-material:goodapples",
-        "published:2026-12-06:late-material:goodapples-garden"
+        "published:2026-12-06:late-material:goodapples-garden",
+        "published:2026-12-06:venue-scope:boston-news"
       ],
-      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion.",
+      "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion. Independent local report corroborates market identity and historical operator link, not direct retrieval of current 2027 visitor page.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -952,10 +1009,28 @@
             "published:2026-12-06:evening-material:goodapples-markets"
           ],
           "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "https://www.goodapples.london/markets",
+          "observationIds": [
+            "published:2026-12-05:local-market-review:good-live",
+            "published:2026-12-05:local-market-review:good-index",
+            "published:2026-12-06:access-recheck:market-attempt",
+            "published:2026-12-06:access-recheck:garden-attempt",
+            "published:2026-12-06:evening-link-recheck:goodapples",
+            "published:2026-12-06:evening-link-recheck:goodapples-alt",
+            "published:2026-12-06:evening-link-recheck:goodapples-whats-on",
+            "published:2026-12-06:evening-material:goodapples-markets",
+            "published:2026-12-06:late-material:goodapples",
+            "published:2026-12-06:late-material:goodapples-garden"
+          ],
+          "rationale": "Current direct extraction still returns no readable text at organiser URL. Search index is insufficient to certify a live visitor link. Keep outstanding. Repeat direct retrieval including alternate host or public programme did not yield readable content; no promotion. Fresh direct open of the current indexed result again yielded zero readable lines. Fresh alternative visitor and venue pages returned zero readable lines; no promotion."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Seek directly readable operator or edition-specific venue visitor information."
+      "nextReviewTrigger": "Obtain readable current operator visitor page or verified replacement."
     },
     {
       "productionId": "brentfordProjectMarket",
