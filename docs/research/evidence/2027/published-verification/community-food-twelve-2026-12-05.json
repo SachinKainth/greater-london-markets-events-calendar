@@ -158,6 +158,58 @@
       "outcome": "retrieved-page-text",
       "locator": "33–35",
       "facts": "Council visitor page confirms Saturday market; licensing schedule permits Mon–Sat, so use narrower public pattern."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:alexandra",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/alexandra-palace/",
+      "url": "https://www.weareccfm.com/our-markets/alexandra-palace/",
+      "publisher": "City & Country Farmers' Markets",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–35,61–112",
+      "facts": "Weekly Sunday market and location dates through 20 December 2026; no 2027 holiday schedule."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:herne",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/herne-hill/",
+      "url": "https://www.weareccfm.com/our-markets/herne-hill/",
+      "publisher": "City & Country Farmers' Markets",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–36",
+      "facts": "Weekly Sunday market; no festive closure stated."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:stepney",
+      "sourceId": "source:https://www.weareccfm.com/our-markets/stepney/",
+      "url": "https://www.weareccfm.com/our-markets/stepney/",
+      "publisher": "City & Country Farmers' Markets",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "29–39",
+      "facts": "Weekly Saturday market; no festive closure stated."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:horniman",
+      "sourceId": "source:https://www.horniman.ac.uk/event/gardens/",
+      "url": "https://www.horniman.ac.uk/event/gardens/",
+      "publisher": "Horniman Museum and Gardens",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "177–198,225–232",
+      "facts": "Gardens closure dates refer to 2026; Christmas Day closure is distinct from the market's 2027 Boxing Day question."
     }
   ],
   "checks": [
@@ -187,9 +239,32 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:community-food-twelve:allypally"
+        "published:2026-12-05:community-food-twelve:allypally",
+        "published:2026-12-06:policy-sweep:alexandra",
+        "published:2026-12-06:policy-sweep:herne",
+        "published:2026-12-06:policy-sweep:stepney",
+        "published:2026-12-06:policy-sweep:horniman"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Current market/venue pages do not establish the operative 2027 festive exceptions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:community-food-twelve:allypally"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "alexandraPalaceFarmersMarket",
@@ -569,9 +644,32 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:community-food-twelve:herne"
+        "published:2026-12-05:community-food-twelve:herne",
+        "published:2026-12-06:policy-sweep:alexandra",
+        "published:2026-12-06:policy-sweep:herne",
+        "published:2026-12-06:policy-sweep:stepney",
+        "published:2026-12-06:policy-sweep:horniman"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Current market/venue pages do not establish the operative 2027 festive exceptions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:community-food-twelve:herne"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "herneHillMarket",
@@ -665,9 +763,33 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:community-food-twelve:lewisham",
-        "published:2026-12-05:community-food-twelve:horniman"
+        "published:2026-12-05:community-food-twelve:horniman",
+        "published:2026-12-06:policy-sweep:alexandra",
+        "published:2026-12-06:policy-sweep:herne",
+        "published:2026-12-06:policy-sweep:stepney",
+        "published:2026-12-06:policy-sweep:horniman"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Current market/venue pages do not establish the operative 2027 festive exceptions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:community-food-twelve:lewisham",
+            "published:2026-12-05:community-food-twelve:horniman"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "hornimanMarket",
@@ -969,9 +1091,32 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:community-food-twelve:stepney"
+        "published:2026-12-05:community-food-twelve:stepney",
+        "published:2026-12-06:policy-sweep:alexandra",
+        "published:2026-12-06:policy-sweep:herne",
+        "published:2026-12-06:policy-sweep:stepney",
+        "published:2026-12-06:policy-sweep:horniman"
       ],
-      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+      "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass. Current market/venue pages do not establish the operative 2027 festive exceptions.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:community-food-twelve:stepney"
+          ],
+          "rationale": "Inspected page does not establish the complete exact 2027 holiday closure list. Applicable dates need confirmation; nonmatching weekdays can be removed in correction pass."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "stepneyCityFarmFarmersMarket",

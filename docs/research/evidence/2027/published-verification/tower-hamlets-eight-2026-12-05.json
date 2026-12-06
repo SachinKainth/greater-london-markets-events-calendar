@@ -15,6 +15,32 @@
       "outcome": "retrieved-page-text",
       "locator": "Individual sections: 61–71, 81–92, 103–117, 127–141, 145–156, 161–172, 183–194, 205–215, 226–237, 248–259; index crawled today.",
       "facts": "Brick Lane Market, Sunday 10:00–15:00, Brick Lane E1.\nColumbia Road Flower Market, Sunday 08:00–14:00, Columbia Road E2.\nPetticoat Lane Market, Sunday 09:00–15:00, Middlesex Street E1 plus surrounding streets.\nPetticoat Lane Street Food, Mon–Fri 08:00–16:00, Wentworth Street E1, around Goulston Street and Bell Lane junctions.\nWhitechapel Market, Mon–Sat 08:00–18:00, Whitechapel Road E1.\nChrisp Street Market, Mon–Sat 08:00–18:00, Chrisp Street E14.\nRoman Road Market, Tue/Thu/Sat 08:00–18:00, Roman Road E3.\nRoman Road Square Market (Globe Town), Mon–Sat 08:00–18:00, Roman Road Square E2 0RN.\nWatney Market, Mon–Sat 08:30–18:00, Watney Street E1.\nBethnal Green Market, Mon–Sat 08:00–18:00, Bethnal Green Road E2.\nNo specific 2027 holiday closures stated. Whitechapel description includes outdated development context; ordinary schedule is current published council listing, not a 2027 dated guarantee."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:th-directory",
+      "sourceId": "source:https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_information/markets_trader_information.aspx",
+      "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_information/markets_trader_information.aspx",
+      "publisher": "Tower Hamlets Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "48–82",
+      "facts": "Council describes year-round trading and links standard licence conditions."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:th-conditions",
+      "sourceId": "source:https://www.towerhamlets.gov.uk/Documents/Consumer-affairs/Registration%2C-certification-and-licensing/Licensing/Street-Trading-Licence-Conditions-2021.doc.docx",
+      "url": "https://www.towerhamlets.gov.uk/Documents/Consumer-affairs/Registration%2C-certification-and-licensing/Licensing/Street-Trading-Licence-Conditions-2021.doc.docx",
+      "publisher": "Tower Hamlets Council",
+      "role": "primary-market-authority",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Followed standard conditions link 19",
+      "facts": "Linked DOCX cannot be retrieved by web tool; no policy content used."
     }
   ],
   "checks": [
@@ -44,9 +70,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "bethnalGreenMarket",
@@ -143,9 +190,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "brickLaneStreetMarket",
@@ -237,9 +305,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "chrispStreetMarket",
@@ -336,9 +425,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "columbiaRoadFlowerMarket",
@@ -430,9 +540,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "petticoatLaneMarket",
@@ -524,9 +655,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "petticoatLaneStreetFood",
@@ -622,9 +774,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "romanRoadMarket",
@@ -718,9 +891,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "romanRoadSquareMarket",
@@ -817,9 +1011,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "watneyMarket",
@@ -916,9 +1131,30 @@
       "scopeBasis": "standing-pattern-not-confirmed-dates",
       "status": "not-established",
       "observationIds": [
-        "published:2026-12-05:tower-eight"
+        "published:2026-12-05:tower-eight",
+        "published:2026-12-06:policy-sweep:th-directory",
+        "published:2026-12-06:policy-sweep:th-conditions"
       ],
-      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+      "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone. Council trader directory reviewed, but linked standard conditions inaccessible; no blanket holiday policy established.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:tower-eight"
+          ],
+          "rationale": "Council page does not give a specific 2027 holiday closure policy; do not infer closure from bank holiday alone."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "whitechapelMarket",

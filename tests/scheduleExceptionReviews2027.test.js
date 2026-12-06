@@ -70,3 +70,9 @@ test.each([["eastStreetMarket",["2027-01-01","2027-12-25","2027-12-26"]],["north
  expect(rule.exclude.dates).toEqual(dates);
  expect(calendarData.holidayReviewEventIds).not.toContain(id);
 });
+
+test("Portobello full street market follows its standing holiday policy",()=>{
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="portobelloRoadMarket");
+ expect(rule.exclude.dates).toEqual(["2027-01-01","2027-12-25"]);
+ expect(calendarData.holidayReviewEventIds).not.toContain(rule.eventId);
+});

@@ -145,6 +145,19 @@
       "outcome": "retrieved-page-text",
       "locator": "146–160",
       "facts": "24 February 2025 report identifies the market's launch at Liverpool Grove in Walworth."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:portobello",
+      "sourceId": "source:https://visitportobello.com/where",
+      "url": "https://visitportobello.com/where",
+      "publisher": "Visit Portobello",
+      "role": "primary-market-visitor-information",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "103–107,122–126",
+      "facts": "Street market closes on bank holidays other than Good Friday, and the guide explicitly includes Christmas Day, Boxing Day and New Year's Day in its definition; separate operators are listed, including Portobello Green."
     }
   ],
   "checks": [
@@ -556,16 +569,34 @@
       "value": {
         "dates": [
           "2027-01-01",
-          "2027-12-25",
-          "2027-12-26"
+          "2027-12-25"
         ]
       },
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:mixed:portobello"
+        "published:2026-12-06:policy-sweep:portobello"
       ],
-      "rationale": "Exact holiday exclusions not established."
+      "rationale": "Official street-market visitor guide names Christmas Day, Boxing Day and New Year's Day as holidays and states closure except Good Friday. The live full street market rule is Friday/Saturday; January 1 and December 25 are operative and December 26 is redundant. No claim of a date-specific 2027 announcement; separate Portobello Green operator not covered.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:mixed:portobello"
+          ],
+          "rationale": "Exact holiday exclusions not established."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     }
   ]
 }

@@ -132,6 +132,19 @@
       "outcome": "page-inaccessible-via-retrieval-tool",
       "locator": "Direct retrieval attempt",
       "facts": "WWW version inaccessible; non-www version retrieved."
+    },
+    {
+      "id": "published:2026-12-06:policy-sweep:spitalfields",
+      "sourceId": "source:https://www.oldspitalfieldsmarket.com/journal/our-christmas-2026-new-year-opening-times",
+      "url": "https://www.oldspitalfieldsmarket.com/journal/our-christmas-2026-new-year-opening-times",
+      "publisher": "Old Spitalfields Market",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct open from indexed holiday notice",
+      "facts": "Indexed notice refers to 2026 Christmas and 2027 New Year, with apparent year typos; direct retrieval failed. No source text relied upon."
     }
   ],
   "checks": [
@@ -478,9 +491,10 @@
       "observationIds": [
         "published:2026-12-05:spitalfields-canopy-eleven:daily",
         "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:festive",
-        "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt"
+        "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt",
+        "published:2026-12-06:policy-sweep:spitalfields"
       ],
-      "rationale": "Season-specific article retrieved via non-www URL. Title and weekday sequence indicate January 2027 retail-stall closure but row misprints year 2026 and next row misprints 2024. Food and some shops open, so not entire site closure. December 2027 dates not announced; keep aggregate not-established.",
+      "rationale": "Season-specific article retrieved via non-www URL. Title and weekday sequence indicate January 2027 retail-stall closure but row misprints year 2026 and next row misprints 2024. Food and some shops open, so not entire site closure. December 2027 dates not announced; keep aggregate not-established. Current festive notice could not be opened; search index alone not sufficient.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -496,10 +510,27 @@
             "published:2026-12-05:spitalfields-canopy-eleven:daily"
           ],
           "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:daily",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:festive",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt"
+          ],
+          "rationale": "Season-specific article retrieved via non-www URL. Title and weekday sequence indicate January 2027 retail-stall closure but row misprints year 2026 and next row misprints 2024. Food and some shops open, so not entire site closure. December 2027 dates not announced; keep aggregate not-established."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck operator's year typo and individual 1 January vinyl/retail stall schedule before New Year; review December 2027 festive notice separately."
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "oldSpitalfieldsDailyMarket",
@@ -612,9 +643,10 @@
         "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
         "published:2026-12-05:spitalfields-canopy-eleven:daily",
         "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:festive",
-        "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt"
+        "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt",
+        "published:2026-12-06:policy-sweep:spitalfields"
       ],
-      "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation.",
+      "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation. Current festive notice could not be opened; search index alone not sufficient.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -631,10 +663,28 @@
             "published:2026-12-05:spitalfields-canopy-eleven:daily"
           ],
           "rationale": "Inspected sources do not establish all listed 2027 closure dates."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": {
+            "dates": [
+              "2027-01-01",
+              "2027-12-25",
+              "2027-12-26"
+            ]
+          },
+          "observationIds": [
+            "published:2026-12-05:spitalfields-canopy-eleven:vinyl",
+            "published:2026-12-05:spitalfields-canopy-eleven:daily",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:festive",
+            "published:2026-12-06:operator-holiday:spitalfields-canopy-eleven:www-attempt"
+          ],
+          "rationale": "1 January is the only effective exclusion under first/third Friday pattern; 25 and 26 December redundant. Retail-stall closure in festive article apparently refers to 2027 but explicit year conflicts with heading; vinyl-specific closure not stated. Keep not-established pending correction or vinyl edition confirmation."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck operator's year typo and individual 1 January vinyl/retail stall schedule before New Year; review December 2027 festive notice separately."
+      "nextReviewTrigger": "Check market-specific 2027 festive schedule or explicitly applicable standing holiday policy."
     },
     {
       "productionId": "oldSpitalfieldsVinylMarket",
