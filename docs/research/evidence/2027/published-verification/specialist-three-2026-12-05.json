@@ -119,6 +119,45 @@
       "outcome": "retrieved-page-text",
       "locator": "Contact us, lines 66–75",
       "facts": "Full visitor venue address includes One Western Gateway, Royal Victoria Dock, London E16 1XL; car park postcode differs."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:ultimateSnowdropSale:event",
+      "sourceId": "source:https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale",
+      "url": "https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale",
+      "publisher": "Lee Valley Regional Park",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "61–77",
+      "facts": "Annual event at Myddelton House Gardens on 30 January, year unstated; more details pending."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:ultimateSnowdropSale:winter",
+      "sourceId": "source:https://www.visitleevalley.org.uk/post/love-winter26",
+      "url": "https://www.visitleevalley.org.uk/post/love-winter26",
+      "publisher": "Lee Valley Regional Park",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "152–164",
+      "facts": "Winter programme places Ultimate Snowdrop Sale on 30 January at 10:30, immediately before 2027 seasonal programme section. Year not printed on event line."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:ultimateSnowdropSale:specialist",
+      "sourceId": "source:https://www.pumpkinbeth.com/2021/09/snowdrop-gardens/",
+      "url": "https://www.pumpkinbeth.com/2021/09/snowdrop-gardens/",
+      "publisher": "Pumpkin Beth",
+      "role": "secondary-specialist-calendar",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "278–279",
+      "facts": "Explicitly lists Myddelton House Gardens Ultimate Snowdrop Sale Saturday 30 January 2027. Also reports times and donation which are not established by the event page; do not promote those fields."
     }
   ],
   "checks": [
@@ -482,12 +521,31 @@
       "dates": [
         "2027-01-30"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist:snow-blog",
-        "published:2026-12-05:specialist:snow-event"
+        "published:2026-12-05:specialist:snow-event",
+        "published:2026-12-06:dated-recheck:ultimateSnowdropSale:event",
+        "published:2026-12-06:dated-recheck:ultimateSnowdropSale:winter",
+        "published:2026-12-06:dated-recheck:ultimateSnowdropSale:specialist"
       ],
-      "rationale": "Both operator pages give 30 January but neither specifies year beside event; winter article context suggests 2027, not explicit dated confirmation. Retain as outstanding until year-specific source supports it."
+      "rationale": "The current operator winter programme and event listing agree on 30 January, with winter context indicating 2027; the retrieved specialist calendar explicitly supplies Saturday 30 January 2027. Together they support the date without treating the operator's unspecified year as explicit confirmation. Other details await the organiser.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-01-30"
+          ],
+          "observationIds": [
+            "published:2026-12-05:specialist:snow-blog",
+            "published:2026-12-05:specialist:snow-event"
+          ],
+          "rationale": "Both operator pages give 30 January but neither specifies year beside event; winter article context suggests 2027, not explicit dated confirmation. Retain as outstanding until year-specific source supports it."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck event page for explicit year and full visitor details before 30 January."
     },
     {
       "productionId": "ultimateSnowdropSale",

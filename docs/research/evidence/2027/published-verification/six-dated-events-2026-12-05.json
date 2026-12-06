@@ -145,6 +145,32 @@
       "outcome": "retrieved-page-text",
       "locator": "70–74, 94–102",
       "facts": "Venue explicitly gives Shoreditch Tab Centre, 3 Godfrey Place, London E2 7NT; church has a separate address."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:newGamePlus:programme",
+      "sourceId": "source:https://festival.games.london/schedule",
+      "url": "https://festival.games.london/schedule",
+      "publisher": "Games London",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "25–33",
+      "facts": "New Game Plus on 16 and 17 April 2027 at Business Design Centre mezzanine."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:newGamePlus:address",
+      "sourceId": "source:https://www.businessdesigncentre.co.uk/contact-us/",
+      "url": "https://www.businessdesigncentre.co.uk/contact-us/",
+      "publisher": "Business Design Centre",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "8–20",
+      "facts": "Full venue address: 52 Upper Street, Islington, London N1 0QH."
     }
   ],
   "checks": [
@@ -458,12 +484,28 @@
         "2027-04-16",
         "2027-04-17"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:six-dated:games",
-        "published:2026-12-05:six-dated:games-schedule"
+        "published:2026-12-05:six-dated:games-schedule",
+        "published:2026-12-06:dated-recheck:newGamePlus:programme",
+        "published:2026-12-06:dated-recheck:newGamePlus:address"
       ],
-      "rationale": "Venue confirmed; full postal address not stated in retrieved sources."
+      "rationale": "Edition-specific organiser programme confirms venue; venue's own contact information corroborates exact street address and postcode.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Business Design Centre, 52 Upper Street, London N1 0QH",
+          "observationIds": [
+            "published:2026-12-05:six-dated:games",
+            "published:2026-12-05:six-dated:games-schedule"
+          ],
+          "rationale": "Venue confirmed; full postal address not stated in retrieved sources."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck organiser schedule if venue or room changes."
     },
     {
       "productionId": "newGamePlus",

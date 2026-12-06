@@ -171,6 +171,58 @@
       "outcome": "retrieved-page-text",
       "locator": "103–125, 146–164",
       "facts": "30 January 2027 10:00–16:30, general entry noon; venue platform names Lindley and Lawrence Hall, 80 Vincent Square SW1P 2PB, whereas venue page specifies Lindley Hall. Later hours not established."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:londonParade:ticketing",
+      "sourceId": "source:https://www.ticketmaster.co.uk/londons-new-years-day-parade-lnydp-tickets/artist/2287579",
+      "url": "https://www.ticketmaster.co.uk/londons-new-years-day-parade-lnydp-tickets/artist/2287579",
+      "publisher": "Ticketmaster",
+      "role": "primary-authorised-ticketing",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "83–109",
+      "facts": "2027 event in Westminster; annual 1 January parade; performance 13:00–16:30; grandstand opens at noon."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:londonParade:tourism",
+      "sourceId": "source:https://www.visitlondon.com/things-to-do/london-by-month/january",
+      "url": "https://www.visitlondon.com/things-to-do/london-by-month/january",
+      "publisher": "Visit London",
+      "role": "secondary-official-tourism",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-27",
+      "outcome": "retrieved-page-text",
+      "locator": "72–84,108–122",
+      "facts": "27 November 2026 guide explicitly lists New Year's Day Parade on 1 January 2027, 13:00 start at Ritz, route through central London to Westminster; links londonparade.com."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:londonParade:press",
+      "sourceId": "source:https://londonist.com/london/things-to-do/london-new-years-day-parade-route-time-tickets-guide",
+      "url": "https://londonist.com/london/things-to-do/london-new-years-day-parade-route-time-tickets-guide",
+      "publisher": "Londonist",
+      "role": "secondary-press",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": "2026-11-05",
+      "outcome": "retrieved-page-text",
+      "locator": "37–67",
+      "facts": "Updated 5 November 2026. Event formerly New Year's Day parade now known as London Parade; 1 January 2027 starts at 13:00, proceeds until about 16:30 from Piccadilly to Westminster."
+    },
+    {
+      "id": "published:2026-12-06:dated-recheck:londonParade:direct",
+      "sourceId": "source:https://londonparade.com/",
+      "url": "https://londonparade.com/",
+      "publisher": "London Parade",
+      "role": "primary-organiser",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "page-inaccessible-via-retrieval-tool",
+      "locator": "Direct retrieval attempt",
+      "facts": "Direct current retrieval unsuccessful; prior retrieved official text preserved."
     }
   ],
   "checks": [
@@ -653,12 +705,31 @@
       "dates": [
         "2027-01-01"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute"
+        "published:2026-12-05:specialist-four:paraderoute",
+        "published:2026-12-06:dated-recheck:londonParade:ticketing",
+        "published:2026-12-06:dated-recheck:londonParade:tourism",
+        "published:2026-12-06:dated-recheck:londonParade:press"
       ],
-      "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+      "rationale": "Prior retrieved organiser announcement is corroborated by current authorised ticketing and dated November tourism and local press coverage. The traditional event name remains accurate as a descriptive label although the organiser now uses London Parade. The current organiser homepage could not be directly retrieved, so exact visitorLink remains outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": [
+            "2027-01-01"
+          ],
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute"
+          ],
+          "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
     },
     {
       "productionId": "londonParade",
@@ -668,12 +739,29 @@
       "dates": [
         "2027-01-01"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute"
+        "published:2026-12-05:specialist-four:paraderoute",
+        "published:2026-12-06:dated-recheck:londonParade:ticketing",
+        "published:2026-12-06:dated-recheck:londonParade:tourism",
+        "published:2026-12-06:dated-recheck:londonParade:press"
       ],
-      "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+      "rationale": "Prior retrieved organiser announcement is corroborated by current authorised ticketing and dated November tourism and local press coverage. The traditional event name remains accurate as a descriptive label although the organiser now uses London Parade. The current organiser homepage could not be directly retrieved, so exact visitorLink remains outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "From 13:00",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute"
+          ],
+          "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
     },
     {
       "productionId": "londonParade",
@@ -683,12 +771,29 @@
       "dates": [
         "2027-01-01"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute"
+        "published:2026-12-05:specialist-four:paraderoute",
+        "published:2026-12-06:dated-recheck:londonParade:ticketing",
+        "published:2026-12-06:dated-recheck:londonParade:tourism",
+        "published:2026-12-06:dated-recheck:londonParade:press"
       ],
-      "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+      "rationale": "Prior retrieved organiser announcement is corroborated by current authorised ticketing and dated November tourism and local press coverage. The traditional event name remains accurate as a descriptive label although the organiser now uses London Parade. The current organiser homepage could not be directly retrieved, so exact visitorLink remains outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "London New Year's Day Parade",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute"
+          ],
+          "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
     },
     {
       "productionId": "londonParade",
@@ -698,12 +803,29 @@
       "dates": [
         "2027-01-01"
       ],
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
         "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute"
+        "published:2026-12-05:specialist-four:paraderoute",
+        "published:2026-12-06:dated-recheck:londonParade:ticketing",
+        "published:2026-12-06:dated-recheck:londonParade:tourism",
+        "published:2026-12-06:dated-recheck:londonParade:press"
       ],
-      "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+      "rationale": "Prior retrieved organiser announcement is corroborated by current authorised ticketing and dated November tourism and local press coverage. The traditional event name remains accurate as a descriptive label although the organiser now uses London Parade. The current organiser homepage could not be directly retrieved, so exact visitorLink remains outstanding.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "Central London, Westminster",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute"
+          ],
+          "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
     },
     {
       "productionId": "londonParade",
@@ -716,9 +838,27 @@
       "status": "not-established",
       "observationIds": [
         "published:2026-12-05:specialist-four:parade",
-        "published:2026-12-05:specialist-four:paraderoute"
+        "published:2026-12-05:specialist-four:paraderoute",
+        "published:2026-12-06:dated-recheck:londonParade:ticketing",
+        "published:2026-12-06:dated-recheck:londonParade:tourism",
+        "published:2026-12-06:dated-recheck:londonParade:press",
+        "published:2026-12-06:dated-recheck:londonParade:direct"
       ],
-      "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+      "rationale": "Current Visit London guide links organiser homepage, but direct current retrieval fails; retain outstanding exact visitor link despite older retrieved page and recent corroboration of the event itself.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "https://londonparade.com/",
+          "observationIds": [
+            "published:2026-12-05:specialist-four:parade",
+            "published:2026-12-05:specialist-four:paraderoute"
+          ],
+          "rationale": "Inspected organiser text supports the value but retrieval index is six months old. Retain as outstanding until a more current source check confirms 2027 programme."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Check organiser route and visitor information before 1 January 2027."
     },
     {
       "productionId": "saladDaysSampleSale",
