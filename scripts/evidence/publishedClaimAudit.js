@@ -1,5 +1,5 @@
 // Audit the live 2027 data through the same resolver used by the public UI.
-import {getEventsForDate} from "../../js/core/eventEngine.js";
+import {getEventsForDate,getNormalScheduleEvents} from "../../js/core/eventEngine.js";
 import {formatDate} from "../../js/core/dateUtils.js";
 import {calendarData} from "../../js/data/2027/calendar.js";
 import {readFileSync,readdirSync} from "node:fs";
@@ -8,6 +8,38 @@ const canonical=v=>Array.isArray(v)?v.map(canonical):v&&typeof v==="object"?Obje
 const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
 const key=r=>JSON.stringify(canonical([r.productionId,r.scope,r.field,r.value]));
 const unique=xs=>[...new Set(xs)].sort();
+// Compare the actual resolver with and without date exclusions. The comparison
+// includes explicit-date precedence, ordinals, bounds and month exclusions.
+export function holidayExclusionImpact(data=calendarData){
+ const rows=[];
+ for(const rule of data.normalSchedules){
+  if(!rule.exclude)continue;
+  const scoped={...data,normalSchedules:[rule],monthlyEvents:[],weeklyEvents:[]};
+  const active=[],redundant=[];
+  for(const key of rule.exclude.dates??[]){
+   const date=new Date(key+"T12:00:00");
+   const revised={...rule,exclude:{...rule.exclude,dates:rule.exclude.dates.filter(d=>d!==key)}};
+   const after={...scoped,normalSchedules:[revised]};
+   (same(getNormalScheduleEvents(date,scoped),getNormalScheduleEvents(date,after))?redundant:active).push(key);
+  }
+  rows.push({productionId:rule.eventId,active,redundant,months:rule.exclude.months??[]});
+ }
+ return rows;
+}
+function proveRetiredExclusion(inventory,t){
+ const data=inventory.normalContext;
+ const rule=data?.normalSchedules.find(r=>r.eventId===t.productionId);
+ if(!rule||rule.exclude!==undefined||t.scope!=="normal"||t.field!=="exclusions"||
+    !Array.isArray(t.value?.dates)||!t.value.dates.length||t.value.months?.length||
+    Object.keys(t.value).some(k=>!["months","dates"].includes(k))||
+    !/^\d{4}-\d{2}-\d{2}$/.test(t.reviewedOn)||!t.reason)throw Error("Invalid exclusion retirement "+t.productionId);
+ const scoped={...data,normalSchedules:[rule],monthlyEvents:[],weeklyEvents:[]};
+ const prior={...scoped,normalSchedules:[{...rule,exclude:t.value}]};
+ for(let i=0;i<365;i++){
+  const d=new Date(data.year,0,i+1,12);
+  if(!same(getNormalScheduleEvents(d,scoped),getNormalScheduleEvents(d,prior)))throw Error("Operative exclusion cannot be retired "+t.productionId);
+ }
+}
 export function publishedClaimInventory(data=calendarData){
  if(data.year!==2027)throw Error("Expected live 2027 calendar");
  const ids=unique([...data.individualEvents,...data.normalSchedules,...data.monthlyEvents,...data.weeklyEvents].map(e=>e.eventId));
@@ -45,14 +77,18 @@ export function publishedClaimInventory(data=calendarData){
   // Any reintroduced legacy rule must be audited, never silently ignored.
   for(const rule of [...subset.monthlyEvents,...subset.weeklyEvents])add(id,"legacy","legacyRule",rule,datesByScope.legacy);
  }
- return {year:2027,identities:ids.length,renderedOccurrences:counts,claims:[...groups.values()].map(r=>({...r,dates:unique(r.dates),claimKey:key(r)})).sort((a,b)=>a.claimKey.localeCompare(b.claimKey))};
+ return {year:2027,normalContext:data,identities:ids.length,renderedOccurrences:counts,claims:[...groups.values()].map(r=>({...r,dates:unique(r.dates),claimKey:key(r)})).sort((a,b)=>a.claimKey.localeCompare(b.claimKey))};
 }
 export function readPublishedChecks(root){
  const folder=join(root,"docs/research/evidence/2027/published-verification");
  return readdirSync(folder).filter(n=>n.endsWith(".json")).sort().map(n=>JSON.parse(readFileSync(join(folder,n),"utf8")));
 }
 export function auditPublishedClaims(inventory,batches){
- const claims=new Map(inventory.claims.map(r=>[r.claimKey,r])),observations=new Map(),checks=new Map();
+ const claims=new Map(inventory.claims.map(r=>[r.claimKey,r])),observations=new Map(),checks=new Map(),retirements=new Map(),retired=new Map();
+ for(const b of batches)for(const t of b.retirements??[]){
+  const k=key(t);if(retirements.has(k)||claims.has(k))throw Error("Duplicate or live exclusion retirement "+k);
+  proveRetiredExclusion(inventory,t);retirements.set(k,t);
+ }
  for(const b of batches){
   if(b.year!==2027||b.schemaVersion!==1)throw Error("Invalid published check schema");
   for(const o of b.observations){
@@ -60,8 +96,12 @@ export function auditPublishedClaims(inventory,batches){
    observations.set(o.id,o);
   }
   for(const c of b.checks){
-   const k=key(c),row=claims.get(k);
-   if(!row||checks.has(k)||!["supported","disputed","not-established","editorial-classification"].includes(c.status)||!c.rationale||!c.observationIds?.length||!c.observationIds.every(id=>observations.has(id)))throw Error("Invalid or stale published check "+k);
+   const k=key(c),row=claims.get(k),retirement=retirements.get(k);
+   if((!row&&!retirement)||checks.has(k)||retired.has(k)||!["supported","disputed","not-established","editorial-classification"].includes(c.status)||!c.rationale||!c.observationIds?.length||!c.observationIds.every(id=>observations.has(id)))throw Error("Invalid or stale published check "+k);
+   if(retirement){
+    if(c.status!=="not-established"||c.scopeBasis!=="standing-pattern-not-confirmed-dates")throw Error("Unexpected historical exclusion disposition "+k);
+    retired.set(k,{...retirement,verification:c});continue;
+   }
    // Explicit editions must be listed exactly; a normal pattern is not a date confirmation.
    if(c.scope==="explicit"&&!same(c.dates,row.dates))throw Error("Explicit scope mismatch "+k);
    if(c.scope==="normal"&&c.scopeBasis!=="standing-pattern-not-confirmed-dates")throw Error("Missing normal scope qualification "+k);
@@ -70,9 +110,10 @@ export function auditPublishedClaims(inventory,batches){
    checks.set(k,c);
   }
  }
+ if(retired.size!==retirements.size)throw Error("Exclusion retirement without original review");
  const rows=inventory.claims.map(r=>({...r,verification:checks.get(r.claimKey)??null,status:checks.get(r.claimKey)?.status??"unreviewed"}));
  const byStatus={},byField={};
  for(const r of rows){byStatus[r.status]=(byStatus[r.status]??0)+1;byField[r.field]??={};byField[r.field][r.status]=(byField[r.field][r.status]??0)+1;}
  const outstanding=rows.filter(r=>!["supported","editorial-classification"].includes(r.status));
- return {summary:{year:2027,identities:inventory.identities,renderedOccurrences:inventory.renderedOccurrences,totalClaims:rows.length,byStatus,byField,outstanding:outstanding.length,observations:observations.size,complete:outstanding.length===0},rows,outstanding};
+ return {summary:{year:2027,identities:inventory.identities,renderedOccurrences:inventory.renderedOccurrences,totalClaims:rows.length,byStatus,byField,outstanding:outstanding.length,observations:observations.size,retiredExclusionClaims:retired.size,complete:outstanding.length===0},rows,outstanding,retiredExclusions:[...retired.values()]};
 }
