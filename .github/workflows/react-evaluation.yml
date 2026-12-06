@@ -1,0 +1,40 @@
+name: React architecture comparison (experiment only)
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'experiments/react-evaluation/**'
+      - '.github/workflows/react-evaluation.yml'
+permissions:
+  contents: read
+jobs:
+  comparison:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: experiments/react-evaluation
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated experiment dependencies
+        run: |
+          npm install --no-audit --no-fund
+          mkdir -p evidence
+          npm ls --all --json > evidence/dependencies.json
+          cp package-lock.json evidence/
+          npx playwright install --with-deps chromium
+      - name: Build two static entry points
+        run: npm run build
+      - name: Compare browser behaviour
+        run: npm run benchmark
+      - name: Upload measurements and screenshots
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: react-evaluation
+          path: experiments/react-evaluation/evidence/
+          if-no-files-found: error
+          retention-days: 14
