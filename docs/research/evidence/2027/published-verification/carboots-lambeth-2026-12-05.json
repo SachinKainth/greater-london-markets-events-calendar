@@ -132,6 +132,45 @@
       "outcome": "retrieved-page-text",
       "locator": "21–32, 45–62, 93–97",
       "facts": "Trader-group site identifies Market Row entrance on Coldharbour Lane and gives Monday 08:00–18:00, other days 08:00–23:30. Footer copyright 2021, no explicit update date. This conflicts with operator's midnight closing."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:stAugustinesCarBoot:buyer",
+      "sourceId": "source:https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+      "publisher": "The London Car Boot Co",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–25",
+      "facts": "Saturday car boot at St Augustine's School NW6 5SN; early buyers 07:30–10:30, later buyers 10:30–14:00."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:stAugustinesCarBoot:seller",
+      "sourceId": "source:https://www.londoncarboot.com/selling/st-augustines-school/",
+      "url": "https://www.londoncarboot.com/selling/st-augustines-school/",
+      "publisher": "The London Car Boot Co",
+      "role": "primary-operator",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "12–16, 29–35",
+      "facts": "Oxford Road NW6 5SN; seller walk-in gate at the high school on Rudolph Road."
+    },
+    {
+      "id": "published:2026-12-06:local-recheck:stAugustinesCarBoot:school",
+      "sourceId": "source:https://www.stahigh.org/contact-us/",
+      "url": "https://www.stahigh.org/contact-us/",
+      "publisher": "St Augustine's CE High School",
+      "role": "primary-venue",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "publicationDate": null,
+      "outcome": "retrieved-page-text",
+      "locator": "147–152",
+      "facts": "School reception and postal address on Kilburn Park Road, Kilburn, London NW6 5SN."
     }
   ],
   "checks": [
@@ -260,11 +299,27 @@
       "field": "venue",
       "value": "St Augustine's School, Kilburn, London NW6 5SN",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+        "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot",
+        "published:2026-12-06:local-recheck:stAugustinesCarBoot:buyer",
+        "published:2026-12-06:local-recheck:stAugustinesCarBoot:seller",
+        "published:2026-12-06:local-recheck:stAugustinesCarBoot:school"
       ],
-      "rationale": "School and postcode match; Kilburn locality not explicitly stated in this source."
+      "rationale": "Operator buyer and seller pages establish venue identity and postcode; the school confirms Kilburn locality and its postal address. Different entrance descriptions are retained; no specific buyer gate is claimed.",
+      "reviewHistory": [
+        {
+          "reviewedOn": "2026-12-05",
+          "status": "not-established",
+          "value": "St Augustine's School, Kilburn, London NW6 5SN",
+          "observationIds": [
+            "published:2026-12-05:carboots-lambeth:stAugustinesCarBoot"
+          ],
+          "rationale": "School and postcode match; Kilburn locality not explicitly stated in this source."
+        }
+      ],
+      "reviewedOn": "2026-12-06",
+      "nextReviewTrigger": "Recheck operator's buyer entrance guidance if venue access changes."
     },
     {
       "productionId": "stAugustinesCarBoot",
