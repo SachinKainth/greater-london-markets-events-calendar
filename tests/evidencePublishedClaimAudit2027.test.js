@@ -1,5 +1,5 @@
 /** @jest-environment node */
-import {publishedClaimInventory,readPublishedChecks,auditPublishedClaims} from "../scripts/evidence/publishedClaimAudit.js";
+import {publishedClaimInventory,readPublishedChecks,auditPublishedClaims,holidayExclusionImpact} from "../scripts/evidence/publishedClaimAudit.js";
 import {calendarData} from "../js/data/2027/calendar.js";
 import {getEventsForDate} from "../js/core/eventEngine.js";
 const inventory=publishedClaimInventory(),batches=readPublishedChecks(process.cwd()),report=auditPublishedClaims(inventory,batches);
@@ -41,4 +41,32 @@ test.each([false,true])("reject stale values, wrong date scope, duplicate review
   const id=b.flatMap(batch=>batch.checks).find(c=>c.status==="supported").observationIds[0];
   b.flatMap(batch=>batch.observations).find(o=>o.id===id).outcome="blocked";
  }))).toThrow("Unretrieved source");
+});
+
+test("retired exclusion reviews retain original evidence and do not alter the 2027 occurrence count",()=>{
+ const batch=batches.find(b=>b.retirements?.length);
+ expect(batch.retirements).toHaveLength(15);
+ expect(report.retiredExclusions).toHaveLength(batch.retirements.length);
+ expect(report.summary.retiredExclusionClaims).toBe(batch.retirements.length);
+ expect(report.retiredExclusions.every(r=>r.verification.status==="not-established"&&r.verification.observationIds.length>0)).toBe(true);
+ expect(inventory.renderedOccurrences.normal).toBe(24382);
+ const impact=holidayExclusionImpact();
+ for(const r of report.retiredExclusions){
+  expect(impact.some(i=>i.productionId===r.productionId)).toBe(false);
+  expect(report.rows.some(i=>i.productionId===r.productionId&&i.field==="exclusions")).toBe(false);
+ }
+ expect(impact.some(r=>r.active.length&&r.redundant.length)).toBe(true);
+});
+test("cannot retire an operative exclusion or silently discard or duplicate old reviews",()=>{
+ const mutate=fn=>{const copy=JSON.parse(JSON.stringify(batches));fn(copy);return copy;};
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{
+  const t=b.find(x=>x.retirements?.length).retirements[0];
+  const rule=calendarData.normalSchedules.find(r=>r.eventId===t.productionId);
+  const scoped={...calendarData,normalSchedules:[rule],individualEvents:calendarData.individualEvents.filter(e=>e.eventId===rule.eventId)};
+  const date=Array.from({length:365},(_,i)=>new Date(2027,0,i+1,12)).find(d=>getEventsForDate(d,scoped).some(e=>e.scheduleStatus==="normal"));
+  expect(date).toBeDefined();
+  t.value={dates:[`2027-${String(date.getMonth()+1).padStart(2,"0")}-${String(date.getDate()).padStart(2,"0")}`]};
+ }))).toThrow("Operative exclusion cannot be retired");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{b.find(x=>x.retirements?.length).retirements.pop();}))).toThrow("stale");
+ expect(()=>auditPublishedClaims(inventory,mutate(b=>{const m=b.find(x=>x.retirements?.length);m.retirements.push(m.retirements[0]);}))).toThrow("Duplicate or live exclusion retirement");
 });
