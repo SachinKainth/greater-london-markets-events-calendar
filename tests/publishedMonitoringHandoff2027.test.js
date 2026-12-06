@@ -38,3 +38,13 @@ test("historical failed retrievals remain visible without changing support statu
  expect(noTrigger).toBeDefined();
  expect(handoff.summary.claimsWithoutRecordedTrigger).toBeGreaterThan(0);
 });
+
+test("Venn Street keeps supported hours with newer trader terms and historical conflict evidence",()=>{
+ const c=handoff.claims.find(c=>c.productionId==="vennStreetMarket"&&c.field==="hours");
+ expect(c).toBeDefined();
+ expect(c.status).toBe("supported");
+ expect(c.outstanding).toBe(false);
+ expect(c.nextReviewTrigger).toBeTruthy();
+ const s=handoff.sources.find(s=>s.url==="https://www.vennstreetmarket.co.uk/wp-content/uploads/2026/01/Terms-Conditions-2026.pdf");
+ expect(s.claimKeys).toContain(c.claimKey);
+});
