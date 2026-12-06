@@ -7,7 +7,7 @@ describe("2027 published Flower Market calendar",()=>{
     expect(find(key)[0]).not.toHaveProperty("scheduleStatus");
     expect(find(key)[0].time).toBe("09:00–15:30");
   });
-  test.each(["2027-09-05","2027-06-06","2027-07-04","2027-08-01","2027-09-05"])("summer hours for %s",key=>{
+  test.each(["2027-05-02","2027-06-06","2027-07-04","2027-08-01","2027-09-05"])("summer hours for %s",key=>{
     expect(find(key)).toHaveLength(1);
     expect(find(key)[0]).not.toHaveProperty("scheduleStatus");
     expect(find(key)[0].time).toBe("09:00–16:00");
@@ -18,7 +18,7 @@ describe("2027 published Flower Market calendar",()=>{
       const key=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");
       if(find(key).length)all.push(key);
     }
-    expect(all).toEqual(["2027-02-07","2027-03-07","2027-04-04","2027-09-05","2027-06-06","2027-07-04","2027-08-01","2027-09-05","2027-10-03","2027-11-07","2027-12-05"]);
+    expect(all).toEqual(["2027-02-07","2027-03-07","2027-04-04","2027-05-02","2027-06-06","2027-07-04","2027-08-01","2027-09-05","2027-10-03","2027-11-07","2027-12-05"]);
   });
 });
 
