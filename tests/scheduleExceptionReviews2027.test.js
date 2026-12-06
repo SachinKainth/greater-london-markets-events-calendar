@@ -1,0 +1,45 @@
+import {readFileSync} from "node:fs";
+import {calendarData} from "../js/data/2027/calendar.js";
+import {calendarData as calendar2026} from "../js/data/2026/calendar.js";
+import {getEventsForDate,getScheduleExceptionReviews} from "../js/core/eventEngine.js";
+import {buildCalendar} from "../js/core/calendar.js";
+import {publishedClaimInventory,readPublishedChecks,auditPublishedClaims} from "../scripts/evidence/publishedClaimAudit.js";
+
+test("the generated browser index matches all current unresolved normal exclusion claims",()=>{
+ const report=auditPublishedClaims(publishedClaimInventory(),readPublishedChecks(process.cwd()));
+ const expected=[...new Set(report.outstanding.filter(r=>r.scope==="normal"&&r.field==="exclusions").map(r=>r.productionId))].sort();
+ expect(calendarData.holidayReviewEventIds).toEqual(expected);
+ expect(readFileSync("js/data/2027/holidayReview.js","utf8")).toBe("// Generated from the published-claim audit; regenerate using scripts/evidence/holidayReviewData.js.\nexport const holidayReviewEventIds = "+JSON.stringify(expected,null,2)+";\n");
+});
+const date=key=>new Date(key+"T12:00:00");
+test("review-only entries never add a scheduled occurrence or expose projected hours",()=>{
+ const name="Ealing Farmers' Market";
+ const christmas=date("2027-12-25");
+ const reviews=getScheduleExceptionReviews(christmas,calendarData);
+ expect(reviews.find(r=>r.name===name)).toEqual({name,link:"https://www.lfm.org.uk/markets/ealing/"});
+ expect(getEventsForDate(christmas,calendarData).some(r=>r.name===name)).toBe(false);
+ expect(getScheduleExceptionReviews(date("2027-01-01"),calendarData).some(r=>r.name===name)).toBe(false);
+ expect(getScheduleExceptionReviews(date("2027-01-02"),calendarData).some(r=>r.name==="Stoke Newington Farmers' Market")).toBe(false);
+ expect(getScheduleExceptionReviews(date("2026-12-25"),calendar2026)).toEqual([]);
+ expect(getScheduleExceptionReviews(date("2026-12-25"),calendarData)).toEqual([]);
+});
+test("explicit occurrences take precedence over a review-only exception",()=>{
+ const data={...calendarData,individualEvents:[...calendarData.individualEvents,{eventId:"lfmEaling",date:"2027-12-25"}]};
+ expect(getEventsForDate(date("2027-12-25"),data).some(r=>r.name==="Ealing Farmers' Market")).toBe(true);
+ expect(getScheduleExceptionReviews(date("2027-12-25"),data).some(r=>r.name==="Ealing Farmers' Market")).toBe(false);
+});
+test("visitor display separates reviewed exceptions from real events even on otherwise empty days",()=>{
+ document.body.innerHTML='<div id="calendar"></div>';
+ const rule=calendarData.normalSchedules.find(r=>r.eventId==="lfmEaling");
+ const data={...calendarData,normalSchedules:[rule],individualEvents:[],holidayReviewEventIds:["lfmEaling"]};
+ buildCalendar(data,date("2026-01-01"));
+ const groups=[...document.querySelectorAll(".schedule-exception-reviews")];
+ expect(groups).toHaveLength(1);
+ const group=groups[0];
+ expect(group.querySelector("summary").textContent).toContain("not event listings");
+ expect(group.textContent).toContain("Do not assume these markets are open");
+ expect(group.textContent).toContain("Ealing Farmers' Market");
+ expect(group.querySelector(".event, .normal-schedules")).toBeNull();
+ expect(group.closest(".day").querySelector(".event, .normal-schedules")).toBeNull();
+ expect(group.querySelector("a").href).toBe("https://www.lfm.org.uk/markets/ealing/");
+});

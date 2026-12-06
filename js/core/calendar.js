@@ -23,18 +23,20 @@ export function buildCalendar(calendarData, today = new Date()) {
     for (let day = 1; day <= daysInMonth; day++) {
       const date = new Date(calendarData.year, month, day);
       const dayEvents = eventEngine.getEventsForDate(date, calendarData);
+      const exceptionReviews = eventEngine.getScheduleExceptionReviews(date, calendarData);
       const isToday = date.getFullYear() === today.getFullYear() &&
         date.getMonth() === today.getMonth() &&
         date.getDate() === today.getDate();
 
       // Keep today's row as a navigation target even when it has no events.
-      if (dayEvents.length === 0 && !isToday) continue;
+      if (dayEvents.length === 0 && !exceptionReviews.length && !isToday) continue;
 
       const weekday = date.getDay();
       const dayDiv = createDay(date, weekday, today);
       const normal = dayEvents.filter(event => event.scheduleStatus === "normal");
       const eventsDiv = renderEvents(dayEvents.filter(event => event.scheduleStatus !== "normal"));
       if (normal.length) eventsDiv.appendChild(renderNormalSchedules(normal));
+      if (exceptionReviews.length) eventsDiv.appendChild(renderExceptionReviews(exceptionReviews));
 
       dayDiv.appendChild(eventsDiv);
       monthDiv.appendChild(dayDiv);
@@ -116,4 +118,30 @@ function renderEvents(dayEvents) {
   });
 
   return eventsDiv;
+}
+
+function renderExceptionReviews(entries) {
+  const details = document.createElement("details");
+  details.className = "schedule-exception-reviews";
+  const summary = document.createElement("summary");
+  summary.textContent = "Schedule exceptions under review (" + entries.length + ") — not event listings";
+  details.appendChild(summary);
+  const note = document.createElement("p");
+  note.textContent = "These regular markets are omitted by the current exception rules. Evidence for the full exception schedule is incomplete; some individual closures may already be announced. Check date-specific information from the organiser. Do not assume these markets are open.";
+  details.appendChild(note);
+  const list = document.createElement("ul");
+  for (const entry of entries) {
+    const item = document.createElement("li");
+    const label = entry.link ? document.createElement("a") : document.createElement("span");
+    label.textContent = entry.name;
+    if (entry.link) {
+      label.href = entry.link;
+      label.target = "_blank";
+      label.rel = "noopener noreferrer";
+    }
+    item.appendChild(label);
+    list.appendChild(item);
+  }
+  details.appendChild(list);
+  return details;
 }

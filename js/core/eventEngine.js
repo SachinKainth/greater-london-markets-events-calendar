@@ -240,3 +240,21 @@ export function getEventsForDate(date, calendarData) {
 
   return recurringEvents.concat(individualEvents, getNormalScheduleEvents(date, calendarData));
 }
+
+// Review-only entries never become calendar occurrences. Show a withheld
+// normal listing only when removing its exception would actually restore it.
+export function getScheduleExceptionReviews(date, calendarData) {
+  if (date.getFullYear() !== calendarData.year || !calendarData.holidayReviewEventIds?.length) return [];
+  const reviewIds = new Set(calendarData.holidayReviewEventIds);
+  const dateKey = dateUtils.formatDate(date);
+  const entries = [];
+  for (const rule of calendarData.normalSchedules ?? []) {
+    if (!reviewIds.has(rule.eventId) || !isExcluded(rule, date.getMonth() + 1, dateKey)) continue;
+    const scoped = {...calendarData, normalSchedules: [rule], monthlyEvents: [], weeklyEvents: []};
+    const {exclude, ...usualRule} = rule;
+    if (getNormalScheduleEvents(date, scoped).length !== 0 || !exclude) continue;
+    const possible = getNormalScheduleEvents(date, {...scoped, normalSchedules: [usualRule]});
+    if (possible.length) entries.push({name: possible[0].name, link: possible[0].link});
+  }
+  return entries;
+}

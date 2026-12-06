@@ -1,3 +1,4 @@
+import { holidayReviewEventIds } from "./holidayReview.js";
 // Provisional 2027 schedule. Individually published dates and normal operating
 // patterns are distinct; normal patterns are not confirmed individual openings.
 // Recurring exclusions use 1-based months and ISO YYYY-MM-DD dates.
@@ -3639,6 +3640,7 @@ const individualEvents = [
 export const calendarData = {
   year: 2027,
   status: "provisional",
+  holidayReviewEventIds,
   individualEvents,
   normalSchedules: [
   {
