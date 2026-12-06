@@ -50,3 +50,10 @@ test("Queen's Crescent Christmas closure follows council standing policy, not th
  expect(getScheduleExceptionReviews(new Date("2027-12-25T12:00:00"),calendarData).some(e=>e.name===name)).toBe(false);
  expect(getEventsForDate(new Date("2027-12-18T12:00:00"),calendarData).some(e=>e.name===name)).toBe(true);
 });
+
+test.each(["Blackheath","Highbury Fields"])("%s Sunday closure follows operator standing policy",market=>{
+ const name=market+" Farmers' Market";
+ expect(getEventsForDate(date("2027-12-26"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(getScheduleExceptionReviews(date("2027-12-26"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(getEventsForDate(date("2027-12-19"),calendarData).some(e=>e.name===name)).toBe(true);
+});
