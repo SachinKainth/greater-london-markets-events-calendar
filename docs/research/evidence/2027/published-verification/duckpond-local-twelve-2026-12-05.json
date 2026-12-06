@@ -262,6 +262,32 @@
       "outcome": "retrieved-page-text",
       "locator": "17–21",
       "facts": "Operator location page describes Saturday Lloyd Park Market, 10:00–16:00; does not describe Sunday hot-food-only session."
+    },
+    {
+      "id": "published:2026-12-06:scope-qualification:lloyd",
+      "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "publisher": "Waltham Forest Council",
+      "role": "primary-market-authority",
+      "publicationDate": "2026-07-23",
+      "locator": "13–29",
+      "facts": "Council lists Saturday and Sunday 10:00–16:00; Sunday is limited to hot food stalls, while Saturday offers produce and other food.",
+      "sourceId": "source:https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "outcome": "retrieved-page-text"
+    },
+    {
+      "id": "published:2026-12-06:scope-qualification:richmond",
+      "url": "https://duckpondmarket.com/events?category=Richmond",
+      "publisher": "Duck Pond Market",
+      "role": "primary-organiser",
+      "publicationDate": null,
+      "locator": "93–134,280–312,347–373,459–485",
+      "facts": "Operator edition archive lists 10:30–16:00 in November and December 2026 and 11:00–16:30 for October, September and August 2026 weekends. No precise 2027 seasonal switch established.",
+      "sourceId": "source:https://duckpondmarket.com/events?category=Richmond",
+      "consultedOn": "2026-12-06",
+      "timePrecision": "date",
+      "outcome": "retrieved-page-text"
     }
   ],
   "checks": [
@@ -388,18 +414,13 @@
       "productionId": "lloydParkMarket",
       "scope": "normal",
       "field": "name",
-      "value": "Lloyd Park Market",
+      "value": "Lloyd Park Market (Sunday: hot food stalls only)",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "not-established",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:duckpond-local-twelve:lloyd",
-        "published:2026-12-06:local-recheck:lloydParkMarket:operator",
-        "published:2026-12-06:local-recheck:lloydParkMarket:find-us",
-        "published:2026-12-06:local-recheck:lloydParkMarket:council",
-        "published:2026-12-06:evening-material:lloyd-council",
-        "published:2026-12-06:evening-material:lloyd-operator"
+        "published:2026-12-06:scope-qualification:lloyd"
       ],
-      "rationale": "Market identity is corroborated, but council expressly distinguishes Sunday hot-food-only from Saturday produce trading; operator pages advertise Saturdays only. The generic name on both days still needs a visitor-facing scope qualification. Fresh council and operator pages reproduce the distinction. A separately qualified Sunday name/visitor scope requires a deliberate schema or display change, not a silent promotion.",
+      "rationale": "The council explicitly distinguishes Sunday hot-food-only from Saturday produce trading. Use a qualified name throughout this 2027 normal rule, so both days retain identity and visitors can distinguish the Sunday offering. No independent claim of Saturday-only operation; preserve operator's Saturday-only listing as scope evidence.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -421,10 +442,24 @@
             "published:2026-12-06:local-recheck:lloydParkMarket:council"
           ],
           "rationale": "Market identity is corroborated, but council expressly distinguishes Sunday hot-food-only from Saturday produce trading; operator pages advertise Saturdays only. The generic name on both days still needs a visitor-facing scope qualification."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "not-established",
+          "value": "Lloyd Park Market",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:lloyd",
+            "published:2026-12-06:local-recheck:lloydParkMarket:operator",
+            "published:2026-12-06:local-recheck:lloydParkMarket:find-us",
+            "published:2026-12-06:local-recheck:lloydParkMarket:council",
+            "published:2026-12-06:evening-material:lloyd-council",
+            "published:2026-12-06:evening-material:lloyd-operator"
+          ],
+          "rationale": "Market identity is corroborated, but council expressly distinguishes Sunday hot-food-only from Saturday produce trading; operator pages advertise Saturdays only. The generic name on both days still needs a visitor-facing scope qualification. Fresh council and operator pages reproduce the distinction. A separately qualified Sunday name/visitor scope requires a deliberate schema or display change, not a silent promotion."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Design a tested weekday-specific visitor scope qualifier, or obtain direct confirmation from operator of Sunday food-only operation."
+      "nextReviewTrigger": "Recheck council and operator for any change in Sunday provision."
     },
     {
       "productionId": "lloydParkMarket",
@@ -503,18 +538,13 @@
       "productionId": "richmondDuckPondMarket",
       "scope": "normal",
       "field": "hours",
-      "value": "10:30–16:00 (approximate)",
+      "value": "Hours vary seasonally; check organiser",
       "scopeBasis": "standing-pattern-not-confirmed-dates",
-      "status": "disputed",
+      "status": "supported",
       "observationIds": [
-        "published:2026-12-05:duckpond-local-twelve:richmond",
-        "published:2026-12-05:duckpond-local-twelve:aft",
-        "published:2026-12-06:second-dispute:richmondDuckPondMarket:operator",
-        "published:2026-12-06:second-dispute:richmondDuckPondMarket:tourism",
-        "published:2026-12-06:evening-material:richmond-archive",
-        "published:2026-12-06:evening-material:richmond-venue"
+        "published:2026-12-06:scope-qualification:richmond"
       ],
-      "rationale": "Operator December 2026 editions show 10:30–16:00 on both weekend days, but VisitRichmond's 2026 timetable says Saturday 11:00 and Sunday 10:30, and its seasonal note separately says summer 11:00–16:30/winter 10:30–16:00. Earlier Artisan Food Trail 2027 Saturday listings also differ. Approximate published annual hours are not sufficiently supported for all seasons; retain dispute until operator releases 2027 hours. Newly inspected operator archive explicitly demonstrates 11:00–16:30 in August–October 2026 and 10:30–16:00 in November/December 2026 on both weekend days; annual fixed winter hours remain disputed. Venue corroborates recurrence only.",
+      "rationale": "Replace disputed all-year winter clock range with an accurate variable-season statement. Dated operator archive establishes materially different hours in different seasons; do not claim precise 2027 times or transition dates. Historical disputed value and competing observations remain in history.",
       "reviewHistory": [
         {
           "reviewedOn": "2026-12-05",
@@ -537,10 +567,24 @@
             "published:2026-12-06:second-dispute:richmondDuckPondMarket:tourism"
           ],
           "rationale": "Operator December 2026 editions show 10:30–16:00 on both weekend days, but VisitRichmond's 2026 timetable says Saturday 11:00 and Sunday 10:30, and its seasonal note separately says summer 11:00–16:30/winter 10:30–16:00. Earlier Artisan Food Trail 2027 Saturday listings also differ. Approximate published annual hours are not sufficiently supported for all seasons; retain dispute until operator releases 2027 hours."
+        },
+        {
+          "reviewedOn": "2026-12-06",
+          "status": "disputed",
+          "value": "10:30–16:00 (approximate)",
+          "observationIds": [
+            "published:2026-12-05:duckpond-local-twelve:richmond",
+            "published:2026-12-05:duckpond-local-twelve:aft",
+            "published:2026-12-06:second-dispute:richmondDuckPondMarket:operator",
+            "published:2026-12-06:second-dispute:richmondDuckPondMarket:tourism",
+            "published:2026-12-06:evening-material:richmond-archive",
+            "published:2026-12-06:evening-material:richmond-venue"
+          ],
+          "rationale": "Operator December 2026 editions show 10:30–16:00 on both weekend days, but VisitRichmond's 2026 timetable says Saturday 11:00 and Sunday 10:30, and its seasonal note separately says summer 11:00–16:30/winter 10:30–16:00. Earlier Artisan Food Trail 2027 Saturday listings also differ. Approximate published annual hours are not sufficiently supported for all seasons; retain dispute until operator releases 2027 hours. Newly inspected operator archive explicitly demonstrates 11:00–16:30 in August–October 2026 and 10:30–16:00 in November/December 2026 on both weekend days; annual fixed winter hours remain disputed. Venue corroborates recurrence only."
         }
       ],
       "reviewedOn": "2026-12-06",
-      "nextReviewTrigger": "Recheck 2027 operator listings for seasonal transitions; consider a clearly labelled variable-hours display rather than a single all-year estimate."
+      "nextReviewTrigger": "Check operator's individual 2027 dates and seasonal schedule before publishing precise times."
     },
     {
       "productionId": "richmondDuckPondMarket",

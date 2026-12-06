@@ -195,7 +195,8 @@ function validateNormalSchedules(rules, calendarData) {
     // 24:00 represents midnight at the end of the scheduled day, as a close only.
     for (const hours of [...Object.values(rule.days), ...Object.values(hoursByDate)]) {
       if (hours === null) continue;
-      if (!hours || !validClock(hours.opens) || !(validClock(hours.closes) || hours.closes === "24:00") || hours.opens >= hours.closes ||
+      if (hours?.variable === true && Object.keys(hours).length === 1) continue;
+      if (!hours || Object.hasOwn(hours, "variable") || !validClock(hours.opens) || !(validClock(hours.closes) || hours.closes === "24:00") || hours.opens >= hours.closes ||
           (hours.approximate !== undefined && typeof hours.approximate !== "boolean")) {
         throw new TypeError("Invalid normal schedule hours");
       }
@@ -225,6 +226,7 @@ export function getNormalScheduleEvents(date, calendarData) {
     // Overrides change hours only; they never add a date or bypass an exclusion.
     const hours = Object.hasOwn(rule.hoursByDate || {}, dateKey) ? rule.hoursByDate[dateKey] : rule.days[weekday];
     if (hours === null) delete event.time;
+    else if (hours.variable === true) event.time = "Hours vary seasonally; check organiser";
     else event.time = hours.opens + "–" + hours.closes + (hours.approximate ? " (approximate)" : "");
     return { ...event, scheduleStatus: "normal" };
   });
