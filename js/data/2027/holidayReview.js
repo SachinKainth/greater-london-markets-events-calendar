@@ -94,7 +94,6 @@ export const holidayReviewEventIds = [
   "portobelloRoadMarket",
   "primroseHillFoodMarket",
   "princessMayCarBoot",
-  "queensCrescentMarket",
   "queensMarket",
   "queensSquareMarket",
   "queensSundayMarket",

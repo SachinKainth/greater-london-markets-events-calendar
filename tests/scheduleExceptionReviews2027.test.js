@@ -43,3 +43,10 @@ test("visitor display separates reviewed exceptions from real events even on oth
  expect(group.closest(".day").querySelector(".event, .normal-schedules")).toBeNull();
  expect(group.querySelector("a").href).toBe("https://www.lfm.org.uk/markets/ealing/");
 });
+
+test("Queen's Crescent Christmas closure follows council standing policy, not the exception review list",()=>{
+ const name="Queen's Crescent Market";
+ expect(getEventsForDate(new Date("2027-12-25T12:00:00"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(getScheduleExceptionReviews(new Date("2027-12-25T12:00:00"),calendarData).some(e=>e.name===name)).toBe(false);
+ expect(getEventsForDate(new Date("2027-12-18T12:00:00"),calendarData).some(e=>e.name===name)).toBe(true);
+});
