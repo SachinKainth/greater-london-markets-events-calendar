@@ -1,10 +1,14 @@
 import process from "node:process";
-import {readdirSync} from "node:fs";
+import {readdirSync,readFileSync} from "node:fs";
+import {parseStrictJson} from "./validation/strictJson.js";
 import {eventCatalog} from "../js/data/eventCatalog.js";
 import {getCalendarData} from "../js/data/index.js";
 import {validateEventData} from "./validation/eventData.js";
 import {reviewCalendarSemantics} from "./validation/calendarSemantics.js";
 
+// Detect repeated keys in the canonical source before accepting imported data.
+const rawCatalog=parseStrictJson(readFileSync(new URL("../data/event-catalog.json",import.meta.url),"utf8"),"data/event-catalog.json");
+if(JSON.stringify(rawCatalog)!==JSON.stringify(eventCatalog))throw new Error("Catalogue adapter differs from canonical JSON");
 const years=readdirSync(new URL("../js/data/",import.meta.url),{withFileTypes:true})
   .filter(entry=>entry.isDirectory() && /^\d{4}$/.test(entry.name))
   .map(entry=>Number(entry.name)).sort((a,b)=>a-b);

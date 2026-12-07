@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://sachinkainth.github.io/greater-london-markets-events-calendar/data/schemas/event-catalog.schema.json",
+  "title": "Published event catalogue — structural contract",
+  "description": "Object indexed by stable event identity. Semantic rules (including admission/geography evidence, URLs, times and override precedence) remain enforced by scripts/validation/eventData.js.",
+  "type": "object",
+  "minProperties": 1,
+  "additionalProperties": {
+    "allOf": [
+      {
+        "$ref": "#/$defs/fields"
+      },
+      {
+        "required": [
+          "name",
+          "class",
+          "category"
+        ]
+      }
+    ],
+    "properties": {
+      "overridesByMonth": {
+        "type": "object",
+        "propertyNames": {
+          "pattern": "^(?:[1-9]|1[0-2])$"
+        },
+        "additionalProperties": {
+          "$ref": "#/$defs/fields"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fields": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "location": {
+          "type": "string",
+          "minLength": 1
+        },
+        "class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "area": {
+          "type": "string",
+          "minLength": 1
+        },
+        "category": {
+          "enum": [
+            "markets",
+            "makers-artisan",
+            "art-markets",
+            "fairs",
+            "exhibitions",
+            "pop-ups"
+          ]
+        },
+        "time": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "link": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "appendDateToLink": {
+          "type": "boolean"
+        },
+        "admission": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "geography": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "organiser": {
+          "type": "string"
+        },
+        "neighbourhood": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
