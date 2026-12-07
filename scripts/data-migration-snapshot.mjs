@@ -60,5 +60,5 @@ const out=process.argv[2];
 if(!out)throw new Error("Usage: node scripts/data-migration-snapshot.mjs <manifest.json> [details.json]");
 writeFileSync(out,JSON.stringify(canonical(manifest),null,2)+"\n");
 if(process.argv[3])writeFileSync(process.argv[3],encode(details)+"\n");
-console.log("MIGRATION_BASELINE "+JSON.stringify({catalogue:manifest.catalogue,annual:manifest.annual.map(({days,...a})=>a),validation:manifest.validation,publishedAudit:manifest.publishedAudit,fullSha256:manifest.fullSha256}));
+console.log("MIGRATION_BASELINE "+JSON.stringify({catalogue:manifest.catalogue,annual:manifest.annual.map(a=>({year:a.year,rawSha256:a.rawSha256,dayCount:a.dayCount,counts:a.counts,reviewCount:a.reviewCount,identityCount:a.identityCount,sha256:a.sha256})),validation:manifest.validation,publishedAudit:manifest.publishedAudit,fullSha256:manifest.fullSha256}));
 if(validation.errors.length)process.exitCode=1;
