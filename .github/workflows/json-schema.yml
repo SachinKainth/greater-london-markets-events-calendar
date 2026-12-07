@@ -1,0 +1,29 @@
+name: Canonical JSON Schema validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'js/data/**'
+      - 'scripts/validate-json-schema.mjs'
+      - 'scripts/validation/strictJson.js'
+      - '.github/workflows/json-schema.yml'
+permissions:
+  contents: read
+jobs:
+  json-schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated pinned schema validator
+        run: |
+          mkdir -p "$RUNNER_TEMP/calendar-schema-tools"
+          npm install --prefix "$RUNNER_TEMP/calendar-schema-tools" --no-audit --no-fund --ignore-scripts ajv@8.17.1
+          echo "CALENDAR_SCHEMA_TOOLS=$RUNNER_TEMP/calendar-schema-tools" >> "$GITHUB_ENV"
+      - name: Validate canonical JSON and negative controls
+        run: node scripts/validate-json-schema.mjs
