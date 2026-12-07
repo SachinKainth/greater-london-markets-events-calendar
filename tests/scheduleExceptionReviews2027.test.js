@@ -9,7 +9,7 @@ test("the generated browser index matches all current unresolved normal exclusio
  const report=auditPublishedClaims(publishedClaimInventory(),readPublishedChecks(process.cwd()));
  const expected=[...new Set(report.outstanding.filter(r=>r.scope==="normal"&&r.field==="exclusions").map(r=>r.productionId))].sort();
  expect(calendarData.holidayReviewEventIds).toEqual(expected);
- expect(readFileSync("js/data/2027/holidayReview.js","utf8")).toBe("// Generated from the published-claim audit; regenerate using scripts/evidence/holidayReviewData.js.\nexport const holidayReviewEventIds = "+JSON.stringify(expected,null,2)+";\n");
+ expect(readFileSync("data/2027/holiday-review.json","utf8")).toBe(JSON.stringify(expected,null,2)+"\n");
 });
 const date=key=>new Date(key+"T12:00:00");
 test("review-only entries never add a scheduled occurrence or expose projected hours",()=>{

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Generated review-only event IDs",
+  "description": "Derived from outstanding normal-exclusion claims by scripts/evidence/holidayReviewData.js. Not confirmed openings.",
+  "type": "array",
+  "uniqueItems": true,
+  "items": {
+    "type": "string",
+    "minLength": 1
+  }
+}
