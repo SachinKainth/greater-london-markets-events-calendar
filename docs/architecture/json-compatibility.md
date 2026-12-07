@@ -1,0 +1,9 @@
+# JSON import compatibility probe (#410)
+
+Synthetic fixture only; no production records migrated. Candidate strategy: native static JSON modules using import attributes (`with {type:"json"}`) in thin JavaScript compatibility adapters at existing module paths. This preserves synchronous shared catalogue access and the asynchronous annual module loader, avoids a runtime fetch/initialization refactor or generated second canonical copy, and requires JSON MIME types and support across the deployed browser/runtime toolchain.
+
+Tests: Node 20 and 24 standalone native imports; existing Jest/Babel pipeline imports the same module; real Chromium application test loads the same fixture from the existing repository-subpath static test server (application/json). Existing browser test records jsonImportProbe. Actual hosted browser and cross-browser support still require verification. If compatibility fails, investigate deliberate generated adapters or explicit async loading rather than weakening checks.
+
+Strict JSON build-time parsing first uses JSON.parse for complete syntax validation, then lexes valid JSON to reject repeated decoded object member names in each scope, including Unicode escape equivalents and nested records; no runtime parser dependency. Tests distinguish repeats in separate objects, escaped string contents, malformed JSON and own __proto__ keys. It is not a full domain schema; existing #43 validators continue enforcing semantics. Subsequent migration will wire strict parsing into validation, add portable structural schema and compare all data against #411's frozen baseline.
+
+No event data, annual selection or runtime module has been changed. Fixture and probe can remain in tests; no production import references them. Root-wide deployment of test files is existing #36 scope.

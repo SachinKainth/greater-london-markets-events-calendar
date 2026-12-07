@@ -1,0 +1,26 @@
+name: JSON module compatibility
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'js/data/**'
+      - 'tests/fixtures/json-compatibility/**'
+      - 'tests/jsonCompatibility.test.js'
+      - 'scripts/json-compatibility.mjs'
+      - 'scripts/validation/strictJson.js'
+      - '.github/workflows/json-compatibility.yml'
+permissions:
+  contents: read
+jobs:
+  json-node:
+    strategy:
+      matrix:
+        node: ['20', '24']
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+      - run: node scripts/json-compatibility.mjs

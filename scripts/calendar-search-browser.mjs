@@ -17,7 +17,7 @@ const {AxeBuilder}=require("@axe-core/playwright");
 const root=fileURLToPath(new URL("../",import.meta.url));
 const output=resolve(process.env.CALENDAR_BROWSER_OUTPUT??"browser-evidence");
 await mkdir(output,{recursive:true});
-const mime={".html":"text/html",".js":"text/javascript",".css":"text/css",".png":"image/png"};
+const mime={".html":"text/html",".js":"text/javascript",".css":"text/css",".png":"image/png",".json":"application/json"};
 const server=createServer(async(req,res)=>{
  try{
   const path=new URL(req.url,"http://localhost").pathname;
@@ -61,6 +61,13 @@ try{
     const start=Date.now();await page.goto(url+"?keep=yes#month5");
     await query.waitFor();await expectMatches(initial);
     const readyMs=Date.now()-start;
+    const jsonProbe=await page.evaluate(async()=>{
+      const module=await import("./tests/fixtures/json-compatibility/probe.js");
+      return module.data;
+    });
+    assert.equal(jsonProbe.records[0].name,"Café – test");
+    assert.equal(jsonProbe.records[0].overrides.admission,null);
+    assert.equal(jsonProbe.records[0].overrides.appendDateToLink,false);
     assert.equal(await page.locator(".month").count(),12);
     assert.equal(await page.locator("#today").count(),1);
     assert.equal(await page.locator(".normal-schedules[open]").count(),0);
@@ -109,7 +116,7 @@ try{
     const axe=await new AxeBuilder({page}).analyze();
     const accessibility=axe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
     await page.screenshot({path:join(output,year+"-"+viewport+".png")});
-    const entry={year,viewport,readyMs,initialNodes,queries:times,accessibility,errors,failed,overflow,coverage:await page.locator("#filterCoverage").textContent()};
+    const entry={year,viewport,readyMs,initialNodes,jsonImportProbe:true,queries:times,accessibility,errors,failed,overflow,coverage:await page.locator("#filterCoverage").textContent()};
     report.cases.push(entry);
     console.log("CALENDAR_BROWSER "+JSON.stringify(entry));
     assert.deepEqual(errors,[]);
