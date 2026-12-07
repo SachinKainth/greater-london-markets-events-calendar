@@ -49,5 +49,8 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
   }
   browser.addEventListener("popstate",restore,{signal:abort.signal});
   render();
+  // Initial fragments may be parsed before asynchronous annual data arrives.
+  const anchor=browser.location.hash.slice(1);
+  if(/^(?:today|month(?:[0-9]|1[01]))$/.test(anchor))browser.document.getElementById(anchor)?.scrollIntoView?.();
   return Object.freeze({getState:()=>state,index,clear(){state=initialFilterState(index.year);adapter.setState(state);const search=writeFilterUrl(state,browser.location.search);browser.history.replaceState(browser.history.state,"",browser.location.pathname+(search?"?"+search:"")+browser.location.hash);render();},dispose(){abort.abort();adapter.dispose();}});
 }

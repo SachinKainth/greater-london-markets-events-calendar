@@ -1,0 +1,125 @@
+// Real-browser checks for the production application, not the React experiment.
+// Install isolated, pinned browser tooling outside the checkout.
+import {createRequire} from "node:module";
+import {createServer} from "node:http";
+import {readFile,mkdir,writeFile} from "node:fs/promises";
+import {resolve,join,extname,sep} from "node:path";
+import {fileURLToPath} from "node:url";
+import {Buffer} from "node:buffer";
+import process from "node:process";
+import assert from "node:assert/strict";
+import {getCalendarData} from "../js/data/index.js";
+import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
+import {initialFilterState,reduceFilters,selectOccurrenceMatches} from "../js/core/filterState.js";
+const require=createRequire(join(process.env.CALENDAR_BROWSER_TOOLS,"package.json"));
+const {chromium}=require("playwright");
+const {AxeBuilder}=require("@axe-core/playwright");
+const root=fileURLToPath(new URL("../",import.meta.url));
+const output=resolve(process.env.CALENDAR_BROWSER_OUTPUT??"browser-evidence");
+await mkdir(output,{recursive:true});
+const mime={".html":"text/html",".js":"text/javascript",".css":"text/css",".png":"image/png"};
+const server=createServer(async(req,res)=>{
+ try{
+  const path=new URL(req.url,"http://localhost").pathname;
+  const route=/^\/(2026|2027)\/calendar\/(.+)$/.exec(path);
+  if(!route)throw Error("path");
+  const file=resolve(root,route[2]);
+  if(!file.startsWith(resolve(root)+sep))throw Error("path");
+  let body=await readFile(file);
+  if(route[2]==="config/calendar.config.js")body=Buffer.from(body.toString().replace(/ACTIVE_YEAR = \d{4}/,"ACTIVE_YEAR = "+route[1]));
+  res.writeHead(200,{"Content-Type":mime[extname(file)]??"application/octet-stream"});res.end(body);
+ }catch{res.writeHead(404);res.end();}
+});
+await new Promise(r=>server.listen(0,"127.0.0.1",r));
+const origin="http://127.0.0.1:"+server.address().port;
+const browser=await chromium.launch();
+const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[]};
+try{
+ for(const year of [2026,2027]){
+  const index=buildOccurrenceIndex(await getCalendarData(year));
+  const initial=initialFilterState(year);
+  for(const [viewport,width,height] of [["desktop",1440,1000],["mobile",390,844]]){
+   const context=await browser.newContext({viewport:{width,height},timezoneId:"Europe/London"});
+   try{
+    const page=await context.newPage();await page.clock.setFixedTime(new Date(year+"-06-15T12:00:00Z"));
+    const errors=[],failed=[];
+    page.on("pageerror",error=>errors.push(String(error)));
+    page.on("response",response=>{if(response.url().startsWith(origin)&&response.status()>=400)failed.push(response.url());});
+    const url=origin+"/"+year+"/calendar/index.html";
+    const result=page.locator("#filterResults");
+    const query=page.locator("#filter-query");
+    async function expectMatches(state){
+     const rows=selectOccurrenceMatches(index,state);
+     const normal=rows.filter(m=>m.occurrence.kind==="normal").length;
+     await page.waitForFunction(({count,normal})=>{
+       const status=document.getElementById("filterResults")?.textContent??"";
+       return count===0?status.startsWith("No matching events"):status.startsWith(count+" matching occurrences — "+(count-normal)+" dated or legacy recurring; "+normal+" usual market patterns");
+     },{count:rows.length,normal});
+     assert.equal(await page.locator(".event:not(.normal-schedules .event)").count(),rows.length-normal);
+     assert.equal(await page.locator(".normal-schedules").evaluateAll(nodes=>nodes.reduce((n,g)=>n+Number(g.dataset.count),0)),normal);
+     return rows.length;
+    }
+    const start=Date.now();await page.goto(url+"?keep=yes#month5");
+    await query.waitFor();await expectMatches(initial);
+    const readyMs=Date.now()-start;
+    assert.equal(await page.locator(".month").count(),12);
+    assert.equal(await page.locator("#today").count(),1);
+    assert.equal(await page.locator(".normal-schedules[open]").count(),0);
+    assert.equal(await page.locator(".title").last().textContent(),"Greater London Markets & Events Calendar "+year);
+    const initialNodes=await page.locator("*").count();
+    const times=[];
+    for(const text of ["art","chiswick","no-such-event-abcdef",""]){
+     const t=Date.now();await query.fill(text);
+     await expectMatches(reduceFilters(initial,{type:"query",value:text}));
+     times.push({query:text,ms:Date.now()-t});
+     assert.equal(await query.evaluate(node=>document.activeElement===node),true);
+    }
+    await query.fill("art");await expectMatches(reduceFilters(initial,{type:"query",value:"art"}));
+    assert.equal(new URL(page.url()).hash,"#month5");
+    assert.equal(new URL(page.url()).searchParams.get("keep"),"yes");
+    await page.reload();await query.waitFor();assert.equal(await query.inputValue(),"art");
+    await expectMatches(reduceFilters(initial,{type:"query",value:"art"}));
+    const advanced=page.locator(".advanced-filters");
+    if(!await advanced.evaluate(node=>node.open))await advanced.locator("summary").click();
+    await page.locator("#filter-category-markets").check();
+    let state=reduceFilters(reduceFilters(initial,{type:"query",value:"art"}),{type:"categories",value:["markets"]});
+    await expectMatches(state);
+    await page.getByRole("button",{name:"Next 7 days",exact:true}).click();
+    state=reduceFilters(state,{type:"dates",from:year+"-06-15",to:year+"-06-21"});await expectMatches(state);
+    await page.locator("#filter-borough-E09000009").check();
+    state=reduceFilters(state,{type:"geography",value:{boroughIds:["E09000009"]}});await expectMatches(state);
+    await page.locator("#filter-admission").selectOption("free");
+    state=reduceFilters(state,{type:"admission",value:{status:"free"}});await expectMatches(state);
+    await page.getByRole("button",{name:"Clear all filters",exact:true}).click();await expectMatches(initial);
+    assert.equal(new URL(page.url()).searchParams.get("q"),null);
+    assert.equal(new URL(page.url()).searchParams.get("keep"),"yes");
+    if(year===2027){
+     const group=page.locator(".normal-schedules").first();await group.locator("summary").focus();
+     await page.keyboard.press("Enter");await group.locator(".event").first().waitFor();
+     assert.equal(await group.evaluate(node=>node.open),true);
+     assert.equal(await group.locator(".normal-schedule-note").count(),1);
+     await group.locator("summary").click();
+    }
+    await page.locator("#todayNav a").click();assert.equal(new URL(page.url()).hash,"#today");
+    await page.locator("#monthNav a").nth(11).click();assert.equal(new URL(page.url()).hash,"#month11");
+    // Open controls for accessibility and viewport verification.
+    if(!await advanced.evaluate(node=>node.open))await advanced.locator("summary").click();
+    await page.evaluate(()=>window.scrollTo(0,0));
+    const overflow=await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth);
+    assert(!overflow,"Horizontal overflow");
+    const axe=await new AxeBuilder({page}).analyze();
+    const accessibility=axe.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}));
+    await page.screenshot({path:join(output,year+"-"+viewport+".png")});
+    const entry={year,viewport,readyMs,initialNodes,queries:times,accessibility,errors,failed,overflow,coverage:await page.locator("#filterCoverage").textContent()};
+    report.cases.push(entry);
+    console.log("CALENDAR_BROWSER "+JSON.stringify(entry));
+    assert.deepEqual(errors,[]);
+    // The local server intentionally has no generated deployment metadata.
+    assert.deepEqual(failed.filter(url=>!url.includes("/js/build-meta.js")),[]);
+    assert(!accessibility.some(v=>["serious","critical"].includes(v.impact)),"Serious/critical accessibility defect");
+   }finally{await context.close();}
+  }
+ }
+}finally{
+ await writeFile(join(output,"report.json"),JSON.stringify(report,null,2)+"\n");await browser.close();server.close();
+}

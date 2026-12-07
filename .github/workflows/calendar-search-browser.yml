@@ -1,0 +1,40 @@
+name: Calendar search browser checks
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'js/**'
+      - 'css/**'
+      - 'index.html'
+      - 'config/**'
+      - 'scripts/calendar-search-browser.mjs'
+      - '.github/workflows/calendar-search-browser.yml'
+permissions:
+  contents: read
+jobs:
+  browser-search:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CALENDAR_BROWSER_TOOLS: ${{ runner.temp }}/calendar-browser-tools
+      CALENDAR_BROWSER_OUTPUT: ${{ runner.temp }}/calendar-browser-evidence
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated pinned browser tooling
+        run: |
+          mkdir -p "$CALENDAR_BROWSER_TOOLS" "$CALENDAR_BROWSER_OUTPUT"
+          npm install --prefix "$CALENDAR_BROWSER_TOOLS" --no-audit --no-fund playwright@1.65.2 @axe-core/playwright@4.14.1
+          "$CALENDAR_BROWSER_TOOLS/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Test real calendar in Chromium
+        run: node scripts/calendar-search-browser.mjs
+      - name: Upload browser evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: calendar-search-browser
+          path: ${{ env.CALENDAR_BROWSER_OUTPUT }}/
+          if-no-files-found: warn
+          retention-days: 14
