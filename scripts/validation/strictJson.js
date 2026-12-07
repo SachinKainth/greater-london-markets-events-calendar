@@ -5,7 +5,7 @@ export function parseStrictJson(source,label="JSON"){
   if(typeof source!=="string")throw new TypeError(label+": expected JSON text");
   let value;
   try{value=JSON.parse(source);}catch(cause){throw new SyntaxError(label+": "+cause.message,{cause});}
-  const token=/"(?:[^"\\\u0000-\u001f]|\\(?:["\\/bfnrt]|u[0-9a-fA-F]{4}))*"|[{}\[\]:,]|-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?|true|false|null/g;
+  const token=/"(?:[^"\\]|\\.)*"|[{}[\]:,]|-?(?:0|[1-9]\d*)(?:\.\d+)?(?:[eE][+-]?\d+)?|true|false|null/g;
   const stack=[];
   let current;
   while((current=token.exec(source))!==null){
