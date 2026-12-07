@@ -1,3 +1,4 @@
+import {formatDate} from "../../js/core/dateUtils.js";
 import {categories,boroughs} from "./model.js";
 export const monthNames=["January","February","March","April","May","June","July","August","September","October","November","December"];
 export function updateUrl(state,toUrl){
@@ -12,3 +13,5 @@ export const controls=[
  {key:"radius",label:"Example radius (miles)",options:["","3","6","10"]}
 ];
 export const caution="Architecture experiment — prices, boroughs and distances are synthetic test fixtures, not visitor information. Regular schedules are usual patterns, not confirmed dates.";
+
+export const today = formatDate(new Date());

@@ -1,5 +1,5 @@
 import {buildYear,derive,fromUrl,toUrl,summary,initial} from "./model.js";
-import {monthNames,controls,caution,updateUrl} from "./shared.js";
+import {monthNames,controls,caution,updateUrl,today} from "./shared.js";
 import "./style.css";
 const t0=performance.now(),days=buildYear(),modelMs=performance.now()-t0;
 let state=fromUrl(location.search);
@@ -19,6 +19,7 @@ function sync(){for(const c of controls){const input=inputs.get(c.key);if(c.mult
 el("button","Clear",filter).addEventListener("click",()=>{state={...initial};sync();render();});
 const status=el("p",null,root);status.id="result";status.setAttribute("role","status");status.setAttribute("aria-live","polite");
 const nav=el("nav",null,root);nav.setAttribute("aria-label","Months");for(const [i,m] of monthNames.entries())el("a",m.slice(0,3),nav).href="#month"+i;
+el("a","Today",nav).href="#today";
 const main=el("main",null,root);
 function event(e,list){const item=el("li",null,list);if(e.link)el("a",e.name,item).href=e.link;else item.append(e.name);item.append(" | "+e.location+(e.time?" | "+e.time:""));}
 function render(){
@@ -29,8 +30,8 @@ function render(){
  const fragment=document.createDocumentFragment();
  for(const [i,m] of monthNames.entries()){
   const month=el("section",null,fragment);month.className="month";month.id="month"+i;el("h2",m,month);
-  for(const d of result.filter(d=>d.month===i&&(d.events.length||d.reviews.length))){
-   const day=el("section",null,month);day.className="day";el("h3",d.date,day);
+  for(const d of result.filter(d=>d.month===i&&(d.events.length||d.reviews.length||d.date===today))){
+   const day=el("section",null,month);day.className="day";if(d.date===today)day.id="today";el("h3",d.date,day);
    const list=el("ul",null,day);d.events.filter(e=>e.scheduleStatus!=="normal").forEach(e=>event(e,list));
    const normal=d.events.filter(e=>e.scheduleStatus==="normal");
    if(normal.length){const details=el("details",null,day);details.dataset.date=d.date;el("summary","Regular markets ("+normal.length+") — check before travel",details);
