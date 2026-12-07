@@ -34,6 +34,7 @@ export async function lookupPostcode(input,{fetcher=globalThis.fetch,signal}={})
 }
 export const lookupMessages=Object.freeze({
   invalid:"Enter a complete UK postcode, for example SW1A 1AA.",
+  "invalid-radius":"Choose a radius between 0.25 and 50 miles.",
   "not-found":"This postcode was not recognised or is no longer active.",
   busy:"The postcode service is busy. Please try again.",
   unavailable:"Postcode lookup is unavailable. You can still use the other filters.",
