@@ -1,0 +1,827 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "experimentHead": "3ad82972aa264960dc40b700b44431718ec75963",
+    "runId": 47817640110,
+    "jobId": 146623756443,
+    "artifactId": 16059106147,
+    "measuredOn": "2026-12-07",
+    "extraction": "COMPARISON_RESULT log records and Vite rounded build size lines; full artifact retained by GitHub temporarily"
+  },
+  "firstRun": {
+    "head": "88159fdf60ac8c3b376c582a5236881757a18d4e",
+    "runId": 47717648778,
+    "artifactId": 16015938922
+  },
+  "scope": {
+    "year": 2027,
+    "explicit": 626,
+    "normal": 24377,
+    "identities": 328,
+    "trialCount": 3,
+    "syntheticAdmissionAndGeography": true,
+    "realBrowser": "local headless Chromium on GitHub runner",
+    "viewport": {
+      "desktop": [
+        1440,
+        1000
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    }
+  },
+  "assets": [
+    "dist/assets/style-kSjgIPUB.css     0.83 kB │ gzip:  0.45 kB",
+    "dist/assets/vanilla-C_aIWU0q.js    2.70 kB │ gzip:  1.28 kB",
+    "dist/assets/style-CwK3TxnB.js    171.86 kB │ gzip: 31.82 kB",
+    "dist/assets/react-COMRhRLV.js    220.65 kB │ gzip: 69.23 kB"
+  ],
+  "groups": [
+    {
+      "label": "desktop",
+      "mode": "baseline",
+      "initialMedianMs": 324,
+      "initialRangeMs": [
+        323,
+        348
+      ],
+      "filterMedianMs": null,
+      "filterRangeMs": null,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ]
+    },
+    {
+      "label": "desktop",
+      "mode": "vanilla",
+      "initialMedianMs": 324,
+      "initialRangeMs": [
+        312,
+        332
+      ],
+      "filterMedianMs": 42,
+      "filterRangeMs": [
+        19,
+        78
+      ],
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ]
+    },
+    {
+      "label": "desktop",
+      "mode": "react",
+      "initialMedianMs": 349,
+      "initialRangeMs": [
+        345,
+        401
+      ],
+      "filterMedianMs": 37,
+      "filterRangeMs": [
+        22,
+        67
+      ],
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ]
+    },
+    {
+      "label": "mobile",
+      "mode": "baseline",
+      "initialMedianMs": 317,
+      "initialRangeMs": [
+        314,
+        322
+      ],
+      "filterMedianMs": null,
+      "filterRangeMs": null,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ]
+    },
+    {
+      "label": "mobile",
+      "mode": "vanilla",
+      "initialMedianMs": 316,
+      "initialRangeMs": [
+        313,
+        331
+      ],
+      "filterMedianMs": 41.5,
+      "filterRangeMs": [
+        20,
+        62
+      ],
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ]
+    },
+    {
+      "label": "mobile",
+      "mode": "react",
+      "initialMedianMs": 332,
+      "initialRangeMs": [
+        311,
+        334
+      ],
+      "filterMedianMs": 35.5,
+      "filterRangeMs": [
+        23,
+        65
+      ],
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "trial": 1,
+      "mode": "baseline",
+      "label": "desktop",
+      "initialMs": 348,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 1,
+      "mode": "vanilla",
+      "label": "desktop",
+      "initialMs": 332,
+      "modelMs": 199,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 36,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 53,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 29,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 78,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 1,
+      "mode": "react",
+      "label": "desktop",
+      "initialMs": 401,
+      "modelMs": 235,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 30,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 44,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 22,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 67,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 1,
+      "mode": "baseline",
+      "label": "mobile",
+      "initialMs": 322,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 1,
+      "mode": "vanilla",
+      "label": "mobile",
+      "initialMs": 316,
+      "modelMs": 196,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 35,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 48,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 20,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 62,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 1,
+      "mode": "react",
+      "label": "mobile",
+      "initialMs": 334,
+      "modelMs": 192,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 26,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 43,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 23,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 65,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 2,
+      "mode": "vanilla",
+      "label": "desktop",
+      "initialMs": 312,
+      "modelMs": 189,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 34,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 50,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 21,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 66,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 2,
+      "mode": "react",
+      "label": "desktop",
+      "initialMs": 349,
+      "modelMs": 196,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 30,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 45,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 24,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 65,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 2,
+      "mode": "baseline",
+      "label": "desktop",
+      "initialMs": 323,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 2,
+      "mode": "vanilla",
+      "label": "mobile",
+      "initialMs": 313,
+      "modelMs": 191,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 33,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 50,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 20,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 62,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 2,
+      "mode": "react",
+      "label": "mobile",
+      "initialMs": 311,
+      "modelMs": 207,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 28,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 45,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 23,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 63,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 2,
+      "mode": "baseline",
+      "label": "mobile",
+      "initialMs": 314,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 3,
+      "mode": "react",
+      "label": "desktop",
+      "initialMs": 345,
+      "modelMs": 196,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 30,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 48,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 25,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 67,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 3,
+      "mode": "baseline",
+      "label": "desktop",
+      "initialMs": 324,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 3,
+      "mode": "vanilla",
+      "label": "desktop",
+      "initialMs": 324,
+      "modelMs": 189,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 34,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 48,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 19,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 60,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 3,
+      "mode": "react",
+      "label": "mobile",
+      "initialMs": 332,
+      "modelMs": 180,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 24,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 43,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 23,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 64,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    },
+    {
+      "trial": 3,
+      "mode": "baseline",
+      "label": "mobile",
+      "initialMs": 317,
+      "modelMs": 0,
+      "nodes": 5265,
+      "accessibility": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": 2
+        },
+        {
+          "id": "landmark-one-main",
+          "impact": "moderate",
+          "nodes": 1
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 1005
+        }
+      ],
+      "navigation": true
+    },
+    {
+      "trial": 3,
+      "mode": "vanilla",
+      "label": "mobile",
+      "initialMs": 331,
+      "modelMs": 201,
+      "nodes": 3420,
+      "accessibility": [
+        {
+          "id": "region",
+          "impact": "moderate",
+          "nodes": 7
+        }
+      ],
+      "filters": [
+        {
+          "query": "art",
+          "ms": 32,
+          "result": "108 explicit / 177 regular"
+        },
+        {
+          "query": "market",
+          "ms": 48,
+          "result": "153 explicit / 23622 regular"
+        },
+        {
+          "query": "chiswick",
+          "ms": 20,
+          "result": "10 explicit / 16 regular"
+        },
+        {
+          "query": "",
+          "ms": 59,
+          "result": "626 explicit / 24377 regular"
+        }
+      ],
+      "combined": "346 explicit / 12786 regular",
+      "navigation": true,
+      "keyboard": true
+    }
+  ]
+}
