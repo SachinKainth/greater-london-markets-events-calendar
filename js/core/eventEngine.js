@@ -118,7 +118,12 @@ function resolveEvent(scheduledEvent, date) {
   return event;
 }
 
-export function getRecurringEvents(date, calendarData) {
+// Identification is opt-in; existing renderer/evidence consumers keep their exact shape.
+function withIdentity(rule, event, kind, identified) {
+  return identified ? { eventId: rule.eventId, sessionId: rule.sessionId ?? null, kind, event } : event;
+}
+
+export function getRecurringEvents(date, calendarData, identified = false) {
   calendarData.monthlyEvents.forEach(validateExclusions);
   calendarData.weeklyEvents.forEach(validateExclusions);
   if (!dateUtils.isSunday(date)) return [];
@@ -129,11 +134,11 @@ export function getRecurringEvents(date, calendarData) {
 
   const monthlyEvents = calendarData.monthlyEvents
     .filter(event => event.sunday === sunday && !isExcluded(event, month, dateKey))
-    .map(event => resolveEvent(event, date));
+    .map(rule => withIdentity(rule, resolveEvent(rule, date), "legacy-monthly", identified));
 
   const weeklyEvents = calendarData.weeklyEvents
     .filter(event => !isExcluded(event, month, dateKey))
-    .map(event => resolveEvent(event, date));
+    .map(rule => withIdentity(rule, resolveEvent(rule, date), "legacy-weekly", identified));
 
   return monthlyEvents.concat(weeklyEvents);
 }
@@ -204,7 +209,7 @@ function validateNormalSchedules(rules, calendarData) {
   }
 }
 
-export function getNormalScheduleEvents(date, calendarData) {
+export function getNormalScheduleEvents(date, calendarData, identified = false) {
   if (date.getFullYear() !== calendarData.year) return [];
   const rules = calendarData.normalSchedules === undefined ? [] : calendarData.normalSchedules;
   validateNormalSchedules(rules, calendarData);
@@ -228,19 +233,19 @@ export function getNormalScheduleEvents(date, calendarData) {
     if (hours === null) delete event.time;
     else if (hours.variable === true) event.time = "Hours vary seasonally; check organiser";
     else event.time = hours.opens + "–" + hours.closes + (hours.approximate ? " (approximate)" : "");
-    return { ...event, scheduleStatus: "normal" };
+    return withIdentity(rule, { ...event, scheduleStatus: "normal" }, "normal", identified);
   });
 }
 
-export function getEventsForDate(date, calendarData) {
+export function getEventsForDate(date, calendarData, identified = false) {
   if (date.getFullYear() !== calendarData.year) return [];
 
-  const recurringEvents = getRecurringEvents(date, calendarData);
+  const recurringEvents = getRecurringEvents(date, calendarData, identified);
   const individualEvents = calendarData.individualEvents
     .filter(event => event.date === dateUtils.formatDate(date))
-    .map(event => resolveEvent(event, date));
+    .map(rule => withIdentity(rule, resolveEvent(rule, date), "explicit", identified));
 
-  return recurringEvents.concat(individualEvents, getNormalScheduleEvents(date, calendarData));
+  return recurringEvents.concat(individualEvents, getNormalScheduleEvents(date, calendarData, identified));
 }
 
 // Review-only entries never become calendar occurrences. Show a withheld
