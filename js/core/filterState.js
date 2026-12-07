@@ -1,5 +1,7 @@
-// Shared query/category/date/admission state. Geographic criteria follow.
+// Shared query/category/date/admission/geography state.
 import {normaliseSearch} from "./occurrenceIndex.js";
+import {isBoroughId} from "./boroughs.js";
+import {defaultGeographyFilter,normaliseGeographyFilter,matchGeography} from "./geographyFilter.js";
 import {admissionStatuses,defaultAdmissionFilter,normaliseAdmissionFilter,matchAdmission} from "./admissionFilter.js";
 export const categories=Object.freeze(["markets","makers-artisan","art-markets","fairs","exhibitions","pop-ups"]);
 const dateKey=(value,year)=>{
@@ -10,7 +12,7 @@ const dateKey=(value,year)=>{
 const freeze=s=>Object.freeze({...s,categories:Object.freeze([...s.categories])});
 export function initialFilterState(year) {
   if(!Number.isInteger(year)||year<1900||year>9999)throw new RangeError("Invalid calendar year");
-  return freeze({year,query:"",categories:[],from:null,to:null,admission:defaultAdmissionFilter});
+  return freeze({year,query:"",categories:[],from:null,to:null,admission:defaultAdmissionFilter,geography:defaultGeographyFilter});
 }
 function checkedDates(state,from,to) {
   if((from!==null&&!dateKey(from,state.year))||(to!==null&&!dateKey(to,state.year))||(from&&to&&from>to))throw new RangeError("Invalid filter date range");
@@ -26,6 +28,7 @@ export function reduceFilters(state,action) {
       return freeze({...state,categories:categories.filter(c=>action.value.includes(c))});
     case "dates":return checkedDates(state,action.from??null,action.to??null);
     case "admission":return freeze({...state,admission:normaliseAdmissionFilter(action.value)});
+    case "geography":return freeze({...state,geography:normaliseGeographyFilter(action.value)});
     case "clear":return initialFilterState(state.year);
     default:throw new Error("Unknown filter action");
   }
@@ -42,7 +45,9 @@ export function selectOccurrenceMatches(index,state) {
   const matches=[];
   for(const occurrence of candidates) {
     const admission=matchAdmission(occurrence.event.admission,state.admission);
-    if(admission.matches)matches.push({occurrence,admission});
+    if(!admission.matches)continue;
+    const geography=matchGeography(occurrence.event,state.geography);
+    if(geography.matches)matches.push({occurrence,admission,geography});
   }
   return matches;
 }
@@ -56,6 +61,7 @@ export function readFilterUrl(year,search) {
   const p=new URLSearchParams(search);
   state=reduceFilters(state,{type:"query",value:p.get("q")??""});
   state=reduceFilters(state,{type:"categories",value:p.getAll("cat").filter(c=>categories.includes(c))});
+  state=reduceFilters(state,{type:"geography",value:{boroughIds:p.getAll("borough").filter(isBoroughId)}});
   const from=p.get("from"),to=p.get("to");
   try {state=checkedDates(state,from,to);}catch {/* Ignore invalid/reversed URL ranges as a pair. */}
   const status=p.get("admission");
@@ -76,7 +82,7 @@ export function readFilterUrl(year,search) {
 }
 export function writeFilterUrl(state,search="") {
   const p=new URLSearchParams(search);
-  for(const key of ["q","cat","from","to","admission","minPrice","maxPrice","includeUnknownPrice"])p.delete(key);
+  for(const key of ["q","cat","from","to","admission","minPrice","maxPrice","includeUnknownPrice","borough"])p.delete(key);
   if(state.query.trim())p.set("q",state.query);
   for(const c of state.categories)p.append("cat",c);
   if(state.from)p.set("from",state.from);
@@ -86,5 +92,7 @@ export function writeFilterUrl(state,search="") {
   if(a.minPence!==null)p.set("minPrice",String(a.minPence));
   if(a.maxPence!==null)p.set("maxPrice",String(a.maxPence));
   if(a.includeUnknown)p.set("includeUnknownPrice","1");
+  for(const id of state.geography.boroughIds)p.append("borough",id);
+  // Origin coordinates and radius are deliberately transient, never serialized.
   return p.toString();
 }

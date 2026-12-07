@@ -1,6 +1,7 @@
 // Build-time validation only. Do not import this module from the browser.
 import {validDate,validUrl as url} from "./primitives.js";
 import {validateAdmission} from "./admission.js";
+import {validateGeography} from "./geography.js";
 export {validDate} from "./primitives.js";
 const categories = new Set(["markets", "makers-artisan", "art-markets", "fairs", "exhibitions", "pop-ups"]);
 const record = value => value !== null && typeof value === "object" && !Array.isArray(value);
@@ -28,6 +29,9 @@ export function validateEventData(catalog, calendars) {
     if (Object.hasOwn(value,"area") && !nonblank(value.area)) error(y,id,path+".area","Expected a nonempty area");
     // An absent link/time or an explicit null override is allowed; do not invent values.
     if (Object.hasOwn(value,"link") && value.link !== null && !url(value.link)) error(y,id,path+".link","Expected an absolute HTTP(S) URL without credentials or whitespace");
+    if (Object.hasOwn(value,"geography")) {
+      for(const issue of validateGeography(value.geography))error(y,id,path+".geography"+issue.field,issue.message);
+    }
     if (Object.hasOwn(value,"admission")) {
       for (const issue of validateAdmission(value.admission)) error(y,id,path+".admission"+issue.field,issue.message);
     }
