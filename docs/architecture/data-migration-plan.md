@@ -64,3 +64,7 @@ Native import attributes passed Node 20/24, Jest/Babel and four local Chromium c
     // The organiser's calendar and dated Chiswick Calendar listings agree on
     // 09:30–15:30 in winter; the FAQ/home page have conflicting 09:00 starts.
 ```
+
+## 2026 annual migration
+
+The 2026 established calendar now lives in data/2026/calendar.json. The existing Christmas spread/map expression has been materialized as its eight explicit date rows, not as additional recurrence expansions. All 22 explicit rows, six monthly rules and one weekly rule are retained; the original comments' 1-based months and ISO dates remain the contract. The original annual module is a thin native JSON export adapter, and CLI validation strictly parses and compares the migrated year during the staged transition. A draft annual structural schema accompanies it; semantic validation and the frozen exact parity gate remain mandatory. No change to active year or event facts. Once 2027 is migrated, replace temporary year-specific validation with generalized data directory discovery and schema enforcement.
