@@ -1,6 +1,8 @@
 // Framework-independent, per-year index. Does not render or change schedules.
 import {getEventsForDate,getScheduleExceptionReviews} from "./eventEngine.js";
 import {formatDate} from "./dateUtils.js";
+import {resolvedGeography} from "./geographyFilter.js";
+import {boroughName} from "./boroughs.js";
 
 export function normaliseSearch(value) {
   return typeof value==="string" ? value.normalize("NFKD").replace(/\p{M}/gu,"").toLowerCase().trim().replace(/\s+/g," ") : "";
@@ -26,7 +28,7 @@ export function buildOccurrenceIndex(calendarData) {
       const id=occurrenceKey(eventId,date,kind,sessionId);
       if(byId.has(id))throw new Error("Ambiguous occurrence identity: "+id+"; provide distinct source session IDs");
       const entry=Object.freeze({id,eventId,date,kind,sessionId,event:immutableCopy(event),
-        searchText:normaliseSearch([event.name,event.location,event.organiser,event.borough,event.neighbourhood].filter(v=>typeof v==="string").join(" "))});
+        searchText:normaliseSearch([event.name,event.location,event.organiser,boroughName(resolvedGeography(event).boroughId),event.neighbourhood].filter(v=>typeof v==="string").join(" "))});
       day.push(entry);occurrences.push(entry);byId.set(id,entry);
     }
     byDate.set(date,Object.freeze(day));
