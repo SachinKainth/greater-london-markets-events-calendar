@@ -1,6 +1,8 @@
 import { ACTIVE_YEAR } from "../config/calendar.config.js";
 import * as dom from "./core/dom.js";
 import { buildCalendar } from "./core/calendar.js";
+import {mountCalendarSearch} from "./core/calendarSearch.js";
+let searchController;
 import * as navigation from "./core/navigation.js";
 import { getCalendarData } from "./data/index.js";
 
@@ -29,7 +31,10 @@ export async function initCalendar(year = ACTIVE_YEAR) {
   dom.setPageTitle(calendarData.year);
   navigation.setMonthLinks();
   navigation.setTodayLink();
-  buildCalendar(calendarData);
+  searchController?.dispose();
+  const root=document.getElementById("eventFilters"),status=document.getElementById("filterResults");
+  if(root&&status)searchController=mountCalendarSearch(calendarData,{root,status,coverage:document.getElementById("filterCoverage")});
+  else buildCalendar(calendarData);
 }
 
 // Initialise the public calendar using the single active-year setting.

@@ -7,6 +7,7 @@
     <meta name="description" content="Markets, fairs, exhibitions and other public events across Greater London.">
     <title class="title"></title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/filter-controls.css">
   </head>
   <body>
     <h1 class="title"></h1>
@@ -32,7 +33,12 @@
       <div class="legend-item foodmarket">Food Market</div>
       <div class="legend-item winterfair">Winter Fair</div>
     </div>
-    <div id="calendar"></div>
+    <main>
+      <div id="eventFilters"></div>
+      <p id="filterCoverage" class="filter-coverage"></p>
+      <p id="filterResults" role="status" aria-live="polite"></p>
+      <div id="calendar"></div>
+    </main>
     <footer id="buildInfo" class="build-info" aria-label="Deployment build information"></footer>
     <script src="js/build-meta.js?v=__BUILD_SHA__"></script>
     <script type="module" src="js/app.js"></script>
