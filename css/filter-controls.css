@@ -1,0 +1,20 @@
+/* Search controls, scoped to the adapter; no changes to calendar layout. */
+.event-filters{margin-block:0 1rem;padding:1rem;border:1px solid #ccc;border-radius:8px;background:#fff;color:#222}
+.event-filters .filter-toolbar,.event-filters .filter-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:end}
+.event-filters .filter-toolbar>label{flex:1 1 14rem;min-width:0}
+.event-filters label{display:block;font-size:.95rem}
+.event-filters input:not([type=checkbox]),.event-filters select{display:block;width:100%;max-width:100%;min-width:0;padding:.5rem;margin-block:.25rem .5rem;font:inherit;border:1px solid #777;border-radius:4px;background:white;color:#222}
+.event-filters input[type=checkbox]{margin:.25rem}
+.event-filters button{font:inherit;padding:.45rem .65rem;background:#fff;border:1px solid #777;border-radius:4px;color:#222;cursor:pointer}
+.event-filters button:disabled{opacity:.6;cursor:default}
+.event-filters :focus-visible{outline:2px solid #174ea6;outline-offset:2px}
+.event-filters summary{cursor:pointer;font-weight:bold;margin-block:.8rem}
+.event-filters .filter-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:.75rem;align-items:start}
+.event-filters fieldset{min-width:0;border:1px solid #ccc;border-radius:4px;padding:.7rem}
+.event-filters legend{font-weight:bold}
+.event-filters .filter-options{max-height:14rem;overflow:auto;overscroll-behavior:contain}
+.event-filters .filter-actions{margin-block:.5rem}
+.event-filters .filter-error{color:#8e1515;font-size:.9rem}
+.event-filters .filter-error:empty{display:none}
+.event-filters [aria-invalid=true]{border:2px solid #8e1515}
+.event-filters .filter-applied{margin-bottom:0;font-size:.9rem}
