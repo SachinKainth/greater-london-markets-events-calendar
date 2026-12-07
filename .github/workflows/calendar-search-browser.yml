@@ -15,14 +15,15 @@ jobs:
   browser-search:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      CALENDAR_BROWSER_TOOLS: ${{ runner.temp }}/calendar-browser-tools
-      CALENDAR_BROWSER_OUTPUT: ${{ runner.temp }}/calendar-browser-evidence
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: '24'
+      - name: Set temporary tooling and evidence paths
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/calendar-browser-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/calendar-browser-evidence" >> "$GITHUB_ENV"
       - name: Install isolated pinned browser tooling
         run: |
           mkdir -p "$CALENDAR_BROWSER_TOOLS" "$CALENDAR_BROWSER_OUTPUT"
@@ -35,6 +36,6 @@ jobs:
         uses: actions/upload-artifact@v7
         with:
           name: calendar-search-browser
-          path: ${{ env.CALENDAR_BROWSER_OUTPUT }}/
+          path: ${{ runner.temp }}/calendar-browser-evidence/
           if-no-files-found: warn
           retention-days: 14

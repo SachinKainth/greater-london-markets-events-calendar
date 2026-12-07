@@ -46,7 +46,6 @@ try{
     page.on("pageerror",error=>errors.push(String(error)));
     page.on("response",response=>{if(response.url().startsWith(origin)&&response.status()>=400)failed.push(response.url());});
     const url=origin+"/"+year+"/calendar/index.html";
-    const result=page.locator("#filterResults");
     const query=page.locator("#filter-query");
     async function expectMatches(state){
      const rows=selectOccurrenceMatches(index,state);
