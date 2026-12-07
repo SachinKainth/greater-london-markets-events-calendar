@@ -1,0 +1,51 @@
+name: Data migration parity
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'js/**'
+      - 'data/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - 'docs/research/evidence/**'
+      - '.github/workflows/data-migration-parity.yml'
+      - 'docs/architecture/data-migration-plan.md'
+permissions:
+  contents: read
+jobs:
+  data-parity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Capture frozen pre-migration baseline and candidate
+        env:
+          TZ: Europe/London
+          BASELINE_SHA: f709f0fec2b5fd2b0af417cf08b359a2a0dad51d
+        run: |
+          mkdir -p "$RUNNER_TEMP/data-parity"
+          git worktree add --detach "$RUNNER_TEMP/data-baseline" "$BASELINE_SHA"
+          cp scripts/data-migration-snapshot.mjs "$RUNNER_TEMP/data-baseline/scripts/"
+          (cd "$RUNNER_TEMP/data-baseline" && node scripts/data-migration-snapshot.mjs "$RUNNER_TEMP/data-parity/baseline.json" "$RUNNER_TEMP/data-parity/baseline-full.json")
+          node scripts/data-migration-snapshot.mjs "$RUNNER_TEMP/data-parity/candidate.json" "$RUNNER_TEMP/data-parity/candidate-full.json"
+          diff -u "$RUNNER_TEMP/data-parity/baseline.json" "$RUNNER_TEMP/data-parity/candidate.json"
+          cmp "$RUNNER_TEMP/data-parity/baseline-full.json" "$RUNNER_TEMP/data-parity/candidate-full.json"
+      - name: Inventory source references in baseline
+        if: always()
+        run: |
+          cd "$RUNNER_TEMP/data-baseline"
+          git grep -n -I -E 'calendar\.js|eventCatalog\.js|holidayReview\.js|js/data/|holidayReviewModule|holidayReviewEventIds|calendarData|eventCatalog' -- . ':!package-lock.json' ':!docs/research/evidence/**' > "$RUNNER_TEMP/data-parity/consumer-inventory.txt" || test "$?" -eq 1
+          git ls-files > "$RUNNER_TEMP/data-parity/tracked-paths.txt"
+      - name: Upload parity and inventory evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: data-migration-parity
+          path: ${{ runner.temp }}/data-parity/
+          if-no-files-found: error
+          retention-days: 14

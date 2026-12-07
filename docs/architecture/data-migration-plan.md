@@ -1,0 +1,44 @@
+# ADR proposal and migration plan — canonical JSON data (#410)
+
+Baseline: `f709f0fec2b5fd2b0af417cf08b359a2a0dad51d` (merged #409; 2026 active). This first PR adds a temporary migration parity gate and inventory, not JSON data or application changes.
+
+## Decision proposal
+
+Use version-controlled strict JSON for published facts, not executable JS. Keep a shared catalogue keyed by stable event ID, a per-year schedule with individual editions, normal and legacy rules, and a separate generated holiday-review array where applicable. Keep `data/event-catalog.json`, `data/2026/calendar.json`, `data/2027/calendar.json`, `data/2027/holiday-review.json` as proposed paths. Do not copy all normal occurrences into JSON or introduce a production database. JSON supports nested values with no new parser dependency; CSV does not; YAML requires a parser and introduces extra syntax/coercion choices; SQLite is better considered as derived offline tooling, not a browser dependency. Keep schema/version evolution documented and structural validation portable. Strict duplicate-key detection is required (JSON.parse alone is insufficient). Use deterministic formatting, UTF-8, newline at EOF, no comments or executable expressions. Keep editorial notes in docs or supported metadata. Generated JS, if necessary, must be derived and never edited as a second source.
+
+## Initial inventory (verified at baseline)
+
+| Area | Consumer / source | Migration implication |
+|---|---|---|
+| Canonical catalogue | js/data/eventCatalog.js (~83 KB) | Shared defaults, month overrides, IDs; convert by evaluated values, not regex |
+| Annual 2026 | js/data/2026/calendar.js (~2 KB) | Contains a spread/map for Christmas dates; materialize those explicit rows without changing values/order |
+| Annual 2027 | js/data/2027/calendar.js (~139 KB) | Explicit rows, normal schedule rules, annual overrides, exclusions; preserve array ordering |
+| Holiday review | js/data/2027/holidayReview.js | Generated IDs, imported by annual module; migrate generator and verify same output |
+| Browser | js/data/index.js, js/core/eventEngine.js, js/app.js, occurrenceIndex.js, calendarSearch.js | Current async annual loader and synchronous catalogue resolver; preserve shape and API, consider loading catalogue once before rendering; no accidental Node FS import in browser |
+| CLI validation | scripts/validate-event-data.js | Discovers year folders under js/data; update discovery and reader, preserve errors/warnings |
+| Published evidence | scripts/evidence/publishedClaimAudit.js, publishedClaimReport.js, holidayReviewData.js | Direct annual import and generated JS output; preserve claim keys/values/dates/status, retirements and history |
+| Tests | tests/ (104 suites baseline) | Direct annual/catalogue imports, dynamic loader and historical evidence invariants; inventory exact references before removal |
+| Browser workflow | scripts/calendar-search-browser.mjs and .github/workflows/calendar-search-browser.yml | Static server MIME and route support, Node import path, both annual years, subpath tests |
+| Deployment | .github/workflows/ci.yml, wrangler.jsonc, config/calendar.config.js | Both static hosts; preserve ACTIVE_YEAR, relative URLs and build metadata; coordinate asset allowlist with #36 |
+| Docs and automation | README, docs, #38/#39 annual workflows | Update contributor instructions and annual creation/cutover contract; #287 owns evidence directory restructuring |
+
+The workflow captures a complete tracked-path list and grep hits at the immutable baseline. This is an initial inventory, not a claim that every reference has been individually reviewed. Audit the grep results, indirect imports and historical hash dependencies before deleting files.
+
+## Loader decision to validate
+
+Prefer browser-native JSON fetching with relative import.meta.url resolution and clear HTTP/parse/year errors, using a Node file reader adapter for validation/CLI; alternatively JSON module imports if supported across targeted browsers, Node and Jest/Babel. Evaluate synchronous shared catalogue dependency before choosing. A generated static ES module adapter is acceptable only if generation is deterministic, CI checks it against JSON, and both hosts serve the same derived build; no two editable copies. Avoid switching bundlers, introducing a backend, or restructuring the evidence database in this issue. Confirm no unintended public research assets; existing root deployment exposure belongs to #36.
+
+## Exact parity gate
+
+The pinned baseline is checked out into a temporary worktree. The same snapshot script runs against the baseline and candidate under Europe/London timezone. It recursively canonicalizes JSON object keys but preserves arrays, rejects unsupported/non-finite values, compares raw catalogue and composed annual records, all 365 dates of each year, identified resolver outputs, occurrence IDs/search text and review-only records, validation errors/warnings, full published audit claims/verification/retirements, original observation batches and holiday impact. SHA-256 per day and full snapshot plus byte comparison of canonical details detect changes that totals alone miss. CI uploads manifest and complete snapshots temporarily. Known baseline: 141 resolved 2026 records, 626 explicit and 24,377 normal patterns for 2027, 328 annual identities, 2,211 published claims (1,755 supported, 331 editorial, 125 outstanding), 765 observations and 15 retired exclusions; no data validation errors, five warnings. Actual hashes and exact review counts are to be obtained from the first passing run.
+
+Gate is **temporary during format-only migration**: remove fixed historical parity enforcement after successful cutover, retain general regression/schema checks and durable baseline manifest; otherwise legitimate future research would fail. Frozen archived evidence is not rewritten. If baseline changes before migration begins, explicitly review and re-pin rather than quietly regenerating evidence.
+
+## Delivery sequence
+
+1. Baseline/inventory and design proposal (this PR).
+2. Inspect complete reference inventory, resolve loader and schema decisions, add deterministic conversion and duplicate-key validation.
+3. Switch one canonical source at a time (or a tightly scoped atomic switch if needed), update all consumers including generator and tests, remove obsolete hand-maintained modules only after exact parity.
+4. Browser and static-host preview verification, payload comparison, deploy and rollback instructions; update annual workflows and contributor docs. Preserve 2026 selection and pause #48. Resume #31 metadata research only after migration is safe.
+
+No event facts, research data, UI or ACTIVE_YEAR changed in this slice.
