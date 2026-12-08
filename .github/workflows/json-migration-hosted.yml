@@ -1,0 +1,44 @@
+name: JSON migration hosted verification
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'scripts/verify-hosted-json.mjs'
+      - '.github/workflows/json-migration-hosted.yml'
+      - 'js/start.js'
+      - 'js/core/loadError.js'
+      - 'docs/architecture/data-migration-plan.md'
+permissions:
+  contents: read
+jobs:
+  hosted-json:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      CALENDAR_CLOUDFLARE_URL: ${{ vars.CALENDAR_CLOUDFLARE_URL }}
+      CALENDAR_PREVIEW_URL: ${{ vars.CALENDAR_MIGRATION_PREVIEW_URL }}
+      EXPECTED_PAGES_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated Chromium tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/calendar-hosted-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/calendar-hosted-evidence" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/calendar-hosted-tools" "$RUNNER_TEMP/calendar-hosted-evidence"
+          npm install --prefix "$RUNNER_TEMP/calendar-hosted-tools" --no-audit --no-fund playwright@1.65.2
+          "$RUNNER_TEMP/calendar-hosted-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify deployed JSON and rendered calendar
+        run: node scripts/verify-hosted-json.mjs
+      - name: Upload hosted verification evidence
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: json-migration-hosted
+          path: ${{ runner.temp }}/calendar-hosted-evidence/
+          if-no-files-found: warn
+          retention-days: 14
