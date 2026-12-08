@@ -33,7 +33,7 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const origin="http://127.0.0.1:"+server.address().port;
 const browser=await chromium.launch();
-const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[]};
+const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[],failureCases:[]};
 try{
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year));
@@ -125,6 +125,19 @@ try{
     assert(!accessibility.some(v=>["serious","critical"].includes(v.impact)),"Serious/critical accessibility defect");
    }finally{await context.close();}
   }
+ }
+ // Corrupt/missing data must produce a visible error, not an empty success.
+ for(const [year,path,kind] of [[2026,"data/event-catalog.json","missing"],[2026,"data/2026/calendar.json","malformed"],[2027,"data/2027/calendar.json","missing"],[2027,"data/2027/holiday-review.json","malformed"]]){
+  const context=await browser.newContext();
+  try{
+   const page=await context.newPage();
+   await page.route("**/"+path,route=>route.fulfill({status:kind==="missing"?404:200,contentType:"application/json",body:kind==="missing"?"{}":"{broken"}));
+   await page.goto(origin+"/"+year+"/calendar/index.html");
+   await page.waitForFunction(()=>document.getElementById("filterResults")?.textContent.startsWith("Unable to load calendar data"));
+   assert.equal(await page.locator(".event").count(),0);
+   report.failureCases.push({year,path,kind,visibleError:true});
+   console.log("CALENDAR_LOAD_FAILURE "+JSON.stringify(report.failureCases.at(-1)));
+  }finally{await context.close();}
  }
 }finally{
  await writeFile(join(output,"report.json"),JSON.stringify(report,null,2)+"\n");await browser.close();server.close();
