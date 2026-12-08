@@ -3,6 +3,7 @@ import {createRequire} from "node:module";
 import {readFile,mkdir,writeFile} from "node:fs/promises";
 import {resolve,join} from "node:path";
 import {createHash} from "node:crypto";
+import {Buffer} from "node:buffer";
 import {gzipSync} from "node:zlib";
 import {execFileSync} from "node:child_process";
 import process from "node:process";
