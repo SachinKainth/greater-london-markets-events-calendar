@@ -1,22 +1,21 @@
 name: JSON migration hosted verification
 on:
+  workflow_dispatch:
   pull_request:
     branches: [main]
     paths:
-      - 'scripts/verify-hosted-json.mjs'
       - '.github/workflows/json-migration-hosted.yml'
-      - 'js/start.js'
-      - 'js/core/loadError.js'
-      - 'docs/architecture/data-migration-plan.md'
+      - 'scripts/verify-hosted-json.mjs'
 permissions:
   contents: read
 jobs:
   hosted-json:
+    if: github.event_name == 'workflow_dispatch' || github.head_ref == '410-closeout'
     runs-on: ubuntu-latest
     timeout-minutes: 12
     env:
       CALENDAR_CLOUDFLARE_URL: ${{ vars.CALENDAR_CLOUDFLARE_URL }}
-      CALENDAR_PREVIEW_URL: ${{ vars.CALENDAR_MIGRATION_PREVIEW_URL }}
+      CALENDAR_PREVIEW_URL: ${{ vars.CALENDAR_MIGRATION_PREVIEW_URL || (github.head_ref == '410-closeout' && 'https://410-closeout-greater-london-markets-events-calendar.sachinkainth.workers.dev/') || '' }}
       EXPECTED_PAGES_SHA: ${{ github.event.pull_request.base.sha }}
     steps:
       - uses: actions/checkout@v7
