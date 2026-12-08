@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Annual calendar structural contract",
-  "description": "Calendar data as resolved by the annual adapter. Semantic validation of dates, event references, exclusion precedence and admission/geography evidence remains in scripts/validation/eventData.js.",
+  "description": "Canonical annual schedule; generated holiday-review IDs are stored separately. Domain validation additionally enforces year-specific dates, references and recurrence semantics.",
   "type": "object",
   "required": [
     "year",
@@ -37,7 +37,8 @@
               "date": {
                 "$ref": "#/$defs/date"
               }
-            }
+            },
+            "type": "object"
           }
         ]
       }
@@ -59,7 +60,8 @@
                 "minimum": 1,
                 "maximum": 5
               }
-            }
+            },
+            "type": "object"
           }
         ]
       }
@@ -89,16 +91,10 @@
                   "pattern": "^[0-6]$"
                 }
               }
-            }
+            },
+            "type": "object"
           }
         ]
-      }
-    },
-    "holidayReviewEventIds": {
-      "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
       }
     }
   },
@@ -118,13 +114,25 @@
           "minLength": 1
         },
         "overrides": {
-          "type": "object"
+          "$ref": "https://sachinkainth.github.io/greater-london-markets-events-calendar/data/schemas/event-catalog.schema.json#/$defs/fields"
         },
         "overridesByDate": {
-          "type": "object"
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "additionalProperties": {
+            "$ref": "https://sachinkainth.github.io/greater-london-markets-events-calendar/data/schemas/event-catalog.schema.json#/$defs/fields"
+          }
         },
         "overridesByMonth": {
-          "type": "object"
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^(?:[1-9]|1[0-2])$"
+          },
+          "additionalProperties": {
+            "$ref": "https://sachinkainth.github.io/greater-london-markets-events-calendar/data/schemas/event-catalog.schema.json#/$defs/fields"
+          }
         },
         "exclude": {
           "type": "object",
@@ -143,13 +151,107 @@
                 "maximum": 12
               }
             }
-          }
+          },
+          "additionalProperties": false
         },
         "sessionId": {
           "type": "string",
           "minLength": 1
+        },
+        "date": {
+          "$ref": "#/$defs/date"
+        },
+        "sunday": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "days": {
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^[0-6]$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/hours"
+          }
+        },
+        "from": {
+          "$ref": "#/$defs/date"
+        },
+        "until": {
+          "$ref": "#/$defs/date"
+        },
+        "fortnightlyAnchor": {
+          "$ref": "#/$defs/date"
+        },
+        "ordinal": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "ordinals": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          }
+        },
+        "hoursByDate": {
+          "type": "object",
+          "propertyNames": {
+            "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/hours"
+          }
         }
-      }
+      },
+      "additionalProperties": false
+    },
+    "hours": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "required": [
+            "variable"
+          ],
+          "properties": {
+            "variable": {
+              "const": true
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "opens",
+            "closes"
+          ],
+          "properties": {
+            "opens": {
+              "type": "string",
+              "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+            },
+            "closes": {
+              "type": "string",
+              "pattern": "^(?:(?:[01][0-9]|2[0-3]):[0-5][0-9]|24:00)$"
+            },
+            "approximate": {
+              "type": "boolean"
+            }
+          },
+          "additionalProperties": false
+        }
+      ]
     }
-  }
+  },
+  "additionalProperties": false
 }

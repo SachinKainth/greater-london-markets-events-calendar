@@ -10,8 +10,10 @@ The application separates shared calendar functionality from annual schedules:
 
 - `config/calendar.config.js` selects the year displayed by the public site.
 - `js/core/` contains the year-independent calendar renderer, event engine, date utilities, DOM helpers and navigation.
-- `js/data/eventCatalog.js` contains shared event defaults, including semantic categories, event-specific presentation classes, names, links and times. Categories describe what an event is; presentation classes independently control its colour.
-- `js/data/YEAR/calendar.js` contains the schedule for an individual year, including its recurring rules, individual dates and exceptions.
+- `data/event-catalog.json` is the canonical shared event catalogue and contains shared event defaults, including semantic categories, event-specific presentation classes, names, links and times. Categories describe what an event is; presentation classes independently control its colour.
+- `data/YEAR/calendar.json` contains the canonical schedule, including recurring rules, individual dates and exceptions.
+- `data/2027/holiday-review.json` contains generated review-only event IDs (not confirmed openings).
+- `data/schemas/` contains portable JSON Schema contracts. `js/data/` contains only loading and compatibility adapters, never manually maintained event records.
 
 Annual data is loaded dynamically from the selected year's folder. There is no central year registry to update.
 
@@ -23,13 +25,13 @@ It remains set to `2026` until the 2027 calendar has been verified and is ready 
 
 To add a future year:
 
-1. Create `js/data/YEAR/calendar.js` with a `calendarData` export whose `year` matches the folder name.
+1. Create `data/YEAR/calendar.json` with `year` matching the folder name, a `status`, and `individualEvents`, `monthlyEvents`, `weeklyEvents` arrays (and `normalSchedules` where appropriate). Create a thin named export adapter at `js/data/YEAR/calendar.js`, following 2026's adapter; if separate generated review data is required, follow the 2027 composition adapter.
 2. Define that year's individual dates, recurring schedules and exceptions.
 3. Add only year-specific differences from the shared catalogue as event `overrides`.
 4. Add tests and verify dates, exceptions and links.
 5. Change `ACTIVE_YEAR` when the public site should display that year.
 
-No import or registry needs to be edited when a year is added.
+No central import or registry needs to be edited when a year is added. Only the new year's data and thin adapter are needed.
 
 ## Shared defaults and annual overrides
 
@@ -44,18 +46,18 @@ The shared catalogue can also define `overridesByMonth` when a seasonal value is
 
 For example:
 
-```javascript
+```json
 {
-  sunday: 1,
-  eventId: "flowers",
-  overridesByMonth: {
+  "sunday": 1,
+  "eventId": "flowers",
+  "overridesByMonth": {
     "1": {
-      time: "09:30–15:30",
-      link: "https://example.com/winter-market/",
-      appendDateToLink: false
+      "time": "09:30–15:30",
+      "link": "https://example.com/winter-market/",
+      "appendDateToLink": false
     },
     "6": {
-      time: "09:00–16:00"
+      "time": "09:00–16:00"
     }
   }
 }
@@ -102,3 +104,17 @@ npm run test:coverage
 ```
 
 CI checks calendar rendering, event counts and deterministic URL generation. It does not make every historic event page a blocking live request: organisers and listing sites may retire date-specific pages after an event. Upcoming event pages and canonical organiser links should be checked separately before each annual release.
+
+## Editing canonical data
+
+Edit JSON files under `data/`, not JavaScript adapters. Keep stable IDs, array ordering, two-space indentation, UTF-8 and a final newline. Use null/absence only according to the domain contract; never infer missing admission, coordinates or holiday openings. Keep research evidence linked by stable identifiers in the separate evidence database (see #287); do not duplicate it in published records. Regenerate the 2027 review index using `node scripts/evidence/holidayReviewData.js --write` after reviewed claim dispositions change.
+
+Run `npm run validate:data` for strict duplicate-key, adapter parity and semantic checks. The independent Draft 2020-12 schema gate uses isolated, build-only Ajv 8.17.1 (no browser dependency). To run it locally in a POSIX shell:
+
+```bash
+export CALENDAR_SCHEMA_TOOLS="$(mktemp -d)"
+npm install --prefix "$CALENDAR_SCHEMA_TOOLS" --ignore-scripts --no-audit --no-fund ajv@8.17.1
+node scripts/validate-json-schema.mjs
+```
+
+The fixed-baseline data parity workflow is a temporary migration gate; it will be retired after the format migration so legitimate research edits can proceed. General schema and semantic validation remain permanent. Native JSON imports require modern browsers and a server that serves `.json` as `application/json`.
