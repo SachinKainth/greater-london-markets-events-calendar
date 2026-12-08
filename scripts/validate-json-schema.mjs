@@ -31,6 +31,9 @@ for(const year of years){
 // Negative controls prove schemas are enforced, not merely parsed.
 const valid={year:2027,status:"provisional",individualEvents:[],monthlyEvents:[],weeklyEvents:[]};
 assert(annual(valid));
+assert(annual({...valid,individualEvents:[{eventId:"sample",date:"2027-06-01",sessionId:"morning",overrides:{time:null,admission:null,geography:null,appendDateToLink:false}}],monthlyEvents:[{eventId:"sample",sunday:1,exclude:{months:[1]}}],normalSchedules:[{eventId:"sample",days:{"0":{opens:"10:00",closes:"16:00"},"1":null,"2":{variable:true}},hoursByDate:{"2027-12-25":null}}]}),"Valid explicit/legacy/normal structures must be accepted");
+assert(catalog({sample:{name:"Sample",class:"market",category:"markets",overridesByMonth:{"12":{time:null,link:null}}}}),"Valid shared override must be accepted");
+assert(holiday(["sample","another"]),"Valid unique review IDs must be accepted");
 assert(!annual({...valid,individualEvents:[{eventId:"sample"}]}));
 assert(!annual({...valid,normalSchedules:[{eventId:"sample",days:{"9":null}}]}));
 assert(!annual({...valid,holidayReviewEventIds:[]}));
@@ -38,4 +41,4 @@ assert(!annual({...valid,individualEvents:[{eventId:"sample",date:"2027-01-01",o
 assert(!catalog({sample:{name:"Sample",class:"market",category:"not-a-category"}}));
 assert(!catalog({sample:{name:"Sample",class:"market",category:"markets",overridesByMonth:{"13":{name:"bad"}}}}));
 assert(!holiday(["sample","sample"]));
-console.log("JSON Schema validation passed for catalogue and years "+years.join(", ")+"; seven negative controls rejected.");
+console.log("JSON Schema validation passed for catalogue and years "+years.join(", ")+"; four positive controls accepted and seven negative controls rejected.");
