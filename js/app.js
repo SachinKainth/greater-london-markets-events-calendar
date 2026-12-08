@@ -5,6 +5,7 @@ import {mountCalendarSearch} from "./core/calendarSearch.js";
 let searchController;
 import * as navigation from "./core/navigation.js";
 import { getCalendarData } from "./data/index.js";
+import {reportCalendarLoadError} from "./core/loadError.js";
 
 function renderBuildInfo() {
   const buildInfo = globalThis.CALENDAR_BUILD_INFO;
@@ -39,5 +40,5 @@ export async function initCalendar(year = ACTIVE_YEAR) {
 
 // Initialise the public calendar using the single active-year setting.
 initCalendar().catch(error => {
-  console.error(error);
+  reportCalendarLoadError(error);
 });
