@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "scope": "Historical format migration only; not current event data.",
+  "baselineCommit": "f709f0fec2b5fd2b0af417cf08b359a2a0dad51d",
+  "verifiedCandidate": "9db5d8c9f7c5ecdf9a4c27e39dfebc04999007fe",
+  "mergedCommit": "7cd18f8693da8818946ee8315cbf24d5eb4ff9c2",
+  "parityRun": 48135554255,
+  "hostedRun": 48135554232,
+  "browserRun": 48135554294,
+  "manifest": {
+    "catalogue": {
+      "records": 335,
+      "sha256": "acc177a49e4cc9a0786e8968b24080c86748d7c44a6c5cf7dd8924636fb1707c"
+    },
+    "annual": [
+      {
+        "year": 2026,
+        "rawSha256": "9898b85ab34bfd990a9b8f8f49f9931f1165a28dc072198dd430d5b4fe8ba855",
+        "dayCount": 365,
+        "counts": {
+          "explicit": 22,
+          "normal": 0,
+          "legacy-weekly": 50,
+          "legacy-monthly": 69
+        },
+        "reviewCount": 0,
+        "identityCount": 14,
+        "sha256": "c572f95603a6988b504638383f55f6b6a1af389cfceb8b9531cbcf0fc18a1765"
+      },
+      {
+        "year": 2027,
+        "rawSha256": "01dfd177d92b026fed63b5a7fba6e8b81b9193eb4b98a9d5e131d3d90047d6c2",
+        "dayCount": 365,
+        "counts": {
+          "explicit": 626,
+          "normal": 24377,
+          "legacy-weekly": 0,
+          "legacy-monthly": 0
+        },
+        "reviewCount": 223,
+        "identityCount": 328,
+        "sha256": "fd6e51e2dd944b5fab23243c8d42db48c04833c30138639aff79d25e50438569"
+      }
+    ],
+    "validation": {
+      "errors": 0,
+      "warnings": 5,
+      "sha256": "915177a2dcb70bad064f0d44d60ecc178f8170e45d95456bd7c4ebc8112c7424"
+    },
+    "publishedAudit": {
+      "summary": {
+        "year": 2027,
+        "identities": 328,
+        "renderedOccurrences": {
+          "explicit": 626,
+          "normal": 24377,
+          "legacy": 0
+        },
+        "totalClaims": 2211,
+        "byStatus": {
+          "not-established": 125,
+          "editorial-classification": 331,
+          "supported": 1755
+        },
+        "byField": {
+          "bounds": {
+            "not-established": 2,
+            "supported": 3
+          },
+          "category": {
+            "editorial-classification": 331
+          },
+          "hours": {
+            "supported": 371,
+            "not-established": 4
+          },
+          "name": {
+            "supported": 337
+          },
+          "recurrence": {
+            "supported": 161
+          },
+          "venue": {
+            "supported": 336
+          },
+          "visitorLink": {
+            "supported": 350,
+            "not-established": 3
+          },
+          "dates": {
+            "supported": 170
+          },
+          "exclusions": {
+            "not-established": 116,
+            "supported": 26
+          },
+          "exceptionHours": {
+            "supported": 1
+          }
+        },
+        "outstanding": 125,
+        "observations": 765,
+        "retiredExclusionClaims": 15,
+        "complete": false
+      },
+      "claimsSha256": "2938f897b4e8fc4c0576e221f95fb6f0fe172059d34253cab873c59e289a7361",
+      "rowsSha256": "47c0124cd362d2c43c2993a12fc019ea35bb0bba0b633a6a61bb51efb36a853a",
+      "retiredSha256": "58d046c010fb65a533fadd87e352620c9dff0bc80f686f0b1c1a7991c2bb9b78",
+      "batchesSha256": "b9415222afdb4e2dfdeb3e0f4efbef13b603db84ebc9ca8fc0197531d580b45b",
+      "sha256": "828a097ae2fe996cd4c6c7310c5fb858450311400bf0b6a312ef745a9b2a3271"
+    },
+    "fullSha256": "a130693c3f97d3d06a3778cdf7655ffa3ef2995e677d4f2ce85688d91fd1fca0"
+  },
+  "canonicalAssetBytes": {
+    "before": {
+      "raw": 227186,
+      "gzip": 31378
+    },
+    "after": {
+      "raw": 256196,
+      "gzip": 30859
+    },
+    "excludesAdapterOverhead": true
+  },
+  "productionVerification": {
+    "githubPages": {
+      "assetCount": 4,
+      "rendered2026": 141,
+      "metadataVerified": true,
+      "sha": "87d394d4b904752b432d20b5d0f6534e969aadb2"
+    },
+    "cloudflare": {
+      "assetCount": 4,
+      "rendered2026": 141,
+      "metadataVerified": false,
+      "followUpIssue": 36
+    }
+  },
+  "limitations": [
+    "Preview live check pending on closeout PR.",
+    "Cloudflare production SHA metadata pending #36.",
+    "Browser timing samples not controlled benchmarks."
+  ]
+}

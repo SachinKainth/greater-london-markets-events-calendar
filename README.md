@@ -117,4 +117,4 @@ npm install --prefix "$CALENDAR_SCHEMA_TOOLS" --ignore-scripts --no-audit --no-f
 node scripts/validate-json-schema.mjs
 ```
 
-The fixed-baseline data parity workflow is a temporary migration gate; it will be retired after the format migration so legitimate research edits can proceed. General schema and semantic validation remain permanent. Native JSON imports require modern browsers and a server that serves `.json` as `application/json`.
+The historical data migration parity workflow is manual-only and compares the pinned pre/post-migration commits. It does not gate legitimate future research edits. General schema and semantic validation remain permanent. Native JSON imports require modern browsers and a server that serves `.json` as `application/json`.

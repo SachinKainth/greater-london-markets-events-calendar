@@ -45,12 +45,20 @@ try{
      result.assets.push({path:expected.path,status:response.status,mime,cacheControl:response.headers.get("cache-control"),...actual});
     }catch(error){result.errors.push(expected.path+": "+error.message);}
    }
+   // Verify actual startup module bytes, not just data that might be identical on older previews.
+   const startup=await fetch(new URL("js/start.js",url),{signal:AbortSignal.timeout(20000),cache:"no-store"});
+   assert(startup.ok,"Startup module HTTP "+startup.status);
+   const startupBytes=Buffer.from(await startup.arrayBuffer());
+   assert.equal(stats(startupBytes).sha256,stats(await readFile("js/start.js")).sha256,"Hosted startup module differs");
+   result.startupVerified=true;
    context=await browser.newContext({viewport:{width:1440,height:1000},timezoneId:"Europe/London"});
    const page=await context.newPage();
    const pageErrors=[];
    page.on("pageerror",e=>pageErrors.push(String(e)));
+   const start=Date.now();
    await page.goto(url.href,{timeout:30000,waitUntil:"domcontentloaded"});
    await page.waitForFunction(()=>document.querySelectorAll(".month").length===12,{},{timeout:30000});
+   result.readyMs=Date.now()-start;
    const actual=await page.evaluate(async()=>{
     const loader=await import(new URL("js/data/index.js",location.href).href);
     const config=await import(new URL("config/calendar.config.js",location.href).href);
@@ -75,6 +83,19 @@ try{
    }
    result.metadataVerified=name==="github-pages"?true:/^[a-f0-9]{40}$/.test(actual.build?.sha??"");
    await page.screenshot({path:join(output,name+".png")});
+   const mobile=await browser.newContext({viewport:{width:390,height:844},timezoneId:"Europe/London"});
+   try{
+    const mobilePage=await mobile.newPage(),mobileErrors=[];
+    mobilePage.on("pageerror",e=>mobileErrors.push(String(e)));
+    const mobileStart=Date.now();
+    await mobilePage.goto(url.href,{timeout:30000,waitUntil:"domcontentloaded"});
+    await mobilePage.waitForFunction(()=>document.querySelectorAll(".month").length===12,{},{timeout:30000});
+    result.mobile={readyMs:Date.now()-mobileStart,events:await mobilePage.locator(".event").count(),overflow:await mobilePage.evaluate(()=>document.documentElement.scrollWidth>innerWidth),errors:mobileErrors};
+    assert.equal(result.mobile.events,141);
+    assert.equal(result.mobile.overflow,false);
+    assert.deepEqual(mobileErrors,[]);
+    await mobilePage.screenshot({path:join(output,name+"-mobile.png")});
+   }finally{await mobile.close();}
   }catch(error){result.errors.push(String(error));}
   finally{await context?.close();}
   console.log("HOSTED_MIGRATION "+JSON.stringify(result));
