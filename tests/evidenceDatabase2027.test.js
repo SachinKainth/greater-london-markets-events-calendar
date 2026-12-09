@@ -86,7 +86,30 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return e;
     });
     const newlyAnnouncedCarBoot=["2027-05-02","2027-06-06","2027-07-04","2027-08-01"].map(date=>({date,eventId:"carBoot"}));
-    expect([...visitorAddressCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    // Apply the separately recorded #31 occurrence-level geography evidence.
+    // The frozen inventory is unchanged; every added override must match a
+    // dated evidence record, and no other override is relaxed.
+    const venueEvidence=json("docs/research/evidence/metadata/2026-12-09-occurrences-19.json");
+    const venueByKey=new Map(venueEvidence.occurrences.map(e=>[e.date+"|"+e.eventId,e]));
+    expect(venueByKey.size).toBe(26);
+    expect(venueEvidence.occurrences).toHaveLength(26);
+    const reconciledKeys=new Set();
+    const geographyCorrected=visitorAddressCorrected.map(e=>{
+      const key=e.date+"|"+e.eventId;
+      const record=venueByKey.get(key);
+      if(!record)return e;
+      expect(e.overrides.location).toBe(record.location);
+      expect(e.overrides.geography).toBeUndefined();
+      reconciledKeys.add(key);
+      return {...e,overrides:{...e.overrides,geography:{
+        location:record.location,
+        borough:{id:record.boroughId,verification:"verified",source:{
+          url:record.sourceUrl,reviewedOn:venueEvidence.reviewedOn,method:record.observation
+        }}
+      }}};
+    });
+    expect(reconciledKeys.size).toBe(venueByKey.size);
+    expect([...geographyCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
