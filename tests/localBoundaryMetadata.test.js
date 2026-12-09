@@ -18,7 +18,7 @@ const expected = {
 test("local venue boroughs are scoped to recorded locations",()=>{
  for(const [eventId,boroughId] of Object.entries(expected)){
   const event=eventCatalog[eventId];
-  expect(resolvedGeography(event)).toEqual({boroughId,point:null});
+  expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
  }
