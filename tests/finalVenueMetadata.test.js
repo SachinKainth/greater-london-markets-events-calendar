@@ -1,5 +1,5 @@
 import {eventCatalog} from "../js/data/eventCatalog.js";
-import {resolvedGeography,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
+import {resolvedGeography,resolvedBoroughIds,matchGeography,normaliseGeographyFilter} from "../js/core/geographyFilter.js";
 import {matchAdmission} from "../js/core/admissionFilter.js";
 import {validateEventData} from "../scripts/validation/eventData.js";
 const expected = {
@@ -24,5 +24,6 @@ test("boundary-sensitive venues resolve to the evidenced authority",()=>{
   expect(matchAdmission(event.admission).status).toBe("unknown");
  }
  expect(resolvedGeography(eventCatalog.petticoatLaneMarket)).toEqual({boroughId:null,point:null});
+ expect(resolvedBoroughIds(eventCatalog.petticoatLaneMarket)).toEqual(["E09000001","E09000030"]);
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
 });
