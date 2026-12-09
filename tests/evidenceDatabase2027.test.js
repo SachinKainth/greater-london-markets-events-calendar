@@ -143,7 +143,21 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,admission:record.admission}};
     });
     expect(winterReconciled.size).toBe(6);
-    expect([...winterCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const treasureEvidence=json("docs/research/evidence/metadata/2026-12-09-venue-admission-40.json");
+    const treasurePreview=treasureEvidence.admissionRecords.filter(r=>r.eventId==="treasureHouseFair"&&r.date);
+    expect(treasurePreview).toHaveLength(1);
+    expect(treasurePreview[0].date).toBe("2027-06-23");
+    let previewCount=0;
+    const treasureCorrected=winterCorrected.map(e=>{
+      if(e.eventId!=="treasureHouseFair"||e.date!==treasurePreview[0].date)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(treasurePreview[0].admission.evidence.url).toBe(treasurePreview[0].url);
+      expect(treasurePreview[0].admission.evidence.reviewedOn).toBe(treasureEvidence.reviewedOn);
+      previewCount++;
+      return {...e,overrides:{...e.overrides,admission:treasurePreview[0].admission}};
+    });
+    expect(previewCount).toBe(1);
+    expect([...treasureCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

@@ -3155,7 +3155,41 @@
       "eventId": "treasureHouseFair",
       "overrides": {
         "time": "11:00–21:00",
-        "name": "The Treasure House Fair — Preview Day"
+        "name": "The Treasure House Fair — Preview Day",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Preview Day admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 10000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Accompanied child under 12",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.treasurehousefair.com/visitors",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "23 June 2027 preview only; organiser advertises £100 preview and free accompanied under-12 admission. Mandatory fee amount not confirmed."
+        }
       }
     },
     {

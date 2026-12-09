@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 40: two admission policies, one preview-only override, one Great Barn point.",
+  "records": [
+    {
+      "eventId": "ruislipDuckPondMarket",
+      "location": "The Great Barn, Manor Farm, Ruislip HA4 7QL",
+      "boroughId": "E09000017",
+      "coordinates": {
+        "latitude": 51.578134,
+        "longitude": -0.42872,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1358359",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies the Great Barn to west of Manor Farm Yard, Bury Street, Hillingdon; organiser describes this building as the focus of its twice-monthly market. NGR TQ 08977 87755 converted EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Building reference point, not exact stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 08977 87755",
+      "easting": 508977,
+      "northing": 187755,
+      "listEntry": "1358359",
+      "corroboratingUrl": "https://duckpondmarket.com/ruislip",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "londonGamingMarket",
+      "url": "https://www.londongamingmarket.com/faqs/",
+      "corroboratingUrl": "https://www.londongamingmarket.com/news/the-london-gaming-market-return-on-18th-april-2027/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early online entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 10:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 900
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Second door online entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 12:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 700
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Third door online entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 13:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 700
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General on-the-door entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 15:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "General online entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 15:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "session": "From 15:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.londongamingmarket.com/faqs/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "18 April 2027 only. Online booking fee amount unspecified. FAQ and dated announcement disagree on under-16 eligibility at 13:30, so only the agreed 15:00 child option is represented; FAQ also states under-5s free at any time and carers free at 15:00 with paying disabled attendee. Do not treat restricted free entry as general free entry."
+      }
+    },
+    {
+      "eventId": "treasureHouseFair",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2500
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied child under 12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.treasurehousefair.com/visitors",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "24–29 June 2027 standard public days; organiser advertises £25 general admission and free accompanied under-12 admission. Mandatory fee amount not confirmed. Preview has separate override."
+      }
+    },
+    {
+      "eventId": "treasureHouseFair",
+      "date": "2027-06-23",
+      "url": "https://www.treasurehousefair.com/visitors",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Preview Day admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 10000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied child under 12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.treasurehousefair.com/visitors",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "23 June 2027 preview only; organiser advertises £100 preview and free accompanied under-12 admission. Mandatory fee amount not confirmed."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "londonFilmFair",
+      "url": "https://londonfilmconvention.co.uk/event/january-2027/",
+      "corroboratingUrl": "https://londonfilmconvention.co.uk/",
+      "reason": "Dated page adult £7.50 and early £12 plus fee vs homepage £9 and £14. Whether homepage figures are door or inclusive prices not established. Do not adopt catalogue-wide tariff without reconciliation."
+    },
+    {
+      "eventId": "londonGamingMarket",
+      "url": "https://www.londongamingmarket.com/faqs/",
+      "corroboratingUrl": "https://www.londongamingmarket.com/news/the-london-gaming-market-return-on-18th-april-2027/",
+      "reason": "Conflicting under-16 admission at third door; FAQ states ticket required, dated announcement states free with paying adult. Preserve disputed option outside matching."
+    },
+    {
+      "eventId": "richmondDuckPondMarket",
+      "url": "https://duckpondmarket.com/richmond",
+      "reason": "Operator venue page does not explicitly specify entry tariff; third-party free-entry listing not adopted in this batch."
+    },
+    {
+      "eventId": "ruislipDuckPondMarket",
+      "url": "https://duckpondmarket.com/ruislip",
+      "reason": "Operator page confirms venue but not explicitly price; third-party free-entry listing not adopted."
+    }
+  ]
+}
