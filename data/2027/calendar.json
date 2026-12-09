@@ -3209,7 +3209,19 @@
       "overrides": {
         "time": "16:00–midnight (ticketed Panorama)",
         "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
-        "link": "https://nhcarnival.org/saturday"
+        "link": "https://nhcarnival.org/saturday",
+        "geography": {
+          "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+          "borough": {
+            "id": "E09000020",
+            "verification": "verified",
+            "source": {
+              "url": "https://www.rbkc.gov.uk/parks-leisure-and-culture/parks/your-local-park/emslie-hornimans-pleasance",
+              "reviewedOn": "2026-12-09",
+              "method": "Council identifies park in North Kensington; dated occurrence specifies Panorama venue."
+            }
+          }
+        }
       }
     },
     {
@@ -3239,7 +3251,30 @@
       "eventId": "nottingHillCarnival",
       "overrides": {
         "time": "Family day (free; individual programme times vary)",
-        "link": "https://nhcarnival.org/sunday"
+        "link": "https://nhcarnival.org/sunday",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General visitor admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://nhcarnival.org/?direct=true",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Organiser expressly identifies 2027-08-29 street celebrations as free to all; separate ticketed Panorama excluded."
+        }
       }
     },
     {
@@ -3261,7 +3296,30 @@
       "eventId": "nottingHillCarnival",
       "overrides": {
         "time": "Adults' day (free; individual programme times vary)",
-        "link": "https://nhcarnival.org/monday"
+        "link": "https://nhcarnival.org/monday",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General visitor admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://nhcarnival.org/?direct=true",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Organiser expressly identifies 2027-08-30 street celebrations as free to all; separate ticketed Panorama excluded."
+        }
       }
     },
     {
