@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 47: reconciliation of successful FHRS pilot",
+  "records": [
+    {
+      "eventId": "calthorpeFleaMarket",
+      "location": "Calthorpe Community Garden, 258–274 Gray's Inn Road, London WC1X 8LH",
+      "boroughId": "E09000007",
+      "coordinates": {
+        "latitude": 51.5268381,
+        "longitude": -0.1179199,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml",
+          "reviewedOn": "2026-12-09",
+          "method": "FHRS record 1975772 Calthorpe Community Garden, 258-274 Gray's Inn Road WC1X 8LH matches organiser flea market and garden contact address and Camden council directory. WGS84 point from official extract downloaded by Actions run 48425365541, artifact 16343089409, SHA-256 fdf3119919782a90eaf5df2b66e4dfecfda9722ea8cfd3689485ed0e7727df02. Named garden premises reference point, not a stall or entrance. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "fhrsId": "1975772",
+      "sourceRecord": "https://ratings.food.gov.uk/business/1975772",
+      "corroboratingUrls": [
+        "https://www.calthorpecommunitygarden.org.uk/contact",
+        "https://www.calthorpecommunitygarden.org.uk/calendar-1/calthorpes-flea-market-1-9kw4c-2b8cz-cmt2a",
+        "https://www.lovecamden.org/whats-on/calthorpe-s-flea-market-8a35e739"
+      ],
+      "sourceSha256": "fdf3119919782a90eaf5df2b66e4dfecfda9722ea8cfd3689485ed0e7727df02",
+      "artifactId": 16343089409,
+      "runId": 48425365541,
+      "licence": "https://ratings.food.gov.uk/terms-and-conditions"
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "stepneyCityFarmFarmersMarket",
+      "sourceRecord": "https://ratings.food.gov.uk/business/1637155",
+      "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS530en-GB.xml",
+      "candidate": {
+        "latitude": 51.517609,
+        "longitude": -0.043633
+      },
+      "sourceSha256": "2e14158db67fe85db0ddbf53a4ab597dd05561e8450437aeabc1364cb4463117",
+      "corroboratingUrl": "https://stepneycityfarm.org/at-the-farm/farmers-market/",
+      "reason": "FSA retailer point uses Stepney High Street; organiser explicitly locates market on north drive off Stepney Green. Exact event location not established; do not promote retailer point."
+    },
+    {
+      "eventId": "calthorpeFleaMarket",
+      "url": "https://www.eventbrite.co.uk/e/calthorpes-flea-market-tickets-2001876093284",
+      "reason": "No explicit general visitor tariff retrieved; no free-entry assumption."
+    },
+    {
+      "eventId": "hackneyFlea",
+      "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998899376845",
+      "corroboratingUrl": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369545293",
+      "reason": "Jan 9–10 and Sep 11–12 editions explicitly free. Remaining dated editions still need review before applying catalogue-wide policy."
+    }
+  ]
+}
