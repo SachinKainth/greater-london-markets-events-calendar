@@ -2680,7 +2680,30 @@
     "category": "markets",
     "area": "london",
     "class": "foodmarket",
-    "link": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx"
+    "link": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+    "geography": {
+      "location": "Middlesex Street and surrounding streets, London E1",
+      "boroughs": [
+        {
+          "id": "E09000001",
+          "verification": "verified",
+          "source": {
+            "url": "https://newsite.cityoflondon.gov.uk/services/licensing/street-trading",
+            "reviewedOn": "2026-12-09",
+            "method": "City Corporation explicitly identifies Middlesex Street (Petticoat Lane Market) as the City’s only market stalls."
+          }
+        },
+        {
+          "id": "E09000030",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+            "reviewedOn": "2026-12-09",
+            "method": "Tower Hamlets council lists Sunday Petticoat Lane Market and its constituent streets, including Middlesex Street and Wentworth Street."
+          }
+        }
+      ]
+    }
   },
   "whitechapelMarket": {
     "name": "Whitechapel Market",
