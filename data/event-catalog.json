@@ -1473,6 +1473,17 @@
           "reviewedOn": "2026-12-09",
           "method": "Historic England identifies St Jude's Church, Central Square, in Barnet."
         }
+      },
+      "coordinates": {
+        "latitude": 51.580143,
+        "longitude": -0.189945,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1294714",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England statutory address identifies Church of St Jude, Central Square NW11; matched to dated organiser event listing. NGR TQ 25516 88361. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -1586,7 +1597,54 @@
           "reviewedOn": "2026-12-09",
           "method": "Historic England's Wandsworth heritage hub identifies Battersea Arts Centre as the former Battersea Town Hall."
         }
+      },
+      "coordinates": {
+        "latitude": 51.465198,
+        "longitude": -0.160794,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1184293",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England statutory address identifies Battersea Arts Centre, Lavender Hill SW11; matched to dated organiser event listing. NGR TQ 27857 75629. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Advertised general entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "14 February 2027",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 400
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://judysvintagefair.com/markets/judys-at-battersea-art-centre-2027-02-14-a8dac6ec",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Dated organiser page advertises £4 entry and free under-16 admission. Linked Eventbrite listing identifies same date and venue but does not expose ticket breakdown or mandatory fee; £4 is not asserted as a confirmed total. Early-entry price not established.",
+      "bookingUrl": "https://www.eventbrite.co.uk/e/judys-battersea-market-tickets-2004816591393?aff=Website"
     }
   },
   "judysChelsea": {
@@ -1723,6 +1781,29 @@
           "method": "Hammersmith and Fulham council visitor economy committee identifies Novotel London West as a Hammersmith conference venue; licensing record identifies 1 Shortlands and the licensing authority."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General admission on entry",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.coinfairs.co.uk/london-coin-fair/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser's standing fair page advertises £5 payable on entry and lists all five 2027 dates (6 Feb, 3 Apr, 5 Jun, 4 Sep, 6 Nov). Parking and purchases separate; tariffs subject to change."
     }
   },
   "londonComicMart": {
@@ -1744,6 +1825,54 @@
           "method": "Camden planning record identifies Royal National Hotel, 38–51 Bedford Way, WC1H 0DG."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "11:00–12:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Standard entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "12:00–14:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 100
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Late entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "14:00–16:00",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://londoncomicmart.co.uk/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Standing organiser tariff corroborated by 31 January 2027 listing; seven published 2027 dates share the same venue and advertised opening hours. One ticket covers both Comic Mart and Pop & Collectibles Market. Free general entry only from 14:00; paid ticket fees not explicitly established. Future tariffs may change."
     }
   },
   "ageExchangeBookSale": {
