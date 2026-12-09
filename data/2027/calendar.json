@@ -2746,7 +2746,30 @@
       "date": "2027-05-20",
       "eventId": "firstsLondon",
       "overrides": {
-        "time": "17:00–21:00 (ticketed preview)"
+        "time": "17:00–21:00 (ticketed preview)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Preview night",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 6000
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.firstslondon.com/about/general-information",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Official 2027 fair page publishes Preview night on 2027-05-20. Paid ticket fees not announced; ticket sales expected early 2027."
+        }
       }
     },
     {
@@ -2760,7 +2783,30 @@
       "date": "2027-05-21",
       "eventId": "firstsLondon",
       "overrides": {
-        "time": "11:00–20:00"
+        "time": "11:00–20:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Friday admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.firstslondon.com/about/general-information",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Official 2027 fair page publishes Friday admission on 2027-05-21. Paid ticket fees not announced; ticket sales expected early 2027."
+        }
       }
     },
     {
@@ -2778,7 +2824,30 @@
       "date": "2027-05-22",
       "eventId": "firstsLondon",
       "overrides": {
-        "time": "11:00–18:00"
+        "time": "11:00–18:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Saturday admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.firstslondon.com/about/general-information",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Official 2027 fair page publishes Saturday admission on 2027-05-22. Paid ticket fees not announced; ticket sales expected early 2027."
+        }
       }
     },
     {
@@ -2810,7 +2879,30 @@
       "date": "2027-05-23",
       "eventId": "firstsLondon",
       "overrides": {
-        "time": "11:00–17:00"
+        "time": "11:00–17:00",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Sunday admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.firstslondon.com/about/general-information",
+            "reviewedOn": "2026-12-09",
+            "verification": "verified"
+          },
+          "notes": "Official 2027 fair page publishes Sunday admission on 2027-05-23. General entry explicitly free."
+        }
       }
     },
     {
