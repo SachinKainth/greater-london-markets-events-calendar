@@ -34,7 +34,7 @@ const expected = {
   "westernInternationalSundayMarket": "E09000018",
   "actonGeneralMarket": "E09000009"
 };
-const free = ["boroughMarket","greenwichMarket"];
+const free = ["boroughMarket","greenwichMarket","portobelloRoadMarket"];
 test("street and community market geography is scoped to the recorded venue",()=>{
  for(const [eventId,boroughId] of Object.entries(expected)){
   const event=eventCatalog[eventId];
