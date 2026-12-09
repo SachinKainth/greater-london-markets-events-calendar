@@ -1,0 +1,45 @@
+name: Hosted postcode provider probe
+on:
+  workflow_dispatch:
+    inputs:
+      cloudflare_preview_url:
+        description: 'Optional verified project Cloudflare preview URL'
+        required: false
+        type: string
+  pull_request:
+    paths:
+      - 'scripts/hosted-postcode-probe.mjs'
+      - '.github/workflows/hosted-postcode-probe.yml'
+permissions:
+  contents: read
+jobs:
+  hosted-postcode-probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_PROBE_URL: ${{ inputs.cloudflare_preview_url || '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Prepare isolated tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/postcode-browser-tools" >> "$GITHUB_ENV"
+          echo "CALENDAR_BROWSER_OUTPUT=$RUNNER_TEMP/postcode-browser-evidence" >> "$GITHUB_ENV"
+      - name: Install Chromium tooling
+        run: |
+          mkdir -p "$CALENDAR_BROWSER_TOOLS" "$CALENDAR_BROWSER_OUTPUT"
+          npm install --prefix "$CALENDAR_BROWSER_TOOLS" --no-audit --no-fund playwright@1.65.2
+          "$CALENDAR_BROWSER_TOOLS/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Probe real hosted origin
+        run: node scripts/hosted-postcode-probe.mjs
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hosted-postcode-probe
+          path: ${{ runner.temp }}/postcode-browser-evidence/
+          if-no-files-found: warn
+          retention-days: 7
