@@ -20,7 +20,7 @@ test("vintage and wedding fair geography is scoped to the recorded venue",()=>{
   expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-  expect(matchAdmission(event.admission).status).toBe(eventId==="judysMarylebone"?"free":"unknown");
+  expect(matchAdmission(event.admission).status).toBe(eventId==="judysMarylebone"?"free":eventId==="judysBattersea"?"paid":"unknown");
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
 });
