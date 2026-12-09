@@ -2151,7 +2151,42 @@
     "area": "london",
     "category": "fairs",
     "class": "fair",
-    "link": "https://londonparade.com/"
+    "link": "https://londonparade.com/",
+    "geography": {
+      "location": "Central London, Westminster",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://westminsterpost.co.uk/london-new-years-day-parade/",
+          "reviewedOn": "2026-12-09",
+          "method": "Published 2027 parade route is wholly in Westminster; Visit London confirms Piccadilly to Whitehall route. Separate concert programme excluded."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General street viewing",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Visit London explicitly confirms free street viewing for 1 January 2027. Optional grandstand tickets and separate concerts excluded."
+    }
   },
   "frockMeChelsea": {
     "name": "Frock Me! Chelsea",
@@ -6278,7 +6313,19 @@
     "category": "art-markets",
     "area": "london",
     "class": "art",
-    "link": "https://www.secondfloor.co.uk/open-studios"
+    "link": "https://www.secondfloor.co.uk/open-studios",
+    "geography": {
+      "location": "Deptford Foundry and Deptford Foreshore, London",
+      "borough": {
+        "id": "E09000023",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.london.gov.uk/programmes-strategies/arts-and-culture/culture-and-good-growth/explore-creative-enterprise-zones/creative-enterprise-zones/lewisham-shapes",
+          "reviewedOn": "2026-12-09",
+          "method": "GLA identifies Deptford Foundry in Lewisham; studio operator identifies Deptford Foreshore as Lewisham SE8 3BA. Both named studio sites share the same authority; no single point inferred."
+        }
+      }
+    }
   },
   "chelseaRareBookFair": {
     "name": "Chelsea Rare Book Fair",
