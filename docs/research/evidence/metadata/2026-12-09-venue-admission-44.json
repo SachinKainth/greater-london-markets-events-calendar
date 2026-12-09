@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 44: one standing general admission policy and one verified venue point.",
+  "admissionRecords": [
+    {
+      "eventId": "bermondseyAntiqueMarket",
+      "url": "https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market",
+      "corroboratingUrl": "https://bermondseyantiquemarket.co.uk/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Southwark's publicly contributed recurring market listing explicitly states free to attend and includes 2027 dates; the market operator confirms Friday trading and address. Purchases and seller pitch fees separate; standing visitor policy, subject to change."
+      }
+    }
+  ],
+  "records": [
+    {
+      "eventId": "handmadeHighgate",
+      "location": "Highgate Literary and Scientific Institution, 11 South Grove, London N6 6BS",
+      "boroughId": "E09000007",
+      "coordinates": {
+        "latitude": 51.570243,
+        "longitude": -0.148506,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378752",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England statutory address 11 South Grove, Camden, matches organiser's published Highgate Literary and Scientific Institution address. Location section NGR TQ 28415 87332 (legacy text TQ2842287325 differs by about 10 m). Used current Location section point, transformed EPSG:27700 to EPSG:4326 with pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded six decimals. Building reference, not exact entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 28415 87332",
+      "easting": 528415,
+      "northing": 187332,
+      "listEntry": "1378752",
+      "corroboratingUrl": "https://hand-made-in-highgate.com/about-us/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "wembleyAntiques",
+      "url": "https://wembleyantiquesmarket.com/buy-tickets/",
+      "corroboratingUrl": "https://wembleyantiquesmarket.com/",
+      "reason": "Public ticket £5 title explicitly 4 April 2026, early entry £10 title 4 April 2027. Do not assume public ticket date typo; standard 2027 admission unresolved. Also conflicting HA9 0QA/HA9 0SJ on visiting page; exact event point unresolved."
+    },
+    {
+      "eventId": "freshArtFair",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1268256/",
+      "reason": "Listed building includes former station, not specifically West Hall; no exact hall point adopted."
+    }
+  ]
+}
