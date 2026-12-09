@@ -3350,6 +3350,29 @@
           "method": "Southwark Council identifies Bermondsey Square antiques market and junction location."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.southwark.gov.uk/southwark-presents/bermondsey-antique-market",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Southwark's publicly contributed recurring market listing explicitly states free to attend and includes 2027 dates; the market operator confirms Friday trading and address. Purchases and seller pitch fees separate; standing visitor policy, subject to change."
     }
   },
   "alfiesAntiques": {
@@ -6749,6 +6772,17 @@
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378752",
           "reviewedOn": "2026-12-09",
           "method": "Statutory heritage listing identifies the Literary and Scientific Institution at 11 South Grove in Camden."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.570243,
+        "longitude": -0.148506,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1378752",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England statutory address 11 South Grove, Camden, matches organiser's published Highgate Literary and Scientific Institution address. Location section NGR TQ 28415 87332 (legacy text TQ2842287325 differs by about 10 m). Used current Location section point, transformed EPSG:27700 to EPSG:4326 with pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded six decimals. Building reference, not exact entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     },
