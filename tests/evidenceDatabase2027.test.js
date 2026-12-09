@@ -125,7 +125,25 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,...record.additions}};
     });
     expect(carnivalReconciled.size).toBe(3);
-    expect([...carnivalCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    // Reconcile only the six evidenced winter-fair admission overrides (#31).
+    const winterEvidence=json("docs/research/evidence/metadata/2026-12-09-venue-admission-38.json");
+    const winterRecords=winterEvidence.admissionRecords.filter(r=>r.eventId==="decorativeFair");
+    const winterByDate=new Map(winterRecords.map(r=>[r.date,r]));
+    expect(winterRecords).toHaveLength(6);
+    expect([...winterByDate.keys()].sort()).toEqual(["2027-01-19","2027-01-20","2027-01-21","2027-01-22","2027-01-23","2027-01-24"]);
+    const winterReconciled=new Set();
+    const winterCorrected=carnivalCorrected.map(e=>{
+      const record=e.eventId==="decorativeFair"?winterByDate.get(e.date):null;
+      if(!record)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(record.url);
+      expect(record.admission.evidence.reviewedOn).toBe(winterEvidence.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      winterReconciled.add(e.date);
+      return {...e,overrides:{...e.overrides,admission:record.admission}};
+    });
+    expect(winterReconciled.size).toBe(6);
+    expect([...winterCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
