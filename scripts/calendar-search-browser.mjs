@@ -11,6 +11,7 @@ import assert from "node:assert/strict";
 import {getCalendarData} from "../js/data/index.js";
 import {buildOccurrenceIndex} from "../js/core/occurrenceIndex.js";
 import {initialFilterState,reduceFilters,selectOccurrenceMatches} from "../js/core/filterState.js";
+import {resolvedGeography} from "../js/core/geographyFilter.js";
 const require=createRequire(join(process.env.CALENDAR_BROWSER_TOOLS,"package.json"));
 const {chromium}=require("playwright");
 const {AxeBuilder}=require("@axe-core/playwright");
@@ -33,7 +34,7 @@ const server=createServer(async(req,res)=>{
 await new Promise(r=>server.listen(0,"127.0.0.1",r));
 const origin="http://127.0.0.1:"+server.address().port;
 const browser=await chromium.launch();
-const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[],failureCases:[]};
+const report={schemaVersion:1,node:process.version,scope:"local Chromium; response-only year selection, real annual data, no production deployment or external postcode calls",cases:[],failureCases:[],postcodeCases:[]};
 try{
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year));
@@ -123,6 +124,73 @@ try{
     // The local server intentionally has no generated deployment metadata.
     assert.deepEqual(failed.filter(url=>!url.includes("/js/build-meta.js")),[]);
     assert(!accessibility.some(v=>["serious","critical"].includes(v.impact)),"Serious/critical accessibility defect");
+   }finally{await context.close();}
+  }
+ }
+ // Exercise postcode UI in the real application with a response-only gate and a mocked external provider.
+ for(const year of [2026,2027]){
+  const index=buildOccurrenceIndex(await getCalendarData(year)),initial=initialFilterState(year);
+  const sample=index.occurrences.find(o=>resolvedGeography(o.event).point&&resolvedGeography(o.event).boroughId);
+  assert(sample,"No verified venue point available for postcode test year "+year);
+  const {point,boroughId}=resolvedGeography(sample.event);
+  for(const [viewport,width,height] of [["desktop",1440,1000],["mobile",390,844]]){
+   const context=await browser.newContext({viewport:{width,height},timezoneId:"Europe/London"});
+   try{
+    const page=await context.newPage(),errors=[],requests=[];
+    page.on("pageerror",error=>errors.push(String(error)));
+    await page.route("**/js/app.js",async route=>{
+      const response=await route.fetch(),body=await response.text();
+      const enabled=body.replace("mountCalendarSearch(calendarData,{root,status,coverage:", "mountCalendarSearch(calendarData,{root,status,postcodeEnabled:true,coverage:");
+      assert.notEqual(enabled,body,"Postcode test injection no longer matches");
+      await route.fulfill({response,body:enabled});
+    });
+    await page.route("https://api.postcodes.io/**",async route=>{
+      const url=new URL(route.request().url());requests.push(url.pathname);
+      const common={contentType:"application/json",headers:{"access-control-allow-origin":"*"}};
+      if(url.pathname.endsWith("/SW1A1AA"))await route.fulfill({...common,status:200,body:JSON.stringify({status:200,result:{postcode:"SW1A 1AA",...point}})});
+      else await route.fulfill({...common,status:404,body:JSON.stringify({status:404,error:"Postcode not found"})});
+    });
+    await page.goto(origin+"/"+year+"/calendar/index.html?keep=yes");
+    const query=page.locator("#filter-query"),advanced=page.locator(".advanced-filters");
+    await query.waitFor();await advanced.locator("summary").click();
+    const postcode=page.locator("#filter-postcode"),radius=page.locator("#filter-radius-miles");
+    await postcode.fill("bad");await postcode.press("Enter");
+    await page.waitForFunction(()=>document.getElementById("filter-postcode")?.getAttribute("aria-invalid")==="true");
+    assert.equal(requests.length,0);
+    await postcode.fill("SW1A 1AA");assert.equal(requests.length,0);
+    await page.getByRole("button",{name:"Apply postcode radius",exact:true}).click();
+    await page.waitForFunction(()=>document.getElementById("filter-postcode-status")?.textContent==="Radius applied.");
+    assert.equal(requests.length,1);
+    let state=reduceFilters(initial,{type:"geography",value:{radius:{origin:point,miles:5}}});
+    async function expectRadiusMatches(){
+      const matches=selectOccurrenceMatches(index,state),normal=matches.filter(m=>m.occurrence.kind==="normal").length;
+      await page.waitForFunction(({count,normal})=>{
+       const status=document.getElementById("filterResults")?.textContent??"";
+       return count===0?status.startsWith("No matching events"):status.startsWith(count+" matching occurrences — "+(count-normal)+" dated or legacy recurring; "+normal+" usual market patterns");
+      },{count:matches.length,normal});
+      assert.equal(await page.locator(".event:not(.normal-schedules .event)").count(),matches.length-normal);
+      assert.equal(await page.locator(".normal-schedules").evaluateAll(nodes=>nodes.reduce((n,g)=>n+Number(g.dataset.count),0)),normal);
+      return matches.length;
+    }
+    const initialMatches=await expectRadiusMatches();assert(initialMatches>0);
+    await page.locator("#filter-borough-"+boroughId).check();
+    state=reduceFilters(state,{type:"geography",value:{...state.geography,boroughIds:[boroughId]}});await expectRadiusMatches();
+    await radius.selectOption("0.25");state=reduceFilters(state,{type:"geography",value:{...state.geography,radius:{origin:point,miles:0.25}}});
+    const closeMatches=await expectRadiusMatches();assert(closeMatches>0);assert.equal(requests.length,1);
+    await page.locator("#filter-admission").selectOption("free");state=reduceFilters(state,{type:"admission",value:{status:"free"}});await expectRadiusMatches();
+    assert(!page.url().includes("SW1A")&&!page.url().includes("radius")&&!page.url().includes("latitude"));
+    const axe=await new AxeBuilder({page}).analyze();assert(!axe.violations.some(v=>["serious","critical"].includes(v.impact)));
+    assert(!(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth)));
+    await page.getByRole("button",{name:"Clear postcode radius",exact:true}).click();
+    assert.equal(await postcode.inputValue(),"");
+    state=reduceFilters(state,{type:"geography",value:{boroughIds:[boroughId]}});await expectRadiusMatches();
+    await postcode.fill("EC1A 1BB");await postcode.press("Enter");
+    await page.waitForFunction(()=>document.getElementById("filter-postcode-status")?.textContent.includes("not recognised"));
+    assert.equal(requests.length,2);await expectRadiusMatches();
+    await page.getByRole("button",{name:"Clear all filters",exact:true}).click();state=initial;await expectRadiusMatches();
+    assert.equal(await postcode.inputValue(),"");assert.deepEqual(errors,[]);
+    await page.screenshot({path:join(output,year+"-"+viewport+"-postcode.png")});
+    report.postcodeCases.push({year,viewport,initialMatches,closeMatches,mockedRequests:requests.length,privacy:"no postcode/origin in URL",errors});
    }finally{await context.close();}
   }
  }

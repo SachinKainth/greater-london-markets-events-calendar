@@ -16,3 +16,10 @@ The catalogue count measures shared event records. Annual occurrence coverage us
 - Unknowns remain visible through other search filters. No coordinates were promoted in this batch.
 
 The four unresolved 2027 venue-list cases and proposed review dates are in `docs/research/evidence/metadata/2026-12-09-borough-closeout-23.json`. The dates are a research queue, not promises that a programme will be published by then.
+
+## Bulk source assessment (9 December 2026)
+
+- FSA FHRS open-data catalogue https://data.food.gov.uk/catalog/datasets/38dd8d6a-5ab1-4f50-b753-ab33288e3200 identifies OGL v3 licensing. Download page https://ratings.food.gov.uk/open-data and API https://api1-ratings.food.gov.uk/ confirm geocoded business records are available. Candidate generation should join normalised name/address/borough and reject missing coordinates, ambiguous businesses, nearby stalls or temporary premises that do not represent the event venue. Manual source reconciliation still required before promotion.
+- Hackney street markets dataset https://www.data.gov.uk/dataset/983648e9-7500-4f7b-9183-d9c808ea7d70 is listed under OGL but its old planning-evidence vintage requires current operator/council corroboration. Do not promote historic locations unverified.
+- GLA ArcGIS cultural infrastructure context layer https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/layers surfaced a Street markets layer in search, but the endpoint could not be opened during review. Geometry, date, point meaning and layer-specific reuse terms still need verification. Do not assume context-layer attribution applies to the market layer.
+- Next step: download licensed source extracts in a controlled research environment; generate review-only candidates with stable source IDs and exact source locations, then validate against organiser sources. No coordinates were promoted by this source assessment.
