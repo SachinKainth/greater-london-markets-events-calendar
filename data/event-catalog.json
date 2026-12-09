@@ -1908,6 +1908,17 @@
           "reviewedOn": "2026-12-09",
           "method": "Westminster Council identifies Old Marylebone Town Hall as a council ceremony venue."
         }
+      },
+      "coordinates": {
+        "latitude": 51.521326,
+        "longitude": -0.160004,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1222688",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Westminster Council House, formerly Marylebone Town Hall, Marylebone Road NW1, in Westminster. Event organiser advertises Old Marylebone Town Hall at 97–113 Marylebone Road on 16 January 2027. Building reference point, not entrance. NGR TQ 27755 81872. EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True); rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -3787,6 +3798,29 @@
           "method": "Council market directory identifies this named market at its catalogue venue."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.horniman.ac.uk/event/horniman-market/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Operator explicitly advertises Sunday market as free, drop-in, on Bandstand Terrace. Standing policy, future editions may change; purchases separate."
     }
   },
   "herneHillMarket": {
@@ -7310,6 +7344,29 @@
           "method": "Tower Hamlets council visitor guide identifies the Docklands museum at West India Quay."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.londonmuseum.org.uk/whats-on/lunar-new-year/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Museum explicitly describes 6–7 February 2027 as a free family festival; all seven listed activities marked free. Some activities require booking."
     }
   },
   "londonGalleryWeekend": {

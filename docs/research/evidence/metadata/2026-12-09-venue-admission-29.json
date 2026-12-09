@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 29: one exact public building reference point, two independently verified admission records; no schedule changes.",
+  "records": [
+    {
+      "eventId": "oldMaryleboneWeddingShowcase",
+      "location": "Old Marylebone Town Hall, 97–113 Marylebone Road, London NW1 5PT",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.521326,
+        "longitude": -0.160004,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1222688",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Westminster Council House, formerly Marylebone Town Hall, Marylebone Road NW1, in Westminster. Event organiser advertises Old Marylebone Town Hall at 97–113 Marylebone Road on 16 January 2027. Building reference point, not entrance. NGR TQ 27755 81872. EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True); rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 27755 81872",
+      "easting": 527755,
+      "northing": 181872,
+      "listEntry": "1222688",
+      "corroboratingUrl": "https://www.eventbrite.co.uk/e/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-tickets-2003706745815",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "hornimanMarket",
+      "url": "https://www.horniman.ac.uk/event/horniman-market/",
+      "observation": "Operator explicitly advertises Sunday market as free, drop-in, on Bandstand Terrace. Standing policy, future editions may change; purchases separate.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.horniman.ac.uk/event/horniman-market/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Operator explicitly advertises Sunday market as free, drop-in, on Bandstand Terrace. Standing policy, future editions may change; purchases separate."
+      }
+    },
+    {
+      "eventId": "docklandsLunarNewYear",
+      "url": "https://www.londonmuseum.org.uk/whats-on/lunar-new-year/",
+      "observation": "Museum explicitly describes 6–7 February 2027 as a free family festival; all seven listed activities marked free. Some activities require booking.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.londonmuseum.org.uk/whats-on/lunar-new-year/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Museum explicitly describes 6–7 February 2027 as a free family festival; all seven listed activities marked free. Some activities require booking."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "hornimanMarket",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000813",
+      "reason": "Garden reference point does not identify exact Bandstand Terrace market footprint; no point copied."
+    },
+    {
+      "eventId": "docklandsLunarNewYear",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1242440",
+      "reason": "Statutory entry encompasses multiple warehouses and general offices; exact No. 1 Warehouse point not established."
+    },
+    {
+      "eventId": "gardenMuseumPlantFair",
+      "url": "https://www.gardenmuseum.org.uk/whats-on/spring-plant-fair-2026/",
+      "reason": "Retrieved admission page explicitly 2026; do not promote prior edition tariff."
+    }
+  ]
+}
