@@ -31,6 +31,9 @@ jobs:
       - name: Run tests with coverage
         run: npm run test:coverage
 
+      - name: Test Pages artifact readiness
+        run: bash scripts/ci/test-wait-for-pages-artifact.sh
+
       - name: Generate published 2027 claim audit
         run: |
           mkdir -p evidence-audit
@@ -64,6 +67,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
+      actions: read
       pages: write
       id-token: write
     needs: build-test-lint
@@ -95,6 +99,13 @@ jobs:
         with:
           name: github-pages-${{ github.run_attempt }}
           path: ./
+
+      - name: Wait for Pages artifact metadata
+        timeout-minutes: 3
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT_NAME: github-pages-${{ github.run_attempt }}
+        run: bash scripts/ci/wait-for-pages-artifact.sh
 
       - name: Deploy to GitHub Pages
         id: deployment
