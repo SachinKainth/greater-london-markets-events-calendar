@@ -1240,6 +1240,40 @@
           "method": "Historic England identifies Royal Hospital Chelsea and its gardens in Kensington and Chelsea."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Accompanied child under 12",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.treasurehousefair.com/visitors",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "24–29 June 2027 standard public days; organiser advertises £25 general admission and free accompanied under-12 admission. Mandatory fee amount not confirmed. Preview has separate override."
     }
   },
   "britishArtFair": {
@@ -6531,6 +6565,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Hillingdon Council explicitly identifies Duck Pond markets at Manor Farm, Ruislip."
         }
+      },
+      "coordinates": {
+        "latitude": 51.578134,
+        "longitude": -0.42872,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1358359",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies the Great Barn to west of Manor Farm Yard, Bury Street, Hillingdon; organiser describes this building as the focus of its twice-monthly market. NGR TQ 08977 87755 converted EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Building reference point, not exact stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -7017,6 +7062,90 @@
           "method": "Camden planning record identifies Royal National Hotel, 38–51 Bedford Way, WC1H 0DG."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early online entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 10:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 900
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Second door online entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 12:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 700
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Third door online entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 13:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 700
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General on-the-door entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 15:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "General online entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 15:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Accompanied under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "session": "From 15:00",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.londongamingmarket.com/faqs/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "18 April 2027 only. Online booking fee amount unspecified. FAQ and dated announcement disagree on under-16 eligibility at 13:30, so only the agreed 15:00 child option is represented; FAQ also states under-5s free at any time and carers free at 15:00 with paying disabled attendee. Do not treat restricted free entry as general free entry."
     }
   },
   "slcNewCross": {
