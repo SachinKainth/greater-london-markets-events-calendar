@@ -109,7 +109,23 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       }}};
     });
     expect(reconciledKeys.size).toBe(venueByKey.size);
-    expect([...geographyCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const carnivalEvidence=json("docs/research/evidence/metadata/2026-12-09-final-routes-22.json");
+    const carnivalByDate=new Map(carnivalEvidence.occurrences.map(e=>[e.date,e]));
+    expect(carnivalByDate.size).toBe(3);
+    const carnivalReconciled=new Set();
+    const carnivalCorrected=geographyCorrected.map(e=>{
+      const record=e.eventId==="nottingHillCarnival"?carnivalByDate.get(e.date):null;
+      if(!record)return e;
+      expect(record.eventId).toBe(e.eventId);
+      for(const key of Object.keys(record.additions)){
+        expect(["geography","admission"]).toContain(key);
+        expect(e.overrides[key]).toBeUndefined();
+      }
+      carnivalReconciled.add(e.date);
+      return {...e,overrides:{...e.overrides,...record.additions}};
+    });
+    expect(carnivalReconciled.size).toBe(3);
+    expect([...carnivalCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
