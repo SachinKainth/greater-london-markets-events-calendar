@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 39: three admission policies and one hotel building point.",
+  "records": [
+    {
+      "eventId": "asianaBridalShow",
+      "location": "The Savoy, Strand, London WC2R 0BP",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.509895,
+        "longitude": -0.120215,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1236709?section=official-list-entry",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies the Savoy Hotel, Savoy Court and Strand WC2, Westminster; organiser identifies same hotel for 31 January 2027. NGR TQ 30548 80671; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Hotel building reference point, not a room or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 30548 80671",
+      "easting": 530548,
+      "northing": 180671,
+      "listEntry": "1236709",
+      "corroboratingUrl": "https://asianabridalshow.co.uk/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "littleChildrensMarketEnfield",
+      "url": "https://www.thelittlechildrensmarket.co.uk/events/enfield-baby-childrens-nearly-new-sale-jan27",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult entry (cash)",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 250
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Child entry",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.thelittlechildrensmarket.co.uk/events/enfield-baby-childrens-nearly-new-sale-jan27",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "23 January 2027 only; organiser specifies £2.50 per adult, children free and cash required. No mandatory booking fee on cash entry; purchases separate."
+      }
+    },
+    {
+      "eventId": "southbankWinterLight",
+      "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "2026–27 programme: standard entry is free without a ticket; individual artwork installation dates vary. Organiser now states 9 December 2026–31 January 2027; this batch leaves calendar dates unchanged and records discrepancy for date review."
+      }
+    },
+    {
+      "eventId": "asianaBridalShow",
+      "url": "https://asianabridalshow.co.uk/book-tickets/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://asianabridalshow.co.uk/book-tickets/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://asianabridalshow.co.uk/book-tickets/",
+        "notes": "Organiser confirms free exhibition entry on 31 January 2027; separate purchases or optional services not included."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "southbankWinterLight",
+      "url": "https://www.southbankcentre.co.uk/whats-on/winter-light/",
+      "reason": "Current organiser dates extend to 31 January 2027; published calendar presently ends 10 January. Refer to future date review; no date edits in #31. Distributed installations not assigned a single precise point."
+    },
+    {
+      "eventId": "ealingRecordFair",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "reason": "Church listing has inconsistent legacy and current NGR; market is in separate hall behind church. Do not assign church point as exact hall."
+    },
+    {
+      "eventId": "collectFair",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237041",
+      "reason": "Multi-building listing has differing reference points; defer until suitable Somerset House venue reference is corroborated."
+    },
+    {
+      "eventId": "listedPropertyShow",
+      "url": "https://www.lpoc.co.uk/londontickets/",
+      "reason": "Organiser ticket page retrieved but no public price exposed; member complimentary tickets are not general free admission."
+    },
+    {
+      "eventId": "londonArtFair",
+      "url": "https://londonartfair.seetickets.com/content/ticket-options",
+      "reason": "Official booking and organiser ticket pages inaccessible in retrieval; third-party rates not adopted."
+    }
+  ]
+}

@@ -21,7 +21,7 @@ test("specialist fair geography is scoped to the recorded venue",()=>{
   expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-  expect(matchAdmission(event.admission).status).toBe(["thamesmeadModelRailway","ultimateSnowdropSale"].includes(eventId)?"paid":eventId==="ealingRecordFair"?"free":"unknown");
+  expect(matchAdmission(event.admission).status).toBe(["thamesmeadModelRailway","ultimateSnowdropSale","littleChildrensMarketEnfield"].includes(eventId)?"paid":eventId==="ealingRecordFair"?"free":"unknown");
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
 });
