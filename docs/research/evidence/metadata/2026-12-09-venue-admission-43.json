@@ -1,0 +1,417 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 43: five catalogue admission policies, four date-specific Firsts tariffs and four listed-building reference records.",
+  "records": [
+    {
+      "eventId": "danishFair",
+      "location": "St Katharine's, Danish Church, 4 St Katharines Precinct, London NW1 4HH",
+      "boroughId": "E09000007",
+      "coordinates": {
+        "latitude": 51.533777,
+        "longitude": -0.146641,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1245872",
+          "reviewedOn": "2026-12-09",
+          "method": "Danish Church statutory address matches organiser church and garden fair. Church building is a reference point for the site, not the exact stall or entrance. NGR TQ 28647 83280; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 28647 83280",
+      "easting": 528647,
+      "northing": 183280,
+      "listEntry": "1245872",
+      "corroboratingUrl": "https://www.danskekirke.org/en/cultural-house/danish-fair",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "tudorBarnWeddingShowcase",
+      "location": "Tudor Barn Eltham, London",
+      "boroughId": "E09000011",
+      "coordinates": {
+        "latitude": 51.457024,
+        "longitude": 0.049022,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1289673",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England Well Hall Art Gallery, former Well Hall Farm outbuildings, matches the Grade II* Tudor Barn identified by venue and its Well Hall Pleasaunce location. Building point, not entrance. NGR TQ 42456 75107; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 42456 75107",
+      "easting": 542456,
+      "northing": 175107,
+      "listEntry": "1289673",
+      "corroboratingUrl": "https://www.tudorbarneltham.com/faq-s",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "firstsLondon",
+      "location": "Saatchi Gallery, Chelsea, London",
+      "boroughId": "E09000020",
+      "coordinates": {
+        "latitude": 51.490642,
+        "longitude": -0.158776,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1266717",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Duke of York's Headquarters, King's Road SW3; Saatchi Gallery confirms address at Duke of York's HQ. Building reference point, not room or entrance. NGR TQ 27926 78462; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 27926 78462",
+      "easting": 527926,
+      "northing": 178462,
+      "listEntry": "1266717",
+      "corroboratingUrl": "https://www.saatchigallery.com/visit",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "britishArtFair",
+      "location": "Saatchi Gallery, King's Road, London SW3 4RY",
+      "boroughId": "E09000020",
+      "coordinates": {
+        "latitude": 51.490642,
+        "longitude": -0.158776,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1266717",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Duke of York's Headquarters, King's Road SW3; Saatchi Gallery confirms address at Duke of York's HQ. Building reference point, not room or entrance. NGR TQ 27926 78462; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 27926 78462",
+      "easting": 527926,
+      "northing": 178462,
+      "listEntry": "1266717",
+      "corroboratingUrl": "https://www.saatchigallery.com/visit",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "richmondMayCraftFair",
+      "url": "https://www.richmondcraftfair.co.uk/about",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.richmondcraftfair.co.uk/about",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Organiser explicitly states free public entry to the craft fair on 8 May 2027 at Richmond Green. Other May Fair activities and purchases not included."
+      }
+    },
+    {
+      "eventId": "canopyMarket",
+      "url": "https://canopymarket.co.uk/about/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://canopymarket.co.uk/about/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Operator explicitly states free entry for the regular Friday–Sunday market. Standing policy reviewed 9 December 2026; purchases separate, future changes possible. Midweek street-food-only edition not independently confirmed as free."
+      }
+    },
+    {
+      "eventId": "veganFestivalKingston",
+      "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Standard adult admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 550
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "VIP entry with goody bag and fast track",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://www.veganeventsuk.co.uk/buy-tickets/",
+        "notes": "18 September 2027 only. Organiser lists standard and VIP face values and free admission for under-16s. Additional paid-ticket checkout fees not established; free child entry is not a general adult free ticket."
+      }
+    },
+    {
+      "eventId": "veganFestivalWalthamstow",
+      "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Standard adult admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 650
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "VIP entry with goody bag and fast track",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1700
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://www.veganeventsuk.co.uk/buy-tickets/",
+        "notes": "4 April 2027 only. Organiser lists standard and VIP face values and free admission for under-16s. Additional paid-ticket checkout fees not established; free child entry is not a general adult free ticket."
+      }
+    },
+    {
+      "eventId": "mindBodySoulExperience",
+      "url": "https://www.mindbodysoul.show/tickets",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "One-day admission to all three shows",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.mindbodysoul.show/tickets",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://www.mindbodysoul.show/tickets",
+        "notes": "22–24 October 2027. Official page lists £20 one-day ticket, £30 two-day and £40 three-day packages covering Mind Body Soul Experience, OM Yoga Show and Vegan Life Live. Only one-day price is used in single-occurrence range matching; multi-day packages documented here. Eventbrite checkout fees not established."
+      }
+    },
+    {
+      "eventId": "firstsLondon",
+      "date": "2027-05-20",
+      "url": "https://www.firstslondon.com/about/general-information",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Preview night",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 6000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.firstslondon.com/about/general-information",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Official 2027 fair page publishes Preview night on 2027-05-20. Paid ticket fees not announced; ticket sales expected early 2027."
+      }
+    },
+    {
+      "eventId": "firstsLondon",
+      "date": "2027-05-21",
+      "url": "https://www.firstslondon.com/about/general-information",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Friday admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.firstslondon.com/about/general-information",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Official 2027 fair page publishes Friday admission on 2027-05-21. Paid ticket fees not announced; ticket sales expected early 2027."
+      }
+    },
+    {
+      "eventId": "firstsLondon",
+      "date": "2027-05-22",
+      "url": "https://www.firstslondon.com/about/general-information",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Saturday admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.firstslondon.com/about/general-information",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Official 2027 fair page publishes Saturday admission on 2027-05-22. Paid ticket fees not announced; ticket sales expected early 2027."
+      }
+    },
+    {
+      "eventId": "firstsLondon",
+      "date": "2027-05-23",
+      "url": "https://www.firstslondon.com/about/general-information",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Sunday admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.firstslondon.com/about/general-information",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Official 2027 fair page publishes Sunday admission on 2027-05-23. General entry explicitly free."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "canopyStreetFood",
+      "url": "https://canopymarket.co.uk/about/",
+      "reason": "Free-entry sentence immediately follows weekend hours. Midweek edition listed separately; explicit free policy scope not independently confirmed."
+    },
+    {
+      "eventId": "canopyMarket",
+      "url": "https://archaeologydataservice.ac.uk/library/browse/issue.xhtml?recordId=1122395&recordType=GreyLitSeries",
+      "reason": "Archaeological watching brief grid reference relates to trench/open area; not yet established as suitable market point or reusable coordinate licensing."
+    },
+    {
+      "eventId": "chelseaRareBookFair",
+      "url": "https://www.chelseabookfair.com/about/general-information",
+      "reason": "Current heading gives 2027 dates but prices attached to 2026 body; continue to defer."
+    },
+    {
+      "eventId": "londonFestivalRailwayModelling",
+      "url": "https://www.eventbrite.co.uk/e/the-london-festival-of-railway-modelling-2027-tickets-2004063237090",
+      "reason": "2027 dates verified, but ticket tariff unavailable in retrieved text; other organiser general information refers to 2026."
+    }
+  ]
+}

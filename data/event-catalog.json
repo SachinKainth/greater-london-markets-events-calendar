@@ -1293,6 +1293,17 @@
           "reviewedOn": "2026-12-08",
           "method": "RBKC planning consultation identifies Saatchi Gallery at the Duke of York development on King's Road; gallery contact page gives the exact address."
         }
+      },
+      "coordinates": {
+        "latitude": 51.490642,
+        "longitude": -0.158776,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1266717",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Duke of York's Headquarters, King's Road SW3; Saatchi Gallery confirms address at Duke of York's HQ. Building reference point, not room or entrance. NGR TQ 27926 78462; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -6782,6 +6793,17 @@
           "reviewedOn": "2026-12-08",
           "method": "RBKC planning consultation identifies Saatchi Gallery at the Duke of York development on King's Road; gallery contact page gives the exact address."
         }
+      },
+      "coordinates": {
+        "latitude": 51.490642,
+        "longitude": -0.158776,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1266717",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Duke of York's Headquarters, King's Road SW3; Saatchi Gallery confirms address at Duke of York's HQ. Building reference point, not room or entrance. NGR TQ 27926 78462; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -7886,6 +7908,17 @@
           "reviewedOn": "2026-12-09",
           "method": "Statutory heritage listing places the Danish Church, St Katharine's Precinct, in Camden."
         }
+      },
+      "coordinates": {
+        "latitude": 51.533777,
+        "longitude": -0.146641,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1245872",
+          "reviewedOn": "2026-12-09",
+          "method": "Danish Church statutory address matches organiser church and garden fair. Church building is a reference point for the site, not the exact stall or entrance. NGR TQ 28647 83280; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -7907,6 +7940,29 @@
           "method": "Richmond council park directory identifies Richmond Green."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.richmondcraftfair.co.uk/about",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser explicitly states free public entry to the craft fair on 8 May 2027 at Richmond Green. Other May Fair activities and purchases not included."
     }
   },
   "photoLondon": {
@@ -8171,6 +8227,52 @@
           "method": "Kingston polling-place directory identifies Tolworth Recreation Centre at Fullers Way North KT6 7LQ."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Standard adult admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 550
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "VIP entry with goody bag and fast track",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1600
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Child under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-kingston",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://www.veganeventsuk.co.uk/buy-tickets/",
+      "notes": "18 September 2027 only. Organiser lists standard and VIP face values and free admission for under-16s. Additional paid-ticket checkout fees not established; free child entry is not a general adult free ticket."
     }
   },
   "veganFestivalWalthamstow": {
@@ -8191,6 +8293,52 @@
           "method": "Council publication identifies the venue Big Penny Social at 1 Priestley Way, E17 6AL, matching catalogue location; not evidence of vegan festival admission."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Standard adult admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 650
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "VIP entry with goody bag and fast track",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1700
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Child under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.veganeventsuk.co.uk/cus-events/london-vegan-festival-walthemstow",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://www.veganeventsuk.co.uk/buy-tickets/",
+      "notes": "4 April 2027 only. Organiser lists standard and VIP face values and free admission for under-16s. Additional paid-ticket checkout fees not established; free child entry is not a general adult free ticket."
     }
   },
   "dulwichBeerCiderFestival": {
@@ -8382,6 +8530,30 @@
           "method": "Historic England explicitly identifies Alexandra Palace, Alexandra Palace Way, in Haringey."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "One-day admission to all three shows",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2000
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://www.mindbodysoul.show/tickets",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://www.mindbodysoul.show/tickets",
+      "notes": "22–24 October 2027. Official page lists £20 one-day ticket, £30 two-day and £40 three-day packages covering Mind Body Soul Experience, OM Yoga Show and Vegan Life Live. Only one-day price is used in single-occurrence range matching; multi-day packages documented here. Eventbrite checkout fees not established."
     }
   },
   "londonFestivalRailwayModelling": {
@@ -8686,6 +8858,17 @@
           "url": "https://www.royalgreenwich.gov.uk/directory_record/3797/well_hall_pleasaunce/",
           "reviewedOn": "2026-12-09",
           "method": "Royal Greenwich council park directory identifies Tudor Barn wedding venue in Well Hall Pleasaunce."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.457024,
+        "longitude": 0.049022,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1289673",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England Well Hall Art Gallery, former Well Hall Farm outbuildings, matches the Grade II* Tudor Barn identified by venue and its Well Hall Pleasaunce location. Building point, not entrance. NGR TQ 42456 75107; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
         }
       }
     }
@@ -9278,6 +9461,29 @@
           "method": "Camden Council lists Canopy Market among borough markets; operator identifies West Handyside Canopy as its venue."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://canopymarket.co.uk/about/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Operator explicitly states free entry for the regular Friday–Sunday market. Standing policy reviewed 9 December 2026; purchases separate, future changes possible. Midweek street-food-only edition not independently confirmed as free."
     }
   },
   "canopyStreetFood": {

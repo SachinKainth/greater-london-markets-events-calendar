@@ -17,11 +17,11 @@ const expected = {
   ],
   "richmondMayCraftFair": [
     "E09000027",
-    "unknown"
+    "free"
   ],
   "veganFestivalKingston": [
     "E09000021",
-    "unknown"
+    "paid"
   ],
   "freeFromFestivalLondon": [
     "E09000011",
