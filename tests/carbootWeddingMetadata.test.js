@@ -37,7 +37,7 @@ const expected = {
   ],
   "venue28WeddingFair": [
     "E09000006",
-    "unknown"
+    "free"
   ],
   "tudorBarnWeddingShowcase": [
     "E09000011",
