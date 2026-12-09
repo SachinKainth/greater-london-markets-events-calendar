@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Twentieth #31 batch. Multi-borough footprints; no representative point asserted.",
+  "records": [
+    {
+      "eventId": "petticoatLaneMarket",
+      "location": "Middlesex Street and surrounding streets, London E1",
+      "boroughs": [
+        {
+          "id": "E09000001",
+          "url": "https://newsite.cityoflondon.gov.uk/services/licensing/street-trading",
+          "observation": "City Corporation identifies its market stalls on Middlesex Street."
+        },
+        {
+          "id": "E09000030",
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "observation": "Council lists the Sunday market and streets."
+        }
+      ],
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Distributed market; no single verified representative point."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "No new admission claim in this batch."
+      }
+    }
+  ],
+  "contract": {
+    "field": "geography.boroughs",
+    "semantics": "2–33 distinct authority records, each with own verification and source; mutually exclusive with singular borough; no single point allowed. Only verified members participate in OR borough filtering and free-text borough names. Coverage counts each occurrence once. Radius requires separately modelled venue points, deferred."
+  },
+  "supersedes": "Petticoat Lane deferred observation in batches 14 and 18."
+}
