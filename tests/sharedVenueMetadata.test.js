@@ -121,7 +121,8 @@ test("shared venue evidence is scoped to the matching catalogue location",()=>{
    expect(resolvedGeography(event).boroughId).toBe(id);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe("unknown");
+   const independentlyVerifiedFree = ["imagineSouthbankStoryNook","imagineSouthbankChalkboard","imagineSouthbankFamilyTrail"].includes(eventId);
+   expect(matchAdmission(event.admission).status).toBe(independentlyVerifiedFree?"free":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
