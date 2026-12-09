@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Twelfth #31 batch: ten boroughs and five visitor admission records; seller fees excluded.",
+  "records": [
+    {
+      "eventId": "carBoot",
+      "location": "Chiswick School",
+      "borough": {
+        "id": "E09000018",
+        "url": "https://www.hounslow.gov.uk/transport-traffic/south-chiswick-liveable-neighbourhood/2",
+        "observation": "Council identifies Chiswick School on Staveley Road at Burlington Lane.",
+        "additionalUrls": [
+          "https://chiswickcarbootsale.com/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "paid",
+        "url": "https://chiswickcarbootsale.com/?ak_action=accept_mobile",
+        "observation": "Standing operator buyer tariffs reviewed 9 December 2026. Parking and seller fees separate; app promotion is restricted, not general free admission. Future edition prices may change.",
+        "options": [
+          {
+            "label": "Early buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "06:30–07:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Standard buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "After 07:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "evidence": {
+              "url": "https://chiswickcarbootsale.com/buyers",
+              "reviewedOn": "2026-12-09",
+              "verification": "verified"
+            }
+          },
+          {
+            "label": "Child under 12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "evidence": {
+              "url": "https://chiswickcarbootsale.com/buyers",
+              "reviewedOn": "2026-12-09",
+              "verification": "verified"
+            }
+          },
+          {
+            "label": "Eligible Ganddee app user",
+            "audience": "restricted",
+            "purpose": "admission",
+            "session": "Not early bird; show app at gate; one per phone; promotion limit applies",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "evidence": {
+              "url": "https://chiswickcarbootsale.com/buyers",
+              "reviewedOn": "2026-12-09",
+              "verification": "verified"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "princessMayCarBoot",
+      "location": "Princess May School, Stoke Newington, London N16 8DF",
+      "borough": {
+        "id": "E09000012",
+        "url": "https://education.hackney.gov.uk/school/princess-may-primary-school",
+        "observation": "Hackney school directory identifies Princess May Primary School N16 8DF.",
+        "additionalUrls": [
+          "https://www.londoncarboot.com/shopping/princess-may-school/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "paid",
+        "url": "https://www.londoncarboot.com/shopping/princess-may-school/",
+        "observation": "Standing visitor prices, not a guarantee for future editions. Seller pitches separate.",
+        "options": [
+          {
+            "label": "Early buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "07:30–09:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Standard buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "09:00–14:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 100
+            },
+            "mandatoryFeePence": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "stAugustinesCarBoot",
+      "location": "St Augustine's School, Kilburn, London NW6 5SN",
+      "borough": {
+        "id": "E09000033",
+        "url": "https://www.westminster.gov.uk/children-and-families/education/find-school/secondary-schools",
+        "observation": "Westminster school directory identifies St Augustine's secondary school at Oxford Road NW6 5SN.",
+        "additionalUrls": [
+          "https://www.londoncarboot.com/shopping/st-augustines-school/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "paid",
+        "url": "https://www.londoncarboot.com/shopping/st-augustines-school/",
+        "observation": "Standing visitor prices, not a guarantee for future editions. Seller pitches separate.",
+        "options": [
+          {
+            "label": "Early buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "07:30–10:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Standard buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "10:30–14:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 100
+            },
+            "mandatoryFeePence": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "capitalCarbootSunday",
+      "location": "Pimlico Academy, Chichester Street entrance, Lupus Street, London SW1V 3AT",
+      "borough": {
+        "id": "E09000033",
+        "url": "https://www.westminster.gov.uk/children-and-families/education/find-school/secondary-schools",
+        "observation": "Westminster school directory identifies Pimlico Academy at Lupus Street SW1V 3AT.",
+        "additionalUrls": [
+          "https://www.capitalcarboot.com/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "paid",
+        "url": "https://www.capitalcarboot.com/",
+        "observation": "Standing buyer tariffs; online booking fee not separately established. Seller pitch fees excluded; future edition prices may change.",
+        "options": [
+          {
+            "label": "Early buyer on door",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "10:15–11:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 700
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Mid-morning buyer on door",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "11:00–11:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Standard buyer on door",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "11:30–14:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 100
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Online early buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "10:00; book by 09:45",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 700
+            },
+            "mandatoryFeePence": null
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "hounslowWestMarketCarBoot",
+      "location": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "borough": {
+        "id": "E09000018",
+        "url": "https://democraticservices.hounslow.gov.uk/mgAi.aspx?ID=126541",
+        "observation": "Hounslow planning committee identifies the station and existing car park at Bath Road.",
+        "additionalUrls": [
+          "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Operator publishes seller prices only; no buyer tariff established."
+      }
+    },
+    {
+      "eventId": "hampsteadRegentsWeddingFair",
+      "location": "London Marriott Hotel Regents Park, 128 King Henry's Road, London NW3 3ST",
+      "borough": {
+        "id": "E09000007",
+        "url": "https://tietheknot.camden.gov.uk/london-marriott-hotel-regents-park",
+        "observation": "Camden council ceremony venue directory identifies the Marriott at 128 King Henry's Road.",
+        "additionalUrls": [
+          "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "free",
+        "url": "https://www.eventbrite.co.uk/e/free-hampstead-and-regents-park-wedding-fair-sunday-31-january-2027-tickets-2003854922014",
+        "observation": "Organiser's dated 31 January 2027 listing confirms free admission and free parking, with pre-registration requested.",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "asianaBridalShow",
+      "location": "The Savoy, Strand, London WC2R 0BP",
+      "borough": {
+        "id": "E09000033",
+        "url": "https://historicengland.org.uk/listing/the-list/list-entry/1236709?section=official-list-entry",
+        "observation": "Statutory listing identifies the Savoy Hotel on Strand in City of Westminster.",
+        "additionalUrls": [
+          "https://asianabridalshow.co.uk/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "crownGreyhoundWeddingFair",
+      "location": "73 Dulwich Village, London SE21 7BJ",
+      "borough": {
+        "id": "E09000028",
+        "url": "https://app.southwark.gov.uk/marriage/granted/880830",
+        "observation": "Southwark council venue licensing record identifies the Crown and Greyhound at 73 Dulwich Village.",
+        "additionalUrls": [
+          "https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "venue28WeddingFair",
+      "location": "Venue 28, 28 Beckenham Road, Beckenham BR3 4LS",
+      "borough": {
+        "id": "E09000006",
+        "url": "https://www.venue28.com/",
+        "observation": "Venue operator explicitly identifies Venue 28 in Beckenham, Bromley; contact page gives street address.",
+        "additionalUrls": [
+          "https://www.eventbrite.co.uk/e/wedding-fair-venue-28-beckenham-tickets-1993659286594?aff=ebdssbdestsearch",
+          "https://www.venue28.com/contact"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "tudorBarnWeddingShowcase",
+      "location": "Tudor Barn Eltham, London",
+      "borough": {
+        "id": "E09000011",
+        "url": "https://www.royalgreenwich.gov.uk/directory_record/3797/well_hall_pleasaunce/",
+        "observation": "Royal Greenwich council park directory identifies Tudor Barn wedding venue in Well Hall Pleasaunce.",
+        "additionalUrls": [
+          "https://www.tudorbarneltham.com/viewings"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Exact venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable visitor admission not verified."
+      }
+    }
+  ]
+}
