@@ -122,7 +122,7 @@ test("shared venue evidence is scoped to the matching catalogue location",()=>{
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
    const independentlyVerifiedFree = ["imagineSouthbankStoryNook","imagineSouthbankChalkboard","imagineSouthbankFamilyTrail"].includes(eventId);
-   expect(matchAdmission(event.admission).status).toBe((independentlyVerifiedFree||eventId==="londonComicMart")?"free":["freshArtFair","kensingtonAntiques"].includes(eventId)?"paid":"unknown");
+   expect(matchAdmission(event.admission).status).toBe((independentlyVerifiedFree||eventId==="londonComicMart")?"free":["freshArtFair","kensingtonAntiques","destinationsTravelShow"].includes(eventId)?"paid":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);

@@ -1,0 +1,368 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 38: one building point, one catalogue admission policy and six edition-specific admission overrides.",
+  "records": [
+    {
+      "eventId": "goldsmithsFair",
+      "location": "Goldsmiths' Hall, City of London",
+      "boroughId": "E09000001",
+      "coordinates": {
+        "latitude": 51.515671,
+        "longitude": -0.095893,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1286469",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Goldsmiths Hall, Foster Lane EC2, City of London; organiser contact page identifies same building and 2027 fair dates. NGR TQ 32219 81357, converted from EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 32219 81357",
+      "easting": 532219,
+      "northing": 181357,
+      "listEntry": "1286469",
+      "corroboratingUrl": "https://www.goldsmithsfair.co.uk/contact-us/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "destinationsTravelShow",
+      "url": "https://www.destinationsshow.com/london/welcome/ticket-information",
+      "corroboratingUrl": "https://www.destinationsshow.com/london/visiting/plan-visit",
+      "observation": "28–31 January 2027. Advance adult £12 plus £1.50 per basket, not per person; £13.50 is the total for one adult ticket alone. Shared basket fee allocation is not modelled. Under-16 tickets have zero face value; free door option recorded to avoid assigning zero basket fee online. Eligible carers admitted free with an adult ticket per visitor guide; not general free admission.",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advance adult (single-ticket basket)",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Available until midnight 27 January",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1200
+            },
+            "mandatoryFeePence": 150
+          },
+          {
+            "label": "Adult on the door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1600
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Child under 16 on the door",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.destinationsshow.com/london/welcome/ticket-information",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "28–31 January 2027. Advance adult £12 plus £1.50 per basket, not per person; £13.50 is the total for one adult ticket alone. Shared basket fee allocation is not modelled. Under-16 tickets have zero face value; free door option recorded to avoid assigning zero basket fee online. Eligible carers admitted free with an adult ticket per visitor guide; not general free admission."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-19",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-19. Published tariff £20 on opening Tuesday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-19. Published tariff £20 on opening Tuesday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-20",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-20. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-20. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-21",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-21. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-21. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-22",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-22. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-22. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-23",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-23. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-23. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    },
+    {
+      "eventId": "decorativeFair",
+      "date": "2027-01-24",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "observation": "Winter fair only, 2027-01-24. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission before 16:00",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "Before 16:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Late admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://decorativefair.com/plan-your-visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Winter fair only, 2027-01-24. Published tariff £10 Wednesday–Sunday; entry free after 16:00. Mandatory fees on paid tickets not independently confirmed. Event-level free result applies only to late entry; do not transfer this tariff to spring or autumn."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "nmmLunarNewYear",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+      "reason": "Listed National Maritime Museum grid reference describes Queen's House central block and wings, not the main festival building. Do not adopt the point."
+    },
+    {
+      "eventId": "nmmOutAtSea",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+      "reason": "Same Queen's House mismatch."
+    },
+    {
+      "eventId": "huggletsBearFest",
+      "url": "https://hugglets.com/tickets/",
+      "reason": "Public ticket link available; general price not exposed in retrieved pages. Member-only included entry is not general free admission."
+    },
+    {
+      "eventId": "frockMeKensington",
+      "url": "https://www.frockmevintagefashion.com/plan-your-visit",
+      "reason": "Published tariffs explicitly labelled 2026; dated 2027 event has booking link but no tariff in organiser text."
+    },
+    {
+      "eventId": "antiqueDollBearToy",
+      "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "reason": "2027 booking page could not be retrieved; no price inferred."
+    },
+    {
+      "eventId": "decorativeFair",
+      "url": "https://decorativefair.com/plan-your-visit/",
+      "reason": "Spring and autumn dates listed but winter tariff is not evidence of other edition prices."
+    }
+  ]
+}
