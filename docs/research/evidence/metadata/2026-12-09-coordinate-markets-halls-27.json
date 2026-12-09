@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Parallel batch 27: two permanent markets and a named cultural venue. Separate catalogue entries from PR #444.",
+  "conversion": "EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True); six decimal places. Building reference point, not a specific entrance.",
+  "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0.",
+  "records": [
+    {
+      "eventId": "coventGardenAppleMarket",
+      "location": "Market Building, Covent Garden, London",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.511942,
+        "longitude": -0.12284,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066949",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Covent Garden Market Building, Westminster; market operator identifies Apple Market in the historic market. NGR TQ 30360 80894. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True); six decimal places. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 30360 80894",
+      "easting": 530360,
+      "northing": 180894,
+      "listEntry": "1066949",
+      "corroboratingUrl": "https://www.coventgarden.london/Shop/Markets",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "jubileeMarket",
+      "location": "Jubilee Hall, Covent Garden, London",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.511657,
+        "longitude": -0.121915,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1356973",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Jubilee Hall, Covent Garden, Westminster; market operator identifies Jubilee Market Hall. NGR TQ 30425 80864. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True); six decimal places. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 30425 80864",
+      "easting": 530425,
+      "northing": 180864,
+      "listEntry": "1356973",
+      "corroboratingUrl": "https://jubileemarket.co.uk/contact-us/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "imagineSouthbankStoryNook",
+      "location": "Sunley Pavilion, Royal Festival Hall, Southbank Centre, Belvedere Road, London SE1 8XX",
+      "boroughId": "E09000022",
+      "coordinates": {
+        "latitude": 51.505811,
+        "longitude": -0.116795,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1249756",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Royal Festival Hall, Belvedere Road, Lambeth; 2027 organiser listing locates Little Readers’ Story Nook in Sunley Pavilion, Level 3 of Royal Festival Hall. Building point, not the room. NGR TQ 30797 80223. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True); six decimal places. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 30797 80223",
+      "easting": 530797,
+      "northing": 180223,
+      "listEntry": "1249756",
+      "corroboratingUrl": "https://www.southbankcentre.co.uk/whats-on/little-readers-story-nook/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "coventGardenEastColonnadeMarket",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066949",
+      "reason": "Building point is not the specifically named east colonnade. Verify the precise market area."
+    },
+    {
+      "eventId": "destinationsTravelShow",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1096048",
+      "gridReference": "TQ 24291 79046",
+      "candidateWgs84": {
+        "latitude": 51.4967,
+        "longitude": -0.210901
+      },
+      "reason": "Combined Grand Hall/Pillar Hall statutory point; dated schedule overrides specify Grand Hall entrance. Verify entrance before overriding."
+    },
+    {
+      "eventId": "collectFair",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237041",
+      "gridReference": "TQ 30725 80870",
+      "candidateWgs84": {
+        "latitude": 51.511642,
+        "longitude": -0.117592
+      },
+      "reason": "Listing includes King's College Old Building and Somerset House; match precise event area before promotion."
+    },
+    {
+      "eventId": "imagineSouthbankChalkboard",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1492622",
+      "gridReference": "TQ 30851 80290",
+      "candidateWgs84": {
+        "latitude": 51.506401,
+        "longitude": -0.115992
+      },
+      "reason": "Combined Queen Elizabeth Hall and Hayward Gallery listing; individual event page says event passed, although festival directory lists it. Verify current edition and hall-specific point."
+    }
+  ]
+}
