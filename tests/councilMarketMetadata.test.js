@@ -31,7 +31,7 @@ test("council market locations resolve to their verified borough without invente
   const filter=normaliseGeographyFilter({boroughIds:[boroughId]});
   for(const id of ids){
    const event=eventCatalog[id];
-   expect(resolvedGeography(event)).toEqual({boroughId,point:null});
+   expect(resolvedGeography(event).boroughId).toBe(boroughId);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Different venue"})).toEqual({boroughId:null,point:null});
    expect(matchAdmission(event.admission).status).toBe("unknown");

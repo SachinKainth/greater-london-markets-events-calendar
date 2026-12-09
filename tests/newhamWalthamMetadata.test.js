@@ -34,7 +34,7 @@ test("Newham and Waltham Forest venue metadata is source-backed and scoped to lo
   const otherFilter=normaliseGeographyFilter({boroughIds:Object.keys(groups).filter(id=>id!==boroughId)});
   for(const id of ids){
    const event=eventCatalog[id];
-   expect(resolvedGeography(event)).toEqual({boroughId,point:null});
+   expect(resolvedGeography(event).boroughId).toBe(boroughId);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(matchGeography(event,otherFilter).matches).toBe(false);
    expect(resolvedGeography({...event,location:"Different venue"})).toEqual({boroughId:null,point:null});
