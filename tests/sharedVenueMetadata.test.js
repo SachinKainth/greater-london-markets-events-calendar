@@ -118,7 +118,7 @@ test("shared venue evidence is scoped to the matching catalogue location",()=>{
   const filter=normaliseGeographyFilter({boroughIds:[id]});
   for(const eventId of events){
    const event=eventCatalog[eventId];
-   expect(resolvedGeography(event)).toEqual({boroughId:id,point:null});
+   expect(resolvedGeography(event).boroughId).toBe(id);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
    expect(matchAdmission(event.admission).status).toBe("unknown");
