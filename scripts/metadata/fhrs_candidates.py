@@ -8,12 +8,52 @@ import unicodedata
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlparse
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[2]
 SOURCES = {
     "E09000007": ("Camden", "https://ratings.food.gov.uk/api/open-data-files/FHRS506en-GB.xml"),
     "E09000030": ("Tower Hamlets", "https://ratings.food.gov.uk/api/open-data-files/FHRS530en-GB.xml"),
 }
+AUTHORITIES = {
+    "E09000001": "City of London Corporation",
+    "E09000002": "Barking and Dagenham",
+    "E09000003": "Barnet",
+    "E09000004": "Bexley",
+    "E09000005": "Brent",
+    "E09000006": "Bromley",
+    "E09000007": "Camden",
+    "E09000008": "Croydon",
+    "E09000009": "Ealing",
+    "E09000010": "Enfield",
+    "E09000011": "Greenwich",
+    "E09000012": "Hackney",
+    "E09000013": "Hammersmith and Fulham",
+    "E09000014": "Haringey",
+    "E09000015": "Harrow",
+    "E09000016": "Havering",
+    "E09000017": "Hillingdon",
+    "E09000018": "Hounslow",
+    "E09000019": "Islington",
+    "E09000020": "Kensington and Chelsea",
+    "E09000021": "Kingston-Upon-Thames",
+    "E09000022": "Lambeth",
+    "E09000023": "Lewisham",
+    "E09000024": "Merton",
+    "E09000025": "Newham",
+    "E09000026": "Redbridge",
+    "E09000027": "Richmond-Upon-Thames",
+    "E09000028": "Southwark",
+    "E09000029": "Sutton",
+    "E09000030": "Tower Hamlets",
+    "E09000031": "Waltham Forest",
+    "E09000032": "Wandsworth",
+    "E09000033": "Westminster"
+}
+DIRECTORY = "https://ratings.food.gov.uk/open-data"
 POSTCODE = re.compile(r"\b([A-Z]{1,2}\d[A-Z\d]?\s*\d[A-Z]{2})\b", re.I)
 MAX_BYTES = 32 * 1024 * 1024
 
@@ -24,6 +64,48 @@ def norm(value):
 
 def postcodes(value):
     return {re.sub(r"\s+", "", m.upper()) for m in POSTCODE.findall(value or "")}
+
+class ExtractLinks(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.href = None
+        self.label = []
+        self.links = {}
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            self.href = dict(attrs).get("href")
+            self.label = []
+
+    def handle_data(self, data):
+        if self.href:
+            self.label.append(data)
+
+    def handle_endtag(self, tag):
+        if tag != "a" or not self.href:
+            return
+        label = norm("".join(self.label))
+        url = urljoin(DIRECTORY, self.href)
+        parsed = urlparse(url)
+        if (parsed.scheme == "https" and parsed.netloc == "ratings.food.gov.uk"
+                and re.fullmatch(r"/(?:api/open-data-files|OpenDataFiles)/FHRS[0-9]+en-GB\.xml", parsed.path, re.I)
+                and not parsed.query and not parsed.fragment):
+            self.links.setdefault(label, set()).add(url)
+        self.href = None
+        self.label = []
+
+def discover_sources(html, authorities=AUTHORITIES):
+    parser = ExtractLinks()
+    parser.feed(html)
+    out = {}
+    for borough, name in authorities.items():
+        links = parser.links.get(norm(name + " (English language)"), set())
+        if len(links) != 1:
+            raise ValueError("Missing or ambiguous official extract for " + name)
+        out[borough] = (name, next(iter(links)))
+    if len({url for _, url in out.values()}) != len(out):
+        raise ValueError("Duplicate extract URLs across authorities")
+    return out
 
 def candidates(catalog, xml, borough, authority, url):
     if len(xml) > MAX_BYTES or b"<!DOCTYPE" in xml.upper():
@@ -120,6 +202,14 @@ def self_test():
     assert [c["fhrsId"] for c in out["records"][0]["candidates"]] == ["1", "6"]
     assert out["records"][0]["status"] == "review-only"
     assert "coordinates" not in catalog["good"]["geography"]
+    html = '<a href="/api/open-data-files/FHRS506en-GB.xml">Camden (English language)</a>' + '<a href="https://example.com/FHRS506en-GB.xml">Camden (English language)</a>'
+    assert discover_sources(html, {"E09000007": "Camden"})["E09000007"] == SOURCES["E09000007"]
+    try:
+        discover_sources(html, {"E09000030": "Tower Hamlets"})
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("Missing authority must fail")
     print("FHRS candidate fixture passed")
 
 def main():
@@ -127,6 +217,7 @@ def main():
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--download", action="store_true")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--all-authorities", action="store_true")
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -137,16 +228,27 @@ def main():
     if not args.output:
         parser.error("--download requires --output")
     catalog = json.loads((ROOT / "data/event-catalog.json").read_text(encoding="utf-8"))
+    sources = discover_sources(download(DIRECTORY).decode("utf-8")) if args.all_authorities else SOURCES
     report = {"schemaVersion": 1, "status": "review-only", "sources": [], "errors": [],
+              "directoryUrl": DIRECTORY, "generatedAt": datetime.now(timezone.utc).isoformat(),
               "licence": "https://ratings.food.gov.uk/terms-and-conditions"}
-    for borough, (authority, url) in SOURCES.items():
+
+    def process(item):
+        borough, (authority, url) = item
         try:
             raw = download(url)
             result = candidates(catalog, raw, borough, authority, url)
-            report["sources"].append({"boroughId": borough, "authority": authority, "url": url,
-                                      "sha256": hashlib.sha256(raw).hexdigest(), **result})
+            return {"boroughId": borough, "authority": authority, "url": url,
+                    "sha256": hashlib.sha256(raw).hexdigest(), **result}, None
         except (OSError, ValueError, ET.ParseError) as exc:
-            report["errors"].append({"boroughId": borough, "url": url, "error": str(exc)})
+            return None, {"boroughId": borough, "url": url, "error": str(exc)}
+
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        for result, error in executor.map(process, sorted(sources.items())):
+            if error:
+                report["errors"].append(error)
+            else:
+                report["sources"].append(result)
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({"sources": len(report["sources"]), "errors": report["errors"],

@@ -10,7 +10,7 @@ permissions:
 jobs:
   fhrs-coordinate-pilot:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -18,7 +18,7 @@ jobs:
       - name: Test review-only matcher
         run: python3 scripts/metadata/fhrs_candidates.py --self-test
       - name: Generate candidate report from official extracts
-        run: python3 scripts/metadata/fhrs_candidates.py --download --output "$RUNNER_TEMP/fhrs-candidates.json"
+        run: python3 scripts/metadata/fhrs_candidates.py --download --all-authorities --output "$RUNNER_TEMP/fhrs-candidates.json"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
