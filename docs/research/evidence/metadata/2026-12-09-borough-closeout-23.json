@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Initial borough research closeout, not a claim that every 2027 venue is established. Four remaining series await dated venue lists. No catalogue or schedule changes.",
+  "records": [
+    {
+      "eventId": "artistsAtHome",
+      "status": "awaiting-2027-studio-list",
+      "eventDates": [
+        "2027-06-18",
+        "2027-06-19",
+        "2027-06-20"
+      ],
+      "sources": [
+        {
+          "url": "https://www.artistsathome.co.uk/p/124/the-event",
+          "observation": "2027 dates and advertised West London area confirmed; printed studio guide planned for late May/early June."
+        },
+        {
+          "url": "https://www.artistsathome.co.uk/p/142/your-artist-account",
+          "observation": "Organiser says individual addresses and map details appear shortly before and during event."
+        },
+        {
+          "url": "https://www.artistsathome.co.uk/p/168/apply-to-join",
+          "observation": "Registration closes 31 January annually."
+        }
+      ],
+      "nextReviewOn": "2027-02-01",
+      "followup": "Check whether a 2027 public studio map is published; recheck late May if still pending.",
+      "admission": "Not established from 2027 organiser pages; free visitor account is not admission evidence."
+    },
+    {
+      "eventId": "dulwichFestivalOpenHouse",
+      "status": "awaiting-2027-venue-list",
+      "eventDates": [
+        "2027-05-08",
+        "2027-05-09",
+        "2027-05-15",
+        "2027-05-16"
+      ],
+      "sources": [
+        {
+          "url": "https://dulwichfestival.co.uk/artists-open-house/",
+          "observation": "Dates and hours confirmed; venue search contains a coming-soon placeholder and postcode filter options, not confirmed venues."
+        }
+      ],
+      "nextReviewOn": "2027-01-15",
+      "followup": "Check dated artist listings; verify the actual authorities for each public event venue."
+    },
+    {
+      "eventId": "londonGalleryWeekend",
+      "status": "awaiting-2027-gallery-list",
+      "eventDates": [
+        "2027-06-04",
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "sources": [
+        {
+          "url": "https://londongalleryweekend.art/about/",
+          "observation": "Dates, free general attendance and eligibility to apply confirmed."
+        },
+        {
+          "url": "https://londongalleryweekend.art/",
+          "observation": "2027 banner appears above content explicitly dating some exhibitions to 2026, including Conduits (opening 3 June 2026); directory cannot safely be treated as confirmed 2027."
+        },
+        {
+          "url": "https://londongalleryweekend.art/galleries/",
+          "observation": "Gallery directory available; edition membership still needs confirmation."
+        }
+      ],
+      "nextReviewOn": "2027-02-01",
+      "followup": "Check newly dated gallery list/programme; retain verified free admission."
+    },
+    {
+      "eventId": "londonOpenGardens",
+      "status": "awaiting-2027-garden-list",
+      "eventDates": [
+        "2027-06-05",
+        "2027-06-06"
+      ],
+      "sources": [
+        {
+          "url": "https://londongardenstrust.org/events/london-open-gardens/",
+          "observation": "Organiser advertises 100+ gardens across 12 boroughs, with participant list to be announced in early 2027; examples explicitly describe previous years."
+        }
+      ],
+      "nextReviewOn": "2027-01-15",
+      "followup": "Check published 2027 gardens and their exact locations; retain existing weekend ticket metadata."
+    }
+  ],
+  "coordinateSourceAssessment": [
+    {
+      "url": "https://historicengland.org.uk/listing/the-list/data-downloads/",
+      "observation": "Historic England publishes NHLE GIS spatial data under Open Government Licence. Use only matched extant venue or entrance records; no centroid of an unrelated heritage site.",
+      "status": "candidate"
+    },
+    {
+      "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/1161420",
+      "observation": "Research record identifies Greenwich Market entrance and coordinates, but gateway conditions restrict reuse; use NHLE open GIS or independently licensed venue evidence rather than copying the point.",
+      "status": "not-used"
+    },
+    {
+      "url": "https://data.food.gov.uk/catalog/datasets/38dd8d6a-5ab1-4f50-b753-ab33288e3200",
+      "observation": "FSA FHRS data licensed OGL v3; geocoded premises are potential candidates only, not automatically an event venue or entrance.",
+      "status": "candidate"
+    },
+    {
+      "url": "https://api.ratings.food.gov.uk/Help/BestPractices",
+      "observation": "FSA recommends open data downloads for regular processing. Direct sample business API access could not be established during this review; no points promoted.",
+      "status": "candidate"
+    }
+  ],
+  "reviewDatesAreProposed": true
+}
