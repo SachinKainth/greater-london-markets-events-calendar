@@ -85,7 +85,19 @@
     "area": "london",
     "category": "art-markets",
     "class": "art",
-    "link": "https://www.spitalfields.co.uk/spitalfields-arts-market/"
+    "link": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+    "geography": {
+      "location": "Market Street, Spitalfields, London E1",
+      "borough": {
+        "id": "E09000030",
+        "verification": "verified",
+        "source": {
+          "url": "https://democracy.towerhamlets.gov.uk/ieListDocuments.aspx?CId=366&MId=1771",
+          "reviewedOn": "2026-12-09",
+          "method": "Tower Hamlets licensing committee identifies Market Street within the Spitalfields mixed development."
+        }
+      }
+    }
   },
   "guildhallPancakeRaces": {
     "name": "Guildhall Inter-Livery Pancake Races",
@@ -94,7 +106,19 @@
     "area": "london",
     "category": "fairs",
     "class": "fair",
-    "link": "https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+    "link": "https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+    "geography": {
+      "location": "Guildhall Yard, London EC2V 5AE",
+      "borough": {
+        "id": "E09000001",
+        "verification": "verified",
+        "source": {
+          "url": "https://news.cityoflondon.gov.uk/peascods-periwinkles-saloop-and-strawberries-guildhall-librarys-outdoor-exhibition-explores-street-food-through-the-ages/",
+          "reviewedOn": "2026-12-09",
+          "method": "City Corporation explicitly identifies Guildhall Yard as the City of London's Guildhall Yard."
+        }
+      }
+    }
   },
   "newGamePlus": {
     "name": "New Game Plus — London Games Festival",
@@ -595,7 +619,19 @@
     "area": "acton",
     "category": "makers-artisan",
     "class": "makers",
-    "link": "https://www.youractonbid.co.uk/events/your-acton-makers-christmas-market-and-lights-switch-on-for-an-event/"
+    "link": "https://www.youractonbid.co.uk/events/your-acton-makers-christmas-market-and-lights-switch-on-for-an-event/",
+    "geography": {
+      "location": "St Mary's Church Hall, The Mount, Acton, W3 9NW",
+      "borough": {
+        "id": "E09000009",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.ealing.gov.uk/info/201131/historic_buildings/797/churches/3",
+          "reviewedOn": "2026-12-09",
+          "method": "Ealing Council identifies St Mary's Church, Acton, and its church hall; event listing identifies that venue."
+        }
+      }
+    }
   },
   "littleClubChristmasFair": {
     "name": "Christmas Making Fair",
@@ -613,7 +649,19 @@
     "area": "acton",
     "category": "fairs",
     "class": "fair",
-    "link": "https://artification.org.uk/events/"
+    "link": "https://artification.org.uk/events/",
+    "geography": {
+      "location": "North Acton Pavilion, Eastfields Road, Acton, W3 0JF",
+      "borough": {
+        "id": "E09000009",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.ealing.gov.uk/info/201136/parks_in_the_borough/661/acton_parks/4",
+          "reviewedOn": "2026-12-09",
+          "method": "Ealing Council identifies North Acton Pavilion within its borough parks."
+        }
+      }
+    }
   },
   "openArtMarket": {
     "name": "Art",
@@ -631,7 +679,19 @@
     "area": "chiswick",
     "category": "fairs",
     "class": "winterfair",
-    "link": "https://www.w4artanddesign.co.uk/"
+    "link": "https://www.w4artanddesign.co.uk/",
+    "geography": {
+      "location": "Christchurch Acton Green",
+      "borough": {
+        "id": "E09000009",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/images-books/photos/item/AA80/06209",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England locates former St Alban's Church, South Parade, Acton Green, in Ealing; church's own project page confirms Ealing planning authority."
+        }
+      }
+    }
   },
   "openArtShow": {
     "name": "Open Art Show",
@@ -1295,7 +1355,42 @@
     "area": "london",
     "category": "exhibitions",
     "class": "exhibition",
-    "link": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/"
+    "link": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+    "geography": {
+      "location": "Canary Wharf estate, London",
+      "borough": {
+        "id": "E09000030",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/local_attractions/discover_tower_hamlets/eating_and_drinking/canary_wharf.aspx",
+          "reviewedOn": "2026-12-09",
+          "method": "Tower Hamlets Council identifies Canary Wharf among its local attractions; organiser confirms festival on the estate."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General festival admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://cwg.com/press-release/canary-wharfs-winter-lights-festival-announces-dates-for-2027-and-theme-reimagine-8-10-26/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser's October 2026 press release explicitly confirms free admission to January 2027 festival. Optional purchases separate."
+    }
   },
   "goEastVintage": {
     "name": "Go East Vintage & Creatives Market",
@@ -1497,7 +1592,19 @@
     "area": "london",
     "category": "fairs",
     "class": "winterfair",
-    "link": "https://hydeparkwinterwonderland.com/tickets-guide/"
+    "link": "https://hydeparkwinterwonderland.com/tickets-guide/",
+    "geography": {
+      "location": "Hyde Park, London",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.westminster.gov.uk/christmas-westminster",
+          "reviewedOn": "2026-12-09",
+          "method": "Westminster Council identifies Hyde Park Winter Wonderland in its borough Christmas guide."
+        }
+      }
+    }
   },
   "kingsCrossWinterMarket": {
     "name": "King's Cross Winter Market",
@@ -1505,7 +1612,19 @@
     "area": "london",
     "category": "markets",
     "class": "winterfair",
-    "link": "https://www.kingscross.co.uk/event/kings-cross-winter-market"
+    "link": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
+    "geography": {
+      "location": "Granary Square, King's Cross, London",
+      "borough": {
+        "id": "E09000007",
+        "verification": "verified",
+        "source": {
+          "url": "https://planningrecords.camden.gov.uk/NECSWS/PlanningExplorer/Generic/StdDetails.aspx?DAURI=PLANNING&FT=Planning+Application+Details&PARAM0=636622&PT=Planning+Applications+On-Line&PUBLIC=Y&TYPE=PL%2FPlanningPK.xml&XMLSIDE=%2FNECSWS%2FPlanningExplorer%2FSiteFiles%2FSkins%2Fcamden%2Fxslt%2FPL%2FPLDetailsConstraints.xslt",
+          "reviewedOn": "2026-12-09",
+          "method": "Camden planning register identifies Granary Square, King's Cross N1C 4AA."
+        }
+      }
+    }
   },
   "kingstonChristmasMarket": {
     "name": "Kingston Christmas Market",
@@ -1513,7 +1632,19 @@
     "area": "london",
     "category": "markets",
     "class": "winterfair",
-    "link": "https://kingstonuponthames.info/christmas"
+    "link": "https://kingstonuponthames.info/christmas",
+    "geography": {
+      "location": "Kingston town centre market, Kingston upon Thames",
+      "borough": {
+        "id": "E09000021",
+        "verification": "verified",
+        "source": {
+          "url": "https://moderngov.kingston.gov.uk/mgAi.aspx?ID=52224",
+          "reviewedOn": "2026-12-09",
+          "method": "Kingston licensing committee identifies Ancient Market, Market Place and Christmas market plans."
+        }
+      }
+    }
   },
   "leicesterSquareChristmasMarket": {
     "name": "Leicester Square Christmas Market & Skate Leicester Square",
@@ -1521,7 +1652,19 @@
     "area": "london",
     "category": "markets",
     "class": "winterfair",
-    "link": "https://skateleicestersquare.co.uk/"
+    "link": "https://skateleicestersquare.co.uk/",
+    "geography": {
+      "location": "Leicester Square, London",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.westminster.gov.uk/westminster-city-save/15-adult-ice-skating-tickets-november",
+          "reviewedOn": "2026-12-09",
+          "method": "Westminster Council identifies Leicester Square ice rink and adjacent Christmas market."
+        }
+      }
+    }
   },
   "trafalgarChristmasMarket": {
     "name": "Christmas in Trafalgar Square",
@@ -1529,7 +1672,19 @@
     "area": "london",
     "category": "markets",
     "class": "winterfair",
-    "link": "https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+    "link": "https://underbelly.co.uk/events/christmas-in-trafalgar-square/",
+    "geography": {
+      "location": "Trafalgar Square, London",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.westminster.gov.uk/christmas-westminster",
+          "reviewedOn": "2026-12-09",
+          "method": "Westminster Council identifies Trafalgar Square in its Christmas guide."
+        }
+      }
+    }
   },
   "winterByRiver": {
     "name": "Winter by the River",
@@ -1537,7 +1692,19 @@
     "area": "london",
     "category": "markets",
     "class": "winterfair",
-    "link": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026"
+    "link": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+    "geography": {
+      "location": "London Bridge City, riverside, London SE1",
+      "borough": {
+        "id": "E09000028",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.southwark.gov.uk/southwark-presents/southwark-pop-volunteering-fair",
+          "reviewedOn": "2026-12-09",
+          "method": "Southwark Council identifies London Bridge City as a Southwark event venue; estate operator locates Winter by the River on its south-bank estate."
+        }
+      }
+    }
   },
   "southbankWinterMarket": {
     "name": "Southbank Centre Winter Market",
