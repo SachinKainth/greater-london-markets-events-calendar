@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 32: three shared market-building coordinate records and one edition-specific paid admission record; no schedule changes.",
+  "records": [
+    {
+      "eventId": "oldSpitalfieldsDailyMarket",
+      "location": "16 Horner Square, London E1 6EW",
+      "boroughId": "E09000030",
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 33632 81838",
+      "easting": 533632,
+      "northing": 181838,
+      "listEntry": "1065750",
+      "corroboratingUrl": "https://oldspitalfieldsmarket.com/events/daily-market",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "oldSpitalfieldsAntiquesMarket",
+      "location": "16 Horner Square, London E1 6EW",
+      "boroughId": "E09000030",
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 33632 81838",
+      "easting": 533632,
+      "northing": 181838,
+      "listEntry": "1065750",
+      "corroboratingUrl": "https://oldspitalfieldsmarket.com/events/antiques-market",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "oldSpitalfieldsVinylMarket",
+      "location": "16 Horner Square, London E1 6EW",
+      "boroughId": "E09000030",
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 33632 81838",
+      "easting": 533632,
+      "northing": 181838,
+      "listEntry": "1065750",
+      "corroboratingUrl": "https://oldspitalfieldsmarket.com/events/vinyl-market",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "freshArtFair",
+      "url": "https://www.alexandrapalace.com/whats-on/fresh-art-fair/",
+      "observation": "Venue publishes tariffs for 28–31 January 2027. Organiser confirms free under-16 entry and re-entry. Advance checkout inaccessible on both linked vendors; mandatory advance fees unknown and advertised amounts are not confirmed totals. Door tariffs are venue-stated walk-up prices. Session labels distinguish preview and public days; catalogue admission filters are event-level, not date-specific. Restricted free options do not make general admission free.",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission — early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "29–31 January; subject to availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 800
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General admission — advance",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "29–31 January",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General admission — at the door",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "29–31 January",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1500
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Private view — early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "28 January, age 18+; subject to availability",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1400
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Private view — advance",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "28 January, age 18+",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1800
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Private view — at the door",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "28 January, age 18+",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 2000
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Accompanied child under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "session": "29–31 January; accompanying adult age 21+",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Eligible companion/carer",
+            "audience": "restricted",
+            "purpose": "admission",
+            "session": "Apply to organiser; subject to eligibility",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.alexandrapalace.com/whats-on/fresh-art-fair/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://freshartfair.seetickets.com/tour/fresh-art-fair-alexandra-palace",
+        "notes": "Venue publishes tariffs for 28–31 January 2027. Organiser confirms free under-16 entry and re-entry. Advance checkout inaccessible on both linked vendors; mandatory advance fees unknown and advertised amounts are not confirmed totals. Door tariffs are venue-stated walk-up prices. Session labels distinguish preview and public days; catalogue admission filters are event-level, not date-specific. Restricted free options do not make general admission free."
+      },
+      "corroboratingUrls": [
+        "https://www.freshartfair.net/fairs/fresh-art-fair-alexandra-palace/",
+        "https://dicefm.zendesk.com/hc/en-gb/articles/19919684020113-How-DICE-fees-work"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "freshArtFair",
+      "url": "https://link.dice.fm/Yaad081ca541",
+      "reason": "Checkout unavailable; event-specific advance mandatory fee unknown."
+    },
+    {
+      "eventId": "freshArtFair",
+      "url": "https://freshartfair.seetickets.com/tour/fresh-art-fair-alexandra-palace",
+      "reason": "Checkout unavailable; do not infer all-in price from advertised advance amounts."
+    }
+  ]
+}

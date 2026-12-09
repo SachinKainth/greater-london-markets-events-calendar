@@ -1658,6 +1658,115 @@
           "method": "Historic England explicitly identifies Alexandra Palace, Alexandra Palace Way, in Haringey."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General admission — early bird",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January; subject to availability",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 800
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General admission — advance",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1200
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General admission — at the door",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1500
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Private view — early bird",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "28 January, age 18+; subject to availability",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1400
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Private view — advance",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "28 January, age 18+",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1800
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Private view — at the door",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "28 January, age 18+",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2000
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Accompanied child under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "session": "29–31 January; accompanying adult age 21+",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Eligible companion/carer",
+          "audience": "restricted",
+          "purpose": "admission",
+          "session": "Apply to organiser; subject to eligibility",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.alexandrapalace.com/whats-on/fresh-art-fair/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://freshartfair.seetickets.com/tour/fresh-art-fair-alexandra-palace",
+      "notes": "Venue publishes tariffs for 28–31 January 2027. Organiser confirms free under-16 entry and re-entry. Advance checkout inaccessible on both linked vendors; mandatory advance fees unknown and advertised amounts are not confirmed totals. Door tariffs are venue-stated walk-up prices. Session labels distinguish preview and public days; catalogue admission filters are event-level, not date-specific. Restricted free options do not make general admission free."
     }
   },
   "londonFilmFair": {
@@ -5443,6 +5552,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
         }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     },
     "admission": {
@@ -5486,6 +5606,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
         }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -5505,6 +5636,17 @@
           "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/local_attractions/cultural_trail/brick_lane__location_4.aspx",
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies historic Spitalfields Market buildings on Commercial Street in Tower Hamlets, NGR TQ 33632 81838. Operator identifies all three named markets at 16 Horner Square. EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Market building reference point, not a stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
         }
       }
     }
