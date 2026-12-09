@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 49: admission at two Kensington Town Hall events",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "huggletsBearFest",
+      "url": "https://hugglets.com/festivals/",
+      "corroboratingUrl": "https://hugglets.com/festivals/wbf27-2/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Adult admission at the door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 800
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Children (organiser age wording: until age 16)",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          },
+          {
+            "label": "Hugglets Club members (included in membership)",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://hugglets.com/festivals/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Organiser general festivals page gives £8 adult door admission and free children until age 16; member entry is included in paid membership, not unrestricted free admission. Dated 28 February 2027 page confirms both floors on one ticket and member early entry. Online fee not established; door tariff used."
+      }
+    },
+    {
+      "eventId": "antiqueDollBearToy",
+      "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "corroboratingUrl": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised ticket price from £8 (session not specified)",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 800
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Accompanied children aged 14 and under",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Dated 10 October 2027 ticket page lists three admission sessions and a starting price of £8 without itemised tariffs. Do not assign the advertised minimum to a particular session or imply all higher prices are offered. Mandatory booking fees not established. The page explicitly states accompanied children aged 14 and under enter free."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "huggletsBearFest",
+      "url": "https://hugglets.com/festival-tickets/",
+      "reason": "Linked online ticket page unavailable in this review; no online fee claim."
+    },
+    {
+      "eventId": "antiqueDollBearToy",
+      "url": "https://antiquedollbearandtoyfair.com/tickets/london-international-antique-doll-bear-and-toy-fair-2027/",
+      "reason": "Individual early/general tariff amounts and mandatory fees not visible; preserve published from price only."
+    }
+  ]
+}
