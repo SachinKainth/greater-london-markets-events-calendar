@@ -417,6 +417,55 @@
           "method": "Historic England places Somerset House on the Strand in the City of Westminster."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early-bird general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "26–28 February; offer ends 27 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Standard general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "26–28 February",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 3200
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Student",
+          "audience": "restricted",
+          "purpose": "admission",
+          "session": "Friday after 16:00; Saturday after 14:00; Sunday all day",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2000
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://www.craftscouncil.org.uk/documents/2916/Collect_Open_2027_Press_Release_announcement_release.pdf",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://www.somersethouse.org.uk/whats-on/collect-2027",
+      "notes": "Crafts Council 13 November 2026 press release, page 5, gives edition-specific public tariffs and student access windows. Somerset House event search extract corroborates early-bird tariff; venue and press release differ by four minutes on offer expiry, so only date recorded. Mandatory fees not confirmed; venue booking page was not retrievable. Preview 25 February excluded from published public dates; no preview ticket counted as public-day price."
     }
   },
   "futureIconsSelects": {
@@ -1658,6 +1707,79 @@
           "method": "Historic England explicitly identifies Alexandra Palace, Alexandra Palace Way, in Haringey."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early-bird general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January; subject to availability",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 800
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Advance general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1200
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Door general admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "29–31 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1500
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Accompanied child under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "session": "Accompanied by adult aged 21+",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Companion or carer",
+          "audience": "restricted",
+          "purpose": "admission",
+          "session": "Apply to organiser",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.alexandrapalace.com/whats-on/fresh-art-fair/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://link.dice.fm/Yaad081ca541",
+      "notes": "Venue publishes 2027 public-day tariffs. Advertised door price treated as on-site admission total; advance mandatory fees not independently established because DICE booking page could not be retrieved. Early-bird cutoff unspecified. Private view 28 January is excluded from published calendar and general admission options."
     }
   },
   "londonFilmFair": {
@@ -5443,6 +5565,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
         }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     },
     "admission": {
@@ -5486,6 +5619,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
         }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -5505,6 +5649,17 @@
           "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/local_attractions/cultural_trail/brick_lane__location_4.aspx",
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
@@ -5745,6 +5900,17 @@
           "url": "https://www.towerhamlets.gov.uk/lgnl/leisure_and_culture/local_attractions/cultural_trail/brick_lane__location_4.aspx",
           "reviewedOn": "2026-12-08",
           "method": "Tower Hamlets cultural trail identifies Old Spitalfields Market across Commercial Street; market visitor page confirms the venue."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.519661,
+        "longitude": -0.075359,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065750",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
