@@ -20,13 +20,26 @@ export function distanceMiles(a,b) {
   const h=Math.sin(dLat/2)**2+Math.cos(rad(a.latitude))*Math.cos(rad(b.latitude))*Math.sin(dLon/2)**2;
   return 3958.7613*2*Math.asin(Math.sqrt(Math.max(0,Math.min(1,h))));
 }
+// Keep the existing single-borough/point API stable. Multi-borough
+// footprints have their own set-valued resolver and no single radius point.
+export function resolvedBoroughIds(event) {
+  const g=event?.geography;
+  if(!object(g)||!text(g.location)||g.location!==event.location)return [];
+  if(g.boroughs!==undefined&&g.boroughs!==null){
+    if(g.borough!=null||!Array.isArray(g.boroughs)||g.boroughs.length<2||
+       new Set(g.boroughs.map(b=>b?.id)).size!==g.boroughs.length||
+       g.boroughs.some(b=>!isBoroughId(b?.id)))return [];
+    return boroughs.map(b=>b.id).filter(id=>g.boroughs.some(b=>b.id===id&&b.verification==="verified"));
+  }
+  return g.borough?.verification==="verified"&&isBoroughId(g.borough.id)?[g.borough.id]:[];
+}
 export function resolvedGeography(event) {
   const g=event?.geography;
   // A location override must not accidentally inherit a different venue's
   // coordinates or borough, even if the underlying series identity matches.
   if(!object(g)||!text(g.location)||g.location!==event.location)return {boroughId:null,point:null};
-  const b=g.borough;
-  const boroughId=b?.verification==="verified"&&isBoroughId(b.id)?b.id:null;
+  if(g.boroughs!=null)return {boroughId:null,point:null};
+  const boroughId=resolvedBoroughIds(event)[0]??null;
   const c=g.coordinates;
   const point=c?.verification==="verified"&&["venue","entrance"].includes(c.precision)&&validPoint(c)?
     {latitude:c.latitude,longitude:c.longitude}:null;
@@ -35,8 +48,9 @@ export function resolvedGeography(event) {
 export function matchGeography(event,filter=defaultGeographyFilter) {
   const {boroughId,point}=resolvedGeography(event);
   const distance=filter.radius&&point?distanceMiles(filter.radius.origin,point):null;
-  if(filter.boroughIds.length&&!filter.boroughIds.includes(boroughId))
-    return {matches:false,boroughId,distance,reason:boroughId?"borough-outside":"borough-unknown"};
+  const boroughIds=resolvedBoroughIds(event);
+  if(filter.boroughIds.length&&!boroughIds.some(id=>filter.boroughIds.includes(id)))
+    return {matches:false,boroughId,distance,reason:boroughIds.length?"borough-outside":"borough-unknown"};
   if(filter.radius&&distance===null)return {matches:false,boroughId,distance,reason:"coordinates-unknown"};
   if(filter.radius&&distance>filter.radius.miles+1e-9)return {matches:false,boroughId,distance,reason:"radius-outside"};
   return {matches:true,boroughId,distance,reason:null};
