@@ -8,7 +8,8 @@
     "start": "node index.js",
     "test": "jest",
     "test:coverage": "jest --coverage",
-    "validate:data": "node scripts/validate-event-data.js"
+    "validate:data": "node scripts/validate-event-data.js",
+    "report:metadata": "node scripts/metadata-coverage.mjs"
   },
   "repository": {
     "type": "git",
