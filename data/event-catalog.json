@@ -6053,6 +6053,29 @@
           "method": "Historic England identifies Covent Garden Market Building, Westminster; market operator identifies Apple Market in the historic market. NGR TQ 30360 80894. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True); six decimal places. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.coventgarden.london/about/faqs",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Operator FAQ states Covent Garden Piazza and Market Building are free public spaces and identifies both Apple Market and East Colonnade Market opening hours. Standing visitor access policy; purchases and optional facilities separate; future policy may change."
     }
   },
   "coventGardenEastColonnadeMarket": {
@@ -6073,6 +6096,29 @@
           "method": "Historic England locates Covent Garden Market Building in City of Westminster; operator identifies East Colonnade Market on its east side."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.coventgarden.london/about/faqs",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Operator FAQ states Covent Garden Piazza and Market Building are free public spaces and identifies both Apple Market and East Colonnade Market opening hours. Standing visitor access policy; purchases and optional facilities separate; future policy may change."
     }
   },
   "richmondDuckPondMarket": {
@@ -7378,7 +7424,41 @@
           "reviewedOn": "2026-12-08",
           "method": "GLA 2027 event page explicitly gives Trafalgar Square, Westminster, WC2N 5DN; this verifies venue borough, not all annual occurrence dates or prices."
         }
+      },
+      "coordinates": {
+        "latitude": 51.508006,
+        "longitude": -0.128089,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1001362",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England registered square reference point, corroborated by GLA dated listing identifying Trafalgar Square. Reference point for square activities only, not parade route or entrance. NGR TQ 30007 80447; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.london.gov.uk/events/st-patricks-day",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "GLA official 2027 listings identify 2027-03-14 at Trafalgar Square and cost Free. General festival admission only; purchases and separately charged activities not included. Neither a route point nor a claim of free ancillary services."
     }
   },
   "vaisakhiSquare": {
@@ -7398,7 +7478,41 @@
           "reviewedOn": "2026-12-08",
           "method": "GLA 2027 event page explicitly gives Trafalgar Square, Westminster, WC2N 5DN; this verifies venue borough, not all annual occurrence dates or prices."
         }
+      },
+      "coordinates": {
+        "latitude": 51.508006,
+        "longitude": -0.128089,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1001362",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England registered square reference point, corroborated by GLA dated listing identifying Trafalgar Square. Reference point for square activities only, not parade route or entrance. NGR TQ 30007 80447; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.london.gov.uk/events/vaisakhi-square-2027",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "GLA official 2027 listings identify 2027-04-17 at Trafalgar Square and cost Free. General festival admission only; purchases and separately charged activities not included. Neither a route point nor a claim of free ancillary services."
     }
   },
   "eidSquare": {
@@ -7418,7 +7532,41 @@
           "reviewedOn": "2026-12-08",
           "method": "GLA 2027 event page explicitly gives Trafalgar Square, Westminster, WC2N 5DN; this verifies venue borough, not all annual occurrence dates or prices."
         }
+      },
+      "coordinates": {
+        "latitude": 51.508006,
+        "longitude": -0.128089,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1001362",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England registered square reference point, corroborated by GLA dated listing identifying Trafalgar Square. Reference point for square activities only, not parade route or entrance. NGR TQ 30007 80447; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.london.gov.uk/events/eid",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "GLA official 2027 listings identify 2027-05-22 at Trafalgar Square and cost Free. General festival admission only; purchases and separately charged activities not included. Neither a route point nor a claim of free ancillary services."
     }
   },
   "blackOnSquare": {
@@ -7438,7 +7586,41 @@
           "reviewedOn": "2026-12-08",
           "method": "GLA 2027 event page explicitly gives Trafalgar Square, Westminster, WC2N 5DN; this verifies venue borough, not all annual occurrence dates or prices."
         }
+      },
+      "coordinates": {
+        "latitude": 51.508006,
+        "longitude": -0.128089,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1001362",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England registered square reference point, corroborated by GLA dated listing identifying Trafalgar Square. Reference point for square activities only, not parade route or entrance. NGR TQ 30007 80447; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.london.gov.uk/events?type=438",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "GLA official 2027 listings identify 2027-09-04 at Trafalgar Square and cost Free. General festival admission only; purchases and separately charged activities not included. Neither a route point nor a claim of free ancillary services."
     }
   },
   "greatExhibitionRoadFestival": {
@@ -8235,6 +8417,17 @@
           "url": "https://app.southwark.gov.uk/marriage/granted/880830",
           "reviewedOn": "2026-12-09",
           "method": "Southwark council venue licensing record identifies the Crown and Greyhound at 73 Dulwich Village."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.449357,
+        "longitude": -0.084679,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1385506",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England listed Crown and Greyhound public house in Dulwich Village, Southwark; organiser dated Eventbrite page confirms 73 Dulwich Village. Building point, not room or entrance. NGR TQ 33190 74003; EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
         }
       }
     }
