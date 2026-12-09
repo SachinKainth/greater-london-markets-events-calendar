@@ -3,7 +3,7 @@
 import {validPoint,radiusLimits,normaliseGeographyFilter} from "./geographyFilter.js";
 export const postcodeProvider="https://api.postcodes.io";
 export const postcodeAttribution="Postcode lookup powered by Postcodes.io; contains Ordnance Survey, Royal Mail and National Statistics data.";
-export const postcodeDisclosure="Submitting a postcode sends it to Postcodes.io to find an approximate postcode centre. The calendar does not save the postcode or coordinates. Distance is straight-line, not travel distance.";
+export const postcodeDisclosure="Submitting a postcode sends it to Postcodes.io to find an approximate postcode centre. That external service also receives your IP address and network request information. The calendar does not persist your postcode or coordinates; the provider’s retention period has not been established. Distance is straight-line, not travel distance.";
 export function normalisePostcode(input) {
   if(typeof input!=="string")return null;
   const compact=input.trim().toUpperCase().replace(/\s+/g,"");
