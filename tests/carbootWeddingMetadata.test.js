@@ -29,7 +29,7 @@ const expected = {
   ],
   "asianaBridalShow": [
     "E09000033",
-    "unknown"
+    "free"
   ],
   "crownGreyhoundWeddingFair": [
     "E09000028",
