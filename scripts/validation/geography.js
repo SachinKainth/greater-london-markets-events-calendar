@@ -16,16 +16,25 @@ export function validateGeography(g) {
   };
   if(g===null||g===undefined)return errors;
   if(!record(g)){fail("","Expected geography object or null");return errors;}
-  keys(g,["location","borough","coordinates"],"");
+  keys(g,["location","borough","boroughs","coordinates"],"");
   if(!text(g.location))fail(".location","Expected venue location binding");
-  if(g.borough!==null&&g.borough!==undefined){
-    const b=g.borough;
-    if(!record(b))fail(".borough","Expected borough object or null");
-    else {
-      keys(b,["id","verification","source"],".borough");
-      if(!isBoroughId(b.id))fail(".borough.id","Expected canonical London authority identifier");
-      if(!["verified","unverified"].includes(b.verification))fail(".borough.verification","Expected verification status");
-      source(b.source,".borough.source");
+  const validateBorough=(b,path)=>{
+    if(!record(b)){fail(path,"Expected borough object");return;}
+    keys(b,["id","verification","source"],path);
+    if(!isBoroughId(b.id))fail(path+".id","Expected canonical London authority identifier");
+    if(!["verified","unverified"].includes(b.verification))fail(path+".verification","Expected verification status");
+    source(b.source,path+".source");
+  };
+  if(g.borough!=null)validateBorough(g.borough,".borough");
+  if(g.boroughs!=null){
+    if(g.borough!=null)fail(".boroughs","Use either borough or boroughs, not both");
+    if(g.coordinates!=null)fail(".coordinates","A multi-borough footprint cannot use a single radius point");
+    if(!Array.isArray(g.boroughs)||g.boroughs.length<2||g.boroughs.length>33)
+      fail(".boroughs","Expected 2–33 distinct borough records");
+    else{
+      g.boroughs.forEach((b,i)=>validateBorough(b,".boroughs["+i+"]"));
+      if(new Set(g.boroughs.map(b=>b?.id)).size!==g.boroughs.length)
+        fail(".boroughs","Duplicate borough identifier");
     }
   }
   if(g.coordinates!==null&&g.coordinates!==undefined){

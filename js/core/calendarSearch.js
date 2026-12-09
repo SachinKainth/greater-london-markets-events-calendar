@@ -2,7 +2,7 @@ import {buildOccurrenceIndex} from "./occurrenceIndex.js";
 import {initialFilterState,readFilterUrl,writeFilterUrl,selectOccurrenceMatches} from "./filterState.js";
 import {mountFilterControls} from "./filterControls.js";
 import {buildCalendar} from "./calendar.js";
-import {resolvedGeography} from "./geographyFilter.js";
+import {resolvedGeography,resolvedBoroughIds} from "./geographyFilter.js";
 import {matchAdmission} from "./admissionFilter.js";
 
 export function hasActiveFilters(state){
@@ -14,7 +14,7 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
   const known={borough:0,coordinates:0,admission:0};
   for(const entry of index.occurrences){
     const g=resolvedGeography(entry.event);
-    if(g.boroughId)known.borough++;
+    if(resolvedBoroughIds(entry.event).length)known.borough++;
     if(g.point)known.coordinates++;
     if(matchAdmission(entry.event.admission).status!=="unknown")known.admission++;
   }
