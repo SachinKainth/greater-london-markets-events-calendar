@@ -41,7 +41,7 @@ const expected = {
   ],
   "docklandsLunarNewYear": [
     "E09000030",
-    "unknown"
+    "free"
   ],
   "slcNewCross": [
     "E09000023",
