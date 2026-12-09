@@ -2108,6 +2108,52 @@
           "method": "Hammersmith and Fulham council decision identifies Olympia Exhibition Centre site bounded by Hammersmith Road, Blythe Road and Olympia Way."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Advance adult (single-ticket basket)",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "Available until midnight 27 January",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1200
+          },
+          "mandatoryFeePence": 150
+        },
+        {
+          "label": "Adult on the door",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1600
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Child under 16 on the door",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.destinationsshow.com/london/welcome/ticket-information",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "28–31 January 2027. Advance adult £12 plus £1.50 per basket, not per person; £13.50 is the total for one adult ticket alone. Shared basket fee allocation is not modelled. Under-16 tickets have zero face value; free door option recorded to avoid assigning zero basket fee online. Eligible carers admitted free with an adult ticket per visitor guide; not general free admission."
     }
   },
   "freshArtFair": {
@@ -7473,6 +7519,17 @@
           "url": "https://www.thegoldsmiths.co.uk/contact/",
           "reviewedOn": "2026-12-09",
           "method": "Goldsmiths' Company expressly locates Goldsmiths' Hall at Foster Lane in the City of London; fair organiser identifies the hall as venue."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.515671,
+        "longitude": -0.095893,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1286469",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Goldsmiths Hall, Foster Lane EC2, City of London; organiser contact page identifies same building and 2027 fair dates. NGR TQ 32219 81357, converted from EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
