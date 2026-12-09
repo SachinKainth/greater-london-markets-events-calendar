@@ -2616,6 +2616,17 @@
           "reviewedOn": "2026-12-08",
           "method": "Historic England identifies the RHS Old Hall at Vincent Square in Westminster; RHS venue information identifies Lindley Hall."
         }
+      },
+      "coordinates": {
+        "latitude": 51.494497,
+        "longitude": -0.134736,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357338",
+          "reviewedOn": "2026-12-09",
+          "method": "Organiser confirms Lindley Hall, Elverton Street, on 6 June 2027. Historic England identifies the 1904 RHS Old Hall at Vincent Square; RHS venue page confirms Lindley Hall opened in 1904. NGR TQ 29584 78933. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -4192,6 +4203,17 @@
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1210213",
           "reviewedOn": "2026-12-08",
           "method": "Historic England explicitly identifies 58 Davies Street in City of Westminster; operator confirms market address."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.513601,
+        "longitude": -0.148541,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1210213",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory listing identifies number 58 Davies Street in Westminster, and Grays operator confirms identical postal address. NGR TQ 28572 81033. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
@@ -7577,7 +7599,42 @@
           "reviewedOn": "2026-12-08",
           "method": "Historic England identifies the RHS Old Hall at Vincent Square in Westminster; RHS venue information identifies Lindley Hall."
         }
+      },
+      "coordinates": {
+        "latitude": 51.494497,
+        "longitude": -0.134736,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357338",
+          "reviewedOn": "2026-12-09",
+          "method": "Organiser's event-specific page expressly names RHS Lindley Hall on 4 March 2027. Ticket platform's generic venue heading includes both halls; the organiser names Lindley Hall specifically. RHS and statutory record match the 1904 hall. NGR TQ 29584 78933. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Free visitor registration",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://schoolsshow.co.uk/iss-spring-2027",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "bookingUrl": "https://schoolsshow.co.uk/tickets",
+      "notes": "Organiser explicitly offers free registration for the 4 March 2027 Spring Show. General visitor registration is free; optional parking and other ticket types are not asserted to be free. Under-18s accompanied by a parent or legal guardian per booking listing."
     }
   },
   "loanhoodNewhamClothesSwap": {

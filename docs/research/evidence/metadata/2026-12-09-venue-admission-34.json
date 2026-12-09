@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 34: three catalogue venue points and one edition-specific admission policy. Stacked on batch 33.",
+  "records": [
+    {
+      "eventId": "graysAntiqueMarket",
+      "location": "58 Davies Street, Mayfair, London W1K 5LP",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.513601,
+        "longitude": -0.148541,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1210213",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory listing identifies number 58 Davies Street in Westminster, and Grays operator confirms identical postal address. NGR TQ 28572 81033. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 28572 81033",
+      "easting": 528572,
+      "northing": 181033,
+      "listEntry": "1210213",
+      "corroboratingUrl": "https://www.graysantiques.com/contact",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "frockMeVictoria",
+      "location": "Lindley Hall, Elverton Street, London SW1P 2PB",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.494497,
+        "longitude": -0.134736,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357338",
+          "reviewedOn": "2026-12-09",
+          "method": "Organiser confirms Lindley Hall, Elverton Street, on 6 June 2027. Historic England identifies the 1904 RHS Old Hall at Vincent Square; RHS venue page confirms Lindley Hall opened in 1904. NGR TQ 29584 78933. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 29584 78933",
+      "easting": 529584,
+      "northing": 178933,
+      "listEntry": "1357338",
+      "corroboratingUrl": "https://frockmevintagefair.squarespace.com/fair-dates/june2027",
+      "additionalCorroboratingUrl": "https://www.rhs.org.uk/venue-hire/london-lindley-hall",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "independentSchoolsShowSpring",
+      "location": "RHS Lindley Hall, London SW1",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.494497,
+        "longitude": -0.134736,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1357338",
+          "reviewedOn": "2026-12-09",
+          "method": "Organiser's event-specific page expressly names RHS Lindley Hall on 4 March 2027. Ticket platform's generic venue heading includes both halls; the organiser names Lindley Hall specifically. RHS and statutory record match the 1904 hall. NGR TQ 29584 78933. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Building reference point, not a specific entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 29584 78933",
+      "easting": 529584,
+      "northing": 178933,
+      "listEntry": "1357338",
+      "corroboratingUrl": "https://schoolsshow.co.uk/iss-spring-2027",
+      "additionalCorroboratingUrl": "https://www.rhs.org.uk/venue-hire/london-lindley-hall",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "independentSchoolsShowSpring",
+      "url": "https://schoolsshow.co.uk/iss-spring-2027",
+      "observation": "Organiser explicitly offers free registration for the 4 March 2027 Spring Show. General visitor registration is free; optional parking and other ticket types are not asserted to be free. Under-18s accompanied by a parent or legal guardian per booking listing.",
+      "corroboratingUrl": "https://www.eventbrite.co.uk/e/independent-schools-show-spring-2027-tickets-1991777179160",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Free visitor registration",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://schoolsshow.co.uk/iss-spring-2027",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://schoolsshow.co.uk/tickets",
+        "notes": "Organiser explicitly offers free registration for the 4 March 2027 Spring Show. General visitor registration is free; optional parking and other ticket types are not asserted to be free. Under-18s accompanied by a parent or legal guardian per booking listing."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "frockMeVictoria",
+      "url": "https://www.frockmevintagefashion.com/plan-your-visit",
+      "reason": "Published tariffs explicitly refer to 2026. The 6 June 2027 listing confirms venue/date but not price; retain unknown admission."
+    },
+    {
+      "eventId": "canopyMarket",
+      "url": "https://canopymarket.co.uk/christmas/",
+      "reason": "Explicit free-entry statement covers 2026 Christmas edition only, not year-round 2027 market."
+    },
+    {
+      "eventId": "maltbyStreetMarket",
+      "url": "https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market",
+      "reason": "Explicit free admission refers to Go East vintage and makers submarket, not the general Ropewalk food market; do not transfer policy."
+    }
+  ]
+}

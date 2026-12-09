@@ -125,7 +125,7 @@ test("historic venue and market boroughs are location-scoped",()=>{
    expect(resolvedGeography(event).boroughId).toBe(id);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe(["nmmLunarNewYear","nmmOutAtSea","camdenMarket","oldSpitalfieldsDailyMarket","oldSpitalfieldsAntiquesMarket","urbanMakersSpitalfields"].includes(eventId)?"free":eventId==="collectFair"?"paid":"unknown");
+   expect(matchAdmission(event.admission).status).toBe(["nmmLunarNewYear","nmmOutAtSea","camdenMarket","oldSpitalfieldsDailyMarket","oldSpitalfieldsAntiquesMarket","urbanMakersSpitalfields","independentSchoolsShowSpring"].includes(eventId)?"free":eventId==="collectFair"?"paid":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
