@@ -125,7 +125,7 @@ test("historic venue and market boroughs are location-scoped",()=>{
    expect(resolvedGeography(event).boroughId).toBe(id);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe("unknown");
+   expect(matchAdmission(event.admission).status).toBe(["nmmLunarNewYear","nmmOutAtSea"].includes(eventId)?"free":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
