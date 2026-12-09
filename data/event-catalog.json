@@ -1297,6 +1297,29 @@
           "method": "Bexley property register identifies Hall Place, Bourne Road, DA5 1PQ."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.hallplace.org.uk/farmers-market/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Venue standing market page says free of charge; January 3 and February 7 2027 listings corroborate. Standing policy reviewed 9 December 2026; purchases separate and future editions may change."
     }
   },
   "judysMarylebone": {
@@ -1316,7 +1339,101 @@
           "reviewedOn": "2026-12-09",
           "method": "Historic England identifies St Cyprian's Church, Glentworth Street, in Westminster."
         }
+      },
+      "coordinates": {
+        "latitude": 51.524355,
+        "longitude": -0.159954,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237476",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies St Cyprian's Church, Clarence Gate, Glentworth Street NW1 in Westminster; matched to organiser venue. Building reference point, not entrance. NGR TQ 27750 82209. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early entry online",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "10:30 or 11:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General entry online",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 11:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 300
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General entry on door",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 11:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 400
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Afternoon entry on door",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 13:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 200
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Late entry on door",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 15:00 only",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://judysvintagefair.com/markets/judys-at-st-cyprians-2027-01-16-ed9201e3",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Both published dates (16 January and 17 April 2027) have identical advertised tariffs. Free general admission only from 15:00, 30 minutes before closing. Event-level free status reflects the verified late-entry option, not all-day free entry. Online Eventbrite fees apply; amount unknown. Door options are advertised walk-up prices."
     }
   },
   "judysEastLondon": {
@@ -1375,6 +1492,17 @@
           "url": "https://historicengland.org.uk/listing/the-list/list-entry/1430999",
           "reviewedOn": "2026-12-09",
           "method": "Historic England places St John's Church, Hyde Park Crescent, in Westminster."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.515431,
+        "longitude": -0.168327,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1231515",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies St John the Evangelist, Hyde Park Crescent W2 in Westminster; matched to organiser venue. Building reference point, not entrance. NGR TQ 27194 81202. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
@@ -1551,6 +1679,29 @@
           "method": "Historic England identifies Christ the Saviour parish church in Ealing."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://ealingrecordfair.com/about",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser confirms free entry for all, 09:00–17:00, in the parish church hall behind the main church. Standing policy reviewed 9 December 2026; purchases separate and future editions may change."
     }
   },
   "londonCoinFair": {
@@ -2757,6 +2908,29 @@
           "method": "Westminster council identifies Church Street and its antiques quarter; Alfies operator confirms 13–25 Church Street."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://alfiesantiques.com/faqs/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Operator FAQ confirms no entry charge. Standing policy reviewed 9 December 2026; purchases separate and future editions may change."
     }
   },
   "berwickStreetMarket": {
