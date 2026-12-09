@@ -6409,7 +6409,19 @@
     "category": "art-markets",
     "area": "london",
     "class": "art",
-    "link": "https://crouchendopenstudios.org.uk/"
+    "link": "https://crouchendopenstudios.org.uk/",
+    "geography": {
+      "location": "Multiple art trail venues, Crouch End, London",
+      "borough": {
+        "id": "E09000014",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.minutes.haringey.gov.uk/mgMemberIndex.aspx?FN=WARD",
+          "reviewedOn": "2026-12-09",
+          "method": "Haringey ward register identifies Crouch End; organiser confirms 2027 Crouch End art trail. Advertised area only, individual venues pending."
+        }
+      }
+    }
   },
   "secondFloorDeptford": {
     "name": "Second Floor Studios & Arts Deptford Open Studios",
@@ -6977,7 +6989,42 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://lccauk.com/gb/?trk=public_post_main-feed-card-text"
+    "link": "https://lccauk.com/gb/?trk=public_post_main-feed-card-text",
+    "geography": {
+      "location": "Central London, Chinatown and West End (check 2027 programme)",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.westminster.gov.uk/jobs-and-volunteering/volunteering/westminster-connects/past-westminster-connects-events",
+          "reviewedOn": "2026-12-09",
+          "method": "Council documents the recurring central Chinese New Year festivities; official visitor guide identifies Chinatown and Trafalgar Square as the core area. 2027 detailed route not confirmed."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.visitlondon.com/things-to-do/event/4733685-chinese-new-year-in-london",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Official visitor guide lists free entry; general central street celebrations, excluding optional purchases and separately ticketed events. Organiser confirms 7 February 2027."
+    }
   },
   "docklandsLunarNewYear": {
     "name": "London Museum Docklands Lunar New Year festival",
@@ -7036,7 +7083,30 @@
     "category": "fairs",
     "area": "london",
     "class": "flowers",
-    "link": "https://londongardenstrust.org/events/london-open-gardens/"
+    "link": "https://londongardenstrust.org/events/london-open-gardens/",
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Standard adult weekend ticket",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2500
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://www.eventbrite.co.uk/e/london-open-gardens-5-6-june-2027-unlocking-100-secret-gardens-tickets-2004809097980?aff=ebdssbdestsearch",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser ticket listing states standard adult weekend ticket £25; any booking fees not confirmed. Time-limited Christmas offer recorded separately in evidence, not used as a permanent filter price. Weekend ticket covers both 5 and 6 June 2027, not a per-day price."
+    }
   },
   "nottingHillCarnival": {
     "name": "Notting Hill Carnival",
@@ -7044,7 +7114,30 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://nhcarnival.org/carnival-info"
+    "link": "https://nhcarnival.org/carnival-info",
+    "geography": {
+      "location": "Notting Hill, London (street celebrations)",
+      "boroughs": [
+        {
+          "id": "E09000020",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.rbkc.gov.uk/parks-leisure-and-culture/filming-and-special-events/notting-hill-carnival",
+            "reviewedOn": "2026-12-09",
+            "method": "Council identifies the recurring carnival footprint in North Kensington and Westminster; exact 2027 route pending."
+          }
+        },
+        {
+          "id": "E09000033",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.westminster.gov.uk/notting-hill-carnival",
+            "reviewedOn": "2026-12-09",
+            "method": "Westminster council documents participation in the recurring carnival footprint; 2026 notice corroborates standing area, not 2027 road closures."
+          }
+        }
+      ]
+    }
   },
   "troopingTheColour": {
     "name": "Trooping the Colour",
@@ -7092,7 +7185,42 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://events.prideinlondon.org/parade2027/rta"
+    "link": "https://events.prideinlondon.org/parade2027/rta",
+    "geography": {
+      "location": "Central London (2027 route to be confirmed)",
+      "borough": {
+        "id": "E09000033",
+        "verification": "verified",
+        "source": {
+          "url": "https://prideinlondon.org/travel",
+          "reviewedOn": "2026-12-09",
+          "method": "Organiser identifies Westminster and the West End as the parade area; official visitor guide confirms 3 July 2027 and the customary central London route, not the exact 2027 route."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.visitlondon.com/things-to-do/event/25685785-pride-in-london",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Official visitor guide confirms free spectator admission to 3 July 2027 parade; marching registration and separately ticketed events excluded."
+    }
   },
   "wowLondonFestival": {
     "name": "WOW London Festival (Women of the World)",
