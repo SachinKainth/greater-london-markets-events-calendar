@@ -753,7 +753,19 @@
     "area": "london",
     "category": "fairs",
     "class": "fair",
-    "link": "https://www.haddonevents.co.uk/2027-dates.html"
+    "link": "https://www.haddonevents.co.uk/2027-dates.html",
+    "geography": {
+      "location": "Crook Log Leisure Centre, Brampton Road, Bexleyheath DA7 4HH",
+      "borough": {
+        "id": "E09000004",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.bexley.gov.uk/news/kickstart-your-2026-open-day-bexley-leisure-centres",
+          "reviewedOn": "2026-12-09",
+          "method": "Bexley Council lists Crook Log Leisure Centre; the 2027 organiser schedule identifies that venue and its address."
+        }
+      }
+    }
   },
   "hallPlaceFarmers": {
     "name": "Hall Place Farmers' Market",
@@ -4253,7 +4265,19 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/"
+    "link": "https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/",
+    "geography": {
+      "location": "Garden Museum, London",
+      "borough": {
+        "id": "E09000022",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/images-books/photos/item/AA013490",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies the former St Mary at Lambeth and Museum of Garden History on Lambeth Palace Road in Lambeth; current museum and fair sources establish venue identity."
+        }
+      }
+    }
   },
   "wimbledonArtFair": {
     "name": "Wimbledon Art Fair",
@@ -4261,7 +4285,42 @@
     "category": "art-markets",
     "area": "london",
     "class": "art",
-    "link": "https://www.wimbledonartfair.com/"
+    "link": "https://www.wimbledonartfair.com/",
+    "geography": {
+      "location": "Wimbledon Art Studios, 10 Riverside Yard, London SW17 0BB",
+      "borough": {
+        "id": "E09000032",
+        "verification": "verified",
+        "source": {
+          "url": "https://planning.wandsworth.gov.uk/northgate/planningexplorer/Generic/StdDetails.aspx?DAURI=PLANNING&FT=Planning+Application+Details&PARAM0=987801&PT=Planning+Applications+On-Line&PUBLIC=N&TYPE=PL%2FPlanningPK.xml&XMLSIDE=&XSLT=%2FNorthgate%2FPlanningExplorer%2FSiteFiles%2FSkins%2FWandsworth%2Fxslt%2FPL%2FPLDetails.xslt",
+          "reviewedOn": "2026-12-09",
+          "method": "Wandsworth Council planning records identify Wimbledon Art Studios in Riverside Yard; the fair operator identifies the same venue."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.wimbledonartfair.com/home",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser advertises free entry for May 2027 and describes the fair as free-entry generally. Optional art purchases separate."
+    }
   },
   "artistsAtHome": {
     "name": "Artists At Home Open Studios",
@@ -4701,7 +4760,42 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://www.barnes-ca.org/barnes-fair-stallholder-applications"
+    "link": "https://www.barnes-ca.org/barnes-fair-stallholder-applications",
+    "geography": {
+      "location": "Barnes Green, Barnes, London",
+      "borough": {
+        "id": "E09000027",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.visitrichmond.co.uk/events/bca-barnes-fair-2027-p1598361",
+          "reviewedOn": "2026-12-09",
+          "method": "Borough destination guide identifies the 2027 Barnes Fair at Barnes Green and explicitly lists it as free."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.visitrichmond.co.uk/events/bca-barnes-fair-2027-p1598361",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "2027 borough destination listing explicitly states free event; optional purchases and attractions separate."
+    }
   },
   "hamFair": {
     "name": "Ham Fair",
@@ -4709,7 +4803,19 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://hamandpetersham.com/ham-fair-homepage/"
+    "link": "https://hamandpetersham.com/ham-fair-homepage/",
+    "geography": {
+      "location": "Ham Common, Upper Ham Road, Richmond TW10 7JU",
+      "borough": {
+        "id": "E09000027",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.visitrichmond.co.uk/events/ham-fair-p1826221",
+          "reviewedOn": "2026-12-09",
+          "method": "Borough destination guide identifies Ham Fair at Ham Common in Richmond. Listing for a past edition is used only for venue evidence."
+        }
+      }
+    }
   },
   "danishFair": {
     "name": "Danish Fair",
@@ -4753,7 +4859,19 @@
     "category": "makers-artisan",
     "area": "london",
     "class": "makers",
-    "link": "https://www.goldsmithsfair.co.uk/"
+    "link": "https://www.goldsmithsfair.co.uk/",
+    "geography": {
+      "location": "Goldsmiths' Hall, City of London",
+      "borough": {
+        "id": "E09000001",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.thegoldsmiths.co.uk/contact/",
+          "reviewedOn": "2026-12-09",
+          "method": "Goldsmiths' Company expressly locates Goldsmiths' Hall at Foster Lane in the City of London; fair organiser identifies the hall as venue."
+        }
+      }
+    }
   },
   "handmadeChelsea": {
     "name": "Handmade Chelsea",
