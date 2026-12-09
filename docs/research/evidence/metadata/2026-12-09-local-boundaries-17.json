@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Seventeenth #31 batch: eleven venue boroughs and one buyer admission policy.",
+  "records": [
+    {
+      "eventId": "foodMarket",
+      "location": "Pavilion, Market Drive",
+      "borough": {
+        "id": "E09000018",
+        "url": "https://greentalk.hounslow.gov.uk/story/historic-gates-at-dukes-meadows-brought-back-to-royal-glory",
+        "observation": "Hounslow council's green-space news identifies Sunday Food Market at Dukes Meadows; operator specifies Pavilion, Market Drive.",
+        "additionalUrls": [
+          "https://thefoodmarketchiswick.com/find-us/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "makersMarket",
+      "location": "Churchfield Road",
+      "borough": {
+        "id": "E09000009",
+        "url": "https://ealingculture.org/whatson/acton-makers-market/",
+        "observation": "Ealing culture directory lists the Acton makers market on Churchfield Road; BID organiser confirms same street.",
+        "additionalUrls": [
+          "https://www.youractonbid.co.uk/your-acton-makers-market/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "littleClubChristmasFair",
+      "location": "Oak Tree Anglican Fellowship, 216 High Street, Acton, W3 9NX",
+      "borough": {
+        "id": "E09000009",
+        "url": "https://dosomethinggood.ealing.gov.uk/events/destiny/",
+        "observation": "Ealing council community directory identifies the Oaktree venue at 216 High Street Acton; used as venue evidence only.",
+        "additionalUrls": []
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "openArtShow",
+      "location": "JM Gallery, 230 Portobello Road, London W11 1LJ",
+      "borough": {
+        "id": "E09000020",
+        "url": "https://whatsgoingon.london/browse/venues/galleries/kensington-and-chelsea",
+        "observation": "Borough-indexed venue directory explicitly lists JM Gallery, 230 Portobello Road W11 1LJ, in Kensington and Chelsea; gallery confirms address; nearby properties on same street corroborate authority.",
+        "additionalUrls": [
+          "https://www.j-m.gallery/",
+          "https://openartspaces.substack.com/p/open-art-show-is-back",
+          "https://www.planningatlas.co.uk/atlas/street/kensington-and-chelsea/portobello-road"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "crystalPalaceFoodMarket",
+      "location": "Haynes Lane / Bedwardine Road, London SE19 3AP",
+      "borough": {
+        "id": "E09000008",
+        "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/find-market/crystal-palace-food-market",
+        "observation": "Croydon council explicitly lists Crystal Palace Food Market on Haynes Lane.",
+        "additionalUrls": [
+          "https://www.crystalpalacefoodmarket.co.uk/getting-there/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "crystalPalaceCarBoot",
+      "location": "Crystal Palace Coach Park, off Anerley Hill, London SE19 2GA",
+      "borough": {
+        "id": "E09000006",
+        "url": "https://www.crystalpalaceboot.co.uk/contact",
+        "observation": "Operator explicitly identifies Coach Park, off Anerley Hill, Bromley, SE19 2GA; park operator corroborates venue.",
+        "additionalUrls": [
+          "https://www.crystalpalacepark.org.uk/whats-on/crystal-palace-boot-4vv3"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "paid",
+        "url": "https://www.crystalpalaceboot.co.uk/entry-prices",
+        "observation": "Operator standing buyer tariff reviewed 9 December 2026; future edition prices may change. Dealer-exclusive admission and accompanied child admission are restricted, seller pitch fees excluded.",
+        "options": [
+          {
+            "label": "VIP dealer exclusive",
+            "audience": "restricted",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": 0,
+            "session": "07:00–07:30"
+          },
+          {
+            "label": "Early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": 0,
+            "session": "07:30–08:00"
+          },
+          {
+            "label": "Morning buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "session": "08:00–10:00"
+          },
+          {
+            "label": "Late buyer",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 100
+            },
+            "mandatoryFeePence": 0,
+            "session": "10:00–11:45"
+          },
+          {
+            "label": "Accompanied child under 12",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "session": "With paying adult"
+          }
+        ]
+      }
+    },
+    {
+      "eventId": "herneHillMarket",
+      "location": "Station Square, Herne Hill, London",
+      "borough": {
+        "id": "E09000022",
+        "url": "https://www.lambeth.gov.uk/business-rates-services-licensing/markets-street-trading",
+        "observation": "Lambeth council lists Herne Hill Market on Sundays; council describes Station Square outside Herne Hill Station.",
+        "additionalUrls": [
+          "https://www.lambeth.gov.uk/events/herne-hills-station-square"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "victoriaParkMarket",
+      "location": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "borough": {
+        "id": "E09000030",
+        "url": "https://democracy.towerhamlets.gov.uk/ieListDocuments.aspx?CId=366&MId=15622&Ver=4",
+        "observation": "Tower Hamlets licensing subcommittee identifies Victoria Park Market between Bonner Gate and Gore Gate.",
+        "additionalUrls": [
+          "https://victoriaparkmarket.com/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "alexandraPalaceFarmersMarket",
+      "location": "Alexandra Palace Park or Campsbourne School, London (check venue before visiting)",
+      "borough": {
+        "id": "E09000014",
+        "url": "https://www.minutes.haringey.gov.uk/mgAi.aspx?ID=48572",
+        "observation": "Haringey planning committee identifies Alexandra Palace Park and the farmers' market; both operator-listed venues are within Haringey, including Campsbourne School in DfE register. No single point assigned.",
+        "additionalUrls": [
+          "https://www.alexandrapalace.com/things-to-do/farmers-market/",
+          "https://www.get-information-schools.service.gov.uk/Groups/Group/Details/1780"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "thamesSideWoolwich",
+      "location": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+      "borough": {
+        "id": "E09000011",
+        "url": "https://www.royalgreenwich.gov.uk/directory_record/88382/thames-side_studios",
+        "observation": "Royal Greenwich arts directory identifies Thames-Side Studios at Harrington Way and Warspite Road.",
+        "additionalUrls": []
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    },
+    {
+      "eventId": "wimbledonHomesAntiques",
+      "location": "Prince George's Playing Fields, Bushey Road, Raynes Park, London SW20 8TE",
+      "borough": {
+        "id": "E09000024",
+        "url": "https://www.merton.gov.uk/planning-and-buildings/planning/planning-enforcement/register",
+        "observation": "Merton planning enforcement register identifies Prince George's Playing Fields, Raynes Park; council news confirms Bushey Road entrance.",
+        "additionalUrls": [
+          "https://news.merton.gov.uk/2001/10/09/pressrelease-149/"
+        ]
+      },
+      "coordinates": {
+        "status": "not-established",
+        "reason": "Precise venue or entrance coordinates not verified."
+      },
+      "admission": {
+        "status": "not-established",
+        "reason": "Applicable general visitor admission not verified."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "giantLondonFlea",
+      "reason": "Planning record uses different postcode from catalogue; exact car park identity needs reconciliation.",
+      "urls": [
+        "https://planning-records.uk/londonlegacy/2024/11264/",
+        "https://hackneyfleamarket.com/"
+      ]
+    },
+    {
+      "eventId": "fleaLondonHackneyBridge",
+      "reason": "Council and venue sources corroborate East Bay Lane, but further parcel-boundary verification needed.",
+      "urls": [
+        "https://news.hackney.gov.uk/news/s-m-i-l-e-ing-boys-and-hackney-carnival-artwork-close-hackney-s-black-history-season-in-style",
+        "https://hackneybridge.org/find-us/"
+      ]
+    },
+    {
+      "eventId": "ageExchangeBookSale",
+      "reason": "Lewisham library service identifies the venue but physical authority requires independent boundary verification.",
+      "urls": [
+        "https://www.accessable.co.uk/london-borough-of-lewisham/access-guides/the-age-exchange"
+      ]
+    }
+  ]
+}
