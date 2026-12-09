@@ -3111,7 +3111,42 @@
     "category": "exhibitions",
     "class": "exhibition",
     "link": "https://www.creativemile.org/",
-    "area": "london"
+    "area": "london",
+    "geography": {
+      "location": "Multiple venues in Brentford, London",
+      "borough": {
+        "id": "E09000018",
+        "verification": "verified",
+        "source": {
+          "url": "https://www.inhounslow.com/events/event/144/art-on-your-doorstep",
+          "reviewedOn": "2026-12-09",
+          "method": "Hounslow destination guide locates the Creative Mile-linked exhibition in Brentford through 14 February 2027; organiser describes LOVE as its Brentford trail. Borough covers the advertised Brentford venue area; detailed 2027 venue list remains to be published."
+        }
+      }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.creativemile.org/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser advertises free events with voluntary donations for LOVE Art Trail 13–14 February 2027."
+    }
   },
   "kewOrchids": {
     "name": "Kew Orchid Festival",
@@ -6097,7 +6132,53 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/"
+    "link": "https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/",
+    "geography": {
+      "location": "Exhibition Road and participating venues, South Kensington, London",
+      "boroughs": [
+        {
+          "id": "E09000020",
+          "verification": "verified",
+          "source": {
+            "url": "https://kensingtonandchelsea.london/events/great-exhibition-road-festival-2027",
+            "reviewedOn": "2026-12-09",
+            "method": "Borough destination guide names Science Museum, Exhibition Road, for the 2027 festival."
+          }
+        },
+        {
+          "id": "E09000033",
+          "verification": "verified",
+          "source": {
+            "url": "https://ratings.food.gov.uk/business/1302720",
+            "reviewedOn": "2026-12-09",
+            "method": "FSA identifies Prince's Gardens Imperial College address in Westminster; festival's 2027 FAQ identifies Prince's Gardens as a festival information and activity area."
+          }
+        }
+      ]
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "2027 FAQ confirms all events free; some require free advance tickets. Food and optional purchases separate. 19–20 June 2027."
+    }
   },
   "nmmLunarNewYear": {
     "name": "National Maritime Museum Lunar New Year",
@@ -6924,7 +7005,30 @@
     "category": "art-markets",
     "area": "london",
     "class": "art",
-    "link": "https://londongalleryweekend.art/about/"
+    "link": "https://londongalleryweekend.art/about/",
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://londongalleryweekend.art/about/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser confirms free attendance and 4–6 June 2027 dates. Full 2027 participating venue geography not established."
+    }
   },
   "londonOpenGardens": {
     "name": "London Open Gardens",
@@ -6968,7 +7072,19 @@
     "category": "fairs",
     "area": "london",
     "class": "fair",
-    "link": "https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/"
+    "link": "https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/",
+    "geography": {
+      "location": "City of London (2027 route to be confirmed)",
+      "borough": {
+        "id": "E09000001",
+        "verification": "verified",
+        "source": {
+          "url": "https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/",
+          "reviewedOn": "2026-12-09",
+          "method": "City Corporation identifies the returning civic show on 13 November 2027 and the City venue area; no precise 2027 route or exclusive borough footprint asserted."
+        }
+      }
+    }
   },
   "prideLondonParade": {
     "name": "Pride in London parade",
