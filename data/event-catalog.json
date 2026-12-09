@@ -457,15 +457,63 @@
             "amountPence": 2000
           },
           "mandatoryFeePence": null
+        },
+        {
+          "label": "Child aged 5–11",
+          "audience": "child",
+          "purpose": "admission",
+          "session": "Accompanied by a paying adult",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2000
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Child under 5",
+          "audience": "child",
+          "purpose": "admission",
+          "session": "Public days",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "Disabled visitor",
+          "audience": "restricted",
+          "purpose": "admission",
+          "session": "Public days",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 2500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Disabled visitor's carer",
+          "audience": "restricted",
+          "purpose": "admission",
+          "session": "Public days",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
         }
       ],
       "evidence": {
-        "url": "https://www.craftscouncil.org.uk/documents/2916/Collect_Open_2027_Press_Release_announcement_release.pdf",
+        "url": "https://www.somersethouse.org.uk/whats-on/collect-2027",
         "reviewedOn": "2026-12-09",
         "verification": "verified"
       },
       "bookingUrl": "https://www.somersethouse.org.uk/whats-on/collect-2027",
-      "notes": "Crafts Council 13 November 2026 press release, page 5, gives edition-specific public tariffs and student access windows. Somerset House event search extract corroborates early-bird tariff; venue and press release differ by four minutes on offer expiry, so only date recorded. Mandatory fees not confirmed; venue booking page was not retrievable. Preview 25 February excluded from published public dates; no preview ticket counted as public-day price."
+      "notes": "Somerset House 2027 event page now accessible; verifies £25 early bird through 27 January, £32 general, student £20 with ID and restricted access windows, child aged 5–11 £20 with paying adult, under-5 free, disabled £25 and disabled carer free. Paid mandatory fees not confirmed. Preview tickets excluded from public-day catalogue prices. Previous Crafts Council press release retained in batch 32 evidence."
     }
   },
   "futureIconsSelects": {
@@ -5631,6 +5679,29 @@
           "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.shermanandwaterman.co.uk/spitalfields-antique-market/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Market curator explicitly states free entry to its Thursday antiques market; venue identifies Sherman & Waterman as curator. Standing policy reviewed 9 December 2026; purchases separate and future editions may change."
     }
   },
   "oldSpitalfieldsVinylMarket": {
@@ -5913,6 +5984,29 @@
           "method": "Historic England lists Spitalfields Market on Commercial Street, bounded by Brushfield and Lamb Streets. Operator identifies this event at Old Spitalfields Market, 16 Horner Square. NGR TQ 33632 81838; EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point, not individual stall or entrance. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://urbanmakers.live/events/designer-maker-wednesdays/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser explicitly states free entry to the Wednesday designer-maker market at Old Spitalfields. Standing policy reviewed 9 December 2026; purchases separate and future editions may change."
     }
   },
   "ceramicArtLondon": {
@@ -6363,6 +6457,17 @@
           "reviewedOn": "2026-12-09",
           "method": "University identifies its New Cross campus as an anchor institution for Lewisham; council corroborates its campus location."
         }
+      },
+      "coordinates": {
+        "latitude": 51.47427,
+        "longitude": -0.035439,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1193404",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Goldsmiths College main building on Lewisham Way, SE14; organiser identifies Great Hall in Richard Hoggart Building and university campus highlights confirm Great Hall in that listed building. Building reference point, not entrance or room. NGR TQ 36537 76864. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -6382,6 +6487,17 @@
           "url": "https://historicengland.org.uk/listing/heritage-at-risk/search-register/list-entry/48894",
           "reviewedOn": "2026-12-08",
           "method": "Historic England explicitly identifies Beckenham Place Mansion in Lewisham; council identifies the park at the catalogue venue."
+        }
+      },
+      "coordinates": {
+        "latitude": 51.418613,
+        "longitude": -0.018813,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1359317",
+          "reviewedOn": "2026-12-09",
+          "method": "Historic England identifies Beckenham Place Mansion in Lewisham; venue profile describes market inside and outside the Mansion. Named building reference point, not the entire park or market footprint. NGR TQ 37859 70706. EPSG:27700 to EPSG:4326 via pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), six decimals. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
     }
