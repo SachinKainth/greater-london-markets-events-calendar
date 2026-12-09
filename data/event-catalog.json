@@ -1118,6 +1118,30 @@
           "method": "Royal Borough venue directory identifies Kensington Town Hall, Hornton Street, W8 7NX."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Public admission on arrival",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 10:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 600
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Dated 30 May 2027 ticket page specifies £6 public entry and £10 early bird at 09:00; cash or card accepted on arrival. Public hours on that page 10:00–15:00 match published occurrence. Early-bird price outside published public hours noted here but not included in public-hours numeric filtering. Online fees not established. General homepage FAQ has inconsistent hours (09:30/10:30–15:30); dated page and footer support published hours. No schedule changes."
     }
   },
   "affordableArtFair": {
@@ -1695,6 +1719,17 @@
           "reviewedOn": "2026-12-09",
           "method": "Historic England identifies Royal Victoria Patriotic Building in Wandsworth."
         }
+      },
+      "coordinates": {
+        "latitude": 51.453309,
+        "longitude": -0.174557,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065496",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Former Royal Victoria Patriotic School, Trinity Road, Wandsworth. Dated organiser page names Le Gothique; Wandsworth cultural directory and planning register identify Le Gothique in Royal Victoria Patriotic Building, John Archer Way SW18 3SX. Point is for building, not restaurant unit or entrance. NGR TQ 26934 74283. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
     }
   },
@@ -1715,7 +1750,65 @@
           "reviewedOn": "2026-12-09",
           "method": "Historic England identifies Cecil Sharp House in Camden."
         }
+      },
+      "coordinates": {
+        "latitude": 51.5381,
+        "longitude": -0.149363,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1130379",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Cecil Sharp House, Regents Park Road, Camden. Organiser explicitly names Cecil Sharp House at 2 Regent's Park Road on 6 March 2027. NGR TQ 28446 83756. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early entry online",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 10:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 500
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General entry online",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "From 11:30",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 300
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Under 16",
+          "audience": "child",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Dated 6 March 2027 organiser page gives face values £5 and £3, with additional Eventbrite fees of unstated amount; under-16s free. No unadvertised door or late-entry tariff assumed."
     }
   },
   "ealingRecordFair": {
@@ -2300,6 +2393,29 @@
           "method": "Hackney council identifies the Bath House at 80 Eastway in Hackney Wick; organiser locates Go East there."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General visitor admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.goeast.uk/index.php",
+        "reviewedOn": "2026-12-09",
+        "verification": "verified"
+      },
+      "notes": "Organiser's 23 January 2027 Eastway Baths listing explicitly confirms free entry, 14:00–19:00 at 80 Eastway. Only this edition is published; do not infer prices for other venues or dates. Purchases separate."
     }
   },
   "myddletonRoadMarket": {

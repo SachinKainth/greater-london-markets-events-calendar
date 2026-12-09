@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 37: two building reference points and three 2027 edition-specific admissions.",
+  "records": [
+    {
+      "eventId": "judysRegentsPark",
+      "location": "Cecil Sharp House, 2 Regent’s Park Road NW1 7AY",
+      "boroughId": "E09000007",
+      "coordinates": {
+        "latitude": 51.5381,
+        "longitude": -0.149363,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1130379",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Cecil Sharp House, Regents Park Road, Camden. Organiser explicitly names Cecil Sharp House at 2 Regent's Park Road on 6 March 2027. NGR TQ 28446 83756. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 28446 83756",
+      "easting": 528446,
+      "northing": 183756,
+      "listEntry": "1130379",
+      "corroboratingUrl": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "eventId": "judysWandsworth",
+      "location": "Le Gothique, Royal Victoria Patriotic Building, John Archer Way, London SW18 3SX",
+      "boroughId": "E09000032",
+      "coordinates": {
+        "latitude": 51.453309,
+        "longitude": -0.174557,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065496",
+          "reviewedOn": "2026-12-09",
+          "method": "Statutory address Former Royal Victoria Patriotic School, Trinity Road, Wandsworth. Dated organiser page names Le Gothique; Wandsworth cultural directory and planning register identify Le Gothique in Royal Victoria Patriotic Building, John Archer Way SW18 3SX. Point is for building, not restaurant unit or entrance. NGR TQ 26934 74283. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Building reference point. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "originalGridReference": "TQ 26934 74283",
+      "easting": 526934,
+      "northing": 174283,
+      "listEntry": "1065496",
+      "corroboratingUrl": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+      "additionalCorroboratingUrl": "https://welcometowandsworth.com/venues/vJv-le-gothique-royal-victoria-patriotic-building/",
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+      "attribution": "Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "judysRegentsPark",
+      "url": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+      "observation": "Dated 6 March 2027 organiser page gives face values £5 and £3, with additional Eventbrite fees of unstated amount; under-16s free. No unadvertised door or late-entry tariff assumed.",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early entry online",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 10:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General entry online",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 11:30",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 300
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://judysvintagefair.com/markets/judys-at-regents-park-2027-03-06-ec3eda98",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Dated 6 March 2027 organiser page gives face values £5 and £3, with additional Eventbrite fees of unstated amount; under-16s free. No unadvertised door or late-entry tariff assumed."
+      }
+    },
+    {
+      "eventId": "kensingtonAntiques",
+      "url": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+      "observation": "Dated 30 May 2027 ticket page specifies £6 public entry and £10 early bird at 09:00; cash or card accepted on arrival. Public hours on that page 10:00–15:00 match published occurrence. Early-bird price outside published public hours noted here but not included in public-hours numeric filtering. Online fees not established. General homepage FAQ has inconsistent hours (09:30/10:30–15:30); dated page and footer support published hours. No schedule changes.",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Public admission on arrival",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "From 10:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://kensingtonantiquesfair.co.uk/tickets/kensington-antiques-fair-2/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Dated 30 May 2027 ticket page specifies £6 public entry and £10 early bird at 09:00; cash or card accepted on arrival. Public hours on that page 10:00–15:00 match published occurrence. Early-bird price outside published public hours noted here but not included in public-hours numeric filtering. Online fees not established. General homepage FAQ has inconsistent hours (09:30/10:30–15:30); dated page and footer support published hours. No schedule changes."
+      }
+    },
+    {
+      "eventId": "goEastVintage",
+      "url": "https://www.goeast.uk/index.php",
+      "observation": "Organiser's 23 January 2027 Eastway Baths listing explicitly confirms free entry, 14:00–19:00 at 80 Eastway. Only this edition is published; do not infer prices for other venues or dates. Purchases separate.",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.goeast.uk/index.php",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Organiser's 23 January 2027 Eastway Baths listing explicitly confirms free entry, 14:00–19:00 at 80 Eastway. Only this edition is published; do not infer prices for other venues or dates. Purchases separate."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "adamsAntiques",
+      "url": "https://www.adamsantiquesfairs.com/fair-dates",
+      "reason": "£6/£3 adult tariff explicitly under 2026 heading. 2027 list supplies dates only."
+    },
+    {
+      "eventId": "crookLogAntiques",
+      "url": "https://www.haddonevents.co.uk/2027-dates.html",
+      "reason": "2027 Crook Log listings confirm day-of entry and free parking but no tariff. £3 tariff elsewhere on page is Clements Hall Essex; not transferable."
+    },
+    {
+      "eventId": "judysWandsworth",
+      "url": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+      "reason": "Organiser confirms under-16 free but refers general price to ticket page; general admission remains unknown."
+    },
+    {
+      "eventId": "myddletonRoadMarket",
+      "url": "https://www.myddletonroadmarket.co.uk/markets",
+      "reason": "Free entry text refers to distinct Shaftesbury Hall events, not 2027 street market."
+    }
+  ]
+}
