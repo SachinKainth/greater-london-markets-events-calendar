@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-09",
+  "scope": "Batch 45: verified free admission for Stepney City Farm Farmers Market; reviewed further candidates without promoting ambiguous prices.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "stepneyCityFarmFarmersMarket",
+      "url": "https://stepneycityfarm.org/about-the-farm/visit/",
+      "corroboratingUrl": "https://www.weareccfm.com/our-markets/stepney/",
+      "additionalSources": [
+        "https://stepneycityfarm.org/",
+        "https://stepneycityfarm.org/at-the-farm/events/",
+        "https://stepneycityfarm.org/at-the-farm/farmers-market/"
+      ],
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://stepneycityfarm.org/about-the-farm/visit/",
+          "reviewedOn": "2026-12-09",
+          "verification": "verified"
+        },
+        "notes": "Farm visitor page explicitly states free general entry, donations welcome, and Saturday market access via Stepney Green. The market operator independently confirms free farm entry and optional donations. Standing policy; purchases, donations and separately bookable activities not included. Market hours differ between farm pages; not changed here."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "stepneyCityFarmFarmersMarket",
+      "url": "https://stepneycityfarm.org/at-the-farm/farmers-market/",
+      "corroboratingUrl": "https://stepneycityfarm.org/at-the-farm/events/",
+      "reason": "Farm market page says 10–16; regular events and homepage say 10–15. Keep schedule unchanged and refer to separate date/hour review."
+    },
+    {
+      "eventId": "maltbyStreetMarket",
+      "url": "https://www.southwark.gov.uk/southwark-presents/go-east-maltby-street-market",
+      "reason": "Explicit free entry applies to separately curated Go East vintage and makers event, not necessarily the whole food market. Separate food market operator tariff not confirmed."
+    },
+    {
+      "eventId": "myddletonRoadMarket",
+      "url": "https://www.myddletonroadmarket.co.uk/markets",
+      "reason": "Free entry search result concerns Wood Green Christmas Market; cannot transfer to Myddleton Road."
+    },
+    {
+      "eventId": "slcMansion",
+      "url": "https://www.solastcenturyfair.co.uk/next-events/beckenham-place-park-2026-december",
+      "reason": "2026 URL with December 2027 end date in snippet; inconsistent edition scope, not promoted to standing admission."
+    },
+    {
+      "eventId": "graysAntiqueMarket",
+      "url": "https://www.graysantiques.com/contact",
+      "reason": "Third-party calendar says free, but no operator tariff found; source quality insufficient for verified standing policy."
+    }
+  ]
+}
