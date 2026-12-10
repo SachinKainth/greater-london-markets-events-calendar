@@ -40,16 +40,39 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output", required=True, type=Path)
     a = p.parse_args()
-    layer, layer_sha = get(LAYER + "?f=json")
+    observations = []
+    def retrieve(url, field):
+        observed_at = datetime.now(timezone.utc).isoformat()
+        try:
+            data, sha = get(url)
+            observations.append({"url": url, "consultedAt": observed_at, "consultedOn": observed_at[:10], "field": field, "sourceRole": "official GLA GIS", "outcome": "retrieved-json", "sha256": sha, "observedValue": {"name": data.get("name"), "geometryType": data.get("geometryType"), "copyrightText": data.get("copyrightText"), "featureCount": len(data["features"]) if isinstance(data.get("features"), list) else None}})
+            return data, sha
+        except (OSError, ValueError, KeyError) as exc:
+            observations.append({"url": url, "consultedAt": observed_at, "consultedOn": observed_at[:10], "field": field, "sourceRole": "official GLA GIS", "outcome": "retrieval-failed", "observedValue": None, "error": str(exc)[:1000]})
+            return None, None
+    layer, layer_sha = retrieve(LAYER + "?f=json", "layer metadata")
     query = LAYER + "/query?" + urlencode({"where": "1=1", "outFields": "*",
                 "returnGeometry": "true", "outSR": "4326", "f": "json"})
-    result, sha = get(query)
-    features = validate(layer, result)
+    result, sha = retrieve(query, "coordinate dataset")
+    if layer is None or result is None:
+        report = {"status": "retrieval-incomplete", "observations": observations, "features": [], "decision": "No coordinate promotion; retain retrieval failures."}
+        a.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps(report))
+        return
+    try:
+        features = validate(layer, result)
+    except (ValueError, KeyError, TypeError) as exc:
+        report = {"status": "validation-failed", "observations": observations, "features": [], "error": str(exc), "decision": "No coordinate promotion; dataset did not pass validation."}
+        a.output.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps(report))
+        return
     report = {"status": "review-only", "generatedAt": datetime.now(timezone.utc).isoformat(),
               "layerUrl": LAYER, "layerSha256": layer_sha, "queryUrl": query,
               "querySha256": sha, "geometryType": result.get("geometryType"),
               "spatialReference": result["spatialReference"],
               "copyrightText": layer.get("copyrightText"), "description": layer.get("description"),
+              "observations": observations,
+              "decision": "Review only; layer-specific reuse licence and venue identity must be established before coordinate promotion.",
               "features": features}
     a.output.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(json.dumps({"count": len(features), "geometryType": report["geometryType"],

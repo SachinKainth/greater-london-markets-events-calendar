@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Direct spatial source recheck and GLA retrieval diagnostics; no coordinate claims",
+  "records": [],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/layers",
+          "consultedOn": "2026-12-10",
+          "field": "dataset discovery",
+          "sourceRole": "official GLA GIS",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Street markets layer 27 is a point feature layer with display field market_name, EPSG:27700, maximum 2000 records; layer copyright field blank.",
+          "locator": "Layer 27, layer details"
+        },
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27?f=pjson",
+          "consultedOn": "2026-12-10",
+          "field": "layer metadata",
+          "sourceRole": "official GLA GIS",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/cultural-infrastructure-map-2024-2zj1y",
+          "consultedOn": "2026-12-10",
+          "field": "licence scope",
+          "sourceRole": "official GLA datastore",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OGL v3 applies to listed cultural infrastructure files; only two LGBTQ venue files listed. No evidence that this page licenses street markets layer 27.",
+          "locator": "Files and licence"
+        },
+        {
+          "url": "https://www.data.gov.uk/dataset/983648e9-7500-4f7b-9183-d9c808ea7d70/street-markets",
+          "consultedOn": "2026-12-10",
+          "field": "dataset licence and vintage",
+          "sourceRole": "official government data catalogue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hackney street market dataset created 1 March 2011, catalogue updated 21 March 2017, OGL v3; sole data link is council website.",
+          "locator": "Data links, creation date, licence information"
+        },
+        {
+          "url": "https://www.hackney.gov.uk/",
+          "consultedOn": "2026-12-10",
+          "field": "dataset availability",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Catalogue data link redirects to general council homepage, not a downloadable dataset.",
+          "locator": "Council home page"
+        }
+      ],
+      "decision": "Attempt exact GLA JSON endpoints in review-only CI; retain raw results or failures. Hackney 2011 catalogue alone cannot establish current market coordinates. No coordinate promotion or new licence assumption."
+    }
+  ]
+}
