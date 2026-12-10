@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 66 reviewed targeted FHRS results",
+  "records": [
+    {
+      "eventId": "loanhoodBarkingClothesSwap",
+      "location": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "boroughId": "E09000002",
+      "coordinates": {
+        "latitude": 51.536232,
+        "longitude": 0.079789,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/1700568",
+          "reviewedOn": "2026-12-10",
+          "method": "Two current cafe records name Barking Learning Centre, 2 Town Square, IG11 7NB, with identical premises points; college and accessibility directory identify the library in that building. Identical coordinates are not independent spatial measurements. Official FHRS extract FHRS501en-GB.xml, SHA-256 76da3ffd101eae504854f492f537bc4ad8d1c087c14196336906abb59a09da07, Actions run 48533168283 artifact 16399229248. WGS84 premises reference point rounded to six decimals; not an entrance or room-specific point. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "corroboratingUrls": [
+        "https://barkingdagenhamcollege.ac.uk/about/our-campuses/barking-learning-centre",
+        "https://www.accessable.co.uk/london-borough-of-barking-dagenham/access-guides/library-barking-learning-centre-community-and-family-hub"
+      ],
+      "extractUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS501en-GB.xml",
+      "extractSha256": "76da3ffd101eae504854f492f537bc4ad8d1c087c14196336906abb59a09da07",
+      "fhrsIds": [
+        "1700568",
+        "1407649"
+      ],
+      "runId": 48533168283,
+      "artifactId": 16399229248
+    },
+    {
+      "eventId": "alfiesAntiques",
+      "location": "13–25 Church Street, London NW8 8DT",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.524075,
+        "longitude": -0.168892,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/412360",
+          "reviewedOn": "2026-12-10",
+          "method": "Roof Top Kitchen record dated 15 September 2026 expressly names Alfies Antique Market, 13–25 Church Street, NW8 8DT. Operator confirms address and rooftop cafe inside market. Official FHRS extract FHRS533en-GB.xml, SHA-256 91ff66e6dae90824f5c632b2f3aab8703ac176c699b13929e0a1996173f341fc, Actions run 48533168283 artifact 16399229248. WGS84 premises reference point rounded to six decimals; not an entrance or room-specific point. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "corroboratingUrls": [
+        "https://alfiesantiques.com/contact-us/",
+        "https://alfiesantiques.com/dealers/rooftop-kitchen/"
+      ],
+      "extractUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS533en-GB.xml",
+      "extractSha256": "91ff66e6dae90824f5c632b2f3aab8703ac176c699b13929e0a1996173f341fc",
+      "fhrsIds": [
+        "412360"
+      ],
+      "runId": 48533168283,
+      "artifactId": 16399229248
+    },
+    {
+      "eventId": "welcomeToWhisky",
+      "location": "Glaziers Hall, London Bridge, London",
+      "boroughId": "E09000028",
+      "coordinates": {
+        "latitude": 51.506732,
+        "longitude": -0.088583,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://ratings.food.gov.uk/business/421390",
+          "reviewedOn": "2026-12-10",
+          "method": "FHRS current extract contains Glaziers Hall at 9 Montague Close, SE1 9DD; rating date 5 December 2017. Current venue operator and 2027 event organiser independently confirm same named premises and address; old rating not used as evidence of present food hygiene. Official FHRS extract FHRS528en-GB.xml, SHA-256 12a9c3a76bbbd04c316419fd70cc9021665e9f5605c7d69b875a71ceb476bcea, Actions run 48533168283 artifact 16399229248. WGS84 premises reference point rounded to six decimals; not an entrance or room-specific point. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
+        }
+      },
+      "corroboratingUrls": [
+        "https://whiskyshow.com/welcome-to-whisky/about-the-show/venue-information/",
+        "https://www.glaziershall.co.uk/contact-glaziers-hall/"
+      ],
+      "extractUrl": "https://ratings.food.gov.uk/api/open-data-files/FHRS528en-GB.xml",
+      "extractSha256": "12a9c3a76bbbd04c316419fd70cc9021665e9f5605c7d69b875a71ceb476bcea",
+      "fhrsIds": [
+        "421390"
+      ],
+      "runId": 48533168283,
+      "artifactId": 16399229248
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "hackneyFlea",
+      "url": "https://www.abneypublichall.com/contact",
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/",
+        "https://ratings.food.gov.uk/business/469632"
+      ],
+      "reason": "FHRS 469632 address 71–73 Stoke Newington Church Street corresponds to adjacent Room 71–73; organiser names 73A Abney Hall. Do not assume the reported premises point belongs to the hall."
+    },
+    {
+      "eventId": "localMakers",
+      "url": "https://www.abneypublichall.com/contact",
+      "reason": "Same unresolved 71–73 versus 73A discrepancy; four Abney occurrence coordinates remain unknown."
+    }
+  ]
+}
