@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Standing Leather Lane ordinary visitor admission; three direct page retrievals",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "leatherLaneMarket",
+      "location": "Leather Lane, London EC1N 7TJ",
+      "url": "https://www.explorelondon.co.uk/markets/leather-lane-market.php",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.explorelondon.co.uk/markets/leather-lane-market.php",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Two secondary visitor guides explicitly confirm free ordinary admission; Camden Council confirms the market identity and exact street address. Purchases and separately ticketed activities excluded. No schedule changes."
+      },
+      "observations": [
+        {
+          "url": "https://www.explorelondon.co.uk/markets/leather-lane-market.php",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "secondary visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Visitor information and FAQ explicitly confirm free browsing at weekday Leather Lane EC1 market; page dated 6 September 2026.",
+          "locator": "Visitor Information, Free entry FAQ"
+        },
+        {
+          "url": "https://www.camden-market.org/tourist-attractions/leather-lane-market/",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "secondary visitor guide (not council or venue operator)",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named weekday street market; no booking or entry fee.",
+          "locator": "Entry Fee row and visitor guidance"
+        },
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "primary council",
+          "field": "venue identity",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named Leather Lane Market at EC1N 7TJ; weekdays; no explicit tariff in this section.",
+          "locator": "Leather Lane Market, Getting there and When to go"
+        }
+      ],
+      "decision": "Publish free ordinary visitor entry only; do not import guide hours or trader costs."
+    }
+  ]
+}
