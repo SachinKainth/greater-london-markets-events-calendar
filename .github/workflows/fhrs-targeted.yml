@@ -18,7 +18,7 @@ jobs:
       - name: Validate targeted lookup and fetch public venue evidence
         run: |
           if [ "$GITHUB_EVENT_NAME" = pull_request ]; then
-            python3 scripts/metadata/fhrs_targeted.py --self-test --borough E09000019 --borough E09000028 --output "$RUNNER_TEMP/fhrs-targeted.json"
+            python3 scripts/metadata/fhrs_targeted.py --self-test --borough E09000007 --borough E09000013 --borough E09000015 --output "$RUNNER_TEMP/fhrs-targeted.json"
           else
             python3 scripts/metadata/fhrs_targeted.py --self-test --output "$RUNNER_TEMP/fhrs-targeted.json"
           fi

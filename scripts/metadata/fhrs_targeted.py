@@ -21,12 +21,27 @@ TARGETS = {
     "E09000007": {
         "964217": "Hampstead Community Centre",
         "1858013": "Hampstead Community Centre",
+        "1768428": "Camden Lock Place Market",
+        "1989689": "Camden Lock Place Market",
+        "1989690": "Camden Lock Place Market",
+        "1556625": "Camden Lock Place Market",
     },
     "E09000019": {
         "1456328": "Nags Head Covered Market",
         "1788548": "Nags Head Covered Market",
         "1439877": "Nags Head Covered Market",
         "1745251": "Nags Head Covered Market",
+    },
+    "E09000015": {
+        "1913684": "South Harrow Market",
+        "1279006": "South Harrow Market",
+        "1717838": "South Harrow Market",
+        "1958181": "South Harrow Market",
+    },
+    "E09000013": {
+        "346164": "Shepherd's Bush Market",
+        "1276166": "Shepherd's Bush Market",
+        "345777": "Shepherd's Bush Market",
     },
     "E09000033": {"412360": "Alfies Antique Market"},
     "E09000002": {"1700568": "Barking Learning Centre", "1407649": "Barking Learning Centre"},
