@@ -7029,6 +7029,29 @@
           "method": "Camden Markets And Kiosks named location record 'Leather Lane', GeoJSON Point longitude/latitude. Council visitor directory confirms the named market on this street. Market reference point, not every pitch or entrance. Excludes nearby parking records. Data extract SHA-256 23df9da51e2b7abeff5900ffc9bb0d48ac64d3e16cb6a17b524bb81b34c4ede7, Actions run 48561213761 artifact 16413271448. Contains London Borough of Camden data licensed under Open Government Licence v3.0 (dataset metadata UK_OGLV3.0)."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://www.explorelondon.co.uk/markets/leather-lane-market.php",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Two secondary visitor guides explicitly confirm free ordinary admission; Camden Council confirms the market identity and exact street address. Purchases and separately ticketed activities excluded. No schedule changes."
     }
   },
   "plenderStreetMarket": {
