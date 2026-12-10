@@ -3,6 +3,8 @@ import argparse
 import hashlib
 import json
 import math
+import time
+from urllib.error import HTTPError, URLError
 import xml.etree.ElementTree as ET
 from pathlib import Path
 from datetime import datetime, timezone
@@ -68,6 +70,22 @@ def extract(raw, authority, wanted):
         }
     return {"records": list(found.values()), "missingIds": sorted(set(wanted) - set(found))}
 
+def download_with_retry(url, fetch=download, sleep=time.sleep):
+    """Retry transient transport failures, not invalid data or permanent HTTP errors."""
+    for attempt in range(3):
+        try:
+            return fetch(url)
+        except HTTPError as exc:
+            if exc.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+        except (URLError, TimeoutError):
+            if attempt == 2:
+                raise
+        delay = 5 * (2 ** attempt)
+        print(f"Transient FHRS download failure for {url}; retry in {delay}s", flush=True)
+        sleep(delay)
+
+
 def self_test():
     raw = b"""<root><EstablishmentDetail><FHRSID>1</FHRSID><BusinessName>Example Hall</BusinessName>
     <LocalAuthorityName>Hackney</LocalAuthorityName><AddressLine1>Example Hall</AddressLine1>
@@ -84,12 +102,33 @@ def self_test():
         pass
     else:
         raise AssertionError("Accepted wrong authority")
+    attempts = []
+    delays = []
+    def transient(url):
+        attempts.append(url)
+        if len(attempts) < 3:
+            raise HTTPError(url, 504, "Gateway timeout", {}, None)
+        return raw
+    assert download_with_retry("https://ratings.food.gov.uk/test", transient, delays.append) == raw
+    assert len(attempts) == 3 and delays == [5, 10]
+    for code, expected_delays in [(404, []), (503, [5, 10])]:
+        delays.clear()
+        def failing(url):
+            raise HTTPError(url, code, "Fixture error", {}, None)
+        try:
+            download_with_retry("https://ratings.food.gov.uk/test", failing, delays.append)
+        except HTTPError as exc:
+            assert exc.code == code and delays == expected_delays
+        else:
+            raise AssertionError("Accepted failed download")
     print("Targeted FHRS fixture passed")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--self-test", action="store_true")
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--borough", action="append", choices=sorted(TARGETS),
+                        help="Limit lookup to these boroughs; omit for all targets")
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -97,14 +136,15 @@ def main():
         if not args.self_test:
             parser.error("Provide --output or --self-test")
         return
-    sources = discover_sources(download(DIRECTORY).decode("utf-8"),
-                               {key: AUTHORITIES[key] for key in TARGETS})
+    selected = sorted(set(args.borough or TARGETS))
+    sources = discover_sources(download_with_retry(DIRECTORY).decode("utf-8"),
+                               {key: AUTHORITIES[key] for key in selected})
     def run(item):
         borough, (authority, url) = item
-        raw = download(url)
+        raw = download_with_retry(url)
         return {"boroughId": borough, "authority": authority, "url": url,
                 "sha256": hashlib.sha256(raw).hexdigest(), **extract(raw, authority, TARGETS[borough])}
-    with ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=2) as pool:
         results = list(pool.map(run, sorted(sources.items())))
     report = {"schemaVersion": 1, "status": "review-only",
               "generatedAt": datetime.now(timezone.utc).isoformat(),
