@@ -31,6 +31,11 @@ jobs:
       - name: Run tests with coverage
         run: npm run test:coverage
 
+      - name: Verify public site staging
+        run: |
+          python3 scripts/metadata/test_stage_public_site.py
+          python3 scripts/metadata/stage_public_site.py --repo "$GITHUB_WORKSPACE" --destination "$RUNNER_TEMP/verified-public-site"
+
       - name: Test Pages artifact readiness
         run: bash scripts/ci/test-wait-for-pages-artifact.sh
 
@@ -94,11 +99,14 @@ jobs:
           printf 'globalThis.CALENDAR_BUILD_INFO = { sha: "%s", deployedAt: "%s" };\n' "$BUILD_SHA" "$DEPLOYED_AT" > js/build-meta.js
           sed -i "s/__BUILD_SHA__/${BUILD_SHA}/g" index.html
 
+      - name: Stage allowlisted public site
+        run: python3 scripts/metadata/stage_public_site.py --repo "$GITHUB_WORKSPACE" --destination "$RUNNER_TEMP/public-site"
+
       - name: Upload GitHub Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
           name: github-pages-${{ github.run_attempt }}
-          path: ./
+          path: ${{ runner.temp }}/public-site
 
       - name: Wait for Pages artifact metadata
         timeout-minutes: 3
