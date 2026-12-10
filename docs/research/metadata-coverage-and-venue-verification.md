@@ -41,3 +41,17 @@ Strict London-wide report run 48426412113 produced 16 candidate event records ac
 ## Expanded FHRS candidate closeout (10 December 2026)
 
 Artifact 16346557487 (run 48430571931) was re-read. All 37 records have an explicit disposition in `docs/research/evidence/metadata/2026-12-10-fhrs-expanded-closeout-52.json`: four accepted in batch 50, 33 deferred with prior evidence or current reasons. Nine Excel London records share the same hospitality point; the venue's own travel information distinguishes entrances about 600 m apart, larger than the minimum radius, so a single unverified catering point is not adopted. Other unresolved candidates require exact hall, entrance, outdoor event footprint or market location. This closes the expanded FHRS report, not the whole coordinate research task. Admission rechecks recorded without promoting unconfirmed 2027 prices. No catalogue changes.
+
+## Unified provenance and research PR requirements
+
+The append-only metadata ledger remains canonical in its present location pending #287. The existing event/source history commands now include recorded metadata evidence (without copying or recertifying it):
+
+```sh
+node scripts/evidence/report.js --event southHarrowIndoorMarket
+node scripts/evidence/report.js --source https://ratings.food.gov.uk/business/1913684
+node scripts/evidence/report.js --metadata-audit
+```
+
+The audit lists exact URL references and records with an explicit event identity but missing a URL or batch date. A URL reference is not proof of consultation: existing records vary in granularity; failed retrievals, candidates and deferred decisions are not verified facts. Preserve original field-specific dates, scope, JSON pointers, alternatives and uncertainties. No old ledger is rewritten. This first audit is a report, not a proof of exhaustive historical lookup capture.
+
+For every new research PR: record each relevant consulted source (exact URL, date, field, outcome, observed value or failure, source role/authority, decision and scope); for bulk data include dataset identifier/version, licence, checksum and relevant record IDs where available. A proposed fact must be traceable to supporting evidence before merge, with separate corroborating/conflicting/failed references. Do not invent unrecorded history, or store visitor-entered postcodes. Retrospective disposition of the legacy gaps and a strict per-new-claim CI gate remain follow-up work on #31/#287; preserve the #48 pause and original historical references.
