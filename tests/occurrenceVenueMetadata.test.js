@@ -40,9 +40,12 @@ test("variable venue series resolves geography for each dated occurrence",()=>{
  for(const o of rows){
   const boroughId=expected[o.eventId+"|"+o.date];
   expect(boroughId).toBeDefined();
-  expect(resolvedGeography(o.event)).toEqual({boroughId,point:null});
+  const point=o.eventId==="localMakers"&&boroughId==="E09000028"?{latitude:51.496206,longitude:-0.0471534}:null;
+  expect(resolvedGeography(o.event)).toEqual({boroughId,point});
+  if(o.eventId==="localMakers")expect(matchAdmission(o.event.admission).status).toBe("free");
+  if(point)expect(matchGeography(o.event,normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}})).matches).toBe(true);
   expect(matchGeography(o.event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
-  expect(resolvedGeography({...o.event,location:"Different venue"}).boroughId).toBeNull();
+  expect(resolvedGeography({...o.event,location:"Different venue"})).toEqual({boroughId:null,point:null});
  }
  for(const id of ["localMakers","affordableArtFair"])expect(resolvedGeography(eventCatalog[id]).boroughId).toBeNull();
  expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
