@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Supplement to merged batch 106; preserve distinct dated ticket observations, avoid copying its historical FSA candidate",
+  "records": [],
+  "admissionRechecks": [
+    {
+      "eventId": "hackneyFlea",
+      "dates": [
+        "2027-10-16",
+        "2027-10-17",
+        "2027-11-27",
+        "2027-11-28"
+      ],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369893334?aff=oddtdtcreator",
+          "field": "admission",
+          "sourceRole": "primary organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free general admission at Abney Public Hall, 73A Stoke Newington Church Street, both advertised days.",
+          "consultedOn": "2026-12-10",
+          "dates": [
+            "2027-10-16",
+            "2027-10-17"
+          ]
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005370331645?aff=oddtdtcreator",
+          "field": "admission",
+          "sourceRole": "primary organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free general admission at the same hall for both advertised days.",
+          "consultedOn": "2026-12-10",
+          "dates": [
+            "2027-11-27",
+            "2027-11-28"
+          ]
+        }
+      ],
+      "priorResearch": {
+        "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
+        "pointer": "/deferred/0",
+        "commit": "b795f5bf21004788defbd1738d6be040193440c6"
+      },
+      "decision": "Preserve the two additional ticket-listing observations from earlier PR #551. Existing four admission overrides unchanged; March admission and hall-specific point remain unknown."
+    }
+  ]
+}
