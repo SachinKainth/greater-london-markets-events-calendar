@@ -34,7 +34,7 @@ test("council market locations resolve to their verified borough without invente
    expect(resolvedGeography(event).boroughId).toBe(boroughId);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Different venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe(["lfmMarylebone","churchStreetMarket","lfmPimlicoRoad","lfmSwissCottage"].includes(id)?"free":"unknown");
+   expect(matchAdmission(event.admission).status).toBe(["lfmMarylebone","churchStreetMarket","lfmPimlicoRoad","lfmSwissCottage","berwickStreetMarket","tachbrookStreetMarket","struttonGroundMarket"].includes(id)?"free":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
