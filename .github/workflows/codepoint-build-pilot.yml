@@ -20,6 +20,8 @@ jobs:
           python-version: '3.12'
       - name: Install pinned transformation dependency
         run: python -m pip install pyproj==3.7.2
+      - name: Install OSTN15 transformation grid
+        run: pyproj sync --file uk_os_OSTN15_NTv2_OSGBtoETRS.tif
       - name: Validate synthetic fixture
         run: python scripts/metadata/codepoint_shards.py --self-test
       - name: Download official GB CSV archive

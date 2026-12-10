@@ -12,7 +12,8 @@ import re
 import tempfile
 import zipfile
 from pathlib import Path
-from pyproj import Transformer, __version__ as pyproj_version, proj_version_str
+from pyproj import datadir, network, __version__ as pyproj_version, proj_version_str
+from pyproj.transformer import TransformerGroup
 
 POSTCODE = re.compile(r"^(?:GIR0AA|[A-PR-UWYZ][A-HK-Y]?\d[A-Z\d]?\d[ABD-HJLNP-UW-Z]{2})$")
 MEMBER = re.compile(r"(?:^|/)data/csv/[a-z]{1,2}\.csv$", re.I)
@@ -20,7 +21,8 @@ QUALITY = {10, 20, 30, 40, 50, 60, 90}
 USABLE = {10, 20, 30}
 COUNTRIES = {"E92000001", "S92000003", "W92000004"}
 SOURCE_URL = "https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect="
-TRANSFORM = Transformer.from_crs("EPSG:27700", "EPSG:4326", always_xy=True)
+GRID = "uk_os_OSTN15_NTv2_OSGBtoETRS.tif"
+GRID_URL = "https://cdn.proj.org/" + GRID
 MAX_EXPANDED = 500 * 1024 * 1024
 
 def packed(value):
@@ -33,11 +35,35 @@ def sha256(path):
             digest.update(block)
     return digest.hexdigest()
 
+def select_transform():
+    # Never allow network grids or a silent lower-accuracy fallback in a build.
+    network.set_network_enabled(False)
+    group = TransformerGroup("EPSG:27700", "EPSG:4326", always_xy=True, allow_ballpark=False)
+    if not group.best_available or not group.transformers:
+        raise ValueError("Best available British National Grid transformation requires OSTN15")
+    transformer = group.transformers[0]
+    if GRID not in transformer.definition or not (0 <= transformer.accuracy <= 2):
+        raise ValueError("Expected OSTN15 transformation with stated accuracy no worse than 2 m")
+    locations = [Path(directory) / GRID for directory in
+                 [*datadir.get_data_dir().split(__import__("os").pathsep), datadir.get_user_data_dir()]]
+    grid = next((path for path in locations if path.is_file()), None)
+    if grid is None:
+        raise ValueError("Cannot establish local OSTN15 grid provenance")
+    return transformer, sha256(grid)
+
+def decode_licence(raw):
+    try:
+        return raw.decode("utf-8-sig")
+    except UnicodeDecodeError:
+        # Some official archives carry Windows-1252 copyright notices.
+        return raw.decode("cp1252")
+
 def build(archive, destination, version, fixture=False):
     if datetime.date.fromisoformat(version).isoformat() != version:
         raise ValueError("Invalid snapshot version")
     if destination.exists():
         raise ValueError("Output directory must be new")
+    transform, grid_hash = select_transform()
     units = collections.defaultdict(dict)
     counts = collections.Counter()
     with zipfile.ZipFile(archive) as z:
@@ -47,7 +73,7 @@ def build(archive, destination, version, fixture=False):
             raise ValueError("Expected Code-Point CSV files and a single licence.txt")
         if sum(x.file_size for x in members) > MAX_EXPANDED:
             raise ValueError("Unexpected expanded archive size")
-        licence = z.read(licences[0]).decode("utf-8-sig", errors="replace")
+        licence = decode_licence(z.read(licences[0]))
         if not licence.strip():
             raise ValueError("Empty source licence")
         for member in sorted(members, key=lambda x: x.filename):
@@ -66,7 +92,7 @@ def build(archive, destination, version, fixture=False):
                     if pqi in USABLE:
                         if not (0 < east <= 700000 and 0 < north <= 1300000):
                             raise ValueError(f"Invalid BNG point in {member.filename}:{line}")
-                        lon, lat = TRANSFORM.transform(east, north, errcheck=True)
+                        lon, lat = transform.transform(east, north, errcheck=True)
                         if not (math.isfinite(lat) and math.isfinite(lon) and 49 <= lat <= 61.5 and -9.5 <= lon <= 2.5):
                             raise ValueError("Transformed location outside GB bounds")
                         point = [round(lat, 6), round(lon, 6)]
@@ -93,7 +119,8 @@ def build(archive, destination, version, fixture=False):
             "totalBytes": sum(sizes) + len(manifest), "largestShardBytes": max(sizes),
             "estimatedGzipBytes": sum(compressed) + len(gzip.compress(manifest, mtime=0)),
             "pyprojVersion": pyproj_version, "projVersion": proj_version_str,
-            "transform": TRANSFORM.description, "transformAccuracyMetres": TRANSFORM.accuracy}
+            "transform": transform.description, "transformDefinition": transform.definition,
+            "transformAccuracyMetres": transform.accuracy, "gridUrl": GRID_URL, "gridSha256": grid_hash}
 
 def self_test():
     with tempfile.TemporaryDirectory() as tmp:
@@ -120,6 +147,9 @@ def self_test():
                 pass
             else:
                 raise AssertionError("Expected rejection: " + name)
+        assert report["transformAccuracyMetres"] <= 2 and report["transformAccuracyMetres"] >= 0
+        assert GRID in report["transformDefinition"] and len(report["gridSha256"]) == 64
+        assert decode_licence(b"Copyright \xa9") == "Copyright ©"
         print("Code-Point build fixture passed")
 
 def main():
