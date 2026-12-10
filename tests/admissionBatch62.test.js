@@ -8,6 +8,7 @@ test("dated flea admission and October card tariff do not leak into unreviewed d
   ["giantLondonFlea|2027-01-03",200],["giantLondonFlea|2027-02-07",200],
   ["hackneyFlea|2027-01-09",0],["hackneyFlea|2027-01-10",0],
   ["hackneyFlea|2027-02-13",0],["hackneyFlea|2027-02-14",0],
+  ["hackneyFlea|2027-04-03",0],["hackneyFlea|2027-04-04",0],
   ["bigSouthLondonFlea|2027-01-16",200],["peckhamSalvageYard|2027-01-17",200],
   ["cardMarketLondon|2027-10-31",1000]
  ]);
@@ -20,5 +21,5 @@ test("dated flea admission and October card tariff do not leak into unreviewed d
   expect(matchAdmission(admission,normaliseAdmissionFilter({maxPence:price,includeUnknown:true})).matches).toBe(true);
   if(price)expect(matchAdmission(admission,normaliseAdmissionFilter({maxPence:price-1,includeUnknown:true})).matches).toBe(false);
  }
- expect(seen.size).toBe(9);
+ expect(seen.size).toBe(11);
 });
