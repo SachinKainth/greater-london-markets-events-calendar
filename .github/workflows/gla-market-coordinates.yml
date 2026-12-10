@@ -17,6 +17,7 @@ jobs:
           persist-credentials: false
       - run: python3 scripts/metadata/gla_market_candidates.py --output "$RUNNER_TEMP/gla-market-candidates.json"
       - uses: actions/upload-artifact@v7
+        if: always()
         with:
           name: gla-market-candidates
           path: ${{ runner.temp }}/gla-market-candidates.json
