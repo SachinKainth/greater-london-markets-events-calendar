@@ -6975,6 +6975,29 @@
           "method": "Camden Markets And Kiosks named location record 'Inverness Street', GeoJSON Point longitude/latitude. Council visitor directory confirms the named market on this street. Market reference point, not every pitch or entrance. Excludes nearby parking records. Data extract SHA-256 23df9da51e2b7abeff5900ffc9bb0d48ac64d3e16cb6a17b524bb81b34c4ede7, Actions run 48561213761 artifact 16413271448. Contains London Borough of Camden data licensed under Open Government Licence v3.0 (dataset metadata UK_OGLV3.0)."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://onlyhere.app/london/markets/inverness-street-market",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Explicit ordinary visitor entry from secondary visitor guide; primary venue/operator source establishes identity, not tariff. Excludes purchases, optional activities, trader fees and separately ticketed events. No schedule or coordinate changes."
     }
   },
   "leatherLaneMarket": {
@@ -7855,6 +7878,29 @@
           "method": "Historic England lists St James's Church on Piccadilly; church's own market page gives its address as 197 Piccadilly. Reference point for named church premises, not individual market pitches or entrance. Textual NGR TQ 29409 80504 converted EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "General market admission",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://roamldn.com/events/markets/",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Explicit ordinary visitor entry from secondary visitor guide; primary venue/operator source establishes identity, not tariff. Excludes purchases, optional activities, trader fees and separately ticketed events. No schedule or coordinate changes."
     }
   },
   "shepherdsBushMarket": {
