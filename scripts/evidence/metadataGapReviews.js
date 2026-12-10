@@ -15,7 +15,9 @@ export function summarizeGapReviews(gaps,reviews){
  const byKey=new Map();
  for(const review of reviews){
   const k=key(review.original);
-  if(byKey.has(k))throw Error("Duplicate original gap review "+k);
+  const prior=byKey.get(k);
+  if(prior&&(!review.supersedes||!prior.reviewRef||key(review.supersedes)!==key(prior.reviewRef)||!sameIds(prior.eventIds,review.eventIds)))throw Error("Duplicate original gap review without matching supersession "+k);
+  if(!prior&&review.supersedes)throw Error("Superseded gap review not found "+k);
   byKey.set(k,review);
  }
  const reviewed=[],unreviewed=[],stale=[];
