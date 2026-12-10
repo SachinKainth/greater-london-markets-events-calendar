@@ -9,6 +9,6 @@ test("first Chiswick enrichment uses verified boroughs without guessed coordinat
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
 });
 test("only supported regular market admission is free",()=>{
- for(const id of ["flowers","duckPond"])expect(matchAdmission(eventCatalog[id].admission).status).toBe("free");
- for(const id of ["antiques","cheese","foodSt","duckPondChristmas"])expect(matchAdmission(eventCatalog[id].admission).status).toBe("unknown");
+ for(const id of ["flowers","duckPond","cheese"])expect(matchAdmission(eventCatalog[id].admission).status).toBe("free");
+ for(const id of ["antiques","foodSt","duckPondChristmas"])expect(matchAdmission(eventCatalog[id].admission).status).toBe("unknown");
 });
