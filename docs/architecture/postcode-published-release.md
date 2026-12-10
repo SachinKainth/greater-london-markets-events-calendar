@@ -1,0 +1,7 @@
+# Published GB postcode snapshot (#31)
+
+The repository owner published release 477335493 at 2026-12-10 22:12:47 UTC. GitHub's release API reports draft=false and immutable=true. The archive SHA-256 and size, archive-report.json SHA-256, and candidate-verification.json SHA-256 match the independently downloaded verification artifact 16399987359 from run 48534038807 exactly. Draft preparation run 48649447242 successfully rebuilt and restored the same candidate. The lock pins both the archive and snapshot digests and separately pins the licence and supporting reports.
+
+The published asset is approved for controlled consumption; **the public postcode feature remains disabled**. The new verification workflow downloads the actual immutable asset, checks the supporting reports and licence, restores using the same consumer used by both host pipelines, verifies the full snapshot and tests root/subpath with a disposable local browser site. This is not a hosted deployment test. If an actual public download or any checksum fails, stop rather than enable the feature.
+
+Next: verify Cloudflare staged preview configuration, host privacy/log retention and asset routing, then test both hosted origins before an explicit activation change. Keep the existing gate off until those checks pass. The first release rollback is disable the gate and redeploy the allowlisted site; retain the immutable snapshot. Future refreshes require a separate reviewed lock and previous known-good selection. No automatic upstream rebuilds or mutable latest asset.
