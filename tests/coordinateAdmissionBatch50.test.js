@@ -15,7 +15,8 @@ test("four expanded FHRS matches use named venue points and keep outdoor candida
   for(const row of rows)expect(matchGeography(row.event,normaliseGeographyFilter({boroughIds:[boroughId],radius:{origin:point,miles:0.25}})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Other venue"}).point).toBeNull();
  }
- for(const id of ["guildhallPancakeRaces","newAddingtonMarket","actonGeneralMarket","artificationXmasMarket","lowerMarshMarket","lfmIslington","foodiesFestival"])expect(resolvedGeography(eventCatalog[id]).point).toBeNull();
+ for(const id of ["newAddingtonMarket","actonGeneralMarket","artificationXmasMarket","lowerMarshMarket","lfmIslington","foodiesFestival"])expect(resolvedGeography(eventCatalog[id]).point).toBeNull();
+ expect(resolvedGeography(eventCatalog.guildhallPancakeRaces).point).toEqual({latitude:51.515611,longitude:-0.092163});
  expect(resolvedGeography(eventCatalog.queensCrescentMarket).point).toEqual({latitude:51.550085,longitude:-0.151332});
  const sale=index.occurrences.filter(o=>o.eventId==="saladDaysSampleSale");
  expect(sale).toHaveLength(2);
