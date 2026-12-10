@@ -174,7 +174,24 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,admission:record.admission}};
     });
     expect(firstsReconciled.size).toBe(4);
-    expect([...firstsCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const judysEvidence=json("docs/research/evidence/metadata/2026-12-10-admission-55.json");
+    const judysByKey=new Map(judysEvidence.admissionRecords.map(r=>[r.date+"|"+r.eventId,r]));
+    expect(judysEvidence.admissionRecords).toHaveLength(4);
+    expect([...judysByKey.keys()].sort()).toEqual(["2027-01-17|judysEastLondon","2027-01-29|judysHydePark","2027-02-13|judysBlackheath","2027-02-21|judysChelsea"]);
+    const judysReconciled=new Set();
+    const judysCorrected=firstsCorrected.map(e=>{
+      const key=e.date+"|"+e.eventId;
+      const record=judysByKey.get(key);
+      if(!record)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(e.overrides.link);
+      expect(record.admission.evidence.reviewedOn).toBe(judysEvidence.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      judysReconciled.add(key);
+      return {...e,overrides:{...e.overrides,admission:record.admission}};
+    });
+    expect(judysReconciled.size).toBe(4);
+    expect([...judysCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
