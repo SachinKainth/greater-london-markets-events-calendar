@@ -8,6 +8,8 @@ on:
       - 'scripts/metadata/test_postcode_candidate.py'
       - 'scripts/metadata/package_postcode_snapshot.py'
       - 'scripts/metadata/test_postcode_archive.py'
+      - 'scripts/metadata/consume_postcode_release.py'
+      - 'scripts/metadata/test_postcode_release_consumer.py'
       - 'scripts/metadata/assemble_postcode_preview.py'
       - 'scripts/metadata/postcode-preview-smoke.mjs'
       - '.github/workflows/postcode-candidate-lock.yml'
@@ -35,6 +37,8 @@ jobs:
         run: python scripts/metadata/test_postcode_candidate.py
       - name: Verify offline archive security and restore fixtures
         run: python scripts/metadata/test_postcode_archive.py
+      - name: Test shared host release consumer offline
+        run: python scripts/metadata/test_postcode_release_consumer.py
       - name: Obtain candidate archive (fail closed if upstream has changed)
         run: |
           curl --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 180 --max-filesize 150000000 --output "$RUNNER_TEMP/codepoint.zip" 'https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect='
