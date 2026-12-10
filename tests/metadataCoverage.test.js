@@ -31,3 +31,21 @@ test("real audit reconciles each field and variable venue series",()=>{
  }
  expect(report.missing.filter(x=>["localMakers","affordableArtFair"].includes(x.eventId)&&x.missing.includes("borough"))).toEqual([]);
 });
+
+test("borough reporting preserves raw catalogue totals and recognises fully resolved variable venue series",()=>{
+ const report=summarizeMetadata(eventCatalog,calendarData);
+ expect(report.boroughResolution.direct).toBe(report.catalogue.borough);
+ expect(report.boroughResolution.occurrenceOnly).toEqual(expect.arrayContaining(["localMakers","affordableArtFair"]));
+ expect(report.boroughResolution.covered).toBe(report.catalogue.borough+report.boroughResolution.occurrenceOnly.length);
+ expect(report.boroughResolution.covered+report.boroughResolution.unresolved.length).toBe(report.catalogue.total);
+ expect(report.missing.filter(x=>x.eventId==="southHarrowIndoorMarket"&&x.missing.includes("borough"))).toEqual([]);
+});
+test("borough resolution does not count an absent or partly unresolved series as fully covered",()=>{
+ const catalogue={localMakers:{},affordableArtFair:{},artistsAtHome:{}};
+ const calendar={year:2027,monthlyEvents:[],weeklyEvents:[],individualEvents:[
+  {date:"2027-01-01",eventId:"localMakers",overrides:{location:"Fixture",geography:{location:"Fixture",borough}}},
+  {date:"2027-01-02",eventId:"localMakers",overrides:{location:"Moved"}},
+  {date:"2027-01-03",eventId:"artistsAtHome",overrides:{location:"Fixture",geography:{location:"Fixture",borough}}}
+ ]};
+ expect(summarizeMetadata(catalogue,calendar).boroughResolution).toEqual({total:3,direct:0,occurrenceOnly:["artistsAtHome"],covered:1,unresolved:["affordableArtFair","localMakers"]});
+});

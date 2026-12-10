@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Borough completion: annual venue override and explicit outstanding organiser-list dependencies",
+  "records": [],
+  "normalRuleGeographyRecords": [
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "geography": {
+        "location": "Northolt Road, South Harrow, London (check entrance postcode)",
+        "borough": {
+          "id": "E09000015",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+            "reviewedOn": "2026-12-09",
+            "method": "Previously reviewed Harrow Council accessibility guide identifies South Harrow Market on Northolt Road. VisitLondon identifies the same market; annual override retains entrance postcode caution. Borough verified independently of entrance postcode; no coordinates inherited."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"
+      ],
+      "notes": "Existing 9 December accessibility evidence reused, not independently reread on 10 December (direct retrieval blocked). VisitLondon corroborates Northolt Road market. Preserve original location and postcode caution; do not relax geography resolver."
+    }
+  ],
+  "fullyResolvedVariableVenueSeries": [
+    {
+      "eventId": "localMakers",
+      "occurrences": 11,
+      "boroughIds": [
+        "E09000012",
+        "E09000028",
+        "E09000026"
+      ]
+    },
+    {
+      "eventId": "affordableArtFair",
+      "occurrences": 15,
+      "boroughIds": [
+        "E09000007",
+        "E09000032"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "artistsAtHome",
+      "url": "https://www.artistsathome.co.uk/p/124/the-event",
+      "reason": "2027 dates and broad West London neighbourhoods confirmed; printed guide due late May/early June. Current artist pages are available year-round, not established as final 2027 studio roster."
+    },
+    {
+      "eventId": "dulwichFestivalOpenHouse",
+      "url": "https://dulwichfestival.co.uk/artists-open-house/",
+      "reason": "Search identifies 2027 page; direct retrieval blocked by challenge. No verified complete 2027 studio roster retrieved."
+    },
+    {
+      "eventId": "londonGalleryWeekend",
+      "url": "https://londongalleryweekend.art/about/",
+      "reason": "2027 dates confirmed and gallery participation enquiries still invited. Current gallery and exhibition pages include 2026 content; no complete 2027 roster established."
+    },
+    {
+      "eventId": "londonOpenGardens",
+      "url": "https://londongardenstrust.org/events/london-open-gardens/",
+      "reason": "Organiser explicitly says full list announced early 2027; 12 boroughs advertised but names not yet established. Royal College of Physicians confirms Saturday 5 June participation at https://garden.rcp.ac.uk/contents-page/special-events-for-2027/; not evidence of complete footprint."
+    }
+  ]
+}
