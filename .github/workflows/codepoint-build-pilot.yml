@@ -7,6 +7,7 @@ on:
       - 'scripts/metadata/stage_postcodes.py'
       - 'scripts/metadata/verify_postcode_snapshot.py'
       - 'scripts/metadata/isolate_postcode_snapshot.py'
+      - 'scripts/metadata/assemble_postcode_preview.py'
       - '.github/workflows/codepoint-build-pilot.yml'
 permissions:
   contents: read
@@ -49,6 +50,14 @@ jobs:
           if python scripts/metadata/isolate_postcode_snapshot.py --source "$RUNNER_TEMP/staged-postcodes" --root "$RUNNER_TEMP/postcode-assets" --expected-sha256 "$digest"; then
             echo "Unexpectedly accepted overwrite"; exit 1
           fi
+      - name: Assemble combined site dry-run
+        run: |
+          digest="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["provenanceSha256"])' "$RUNNER_TEMP/postcode-snapshot-identity.json")"
+          python scripts/metadata/assemble_postcode_preview.py --repo "$GITHUB_WORKSPACE" --snapshot "$RUNNER_TEMP/staged-postcodes" --expected-sha256 "$digest" --destination "$RUNNER_TEMP/site-preview" --report "$RUNNER_TEMP/postcode-site-preview-report.json"
+          test -f "$RUNNER_TEMP/site-preview/index.html"
+          test -f "$RUNNER_TEMP/site-preview/data/postcodes/snapshots/$digest/manifest.json"
+          test ! -e "$RUNNER_TEMP/site-preview/.git"
+          test ! -e "$RUNNER_TEMP/site-preview/docs"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -64,5 +73,6 @@ jobs:
             ${{ runner.temp }}/staged-postcodes/provenance.json
             ${{ runner.temp }}/staged-postcodes/licence.txt
             ${{ runner.temp }}/postcode-snapshot-identity.json
+            ${{ runner.temp }}/postcode-site-preview-report.json
           if-no-files-found: error
           retention-days: 14
