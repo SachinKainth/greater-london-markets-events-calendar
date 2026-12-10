@@ -8,6 +8,8 @@ on:
       - 'scripts/metadata/test_postcode_candidate.py'
       - 'scripts/metadata/package_postcode_snapshot.py'
       - 'scripts/metadata/test_postcode_archive.py'
+      - 'scripts/metadata/assemble_postcode_preview.py'
+      - 'scripts/metadata/postcode-preview-smoke.mjs'
       - '.github/workflows/postcode-candidate-lock.yml'
 permissions:
   contents: read
@@ -59,6 +61,22 @@ jobs:
             echo "Unexpectedly accepted wrong archive digest"; exit 1
           fi
           test ! -e "$RUNNER_TEMP/rejected"
+      - name: Assemble site using restored archive only
+        run: |
+          digest="$(python -c 'import json; print(json.load(open("docs/architecture/postcode-candidate-lock.json"))["provenanceSha256"])')"
+          python scripts/metadata/assemble_postcode_preview.py --repo "$GITHUB_WORKSPACE" --snapshot "$RUNNER_TEMP/restored" --expected-sha256 "$digest" --destination "$RUNNER_TEMP/restored-preview" --report "$RUNNER_TEMP/restored-preview-report.json"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated Chromium tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/postcode-browser-tools" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/postcode-browser-tools" --no-audit --no-fund playwright@1.65.2
+          "$RUNNER_TEMP/postcode-browser-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Browser checks against restored candidate archive
+        run: |
+          digest="$(python -c 'import json; print(json.load(open("docs/architecture/postcode-candidate-lock.json"))["provenanceSha256"])')"
+          node scripts/metadata/postcode-preview-smoke.mjs "$RUNNER_TEMP/restored-preview" "$digest" "$RUNNER_TEMP/restored-browser-report.json"
       - uses: actions/upload-artifact@v7
         with:
           name: candidate-verification
@@ -66,5 +84,7 @@ jobs:
             ${{ runner.temp }}/candidate-verification.json
             ${{ runner.temp }}/archive-report.json
             ${{ runner.temp }}/restored-verification.json
+            ${{ runner.temp }}/restored-preview-report.json
+            ${{ runner.temp }}/restored-browser-report.json
           if-no-files-found: error
           retention-days: 14
