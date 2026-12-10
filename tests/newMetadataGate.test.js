@@ -18,3 +18,16 @@ test("new metadata requires exact field, identity, venue scope and source refere
  expect(checkNewCatalogueMetadata(after,after,index([])).failures).toEqual([]);
  expect(checkNewCatalogueMetadata({}, {fixture:{...event,admission:{...admission,evidence:{verification:"verified"}}}},ledger).failures).toEqual([{eventId:"fixture",field:"admission",reason:"missing-source-url-or-review-date"}]);
 });
+
+test("multi-borough claims require the complete recorded list and provenance for each verified authority",()=>{
+ const boroughs=[{id:"E09000001",verification:"verified",source},{id:"E09000002",verification:"verified",source:{...source,url:"https://example.invalid/second"}}];
+ const geography={location:"Fixture",boroughs};
+ const after={fixture:{location:"Fixture",geography}};
+ const ledger=index([{eventId:"fixture",geography}]);
+ expect(checkNewCatalogueMetadata({},after,ledger).checked).toHaveLength(1);
+ expect(checkNewCatalogueMetadata({},after,index([{eventId:"fixture",geography:{...geography,boroughs:[boroughs[0]]}}])).failures).toHaveLength(1);
+ expect(checkNewCatalogueMetadata({},after,index([{eventId:"fixture",date:"2027-01-01",geography}])).failures).toHaveLength(1);
+ const invalid={...geography,boroughs:[boroughs[0],{...boroughs[1],source:{url:"https://example.invalid/second"}}]};
+ expect(checkNewCatalogueMetadata({}, {fixture:{location:"Fixture",geography:invalid}},index([{eventId:"fixture",geography:invalid}])).failures).toEqual([{eventId:"fixture",field:"boroughs",reason:"missing-source-url-or-review-date"}]);
+ expect(checkNewCatalogueMetadata(after,after,[]).failures).toEqual([]);
+});
