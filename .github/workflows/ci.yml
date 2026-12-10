@@ -49,6 +49,9 @@ jobs:
       - name: Test Pages artifact readiness
         run: bash scripts/ci/test-wait-for-pages-artifact.sh
 
+      - name: Test draft-only immutability permission handling
+        run: bash scripts/ci/test-postcode-draft-immutability.sh
+
       - name: Generate published 2027 claim audit
         run: |
           mkdir -p evidence-audit
