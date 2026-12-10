@@ -20,6 +20,12 @@ TARGETS = {
         "964217": "Hampstead Community Centre",
         "1858013": "Hampstead Community Centre",
     },
+    "E09000019": {
+        "1456328": "Nags Head Covered Market",
+        "1788548": "Nags Head Covered Market",
+        "1439877": "Nags Head Covered Market",
+        "1745251": "Nags Head Covered Market",
+    },
     "E09000033": {"412360": "Alfies Antique Market"},
     "E09000002": {"1700568": "Barking Learning Centre", "1407649": "Barking Learning Centre"},
     "E09000028": {
@@ -28,6 +34,8 @@ TARGETS = {
         "1796394": "Rye Lane Indoor Market",
         "1874313": "Rye Lane Indoor Market",
         "1759855": "Rye Lane Indoor Market",
+        "1856512": "The Blue Market",
+        "1857596": "The Blue Market",
     },
 }
 
