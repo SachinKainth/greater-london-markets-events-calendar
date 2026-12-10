@@ -1,5 +1,5 @@
 /** @jest-environment node */
-import {indexMetadataBatches,readMetadataHistory,metadataEventHistory,metadataSourceHistory,metadataHistorySummary,attachMetadataHistory} from "../scripts/evidence/metadataHistory.js";
+import {indexMetadataBatches,readMetadataHistory,metadataEventHistory,metadataSourceHistory,metadataHistorySummary,metadataDocumentationAudit,attachMetadataHistory} from "../scripts/evidence/metadataHistory.js";
 test("indexes exact references, original record, event identity and deferrals without claiming verification",()=>{
  const source="https://example.invalid/venue?a=1";
  const record={eventId:"fixture",geography:{coordinates:{source:{url:source,reviewedOn:"2026-12-08"}}},corroboratingUrls:["https://example.invalid/secondary"]};
@@ -26,4 +26,20 @@ test("real metadata ledgers remain discoverable by event and source including re
  expect(rows.some(e=>e.section==="candidates")).toBe(true);
  const url="https://ratings.food.gov.uk/business/1913684";
  expect(metadataSourceHistory(index,url).some(e=>e.eventIds.includes("southHarrowIndoorMarket"))).toBe(true);
+});
+
+test("audit differentiates explicit consultation records from dated and bare references",()=>{
+ const url="https://example.invalid/guide";
+ const record={eventId:"fixture",source:{url,reviewedOn:"2026-12-10"},observations:[
+  {url,consultedOn:"2026-12-10",field:"admission",sourceRole:"secondary",outcome:"page-inaccessible-via-retrieval-tool",observedValue:null},
+  {url:"https://example.invalid/other",consultedOn:"2026-12-10",field:"coordinates",outcome:"retrieved-page-text"}
+ ],corroboratingUrls:["https://example.invalid/bare"]};
+ const audit=metadataDocumentationAudit(indexMetadataBatches([{path:"fixture.json",data:{reviewedOn:"2026-12-10",records:[record],deferred:[{eventId:"other",reason:"unknown"}]}}]));
+ expect(audit.explicitConsultationRecords).toBe(1);
+ expect(audit.datedReferences).toBe(2);
+ expect(audit.undatedOrUnclassifiedReferences).toBe(1);
+ expect(audit.queuedEntries).toBe(2);
+ expect(audit.bySection).toEqual({records:1,deferred:1});
+ expect(audit.queue[1].missingSourceReference).toBe(true);
+ expect(audit.queue[0].references.find(r=>r.level==="explicit-consultation-record").outcome).toBe("page-inaccessible-via-retrieval-tool");
 });

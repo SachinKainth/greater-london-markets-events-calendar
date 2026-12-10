@@ -47,12 +47,55 @@ export function metadataSourceHistory(entries,source){
  const exact=source.startsWith("source:")?source.slice(7):source;
  return entries.filter(e=>e.sourceReferences.some(r=>r.url===exact));
 }
+// Classify source references by recorded documentation, never by assumed retrieval.
+function referenceDocumentation(record){
+ const result=[];
+ function visit(v,pointer=""){
+  if(Array.isArray(v)){v.forEach((x,i)=>visit(x,pointer+"/"+i));return;}
+  if(!object(v))return;
+  if(url(v.url)){
+   const date=v.consultedOn??v.reviewedOn??null;
+   const hasDate=typeof date==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(date);
+   const hasOutcome=typeof v.outcome==="string"&&v.outcome.trim().length>0;
+   const hasRole=typeof v.sourceRole==="string"&&v.sourceRole.trim().length>0;
+   const hasField=typeof v.field==="string"&&v.field.trim().length>0;
+   const hasObservation=v.observedValue!==undefined||v.rawRecord!==undefined||typeof v.observation==="string";
+   result.push({pointer:pointer+"/url",url:v.url,date,outcome:v.outcome??null,
+    level:hasDate&&hasOutcome&&hasRole&&hasField&&hasObservation?"explicit-consultation-record":hasDate?"dated-reference":"undated-reference"});
+  }
+  for(const [k,x] of Object.entries(v))visit(x,pointer+"/"+escapePointer(k));
+ }
+ visit(record);
+ return result;
+}
+export function metadataDocumentationAudit(entries){
+ const counts={explicitConsultationRecords:0,datedReferences:0,undatedOrUnclassifiedReferences:0};
+ const queue=[];
+ for(const entry of entries){
+  const details=new Map(referenceDocumentation(entry.record).map(r=>[r.pointer,r]));
+  for(const ref of entry.sourceReferences){
+   const detail=details.get(ref.pointer);
+   if(detail?.level==="explicit-consultation-record")counts.explicitConsultationRecords++;
+   else if(detail?.level==="dated-reference")counts.datedReferences++;
+   else counts.undatedOrUnclassifiedReferences++;
+  }
+  if(entry.eventIds.length&&(!entry.sourceReferences.length||entry.sourceReferences.some(r=>details.get(r.pointer)?.level!=="explicit-consultation-record"))){
+   queue.push({path:entry.path,pointer:entry.pointer,eventIds:entry.eventIds,section:entry.section,
+    missingSourceReference:entry.sourceReferences.length===0,
+    references:entry.sourceReferences.map(r=>details.get(r.pointer)??{...r,level:"unclassified-reference"})});
+  }
+ }
+ const bySection={};
+ for(const row of queue)bySection[row.section]=(bySection[row.section]??0)+1;
+ return {...counts,queuedEntries:queue.length,bySection,queue,
+  note:"A documentation queue, not a count of missing consultations. Corroborating links, licence references and dataset URLs may legitimately remain references; verify or disposition each without inventing past retrievals."};
+}
 export function metadataHistorySummary(entries){
  const gaps=entries.filter(e=>e.eventIds.length&&(!e.sourceReferences.length||!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")))
  .map(e=>({path:e.path,pointer:e.pointer,eventIds:e.eventIds,section:e.section,missingSourceReference:!e.sourceReferences.length,missingBatchDate:!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")}));
  return {files:unique(entries.map(e=>e.path)).length,entries:entries.length,eventIds:unique(entries.flatMap(e=>e.eventIds)).length,
  uniqueExactUrls:unique(entries.flatMap(e=>e.sourceReferences.map(r=>r.url))).length,sourceReferences:entries.reduce((n,e)=>n+e.sourceReferences.length,0),
- gaps,note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
+ gaps,documentation:metadataDocumentationAudit(entries),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
 }
 export function attachMetadataHistory(historical,entries,{eventKey,source}){
  const metadataEvidence=source!==undefined?metadataSourceHistory(entries,source):metadataEventHistory(entries,[eventKey,historical?.production?.id,...(historical?.candidate?.productionIds??[])].filter(Boolean));
