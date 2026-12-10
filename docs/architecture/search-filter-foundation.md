@@ -89,3 +89,22 @@ PRs #490, #492 and #494 merged. Pilot run 48524348750 succeeded, including brows
 ## Phase 8g — pinned rebuild contract (10 December 2026)
 
 Pinned mode takes the original archive, recorded ingestion date, expected source SHA-256 and expected OSTN15 grid SHA-256 as an all-or-none set. Mismatches fail before output. The pilot rebuilds from the exact same input archive and grid, stages in a separate directory, and requires the original provenance digest and identical identity report. This tests repeatability within one pinned build environment; it does not establish reproducibility across independent hosts or supply-chain integrity. Store or acquire the immutable original archive and grid under approved terms, record an independently reviewed expected snapshot digest, and verify before either host consumes it. No mutable latest download should be used to reconstruct an approved deployment. Hosting deployment, rollback, privacy review, attribution and GB-only scope approval remain open.
+
+## Phase 8h — independent candidate, archive and restore (10 December 2026)
+
+The candidate lock in docs/architecture/postcode-candidate-lock.json is explicitly candidate-only. PRs #498, #500, #502, #504 and #506 merged after green CI. The independently pinned candidate workflow (run 48534038807) verified the original source/grid, complete staged identity, deterministic archive round-trip, security rejection fixtures and browser smoke tests against an assembled site restored from the archive. Snapshot identity remains sha256:11d19f773545f20128b62648ca200b9e860ea070f7c7275882ae2572ee1b296c. No archive was uploaded to a permanent release store; the temporary CI archive is not a distributable production release. The browser tests exercise local root and subpath hosting, not actual Pages or Workers deployment. The public lookup gate remains off.
+
+### Release acceptance checklist
+
+- [x] Pinned input archive and grid digests, deterministic generation and independently recorded candidate identity.
+- [x] Verified portable archive, restoration, and negative security fixtures.
+- [x] Restored archive assembled into a bounded static site; Chromium tests at root and project subpath.
+- [ ] Product approval of GB-only first release (or licensed NI data and corresponding tests). Current #31 acceptance calls for UK postcodes; do not silently treat GB as UK.
+- [ ] Review exact redistribution/attribution terms, including retained source licence and visible attribution in the eventual UI.
+- [ ] Select permanent immutable storage for the candidate archive and a separately reviewed archive checksum; test retrieval by both hosting pipelines without rebuilding from a mutable upstream URL.
+- [ ] Define release selection and rollback; keep previous known-good snapshot available; no implicit upgrade on normal calendar changes.
+- [ ] Validate staged output as the only public asset root on both providers, including actual host routing, caching, MIME types and size limits. Test isolated previews without changing production.
+- [ ] Confirm hosting/CDN log access, retention and outward-code/IP exposure; publish accurate privacy explanation before enabling public submission. No claims of anonymity or no provider logging.
+- [ ] Verify actual UI with supported, invalid, missing, null-coordinate and unsupported postcodes; preserve combined filters and accessibility; public gate changes require separate review.
+
+This checklist does not approve distribution, select a paid storage provider or change a public feature. Avoid repeated local integrity work unless a concrete defect is found; prioritise these release gates and event metadata coverage.
