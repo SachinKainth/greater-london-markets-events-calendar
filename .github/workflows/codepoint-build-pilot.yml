@@ -8,6 +8,7 @@ on:
       - 'scripts/metadata/verify_postcode_snapshot.py'
       - 'scripts/metadata/isolate_postcode_snapshot.py'
       - 'scripts/metadata/assemble_postcode_preview.py'
+      - 'scripts/metadata/postcode-preview-smoke.mjs'
       - '.github/workflows/codepoint-build-pilot.yml'
 permissions:
   contents: read
@@ -58,6 +59,18 @@ jobs:
           test -f "$RUNNER_TEMP/site-preview/data/postcodes/snapshots/$digest/manifest.json"
           test ! -e "$RUNNER_TEMP/site-preview/.git"
           test ! -e "$RUNNER_TEMP/site-preview/docs"
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated Chromium tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/postcode-browser-tools" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/postcode-browser-tools" --no-audit --no-fund playwright@1.65.2
+          "$RUNNER_TEMP/postcode-browser-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Verify assembled site and real snapshot in Chromium
+        run: |
+          digest="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["provenanceSha256"])' "$RUNNER_TEMP/postcode-snapshot-identity.json")"
+          node scripts/metadata/postcode-preview-smoke.mjs "$RUNNER_TEMP/site-preview" "$digest" "$RUNNER_TEMP/postcode-browser-smoke-report.json"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -74,5 +87,6 @@ jobs:
             ${{ runner.temp }}/staged-postcodes/licence.txt
             ${{ runner.temp }}/postcode-snapshot-identity.json
             ${{ runner.temp }}/postcode-site-preview-report.json
+            ${{ runner.temp }}/postcode-browser-smoke-report.json
           if-no-files-found: error
           retention-days: 14
