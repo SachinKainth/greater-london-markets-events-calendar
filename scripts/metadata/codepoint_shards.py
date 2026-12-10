@@ -58,12 +58,17 @@ def decode_licence(raw):
         # Some official archives carry Windows-1252 copyright notices.
         return raw.decode("cp1252")
 
-def build(archive, destination, version, fixture=False):
+def build(archive, destination, version, fixture=False, expected_source=None, expected_grid=None):
     if datetime.date.fromisoformat(version).isoformat() != version:
         raise ValueError("Invalid snapshot version")
     if destination.exists():
         raise ValueError("Output directory must be new")
+    source_hash = sha256(archive)
+    if expected_source is not None and source_hash != expected_source:
+        raise ValueError("Source archive digest does not match pinned input")
     transform, grid_hash = select_transform()
+    if expected_grid is not None and grid_hash != expected_grid:
+        raise ValueError("Transformation grid digest does not match pinned input")
     units = collections.defaultdict(dict)
     counts = collections.Counter()
     with zipfile.ZipFile(archive) as z:
@@ -112,7 +117,7 @@ def build(archive, destination, version, fixture=False):
     manifest = packed({"schemaVersion": 1, "release": version, "outwardCodes": sorted(units)})
     (destination / "manifest.json").write_bytes(manifest)
     return {"schemaVersion": 1, "scope": "synthetic" if fixture else "GB build-only pilot",
-            "snapshotIngestedOn": version, "sourceUrl": SOURCE_URL, "sourceSha256": sha256(archive),
+            "snapshotIngestedOn": version, "sourceUrl": SOURCE_URL, "sourceSha256": source_hash,
             "sourceLicenceText": licence, "csvFiles": len(members), "postcodeUnits": total,
             "qualityCounts": dict(sorted(counts.items())), "usableUnits": sum(counts[q] for q in USABLE),
             "nullUnits": sum(counts[q] for q in QUALITY - USABLE), "shards": len(sizes),
@@ -134,6 +139,17 @@ def self_test():
                 z.writestr("Doc/licence.txt", "Synthetic test only")
         write(row + null)
         report = build(archive, root / "out", "2026-12-10", fixture=True)
+        repeated = build(archive, root / "repeat", "2026-12-10", fixture=True,
+                         expected_source=report["sourceSha256"], expected_grid=report["gridSha256"])
+        assert repeated == report
+        assert (root / "repeat/2026-12-10/SO16.json").read_bytes() == (root / "out/2026-12-10/SO16.json").read_bytes()
+        for key in ("expected_source", "expected_grid"):
+            try:
+                build(archive, root / ("bad-" + key), "2026-12-10", fixture=True, **{key:"0"*64})
+            except ValueError:
+                assert not (root / ("bad-" + key)).exists()
+            else:
+                raise AssertionError("Expected pinned digest rejection")
         shard = json.loads((root / "out/2026-12-10/SO16.json").read_text())
         lat, lon = shard["units"]["0AS"]
         assert 50.9 < lat < 51.0 and -1.5 < lon < -1.4
@@ -158,13 +174,22 @@ def main():
     parser.add_argument("--archive", type=Path)
     parser.add_argument("--output", type=Path)
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--ingested-on")
+    parser.add_argument("--expected-source-sha256")
+    parser.add_argument("--expected-grid-sha256")
     args = parser.parse_args()
+    pins = (args.ingested_on, args.expected_source_sha256, args.expected_grid_sha256)
+    if any(pins) and (not all(pins) or not args.archive):
+        parser.error("Pinned mode requires archive, ingestion date and both digests")
+    if all(pins) and any(not re.fullmatch(r"[0-9a-f]{64}", value) for value in pins[1:]):
+        parser.error("Expected lowercase SHA-256 digests")
     if args.self_test:
         self_test()
     if args.archive:
         if not args.output or not args.report:
             parser.error("--archive requires --output and --report")
-        result = build(args.archive, args.output, datetime.datetime.now(datetime.timezone.utc).date().isoformat())
+        result = build(args.archive, args.output, args.ingested_on or datetime.datetime.now(datetime.timezone.utc).date().isoformat(),
+                       expected_source=args.expected_source_sha256, expected_grid=args.expected_grid_sha256)
         args.report.write_bytes(packed(result))
         print(json.dumps({k:v for k,v in result.items() if k != "sourceLicenceText"}))
     elif not args.self_test:
