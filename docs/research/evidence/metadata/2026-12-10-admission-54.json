@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 54 admission review",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "londonBookshopCrawlSwap",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Pay what you can, minimum £1",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 100
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.bookshopcrawl.co.uk/lbsc",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Organiser's dated 2027 programme advertises the 13 February Feminist Library Book Swap as pay what you can from £1. Minimum payment is mandatory, not free entry. Separate booking fees not established; bring books to exchange."
+      },
+      "bookingUrl": "https://ko-fi.com/s/e28da45323",
+      "applicableDate": "2027-02-13"
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "loanhoodBarkingClothesSwap",
+      "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526",
+      "reason": "Dated listing inaccessible; third-party listing confirms a free workshop, not general swap entry."
+    },
+    {
+      "eventId": "spitalfieldsArtsMarket",
+      "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+      "reason": "Secondary listing says free entry for a December instance; no authoritative confirmation established for 2027."
+    },
+    {
+      "eventId": "newGamePlus",
+      "url": "https://festival.games.london/new-game-plus",
+      "reason": "2027 organiser listing exists; current ticket portal contains earlier programme dates; 2027 admission not established."
+    }
+  ]
+}
