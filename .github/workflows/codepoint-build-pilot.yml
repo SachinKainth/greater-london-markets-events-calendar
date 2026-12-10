@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'scripts/metadata/codepoint_shards.py'
+      - 'scripts/metadata/stage_postcodes.py'
       - '.github/workflows/codepoint-build-pilot.yml'
 permissions:
   contents: read
@@ -29,6 +30,10 @@ jobs:
           curl --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 180 --max-filesize 150000000 --output "$RUNNER_TEMP/codepoint.zip" 'https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect='
       - name: Measure actual shard build (no deployment)
         run: python scripts/metadata/codepoint_shards.py --archive "$RUNNER_TEMP/codepoint.zip" --output "$RUNNER_TEMP/postcode-shards" --report "$RUNNER_TEMP/codepoint-build-report.json"
+      - name: Validate staging fixture and complete real bundle
+        run: |
+          python scripts/metadata/stage_postcodes.py --self-test
+          python scripts/metadata/stage_postcodes.py --source "$RUNNER_TEMP/postcode-shards" --report "$RUNNER_TEMP/codepoint-build-report.json" --destination "$RUNNER_TEMP/staged-postcodes"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -36,3 +41,12 @@ jobs:
           path: ${{ runner.temp }}/codepoint-build-report.json
           if-no-files-found: warn
           retention-days: 7
+      - uses: actions/upload-artifact@v7
+        if: success()
+        with:
+          name: codepoint-staging-provenance
+          path: |
+            ${{ runner.temp }}/staged-postcodes/provenance.json
+            ${{ runner.temp }}/staged-postcodes/licence.txt
+          if-no-files-found: error
+          retention-days: 14
