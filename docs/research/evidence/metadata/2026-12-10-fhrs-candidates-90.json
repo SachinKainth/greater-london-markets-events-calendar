@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Review-only official FHRS premises candidate retrieval for three recurring market venues",
+  "records": [],
+  "candidates": [
+    {
+      "eventId": "camdenMarket",
+      "boroughId": "E09000007",
+      "venue": "Camden Lock Place, London NW1 8AF",
+      "fhrsIds": [
+        "1768428",
+        "1989689",
+        "1989690",
+        "1556625"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1768428",
+        "https://ratings.food.gov.uk/business/1989689",
+        "https://ratings.food.gov.uk/business/1989690",
+        "https://ratings.food.gov.uk/business/1556625",
+        "https://camdenmarket.com/faqs/how-do-i-get-to-camden-market",
+        "https://camdenmarket.com/journal/official-camden-market-tours-market-news"
+      ],
+      "limitation": "Compare Market Hall, West Yard and named Camden Lock premises; do not conflate Stables or Hawley Wharf."
+    },
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "boroughId": "E09000015",
+      "venue": "Northolt Road, South Harrow HA2 0EU",
+      "fhrsIds": [
+        "1913684",
+        "1279006",
+        "1717838",
+        "1958181"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1913684",
+        "https://ratings.food.gov.uk/business/1279006",
+        "https://ratings.food.gov.uk/business/1717838",
+        "https://ratings.food.gov.uk/business/1958181",
+        "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+        "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"
+      ],
+      "limitation": "Compare named units at same market; no inference from postcode alone."
+    },
+    {
+      "eventId": "shepherdsBushMarket",
+      "boroughId": "E09000013",
+      "venue": "Uxbridge Road and Goldhawk Road entrances, London W12 8DF",
+      "fhrsIds": [
+        "346164",
+        "1276166",
+        "345777"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/346164",
+        "https://ratings.food.gov.uk/business/1276166",
+        "https://ratings.food.gov.uk/business/345777",
+        "https://shepherdsbushmarket.org/visiting/"
+      ],
+      "limitation": "Linear market with multiple entrances. Compare actual premises points and extent before selecting a site reference; no claim of exact entrance."
+    }
+  ],
+  "decision": "Public FHRS records explicitly name the market addresses. Retrieve licensed bulk coordinates using scoped existing workflow with bounded retries. No coordinates yet promoted, no schedules changed. Full manual lookup remains available."
+}
