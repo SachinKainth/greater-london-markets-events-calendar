@@ -1,0 +1,32 @@
+name: Postcode release preflight
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - '.github/workflows/postcode-release-preflight.yml'
+      - 'scripts/metadata/postcode_release_preflight.py'
+      - 'scripts/metadata/test_postcode_release_preflight.py'
+      - 'docs/architecture/postcode-candidate-lock.json'
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Test read-only preflight
+        run: python3 scripts/metadata/test_postcode_release_preflight.py
+      - name: Inspect repository release readiness (no mutations)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/metadata/postcode_release_preflight.py --lock docs/architecture/postcode-candidate-lock.json --output "$RUNNER_TEMP/postcode-release-preflight.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: postcode-release-preflight
+          path: ${{ runner.temp }}/postcode-release-preflight.json
+          if-no-files-found: error
+          retention-days: 14
