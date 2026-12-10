@@ -262,7 +262,102 @@
       "eventId": "judysEastLondon",
       "overrides": {
         "time": "11:00–15:30 (early entry; general entry from 12:00)",
-        "link": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891"
+        "link": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 11:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 12:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 300
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Afternoon online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 14:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Early on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 11:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 12:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 14:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Children",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://judysvintagefair.com/markets/judys-east-london-2027-01-17-0ea68891",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Online face values exclude Eventbrite fees; door prices as advertised. Children free; age threshold not stated."
+        }
       }
     },
     {
@@ -672,7 +767,55 @@
       "overrides": {
         "time": "18:00–21:30 (early entry; general entry from 19:00)",
         "link": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
-        "name": "Judy's Hyde Park Twilight Market"
+        "name": "Judy's Hyde Park Twilight Market",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 18:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 19:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 19:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 700
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://judysvintagefair.com/markets/judys-twilight-at-hyde-park-2027-01-29-27e58487",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Twilight session only. Eventbrite fees apply online; do not transfer to daytime markets."
+        }
       }
     },
     {
@@ -1037,7 +1180,102 @@
       "eventId": "judysBlackheath",
       "overrides": {
         "time": "11:00–15:30 (early entry; general entry from 12:00)",
-        "link": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0"
+        "link": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "11:00 or 11:30",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "12:00 or 12:30",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 12:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 13:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 14:30",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Late entry on door",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 15:00 only",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            },
+            {
+              "label": "Under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://judysvintagefair.com/markets/judys-at-blackheath-2027-02-13-cf2127b0",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Free general entry only in the last 30 minutes, not throughout the day. Online fees apply; amount unknown."
+        }
       }
     },
     {
@@ -1271,7 +1509,66 @@
       "eventId": "judysChelsea",
       "overrides": {
         "time": "11:00–16:00 (early entry; general entry from 12:00)",
-        "link": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db"
+        "link": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 11:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 11:30",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 900
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 12:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 800
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://judysvintagefair.com/markets/judys-at-chelsea-town-hall-2027-02-21-743193db",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Online face values; booking fees and door prices not confirmed. Under-16s free."
+        }
       }
     },
     {
