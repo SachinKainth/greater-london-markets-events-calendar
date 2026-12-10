@@ -208,7 +208,28 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,admission:record.admission}};
     });
     expect(batch57Reconciled.size).toBe(7);
-    expect([...batch57Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const batch58=json("docs/research/evidence/metadata/2026-12-10-admission-58.json");
+    const localByDate=new Map(batch58.admissionRecords.map(r=>[r.date,r]));
+    expect(batch58.admissionRecords).toHaveLength(11);
+    expect(localByDate.size).toBe(11);
+    const localReconciled=new Set();
+    const localCorrected=batch57Corrected.map(e=>{
+      const record=e.eventId==="localMakers"?localByDate.get(e.date):null;
+      if(!record)return e;
+      expect(record.eventId).toBe(e.eventId);
+      expect(e.overrides.location).toBe(record.location);
+      expect(e.overrides.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(record.url);
+      expect(record.admission.evidence.reviewedOn).toBe(batch58.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      const geography=e.overrides.geography;
+      expect(geography.coordinates).toBeUndefined();
+      localReconciled.add(e.date);
+      return {...e,overrides:{...e.overrides,admission:record.admission,...(record.coordinates?{geography:{...geography,coordinates:record.coordinates}}:{})}};
+    });
+    expect(localReconciled.size).toBe(11);
+    expect(batch58.admissionRecords.filter(r=>r.coordinates)).toHaveLength(6);
+    expect([...localCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
