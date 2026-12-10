@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 53: licensed Historic England building point; dated admission rechecks",
+  "records": [
+    {
+      "eventId": "futureIconsSelects",
+      "location": "Shoreditch Tab Centre, 3 Godfrey Place, London E2 7NT",
+      "boroughId": "E09000030",
+      "coordinates": {
+        "latitude": 51.527376,
+        "longitude": -0.07587,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1360780",
+          "reviewedOn": "2026-12-10",
+          "method": "NHLE 1360780 identifies Shoreditch Tabernacle Church Hall at 18–20 Hackney Road, explicitly describing Godfrey's Place frontage; venue operator and 2027 organiser identify Tab Centre at 3 Godfrey Place. Official textual National Grid Reference TQ 33574 82695 (533574,182695), converted with pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded six decimal places. Building reference point, not visitor entrance. Contains Historic England National Heritage List for England text information licensed under Open Government Licence v3.0."
+        }
+      },
+      "listEntry": "1360780",
+      "originalGridReference": "TQ 33574 82695",
+      "easting": 533574,
+      "northing": 182695,
+      "corroboratingUrls": [
+        "https://www.futureicons.co.uk/blog-1/future-icons-selects-2027",
+        "https://www.tabcentre.com/contact",
+        "https://www.shoreditchtab.org/history"
+      ],
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "futureIconsSelects",
+      "url": "https://www.futureicons.co.uk/booktickets",
+      "reason": "Free tickets page explicitly refers to 2026 at 83 Rivington Street; no verified 2027 admission price."
+    },
+    {
+      "eventId": "britishArtFair",
+      "url": "https://www.britishartfair.co.uk/british-art-fair-reports-robust-sales",
+      "reason": "Organiser says 2027 tickets available mid-June 2027; recheck then. No transfer of 2026 price.",
+      "nextReviewOn": "2027-06-15"
+    },
+    {
+      "eventId": "londonFestivalRailwayModelling",
+      "url": "https://www.world-of-railways.co.uk/information/the-london-festival-of-railway-modelling-general-information",
+      "corroboratingUrl": "https://www.eventbrite.co.uk/e/the-london-festival-of-railway-modelling-2027-tickets-2004063237090",
+      "reason": "General information contains explicit 13 March 2026 deadline alongside tariff; 2027 dated ticket listing does not expose price. No transfer of old tariff."
+    }
+  ]
+}
