@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Direct source recheck of 13 previously recorded standing admission values; two source replacements; no new price values",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "graysAntiqueMarket",
+      "location": "58 Davies Street, Mayfair, London W1K 5LP",
+      "url": "https://tourli.com/guides/england/london/best-markets",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://tourli.com/guides/england/london/best-markets",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor admission confirmed by named entry in a secondary guide; corroborated by additional visitor guidance. Operator identifies the market, not an independent tariff. Purchases, trader fees and separately ticketed events excluded. Supersedes earlier ambiguous source reference; no schedule changes."
+      },
+      "observations": [
+        {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "field": "admission",
+          "sourceRole": "previous secondary guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named venue still listed, but current retrieved text does not give an explicit admission tariff.",
+          "locator": "Named market entry and FAQ"
+        },
+        {
+          "url": "https://tourli.com/guides/england/london/best-markets",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named Grays entry confirms no entry charge at 58 Davies Street, W1K 5LP.",
+          "locator": "Grays Antiques, Price field"
+        },
+        {
+          "url": "https://www.explorelondon.co.uk/markets/grays-antiques.php",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free browsing explicitly stated, matching 58 Davies Street.",
+          "locator": "Visitor information / FAQ"
+        },
+        {
+          "url": "https://www.graysantiques.com/contact",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator confirms 58 Davies Street, W1K 5LP.",
+          "locator": "Contact / Our markets"
+        }
+      ],
+      "decision": "Retain free ordinary admission with a better current source; preserve old batch 100 ledger without rewriting it. Other market claims and schedules unchanged."
+    },
+    {
+      "eventId": "jubileeMarket",
+      "location": "Jubilee Hall, Covent Garden, London",
+      "url": "https://tourli.com/guides/england/london/best-markets",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://tourli.com/guides/england/london/best-markets",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor admission confirmed by named entry in a secondary guide; corroborated by additional visitor guidance. Operator identifies the market, not an independent tariff. Purchases, trader fees and separately ticketed events excluded. Supersedes earlier ambiguous source reference; no schedule changes."
+      },
+      "observations": [
+        {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "field": "admission",
+          "sourceRole": "previous secondary guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named venue still listed, but current retrieved text does not give an explicit admission tariff.",
+          "locator": "Named market entry and FAQ"
+        },
+        {
+          "url": "https://tourli.com/guides/england/london/best-markets",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named Jubilee entry confirms no entry charge at Tavistock Street; covers ordinary antiques, general and arts/crafts market days.",
+          "locator": "Jubilee Market, Price field"
+        },
+        {
+          "url": "https://www.coventgarden.com/listings/jubilee-market/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "FAQ describes the market halls as free to explore; names Jubilee Market elsewhere.",
+          "locator": "Visitor information / FAQ"
+        },
+        {
+          "url": "https://jubileemarket.co.uk/",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator describes Jubilee Hall and three ordinary market types.",
+          "locator": "Contact / Our markets"
+        },
+        {
+          "url": "https://coventgarden.co.uk/event/antiques-collectables-market/",
+          "field": "admission scope",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly Monday antiques market lists no entry charge; this supports Monday only.",
+          "locator": "Venue and price"
+        }
+      ],
+      "decision": "Retain free ordinary admission with a better current source; preserve old batch 100 ledger without rewriting it. Other market claims and schedules unchanged."
+    }
+  ],
+  "admissionRechecks": [
+    {
+      "eventId": "archwayMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Navigator Square.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "brockleyMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Lewisham College car park.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "crystalPalaceFoodMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Haynes Lane.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "northCrossRoadMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Northcross Road.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "telegraphHillMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Telegraph Hill Lower Park.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "woodStreetIndoorMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; 98 Wood Street.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "petticoatLaneMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named recurring listing marked Free; Middlesex Street Sunday market.",
+          "locator": "Recurring market listing; as of 9 December 2026"
+        }
+      ],
+      "decision": "Existing ordinary admission reference still supports value; no schedule, geographic label or other claim adopted."
+    },
+    {
+      "eventId": "herneHillMarket",
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/herne-hill-market",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ordinary visitor free entry stated; Sunday market outside Herne Hill station.",
+          "locator": "Market introduction"
+        }
+      ],
+      "decision": "Existing reference still supports ordinary admission."
+    },
+    {
+      "eventId": "vennStreetMarket",
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/venn-street-market",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ordinary visitor free entry stated; Saturday Venn Street market.",
+          "locator": "Market introduction"
+        }
+      ],
+      "decision": "Existing reference still supports ordinary admission."
+    },
+    {
+      "eventId": "victoriaParkMarket",
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/victoria-park-market",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Ordinary visitor free entry stated; Sunday Victoria Park market.",
+          "locator": "Market introduction"
+        }
+      ],
+      "decision": "Existing reference still supports ordinary admission."
+    },
+    {
+      "eventId": "myddletonRoadMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named community market marked free entry; source lists next edition Sunday 3 January.",
+          "locator": "Myddleton Road Market event block"
+        },
+        {
+          "url": "https://thegreatbritainguide.com/place/myddleton-road-market/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "consultedOn": "2026-12-10",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named market labelled free admission; broad area label not relied on.",
+          "locator": "Admission heading"
+        }
+      ],
+      "decision": "Retain admission only; do not adopt guide dates or area labels."
+    }
+  ]
+}
