@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 64 venue reference point and FHRS leads",
+  "records": [
+    {
+      "eventId": "trafalgarChristmasMarket",
+      "location": "Trafalgar Square, London",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.508006,
+        "longitude": -0.128089,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1001362",
+          "reviewedOn": "2026-12-10",
+          "method": "Historic England registered Trafalgar Square reference point (list entry 1001362, NGR TQ 30007 80447), reused from previously verified square events. Underbelly's dated Christmas market page explicitly identifies Trafalgar Square, 6 November 2026 to 3 January 2027. EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Square reference point, not individual stall or entrance. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "corroboratingUrls": [
+        "https://underbelly.co.uk/events/christmas-in-trafalgar-square/"
+      ],
+      "reusedFrom": "stPatricksFestival"
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "hackneyFlea",
+      "url": "https://ratings.food.gov.uk/business/469632",
+      "reason": "Official FHRS record identifies Abney Public Hall at 71–73 Stoke Newington Church Street, but coordinate value not exposed in reviewed page. Obtain structured extract."
+    },
+    {
+      "eventId": "alfiesAntiques",
+      "url": "https://ratings.food.gov.uk/business/412360",
+      "reason": "Roof Top Kitchen is explicitly within Alfies Antique Market; structured coordinates still required."
+    },
+    {
+      "eventId": "loanhoodBarkingClothesSwap",
+      "url": "https://ratings.food.gov.uk/business/1700568",
+      "corroboratingUrls": [
+        "https://ratings.food.gov.uk/business/1407649"
+      ],
+      "reason": "Named cafe premises inside Barking Learning Centre; compare coordinates from structured records before promotion."
+    },
+    {
+      "eventId": "welcomeToWhisky",
+      "url": "https://ratings.food.gov.uk/business/421390/glaziers-hall-montague-close/online-ratings",
+      "reason": "Matching Glaziers Hall address but inspection is from 2017; obtain current extract and confirm current venue before promotion."
+    },
+    {
+      "eventId": "guildhallPancakeRaces",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1064675",
+      "reason": "Listed Guildhall building is not the event yard; no suitable yard-specific point established."
+    }
+  ]
+}
