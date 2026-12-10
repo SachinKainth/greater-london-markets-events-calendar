@@ -1,0 +1,24 @@
+name: GLA street market coordinate research
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/metadata/gla_market_candidates.py'
+      - '.github/workflows/gla-market-coordinates.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: python3 scripts/metadata/gla_market_candidates.py --output "$RUNNER_TEMP/gla-market-candidates.json"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: gla-market-candidates
+          path: ${{ runner.temp }}/gla-market-candidates.json
+          if-no-files-found: error
+          retention-days: 14
