@@ -1,0 +1,13 @@
+import process from "node:process";
+import {execFileSync} from "node:child_process";
+import {readFileSync} from "node:fs";
+import {readMetadataHistory} from "./metadataHistory.js";
+import {checkNewCatalogueMetadata} from "./newMetadataGate.js";
+const base=process.argv[2];
+if(!/^[0-9a-f]{40}$/.test(base??""))throw Error("Expected base commit SHA");
+const path="data/event-catalog.json";
+const before=JSON.parse(execFileSync("git",["show",base+":"+path],{encoding:"utf8",maxBuffer:10*1024*1024}));
+const after=JSON.parse(readFileSync(path,"utf8"));
+const result=checkNewCatalogueMetadata(before,after,readMetadataHistory(process.cwd()));
+console.log(JSON.stringify(result,null,2));
+if(result.failures.length)process.exitCode=1;
