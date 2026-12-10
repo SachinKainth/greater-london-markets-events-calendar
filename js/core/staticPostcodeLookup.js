@@ -5,17 +5,20 @@ import {validPoint} from "./geographyFilter.js";
 const fail=status=>Object.freeze({status});
 const outwardPattern=/^(?:GIR|[A-PR-UWYZ][A-HK-Y]?\d[A-Z\d]?)$/;
 const releasePattern=/^\d{4}-\d{2}-\d{2}$/;
+const snapshotPattern=/^[0-9a-f]{64}$/;
 const record=value=>value!==null&&typeof value==="object"&&!Array.isArray(value);
 const fetchOptions=signal=>({method:"GET",signal,credentials:"omit",referrerPolicy:"no-referrer",redirect:"error",headers:{Accept:"application/json"}});
-export async function lookupStaticPostcode(input,{fetcher=globalThis.fetch,signal}={}){
+export async function lookupStaticPostcode(input,{fetcher=globalThis.fetch,signal,snapshotSha256=null}={}){
  const postcode=normalisePostcode(input);
  if(!postcode)return fail("invalid");
  const [outward,inward]=postcode.split(" ");
  if(outward.startsWith("BT"))return fail("unsupported-region");
  if(!outwardPattern.test(outward))return fail("invalid");
  if(signal?.aborted)return fail("cancelled");
+ if(snapshotSha256!==null&&(typeof snapshotSha256!=="string"||!snapshotPattern.test(snapshotSha256)))return fail("unavailable");
+ const root=snapshotSha256===null?"./data/postcodes/":"./data/postcodes/snapshots/"+snapshotSha256+"/";
  try{
-  const response=await fetcher("./data/postcodes/manifest.json",fetchOptions(signal));
+  const response=await fetcher(root+"manifest.json",fetchOptions(signal));
   if(!response.ok)return fail("unavailable");
   const manifest=await response.json();
   if(manifest?.schemaVersion!==1||!releasePattern.test(manifest.release)||!Array.isArray(manifest.outwardCodes)||
@@ -23,7 +26,7 @@ export async function lookupStaticPostcode(input,{fetcher=globalThis.fetch,signa
       new Set(manifest.outwardCodes).size!==manifest.outwardCodes.length)return fail("unavailable");
   if(signal?.aborted)return fail("cancelled");
   if(!manifest.outwardCodes.includes(outward))return fail("not-found");
-  const shardResponse=await fetcher("./data/postcodes/"+manifest.release+"/"+outward+".json",fetchOptions(signal));
+  const shardResponse=await fetcher(root+manifest.release+"/"+outward+".json",fetchOptions(signal));
   if(!shardResponse.ok)return fail("unavailable");
   const shard=await shardResponse.json();
   if(signal?.aborted)return fail("cancelled");

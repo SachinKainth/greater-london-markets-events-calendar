@@ -38,3 +38,20 @@ test("cancellation after manifest prevents shard request",async()=>{
  expect(await lookupStaticPostcode("SW1A 1AA",{fetcher,signal:controller.signal})).toEqual({status:"cancelled"});
  expect(fetcher).toHaveBeenCalledTimes(1);
 });
+
+test("reviewed snapshot digest isolates both manifest and shard paths",async()=>{
+ const digest="a".repeat(64),other="b".repeat(64);
+ for(const snapshotSha256 of [digest,other]){
+  const fetcher=fixture();
+  expect((await lookupStaticPostcode("SW1A 1AA",{fetcher,snapshotSha256})).status).toBe("resolved");
+  expect(fetcher.mock.calls.map(c=>c[0])).toEqual([
+   "./data/postcodes/snapshots/"+snapshotSha256+"/manifest.json",
+   "./data/postcodes/snapshots/"+snapshotSha256+"/2026-11-01/SW1A.json"
+  ]);
+ }
+ for(const snapshotSha256 of ["../outside","A".repeat(64),"a".repeat(63),123]){
+  const fetcher=jest.fn();
+  expect(await lookupStaticPostcode("SW1A 1AA",{fetcher,snapshotSha256})).toEqual({status:"unavailable"});
+  expect(fetcher).not.toHaveBeenCalled();
+ }
+});
