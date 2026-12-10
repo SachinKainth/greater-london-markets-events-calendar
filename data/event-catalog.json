@@ -1225,6 +1225,41 @@
           "method": "NHLE identifies Chelsea Town Hall on King's Road and Kensington and Chelsea district. Council confirms the same Grade II building is Chelsea Old Town Hall event venue. NGR TQ 27280 78090. EPSG:27700 to EPSG:4326, pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Building reference point, not entrance or room location. Contains Historic England National Heritage List for England information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "New visitor ticket at fair reception (valid all four days)",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1000
+          },
+          "mandatoryFeePence": 0
+        },
+        {
+          "label": "New visitor advance ticket (valid all four days)",
+          "audience": "general",
+          "purpose": "admission",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1000
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://www.cotswolds-antiques-art.com/cada-fairs",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Organiser confirms 18–21 March 2027: £10 per ticket valid across all four days. Advance booking fee not established; £10 reception price explicitly advertised. Returning recent attendees receive emailed e-tickets; do not infer general free entry.",
+      "bookingUrl": "https://CADAinChelsea2027.eventbrite.co.uk"
     }
   },
   "foodiesFestival": {
