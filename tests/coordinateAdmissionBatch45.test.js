@@ -9,6 +9,6 @@ test("Stepney free public entry is distinct from voluntary donations and uncerta
  expect(rows.length).toBeGreaterThan(0);
  for(const row of rows)expect(matchAdmission(row.event.admission,normaliseAdmissionFilter({status:"free",maxPence:0})).matches).toBe(true);
  expect(matchAdmission(eventCatalog.maltbyStreetMarket.admission).status).toBe("free");
- expect(matchAdmission(eventCatalog.myddletonRoadMarket.admission).status).toBe("unknown");
+ expect(matchAdmission(eventCatalog.myddletonRoadMarket.admission).status).toBe("free");
  expect(validateEventData(eventCatalog,[calendarData]).errors).toEqual([]);
 });
