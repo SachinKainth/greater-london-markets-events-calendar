@@ -21,7 +21,7 @@ defaults:
     shell: bash
 jobs:
   prepare:
-    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PREPARE GB CANDIDATE DRAFT'
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PREPARE GB CANDIDATE DRAFT' && inputs.owner_confirmed_immutability == true
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:

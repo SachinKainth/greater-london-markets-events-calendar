@@ -22,7 +22,8 @@ check() {
  fi
  [[ "$actual" == "$expected" ]] || { echo "Unexpected $result/$confirmed: $actual"; exit 1; }
 }
-check pass true false
+check fail true false
+check pass true true
 check pass forbidden true
 check fail forbidden false
 check fail false true
