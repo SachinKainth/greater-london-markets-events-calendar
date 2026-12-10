@@ -107,7 +107,39 @@ def discover_sources(html, authorities=AUTHORITIES):
         raise ValueError("Duplicate extract URLs across authorities")
     return out
 
-def candidates(catalog, xml, borough, authority, url):
+# Address evidence is a distinct, lower-confidence candidate class.
+# Never match a shared postcode alone, a generic street name alone, or
+# an address merely because it overlaps the event's locality.
+GENERIC = set("the a an at of and in on london greater uk road street lane way drive avenue place square court park gardens market hall centre center school primary community church house building unit floor ground entrance north south east west upper lower".split())
+
+def venue_phrase(location):
+    first = norm(location.split(",", 1)[0])
+    words = first.split()
+    if len(words) < 2 or words[0].isdigit() or not any(w not in GENERIC and not w.isdigit() for w in words):
+        return None
+    # A bare named street is not evidence of a particular premises.
+    if words[-1] in {"road", "street", "lane", "way", "drive", "avenue", "place", "square", "court"}:
+        return None
+    return first
+
+def candidate_reason(event, entry, expanded=False):
+    names = [" " + norm(event.get("location")) + " ", " " + norm(event.get("name")) + " "]
+    needle = " " + norm(entry["businessName"]) + " "
+    if any(needle in haystack for haystack in names):
+        return "business-name-in-event"
+    if not expanded:
+        return None
+    phrase = venue_phrase(event.get("location") or "")
+    if not phrase:
+        return None
+    # Named venue as a whole phrase in a business name or address line;
+    # an attached cafe/caterer may still be the wrong building/footprint.
+    for value in [entry["businessName"], *entry["address"]]:
+        if " " + phrase + " " in " " + norm(value) + " ":
+            return "venue-name-in-premises"
+    return None
+
+def candidates(catalog, xml, borough, authority, url, expanded=False):
     if len(xml) > MAX_BYTES or b"<!DOCTYPE" in xml.upper():
         raise ValueError("Unexpected XML input")
     root = ET.fromstring(xml)
@@ -155,12 +187,11 @@ def candidates(catalog, xml, borough, authority, url):
             g.get("coordinates") or len(codes) != 1 or " or " in location.casefold()):
             continue
         eligible += 1
-        names = [" " + norm(location) + " ", " " + norm(event.get("name")) + " "]
         matches = []
         for entry in by_postcode.get(next(iter(codes)), []):
-            needle = " " + norm(entry["businessName"]) + " "
-            if any(needle in haystack for haystack in names):
-                matches.append(entry)
+            reason = candidate_reason(event, entry, expanded)
+            if reason:
+                matches.append({**entry, "matchReason": reason})
         if matches:
             result.append({"eventId": event_id, "location": location, "boroughId": borough,
                            "status": "review-only", "sourceUrl": url,
@@ -202,6 +233,16 @@ def self_test():
     assert [c["fhrsId"] for c in out["records"][0]["candidates"]] == ["1", "6"]
     assert out["records"][0]["status"] == "review-only"
     assert "coordinates" not in catalog["good"]["geography"]
+    assert all(c["matchReason"] == "business-name-in-event" for c in out["records"][0]["candidates"])
+    # Exact venue name in a separately named catering premises' address.
+    cafe = {"businessName": "Different Cafe", "address": ["Ground Floor, Example Hall", "Example Road"]}
+    assert candidate_reason(event, cafe) is None
+    assert candidate_reason(event, cafe, True) == "venue-name-in-premises"
+    assert candidate_reason(event, {"businessName": "Example Hall Cafe", "address": ["Other"]}, True) == "venue-name-in-premises"
+    assert candidate_reason(event, {"businessName": "Different Cafe", "address": ["Example Hallway"]}, True) is None
+    assert candidate_reason({"location": "Example Road, London NW1 1AA"}, {"businessName": "Cafe Bar", "address": ["Example Road"]}, True) is None
+    assert candidate_reason({"location": "Community Hall, London NW1 1AA"}, {"businessName": "Cafe Bar", "address": ["Community Hall"]}, True) is None
+    assert candidate_reason({"location": "12 Example Road, London NW1 1AA"}, {"businessName": "Cafe Bar", "address": ["12 Example Road"]}, True) is None
     html = '<a href="/api/open-data-files/FHRS506en-GB.xml">Camden (English language)</a>' + '<a href="https://example.com/FHRS506en-GB.xml">Camden (English language)</a>'
     assert discover_sources(html, {"E09000007": "Camden"})["E09000007"] == SOURCES["E09000007"]
     try:
@@ -218,6 +259,7 @@ def main():
     parser.add_argument("--download", action="store_true")
     parser.add_argument("--output", type=Path)
     parser.add_argument("--all-authorities", action="store_true")
+    parser.add_argument("--expanded", action="store_true", help="Include named venue phrases in premises address/business name")
     args = parser.parse_args()
     if args.self_test:
         self_test()
@@ -230,6 +272,7 @@ def main():
     catalog = json.loads((ROOT / "data/event-catalog.json").read_text(encoding="utf-8"))
     sources = discover_sources(download(DIRECTORY).decode("utf-8")) if args.all_authorities else SOURCES
     report = {"schemaVersion": 1, "status": "review-only", "sources": [], "errors": [],
+              "matchMode": "expanded-venue" if args.expanded else "strict-name",
               "directoryUrl": DIRECTORY, "generatedAt": datetime.now(timezone.utc).isoformat(),
               "licence": "https://ratings.food.gov.uk/terms-and-conditions"}
 
@@ -237,7 +280,7 @@ def main():
         borough, (authority, url) = item
         try:
             raw = download(url)
-            result = candidates(catalog, raw, borough, authority, url)
+            result = candidates(catalog, raw, borough, authority, url, expanded=args.expanded)
             return {"boroughId": borough, "authority": authority, "url": url,
                     "sha256": hashlib.sha256(raw).hexdigest(), **result}, None
         except (OSError, ValueError, ET.ParseError) as exc:
