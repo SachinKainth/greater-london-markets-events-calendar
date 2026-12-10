@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Two high-frequency recurring market admission claims, independently retrieved in this batch",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "invernessStreetMarket",
+      "location": "Inverness Street, London NW1 7HJ",
+      "url": "https://onlyhere.app/london/markets/inverness-street-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/inverness-street-market",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Explicit ordinary visitor entry from secondary visitor guide; primary venue/operator source establishes identity, not tariff. Excludes purchases, optional activities, trader fees and separately ticketed events. No schedule or coordinate changes."
+      },
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/inverness-street-market",
+          "consultedOn": "2026-12-10",
+          "field": "ordinary visitor admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "observedValue": "FAQ explicitly confirms ordinary visitor entry is free; purchases are separate.",
+          "locator": "Common questions, free-entry FAQ; plan your visit NW1 7HJ",
+          "recheck": {
+            "reviewedOn": "2026-12-10",
+            "outcome": "retrieved-page-text; confirms recorded observation"
+          }
+        },
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator/council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Inverness Street section confirms street NW1 7HJ and regular public market; not a tariff statement.",
+          "locator": "Inverness Street Market, Getting there and When to go",
+          "recheck": {
+            "reviewedOn": "2026-12-10",
+            "outcome": "retrieved-page-text; confirms recorded observation"
+          }
+        }
+      ],
+      "decision": "Promote standing ordinary free admission only. Do not adopt source hours, dates or unrelated claims."
+    },
+    {
+      "eventId": "stJamesStreetFoodMarket",
+      "location": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "url": "https://roamldn.com/events/markets/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://roamldn.com/events/markets/",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Explicit ordinary visitor entry from secondary visitor guide; primary venue/operator source establishes identity, not tariff. Excludes purchases, optional activities, trader fees and separately ticketed events. No schedule or coordinate changes."
+      },
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "consultedOn": "2026-12-10",
+          "field": "ordinary visitor admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named street food market at 197 Piccadilly marked Free.",
+          "locator": "Recurring listing, 11:00 Street Food Market at St James’s Piccadilly, Free; listings as of 9 December 2026",
+          "recheck": {
+            "reviewedOn": "2026-12-10",
+            "outcome": "retrieved-page-text; confirms recorded observation"
+          }
+        },
+        {
+          "url": "https://www.sjp.org.uk/whats-on/street-food-market/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator/council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Church page confirms the named weekday StreetFoodish market at 197 Piccadilly W1J 9LL; no explicit entry price.",
+          "locator": "Street Food Market heading; weekday StreetFoodish market and address 197 Piccadilly W1J 9LL",
+          "recheck": {
+            "reviewedOn": "2026-12-10",
+            "outcome": "retrieved-page-text; confirms recorded observation"
+          }
+        }
+      ],
+      "decision": "Promote standing ordinary free admission only. Do not adopt source hours, dates or unrelated claims."
+    }
+  ],
+  "deferred": []
+}
