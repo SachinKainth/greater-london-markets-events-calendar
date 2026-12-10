@@ -16,5 +16,5 @@ test("reviewed August Hackney Flea occurrences receive free admission without le
   const e=calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date===date);
   expect(matchAdmission(e.overrides.admission,normaliseAdmissionFilter({status:"free",maxPence:0})).matches).toBe(true);
  }
- expect(calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date==="2027-10-16").overrides?.admission).toBeUndefined();
+ expect(calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date==="2027-03-13").overrides?.admission).toBeUndefined();
 });
