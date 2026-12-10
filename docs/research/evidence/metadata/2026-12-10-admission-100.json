@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Standing general admission for named recurring market venues; record consulted guide and operator separately",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "vennStreetMarket",
+      "location": "Venn Street, Clapham Common, London SW4",
+      "url": "https://onlyhere.app/london/markets/venn-street-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/venn-street-market",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor entry as stated by secondary visitor guide. Operator establishes venue identity; not an independent tariff statement. Purchases, trader fees and separately ticketed events excluded. No opening hours or other source claims adopted."
+      },
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/venn-street-market",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "FAQ and visit information",
+          "observedValue": "Saturday market on Venn Street, Clapham; explicitly free entry"
+        },
+        {
+          "url": "https://www.vennstreetmarket.co.uk/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "homepage or contact page",
+          "observedValue": "Operator homepage identifies Clapham Common SW4; no explicit tariff there."
+        },
+        {
+          "url": "https://claphamlondon.com/articles/venn-street-market-when-to-go-and-what-to-eat-294f6383",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Free entry for ordinary Saturday market"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.vennstreetmarket.co.uk/",
+        "https://claphamlondon.com/articles/venn-street-market-when-to-go-and-what-to-eat-294f6383"
+      ],
+      "decision": "Promote ordinary market admission; retain source scope and avoid adopting incidental dates/hours."
+    },
+    {
+      "eventId": "victoriaParkMarket",
+      "location": "Nightwalk, between Bonner Gate and Gore Gate, Victoria Park, London E2 9JW",
+      "url": "https://onlyhere.app/london/markets/victoria-park-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/victoria-park-market",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor entry as stated by secondary visitor guide. Operator establishes venue identity; not an independent tariff statement. Purchases, trader fees and separately ticketed events excluded. No opening hours or other source claims adopted."
+      },
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/victoria-park-market",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "FAQ and visit information",
+          "observedValue": "Sunday food market, Nightwalk between Bonner and Gore gates, E2 9JW; explicitly free entry"
+        },
+        {
+          "url": "https://victoriaparkmarket.com/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "homepage or contact page",
+          "observedValue": "Operator homepage confirms the Nightwalk and gates; no explicit tariff there."
+        }
+      ],
+      "corroboratingUrls": [
+        "https://victoriaparkmarket.com/"
+      ],
+      "decision": "Promote ordinary market admission; retain source scope and avoid adopting incidental dates/hours."
+    },
+    {
+      "eventId": "graysAntiqueMarket",
+      "location": "58 Davies Street, Mayfair, London W1K 5LP",
+      "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor entry as stated by secondary visitor guide. Operator establishes venue identity; not an independent tariff statement. Purchases, trader fees and separately ticketed events excluded. No opening hours or other source claims adopted."
+      },
+      "observations": [
+        {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Grays Antiques section",
+          "observedValue": "Free to browse at 58 Davies Street"
+        },
+        {
+          "url": "https://www.graysantiques.com/contact",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "homepage or contact page",
+          "observedValue": "Operator contact page confirms identical address and market identity; no tariff stated."
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.graysantiques.com/contact"
+      ],
+      "decision": "Promote ordinary market admission; retain source scope and avoid adopting incidental dates/hours."
+    },
+    {
+      "eventId": "jubileeMarket",
+      "location": "Jubilee Hall, Covent Garden, London",
+      "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing general visitor entry as stated by secondary visitor guide. Operator establishes venue identity; not an independent tariff statement. Purchases, trader fees and separately ticketed events excluded. No opening hours or other source claims adopted."
+      },
+      "observations": [
+        {
+          "url": "https://readmustdo.com/london/map-guides/antiques-and-vintage-markets",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Jubilee Market section",
+          "observedValue": "Free to browse in Jubilee Hall; Monday antiques and other weekday stalls"
+        },
+        {
+          "url": "https://jubileemarket.co.uk/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "homepage or contact page",
+          "observedValue": "Operator homepage confirms three market types in the same hall; no tariff stated."
+        },
+        {
+          "url": "https://www.coventgarden.com/listings/jubilee-market/",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary destination guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Free to visit FAQ",
+          "observedValue": "Market halls free to explore; general destination-level corroboration"
+        },
+        {
+          "url": "https://coventgarden.co.uk/event/antiques-collectables-market/",
+          "consultedOn": "2026-12-10",
+          "field": "admission",
+          "sourceRole": "secondary independent guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Monday antiques market listing",
+          "observedValue": "Free entry Monday antiques only"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://jubileemarket.co.uk/",
+        "https://www.coventgarden.com/listings/jubilee-market/",
+        "https://coventgarden.co.uk/event/antiques-collectables-market/"
+      ],
+      "decision": "Promote ordinary market admission; retain source scope and avoid adopting incidental dates/hours."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "spitalfieldsArtsMarket",
+      "url": "https://find.london/food-markets/old-spitalfields-market/spitalfields-arts-market-december/",
+      "consultedOn": "2026-12-10",
+      "outcome": "search-result-only; direct retrieval failed",
+      "reason": "Search result explicitly describes free entry for December edition only; no full page retrieved and no 2027 standing admission established."
+    }
+  ]
+}
