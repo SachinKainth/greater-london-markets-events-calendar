@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Review-only FHRS lookup for two high-frequency markets and reconciliation of Abney Hall",
+  "records": [],
+  "candidates": [
+    {
+      "eventId": "nagsHeadIndoorMarket",
+      "venue": "22 Seven Sisters Road, London N7 6AG",
+      "fhrsIds": [
+        "1456328",
+        "1788548",
+        "1439877",
+        "1745251"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1456328",
+        "https://ratings.food.gov.uk/business/1788548",
+        "https://ratings.food.gov.uk/business/1439877",
+        "https://ratings.food.gov.uk/business/1745251",
+        "https://www.islington.gov.uk/business/markets"
+      ]
+    },
+    {
+      "eventId": "blueMarket",
+      "venue": "4 Market Place, Southwark Park Road, London SE16 3UQ",
+      "fhrsIds": [
+        "1856512",
+        "1857596"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1856512",
+        "https://ratings.food.gov.uk/business/1857596",
+        "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market"
+      ]
+    }
+  ],
+  "reconciliation": [
+    {
+      "eventId": "hackneyFlea",
+      "fhrsId": "469632",
+      "point": {
+        "latitude": 51.56206,
+        "longitude": -0.07739
+      },
+      "runId": 48616296272,
+      "source": "https://ratings.food.gov.uk/business/469632",
+      "corroboratingUrls": [
+        "https://www.abneypublichall.com/contact",
+        "https://www.abneypublichall.com/markets",
+        "https://hackneyfleamarket.com/",
+        "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005368306588"
+      ],
+      "decision": "Venue and organiser confirm 73A; venue also describes adjacent Room 71–73 as part of market. FHRS record names Abney Public Hall Ltd at 71–73. Candidate is plausible for combined venue site, not exact hall entrance; retain review-only pending resolution of prior hold and catalogue scope."
+    },
+    {
+      "eventId": "sevenSistersMarket",
+      "fhrsId": "1281566",
+      "source": "https://ratings.food.gov.uk/business/1281566",
+      "decision": "Address 231 High Road conflicts with catalogue 245–253 High Road; not selected for retrieval in this batch."
+    },
+    {
+      "eventId": "stratfordIndoorMarket",
+      "source": "https://www.newham.gov.uk/directory-record/194979/stratford-market-village-",
+      "decision": "Market Village at 70–73 The Mall E15 1XQ is not established as the council's indoor market at Stratford Shopping Centre E15 1NG; no promotion."
+    }
+  ],
+  "decision": "Review named premises coordinates only. For outdoor market traders, verify site stability and agreement before promotion; no automatic centroid or catalogue edits."
+}
