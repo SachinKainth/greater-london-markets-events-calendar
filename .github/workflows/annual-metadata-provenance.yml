@@ -1,0 +1,20 @@
+name: Annual metadata provenance
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  annual-metadata-provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Require exact scope and evidence for new verified annual metadata
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: node scripts/evidence/annualMetadataGateReport.js "$BASE_SHA"
