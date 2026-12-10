@@ -30,8 +30,15 @@ try{
   const result={...target,assets:[],excluded:[],errors:[]};report.hosts.push(result);
   let context;
   try{
-   for(const [path,pattern] of [["index.html",/^text\/html\b/i],["config/postcode.config.js",/(javascript|ecmascript)/i],["data/event-catalog.json",/^application\/json\b/i],["data/2027/calendar.json",/^application\/json\b/i]]){
-    const response=await fetch(new URL(path,target.url),{redirect:"error",signal:AbortSignal.timeout(20000)});
+   for(const [path,pattern] of [["",/^text\/html\b/i],["config/postcode.config.js",/(javascript|ecmascript)/i],["data/event-catalog.json",/^application\/json\b/i],["data/2027/calendar.json",/^application\/json\b/i]]){
+    const response=await fetch(new URL(path,target.url),{redirect:"manual",signal:AbortSignal.timeout(20000)});
+    if(response.status>=300&&response.status<400){
+     const location=response.headers.get("location");
+     const destination=location?new URL(location,target.url):null;
+     result.redirect={path:path||"/",status:response.status,destinationOrigin:destination?.origin??null,destinationPath:destination?.pathname??null};
+     await response.body?.cancel();
+     throw Error("Unexpected redirect from canonical public path "+(path||"/"));
+    }
     const mime=response.headers.get("content-type")??"";
     const bytes=await response.text();
     result.assets.push({path,status:response.status,mime,cacheControl:response.headers.get("cache-control"),etag:response.headers.get("etag"),bytes:Buffer.byteLength(bytes)});
