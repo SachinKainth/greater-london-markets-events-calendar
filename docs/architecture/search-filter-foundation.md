@@ -99,8 +99,8 @@ The candidate lock in docs/architecture/postcode-candidate-lock.json is explicit
 - [x] Pinned input archive and grid digests, deterministic generation and independently recorded candidate identity.
 - [x] Verified portable archive, restoration, and negative security fixtures.
 - [x] Restored archive assembled into a bounded static site; Chromium tests at root and project subpath.
-- [ ] Product approval of GB-only first release (or licensed NI data and corresponding tests). Current #31 acceptance calls for UK postcodes; do not silently treat GB as UK.
-- [ ] Review exact redistribution/attribution terms, including retained source licence and visible attribution in the eventual UI.
+- [x] First release scope: Great Britain only, with an explicit unsupported Northern Ireland message. User agreed to proceed with recommended scope in the 10 December 2026 issue #31 status discussion. UK-wide support remains a separate enhancement, not a claim about this dataset.
+- [ ] Add conspicuous UI attribution and confirm it in the hosted preview. Redistribution review completed below; retain exact original archive licence.
 - [ ] Select permanent immutable storage for the candidate archive and a separately reviewed archive checksum; test retrieval by both hosting pipelines without rebuilding from a mutable upstream URL.
 - [ ] Define release selection and rollback; keep previous known-good snapshot available; no implicit upgrade on normal calendar changes.
 - [ ] Validate staged output as the only public asset root on both providers, including actual host routing, caching, MIME types and size limits. Test isolated previews without changing production.
@@ -108,3 +108,13 @@ The candidate lock in docs/architecture/postcode-candidate-lock.json is explicit
 - [ ] Verify actual UI with supported, invalid, missing, null-coordinate and unsupported postcodes; preserve combined filters and accessibility; public gate changes require separate review.
 
 This checklist does not approve distribution, select a paid storage provider or change a public feature. Avoid repeated local integrity work unless a concrete defect is found; prioritise these release gates and event metadata coverage.
+
+## Phase 9a — release scope, licence and storage decision (10 December 2026)
+
+First release covers England, Scotland and Wales. BT input receives an explicit unsupported-region message, never a false not-found result or external lookup. Northern Ireland is outside the 50-mile London search radius. The user agreed to proceed with this recommended scope on 10 December 2026; issue acceptance should reflect this first-release exception. Do not describe it as all UK postcodes.
+
+OS OpenData and Code-Point Open redistribution are permitted under OGL v3.0 (https://www.ordnancesurvey.co.uk/products/product-support; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). OS copyright guidance https://www.ordnancesurvey.co.uk/customers/public-sector/public-sector-licensing/copyright-acknowledgments requires conspicuous acknowledgements and additional third-party statements for Code-Point products. Preserve unmodified licence.txt from the pinned source and include the OS, Royal Mail and National Statistics acknowledgements using the source release's 2026 wording, plus link to OGL, in eventual public controls. No dataset from a restricted NI source is included. Source notice is authoritative; do not substitute a generic software licence for the data licence.
+
+Prefer a dedicated GitHub Release with an immutable tag and a digest-named snapshot ZIP, plus checksum/identity report. GitHub documents immutable releases at https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases and https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes. Release immutability setting must be verified before publication; current connector could not confirm it. Do not overwrite release assets, use latest release URLs or regenerate from mutable OS downloads on routine deploys. Both hosts should fetch the exact published asset and check separately pinned archive and provenance SHA-256. Keep previous release and selection record for rollback. No paid provider needed for this proposed architecture; no repository setting changed here.
+
+The manual preparation workflow builds the pinned candidate on main and makes a draft release only, after verifying immutability is enabled and explicit dispatch confirmation. It does not publish the draft or enable postcode controls. A human reviews the exact archive hash/attribution before publication; publication and host consumption are separate steps. The temporary candidate CI reports are not a permanent store.

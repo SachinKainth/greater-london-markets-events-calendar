@@ -1,0 +1,69 @@
+name: Prepare postcode release draft
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'Enter PREPARE GB CANDIDATE DRAFT (no publication)'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: postcode-release-draft
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && inputs.confirmation == 'PREPARE GB CANDIDATE DRAFT'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check immutable release setting and absence of existing tag
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq '.enabled' | grep -Fx true
+          digest="$(python -c 'import json; print(json.load(open("docs/architecture/postcode-candidate-lock.json"))["provenanceSha256"])')"
+          [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
+          tag="postcode-gb-$digest"
+          if gh release view "$tag" --repo "$GITHUB_REPOSITORY"; then
+            echo "Release already exists; never overwrite"; exit 1
+          fi
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then
+            echo "Tag already exists; never reuse"; exit 1
+          else
+            code=$?
+            test "$code" -eq 2
+          fi
+          echo "POSTCODE_TAG=$tag" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Build locked GB candidate
+        run: |
+          python -m pip install pyproj==3.7.2
+          pyproj sync --file uk_os_OSTN15_NTv2_OSGBtoETRS.tif
+          lock=docs/architecture/postcode-candidate-lock.json
+          field() { python -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])' "$lock" "$1"; }
+          curl --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 180 --max-filesize 150000000 --output "$RUNNER_TEMP/codepoint.zip" 'https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect='
+          python scripts/metadata/codepoint_shards.py --archive "$RUNNER_TEMP/codepoint.zip" --output "$RUNNER_TEMP/shards" --report "$RUNNER_TEMP/report.json" --ingested-on "$(field ingestedOn)" --expected-source-sha256 "$(field sourceSha256)" --expected-grid-sha256 "$(field gridSha256)"
+          python scripts/metadata/stage_postcodes.py --source "$RUNNER_TEMP/shards" --report "$RUNNER_TEMP/report.json" --destination "$RUNNER_TEMP/staged"
+          python scripts/metadata/verify_postcode_candidate.py --lock "$lock" --build-report "$RUNNER_TEMP/report.json" --snapshot "$RUNNER_TEMP/staged" > "$RUNNER_TEMP/candidate-verification.json"
+          python scripts/metadata/package_postcode_snapshot.py package --snapshot "$RUNNER_TEMP/staged" --expected-sha256 "$(field provenanceSha256)" --archive "$RUNNER_TEMP/$POSTCODE_TAG.zip" > "$RUNNER_TEMP/archive-report.json"
+          archive_sha="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["archiveSha256"])' "$RUNNER_TEMP/archive-report.json")"
+          python scripts/metadata/package_postcode_snapshot.py restore --archive "$RUNNER_TEMP/$POSTCODE_TAG.zip" --archive-sha256 "$archive_sha" --expected-sha256 "$(field provenanceSha256)" --destination "$RUNNER_TEMP/restored"
+          cp "$RUNNER_TEMP/staged/licence.txt" "$RUNNER_TEMP/licence.txt"
+      - name: Create unpublished draft with reviewed-input assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq '.enabled' | grep -Fx true
+          gh release create "$POSTCODE_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --title "$POSTCODE_TAG" --notes 'GB-only Code-Point Open candidate. Review archive-report.json and licence.txt before publishing. No production feature enablement.' "$RUNNER_TEMP/$POSTCODE_TAG.zip" "$RUNNER_TEMP/archive-report.json" "$RUNNER_TEMP/candidate-verification.json" "$RUNNER_TEMP/licence.txt"
+          gh release view "$POSTCODE_TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft' | grep -Fx true
