@@ -7,6 +7,7 @@ on:
       - 'scripts/metadata/verify_postcode_candidate.py'
       - 'scripts/metadata/test_postcode_candidate.py'
       - 'scripts/metadata/package_postcode_snapshot.py'
+      - 'scripts/metadata/test_postcode_archive.py'
       - '.github/workflows/postcode-candidate-lock.yml'
 permissions:
   contents: read
@@ -30,6 +31,8 @@ jobs:
           pyproj sync --file uk_os_OSTN15_NTv2_OSGBtoETRS.tif
       - name: Verify candidate lock rejection cases
         run: python scripts/metadata/test_postcode_candidate.py
+      - name: Verify offline archive security and restore fixtures
+        run: python scripts/metadata/test_postcode_archive.py
       - name: Obtain candidate archive (fail closed if upstream has changed)
         run: |
           curl --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 180 --max-filesize 150000000 --output "$RUNNER_TEMP/codepoint.zip" 'https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect='
