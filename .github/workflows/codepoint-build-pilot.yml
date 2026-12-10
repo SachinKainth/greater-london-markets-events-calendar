@@ -42,6 +42,17 @@ jobs:
         run: |
           python scripts/metadata/verify_postcode_snapshot.py --self-test
           python scripts/metadata/verify_postcode_snapshot.py --snapshot "$RUNNER_TEMP/staged-postcodes" --report "$RUNNER_TEMP/postcode-snapshot-identity.json"
+      - name: Rebuild same input with pinned date, source and transformation grid
+        run: |
+          report="$RUNNER_TEMP/codepoint-build-report.json"
+          ingested="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["snapshotIngestedOn"])' "$report")"
+          source="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["sourceSha256"])' "$report")"
+          grid="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["gridSha256"])' "$report")"
+          digest="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["provenanceSha256"])' "$RUNNER_TEMP/postcode-snapshot-identity.json")"
+          python scripts/metadata/codepoint_shards.py --archive "$RUNNER_TEMP/codepoint.zip" --output "$RUNNER_TEMP/rebuilt-shards" --report "$RUNNER_TEMP/rebuilt-report.json" --ingested-on "$ingested" --expected-source-sha256 "$source" --expected-grid-sha256 "$grid"
+          python scripts/metadata/stage_postcodes.py --source "$RUNNER_TEMP/rebuilt-shards" --report "$RUNNER_TEMP/rebuilt-report.json" --destination "$RUNNER_TEMP/rebuilt-staged"
+          python scripts/metadata/verify_postcode_snapshot.py --snapshot "$RUNNER_TEMP/rebuilt-staged" --expected-sha256 "$digest" --report "$RUNNER_TEMP/postcode-rebuild-identity.json"
+          cmp "$RUNNER_TEMP/postcode-snapshot-identity.json" "$RUNNER_TEMP/postcode-rebuild-identity.json"
       - name: Dry-run isolated static asset staging
         run: |
           mkdir "$RUNNER_TEMP/postcode-assets"
@@ -88,5 +99,6 @@ jobs:
             ${{ runner.temp }}/postcode-snapshot-identity.json
             ${{ runner.temp }}/postcode-site-preview-report.json
             ${{ runner.temp }}/postcode-browser-smoke-report.json
+            ${{ runner.temp }}/postcode-rebuild-identity.json
           if-no-files-found: error
           retention-days: 14
