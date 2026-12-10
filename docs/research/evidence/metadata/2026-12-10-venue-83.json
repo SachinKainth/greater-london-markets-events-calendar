@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Three recurring market site reference points",
+  "records": [
+    {
+      "eventId": "chrispStreetMarket",
+      "geography": {
+        "location": "Chrisp Street, London E14",
+        "borough": {
+          "id": "E09000030",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+            "reviewedOn": "2026-12-08",
+            "method": "Council visitor or market directory identifies the named market and its location within the authority."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.512408,
+          "longitude": -0.014054,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1450866",
+            "reviewedOn": "2026-12-10",
+            "method": "Clock tower in the market square, as confirmed by Historic England; council visitor directory describes current market in a pedestrianised square. Reference point within the market, not stall location; redevelopment may require future review. Textual NGR TQ 37907 81145 converted EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under OGL v3.0; no map imagery used."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+        "https://www.londonfestivalofarchitecture.org/neighbourhoods/chrisp-street/"
+      ]
+    },
+    {
+      "eventId": "brixtonVillageMarketRow",
+      "geography": {
+        "location": "Coldharbour Lane, Brixton, London SW9 8PS",
+        "borough": {
+          "id": "E09000022",
+          "verification": "verified",
+          "source": {
+            "url": "https://love.lambeth.gov.uk/lambeth-brixton-village-listed-asset-of-community-value/",
+            "reviewedOn": "2026-12-08",
+            "method": "Lambeth Council confirms both Brixton Village and Market Row as borough assets of community value."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.461906,
+          "longitude": -0.113233,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1393881",
+            "reviewedOn": "2026-12-10",
+            "method": "Listed market complex includes three textual points, west-to-east: Reliance Arcade, Market Row and Granville Arcade. Middle point corresponds to Market Row, which is between the other two on the Coldharbour Lane site. Operator confirms visitor address on Coldharbour Lane; use one point within combined Brixton Village / Market Row venue, not a centroid of both or a specific entrance. Textual NGR TQ 31170 75347 converted EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under OGL v3.0; no map imagery used."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://brixtonvillage.com/visit/",
+        "https://love.lambeth.gov.uk/lambeth-brixton-village-listed-asset-of-community-value/"
+      ]
+    },
+    {
+      "eventId": "beresfordSquareMarket",
+      "geography": {
+        "location": "Beresford Square, Woolwich SE18 6AY",
+        "borough": {
+          "id": "E09000011",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+            "reviewedOn": "2026-12-08",
+            "method": "Council market directory identifies this named market at its catalogue venue."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.491339,
+          "longitude": 0.069619,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079080",
+            "reviewedOn": "2026-12-10",
+            "method": "Historic England lists Royal Arsenal gatehouse at Beresford Square. Council market directory identifies market in same square and regeneration page identifies gatehouse and market pavilion in Beresford Square. Gatehouse reference point within square, not a specific stall or market entrance. Textual NGR TQ 43779 78963 converted EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under OGL v3.0; no map imagery used."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://www.royalgreenwich.gov.uk/directory_record/2678/beresford_square_market",
+        "https://www.royalgreenwich.gov.uk/info/200200/regeneration/142/woolwich_regeneration/3"
+      ]
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "lfmQueensPark",
+      "url": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/101527",
+      "reason": "GIAS easting/northing retrieved but coordinate derivation from establishment versus postcode geography not established; no venue precision claim."
+    },
+    {
+      "eventId": "tufnellParkMarket",
+      "url": "https://get-information-schools.service.gov.uk/Establishments/Establishment/Details/100429",
+      "reason": "Same GIAS coordinate provenance question."
+    },
+    {
+      "eventId": "lfmWimbledon",
+      "url": "https://www.get-information-schools.service.gov.uk/Establishments/Establishment/Details/102648",
+      "reason": "Same GIAS coordinate provenance question."
+    },
+    {
+      "eventId": "camdenMarket",
+      "url": "https://camdenmarket.com/faqs/how-do-i-get-to-camden-market",
+      "reason": "Catalogue specifically Camden Lock Place; Horse Hospital grid reference is for separate Stables entrance."
+    }
+  ]
+}
