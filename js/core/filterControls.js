@@ -4,7 +4,7 @@ import {parsePounds} from "./admissionFilter.js";
 import {dateShortcuts,shortcutRange} from "./dateShortcuts.js";
 import {createPostcodeController,postcodeDisclosure,postcodeAttribution} from "./postcodeLookup.js";
 const categoryLabels={markets:"Markets","makers-artisan":"Makers & artisan markets","art-markets":"Art markets",fairs:"Fairs",exhibitions:"Exhibitions","pop-ups":"Pop-ups"};
-export function mountFilterControls(root,{initialState,onChange,now=()=>new Date(),postcodeEnabled=false,postcodeLookup}){
+export function mountFilterControls(root,{initialState,onChange,now=()=>new Date(),postcodeEnabled=false,postcodeLookup,postcodePresentation=null}){
   if(!root||typeof onChange!=="function")throw new TypeError("Filter root and change callback required");
   let state=initialState,disposed=false,radiusControls=null;
   const doc=root.ownerDocument,abort=new AbortController();
@@ -78,9 +78,13 @@ export function mountFilterControls(root,{initialState,onChange,now=()=>new Date
   if(!postcodeEnabled){
     el("p",radiusGroup,"Postcode lookup is not enabled yet. Verified venue coordinates and public lookup checks are required before release.");
   }else{
-    el("p",radiusGroup,postcodeDisclosure+" Events without a verified venue point cannot match a radius. Borough and radius filters must both match when selected.");
-    el("p",radiusGroup,postcodeAttribution);
-    const postcode=input(radiusGroup,"filter-postcode","UK postcode","text");
+    el("p",radiusGroup,(postcodePresentation?.disclosure??postcodeDisclosure)+" Events without a verified venue point cannot match a radius. Borough and radius filters must both match when selected.");
+    el("p",radiusGroup,postcodePresentation?.attribution??postcodeAttribution);
+    if(postcodePresentation?.licenceUrl){
+      const licence=el("a",radiusGroup,"Open Government Licence");
+      licence.href=postcodePresentation.licenceUrl;
+    }
+    const postcode=input(radiusGroup,"filter-postcode",postcodePresentation?.label??"UK postcode","text");
     postcode.autocomplete="off";postcode.spellcheck=false;postcode.maxLength=12;
     const milesLabel=el("label",radiusGroup,"Radius (miles)");milesLabel.htmlFor="filter-radius-miles";
     const miles=el("select",milesLabel);miles.id=milesLabel.htmlFor;

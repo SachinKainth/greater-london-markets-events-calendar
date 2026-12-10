@@ -9,7 +9,7 @@ export function hasActiveFilters(state){
   const a=state.admission,g=state.geography;
   return Boolean(state.query.trim()||state.categories.length||state.from||state.to||g.boroughIds.length||g.radius||a.status!=="all"||a.minPence!==null||a.maxPence!==null||a.includeUnknown);
 }
-export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>new Date(),browser=globalThis.window,postcodeEnabled=false,postcodeLookup}){
+export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>new Date(),browser=globalThis.window,postcodeEnabled=false,postcodeLookup,postcodePresentation}){
   const index=buildOccurrenceIndex(calendarData);
   const known={borough:0,coordinates:0,admission:0};
   for(const entry of index.occurrences){
@@ -21,7 +21,7 @@ export function mountCalendarSearch(calendarData,{root,status,coverage,now=()=>n
   if(coverage)coverage.textContent="Evidence coverage for "+calendarData.year+" (dated occurrences, including usual patterns): "+known.borough+" of "+index.occurrences.length+" have verified boroughs; "+known.admission+" have verified general admission; "+known.coordinates+" have verified venue coordinates. Missing information is excluded by the corresponding strict filter. "+(postcodeEnabled?"Postcode radius uses verified venue points and straight-line distance.":"Postcode search is not enabled.");
   let state=readFilterUrl(index.year,browser.location.search);
   const abort=new browser.AbortController();
-  const adapter=mountFilterControls(root,{initialState:state,now,postcodeEnabled,postcodeLookup,onChange(next){
+  const adapter=mountFilterControls(root,{initialState:state,now,postcodeEnabled,postcodeLookup,postcodePresentation,onChange(next){
     state=next;
     const search=writeFilterUrl(state,browser.location.search);
     browser.history.replaceState(browser.history.state,"",browser.location.pathname+(search?"?"+search:"")+browser.location.hash);

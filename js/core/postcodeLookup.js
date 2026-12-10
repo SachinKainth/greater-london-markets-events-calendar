@@ -36,6 +36,7 @@ export const lookupMessages=Object.freeze({
   invalid:"Enter a complete UK postcode, for example SW1A 1AA.",
   "invalid-radius":"Choose a radius between 0.25 and 50 miles.",
   "not-found":"This postcode was not recognised or is no longer active.",
+  "unsupported-region":"This release supports Great Britain postcodes only. Northern Ireland postcodes are not supported.",
   busy:"The postcode service is busy. Please try again.",
   unavailable:"Postcode lookup is unavailable. You can still use the other filters.",
   "no-coordinates":"No usable coordinates were returned for this postcode.",
