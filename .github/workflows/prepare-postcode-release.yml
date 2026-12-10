@@ -6,6 +6,11 @@ on:
         description: 'Enter PREPARE GB CANDIDATE DRAFT (no publication)'
         required: true
         type: string
+      owner_confirmed_immutability:
+        description: 'I confirmed release immutability is enabled in repository Settings (draft only)'
+        required: true
+        type: boolean
+        default: false
 permissions:
   contents: read
 concurrency:
@@ -28,12 +33,14 @@ jobs:
       - name: Check immutable release setting and absence of existing tag
         env:
           GH_TOKEN: ${{ github.token }}
+          OWNER_CONFIRMED_IMMUTABILITY: ${{ inputs.owner_confirmed_immutability }}
         run: |
-          gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq '.enabled' | grep -Fx true
+          bash scripts/ci/check-postcode-draft-immutability.sh
           digest="$(python -c 'import json; print(json.load(open("docs/architecture/postcode-candidate-lock.json"))["provenanceSha256"])')"
           [[ "$digest" =~ ^[0-9a-f]{64}$ ]]
           tag="postcode-gb-$digest"
-          if gh release view "$tag" --repo "$GITHUB_REPOSITORY"; then
+          release_tags="$(gh api --paginate "repos/$GITHUB_REPOSITORY/releases?per_page=100" --jq '.[].tag_name')"
+          if grep -Fxq "$tag" <<< "$release_tags"; then
             echo "Release already exists; never overwrite"; exit 1
           fi
           if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then
@@ -63,7 +70,8 @@ jobs:
       - name: Create unpublished draft with reviewed-input assets
         env:
           GH_TOKEN: ${{ github.token }}
+          OWNER_CONFIRMED_IMMUTABILITY: ${{ inputs.owner_confirmed_immutability }}
         run: |
-          gh api "repos/$GITHUB_REPOSITORY/immutable-releases" --jq '.enabled' | grep -Fx true
+          bash scripts/ci/check-postcode-draft-immutability.sh
           gh release create "$POSTCODE_TAG" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --draft --title "$POSTCODE_TAG" --notes 'GB-only Code-Point Open candidate. Review archive-report.json and licence.txt before publishing. No production feature enablement.' "$RUNNER_TEMP/$POSTCODE_TAG.zip" "$RUNNER_TEMP/archive-report.json" "$RUNNER_TEMP/candidate-verification.json" "$RUNNER_TEMP/licence.txt"
           gh release view "$POSTCODE_TAG" --repo "$GITHUB_REPOSITORY" --json isDraft --jq '.isDraft' | grep -Fx true
