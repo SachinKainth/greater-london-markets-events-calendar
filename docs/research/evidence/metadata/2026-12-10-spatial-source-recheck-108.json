@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Review only: named venue footprints for two high-frequency markets; no spatial data copied",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "woodStreetIndoorMarket",
+      "observations": [
+        {
+          "url": "https://woodstreetindoormarket.co.uk/visit.html",
+          "field": "venue scope",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "98 and 102 Wood Street serve the same single-loop indoor market; current entrance distinctions stated",
+          "locator": "Where and Inside the market",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/wood-street-indoor-market",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council uses 98–100 Wood Street E17 3HX; map link to Google Maps, not an open coordinate dataset",
+          "locator": "Address and map link",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.walthamforest.gov.uk/planning-and-building-control/design-and-conservation/conservation-areas-and-listed-buildings",
+          "field": "spatial data availability",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "OGL GeoPackage download under statutory listed buildings, separate PDF for locally listed buildings",
+          "locator": "Statutory and locally listed building headings",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://talk.walthamforest.gov.uk/what-is-a-local-list",
+          "field": "dataset scope",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Local list excludes nationally designated listed buildings",
+          "locator": "What is included",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://walthamforestecho.co.uk/2024/10/01/council-adds-93-buildings-and-structures-to-updated-local-heritage-list/",
+          "field": "heritage identity",
+          "sourceRole": "secondary local news",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Wood Street Market added to local heritage list",
+          "locator": "Search result",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://mapcarta.com/W205895206",
+          "field": "spatial candidate",
+          "sourceRole": "secondary map directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Named Wood Street Market mapped as a marketplace; OSM way identifier lead",
+          "locator": "Search result",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "reason": "Operator confirms one building, but statutory GIS is not established to cover this local-list asset. No FHRS results from targeted indexed search. OSM way lead not retrieved or licensed for integration yet. No coordinates promoted."
+    },
+    {
+      "eventId": "dealPorterSquareMarket",
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market at 21 Surrey Quays Road SE16 7AR by Canada Water station and library",
+          "locator": "Market address",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://mapcarta.com/W280785506",
+          "field": "spatial candidate",
+          "sourceRole": "secondary map directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Named Deal Porter Square OSM way 280785506 near library",
+          "locator": "Search result",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.openstreetmap.org/way/280785506",
+          "field": "spatial candidate",
+          "sourceRole": "community spatial data publisher",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct way lookup",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "reason": "Named mapped square is a useful lead, but actual geometry and relation to market extent not established. Retain batch 102 premises-point deferral."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://www.openstreetmap.org/copyright",
+          "field": "licence",
+          "sourceRole": "primary spatial data publisher",
+          "outcome": "retrieved-page-text",
+          "observedValue": "ODbL attribution and database share-alike conditions apply; review integration obligations before importing geometry",
+          "locator": "OpenStreetMap licensing and How to credit",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/gla-high-street-boundaries-2rq4w",
+          "field": "dataset scope",
+          "sourceRole": "official GLA datastore",
+          "outcome": "search-result-excerpt",
+          "observedValue": "OGL high-street boundaries; not necessarily market footprints",
+          "locator": "Search result",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "decision": "No geometry or coordinates copied. Evaluate separate ODbL source layer with attribution and distribution obligations before bulk use; do not equate town centre/high-street polygons with market venue."
+    }
+  ]
+}
