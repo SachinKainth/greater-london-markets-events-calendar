@@ -38,7 +38,7 @@ test("Newham and Waltham Forest venue metadata is source-backed and scoped to lo
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(matchGeography(event,otherFilter).matches).toBe(false);
    expect(resolvedGeography({...event,location:"Different venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe(["veganFestivalWalthamstow","walthamstowFlea"].includes(id)?"paid":["walthamstowMarket","lfmWalthamstow"].includes(id)?"free":"unknown");
+   expect(matchAdmission(event.admission).status).toBe(["veganFestivalWalthamstow","walthamstowFlea"].includes(id)?"paid":["walthamstowMarket","lfmWalthamstow","pilgrimsWayMarket","queensSquareMarket","stratfordIndoorMarket","stratfordOutdoorMarket","theGroveMarket","kellandRoadMarket","queensMarket"].includes(id)?"free":"unknown");
   }
  }
  expect(validateEventData(eventCatalog,[]).errors).toEqual([]);
