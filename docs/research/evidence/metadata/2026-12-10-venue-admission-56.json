@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 56 venue reference and admission review",
+  "records": [
+    {
+      "eventId": "gardenMuseumPlantFair",
+      "location": "Garden Museum, London",
+      "boroughId": "E09000022",
+      "coordinates": {
+        "latitude": 51.494984,
+        "longitude": -0.120122,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1080380",
+          "reviewedOn": "2026-12-10",
+          "method": "Historic England lists former Church of St Mary on Lambeth Road. Museum's own About Us identifies its premises as that former church, and Plant Heritage identifies the Garden Museum for the 11 April 2027 plant fair. Named building reference point, not stall or entrance. Textual NGR TQ 30597 79013 converted EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "listEntry": "1080380",
+      "originalGridReference": "TQ 30597 79013",
+      "corroboratingUrls": [
+        "https://www.gardenmuseum.org.uk/about-us/",
+        "https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/"
+      ],
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    },
+    {
+      "eventId": "stJamesStreetFoodMarket",
+      "location": "St James's Church, 197 Piccadilly, London W1J 9LL",
+      "boroughId": "E09000033",
+      "coordinates": {
+        "latitude": 51.508656,
+        "longitude": -0.136679,
+        "precision": "venue",
+        "verification": "verified",
+        "source": {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1226621",
+          "reviewedOn": "2026-12-10",
+          "method": "Historic England lists St James's Church on Piccadilly; church's own market page gives its address as 197 Piccadilly. Reference point for named church premises, not individual market pitches or entrance. Textual NGR TQ 29409 80504 converted EPSG:27700 to EPSG:4326 via pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimal places. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
+        }
+      },
+      "listEntry": "1226621",
+      "originalGridReference": "TQ 29409 80504",
+      "corroboratingUrls": [
+        "https://www.sjp.org.uk/whats-on/street-food-market/"
+      ],
+      "licence": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "ealingRecordFair",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1079392",
+      "reason": "Current textual NGR TQ 17717 80760 differs materially from legacy listing NGR TQ1667382973; fair takes place in church hall behind main church, not confirmed point. Do not promote."
+    },
+    {
+      "eventId": "nmmLunarNewYear",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+      "reason": "Statutory National Maritime Museum listing actually describes Queen's House central block; no main museum building point established."
+    },
+    {
+      "eventId": "nmmOutAtSea",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+      "reason": "Same Queen's House mismatch; do not reuse coordinate."
+    },
+    {
+      "eventId": "docklandsLunarNewYear",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1242440",
+      "reason": "Listing covers multiple warehouses and offices; no independently established No. 1 Warehouse point."
+    },
+    {
+      "eventId": "stokeNewingtonFarmersMarket",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1208912",
+      "reason": "Search result identifies Islington church, not the Hackney venue. No coordinate established."
+    },
+    {
+      "eventId": "gardenMuseumPlantFair",
+      "url": "https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/",
+      "reason": "2027 admission expressly TBC; normal £5 tariff not confirmed for edition."
+    }
+  ]
+}
