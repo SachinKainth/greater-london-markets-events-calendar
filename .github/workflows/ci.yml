@@ -34,6 +34,8 @@ jobs:
       - name: Verify public site staging
         run: |
           python3 scripts/metadata/test_stage_public_site.py
+          python3 scripts/metadata/test_stage_cloudflare_site.py
+          python3 scripts/metadata/stage_cloudflare_site.py check
           python3 scripts/metadata/stage_public_site.py --repo "$GITHUB_WORKSPACE" --destination "$RUNNER_TEMP/verified-public-site"
 
       - name: Test Pages artifact readiness
