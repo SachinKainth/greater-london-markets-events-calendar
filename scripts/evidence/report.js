@@ -5,14 +5,21 @@ import {readRechecks} from "./rechecks.js";
 import {readResidualReviews} from "./integratedEvidenceAudit.js";
 import {reviewHistoryIndex,unifiedEventHistory,unifiedSourceHistory,exportLaterHistory} from "./unifiedHistory.js";
 import {readMetadataHistory,metadataHistorySummary,attachMetadataHistory} from "./metadataHistory.js";
+import {readGapReviews,summarizeGapReviews,eventGapReviews,sourceGapReviews} from "./metadataGapReviews.js";
 const root=process.cwd(),db=readEvidenceDatabase(root);
 const [flag,arg]=process.argv.slice(2);
 const later=()=>reviewHistoryIndex(readRechecks(root),readResidualReviews(root));
 if (!flag) console.log(JSON.stringify(databaseSummary(db),null,2));
-else if (flag==="--metadata-audit") console.log(JSON.stringify(metadataHistorySummary(readMetadataHistory(root)),null,2));
+else if (flag==="--metadata-audit") {
+ const summary=metadataHistorySummary(readMetadataHistory(root));
+ console.log(JSON.stringify({...summary,gapReview:summarizeGapReviews(summary.gaps,readGapReviews(root))},null,2));
+}
 else if ((flag==="--event"||flag==="--source")&&arg) {
   const historical=flag==="--event"?unifiedEventHistory(db,later(),arg):unifiedSourceHistory(archivedSourceRegistry(db,readSourceRoleReviews(root)),later(),arg);
-  const result=attachMetadataHistory(historical,readMetadataHistory(root),flag==="--event"?{eventKey:arg}:{source:arg});
+  const history=attachMetadataHistory(historical,readMetadataHistory(root),flag==="--event"?{eventKey:arg}:{source:arg});
+  const reviews=readGapReviews(root);
+  const gapReviews=flag==="--event"?eventGapReviews(reviews,[arg,historical?.production?.id,...(historical?.candidate?.productionIds??[])].filter(Boolean)):sourceGapReviews(reviews,arg);
+  const result=history||gapReviews.length?{...(history??{}),metadataGapReviews:gapReviews}:null;
   if(!result) { console.error("Unknown event, candidate or source: "+arg);process.exitCode=1; }
   else console.log(JSON.stringify(result,null,2));
 } else if (flag==="--csv"&&arg) process.stdout.write(toCsv(exportEvidence(db,arg)));
