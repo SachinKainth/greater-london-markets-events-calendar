@@ -17,10 +17,14 @@
         {
           "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
           "pointer": "/candidates/0",
-          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+          "relation": "same-change-evidence"
         }
       ],
-      "note": "Recovered exact historical job log; fresh venue recheck distinguishes two addresses. Documentation recovered, coordinate remains unknown."
+      "note": "Recovered exact historical job log; fresh venue recheck distinguishes two addresses. Documentation recovered, coordinate remains unknown.",
+      "supersedes": {
+        "path": "docs/research/evidence/metadata-audits/2026-12-10-direct-url-gap-review-105.json",
+        "pointer": "/reviews/39"
+      }
     },
     {
       "original": {
@@ -61,10 +65,14 @@
         {
           "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
           "pointer": "/deferred/0",
-          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+          "relation": "same-change-evidence"
         }
       ],
-      "note": "October and November later evidence linked; March rechecked, tariff unknown. Original batch 81 attempted URL(s) still not recoverable."
+      "note": "October and November later evidence linked; March rechecked, tariff unknown. Original batch 81 attempted URL(s) still not recoverable.",
+      "supersedes": {
+        "path": "docs/research/evidence/metadata-audits/2026-12-10-direct-url-gap-review-105.json",
+        "pointer": "/reviews/8"
+      }
     }
   ]
 }
