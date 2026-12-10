@@ -1,5 +1,5 @@
 import unittest
-from postcode_release_preflight import inspect
+from postcode_release_preflight import inspect, assert_draft_setting
 
 LOCK = {"status": "candidate-only", "scope": "GB", "provenanceSha256": "a" * 64}
 TAG = "postcode-gb-" + "a" * 64
@@ -37,6 +37,15 @@ class PreflightTest(unittest.TestCase):
         self.assertEqual(result["releaseState"], "unknown")
         self.assertEqual(result["tagState"], "unknown")
         self.assertTrue(result["blockers"])
+
+    def test_owner_attested_draft_only(self):
+        self.assertIn("API confirmed", assert_draft_setting(True, lambda _: (200, {"enabled": True})))
+        self.assertIn("draft only", assert_draft_setting(True, lambda _: (403, None)))
+        for response in [(200, {"enabled": False}), (200, {"enabled": "true"}), (401, None), (404, None), (500, None), (None, None)]:
+            with self.assertRaises(ValueError):
+                assert_draft_setting(True, lambda _: response)
+        with self.assertRaises(ValueError):
+            assert_draft_setting(False, lambda _: (403, None))
 
 if __name__ == "__main__":
     unittest.main()

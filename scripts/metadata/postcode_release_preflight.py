@@ -1,6 +1,7 @@
 """Read-only release readiness diagnostic. Never create a release, change settings or enable lookup."""
 import argparse
 import json
+import os
 import re
 import subprocess
 from pathlib import Path
@@ -18,6 +19,17 @@ def get(endpoint):
         return 200, json.loads(result.stdout)
     except ValueError:
         return None, None
+
+def assert_draft_setting(owner_confirmed, fetch=get):
+    """Draft only. Never use this assertion to approve a published snapshot."""
+    if owner_confirmed is not True:
+        raise ValueError("Repository owner must explicitly confirm the setting")
+    status, data = fetch("repos/" + REPO + "/immutable-releases")
+    if status == 200 and isinstance(data, dict) and data.get("enabled") is True:
+        return "API confirmed enabled"
+    if status == 403:
+        return "Administration-read unavailable (403); owner attested enabled; draft only"
+    raise ValueError("Immutability disabled or not verifiable; refuse draft")
 
 def inspect(lock, fetch=get):
     digest = lock.get("provenanceSha256")
@@ -54,9 +66,15 @@ def inspect(lock, fetch=get):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--lock", type=Path, required=True)
-    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--lock", type=Path)
+    parser.add_argument("--output", type=Path)
+    parser.add_argument("--assert-draft-setting", action="store_true")
     args = parser.parse_args()
+    if args.assert_draft_setting:
+        print(assert_draft_setting(os.environ.get("OWNER_CONFIRMED_IMMUTABILITY") == "true"))
+        raise SystemExit(0)
+    if not args.lock or not args.output:
+        parser.error("--lock and --output are required for diagnostic mode")
     report = inspect(json.loads(args.lock.read_text(encoding="utf-8")))
     content = json.dumps(report, indent=2) + "\n"
     args.output.write_text(content, encoding="utf-8")
