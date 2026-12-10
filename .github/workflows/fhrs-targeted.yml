@@ -1,0 +1,25 @@
+name: FHRS targeted venue evidence
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - 'scripts/metadata/fhrs_targeted.py'
+      - '.github/workflows/fhrs-targeted.yml'
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Validate targeted lookup and fetch public venue evidence
+        run: python3 scripts/metadata/fhrs_targeted.py --self-test --output "$RUNNER_TEMP/fhrs-targeted.json"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: fhrs-targeted-venue-evidence
+          path: ${{ runner.temp }}/fhrs-targeted.json
+          if-no-files-found: error
+          retention-days: 14
