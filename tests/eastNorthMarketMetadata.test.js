@@ -41,7 +41,7 @@ const groups = {
     "stroudGreenMarket"
   ]
 };
-const free = ["columbiaRoadFlowerMarket","brickLaneStreetMarket","whitechapelMarket","watneyMarket","chapelMarket","exmouthMarket","broadwayMarket","ridleyRoadMarket","ridleyRoadSundayCollective","chatsworthRoadMarket","stroudGreenMarket","dealPorterSquareMarket","lfmIslington","tufnellParkMarket"];
+const free = ["columbiaRoadFlowerMarket","brickLaneStreetMarket","whitechapelMarket","watneyMarket","chapelMarket","exmouthMarket","broadwayMarket","ridleyRoadMarket","ridleyRoadSundayCollective","chatsworthRoadMarket","stroudGreenMarket","dealPorterSquareMarket","lfmIslington","tufnellParkMarket","camdenPassageMarket","chrispStreetMarket","eastStreetMarket","nagsHeadIndoorMarket","romanRoadSquareMarket","whitecrossStreetMarket","romanRoadMarket","hoxtonStreetMarket"];
 test("third metadata batch uses verified boroughs and no estimated coordinates",()=>{
  for(const [boroughId,ids] of Object.entries(groups)){
   const filter=normaliseGeographyFilter({boroughIds:[boroughId]});
