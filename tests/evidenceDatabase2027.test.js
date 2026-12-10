@@ -191,7 +191,24 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,admission:record.admission}};
     });
     expect(judysReconciled.size).toBe(4);
-    expect([...judysCorrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const batch57=json("docs/research/evidence/metadata/2026-12-10-admission-57.json");
+    const batch57ByKey=new Map(batch57.admissionRecords.map(r=>[r.date+"|"+r.eventId,r]));
+    expect(batch57.admissionRecords).toHaveLength(7);
+    expect([...batch57ByKey.keys()].sort()).toEqual(["2027-01-09|adventureTravelShow","2027-01-10|adventureTravelShow","2027-01-24|londonFilmFair","2027-04-04|londonFilmFair","2027-06-06|londonFilmFair","2027-09-05|londonFilmFair","2027-11-07|londonFilmFair"]);
+    const batch57Reconciled=new Set();
+    const batch57Corrected=judysCorrected.map(e=>{
+      const key=e.date+"|"+e.eventId;
+      const record=batch57ByKey.get(key);
+      if(!record)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(record.url);
+      expect(record.admission.evidence.reviewedOn).toBe(batch57.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      batch57Reconciled.add(key);
+      return {...e,overrides:{...e.overrides,admission:record.admission}};
+    });
+    expect(batch57Reconciled.size).toBe(7);
+    expect([...batch57Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);

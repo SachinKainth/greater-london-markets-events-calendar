@@ -191,7 +191,41 @@
       "date": "2027-01-09",
       "eventId": "adventureTravelShow",
       "overrides": {
-        "time": "09:30–17:30"
+        "time": "09:30–17:30",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult advance admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1100
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 5–15 advance admission",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.adventureshow.com/tickets",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "2027 organiser ticket page advertises £11 adult and £4 child aged 5–15 advance admission; booking fee per order, amount unknown. Applies to 9–10 January 2027, corroborated by dated venue/travel page. No door price or free child ticket assumed."
+        }
       }
     },
     {
@@ -216,7 +250,41 @@
       "date": "2027-01-10",
       "eventId": "adventureTravelShow",
       "overrides": {
-        "time": "09:30–16:00"
+        "time": "09:30–16:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult advance admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1100
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 5–15 advance admission",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://www.adventureshow.com/tickets",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "2027 organiser ticket page advertises £11 adult and £4 child aged 5–15 advance admission; booking fee per order, amount unknown. Applies to 9–10 January 2027, corroborated by dated venue/travel page. No door price or free child ticket assumed."
+        }
       }
     },
     {
@@ -723,7 +791,55 @@
       "eventId": "londonFilmFair",
       "overrides": {
         "time": "08:00–16:00 (standard entry from 10:00)",
-        "link": "https://londonfilmconvention.co.uk/event/january-2027/"
+        "link": "https://londonfilmconvention.co.uk/event/january-2027/",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 08:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult standard entry",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 750
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmconvention.co.uk/event/january-2027/",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing confirms £12 early bird, £7.50 adult standard, £6 pensioner/student or child 4–12, all plus unstated booking fee. FAQ confirms under-fours free with valid accompanying parent ticket. Optional autographs and photo sessions separate. No confirmed door tariff."
+        }
       }
     },
     {
@@ -2342,7 +2458,55 @@
       "eventId": "londonFilmFair",
       "overrides": {
         "time": "08:00–16:00 (standard entry from 10:00)",
-        "link": "https://londonfilmconvention.co.uk/event/april-2027/"
+        "link": "https://londonfilmconvention.co.uk/event/april-2027/",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 08:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult standard entry",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 750
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmconvention.co.uk/event/april-2027/",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing confirms £12 early bird, £7.50 adult standard, £6 pensioner/student or child 4–12, all plus unstated booking fee. FAQ confirms under-fours free with valid accompanying parent ticket. Optional autographs and photo sessions separate. No confirmed door tariff."
+        }
       }
     },
     {
@@ -3385,7 +3549,55 @@
       "eventId": "londonFilmFair",
       "overrides": {
         "time": "08:00–16:00 (standard entry from 10:00)",
-        "link": "https://londonfilmconvention.co.uk/event/june-2027/"
+        "link": "https://londonfilmconvention.co.uk/event/june-2027/",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 08:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult standard entry",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 750
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmconvention.co.uk/event/june-2027/",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing confirms £12 early bird, £7.50 adult standard, £6 pensioner/student or child 4–12, all plus unstated booking fee. FAQ confirms under-fours free with valid accompanying parent ticket. Optional autographs and photo sessions separate. No confirmed door tariff."
+        }
       }
     },
     {
@@ -4023,7 +4235,55 @@
       "eventId": "londonFilmFair",
       "overrides": {
         "time": "08:00–16:00 (standard entry from 10:00)",
-        "link": "https://londonfilmconvention.co.uk/event/september-2027/"
+        "link": "https://londonfilmconvention.co.uk/event/september-2027/",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 08:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult standard entry",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 750
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmconvention.co.uk/event/september-2027/",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing confirms £12 early bird, £7.50 adult standard, £6 pensioner/student or child 4–12, all plus unstated booking fee. FAQ confirms under-fours free with valid accompanying parent ticket. Optional autographs and photo sessions separate. No confirmed door tariff."
+        }
       }
     },
     {
@@ -4577,7 +4837,55 @@
       "eventId": "londonFilmFair",
       "overrides": {
         "time": "08:00–16:00 (standard entry from 10:00)",
-        "link": "https://londonfilmconvention.co.uk/event/november-2027/"
+        "link": "https://londonfilmconvention.co.uk/event/november-2027/",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Adult early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 08:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1200
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Adult standard entry",
+              "audience": "general",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 750
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Child aged 4–12",
+              "audience": "child",
+              "purpose": "admission",
+              "session": "From 10:00",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://londonfilmconvention.co.uk/event/november-2027/",
+            "reviewedOn": "2026-12-10",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser listing confirms £12 early bird, £7.50 adult standard, £6 pensioner/student or child 4–12, all plus unstated booking fee. FAQ confirms under-fours free with valid accompanying parent ticket. Optional autographs and photo sessions separate. No confirmed door tariff."
+        }
       }
     },
     {
