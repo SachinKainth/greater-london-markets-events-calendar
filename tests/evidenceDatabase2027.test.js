@@ -308,7 +308,22 @@ describe("2027 provenance database frozen inventory and migration",()=>{
       return {...e,overrides:{...e.overrides,geography:record.geography}};
     });
     expect(borough68Seen.size).toBe(15);
-    expect([...borough68Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
+    const april70=json("docs/research/evidence/metadata/2026-12-10-admission-70.json");
+    const april70ByKey=new Map(april70.admissionRecords.map(r=>[r.date+"|"+r.eventId,r]));
+    expect(april70ByKey.size).toBe(2);
+    const april70Seen=new Set();
+    const april70Corrected=borough68Corrected.map(e=>{
+      const key=e.date+"|"+e.eventId,record=april70ByKey.get(key);
+      if(!record)return e;
+      expect(e.overrides?.admission).toBeUndefined();
+      expect(record.admission.evidence.url).toBe(record.url);
+      expect(record.admission.evidence.reviewedOn).toBe(april70.reviewedOn);
+      expect(record.admission.evidence.verification).toBe("verified");
+      april70Seen.add(key);
+      return {...e,overrides:{...e.overrides,admission:record.admission}};
+    });
+    expect(april70Seen.size).toBe(2);
+    expect([...april70Corrected,...newlyAnnouncedCarBoot].sort(byKey)).toEqual([...calendarData.individualEvents].sort(byKey));
     const byId=(a,b)=>a.eventId.localeCompare(b.eventId);
     // Preserve the frozen migration inventory; apply only explicitly evidenced live corrections.
     const frozenRules=db.inventory.production.flatMap(p=>p.normalRule?[p.normalRule]:[]);
