@@ -6,6 +6,7 @@ on:
       - 'docs/architecture/postcode-candidate-lock.json'
       - 'scripts/metadata/verify_postcode_candidate.py'
       - 'scripts/metadata/test_postcode_candidate.py'
+      - 'scripts/metadata/package_postcode_snapshot.py'
       - '.github/workflows/postcode-candidate-lock.yml'
 permissions:
   contents: read
@@ -41,9 +42,26 @@ jobs:
           python scripts/metadata/verify_postcode_candidate.py --lock "$lock" --build-report "$RUNNER_TEMP/report.json" --snapshot "$RUNNER_TEMP/staged" > "$RUNNER_TEMP/candidate-verification.json"
           test -s "$RUNNER_TEMP/candidate-verification.json"
           cat "$RUNNER_TEMP/candidate-verification.json"
+      - name: Test portable archive and verified restoration
+        run: |
+          digest="$(python -c 'import json; print(json.load(open("docs/architecture/postcode-candidate-lock.json"))["provenanceSha256"])')"
+          python scripts/metadata/package_postcode_snapshot.py package --snapshot "$RUNNER_TEMP/staged" --expected-sha256 "$digest" --archive "$RUNNER_TEMP/snapshot.zip" > "$RUNNER_TEMP/archive-report.json"
+          python scripts/metadata/package_postcode_snapshot.py package --snapshot "$RUNNER_TEMP/staged" --expected-sha256 "$digest" --archive "$RUNNER_TEMP/repeat.zip" > "$RUNNER_TEMP/repeat-archive-report.json"
+          cmp "$RUNNER_TEMP/archive-report.json" "$RUNNER_TEMP/repeat-archive-report.json"
+          archive_sha="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["archiveSha256"])' "$RUNNER_TEMP/archive-report.json")"
+          python scripts/metadata/package_postcode_snapshot.py restore --archive "$RUNNER_TEMP/snapshot.zip" --archive-sha256 "$archive_sha" --expected-sha256 "$digest" --destination "$RUNNER_TEMP/restored"
+          python scripts/metadata/verify_postcode_candidate.py --lock docs/architecture/postcode-candidate-lock.json --build-report "$RUNNER_TEMP/report.json" --snapshot "$RUNNER_TEMP/restored" > "$RUNNER_TEMP/restored-verification.json"
+          cmp "$RUNNER_TEMP/candidate-verification.json" "$RUNNER_TEMP/restored-verification.json"
+          if python scripts/metadata/package_postcode_snapshot.py restore --archive "$RUNNER_TEMP/snapshot.zip" --archive-sha256 "$(printf '%064d' 0)" --expected-sha256 "$digest" --destination "$RUNNER_TEMP/rejected"; then
+            echo "Unexpectedly accepted wrong archive digest"; exit 1
+          fi
+          test ! -e "$RUNNER_TEMP/rejected"
       - uses: actions/upload-artifact@v7
         with:
           name: candidate-verification
-          path: ${{ runner.temp }}/candidate-verification.json
+          path: |
+            ${{ runner.temp }}/candidate-verification.json
+            ${{ runner.temp }}/archive-report.json
+            ${{ runner.temp }}/restored-verification.json
           if-no-files-found: error
           retention-days: 14
