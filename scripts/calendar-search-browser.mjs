@@ -127,7 +127,7 @@ try{
    }finally{await context.close();}
   }
  }
- // Exercise postcode UI in the real application with a response-only gate and a mocked external provider.
+ // Exercise the static postcode UI with a response-only release configuration and same-origin fixtures.
  for(const year of [2026,2027]){
   const index=buildOccurrenceIndex(await getCalendarData(year)),initial=initialFilterState(year);
   const sample=index.occurrences.find(o=>resolvedGeography(o.event).point&&resolvedGeography(o.event).boroughId);
@@ -139,17 +139,24 @@ try{
    try{
     const page=await context.newPage(),errors=[],requests=[];
     page.on("pageerror",error=>errors.push(String(error)));
-    await page.route("**/js/app.js",async route=>{
+    const digest="a".repeat(64),release="2026-12-10",externalRequests=[];
+    await page.route("**/config/postcode.config.js",async route=>{
       const response=await route.fetch(),body=await response.text();
-      const enabled=body.replace("mountCalendarSearch(calendarData,{root,status,coverage:", "mountCalendarSearch(calendarData,{root,status,postcodeEnabled:true,coverage:");
-      assert.notEqual(enabled,body,"Postcode test injection no longer matches");
+      const enabled=body.replace("enabled:false,snapshotSha256:null", "enabled:true,snapshotSha256:"+JSON.stringify(digest));
+      assert.notEqual(enabled,body,"Postcode release fixture injection no longer matches");
       await route.fulfill({response,body:enabled});
     });
     await page.route("https://api.postcodes.io/**",async route=>{
-      const url=new URL(route.request().url());requests.push(url.pathname);
-      const common={contentType:"application/json",headers:{"access-control-allow-origin":"*"}};
-      if(url.pathname.endsWith("/SW1A1AA"))await route.fulfill({...common,status:200,body:JSON.stringify({status:200,result:{postcode:"SW1A 1AA",...point}})});
-      else await route.fulfill({...common,status:404,body:JSON.stringify({status:404,error:"Postcode not found"})});
+      externalRequests.push(route.request().url());await route.abort();
+    });
+    await page.route("**/data/postcodes/snapshots/**",async route=>{
+      const path=new URL(route.request().url()).pathname;
+      requests.push(path);
+      assert(path.includes("/snapshots/"+digest+"/"));
+      const respond=body=>route.fulfill({contentType:"application/json",body:JSON.stringify(body)});
+      if(path.endsWith("/manifest.json"))await respond({schemaVersion:1,release,outwardCodes:["SW1A"]});
+      else if(path.endsWith("/"+release+"/SW1A.json"))await respond({schemaVersion:1,release,outward:"SW1A",units:{"1AA":[point.latitude,point.longitude]}});
+      else await route.fulfill({status:404,body:"unexpected shard"});
     });
     await page.goto(origin+"/"+year+"/calendar/index.html?keep=yes");
     const query=page.locator("#filter-query"),advanced=page.locator(".advanced-filters");
@@ -161,7 +168,8 @@ try{
     await postcode.fill("SW1A 1AA");assert.equal(requests.length,0);
     await page.getByRole("button",{name:"Apply postcode radius",exact:true}).click();
     await page.waitForFunction(()=>document.getElementById("filter-postcode-status")?.textContent==="Radius applied.");
-    assert.equal(requests.length,1);
+    assert.equal(requests.length,2);
+    assert(requests[0].endsWith('/manifest.json')&&requests[1].endsWith('/SW1A.json'));
     let state=reduceFilters(initial,{type:"geography",value:{radius:{origin:point,miles:5}}});
     async function expectRadiusMatches(){
       const matches=selectOccurrenceMatches(index,state),normal=matches.filter(m=>m.occurrence.kind==="normal").length;
@@ -177,7 +185,7 @@ try{
     await page.locator("#filter-borough-"+boroughId).check();
     state=reduceFilters(state,{type:"geography",value:{...state.geography,boroughIds:[boroughId]}});await expectRadiusMatches();
     await radius.selectOption("0.25");state=reduceFilters(state,{type:"geography",value:{...state.geography,radius:{origin:point,miles:0.25}}});
-    const closeMatches=await expectRadiusMatches();assert(sample?closeMatches>0:closeMatches===0);assert.equal(requests.length,1);
+    const closeMatches=await expectRadiusMatches();assert(sample?closeMatches>0:closeMatches===0);assert.equal(requests.length,2);
     await page.locator("#filter-admission").selectOption("free");state=reduceFilters(state,{type:"admission",value:{status:"free"}});await expectRadiusMatches();
     assert(!page.url().includes("SW1A")&&!page.url().includes("radius")&&!page.url().includes("latitude"));
     const axe=await new AxeBuilder({page}).analyze();assert(!axe.violations.some(v=>["serious","critical"].includes(v.impact)));
@@ -187,7 +195,12 @@ try{
     state=reduceFilters(state,{type:"geography",value:{boroughIds:[boroughId]}});await expectRadiusMatches();
     await postcode.fill("EC1A 1BB");await postcode.press("Enter");
     await page.waitForFunction(()=>document.getElementById("filter-postcode-status")?.textContent.includes("not recognised"));
-    assert.equal(requests.length,2);await expectRadiusMatches();
+    assert.equal(requests.length,3);await expectRadiusMatches();
+    await postcode.fill("BT1 5GS");await postcode.press("Enter");
+    await page.waitForFunction(()=>document.getElementById("filter-postcode-status")?.textContent.includes("Northern Ireland"));
+    assert.equal(requests.length,3);assert.deepEqual(externalRequests,[]);
+    assert(requests.every(path=>!path.includes('1AA')&&!path.includes('1BB')&&!path.includes('5GS')));
+    await expectRadiusMatches();
     await page.getByRole("button",{name:"Clear all filters",exact:true}).click();state=initial;await expectRadiusMatches();
     assert.equal(await postcode.inputValue(),"");assert.deepEqual(errors,[]);
     await page.screenshot({path:join(output,year+"-"+viewport+"-postcode.png")});
