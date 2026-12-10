@@ -2104,6 +2104,42 @@
           "method": "Listing identifies RHS Old Hall on Vincent Square, built 1904; RHS identifies Lindley Hall as same 1904 event venue. NGR TQ 29584 78933. Original statutory textual NGR converted from EPSG:27700 to EPSG:4326 using pyproj 3.7.2 Transformer.from_crs(27700,4326,always_xy=True); rounded to six decimal places. No map imagery used. Contains Historic England National Heritage List for England text information licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "paid",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early entry",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "10:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 1200
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "General session",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 600
+          },
+          "mandatoryFeePence": null
+        }
+      ],
+      "evidence": {
+        "url": "https://vip-24.com/venues/london-victoria/",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Standing venue-specific buyer tariffs linked from 2027 diary (30 Jan, 10 Apr, 4 Sep, 27 Nov). Booking fees unknown; organiser's 12:00am general admission label conflicts with January calendar's noon session. Do not infer a midnight session or alter hours."
     }
   },
   "vipRecordWembley": {
@@ -2135,6 +2171,54 @@
           "method": "FHRS Brent extract, records 1095527, 1095501, 1095532: BOXPARK Trading and multiple units at 18 Olympic Way, HA9 0JT. Exact named venue and address reconciled against organiser and venue sources. WGS84 premises reference point, not a room or entrance. Multiple records sharing a point are not independent spatial measurements. Actions run 48430571931 artifact 16346557487; extract SHA-256 3be034334b2ec6617ea06749c0892b71e57622fc93ddfee77d013651ac46c7f5. Contains Food Standards Agency data licensed under the Open Government Licence v3.0."
         }
       }
+    },
+    "admission": {
+      "status": "free",
+      "currency": "GBP",
+      "options": [
+        {
+          "label": "Early bird",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "09:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 800
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "General admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "10:00",
+          "status": "paid",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 400
+          },
+          "mandatoryFeePence": null
+        },
+        {
+          "label": "Afternoon admission",
+          "audience": "general",
+          "purpose": "admission",
+          "session": "13:00–16:00",
+          "status": "free",
+          "price": {
+            "kind": "fixed",
+            "amountPence": 0
+          },
+          "mandatoryFeePence": 0
+        }
+      ],
+      "evidence": {
+        "url": "https://vip-24.com/venues/london-wembley-boxpark/",
+        "reviewedOn": "2026-12-10",
+        "verification": "verified"
+      },
+      "notes": "Venue-specific organiser policy linked directly from 18 April 2027 diary. Free general access only from 13:00. Paid-ticket mandatory fees not confirmed. Dated Eventbrite header says 09:00–15:00, body says public closing 16:00; no schedule changes."
     }
   },
   "adventureTravelShow": {

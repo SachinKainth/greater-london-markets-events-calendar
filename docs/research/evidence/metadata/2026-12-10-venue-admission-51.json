@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 51: official VIP venue-specific buyer tariffs and further FHRS scope review",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "vipRecordWembley",
+      "url": "https://vip-24.com/venues/london-wembley-boxpark/",
+      "corroboratingUrl": "https://vip-24.com/events-diary/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "09:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 800
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "10:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Afternoon admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "13:00–16:00",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://vip-24.com/venues/london-wembley-boxpark/",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Venue-specific organiser policy linked directly from 18 April 2027 diary. Free general access only from 13:00. Paid-ticket mandatory fees not confirmed. Dated Eventbrite header says 09:00–15:00, body says public closing 16:00; no schedule changes."
+      },
+      "additionalSources": [
+        "https://www.eventbrite.co.uk/e/big-record-fairs-for-wembley-box-park-fast-track-tickets-tickets-2003909198356"
+      ]
+    },
+    {
+      "eventId": "vipRecordVictoria",
+      "url": "https://vip-24.com/venues/london-victoria/",
+      "corroboratingUrl": "https://vip-24.com/events-diary/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early entry",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "10:00",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1200
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General admission",
+            "audience": "general",
+            "purpose": "admission",
+            "session": "General session",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://vip-24.com/venues/london-victoria/",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Standing venue-specific buyer tariffs linked from 2027 diary (30 Jan, 10 Apr, 4 Sep, 27 Nov). Booking fees unknown; organiser's 12:00am general admission label conflicts with January calendar's noon session. Do not infer a midnight session or alter hours."
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "lfmQueensPark",
+      "url": "https://www.lfm.org.uk/markets/queens-park/",
+      "reason": "School hosts market on grounds; FHRS school kitchen point is not established as market reference."
+    },
+    {
+      "eventId": "lfmWimbledon",
+      "url": "https://www.lfm.org.uk/markets/wimbledon/",
+      "reason": "School premises confirmed, but FHRS catering point not demonstrated to locate market grounds."
+    },
+    {
+      "eventId": "lfmNottingHill",
+      "url": "https://www.lfm.org.uk/markets-home/",
+      "reason": "Fox school market entrance on Edge Street; FHRS whole-school coffee shop record at Kensington Place does not establish market point."
+    },
+    {
+      "eventId": "slcDulwich",
+      "url": "https://www.solastcenturyfair.co.uk/next-events/dulwich-picture-gallery-2026-june",
+      "reason": "2026 event covers indoor and outdoor site; not evidence of 2027 free entry or precise point. Retain unknown."
+    }
+  ]
+}
