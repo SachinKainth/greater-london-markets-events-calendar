@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "South Harrow Market named premises site point; annual location override separately scoped",
+  "runId": 48619820471,
+  "jobId": 149414716876,
+  "licence": "https://ratings.food.gov.uk/terms-and-conditions",
+  "records": [
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "geography": {
+        "location": "Northolt Road, South Harrow HA2 0EU",
+        "borough": {
+          "id": "E09000015",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+            "reviewedOn": "2026-12-09",
+            "method": "Accessibility guide in the Harrow Council collection identifies South Harrow Market on Northolt Road HA2 0EU."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.565102,
+          "longitude": -0.353011,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://ratings.food.gov.uk/business/1958181",
+            "reviewedOn": "2026-12-10",
+            "method": "Four named South Harrow Market FHRS units at HA2 0EU, two explicitly on Northolt Road, have points within approximately 3 m of one another. Selected Unit 33 premises reference, shared with Unit 5; not a surveyed entrance or independently measured stall point. Harrow accessibility guide and VisitLondon identify the same market on Northolt Road. FHRS515en-GB.xml SHA-256 3954f9cfef21f3a479c585c2a5ca536a896ee89ea3dde19bd394f5ffe9a547d7; Actions run 48619820471 job 149414716876. WGS84 rounded to six decimals. Contains Food Standards Agency data licensed under OGL v3.0."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://ratings.food.gov.uk/business/1913684",
+        "https://ratings.food.gov.uk/business/1279006",
+        "https://ratings.food.gov.uk/business/1717838",
+        "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+        "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"
+      ],
+      "rawCoordinates": [
+        51.5651016,
+        -0.3530113
+      ]
+    }
+  ],
+  "normalRuleGeographyRecords": [
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "geography": {
+        "location": "Northolt Road, South Harrow, London (check entrance postcode)",
+        "borough": {
+          "id": "E09000015",
+          "verification": "verified",
+          "source": {
+            "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+            "reviewedOn": "2026-12-09",
+            "method": "Previously reviewed Harrow Council accessibility guide identifies South Harrow Market on Northolt Road. VisitLondon identifies the same market; annual override retains entrance postcode caution. Borough verified independently of entrance postcode; no coordinates inherited."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.565102,
+          "longitude": -0.353011,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://ratings.food.gov.uk/business/1958181",
+            "reviewedOn": "2026-12-10",
+            "method": "Four named South Harrow Market FHRS units at HA2 0EU, two explicitly on Northolt Road, have points within approximately 3 m of one another. Selected Unit 33 premises reference, shared with Unit 5; not a surveyed entrance or independently measured stall point. Harrow accessibility guide and VisitLondon identify the same market on Northolt Road. FHRS515en-GB.xml SHA-256 3954f9cfef21f3a479c585c2a5ca536a896ee89ea3dde19bd394f5ffe9a547d7; Actions run 48619820471 job 149414716876. WGS84 rounded to six decimals. Contains Food Standards Agency data licensed under OGL v3.0."
+          }
+        }
+      }
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "camdenMarket",
+      "reason": "Named premises points span distinct Market Hall and West Yard; need site reference evidence, not arbitrary trader point."
+    },
+    {
+      "eventId": "shepherdsBushMarket",
+      "reason": "Three geocodes cluster around railway arches; full linear market has two entrances. Need defensible site reference or explicit entrance evidence."
+    }
+  ]
+}
