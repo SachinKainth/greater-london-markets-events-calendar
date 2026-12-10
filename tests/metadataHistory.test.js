@@ -1,5 +1,5 @@
 /** @jest-environment node */
-import {indexMetadataBatches,readMetadataHistory,metadataEventHistory,metadataSourceHistory,metadataHistorySummary,metadataDocumentationAudit,attachMetadataHistory} from "../scripts/evidence/metadataHistory.js";
+import {indexMetadataBatches,readMetadataHistory,metadataEventHistory,metadataSourceHistory,metadataHistorySummary,metadataDocumentationAudit,metadataDocumentationTriage,attachMetadataHistory} from "../scripts/evidence/metadataHistory.js";
 test("indexes exact references, original record, event identity and deferrals without claiming verification",()=>{
  const source="https://example.invalid/venue?a=1";
  const record={eventId:"fixture",geography:{coordinates:{source:{url:source,reviewedOn:"2026-12-08"}}},corroboratingUrls:["https://example.invalid/secondary"]};
@@ -42,4 +42,19 @@ test("audit differentiates explicit consultation records from dated and bare ref
  expect(audit.bySection).toEqual({records:1,deferred:1});
  expect(audit.queue[1].missingSourceReference).toBe(true);
  expect(audit.queue[0].references.find(r=>r.level==="explicit-consultation-record").outcome).toBe("page-inaccessible-via-retrieval-tool");
+});
+
+test("triage links only exact same-record bare aliases and preserves separate claim sources",()=>{
+ const url="https://example.invalid/guide";
+ const observation={url,consultedOn:"2026-12-10",field:"admission",sourceRole:"secondary",outcome:"retrieved-page-text",observedValue:"free"};
+ const records=[{eventId:"fixture",url,observations:[observation],corroboratingUrls:[url,"https://example.invalid/other"],admission:{evidence:{url,reviewedOn:"2026-12-10"}}},{eventId:"other",url,reviewedOn:"2026-12-09"},{eventId:"third",url,observations:[observation],reviewedOn:"2026-12-09"}];
+ const entries=indexMetadataBatches([{path:"fixture.json",data:{reviewedOn:"2026-12-10",records}}]);
+ const audit=metadataDocumentationTriage(entries);
+ expect(audit.explicitReferences).toBe(2);
+ expect(audit.linkedAliasReferences).toBe(2);
+ expect(audit.remainingReferences).toBe(4);
+ expect(audit.queuedEntries).toBe(3);
+ expect(audit.aliases.every(a=>a.pointer==="/records/0")).toBe(true);
+ expect(audit.queue[0].remainingReferences.some(r=>r.pointer==="/admission/evidence/url")).toBe(true);
+ expect(metadataHistorySummary(entries).sourceReferences).toBe(8);
 });

@@ -68,6 +68,29 @@ function referenceDocumentation(record){
  visit(record);
  return result;
 }
+// Same-record URL aliases are not additional independent consultations.
+export function metadataDocumentationTriage(entries){
+ const counts={explicitReferences:0,linkedAliasReferences:0,remainingReferences:0};
+ const queue=[],aliases=[];
+ for(const entry of entries){
+  const details=new Map(referenceDocumentation(entry.record).map(r=>[r.pointer,r]));
+  const explicit=[...details.values()].filter(r=>r.level==="explicit-consultation-record");
+  const unresolved=[];
+  for(const ref of entry.sourceReferences){
+   const detail=details.get(ref.pointer);
+   if(detail?.level==="explicit-consultation-record"){counts.explicitReferences++;continue;}
+   // Only known bare alias fields; a separate claim's dated source is not an alias.
+   const aliasField=(ref.pointer==="/url"||/^\/corroboratingUrls\/\d+$/.test(ref.pointer));
+   const matching=aliasField?explicit.filter(x=>x.url===ref.url&&(!detail?.date||x.date===detail.date)):[];
+   if(matching.length){
+    counts.linkedAliasReferences++;
+    aliases.push({path:entry.path,pointer:entry.pointer,reference:ref,observationPointers:matching.map(x=>x.pointer)});
+   }else{counts.remainingReferences++;unresolved.push(ref);}
+  }
+  if(entry.eventIds.length&&(unresolved.length||!entry.sourceReferences.length))queue.push({path:entry.path,pointer:entry.pointer,eventIds:entry.eventIds,section:entry.section,remainingReferences:unresolved,missingSourceReference:!entry.sourceReferences.length});
+ }
+ return {...counts,queuedEntries:queue.length,aliases,queue,note:"Exact same-record top-level URL and corroboratingUrls aliases only. No cross-event, cross-date or claim-level inference. Raw reference counts and prior gap dispositions remain unchanged; linkage is not verification."};
+}
 export function metadataDocumentationAudit(entries){
  const counts={explicitConsultationRecords:0,datedReferences:0,undatedOrUnclassifiedReferences:0};
  const queue=[];
@@ -95,7 +118,7 @@ export function metadataHistorySummary(entries){
  .map(e=>({path:e.path,pointer:e.pointer,eventIds:e.eventIds,section:e.section,missingSourceReference:!e.sourceReferences.length,missingBatchDate:!/^\d{4}-\d{2}-\d{2}$/.test(e.recordedBatchDate??"")}));
  return {files:unique(entries.map(e=>e.path)).length,entries:entries.length,eventIds:unique(entries.flatMap(e=>e.eventIds)).length,
  uniqueExactUrls:unique(entries.flatMap(e=>e.sourceReferences.map(r=>r.url))).length,sourceReferences:entries.reduce((n,e)=>n+e.sourceReferences.length,0),
- gaps,documentation:metadataDocumentationAudit(entries),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
+ gaps,documentation:metadataDocumentationAudit(entries),documentationTriage:metadataDocumentationTriage(entries),note:"Recorded references only, not proof of consultation or verification. Gaps include intentionally deferred records and require disposition, not invented URLs or dates."};
 }
 export function attachMetadataHistory(historical,entries,{eventKey,source}){
  const metadataEvidence=source!==undefined?metadataSourceHistory(entries,source):metadataEventHistory(entries,[eventKey,historical?.production?.id,...(historical?.candidate?.productionIds??[])].filter(Boolean));
