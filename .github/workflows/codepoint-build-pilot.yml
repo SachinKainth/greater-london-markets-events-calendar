@@ -5,6 +5,7 @@ on:
     paths:
       - 'scripts/metadata/codepoint_shards.py'
       - 'scripts/metadata/stage_postcodes.py'
+      - 'scripts/metadata/verify_postcode_snapshot.py'
       - '.github/workflows/codepoint-build-pilot.yml'
 permissions:
   contents: read
@@ -34,6 +35,10 @@ jobs:
         run: |
           python scripts/metadata/stage_postcodes.py --self-test
           python scripts/metadata/stage_postcodes.py --source "$RUNNER_TEMP/postcode-shards" --report "$RUNNER_TEMP/codepoint-build-report.json" --destination "$RUNNER_TEMP/staged-postcodes"
+      - name: Verify immutable snapshot identity
+        run: |
+          python scripts/metadata/verify_postcode_snapshot.py --self-test
+          python scripts/metadata/verify_postcode_snapshot.py --snapshot "$RUNNER_TEMP/staged-postcodes" --report "$RUNNER_TEMP/postcode-snapshot-identity.json"
       - uses: actions/upload-artifact@v7
         if: always()
         with:
@@ -48,5 +53,6 @@ jobs:
           path: |
             ${{ runner.temp }}/staged-postcodes/provenance.json
             ${{ runner.temp }}/staged-postcodes/licence.txt
+            ${{ runner.temp }}/postcode-snapshot-identity.json
           if-no-files-found: error
           retention-days: 14
