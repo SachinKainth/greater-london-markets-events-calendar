@@ -2,6 +2,12 @@
 // Only a district/outward code appears in a request; match the full unit locally.
 import {normalisePostcode} from "./postcodeLookup.js";
 import {validPoint} from "./geographyFilter.js";
+export const staticPostcodePresentation=Object.freeze({
+  label:"Great Britain postcode",
+  disclosure:"Your full postcode is matched on your device using a static dataset. The website host receives a request for the outward postcode district and network information such as your IP address. The calendar does not persist your full postcode or coordinates. Distance is straight-line, not travel distance.",
+  attribution:"Contains OS data © Crown copyright and database right 2026; Royal Mail data © Royal Mail copyright and database right 2026; National Statistics data © Crown copyright and database right 2026. Open Government Licence v3.0.",
+  licenceUrl:"https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+});
 const fail=status=>Object.freeze({status});
 const outwardPattern=/^(?:GIR|[A-PR-UWYZ][A-HK-Y]?\d[A-Z\d]?)$/;
 const releasePattern=/^\d{4}-\d{2}-\d{2}$/;
