@@ -5,9 +5,13 @@ on:
     paths:
       - 'docs/architecture/postcode-candidate-lock.json'
       - 'scripts/metadata/verify_postcode_candidate.py'
+      - 'scripts/metadata/test_postcode_candidate.py'
       - '.github/workflows/postcode-candidate-lock.yml'
 permissions:
   contents: read
+defaults:
+  run:
+    shell: bash
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -23,6 +27,8 @@ jobs:
         run: |
           python -m pip install pyproj==3.7.2
           pyproj sync --file uk_os_OSTN15_NTv2_OSGBtoETRS.tif
+      - name: Verify candidate lock rejection cases
+        run: python scripts/metadata/test_postcode_candidate.py
       - name: Obtain candidate archive (fail closed if upstream has changed)
         run: |
           curl --fail --location --proto '=https' --proto-redir '=https' --retry 2 --max-time 180 --max-filesize 150000000 --output "$RUNNER_TEMP/codepoint.zip" 'https://api.os.uk/downloads/v1/products/CodePointOpen/downloads?area=GB&format=CSV&redirect='
@@ -32,7 +38,9 @@ jobs:
           field() { python -c 'import json,sys; print(json.load(open(sys.argv[1]))[sys.argv[2]])' "$lock" "$1"; }
           python scripts/metadata/codepoint_shards.py --archive "$RUNNER_TEMP/codepoint.zip" --output "$RUNNER_TEMP/shards" --report "$RUNNER_TEMP/report.json" --ingested-on "$(field ingestedOn)" --expected-source-sha256 "$(field sourceSha256)" --expected-grid-sha256 "$(field gridSha256)"
           python scripts/metadata/stage_postcodes.py --source "$RUNNER_TEMP/shards" --report "$RUNNER_TEMP/report.json" --destination "$RUNNER_TEMP/staged"
-          python scripts/metadata/verify_postcode_candidate.py --lock "$lock" --build-report "$RUNNER_TEMP/report.json" --snapshot "$RUNNER_TEMP/staged" | tee "$RUNNER_TEMP/candidate-verification.json"
+          python scripts/metadata/verify_postcode_candidate.py --lock "$lock" --build-report "$RUNNER_TEMP/report.json" --snapshot "$RUNNER_TEMP/staged" > "$RUNNER_TEMP/candidate-verification.json"
+          test -s "$RUNNER_TEMP/candidate-verification.json"
+          cat "$RUNNER_TEMP/candidate-verification.json"
       - uses: actions/upload-artifact@v7
         with:
           name: candidate-verification
