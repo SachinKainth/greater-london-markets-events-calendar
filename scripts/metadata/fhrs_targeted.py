@@ -10,10 +10,25 @@ from concurrent.futures import ThreadPoolExecutor
 from fhrs_candidates import AUTHORITIES, DIRECTORY, discover_sources, download, norm, MAX_BYTES
 
 TARGETS = {
-    "E09000012": {"469632": "Abney Public Hall"},
+    "E09000012": {
+        "469632": "Abney Public Hall",
+        "1691749": "Netil Market",
+        "1845139": "Netil Market",
+        "1172571": "Netil Market",
+    },
+    "E09000007": {
+        "964217": "Hampstead Community Centre",
+        "1858013": "Hampstead Community Centre",
+    },
     "E09000033": {"412360": "Alfies Antique Market"},
     "E09000002": {"1700568": "Barking Learning Centre", "1407649": "Barking Learning Centre"},
-    "E09000028": {"421390": "Glaziers Hall"},
+    "E09000028": {
+        "421390": "Glaziers Hall",
+        "1980008": "Rye Lane Indoor Market",
+        "1796394": "Rye Lane Indoor Market",
+        "1874313": "Rye Lane Indoor Market",
+        "1759855": "Rye Lane Indoor Market",
+    },
 }
 
 def extract(raw, authority, wanted):
