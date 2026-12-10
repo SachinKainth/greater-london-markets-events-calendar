@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 61 recurring market admission",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "bostonManorFarmers",
+      "url": "https://www.goodapples.london/about-the-walled-garden",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.goodapples.london/about-the-walled-garden",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Operator explicitly states access to the Walled Garden Farmers Market at Boston Manor Park is free. Standing policy, not confirmation of specific 2027 dates; purchases and separately ticketed garden performances excluded."
+      },
+      "corroboratingUrls": [
+        "https://www.goodapples.london/whats-on"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "brentfordProjectMarket",
+      "url": "https://www.goodapples.london/whats-on",
+      "reason": "Free entry policy on this page names Walled Garden farmers market; no exact Brentford Project venue policy established."
+    },
+    {
+      "eventId": "duckPondChristmas",
+      "url": "https://duckpondmarket.com/chiswick",
+      "reason": "Free entry statement is explicitly in regular monthly market section; Christmas calendar is separately described. Do not promote for 2027 Christmas edition."
+    }
+  ]
+}
