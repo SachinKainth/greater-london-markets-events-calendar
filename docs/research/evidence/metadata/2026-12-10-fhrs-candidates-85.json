@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Review-only FHRS candidate retrieval for three recurring markets; no geographic claim promoted",
+  "records": [],
+  "candidates": [
+    {
+      "eventId": "netilMarket",
+      "venue": "13–23 Westgate Street, London E8 3RL",
+      "fhrsIds": [
+        "1691749",
+        "1845139",
+        "1172571"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1691749",
+        "https://ratings.food.gov.uk/business/1845139",
+        "https://ratings.food.gov.uk/business/1172571",
+        "https://eatworkart.com/netil-market"
+      ]
+    },
+    {
+      "eventId": "hampsteadCommunityMarket",
+      "venue": "78 Hampstead High Street, London NW3 1RE",
+      "fhrsIds": [
+        "964217",
+        "1858013"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/964217",
+        "https://ratings.food.gov.uk/business/1858013",
+        "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market"
+      ]
+    },
+    {
+      "eventId": "ryeLaneIndoorMarket",
+      "venue": "48 Rye Lane, Peckham, London SE15 5BY",
+      "fhrsIds": [
+        "1980008",
+        "1796394",
+        "1874313",
+        "1759855"
+      ],
+      "sources": [
+        "https://ratings.food.gov.uk/business/1980008",
+        "https://ratings.food.gov.uk/business/1796394",
+        "https://ratings.food.gov.uk/business/1874313",
+        "https://ratings.food.gov.uk/business/1759855",
+        "https://ryelanemarket.com/visit"
+      ]
+    }
+  ],
+  "decision": "Named addresses verified in public FHRS search results. Direct API retrieval blocked. Existing CI workflow retrieves bulk authority extracts; compare candidate points, postal address, status and licence before considering a venue point. A trader coordinate is not automatically a market centroid.",
+  "schoolProvenance": {
+    "url": "https://dfe-digital.github.io/get-information-about-schools/service/front-end-component/reference/address-lookups/index.html",
+    "note": "DfE technical docs describe address selection copying easting/northing from lookup results; this does not establish provenance or redistribution rights for each historical school coordinate. Continue to hold existing school candidates."
+  }
+}
