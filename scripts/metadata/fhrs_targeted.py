@@ -32,6 +32,10 @@ TARGETS = {
         "1439877": "Nags Head Covered Market",
         "1745251": "Nags Head Covered Market",
     },
+    "E09000014": {
+        "1839439": "Seven Sisters Market indoor premises",
+        "1895480": "Seven Sisters Market outdoor premises",
+    },
     "E09000015": {
         "1913684": "South Harrow Market",
         "1279006": "South Harrow Market",
@@ -46,6 +50,8 @@ TARGETS = {
     "E09000033": {"412360": "Alfies Antique Market"},
     "E09000002": {"1700568": "Barking Learning Centre", "1407649": "Barking Learning Centre"},
     "E09000028": {
+        "1784720": "Deal Porter Square",
+        "1983620": "Deal Porter Square",
         "421390": "Glaziers Hall",
         "1980008": "Rye Lane Indoor Market",
         "1796394": "Rye Lane Indoor Market",

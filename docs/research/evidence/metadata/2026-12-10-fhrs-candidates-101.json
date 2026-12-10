@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "High-frequency missing venue coordinates: targeted named premises and GLA source assessment, no promotion",
+  "records": [],
+  "candidates": [
+    {
+      "eventId": "dealPorterSquareMarket",
+      "fhrsIds": [
+        "1784720",
+        "1983620"
+      ],
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/southwark-council-run-markets/deal-porter-square",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market at 21 Surrey Quays Road SE16 7AR"
+        },
+        {
+          "url": "https://openmarkets.london/markets/deal-porter-square/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "market directory",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Market beside Canada Water station and library"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1784720",
+          "consultedOn": "2026-12-10",
+          "field": "premises address",
+          "sourceRole": "official FSA",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named business at Deal Porter Square SE16 7AR; map offered; no point extracted"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1983620/bowl-roll-ltd-deal-porter-square",
+          "consultedOn": "2026-12-10",
+          "field": "premises address",
+          "sourceRole": "official FSA",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Second named business at same square; anomalous 1901 inspection date and no displayed map in Welsh version"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/cy/business/1983620",
+          "consultedOn": "2026-12-10",
+          "field": "coordinate availability",
+          "sourceRole": "official FSA",
+          "outcome": "retrieved-page-text",
+          "observedValue": "No map available"
+        }
+      ],
+      "decision": "Retrieve scoped XML, compare site point and reject missing/ambiguous geocodes; do not treat trader point as entire market without corroboration."
+    },
+    {
+      "eventId": "sevenSistersMarket",
+      "fhrsIds": [
+        "1839439",
+        "1895480"
+      ],
+      "observations": [
+        {
+          "url": "https://sevensisters.market/visit-us/",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "search-result-excerpt",
+          "observedValue": "245–253 High Road N15 5BT, opposite station"
+        },
+        {
+          "url": "https://sisters.andagency.co.uk/our-market/",
+          "consultedOn": "2026-12-10",
+          "field": "venue footprint",
+          "sourceRole": "operator staging-domain lead",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indoor 245–249 and outdoor 251–253; outdoor postcode N15 5JX differs from combined address"
+        },
+        {
+          "url": "https://www.guide-to-london.net/food-and-drink/colombian-food-in-london",
+          "consultedOn": "2026-12-10",
+          "field": "premises leads",
+          "sourceRole": "secondary guide",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Merca Express at 245 High Road; El Paisa at 251–253"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1839439/merca-express-latino-london",
+          "consultedOn": "2026-12-10",
+          "field": "premises address",
+          "sourceRole": "official FSA",
+          "outcome": "retrieved-page-text",
+          "observedValue": "245 High Road N15 5BT; map offered, coordinates not retrieved"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/business/1895480/cafetera-el-paisa-tottenham",
+          "consultedOn": "2026-12-10",
+          "field": "premises address and coordinate availability",
+          "sourceRole": "official FSA",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Unit 5, 251–253 High Road N15 5BT; no map shown"
+        }
+      ],
+      "decision": "Retrieve both XML records; current indoor/outdoor scope and inconsistent postcode must be reconciled; do not infer point from one premises."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "stratfordIndoorMarket",
+      "observations": [
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+          "consultedOn": "2026-12-10",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indoor market within Stratford Shopping Centre since 1974"
+        }
+      ],
+      "reason": "Targeted FHRS searches did not identify a relevant named market premises record; no coordinates established."
+    },
+    {
+      "eventId": "coventGardenEastColonnadeMarket",
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066949?section=official-list-entry",
+          "consultedOn": "2026-12-10",
+          "field": "building identity",
+          "sourceRole": "official heritage listing",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Listed Covent Garden Market Building encompasses wider building with multiple colonnades"
+        },
+        {
+          "url": "https://historicengland.org.uk/listing/heritage-gateway/results/record/0d636742-8028-4a8c-8b7c-e1f9aaf2d338/3554b65d-c964-49ec-afe7-4cec2671de89",
+          "consultedOn": "2026-12-10",
+          "field": "building identity",
+          "sourceRole": "official heritage research record",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Historic Covent Garden market site; separate licence not established"
+        }
+      ],
+      "reason": "No independent East Colonnade-specific point established; do not reuse Apple Market point."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/layers",
+          "consultedOn": "2026-12-10",
+          "field": "dataset discovery",
+          "sourceRole": "official GLA GIS",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Street markets layer 27; point geometry, British National Grid, service copyright blank"
+        },
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27",
+          "consultedOn": "2026-12-10",
+          "field": "layer metadata",
+          "sourceRole": "official GLA GIS",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": "Direct layer URL failed"
+        },
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/27/query?where=1%3D1&outFields=market_name&returnGeometry=true&outSR=4326&f=pjson",
+          "consultedOn": "2026-12-10",
+          "field": "coordinate dataset",
+          "sourceRole": "official GLA GIS",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": "Direct feature query failed"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/cultural-infrastructure-map-2ko88",
+          "consultedOn": "2026-12-10",
+          "field": "licence and dataset vintage",
+          "sourceRole": "official GLA datastore",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2019 cultural infrastructure datasets OGL v3; does not establish specific layer's licence"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/cultural-infrastructure-map-2024-2zj1y",
+          "consultedOn": "2026-12-10",
+          "field": "licence and dataset vintage",
+          "sourceRole": "official GLA datastore",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2024/25 cultural data under OGL v3; no verified link to layer 27"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/cultural-infrastructure-data-2025-and-2026-2rj5o",
+          "consultedOn": "2026-12-10",
+          "field": "dataset vintage",
+          "sourceRole": "official GLA datastore",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2026 cultural infrastructure workbook available; market layer relationship not established"
+        },
+        {
+          "url": "https://apps.london.gov.uk/cultural-infrastructure/",
+          "consultedOn": "2026-12-10",
+          "field": "dataset scope",
+          "sourceRole": "official GLA dashboard",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Snapshot not definitive current inventory"
+        }
+      ],
+      "decision": "No coordinates imported. Existing GLA research script remains review-only until layer-specific licence, vintage, point definition and current venue identity established."
+    }
+  ]
+}
