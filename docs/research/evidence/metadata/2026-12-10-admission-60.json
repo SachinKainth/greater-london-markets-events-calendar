@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Batch 60 Frock Me February dated admission",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "frockMeChelsea",
+      "date": "2027-02-07",
+      "url": "https://www.frockmevintagefashion.com/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Standard admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 800
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://www.frockmevintagefashion.com/",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "bookingUrl": "https://fmfeb2027.eventbrite.co.uk",
+        "notes": "Organiser homepage advertises £8 admission and £5 student admission from noon for the 7 February 2027 Chelsea fair; dated event page corroborates date and venue. Mandatory online fee and door-specific tariff not established. Student price is not general admission. Do not apply this tariff to April or May."
+      },
+      "corroboratingUrls": [
+        "https://www.frockmevintagefashion.com/fair-dates/feb2027"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "frockMeChelsea",
+      "dates": [
+        "2027-04-11",
+        "2027-05-09"
+      ],
+      "url": "https://www.frockmevintagefashion.com/fair-dates/feb2027",
+      "reason": "February-only tariff; no later edition tariff inferred."
+    }
+  ]
+}
