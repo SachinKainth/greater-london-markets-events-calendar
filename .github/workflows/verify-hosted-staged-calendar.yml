@@ -1,0 +1,59 @@
+name: Verify hosted staged calendar
+on:
+  workflow_dispatch:
+    inputs:
+      cloudflare_url:
+        description: "Verified production Workers URL; optional override"
+        required: false
+        type: string
+      require_cloudflare:
+        description: "Require production Cloudflare to pass all staging checks"
+        required: false
+        type: boolean
+        default: false
+      cloudflare_preview_url:
+        description: 'Project Cloudflare preview URL; omit to check production only'
+        required: false
+        type: string
+      expected_preview_sha:
+        description: 'Expected full commit SHA for the preview'
+        required: false
+        type: string
+  pull_request:
+    paths:
+      - '.github/workflows/verify-hosted-staged-calendar.yml'
+      - 'scripts/metadata/verify-hosted-staged-calendar.mjs'
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    env:
+      CLOUDFLARE_URL: ${{ inputs.cloudflare_url || vars.CALENDAR_CLOUDFLARE_URL || '' }}
+      REQUIRE_CLOUDFLARE: ${{ inputs.require_cloudflare || false }}
+      PREVIEW_URL: ${{ inputs.cloudflare_preview_url || '' }}
+      PREVIEW_SHA: ${{ inputs.expected_preview_sha || '' }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '24'
+      - name: Install isolated browser tooling
+        run: |
+          echo "CALENDAR_BROWSER_TOOLS=$RUNNER_TEMP/hosted-tools" >> "$GITHUB_ENV"
+          npm install --prefix "$RUNNER_TEMP/hosted-tools" --no-audit --no-fund playwright@1.65.2
+          "$RUNNER_TEMP/hosted-tools/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Read-only hosted verification
+        run: |
+          mkdir -p "$RUNNER_TEMP/hosted-evidence"
+          node scripts/metadata/verify-hosted-staged-calendar.mjs "$RUNNER_TEMP/hosted-evidence/report.json"
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: hosted-staged-calendar
+          path: ${{ runner.temp }}/hosted-evidence/
+          if-no-files-found: error
+          retention-days: 14
