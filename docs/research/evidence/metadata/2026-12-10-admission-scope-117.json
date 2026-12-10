@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Four high-impact standing admission targets: directly retrieved primary pages and dated prior-year secondary listings; no new production claims",
+  "records": [],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "hampsteadCommunityMarket",
+      "observations": [
+        {
+          "url": "https://www.hampsteadcommunitycentre.co.uk/hampstead-community-market",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "primary operator",
+          "field": "venue and admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Daily outdoor community market at 78 Hampstead High Street; operator describes traders and community purpose without stating visitor tariff.",
+          "locator": "About Hampstead Community Market; registered office"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/843596",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Outdoor market listing for Saturday 12 December 2026 says free entry; not standing 2027 admission evidence.",
+          "locator": "At a glance, When and Price"
+        }
+      ],
+      "reason": "Retain unknown for daily 2027 series; dated prior-year evidence does not establish all future dates."
+    },
+    {
+      "eventId": "ryeLaneIndoorMarket",
+      "observations": [
+        {
+          "url": "https://ryelanemarket.com/visit",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "primary operator",
+          "field": "venue and admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Visitor page identifies 48 Rye Lane SE15 5BY, step-free ground floor and opening hours; no explicit visitor admission tariff.",
+          "locator": "Visit Us, address and accessibility"
+        }
+      ],
+      "reason": "No explicit standing tariff in retrieved operator page; retain unknown. Do not confuse Rye Lane Indoor Market with nearby street pitches or other indoor markets."
+    },
+    {
+      "eventId": "bethnalGreenMarket",
+      "observations": [
+        {
+          "url": "https://www.towerhamlets.gov.uk/lgnl/business/markets/markets_in_tower_hamlets.aspx",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "primary council",
+          "field": "venue and admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named Bethnal Green Market on Bethnal Green Road E2, Monday to Saturday; parking free for one hour is not visitor admission evidence.",
+          "locator": "Bethnal Green Market section"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/717757",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 5 December 2026 listing identifies same street market and free entry; limited to dated occurrence.",
+          "locator": "At a glance, When and Price"
+        }
+      ],
+      "reason": "Do not promote dated 2026 price to all 2027 occurrences."
+    },
+    {
+      "eventId": "blueMarket",
+      "observations": [
+        {
+          "url": "https://www.southwark.gov.uk/business-and-licences/markets-and-street-trading/private-and-community-run-markets/blue-market",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "primary council",
+          "field": "venue and admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council lists Market Place off Southwark Park Road, 4 Market Place SE16 3UQ; Monday to Saturday trading; no explicit ordinary entry tariff.",
+          "locator": "Market description and opening times; page updated 29 September 2026"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/857442",
+          "consultedOn": "2026-12-10",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 12 December 2026 says free entry; Southwark Park Road address given with postcode SE16 3RP rather than council's SE16 3UQ.",
+          "locator": "At a glance, When, Address and Price"
+        }
+      ],
+      "reason": "Dated prior-year tariff, differing postcode and separate special-event free admission descriptions cannot establish 2027 ordinary market tariff. Preserve council venue and unknown admission."
+    }
+  ]
+}
