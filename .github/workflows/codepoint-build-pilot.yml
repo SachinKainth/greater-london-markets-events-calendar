@@ -6,6 +6,7 @@ on:
       - 'scripts/metadata/codepoint_shards.py'
       - 'scripts/metadata/stage_postcodes.py'
       - 'scripts/metadata/verify_postcode_snapshot.py'
+      - 'scripts/metadata/isolate_postcode_snapshot.py'
       - '.github/workflows/codepoint-build-pilot.yml'
 permissions:
   contents: read
@@ -39,6 +40,15 @@ jobs:
         run: |
           python scripts/metadata/verify_postcode_snapshot.py --self-test
           python scripts/metadata/verify_postcode_snapshot.py --snapshot "$RUNNER_TEMP/staged-postcodes" --report "$RUNNER_TEMP/postcode-snapshot-identity.json"
+      - name: Dry-run isolated static asset staging
+        run: |
+          mkdir "$RUNNER_TEMP/postcode-assets"
+          digest="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["provenanceSha256"])' "$RUNNER_TEMP/postcode-snapshot-identity.json")"
+          python scripts/metadata/isolate_postcode_snapshot.py --source "$RUNNER_TEMP/staged-postcodes" --root "$RUNNER_TEMP/postcode-assets" --expected-sha256 "$digest"
+          test -f "$RUNNER_TEMP/postcode-assets/snapshots/$digest/manifest.json"
+          if python scripts/metadata/isolate_postcode_snapshot.py --source "$RUNNER_TEMP/staged-postcodes" --root "$RUNNER_TEMP/postcode-assets" --expected-sha256 "$digest"; then
+            echo "Unexpectedly accepted overwrite"; exit 1
+          fi
       - uses: actions/upload-artifact@v7
         if: always()
         with:
