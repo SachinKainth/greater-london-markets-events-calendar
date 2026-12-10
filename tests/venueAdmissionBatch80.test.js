@@ -10,11 +10,11 @@ test("three source-backed venue points resolve without inventing an entrance",()
   expect(resolvedGeography({...e,location:"Different venue"}).point).toBeNull();
  }
 });
-test("only the reviewed August Hackney Flea occurrences receive new free admission",()=>{
+test("reviewed August Hackney Flea occurrences receive free admission without leaking to unreviewed dates",()=>{
  const dates=["2027-08-28","2027-08-29"];
  for(const date of dates){
   const e=calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date===date);
   expect(matchAdmission(e.overrides.admission,normaliseAdmissionFilter({status:"free",maxPence:0})).matches).toBe(true);
  }
- expect(calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date==="2027-09-11").overrides?.admission).toBeUndefined();
+ expect(calendarData.individualEvents.find(e=>e.eventId==="hackneyFlea"&&e.date==="2027-10-16").overrides?.admission).toBeUndefined();
 });
