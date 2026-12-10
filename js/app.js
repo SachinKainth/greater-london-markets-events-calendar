@@ -1,4 +1,6 @@
 import { ACTIVE_YEAR } from "../config/calendar.config.js";
+import { POSTCODE_RELEASE } from "../config/postcode.config.js";
+import { postcodeReleaseOptions } from "./core/postcodeRelease.js";
 import * as dom from "./core/dom.js";
 import { buildCalendar } from "./core/calendar.js";
 import {mountCalendarSearch} from "./core/calendarSearch.js";
@@ -34,7 +36,7 @@ export async function initCalendar(year = ACTIVE_YEAR) {
   navigation.setTodayLink();
   searchController?.dispose();
   const root=document.getElementById("eventFilters"),status=document.getElementById("filterResults");
-  if(root&&status)searchController=mountCalendarSearch(calendarData,{root,status,coverage:document.getElementById("filterCoverage")});
+  if(root&&status)searchController=mountCalendarSearch(calendarData,{root,status,coverage:document.getElementById("filterCoverage"),...postcodeReleaseOptions(POSTCODE_RELEASE)});
   else buildCalendar(calendarData);
 }
 
