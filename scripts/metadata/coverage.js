@@ -39,6 +39,12 @@ export function summarizeMetadata(catalog,calendar){
     }
     series[field]=count;
   }
-  return {year:calendar.year,catalogue:totals(catalogue),occurrences:totals(rows),series,
+  // A moving series can be fully resolved without a fabricated catalogue venue.
+  // Keep raw catalogue totals unchanged and report annual operational coverage separately.
+  const occurrenceOnly=catalogue.filter(r=>!r.available.borough&&byId.has(r.eventId)&&byId.get(r.eventId).every(e=>e.available.borough)).map(r=>r.eventId).sort();
+  const direct=catalogue.filter(r=>r.available.borough).length;
+  const boroughResolution={total:catalogue.length,direct,occurrenceOnly,covered:direct+occurrenceOnly.length,
+    unresolved:catalogue.filter(r=>!r.available.borough&&!occurrenceOnly.includes(r.eventId)).map(r=>r.eventId).sort()};
+  return {year:calendar.year,catalogue:totals(catalogue),occurrences:totals(rows),series,boroughResolution,
     missing:[...queue.values()].sort((a,b)=>a.firstDate.localeCompare(b.firstDate)||a.eventId.localeCompare(b.eventId)||String(a.location).localeCompare(String(b.location)))};
 }

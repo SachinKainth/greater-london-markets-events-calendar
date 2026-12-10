@@ -10294,7 +10294,19 @@
       "eventId": "southHarrowIndoorMarket",
       "overrides": {
         "location": "Northolt Road, South Harrow, London (check entrance postcode)",
-        "link": "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market"
+        "link": "https://www.visitlondon.com/things-to-do/place/607585-south-harrow-market",
+        "geography": {
+          "location": "Northolt Road, South Harrow, London (check entrance postcode)",
+          "borough": {
+            "id": "E09000015",
+            "verification": "verified",
+            "source": {
+              "url": "https://www.accessable.co.uk/london-borough-of-harrow/harrow-council/access-guides/south-harrow-market",
+              "reviewedOn": "2026-12-09",
+              "method": "Previously reviewed Harrow Council accessibility guide identifies South Harrow Market on Northolt Road. VisitLondon identifies the same market; annual override retains entrance postcode caution. Borough verified independently of entrance postcode; no coordinates inherited."
+            }
+          }
+        }
       },
       "days": {
         "1": {
