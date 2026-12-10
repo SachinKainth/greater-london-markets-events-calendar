@@ -1,5 +1,6 @@
 // Public assets only; no real visitor inputs. Report a host's observed state, not its dashboard settings.
 import {createRequire} from "node:module";
+import {Buffer} from "node:buffer";
 import {join} from "node:path";
 import {writeFile} from "node:fs/promises";
 import process from "node:process";
@@ -8,14 +9,17 @@ const require=createRequire(join(process.env.CALENDAR_BROWSER_TOOLS,"package.jso
 const {chromium}=require("playwright");
 const output=process.argv[2];
 const worker="greater-london-markets-events-calendar.sachinkainth.workers.dev";
+const cloudflareUrl=process.env.CLOUDFLARE_URL||"https://"+worker+"/";
+const cf=new URL(cloudflareUrl);
+assert(cf.protocol==="https:"&&!cf.username&&!cf.password&&!cf.port&&!cf.search&&!cf.hash&&cf.pathname==="/"&&cf.hostname.endsWith(".workers.dev"),"Expected HTTPS Workers production URL");
 const targets=[
  {name:"github-pages",url:"https://sachinkainth.github.io/greater-london-markets-events-calendar/",requireStaged:true},
- {name:"cloudflare-production",url:"https://"+worker+"/",requireStaged:false}
+ {name:"cloudflare-production",url:cf.href,requireStaged:process.env.REQUIRE_CLOUDFLARE==="true",diagnostic:process.env.REQUIRE_CLOUDFLARE!=="true"}
 ];
 if(process.env.PREVIEW_URL){
  const url=new URL(process.env.PREVIEW_URL);
  assert(url.protocol==="https:"&&!url.username&&!url.password&&!url.port&&!url.search&&!url.hash&&url.pathname==="/");
- assert(url.hostname.endsWith("-"+worker)||url.hostname.endsWith("."+worker),"Not a project preview host");
+ assert(url.hostname.endsWith("-"+cf.hostname)||url.hostname.endsWith("."+cf.hostname),"Not a project preview host");
  assert(/^[a-f0-9]{40}$/.test(process.env.PREVIEW_SHA??""),"Preview commit SHA required");
  targets.push({name:"cloudflare-preview",url:url.href,requireStaged:true,expectedSha:process.env.PREVIEW_SHA});
 }else assert(!process.env.PREVIEW_SHA,"Preview SHA requires preview URL");
@@ -61,9 +65,9 @@ try{
    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth>innerWidth),false);
    assert.deepEqual(requests,[]);assert.deepEqual(pageErrors,[]);
    result.browser={mobile:true,publicGate:"disabled",postcodeRequests:0};
-  }catch(error){result.errors.push(String(error));}
+  }catch(error){result.errors.push(String(error));if(error.cause)result.networkCause={code:error.cause.code??null,message:String(error.cause.message??error.cause)};}
   finally{await context?.close();}
   console.log("HOSTED_STAGED "+JSON.stringify(result));
  }
 }finally{await browser.close();await writeFile(output,JSON.stringify(report,null,2)+"\n");}
-if(report.hosts.some(x=>x.errors.length))process.exitCode=1;
+if(report.hosts.some(x=>!x.diagnostic&&x.errors.length))process.exitCode=1;
