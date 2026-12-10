@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Three venue reference points and two dated flea market admission records",
+  "records": [
+    {
+      "eventId": "collectFair",
+      "geography": {
+        "location": "Somerset House, Strand, London WC2R 1LA",
+        "borough": {
+          "id": "E09000033",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237041",
+            "reviewedOn": "2026-12-08",
+            "method": "Historic England places Somerset House on the Strand in the City of Westminster."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.511342,
+          "longitude": -0.117374,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1237087",
+            "reviewedOn": "2026-12-10",
+            "method": "Historic England identifies the George III statue within Somerset House quadrangle. Somerset House's 2027 programme describes the fair as site-wide; use the quadrangle as a venue-complex reference point, not a gallery or entrance. Textual NGR TQ 30741 80837; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Contains Historic England National Heritage List for England text information licensed under OGL v3.0."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://www.somersethouse.org.uk/press/somerset-house-announces-2027-programme-highlights"
+      ]
+    },
+    {
+      "eventId": "guildhallPancakeRaces",
+      "geography": {
+        "location": "Guildhall Yard, London EC2V 5AE",
+        "borough": {
+          "id": "E09000001",
+          "verification": "verified",
+          "source": {
+            "url": "https://news.cityoflondon.gov.uk/peascods-periwinkles-saloop-and-strawberries-guildhall-librarys-outdoor-exhibition-explores-street-food-through-the-ages/",
+            "reviewedOn": "2026-12-09",
+            "method": "City Corporation explicitly identifies Guildhall Yard as the City of London's Guildhall Yard."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.515611,
+          "longitude": -0.092163,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1013411",
+            "reviewedOn": "2026-12-10",
+            "method": "Historic England identifies the amphitheatre below Guildhall Yard and describes the centre of the arena as the open yard. The dated visitor listing explicitly places the races around Guildhall Yard. Reference point for the yard, not a start line. Textual NGR TQ 32478 81357; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Contains Historic England National Heritage List for England text information licensed under OGL v3.0."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://onecitylondon.com/event/inter-livery-pancake-day-race/"
+      ]
+    },
+    {
+      "eventId": "ultimateSnowdropSale",
+      "geography": {
+        "location": "Myddelton House Gardens, Bulls Cross, Enfield EN2 9HG",
+        "borough": {
+          "id": "E09000010",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000243?section=overview",
+            "reviewedOn": "2026-12-09",
+            "method": "Historic England expressly locates Myddelton House Gardens in the London Borough of Enfield."
+          }
+        },
+        "coordinates": {
+          "latitude": 51.67573,
+          "longitude": -0.061373,
+          "precision": "venue",
+          "verification": "verified",
+          "source": {
+            "url": "https://historicengland.org.uk/listing/the-list/list-entry/1000243",
+            "reviewedOn": "2026-12-10",
+            "method": "Historic England registered garden site point; the Lee Valley Regional Park Authority event listing names Myddelton House Gardens. Garden venue reference point, not a stall or entrance. Textual NGR TQ 34142 99219; EPSG:27700 to EPSG:4326 using pyproj Transformer.from_crs(27700,4326,always_xy=True), rounded to six decimals. Contains Historic England National Heritage List for England text information licensed under OGL v3.0."
+          }
+        }
+      },
+      "corroboratingUrls": [
+        "https://www.visitleevalley.org.uk/event-listings/ultimate-snowdrop-sale"
+      ]
+    }
+  ],
+  "admissionRecords": [
+    {
+      "eventId": "hackneyFlea",
+      "date": "2027-08-28",
+      "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369332657",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369332657",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Organiser's dated ticket listing explicitly confirms free entry for 28–29 August 2027 at Abney Public Hall. Purchases excluded; no tariff inferred for other editions."
+      },
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/"
+      ]
+    },
+    {
+      "eventId": "hackneyFlea",
+      "date": "2027-08-29",
+      "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369332657",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General visitor admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369332657",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Organiser's dated ticket listing explicitly confirms free entry for 28–29 August 2027 at Abney Public Hall. Purchases excluded; no tariff inferred for other editions."
+      },
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/"
+      ]
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "ealingRecordFair",
+      "url": "https://ealingrecordfair.com/about",
+      "reason": "Actual venue is church hall behind the main church, so reject listed church reference point."
+    },
+    {
+      "eventId": "hallPlaceFarmers",
+      "url": "https://www.hallplace.org.uk/farmers-market/",
+      "reason": "Market uses arrivals courtyard; registered gardens point does not establish courtyard location."
+    },
+    {
+      "eventId": "nmmLunarNewYear",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+      "reason": "Statutory listing includes Queen's House, which is a distinct visitor attraction; do not assume point is the museum."
+    }
+  ]
+}
