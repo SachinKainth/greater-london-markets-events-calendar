@@ -57,6 +57,7 @@ jobs:
           node scripts/evidence/publishedClaimReport.js > evidence-audit/summary.json
           npm run --silent report:metadata > evidence-audit/metadata-coverage.json
           node scripts/evidence/report.js --metadata-audit > evidence-audit/metadata-provenance-audit.json
+          node --input-type=module -e 'import {readFileSync} from "node:fs"; const s=JSON.parse(readFileSync("evidence-audit/metadata-provenance-audit.json","utf8")); const {queue,...documentation}=s.documentation; console.log("Metadata provenance checkpoint: "+JSON.stringify({files:s.files,entries:s.entries,eventIds:s.eventIds,uniqueExactUrls:s.uniqueExactUrls,sourceReferences:s.sourceReferences,gaps:s.gaps.length,documentation}));' | tee -a "$GITHUB_STEP_SUMMARY"
           node --input-type=module -e 'import {readFileSync} from "node:fs"; for(const y of JSON.parse(readFileSync("evidence-audit/metadata-coverage.json","utf8")))console.log("Metadata coverage "+y.year+": "+JSON.stringify({catalogue:y.catalogue,occurrences:y.occurrences,series:y.series,boroughResolution:y.boroughResolution}));' | tee -a "$GITHUB_STEP_SUMMARY"
           node --input-type=module -e 'import {readFileSync} from "node:fs"; const s=JSON.parse(readFileSync("evidence-audit/summary.json","utf8")); const satisfied=s.totalClaims-s.outstanding; console.log("Published 2027 claim audit: "+satisfied+"/"+s.totalClaims+" satisfied ("+(100*satisfied/s.totalClaims).toFixed(2)+"%), "+s.outstanding+" outstanding."); console.log(JSON.stringify(s,null,2));' | tee -a "$GITHUB_STEP_SUMMARY"
 
