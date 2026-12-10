@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "baselineCommit": "5b3a7b6b405b61546b88d083b374fb4d6f810701",
+  "reviews": [
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-10-venue-86.json",
+        "pointer": "/deferred/0",
+        "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+      },
+      "eventIds": [
+        "hackneyFlea"
+      ],
+      "disposition": "original-bulk-evidence-recovered",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
+          "pointer": "/candidates/0",
+          "relation": "same-change-evidence"
+        }
+      ],
+      "note": "Recovered exact historical job log; fresh venue recheck distinguishes two addresses. Documentation recovered, coordinate remains unknown.",
+      "supersedes": {
+        "path": "docs/research/evidence/metadata-audits/2026-12-10-direct-url-gap-review-105.json",
+        "pointer": "/reviews/39"
+      }
+    },
+    {
+      "original": {
+        "path": "docs/research/evidence/metadata/2026-12-10-admission-81.json",
+        "pointer": "/deferred/0",
+        "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+      },
+      "eventIds": [
+        "hackneyFlea"
+      ],
+      "disposition": "historical-lookup-detail-not-recoverable-from-record",
+      "links": [
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-admission-82.json",
+          "pointer": "/admissionRecords/0",
+          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-admission-82.json",
+          "pointer": "/admissionRecords/1",
+          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-admission-82.json",
+          "pointer": "/admissionRecords/2",
+          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-admission-82.json",
+          "pointer": "/admissionRecords/3",
+          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-admission-82.json",
+          "pointer": "/deferred/0",
+          "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        },
+        {
+          "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
+          "pointer": "/deferred/0",
+          "relation": "same-change-evidence"
+        }
+      ],
+      "note": "October and November later evidence linked; March rechecked, tariff unknown. Original batch 81 attempted URL(s) still not recoverable.",
+      "supersedes": {
+        "path": "docs/research/evidence/metadata-audits/2026-12-10-direct-url-gap-review-105.json",
+        "pointer": "/reviews/8"
+      }
+    }
+  ]
+}

@@ -1,45 +1,18 @@
 {
   "schemaVersion": 1,
   "reviewedOn": "2026-12-10",
-  "scope": "Follow-up of two historical documentation gaps in batch 105; preserve recovered record and newly dated consultations separately; no changes to event facts",
+  "scope": "Supplement to merged batch 106; preserve distinct dated ticket observations, avoid copying its historical FSA candidate",
   "records": [],
   "admissionRechecks": [
     {
       "eventId": "hackneyFlea",
-      "original": {
-        "path": "docs/research/evidence/metadata/2026-12-10-admission-81.json",
-        "pointer": "/deferred/0",
-        "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
-      },
       "dates": [
-        "2027-03-13",
-        "2027-03-14",
         "2027-10-16",
         "2027-10-17",
         "2027-11-27",
         "2027-11-28"
       ],
       "observations": [
-        {
-          "url": "https://hackneyfleamarket.com/",
-          "field": "dates and ticket link",
-          "sourceRole": "primary organiser",
-          "outcome": "retrieved-page-text",
-          "observedValue": "All three weekends listed with corresponding ticket links; no admission price stated on schedule.",
-          "consultedOn": "2026-12-10"
-        },
-        {
-          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-1998900597496",
-          "field": "admission",
-          "sourceRole": "organiser-linked ticket listing",
-          "outcome": "page-inaccessible-via-retrieval-tool",
-          "observedValue": null,
-          "consultedOn": "2026-12-10",
-          "dates": [
-            "2027-03-13",
-            "2027-03-14"
-          ]
-        },
         {
           "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369893334?aff=oddtdtcreator",
           "field": "admission",
@@ -63,102 +36,14 @@
             "2027-11-27",
             "2027-11-28"
           ]
-        },
-        {
-          "url": "https://carbootsalesnearme.com/greater-london/stoke-newington/hackney-flea-market",
-          "field": "admission scope",
-          "sourceRole": "secondary directory",
-          "outcome": "retrieved-page-text",
-          "observedValue": "General free-entry description but the March 13–14 date-specific rows direct visitors to organiser for registration updates, without explicit dated price.",
-          "consultedOn": "2026-12-10"
         }
       ],
-      "decision": "October and November values already match existing annual overrides; no duplicate changes. Retain unknown for March. Original attempted URLs in batch 81 cannot be recovered merely from this new recheck."
-    }
-  ],
-  "candidates": [
-    {
-      "eventId": "hackneyFlea",
-      "original": {
-        "path": "docs/research/evidence/metadata/2026-12-10-venue-86.json",
+      "priorResearch": {
+        "path": "docs/research/evidence/metadata/2026-12-10-hackney-recheck-106.json",
         "pointer": "/deferred/0",
-        "commit": "5b3a7b6b405b61546b88d083b374fb4d6f810701"
+        "commit": "b795f5bf21004788defbd1738d6be040193440c6"
       },
-      "observations": [
-        {
-          "url": "https://ratings.food.gov.uk/api/open-data-files/FHRS512en-GB.xml",
-          "field": "candidate coordinates",
-          "sourceRole": "official FSA bulk data",
-          "outcome": "historical-record-recovered-from-original-workflow-log",
-          "observedValue": "Named catering premises at 71–73, not 73A; coordinates retrieved in original run.",
-          "consultedOn": "2026-12-10",
-          "generatedAt": "2026-12-10T18:27:04.376115+00:00",
-          "runId": 48616296272,
-          "jobId": 149401996172,
-          "sha256": "6bc7598cf052032c2b700636dfdc09a8995a1cedee6af7e97ef63791006f4c0b",
-          "licence": "https://ratings.food.gov.uk/terms-and-conditions",
-          "rawRecord": {
-            "fhrsId": "469632",
-            "candidateVenue": "Abney Public Hall",
-            "businessName": "Abney Public Hall Ltd",
-            "businessType": "Other catering premises",
-            "address": [
-              "71-73 STOKE NEWINGTON CHURCH STREET",
-              "Hackney",
-              "London"
-            ],
-            "postcode": "N16 0AS",
-            "ratingDate": "2026-02-12",
-            "point": {
-              "latitude": 51.56206,
-              "longitude": -0.07739
-            },
-            "status": "review-only"
-          }
-        },
-        {
-          "url": "https://ratings.food.gov.uk/business/469632",
-          "field": "premises address",
-          "sourceRole": "official FSA",
-          "outcome": "retrieved-page-text",
-          "observedValue": "71–73 Stoke Newington Church Street, N16 0AS; inspection 12 February 2026.",
-          "consultedOn": "2026-12-10"
-        },
-        {
-          "url": "https://www.abneypublichall.com/contact",
-          "field": "venue identity",
-          "sourceRole": "primary venue operator",
-          "outcome": "retrieved-page-text",
-          "observedValue": "Contact page distinguishes Abney Hall at 73A from Room 71–73 at 71–73, same postcode.",
-          "consultedOn": "2026-12-10"
-        },
-        {
-          "url": "https://www.abneypublichall.com/markets",
-          "field": "venue scope",
-          "sourceRole": "primary venue operator",
-          "outcome": "search-result-excerpt",
-          "observedValue": "Historic 2021 schedule mentions both adjacent spaces; not a current 2027 hall-specific coordinate source.",
-          "consultedOn": "2026-12-10"
-        },
-        {
-          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369893334?aff=oddtdtcreator",
-          "field": "event venue",
-          "sourceRole": "primary organiser ticket listing",
-          "outcome": "retrieved-page-text",
-          "observedValue": "Advertises Abney Public Hall at 73A.",
-          "consultedOn": "2026-12-10"
-        },
-        {
-          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005370331645?aff=oddtdtcreator",
-          "field": "event venue",
-          "sourceRole": "primary organiser ticket listing",
-          "outcome": "retrieved-page-text",
-          "observedValue": "Advertises Abney Public Hall at 73A.",
-          "consultedOn": "2026-12-10"
-        }
-      ],
-      "decision": "Exact historic candidate retrieved, but venue operator distinguishes adjacent addresses. Do not promote catering point as the 73A venue. Original deferral remains appropriate."
+      "decision": "Preserve the two additional ticket-listing observations from earlier PR #551. Existing four admission overrides unchanged; March admission and hall-specific point remain unknown."
     }
-  ],
-  "deferred": []
+  ]
 }
