@@ -1,0 +1,231 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-10",
+  "scope": "Recurring admission and licensed venue source reassessment; no unverified coordinates promoted",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "myddletonRoadMarket",
+      "location": "Myddleton Road, Bowes Park, London",
+      "url": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+          "reviewedOn": "2026-12-10",
+          "verification": "verified"
+        },
+        "notes": "Two secondary guides explicitly describe ordinary market entry as free; organiser confirms market identity, not a standing tariff. Applies to ordinary market only, not separate festivals, purchases or trader fees. No dates or opening hours adopted."
+      },
+      "observations": [
+        {
+          "url": "https://roamldn.com/neighbourhoods/hampstead-and-highgate/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Myddleton Road Market listing",
+          "observedValue": "Explicit free entry for recurring community market near Bowes Park; guide says next Sunday 3 Jan, not adopted",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://thegreatbritainguide.com/place/myddleton-road-market/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Free admission and FAQ",
+          "observedValue": "Explicit free visitor admission, Bowes Park and operator link; guide includes OSM-derived data, do not copy its coordinates or other facts",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.myddletonroadmarket.co.uk/markets",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "Recurring market listings",
+          "observedValue": "Recurring named market confirmed; free entry text on page relates to separate May 2025 art sale, not standing market tariff",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "decision": "Promote standing ordinary market admission; January 2 catalogue date differs from secondary guide's January 3; no date correction in metadata batch, refer to #48 separately."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "lloydParkMarket",
+      "observations": [
+        {
+          "url": "https://roamldn.com/events/markets/",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "retrieved-page-text",
+          "locator": "Lloyd Park Saturday Market entry",
+          "observedValue": "Explicit free label for Saturday",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://onlyhere.app/london/place/lloyd-park-market",
+          "field": "admission",
+          "sourceRole": "secondary visitor guide",
+          "outcome": "search-result-excerpt",
+          "locator": "Venue entry",
+          "observedValue": "Free label with Saturday event only",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.walthamforest.gov.uk/libraries-arts-parks-and-leisure/local-markets/lloyd-park-market",
+          "field": "schedule scope",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "locator": "Open and venue address",
+          "observedValue": "Saturday full market and Sunday hot food stalls only at Forest Road E17 4PP",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.thegoodmarketcompany.com/locations",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "search-result-excerpt",
+          "locator": "Locations",
+          "observedValue": "Saturday market in front of William Morris Gallery",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "reason": "Evidence explicitly covers Saturday, whereas annual rule covers Saturday and Sunday. Do not promote catalogue-wide free admission; need Sunday evidence or a scope-safe day-specific representation."
+    },
+    {
+      "eventId": "stratfordIndoorMarket",
+      "observations": [
+        {
+          "url": "https://www.wikidata.org/wiki/Q7621949",
+          "field": "coordinate candidate",
+          "sourceRole": "secondary structured data",
+          "outcome": "retrieved-page-text",
+          "locator": "P625; revision 2376765726",
+          "observedValue": "Shopping centre point 51°32'29.8 N, 0°0'0.0 E imported from English Wikipedia; not indoor market-specific",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.newham.gov.uk/community-parks-leisure/newham-markets/6",
+          "field": "venue identity",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "locator": "Visit Stratford Indoor Market",
+          "observedValue": "Indoor market in Stratford Shopping Centre, Broadway E15 1NG since 1974",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://stratfordshopping.co.uk/contact/",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "locator": "Management office",
+          "observedValue": "54a Broadway E15 1NG",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "reason": "Wikidata point is for whole shopping centre; no independent market-specific point or sufficiently precise survey source established."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://www.data.gov.uk/dataset/983648e9-7500-4f7b-9183-d9c808ea7d70/street-markets",
+          "field": "dataset scope and licence",
+          "sourceRole": "official public data catalogue",
+          "outcome": "retrieved-page-text",
+          "locator": "Licence, source metadata and data links",
+          "observedValue": "Hackney street-market dataset OGL v3, created 1 March 2011, updated 21 March 2017, British National Grid; link is council website, not a downloadable spatial file",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://ckan.publishing.service.gov.uk/dataset/hackney-street-markets",
+          "field": "dataset availability",
+          "sourceRole": "official public data catalogue",
+          "outcome": "retrieved-page-text",
+          "locator": "Data and Resources",
+          "observedValue": "Separate Hackney planning boundaries dataset OGL; updated 8 July 2026; no data resource listed",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://apps.london.gov.uk/street-markets/",
+          "field": "dataset availability",
+          "sourceRole": "official GLA map",
+          "outcome": "retrieved-page-text",
+          "locator": "Page body",
+          "observedValue": "No content displayed in retrieval tool",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.london.gov.uk/who-we-are/governance-and-spending/sharing-our-information/freedom-information/foi-disclosure-log/foi-markets-london-data",
+          "field": "dataset availability",
+          "sourceRole": "official FOI disclosure",
+          "outcome": "retrieved-page-text",
+          "locator": "March 2019 FOI summary",
+          "observedValue": "Request for spreadsheet; public page only links to market information; no spreadsheet attached in retrieved page",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.london.gov.uk/node/42142",
+          "field": "dataset availability",
+          "sourceRole": "official GLA site",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "locator": "FOI useful link",
+          "observedValue": null,
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.london.gov.uk/who-we-are/what-london-assembly-does/questions-mayor/find-an-answer/gla-map-londons-markets",
+          "field": "dataset vintage",
+          "sourceRole": "official mayoral answer",
+          "outcome": "search-result-excerpt; direct retrieval failed",
+          "locator": "23 May 2022 answer",
+          "observedValue": "Map created in 2017, self-reported updates; no confirmation of layer-specific reuse rights",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://gis.london.gov.uk/arcgis/rest/services/apps/cultural_infrastructure_map_context_layers/MapServer/layers",
+          "field": "dataset scope",
+          "sourceRole": "official GLA GIS",
+          "outcome": "search-result-excerpt",
+          "locator": "Layer 27",
+          "observedValue": "Street markets point layer, EPSG 27700, blank copyright field; not evidence of licence",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://data.london.gov.uk/dataset/number-of-fresh-produce-food-markets-in-london-2ogj6",
+          "field": "dataset scope and licence",
+          "sourceRole": "official GLA datastore",
+          "outcome": "retrieved-page-text",
+          "locator": "File listing",
+          "observedValue": "OGL v3 workbook covering 2010–2018; not established as venue coordinate dataset",
+          "consultedOn": "2026-12-10"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Wikidata%3ALicensing",
+          "field": "licence",
+          "sourceRole": "primary data publisher",
+          "outcome": "search-result-excerpt",
+          "locator": "Structured data licence",
+          "observedValue": "CC0 structured data; accuracy and entity scope still require independent corroboration",
+          "consultedOn": "2026-12-10"
+        }
+      ],
+      "decision": "Retain all source leads and negative findings. No bulk spatial data imported. Consider source-specific licensed market polygons/points only after actual data retrieval and validation."
+    }
+  ]
+}
