@@ -48,7 +48,7 @@ test("market and festival metadata preserves venue scope and unknown prices",()=
    expect(resolvedGeography(event).boroughId).toBe(boroughId);
    expect(matchGeography(event,filter).matches).toBe(true);
    expect(resolvedGeography({...event,location:"Different venue"})).toEqual({boroughId:null,point:null});
-   expect(matchAdmission(event.admission).status).toBe(["elephantPassageLatinAmericanMarket","hornimanMarket","stPatricksFestival","vaisakhiSquare","eidSquare","blackOnSquare","surreyStreetMarket","beresfordSquareMarket","catfordMarket","deptfordMarket","lewishamMarket","romfordMarket","barkingMarket","bromleyCharterMarket","beckenhamPlaceFarmers"].includes(id)?"free":"unknown");
+   expect(matchAdmission(event.admission).status).toBe(["elephantPassageLatinAmericanMarket","hornimanMarket","stPatricksFestival","vaisakhiSquare","eidSquare","blackOnSquare","surreyStreetMarket","beresfordSquareMarket","catfordMarket","deptfordMarket","lewishamMarket","romfordMarket","barkingMarket","bromleyCharterMarket","beckenhamPlaceFarmers","brockleyMarket","telegraphHillMarket"].includes(id)?"free":"unknown");
   }
  }
  expect(matchGeography(eventCatalog.barkingMarket,normaliseGeographyFilter({boroughIds:["E09000026"]})).matches).toBe(false);
