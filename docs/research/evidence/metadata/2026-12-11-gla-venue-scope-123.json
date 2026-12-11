@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Current venue identity and footprint checks on eight GLA candidate leads; no coordinates, schedules or admission values promoted. All observations below are from web retrieval in this batch.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "camdenMarket",
+      "sourceObjectIds": [
+        77
+      ],
+      "missingOccurrencesAtCheckpoint": 364,
+      "observations": [
+        {
+          "url": "https://camdenmarket.com/info",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Operator distinguishes Lock at Camden Lock Place NW1 8AF, Stables at NW1 8AH and Hawley Wharf at NW1 8AA.",
+          "locator": "Explore / three site addresses"
+        },
+        {
+          "url": "https://www.wikidata.org/wiki/Q1028420",
+          "consultedOn": "2026-12-11",
+          "field": "coordinate candidate",
+          "sourceRole": "secondary CC0 structured data",
+          "outcome": "search-result-page-text",
+          "observedValue": "Item describes a series of Camden markets and gives an unreferenced coordinate statement; no Lock-specific point established.",
+          "locator": "Statements / coordinate location"
+        }
+      ],
+      "decision": "The calendar specifically names Camden Lock Place. Broad Camden Market name match cannot establish Lock-specific coordinate; keep unknown."
+    },
+    {
+      "eventId": "lewishamMarket",
+      "sourceObjectIds": [
+        197
+      ],
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://lewisham.gov.uk/articles/blogs/an-update-for-lewisham-town-centre-residents",
+          "consultedOn": "2026-12-11",
+          "field": "venue currency",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council update published 4 February 2026 describes market redesign with pitch changes, canopy and restoration of Clock Tower, with completion expected early 2027.",
+          "locator": "Lewisham Market subsection"
+        }
+      ],
+      "decision": "Check post-regeneration market footprint and current reference point, not just historic GIS location."
+    },
+    {
+      "eventId": "surreyStreetMarket",
+      "sourceObjectIds": [
+        245
+      ],
+      "missingOccurrencesAtCheckpoint": 362,
+      "observations": [
+        {
+          "url": "https://news.croydon.gov.uk/surrey-street-market-welcomes-visitors-with-new-gateway/",
+          "consultedOn": "2026-12-11",
+          "field": "venue currency",
+          "sourceRole": "primary council newsroom",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14 September 2026 announcement describes new gateway, Overton's Yard resurfacing and planned northern entrance signage and trading upgrades.",
+          "locator": "Announcement body and date"
+        },
+        {
+          "url": "https://www.croydon.gov.uk/business-licences-and-tenders/markets/surrey-street-market",
+          "consultedOn": "2026-12-11",
+          "field": "market identity",
+          "sourceRole": "primary council",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Council advertises the named historic market and trader applications.",
+          "locator": "Indexed search excerpt"
+        }
+      ],
+      "decision": "Current market identity supported; no licensed market reference coordinates established; regeneration means historic point merits separate review."
+    },
+    {
+      "eventId": "berwickStreetMarket",
+      "sourceObjectIds": [
+        109
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/berwick-street-w1",
+          "consultedOn": "2026-12-11",
+          "field": "current market identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Page updated 20 November 2026; stall positions temporarily changing from 23 November due to scaffolding, market stays open. Map link points to Google.",
+          "locator": "Market description, location link and last updated"
+        }
+      ],
+      "decision": "Retain unknown; check current market extent and end of temporary layout; no map coordinates copied."
+    },
+    {
+      "eventId": "churchStreetMarket",
+      "sourceObjectIds": [
+        76
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/church-street-nw8",
+          "consultedOn": "2026-12-11",
+          "field": "current market identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies active named NW8 street market and antique quarter near Lisson Grove; page updated 26 October 2026, location link goes to Google Maps.",
+          "locator": "Market description, location link and last updated"
+        }
+      ],
+      "decision": "Market identity supported; no independently licensed market point established."
+    },
+    {
+      "eventId": "rupertStreetMarket",
+      "sourceObjectIds": [
+        91
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/licensing/markets-and-street-trading/markets-westminster/rupert-street-w1",
+          "consultedOn": "2026-12-11",
+          "field": "current market identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies active Soho market and themed trading days; page updated 4 September 2026, map link goes to Google Maps.",
+          "locator": "Market description, location link and last updated"
+        }
+      ],
+      "decision": "Market identity supported; no independently licensed market point established."
+    },
+    {
+      "eventId": "tachbrookStreetMarket",
+      "sourceObjectIds": [
+        64
+      ],
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/tachbrook-street-market-sw1",
+          "consultedOn": "2026-12-11",
+          "field": "current market identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies Pimlico market, with location link to Google; page updated 7 October 2025.",
+          "locator": "Market description, location link and last updated"
+        }
+      ],
+      "decision": "Market identity supported; no independently licensed market point established."
+    },
+    {
+      "eventId": "struttonGroundMarket",
+      "sourceObjectIds": [
+        85
+      ],
+      "missingOccurrencesAtCheckpoint": 260,
+      "observations": [
+        {
+          "url": "https://www.westminster.gov.uk/markets-and-street-trading/markets-westminster/strutton-ground-market-sw1",
+          "consultedOn": "2026-12-11",
+          "field": "current market identity and footprint",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Council identifies named lunchtime market with Google Maps location link; page updated 3 February 2026.",
+          "locator": "Market description, location link and last updated"
+        }
+      ],
+      "decision": "Market identity supported; no independently licensed market point established."
+    }
+  ],
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+          "consultedOn": "2026-12-11",
+          "field": "reuse licence",
+          "sourceRole": "primary data publisher",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Structured Wikidata namespaces are released under CC0.",
+          "locator": "Licensing"
+        },
+        {
+          "url": "https://ratings.food.gov.uk/terms-and-conditions",
+          "consultedOn": "2026-12-11",
+          "field": "reuse licence",
+          "sourceRole": "official FSA",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Use of food hygiene information and services is subject to OGL; rating accuracy and imagery restrictions separately apply.",
+          "locator": "Terms and Conditions"
+        }
+      ],
+      "decision": "CC0 does not guarantee correct venue identity. FSA candidates remain premises evidence only."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "priorityArtifact": 16470620255,
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 2592,
+    "newVerifiedCoordinates": 0,
+    "priorRecordIntegrity": "The original FHRS artifact was inspected directly; historical webpage consultation claims in earlier ledgers are not independently established simply by a recorded date or passing CI. This batch records fresh observations and does not backdate them or certify earlier web lookups."
+  }
+}
