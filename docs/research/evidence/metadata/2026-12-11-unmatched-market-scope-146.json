@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 179–186 inclusive, extracted from downloaded priority artifact. Both original ZIP and both relevant JSON SHA-256 digests independently recomputed from mounted bytes. Case-insensitive GLA feature name and market_name scan for peckham|copeland|london bridge|southbank|south bank|blackheath|bakehouse|royal national|king.s cross|granary|brentford|crouch end|card market returned object IDs 16,42,107,108,135,175,182,243. Object 182 is one plausible historical alias; other features unrelated. Direct primary organiser or estate text retrieved for all eight. No geometry or production values promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "peckhamSalvageYard",
+      "location": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [
+        182
+      ],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Unit 8 venue; April 11 and October 24 2027 listings 10:00–17:00. January listing spans January 16–17, unlike the specific ticket page.",
+          "locator": "Peckham Salvage Yard dated entries"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-1984116759639",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "January 17 2027 only, 10:00–17:00; £2 entry; indoor Unit 8, 133 Copeland Road SE15 3SN. Platform heading incorrectly labels locality Londonderry, while detailed address identifies Peckham.",
+          "locator": "Date; Overview; Location"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/peckham-salvage-yard-tickets-2005536196752",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "October 24 2027, 10:00–17:00, £2 admission, same detailed address; platform locality again incorrectly says Londonderry.",
+          "locator": "Date; Overview; Location"
+        }
+      ],
+      "reason": "GLA Peckham Salvage object 182 plausible alias for this series, not necessarily Big South London Flea. January listing conflict and licensed point unresolved."
+    },
+    {
+      "eventId": "winterByRiver",
+      "location": "London Bridge City, riverside, London SE1",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londonbridgecity.co.uk/events/2026/november/winter-by-the-river-2026",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "10 November 2026–3 January 2027, normally 11:00–22:00; last day 11:00–17:00. Riverside stalls and two pop-up bars; Christmas Day closed.",
+          "locator": "Event heading; Opening hours; description"
+        }
+      ],
+      "reason": "GLA London Bridge Farmers' Market 135 unrelated. Distributed riverside footprint not established by a single point; exact stall location and admission unresolved."
+    },
+    {
+      "eventId": "wowLondonFestival",
+      "location": "Southbank Centre, London SE1",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://thewowfoundation.com/festivals/wow-london-2027/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–7 March 2027 at Southbank Centre. Day passes and separately ticketed sessions, with free activities across Royal Festival Hall; further events to be released.",
+          "locator": "Festival dates; How festival tickets work"
+        }
+      ],
+      "reason": "Southbank GLA food and book markets 107 and 108 unrelated. Multi-venue programme and mixed admission cannot be represented by arbitrary centre point or blanket free label."
+    },
+    {
+      "eventId": "ageExchangeBookSale",
+      "location": "Bakehouse, Age Exchange, 11 Blackheath Village, London SE3 9LA",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.age-exchange.org.uk/hub-cafe/book-sales/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Bakehouse venue; January 9 and February 6 2027 dates; usual first Saturday rule excludes April, August, September and January. Address 11 Blackheath Village SE3 9LA.",
+          "locator": "Monthly Book Sale; Sale Dates; exceptions; address"
+        }
+      ],
+      "reason": "Blackheath Farmers Market 42 is unrelated. Specific Bakehouse point, hours and admission not established. No proprietary location code copied."
+    },
+    {
+      "eventId": "cardMarketLondon",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://cardmarketevents.com/event/london-4/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "October 31 2027, 10:00–16:00 at Royal National Hotel; early £13 from 10:00, adult £10 and child £6 from 10:30, family £27.",
+          "locator": "Date; Tickets; Opening Times; Venue Address"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/london-card-market-february-2027-tickets-2005147926425?aff=ebdssbdestsearch",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "February 21 2027, 10:00–16:00, same hotel address.",
+          "locator": "Event heading; Location"
+        }
+      ],
+      "reason": "No distinct GLA feature. Specific hall/entrance not established; October prices not automatically February prices."
+    },
+    {
+      "eventId": "classicCarBootKingsCross",
+      "location": "King's Cross, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.classiccarbootsale.co.uk/about/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Next King's Cross event on 24–25 April 2027.",
+          "locator": "When is the Classic Car Boot Sale?"
+        }
+      ],
+      "reason": "GLA KERB King's Cross 243 unrelated. Exact trading areas, 2027 visitor hours, admission and point not established by this page."
+    },
+    {
+      "eventId": "creativeMileLove",
+      "location": "Multiple venues in Brentford, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.creativemile.org/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "LOVE Art Trail 13–14 February 2027, 11:00–17:00; free events, donations welcome. General venue directory lists multiple Brentford locations but is not necessarily the final event-specific programme.",
+          "locator": "LOVE Art Trail; venue directory"
+        }
+      ],
+      "reason": "GLA Brentford Market 16 unrelated. Distributed venue-specific locations require publication and independent point verification."
+    },
+    {
+      "eventId": "crouchEndOpenStudios",
+      "location": "Multiple art trail venues, Crouch End, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://crouchendopenstudios.org.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "15–16 May 2027 art trail confirmed; displayed artist roster explicitly labelled 2026.",
+          "locator": "Homepage date; 2026 Artists"
+        },
+        {
+          "url": "https://crouchendopenstudios.org.uk/apply-ceos-2027/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and venue review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2027 trail alongside group exhibition; selection results due before end of December 2026.",
+          "locator": "Application dates and selection"
+        }
+      ],
+      "reason": "No distinct GLA name match. Do not assume prior year's venue roster, copy private studio addresses or assign arbitrary neighbourhood point."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 19,
+    "aliasLeadTargets": 1,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; verify independently reusable points and distributed event footprints; reconcile January Peckham dates and scoped admission separately."
+  }
+}
