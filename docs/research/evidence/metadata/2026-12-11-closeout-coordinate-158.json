@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Bounded closeout batch 2. Review venue GPS leads for Camden Market Lock, Alfies, Royal National Hotel and Excel London. Shared venue information does not verify edition-specific event locations. No new coordinate claims.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "camdenMarket",
+      "location": "Camden Lock Place, London NW1 8AF",
+      "observations": [
+        {
+          "url": "https://camdenmarket.com/visit-us",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Opening information distinguishes Camden Market from Hawley Wharf and links a third-party interactive map.",
+          "locator": "Opening Hours; Find your way around"
+        },
+        {
+          "url": "https://camdenmarket.com/faqs/how-do-i-get-to-camden-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Lock site has canal towpath and Camden Lock Place entrances; Stables and Hawley Wharf have different entrances.",
+          "locator": "Getting to Camden Market"
+        },
+        {
+          "url": "https://cindex.camden.gov.uk/kb5/camden/cd/service.page?id=HkSbPp5e7vU",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Community directory identifies Lock site as 54–56 Camden Lock Place NW1 8AF; updated 1 October 2026. Directions use postcode via Google.",
+          "locator": "Where to go; Last updated"
+        },
+        {
+          "url": "https://canalrivertrust.org.uk/things-to-do/walking/canal-and-river-walks-near-me/little-venice-to-camden-walk",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary waterway operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Six-figure OS grid reference TQ286840 identifies the walk finish at Camden Lock, not the specific market entrance; 100m grid resolution.",
+          "locator": "Canal walk in London"
+        },
+        {
+          "url": "https://www.placestofind.co.uk/canals-waterways/camden-lock-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary visitor guide",
+          "field": "venue coordinate scope",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed result indicates a coordinate field; precision, provenance and reuse not established.",
+          "locator": "Search result"
+        }
+      ],
+      "reason": "No approved coordinate from these sources; distinguish the exact Lock market from the broader market estate and the canal walk endpoint."
+    },
+    {
+      "eventId": "alfiesAntiques",
+      "location": "13–25 Church Street, London NW8 8DT",
+      "observations": [
+        {
+          "url": "https://alfiesantiques.com/contact-us/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Confirms 13–25 Church Street NW8 8DT; Google Maps directions link, no explicit GPS pair in retrieved page.",
+          "locator": "Where to Find us?"
+        },
+        {
+          "url": "https://mapcarta.com/W400510999",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary map index",
+          "field": "venue coordinate scope",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed result identifies a mapped department store on Church Street; original point/geometry and reuse terms not established.",
+          "locator": "Search result"
+        },
+        {
+          "url": "https://www.planningsignal.co.uk/planning-application/westminster/25-05081-nma",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary planning index",
+          "field": "venue coordinate scope",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed planning amendment names Alfies at the same address; no independent licensed venue point established.",
+          "locator": "Search result"
+        }
+      ],
+      "reason": "Keep withdrawn FHRS point excluded pending independently sourced venue point."
+    },
+    {
+      "eventId": "londonComicMart",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "observations": [
+        {
+          "url": "https://www.imperialhotels.co.uk/royal-national-hotel/location/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel contact/location page confirms 38–51 Bedford Way WC1H 0DG; no explicit GPS pair in reviewed contact section.",
+          "locator": "Contact Us"
+        }
+      ],
+      "reason": "No venue-published explicit GPS pair established; recheck event-specific location and coordinate source."
+    },
+    {
+      "eventId": "vipRecordRussellSquare",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "observations": [
+        {
+          "url": "https://www.imperialhotels.co.uk/royal-national-hotel/location/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel contact/location page confirms 38–51 Bedford Way WC1H 0DG; no explicit GPS pair in reviewed contact section.",
+          "locator": "Contact Us"
+        }
+      ],
+      "reason": "No venue-published explicit GPS pair established; recheck event-specific location and coordinate source."
+    },
+    {
+      "eventId": "londonFilmFair",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "observations": [
+        {
+          "url": "https://www.imperialhotels.co.uk/royal-national-hotel/location/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel contact/location page confirms 38–51 Bedford Way WC1H 0DG; no explicit GPS pair in reviewed contact section.",
+          "locator": "Contact Us"
+        }
+      ],
+      "reason": "No venue-published explicit GPS pair established; recheck event-specific location and coordinate source."
+    },
+    {
+      "eventId": "megaConLiveLondon",
+      "location": "ExCeL London, Royal Victoria Dock, 1 Western Gateway, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "cardMarketLondon",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "observations": [
+        {
+          "url": "https://www.imperialhotels.co.uk/royal-national-hotel/location/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel contact/location page confirms 38–51 Bedford Way WC1H 0DG; no explicit GPS pair in reviewed contact section.",
+          "locator": "Contact Us"
+        }
+      ],
+      "reason": "No venue-published explicit GPS pair established; recheck event-specific location and coordinate source."
+    },
+    {
+      "eventId": "babyShowLondon",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "moveIt",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "nationalWeddingShow",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "grandDesignsLive",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "photographyVideoShow",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "londonCardShowXL",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "londonGamingMarket",
+      "location": "Royal National Hotel, London",
+      "observations": [
+        {
+          "url": "https://www.imperialhotels.co.uk/royal-national-hotel/location/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hotel contact/location page confirms 38–51 Bedford Way WC1H 0DG; no explicit GPS pair in reviewed contact section.",
+          "locator": "Contact Us"
+        }
+      ],
+      "reason": "No venue-published explicit GPS pair established; recheck event-specific location and coordinate source."
+    },
+    {
+      "eventId": "mcmLondonComicCon",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    },
+    {
+      "eventId": "motorsportExpoCarCulture",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "observations": [
+        {
+          "url": "https://www.excel.london/visitor/venue-guide/faqs/getting-to-excel",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "venue coordinate scope",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Custom House serves west entrance; Prince Regent serves east entrance and ICC. Satnav postcode E16 1FR relates to access; venue also points to separate what3words locations.",
+          "locator": "Nearest station; postcode; what3words"
+        }
+      ],
+      "reason": "Separate entrances and hall-specific location; no point promoted from directions or postcode."
+    }
+  ],
+  "checkpoint": {
+    "reviewedVenueGroups": 4,
+    "reviewedCatalogueDefaults": 16,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknowns. Do not copy proprietary map pins or infer event positions from neighbouring features or postcodes. Move to final high-impact attempts and hosted acceptance."
+  }
+}
