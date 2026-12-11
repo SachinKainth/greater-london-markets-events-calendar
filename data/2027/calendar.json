@@ -3492,7 +3492,30 @@
       "date": "2027-02-24",
       "eventId": "tudorBarnWeddingShowcase",
       "overrides": {
-        "time": "18:00–21:00"
+        "time": "18:00–21:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Advertised advance admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "from",
+                "minPence": 10
+              },
+              "mandatoryFeePence": null
+            }
+          ],
+          "evidence": {
+            "url": "https://whatsgoingon.london/events/s/6c9d8e97",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Secondary directory links to the dated organiser ticket and advertises from 10p plus fees. Official listing confirms 18+ and date but does not show tariff in retrieved text. Separate search excerpt from £1.10 may include fees; total unconfirmed."
+        }
       }
     },
     {
@@ -5007,7 +5030,31 @@
       "date": "2027-04-04",
       "eventId": "wembleyAntiques",
       "overrides": {
-        "time": "10:00–15:00 (public; early entry from 08:00)"
+        "time": "10:00–15:00 (public; early entry from 08:00)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null,
+              "session": "From 08:00"
+            }
+          ],
+          "evidence": {
+            "url": "https://wembleyantiquesmarket.com/product/trade-early-bird-ticket-8-00am-4th-april-2027/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Early bird ticket publicly offered, £10 face value; additional fees not established. Standard £5 product has 2026 title/URL but 2027 category; do not treat as verified for 2027. Secondary directory mentions temporary free tickets; availability not established. No venue/postcode changes."
+        }
       }
     },
     {

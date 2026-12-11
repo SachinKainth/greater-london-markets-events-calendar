@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 25: final six previously unrevisited admission targets; two dated paid admission records and four deferred.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "wembleyAntiques",
+      "date": "2027-04-04",
+      "location": "Canada Lane, off First Way, Wembley, London HA9 0QA",
+      "url": "https://wembleyantiquesmarket.com/product/trade-early-bird-ticket-8-00am-4th-april-2027/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null,
+            "session": "From 08:00"
+          }
+        ],
+        "evidence": {
+          "url": "https://wembleyantiquesmarket.com/product/trade-early-bird-ticket-8-00am-4th-april-2027/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Early bird ticket publicly offered, £10 face value; additional fees not established. Standard £5 product has 2026 title/URL but 2027 category; do not treat as verified for 2027. Secondary directory mentions temporary free tickets; availability not established. No venue/postcode changes."
+      },
+      "observations": [
+        {
+          "url": "https://wembleyantiquesmarket.com/product/trade-early-bird-ticket-8-00am-4th-april-2027/",
+          "sourceRole": "primary organiser ticket shop",
+          "observedValue": "4 April 2027 early bird £10, entry from 08:00; public can buy.",
+          "locator": "Lines 10–20",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://wembleyantiquesmarket.com/buy-tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "£5 public entry product labelled 2026; £10 early bird labelled 2027; accompanied under-16s free.",
+          "locator": "Lines 12–37",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://wembleyantiquesmarket.com/product/public-entry-ticket-10-00am-4th-april-2026/",
+          "sourceRole": "primary organiser ticket shop",
+          "observedValue": "£5 product title says 2026, category 2027; postcode in product body differs from page footer.",
+          "locator": "Lines 10–36, 47–52",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://wembleyantiquesmarket.com/",
+          "sourceRole": "primary organiser",
+          "observedValue": "4 April 2027 confirmed; trade/early bird 08:00, public 10:00.",
+          "locator": "Lines 13–24, 107–112",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://antiques-atlas.com/antique_fair/Wembley_Park_Antiques_Vintage_Market/af3672",
+          "sourceRole": "secondary specialist directory",
+          "observedValue": "£5 public entry, short-period free tickets; lists April 2027 and November 2026.",
+          "locator": "Lines 22–46",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.antiques-atlas.com/dbevents/april2027fairs.php",
+          "sourceRole": "secondary directory",
+          "observedValue": "Search excerpt included £3 but multiple fairs on page; cannot attribute to Wembley.",
+          "locator": "Search excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://wembleyantiquesmarket.com/buy-tickets/",
+        "https://wembleyantiquesmarket.com/product/public-entry-ticket-10-00am-4th-april-2026/",
+        "https://wembleyantiquesmarket.com/",
+        "https://antiques-atlas.com/antique_fair/Wembley_Park_Antiques_Vintage_Market/af3672",
+        "https://www.antiques-atlas.com/dbevents/april2027fairs.php"
+      ],
+      "decision": "Accept only independently dated early bird tariff, defer standard/free promotional ticket pending confirmation."
+    },
+    {
+      "eventId": "tudorBarnWeddingShowcase",
+      "date": "2027-02-24",
+      "location": "Tudor Barn Eltham, London",
+      "url": "https://whatsgoingon.london/events/s/6c9d8e97",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised advance admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 10
+            },
+            "mandatoryFeePence": null
+          }
+        ],
+        "evidence": {
+          "url": "https://whatsgoingon.london/events/s/6c9d8e97",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Secondary directory links to the dated organiser ticket and advertises from 10p plus fees. Official listing confirms 18+ and date but does not show tariff in retrieved text. Separate search excerpt from £1.10 may include fees; total unconfirmed."
+      },
+      "observations": [
+        {
+          "url": "https://whatsgoingon.london/events/s/6c9d8e97",
+          "sourceRole": "secondary ticket directory",
+          "observedValue": "24 February, from £0.10 plus fees, direct Skiddle ticket link.",
+          "locator": "Lines 43–51, 63–68",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.tudorbarneltham.com/viewings",
+          "sourceRole": "primary organiser",
+          "observedValue": "24 February 2027, 18:00–21:00, links to Skiddle; no amount.",
+          "locator": "Lines 88–91",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/Tudor-Barn-Wedding-Showcase-Evening/42749500/?skcampaign=event-page&sktag=15815",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "24 February 2027, 18:00–21:00, 18+, no exposed ticket amount.",
+          "locator": "Lines 515–549, 586–591",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/",
+          "sourceRole": "official linked venue ticket index",
+          "observedValue": "Dated showcase in search excerpt; price not found in retrieved venue page.",
+          "locator": "Search excerpt and page text",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://ticketpiazza.com/gb/events/tour-tudor-barn-wedding-showcase-evening",
+          "sourceRole": "secondary directory",
+          "observedValue": "Search excerpt from £1.10, direct retrieval inaccessible.",
+          "locator": "Search excerpt and direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.event-fill.co.uk/event/tudor-barn-wedding-showcase-evening",
+          "sourceRole": "secondary directory",
+          "observedValue": "Paid event, 24 February 2027; conflicting 19:00 time; no tariff.",
+          "locator": "Lines 21–37, 51–61",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.tudorbarneltham.com/viewings",
+        "https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/Tudor-Barn-Wedding-Showcase-Evening/42749500/?skcampaign=event-page&sktag=15815",
+        "https://www.skiddle.com/whats-on/London/Tudor-Barn-Eltham/",
+        "https://ticketpiazza.com/gb/events/tour-tudor-barn-wedding-showcase-evening",
+        "https://www.event-fill.co.uk/event/tudor-barn-wedding-showcase-evening"
+      ],
+      "decision": "Accept advertised lower bound only; unknown fees prevent confirmed numeric range matches."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "slcDulwich",
+      "location": "Dulwich Picture Gallery, London SE21 7AD",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "2027 date confirmed; 2026 free admission not carried forward.",
+      "observations": [
+        {
+          "url": "https://www.solastcenturyfair.co.uk/traders",
+          "sourceRole": "primary organiser",
+          "observedValue": "20 June 2027, venue; trader bookings not open, no visitor price.",
+          "locator": "Lines 65–68",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/next-events/dulwich-picture-gallery-2026-june",
+          "sourceRole": "primary organiser historical edition",
+          "observedValue": "7 June 2026 free market entry; different year.",
+          "locator": "Lines 8–13, 25–29",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "slcNewCross",
+      "location": "Goldsmiths, University of London, New Cross SE14 6NW",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "No 2027 admission tariff established.",
+      "observations": [
+        {
+          "url": "https://www.solastcenturyfair.co.uk/traders",
+          "sourceRole": "primary organiser",
+          "observedValue": "7 March 2027, venue, trader bookings opening soon; no visitor tariff.",
+          "locator": "Lines 46–49",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/newcross",
+          "sourceRole": "primary organiser venue page",
+          "observedValue": "Great Hall at Goldsmiths, no admission amount.",
+          "locator": "Lines 18–24",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "troopingTheColour",
+      "location": "Horse Guards Parade, Whitehall, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Official 2027 ballot page has no tariff. Free street viewing is a different scope from parade-ground ticket.",
+      "observations": [
+        {
+          "url": "https://www.army.mod.uk/events/trooping-the-colour/",
+          "sourceRole": "primary organiser",
+          "observedValue": "12 June 2027, Horse Guards Parade, ballot link.",
+          "locator": "Lines 88–90",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://kbp.army.mod.uk/holding.htm",
+          "sourceRole": "official ticket vendor",
+          "observedValue": "12 June 2027 save-the-date; no ticket amounts.",
+          "locator": "Lines 24–33",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://find.london/whats-on/trooping-the-colour/",
+          "sourceRole": "secondary guide",
+          "observedValue": "Search excerpt describes free viewing from The Mall/park edge, not parade-ground admission.",
+          "locator": "Search excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://festdiary.com/uk/su-kien/trooping-the-colour/",
+          "sourceRole": "secondary guide",
+          "observedValue": "Search excerpt £10–40 seats, free street viewing; dated primary tariff unavailable.",
+          "locator": "Search excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "wineTribeAfricanWineExhibition",
+      "location": "The Africa Centre, 66 Great Suffolk Street, London SE1 0BL",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Official 2027 ticket listing lacks tariff; secondary range repeated from October 2026 and includes unclear VIP tiers. No general admission amount verified.",
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-etc-tickets-1993791254313?aff=ebdssbdestsearch",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "27 March 2027, exhibition and VIP tasting, no tariff exposed.",
+          "locator": "Lines 101–109, 158–190, 219",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://happeningnext.com/event/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-andamp-etc-eid1ef0l2dplrlr",
+          "sourceRole": "secondary syndicated listing",
+          "observedValue": "Search excerpt 2027, retrieved page 31 October 2026; £6.13–103.63.",
+          "locator": "Lines 2–10, 52–54",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://stayhappening.com/e/wine-tribe-festival-african-wine-exhibition-palm-wine-by-manya-andamp-etc-E118SB20NOVV3",
+          "sourceRole": "secondary syndicated listing",
+          "observedValue": "31 October 2026, same range £6.13–103.63.",
+          "locator": "Lines 4–8, 54–56",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://oazis.app/en/whats-on/croydon/art-culture/easter",
+          "sourceRole": "secondary directory",
+          "observedValue": "27 March 2027, same aggregate £6.13–103.63; no tier breakdown.",
+          "locator": "Lines 111–114",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://afroko.co.uk/listing/events/london/wine-tribe-festival-african-wine-exhibition-london-2027-03-27/",
+          "sourceRole": "secondary directory",
+          "observedValue": "Search excerpt dated event; direct retrieval inaccessible.",
+          "locator": "Search excerpt and direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48886685862,
+    "sourceArtifact": 16574827249,
+    "zipSha256": "dac5a3ed007bb04a2fda0d4a88d77535daef6fdb047c9c6cdc68bf1ad481fadf",
+    "priorityJsonSha256": "758ab7f0c76d6a83e1c11c5c0a6cef945340cf1ca20d032b04bea4c232859c1b",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20946,
+    "estimatedAdditionalAdmissionOccurrences": 2,
+    "estimatedAdmissionAfter": 20948
+  }
+}
