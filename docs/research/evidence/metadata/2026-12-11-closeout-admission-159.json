@@ -1,0 +1,309 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Bounded closeout batch 3: ten standing admission targets; one new claim, nine retained unknowns. No schedule changes.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "chaltonStreetMarket",
+      "location": "Chalton Street, London NW1 1JH",
+      "url": "https://onlyhere.app/london/markets/chalton-street-market",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General market admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://onlyhere.app/london/markets/chalton-street-market",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing visitor guide explicitly states ordinary market entry is free, purchases separate. Camden council corroborates Chalton Street market identity and address, not price. Guide emphasizes Friday; council states Wednesday–Friday plus Monday–Friday trial from 19 October 2026. No schedule change. Recheck on change of policy or market operation."
+      },
+      "corroboratingUrls": [
+        "https://www.camden.gov.uk/markets-in-camden"
+      ],
+      "missingOccurrencesAtCheckpoint": 155,
+      "observations": [
+        {
+          "url": "https://onlyhere.app/london/markets/chalton-street-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary standing visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Explicit ordinary free entry, purchases separate; identifies Somers Town NW1 and primarily Friday trading.",
+          "locator": "Common questions"
+        },
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Chalton Street NW1 1JH, Wednesday–Friday plus Monday–Friday trial starting 19 October 2026; no explicit visitor price.",
+          "locator": "Chalton Street Market"
+        }
+      ],
+      "decision": "Accept explicit standing tariff under established secondary guide policy, council corroborates identity only. Retain schedule discrepancy."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "goodgePlaceMarket",
+      "location": "Goodge Place, London W1T 4LZ",
+      "missingOccurrencesAtCheckpoint": 260,
+      "observations": [
+        {
+          "url": "https://www.camden.gov.uk/markets-in-camden",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary council",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named weekday street food market at Goodge Place W1T 4LZ; no admission tariff in relevant section.",
+          "locator": "Goodge Place Market"
+        },
+        {
+          "url": "https://onlyhere.app/london/markets/goodge-place-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "potential secondary guide",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        }
+      ],
+      "reason": "No explicit standing tariff established."
+    },
+    {
+      "eventId": "swissCottageMarket",
+      "location": "Eton Avenue, London NW3 3EP",
+      "missingOccurrencesAtCheckpoint": 259,
+      "observations": [
+        {
+          "url": "https://askgreaterlondon.co.uk/events/844179",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free entry at O2 Centre, Finchley Road NW3 6HY; different from Eton Avenue catalogue location.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://onlyhere.app/london/markets/swiss-cottage-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "potential secondary guide",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        }
+      ],
+      "reason": "Wrong location and prior-year date; no promotion."
+    },
+    {
+      "eventId": "queensCrescentMarket",
+      "location": "Queen's Crescent, London NW5 4ED",
+      "missingOccurrencesAtCheckpoint": 103,
+      "observations": [
+        {
+          "url": "https://askgreaterlondon.co.uk/events/713369",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5 December 2026 free entry; postcode NW5 4EY differs from catalogue NW5 4ED.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://onlyhere.app/london/markets/queens-crescent-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "potential secondary guide",
+          "field": "admission",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct retrieval failed"
+        }
+      ],
+      "reason": "Dated tariff does not establish standing policy."
+    },
+    {
+      "eventId": "southHarrowIndoorMarket",
+      "location": "Northolt Road, South Harrow HA2 0EU",
+      "missingOccurrencesAtCheckpoint": 311,
+      "observations": [
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/847023",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free entry at railway arches, HA2 0LY; catalogue default uses HA2 0EU.",
+          "locator": "At a glance"
+        }
+      ],
+      "reason": "Prior-year dated admission and address difference; no standing policy verified."
+    },
+    {
+      "eventId": "rathboneMarket",
+      "location": "Barking Road, Canning Town, London E16 1EH",
+      "missingOccurrencesAtCheckpoint": 207,
+      "observations": [
+        {
+          "url": "https://tudormarkets.com/markets/rathbone/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public market on pedestrian area off Barking Road; rent-free incentives concern traders, no explicit visitor tariff.",
+          "locator": "Present & Future; Trading on the Market"
+        }
+      ],
+      "reason": "Seller rent cannot establish admission."
+    },
+    {
+      "eventId": "leadenhallStreetFoodLunch",
+      "location": "The Leadenhall Building, City of London",
+      "missingOccurrencesAtCheckpoint": 156,
+      "observations": [
+        {
+          "url": "https://theleadenhallbuilding.com/working-here/visitor-access/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Public space welcomes visitors with occasional community-only restrictions; Wednesday LED-Bites market 12–2.30pm, no explicit tariff.",
+          "locator": "Visitor access"
+        },
+        {
+          "url": "https://easterncity.co.uk/events/lunchtime-street-food-market-at-the-leadenhall-building/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "BID dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "2025 programme Tuesday–Thursday 11.30–2.30; no explicit visitor price.",
+          "locator": "Event Details"
+        }
+      ],
+      "reason": "Prior-year scope and weekday conflict; no standing admission, flag schedule discrepancy for separate review."
+    },
+    {
+      "eventId": "portobelloGreenMarket",
+      "location": "Under the Westway, Portobello Road, London W10",
+      "missingOccurrencesAtCheckpoint": 154,
+      "observations": [
+        {
+          "url": "https://portobellofashionmarket.com/visit.html",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Named market under Westway with Friday–Sunday trading; no explicit visitor admission price.",
+          "locator": "Visit Portobello Green Market"
+        },
+        {
+          "url": "https://kensingtonandchelsea.london/events/portobello-road-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary destination guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free browsing stated for wider Portobello Road and Golborne Road street market, with Green stalls mentioned separately.",
+          "locator": "Tickets; About"
+        },
+        {
+          "url": "https://www.askgreaterlondon.co.uk/events/855779",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 Green Market free entry.",
+          "locator": "At a glance"
+        }
+      ],
+      "reason": "Wider street market and dated edition not standing tariff for privately run Green Market."
+    },
+    {
+      "eventId": "hounslowWestMarketCarBoot",
+      "location": "Hounslow West Underground Station car park, Bath Road, Hounslow",
+      "missingOccurrencesAtCheckpoint": 102,
+      "observations": [
+        {
+          "url": "https://www.braymarkets.co.uk/hounslow-west-market-and-car-boot",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday and Sunday 6–3; prices from £16 new-goods traders, £11 secondhand sellers; no explicit buyer tariff.",
+          "locator": "When & Where"
+        },
+        {
+          "url": "https://saturdayandsunday.co.uk/car-boot-sales-london/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary visitor guide",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Hounslow West listing supplies Sunday schedule and seller pitch fee but no buyer admission price; nearby other sales have their own price statements.",
+          "locator": "Hounslow West section"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/847350",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "12 December 2026 free entry; listed 7–5 differs from operator hours.",
+          "locator": "At a glance"
+        }
+      ],
+      "reason": "Seller fees and prior-year dated tariff cannot establish 2027 standing buyer admission."
+    },
+    {
+      "eventId": "canopyStreetFood",
+      "location": "West Handyside Canopy, King's Cross, London N1C 4BH",
+      "missingOccurrencesAtCheckpoint": 104,
+      "observations": [
+        {
+          "url": "https://yugetit.com/markets/canopy-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary market directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Profile distinguishes weekday street food from full market; free entry appears under dated Christmas event, not profile.",
+          "locator": "Profile; Events"
+        },
+        {
+          "url": "https://canopymarket.co.uk/christmas/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free entry for 20 November–23 December 2026 Christmas market.",
+          "locator": "Christmas Under the Canopy"
+        }
+      ],
+      "reason": "Christmas admission not generalized to weekday street-food edition."
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48824769443,
+    "sourceArtifact": 16543444479,
+    "zipSha256": "640118c8ed602d52526183f64cb7d93f710f278e4d7d5a22b3e3d3296835be20",
+    "priorityJsonSha256": "9b8948e1c8007b071a3e1fdc2303f2328bb61c273f671d0f09808336aaa7937a",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20182,
+    "estimatedAdditionalAdmissionOccurrences": 155,
+    "estimatedAdmissionAfter": 20337,
+    "coordinateCoverageUnchanged": 7804
+  }
+}
