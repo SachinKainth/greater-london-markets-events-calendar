@@ -40,7 +40,15 @@ try{
    assert(response?.ok(),"Preview navigation returned HTTP "+item.httpStatus);
    assert.equal(page.url(),target.url,"Preview did not remain at its expected URL");
    await page.locator("#filter-query").waitFor();
-   await page.waitForFunction(sha=>globalThis.CALENDAR_BUILD_INFO?.sha===sha,target.sha);
+   // Collect independent hosting diagnostics before enforcing build identity.
+   const meta=await page.evaluate(()=>globalThis.CALENDAR_BUILD_INFO?.sha??null);
+   item.observedBuildSha=typeof meta==="string"&&(/^[0-9a-f]{7,40}$/.test(meta)||meta==="development")?meta:null;
+   item.publicPathStatus={};
+   for(const path of ["js/build-meta.js","README.md","scripts/metadata/stage_public_site.py","docs/architecture/postcode-published-lock.json"]){
+    const res=await context.request.get(new URL(path,target.url).href,{maxRedirects:0,timeout:10000});
+    item.publicPathStatus[path]=res.status();
+   }
+   assert.equal(item.observedBuildSha,target.sha,"Hosted build identity does not match expected commit");
    const config=await page.evaluate(async()=>({
     postcode:(await import("./config/postcode.config.js")).POSTCODE_RELEASE,
     year:(await import("./config/calendar.config.js")).ACTIVE_YEAR
@@ -96,7 +104,7 @@ try{
     assert(requests[1].startsWith(base)&&/\/\d{4}-\d{2}-\d{2}\/SW1A\.json$/.test(requests[1]));
     const initialCount=await expectMatches(point,5);
     await page.locator("#filter-borough-E09000033").check();
-    const boroughCount=await expectMatches(5,["E09000033"]);
+    const boroughCount=await expectMatches(point,5,["E09000033"]);
     await radius.selectOption("0.25");
     const quarterCount=await expectMatches(point,0.25,["E09000033"]);
     await page.locator("#filter-admission").selectOption("free");
