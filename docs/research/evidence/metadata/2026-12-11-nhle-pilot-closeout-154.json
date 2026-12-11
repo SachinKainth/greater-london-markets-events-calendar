@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout of live NHLE extraction pilot against exact event locations and independent statutory listing NGR text. Review only. No production promotion.",
+  "records": [],
+  "sourceArtifact": {
+    "runId": 48811123763,
+    "artifactId": 16535482431,
+    "headSha": "d2d5002366e787974cba7871a2c2ada6d1160177",
+    "file": "nhle-candidates.json",
+    "zipSha256": "1fda662ffd482d5623b2565e3521c78bb7ae49181a8aa6a62456c6aa955ae3f6",
+    "jsonSha256": "526cfb475bb1957bbbd4914d4e5610fd4120c33cb142771ab2c74bba80827d8b",
+    "generatedAt": "2026-12-11T15:13:51.441620+00:00",
+    "verification": "Both hashes recomputed from actual downloaded ZIP and contained JSON; ZIP hash matches GitHub artifact digest.",
+    "sourceObservations": [
+      {
+        "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/ArcGIS/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0?f=json",
+        "consultedAt": "2026-12-11T15:13:51.441724+00:00",
+        "consultedOn": "2026-12-11",
+        "field": "layer metadata",
+        "sourceRole": "official Historic England GIS",
+        "outcome": "retrieved-json",
+        "sha256": "1e3845b58faa7ac96e4c380eea97f1201b5af1314f3217d3f5c6c45f08be6747",
+        "observedValue": {
+          "name": "Listed Building points",
+          "geometryType": "esriGeometryMultipoint",
+          "copyrightText": "© Crown Copyright 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Released under OGL."
+        }
+      },
+      {
+        "url": "https://services-eu1.arcgis.com/ZOdPfBS3aqqDYPUQ/ArcGIS/rest/services/National_Heritage_List_for_England_NHLE_v02_VIEW/FeatureServer/0/query?where=ListEntry+IN+%281066949%2C1211481%2C1268256%2C1385543%29&outFields=ListEntry%2CName%2COBJECTID&returnGeometry=true&outSR=4326&f=json",
+        "consultedAt": "2026-12-11T15:13:51.610361+00:00",
+        "consultedOn": "2026-12-11",
+        "field": "coordinate candidates",
+        "sourceRole": "official Historic England GIS",
+        "outcome": "retrieved-json",
+        "sha256": "1f13fdf20859227dcb2858bd0cff510eaf623617ad27ffce92acd4f2987efd43",
+        "observedValue": {
+          "featureCount": 4,
+          "geometryType": "esriGeometryMultipoint"
+        }
+      }
+    ]
+  },
+  "attribution": "© Historic England 2026. Contains Ordnance Survey data © Crown copyright and database right 2026. Historic England GIS data obtained 11 December 2026, OGL v3.",
+  "conversion": "Actual local pyproj 3.7.2 / PROJ 9.5.1, EPSG:27700 to EPSG:4326 always_xy, OSGB36 to WGS84 (6), stated accuracy 2 m; WGS84 ellipsoidal inverse geodesic separation rounded to 0.01 m. This comparison is not an independent event-location verification.",
+  "sourceAssessments": [
+    {
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/data-downloads/",
+          "consultedOn": "2026-12-11",
+          "field": "licence and currency",
+          "observedValue": "Listed Buildings point and polygon downloads updated 2 December 2026; GIS data under OGL.",
+          "locator": "Listed building data; Open Data Hub",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.planning.data.gov.uk/dataset/listed-building",
+          "consultedOn": "2026-12-11",
+          "field": "point meaning and attribution",
+          "observedValue": "Planning Data describes its corresponding listed-building point data as a point within the listed building, not designation extent; OGL v3 and Historic England/OS attribution with acquisition date.",
+          "locator": "About this dataset",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        }
+      ],
+      "decision": "Source licence does not establish current event footprint. All four points deferred."
+    }
+  ],
+  "candidates": [
+    {
+      "listEntry": 1066949,
+      "originalGridReference": "TQ 30360 80894",
+      "sourcePoint": {
+        "longitude": -0.122814388821211,
+        "latitude": 51.5119435700349
+      },
+      "convertedListingPoint": {
+        "longitude": -0.12283987307332567,
+        "latitude": 51.51194202487678
+      },
+      "differenceMetres": 1.78,
+      "targets": [
+        {
+          "eventId": "coventGardenEastColonnadeMarket",
+          "location": "East Colonnade, Covent Garden, London",
+          "missingOccurrencesAtCheckpoint": 362,
+          "status": "deferred"
+        }
+      ],
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1066949",
+          "consultedOn": "2026-12-11",
+          "field": "asset NGR and scope",
+          "observedValue": "TQ 30360 80894; listing covers entire market building with east portico, central ranges and west colonnades.",
+          "locator": "Location; Details",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.coventgarden.london/Shop/markets",
+          "consultedOn": "2026-12-11",
+          "field": "event footprint",
+          "observedValue": "East Colonnade Market inside Market Building toward East Piazza; Apple Market also inside building.",
+          "locator": "East Colonnade Market",
+          "sourceRole": "primary operator",
+          "outcome": "retrieved-page-text"
+        }
+      ],
+      "decision": "Do not assume statutory building point identifies East Colonnade; seek explicitly east-side point."
+    },
+    {
+      "listEntry": 1211481,
+      "originalGridReference": "TQ 38711 77697",
+      "sourcePoint": {
+        "longitude": -0.00380353271169505,
+        "latitude": 51.4812275538534
+      },
+      "convertedListingPoint": {
+        "longitude": -0.003829611157428486,
+        "latitude": 51.481227182869475
+      },
+      "differenceMetres": 1.81,
+      "targets": [
+        {
+          "eventId": "nmmLunarNewYear",
+          "location": "National Maritime Museum, Greenwich, London",
+          "missingOccurrencesAtCheckpoint": 1,
+          "status": "deferred"
+        },
+        {
+          "eventId": "nmmOutAtSea",
+          "location": "National Maritime Museum, Greenwich, London",
+          "missingOccurrencesAtCheckpoint": 1,
+          "status": "deferred"
+        }
+      ],
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1211481",
+          "consultedOn": "2026-12-11",
+          "field": "asset NGR and scope",
+          "observedValue": "TQ 38711 77697; listing includes central Queen's House and connected wings.",
+          "locator": "Location; Details",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.rmg.co.uk/plan-your-visit/maps-floor-plans",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity",
+          "observedValue": "Operator identifies National Maritime Museum and Queen's House as separate visitor attractions with separate visitor plans.",
+          "locator": "Site list; Download floor plans",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text"
+        }
+      ],
+      "decision": "Do not use composite designation point as museum venue point without confirming which building it represents. Target museum catering records independently."
+    },
+    {
+      "listEntry": 1268256,
+      "originalGridReference": "TQ2959890039",
+      "sourcePoint": {
+        "longitude": -0.130802661405745,
+        "latitude": 51.5942820632608
+      },
+      "convertedListingPoint": {
+        "longitude": -0.130447840733362,
+        "latitude": 51.594299617362616
+      },
+      "differenceMetres": 24.67,
+      "targets": [
+        {
+          "eventId": "freshArtFair",
+          "location": "West Hall, Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+          "missingOccurrencesAtCheckpoint": 3,
+          "status": "deferred"
+        },
+        {
+          "eventId": "mindBodySoulExperience",
+          "location": "Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+          "missingOccurrencesAtCheckpoint": 3,
+          "status": "deferred"
+        },
+        {
+          "eventId": "londonFestivalRailwayModelling",
+          "location": "Alexandra Palace, Alexandra Palace Way, London N22 7AY",
+          "missingOccurrencesAtCheckpoint": 2,
+          "status": "deferred"
+        }
+      ],
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1268256",
+          "consultedOn": "2026-12-11",
+          "field": "asset NGR and scope",
+          "observedValue": "TQ 29598 90039; listing includes former railway station to north and palace complex.",
+          "locator": "Location; Summary",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.alexandrapalace.com/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "visitor entrance",
+          "observedValue": "Great Hall/West Hall visitor access normally via Palm Court on west side, next to Phoenix Bar; event-specific alternative entrances possible.",
+          "locator": "Great Hall event FAQ",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text"
+        }
+      ],
+      "decision": "GIS and statutory NGR differ 24.67 m, unlike other three roughly 1.8 m comparisons. Cause not established; neither point proven Palm Court or West Hall. Do not infer entrance coordinate."
+    },
+    {
+      "listEntry": 1385543,
+      "originalGridReference": "TQ 33084 73628",
+      "sourcePoint": {
+        "longitude": -0.0863181938558471,
+        "latitude": 51.4460120075674
+      },
+      "convertedListingPoint": {
+        "longitude": -0.08634408692819827,
+        "latitude": 51.44601187242915
+      },
+      "differenceMetres": 1.8,
+      "targets": [
+        {
+          "eventId": "slcDulwich",
+          "location": "Dulwich Picture Gallery, London SE21 7AD",
+          "missingOccurrencesAtCheckpoint": 1,
+          "status": "deferred"
+        }
+      ],
+      "observations": [
+        {
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1385543",
+          "consultedOn": "2026-12-11",
+          "field": "asset NGR and scope",
+          "observedValue": "TQ 33084 73628; designated gallery and mausoleum building.",
+          "locator": "Location; Details",
+          "sourceRole": "primary publisher",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/traders",
+          "consultedOn": "2026-12-11",
+          "field": "2027 venue",
+          "observedValue": "20 June 2027 summer market at Dulwich Picture Gallery; trading locations not yet detailed.",
+          "locator": "Upcoming events",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/next-events/dulwich-picture-gallery-2026-june",
+          "consultedOn": "2026-12-11",
+          "field": "historic event footprint",
+          "observedValue": "2026 edition used landscaped gardens, Cloisters, Linbury Room and Art Studio; not necessarily 2027 footprint.",
+          "locator": "2026 event description",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text"
+        }
+      ],
+      "decision": "Listed gallery point not verified 2027 market footprint. Await event-specific visitor information and reusable venue point."
+    }
+  ],
+  "followup": {
+    "source": "FHRS targeted existing utility; candidate IDs only, no new coordinates yet",
+    "observations": [
+      {
+        "url": "https://ratings.food.gov.uk/business/1845945",
+        "consultedOn": "2026-12-11",
+        "field": "public premises identity",
+        "observedValue": "Parkside Shake Bar at National Maritime Museum, Park Row SE10 9NF; Greenwich.",
+        "locator": "Address; Local Authority",
+        "sourceRole": "official FSA",
+        "outcome": "retrieved-page-text"
+      },
+      {
+        "url": "https://ratings.food.gov.uk/business/1852859",
+        "consultedOn": "2026-12-11",
+        "field": "public premises identity",
+        "observedValue": "Ocean's Court Cafe at National Maritime Museum, Park Row SE10 9NF; Greenwich.",
+        "locator": "Address; Local Authority",
+        "sourceRole": "official FSA",
+        "outcome": "retrieved-page-text"
+      },
+      {
+        "url": "https://ratings.food.gov.uk/business/1983610",
+        "consultedOn": "2026-12-11",
+        "field": "public premises identity",
+        "observedValue": "Gallery cafe and canteen at Dulwich Picture Gallery SE21 7AD; Southwark. Displayed inspection date 1901 is not reliable evidence of currency.",
+        "locator": "Address; Local Authority; inspection date",
+        "sourceRole": "official FSA",
+        "outcome": "retrieved-page-text"
+      },
+      {
+        "url": "https://www.rmg.co.uk/national-maritime-museum",
+        "consultedOn": "2026-12-11",
+        "field": "venue corroboration",
+        "observedValue": "Venue describes Parkside Café and Ocean Map inside museum.",
+        "locator": "Food and drink",
+        "sourceRole": "primary venue",
+        "outcome": "search-result-excerpt"
+      },
+      {
+        "url": "https://www.dulwichpicturegallery.org.uk/visit-us/eating-drinking/",
+        "consultedOn": "2026-12-11",
+        "field": "premises scope",
+        "observedValue": "Venue describes separate canteen within Sculpture Garden; combined FHRS record may not identify one specific space.",
+        "locator": "Canteen",
+        "sourceRole": "primary venue",
+        "outcome": "search-result-excerpt"
+      }
+    ],
+    "decision": "Extend existing targeted FHRS extraction with these three explicit IDs and Greenwich authority. Result still review-only. Combined Dulwich cafe/canteen record particularly ambiguous."
+  },
+  "checkpoint": {
+    "reviewedTargets": 7,
+    "reviewedMissingOccurrences": 373,
+    "newVerifiedCoordinates": 0,
+    "deferredTargets": 7,
+    "sourcePointCount": 4
+  }
+}
