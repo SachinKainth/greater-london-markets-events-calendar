@@ -1,0 +1,605 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 23: six previously unrevisited admission targets; four dated admissions and two deferred.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "hamFair",
+      "date": "2027-06-12",
+      "location": "Ham Common, Upper Ham Road, Richmond TW10 7JU",
+      "url": "https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Organiser explicitly confirms free attendance on 12 June 2027; rides, refreshments and purchases excluded."
+      },
+      "observations": [
+        {
+          "url": "https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/",
+          "sourceRole": "primary organiser",
+          "observedValue": "12 June 2027, free attendance, Ham Common.",
+          "locator": "Lines 8–22",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.standrewsham.church/ham-fair",
+          "sourceRole": "participating organisation",
+          "observedValue": "Confirms 12 June 2027, Ham Common, 11:00–16:30; no price stated.",
+          "locator": "Lines 44–55",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.standrewsham.church/ham-fair"
+      ],
+      "decision": "Accept date-specific public tariff; distinguish late entry, child eligibility and unconfirmed checkout fees where applicable."
+    },
+    {
+      "eventId": "judysCrouchEnd",
+      "date": "2027-04-11",
+      "location": "Hornsey Town Hall, The Broadway N8 9JJ",
+      "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=odcleoeventsincollection",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "General online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 300
+            },
+            "mandatoryFeePence": null
+          },
+          {
+            "label": "Early on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 10:30"
+          },
+          {
+            "label": "General on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 11:30"
+          },
+          {
+            "label": "Afternoon on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 13:30"
+          },
+          {
+            "label": "Late entry on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 15:00 only"
+          },
+          {
+            "label": "Under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=odcleoeventsincollection",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Free general entry only in final 30 minutes. Online fees unknown; door ticket availability not guaranteed. Independently dated April tariff, not inherited from January."
+      },
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=odcleoeventsincollection",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "11 April 2027: online early £4/general £3; door £5/£4/£2 at 10:30/11:30/13:30; free after 15:00; under 16 free.",
+          "locator": "Lines 127–163",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a",
+          "sourceRole": "primary organiser",
+          "observedValue": "Same dated event, links to tickets; under 16 free; limited door availability.",
+          "locator": "Lines 5–18, 33–38, 58–60",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a"
+      ],
+      "decision": "Accept date-specific public tariff; distinguish late entry, child eligibility and unconfirmed checkout fees where applicable."
+    },
+    {
+      "eventId": "judysHampstead",
+      "date": "2027-01-23",
+      "location": "St Jude’s on the Hill, Central Square NW11 7AH",
+      "url": "https://happeningnext.com/event/judys-hampstead-market-eid1ar6folw1j",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": null,
+            "session": "From 10:30"
+          },
+          {
+            "label": "Later early online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 550
+            },
+            "mandatoryFeePence": null,
+            "session": "From 11:00"
+          },
+          {
+            "label": "General online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "range",
+              "minPence": 350,
+              "maxPence": 500
+            },
+            "mandatoryFeePence": null,
+            "session": "From 11:30"
+          },
+          {
+            "label": "General on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": 0,
+            "session": "11:30–12:30"
+          },
+          {
+            "label": "Later general on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0,
+            "session": "12:30–13:30"
+          },
+          {
+            "label": "Afternoon on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": 0,
+            "session": "13:30–14:00"
+          },
+          {
+            "label": "Late afternoon on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 14:00"
+          },
+          {
+            "label": "Late entry on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 15:00 only"
+          },
+          {
+            "label": "Under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://happeningnext.com/event/judys-hampstead-market-eid1ar6folw1j",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated organiser-attributed syndicated listing gives exact door tariff; official site and ticket page confirm edition but do not expose adult prices. Online fees unknown; late free entry is only the final 30 minutes."
+      },
+      "observations": [
+        {
+          "url": "https://happeningnext.com/event/judys-hampstead-market-eid1ar6folw1j",
+          "sourceRole": "organiser-attributed secondary listing",
+          "observedValue": "23 January 2027; online £6/£5.50/£3.50–£5; door £6/£5/£4/£2 by time; free from 15:00; under 16 free.",
+          "locator": "Lines 19–44, 62",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+          "sourceRole": "primary organiser",
+          "observedValue": "Same date and venue, child free, links to booking; adult prices not shown.",
+          "locator": "Lines 6–19, 38–42, 63–65",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/judys-hampstead-market-tickets-2005638875868?aff=odcleoeventsincollection",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "Same date and venue; adult price not exposed in retrieved text.",
+          "locator": "Lines 126–154, 165–171",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+        "https://www.eventbrite.co.uk/e/judys-hampstead-market-tickets-2005638875868?aff=odcleoeventsincollection"
+      ],
+      "decision": "Accept date-specific public tariff; distinguish late entry, child eligibility and unconfirmed checkout fees where applicable."
+    },
+    {
+      "eventId": "judysWandsworth",
+      "date": "2027-02-28",
+      "location": "Le Gothique, Royal Victoria Patriotic Building, John Archer Way, London SW18 3SX",
+      "url": "https://happeningnext.com/event/judys-wandsworth-market-eid1ef0la2np8cr",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Early online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": null,
+            "session": "From 11:00"
+          },
+          {
+            "label": "Later early online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 550
+            },
+            "mandatoryFeePence": null,
+            "session": "From 11:30"
+          },
+          {
+            "label": "General online",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "range",
+              "minPence": 350,
+              "maxPence": 500
+            },
+            "mandatoryFeePence": null,
+            "session": "From 12:00"
+          },
+          {
+            "label": "General on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": 0,
+            "session": "12:00–13:00"
+          },
+          {
+            "label": "Later general on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 500
+            },
+            "mandatoryFeePence": 0,
+            "session": "13:00–13:30"
+          },
+          {
+            "label": "Afternoon on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 400
+            },
+            "mandatoryFeePence": 0,
+            "session": "13:30–14:00"
+          },
+          {
+            "label": "Late afternoon on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 14:00"
+          },
+          {
+            "label": "Late entry on door",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "session": "From 15:30 only"
+          },
+          {
+            "label": "Under 16",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://happeningnext.com/event/judys-wandsworth-market-eid1ef0la2np8cr",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated organiser-attributed syndicated tariff; official website links to booking and confirms children free. Separate syndicated online ticket range £5.68–£6.74 has unclear fee/tier scope; additional fees left unknown. Free general entry only final 30 minutes."
+      },
+      "observations": [
+        {
+          "url": "https://happeningnext.com/event/judys-wandsworth-market-eid1ef0la2np8cr",
+          "sourceRole": "organiser-attributed secondary listing",
+          "observedValue": "28 February 2027; online face values £6/£5.50/£3.50–£5; door £6/£5/£4/£2 by time; free from 15:30; children under 16 free; separate ticket range £5.68–£6.74 with unclear fee scope.",
+          "locator": "Lines 27–52, 66–78",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+          "sourceRole": "primary organiser",
+          "observedValue": "Same edition and venue, under 16 free; adult prices not shown.",
+          "locator": "Lines 6–19, 34–38, 61–63",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/judys-wandsworth-market-tickets-2005647362251?aff=odcleoeventsincollection",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "Same date and full venue address, adult tariff not exposed.",
+          "locator": "Lines 126–154, 165–171",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+        "https://www.eventbrite.co.uk/e/judys-wandsworth-market-tickets-2005647362251?aff=odcleoeventsincollection"
+      ],
+      "decision": "Accept date-specific public tariff; distinguish late entry, child eligibility and unconfirmed checkout fees where applicable."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "loanhoodBarkingClothesSwap",
+      "location": "Barking Learning Centre (Library), 2 Town Square, Barking IG11 7NB",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Zero minimum and free category indicate a free option but the separately advertised free workshop makes general swap admission scope uncertain; direct dated booking page inaccessible.",
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/loanhood-barking-dagenham-clothes-swap-tickets-2005135255526?aff=ebdssbdestsearch",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://stayhappening.com/e/loanhood-barking-andamp-dagenham-clothes-swap-E118SB86N811G",
+          "sourceRole": "organiser-attributed secondary listing",
+          "observedValue": "9 January 2027, from £0, free workshop, swap requires items in exchange; no explicit general admission tariff.",
+          "locator": "Lines 4–47",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/d/united-kingdom--london/free--fashion--events/?page=1",
+          "sourceRole": "ticketing platform free-event category",
+          "observedValue": "Dated event listed under free fashion events; ticket type not shown.",
+          "locator": "Lines 323–336",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://whatsgoingon.london/events/s/38fc4a11",
+          "sourceRole": "secondary event directory",
+          "observedValue": "Search excerpt categorises dated event as free; not explicit ticket scope.",
+          "locator": "Search result excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+          "sourceRole": "participating public authority",
+          "observedValue": "General clothes swap campaign; search excerpt does not establish dated ticket scope.",
+          "locator": "Search result excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "loanhoodNewhamClothesSwap",
+      "location": "East Ham Library, 328 Barking Road, London E6 2RT",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Free workshop and zero minimum do not establish general swap admission or whether booking is free; keep unknown.",
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/loanhood-newham-clothes-swap-tickets-2005553819462?aff=ebdssbcitybrowse",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "13 March 2027; free repair workshop, token-based swap and ticket references; no general admission amount shown.",
+          "locator": "Lines 103–145, 180–186",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://stayhappening.com/e/loanhood-newham-clothes-swap-E118SB8EM5FV2",
+          "sourceRole": "organiser-attributed secondary listing",
+          "observedValue": "Dated event from £0, separate free workshop, swap only with items to exchange.",
+          "locator": "Lines 4–47, 79–84, 105–110",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eastlondonwaste.gov.uk/campaigns/clothesswaps",
+          "sourceRole": "participating public authority",
+          "observedValue": "General clothes swap campaign, no dated price established in search excerpt.",
+          "locator": "Search result excerpt",
+          "outcome": "search-result-only",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48884553774,
+    "sourceArtifact": 16574565754,
+    "zipSha256": "c09914becee98436bc235869bff3935034eb9356ab21879be5d1485dfbfeb011",
+    "priorityJsonSha256": "0685a43b1974c196e335f4a43b87164e341b77f38a7aae9cb76009603241fa73",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20938,
+    "estimatedAdditionalAdmissionOccurrences": 4,
+    "estimatedAdmissionAfter": 20942
+  }
+}
