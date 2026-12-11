@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 219–226 inclusive. Both original ZIP and relevant JSON SHA-256 digests independently recalculated from mounted bytes. Case-insensitive GLA feature name and market_name scan for wanstead|christchurch|peckham|sumner|chinatown|chinese|royal national|gaming|whitehall|piccadilly|lord mayor|greenwich|maritime|trafalgar|west end returned IDs 104,175,182,205,206,217; none matches these event series. Seven targets have directly retrieved primary evidence. Wanstead Local Makers pages returned zero readable lines; indexed observations separately labelled provisional. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "localMakers",
+      "location": "Christchurch Hall, Wanstead, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://localmakers.uk/market-locations/wanstead",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://localmakers.uk/market-locations/wanstead",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed excerpt names Christchurch Hall and festive market on 27 November 2027.",
+          "locator": "Search excerpt"
+        },
+        {
+          "url": "https://www.localmakers.uk/apply",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned zero readable lines"
+        },
+        {
+          "url": "https://www.localmakers.uk/apply",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed trader application corroborates 27 November 2027 at Christchurch Hall, Wanstead; fee relates to stallholders, not visitors.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "GLA Wanstead High Street 217 unrelated. Direct organiser retrieval incomplete; indexed observations provisional. Specific hall point and public hours/admission not established."
+    },
+    {
+      "eventId": "londonBookshopCrawlSwap",
+      "location": "The Feminist Library, Sojourner Truth Community Centre, 161 Sumner Road, Peckham, London SE15 6JL",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.bookshopcrawl.co.uk/lbsc",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Saturday 13 February 2027, book swap 13:30–15:30, pay what you feel from £1; tea, coffee and biscuits included.",
+          "locator": "Saturday programme; Book Swap at the Feminist Library"
+        },
+        {
+          "url": "https://feministlibrary.co.uk/contact-us/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Library on ground floor of Sojourner Truth Community Centre, 161 Sumner Road SE15 6JL, step-free throughout.",
+          "locator": "How to Get Here; Parking & Accessibility"
+        }
+      ],
+      "reason": "Peckham market objects 175 and 182 unrelated. No independently licensed point for library entrance. Minimum payment not free admission."
+    },
+    {
+      "eventId": "londonChineseNewYear",
+      "location": "Central London, Chinatown and West End (check 2027 programme)",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://lccauk.com/gb/?trk=public_post_main-feed-card-text",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Central London Chinese New Year celebration on Sunday 7 February 2027; organiser says 2027 programme updates to follow. Linked highlights explicitly from 2026.",
+          "locator": "Upcoming; 2027 programme"
+        }
+      ],
+      "reason": "No distinct GLA match. Do not infer 2027 route, times, admission or location points from prior year."
+    },
+    {
+      "eventId": "londonGamingMarket",
+      "location": "Royal National Hotel, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londongamingmarket.com/news/the-london-gaming-market-return-on-18th-april-2027/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "18 April 2027 at Royal National Hotel; £9 advance from 10:30, £7 from 12:00 or 13:30, £5 from 15:00; closes 16:30. Accompanied under-16s free only for later two tiers.",
+          "locator": "Announcement dated 19 November 2026; entry tiers"
+        },
+        {
+          "url": "https://www.londongamingmarket.com/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Confirms four entry windows starting 10:30, 12:00, 13:30 and 15:00, all ending 16:30.",
+          "locator": "Dates and opening times"
+        }
+      ],
+      "reason": "No distinct GLA match. Hall and independently reusable entrance point unresolved."
+    },
+    {
+      "eventId": "londonParade",
+      "location": "Central London, Westminster",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://londonparade.com/parade-location-timing/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "1 January 2027, 13:00–16:30; route includes Piccadilly, Regent Street, St James's, Pall Mall, Trafalgar Square and Whitehall. Free standing for public; ticket holders arrive from noon.",
+          "locator": "Where; When; Timing"
+        }
+      ],
+      "reason": "GLA St James's Piccadilly Market 104 unrelated. Distributed route; no single arbitrary point or copying proprietary map."
+    },
+    {
+      "eventId": "lordMayorsShow",
+      "location": "City of London (2027 route to be confirmed)",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://news.cityoflondon.gov.uk/lord-mayors-show-guide-for-city-hospitality-venues/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary council",
+          "outcome": "retrieved-page-text",
+          "observedValue": "October 2026 guide contains explicit next-show date of Saturday 13 November 2027; the surrounding timings and logistical advice concern 14 November 2026.",
+          "locator": "See you next year; 2026 guide"
+        }
+      ],
+      "reason": "No distinct GLA match. Official next date supported; 2027 route and times not established, do not copy 2026 timings."
+    },
+    {
+      "eventId": "nmmLunarNewYear",
+      "location": "National Maritime Museum, Greenwich, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/lunar-new-year-2027",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser and venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13 February 2027, 10:00–16:00, free; lion dances outdoors at East Colonnades, talks in lecture theatre and other indoor activities. Full programme pending.",
+          "locator": "Essential information; Highlights; Full festival schedule"
+        }
+      ],
+      "reason": "Greenwich markets 205 and 206 unrelated. Multiple areas within museum; independently reusable visitor point unresolved."
+    },
+    {
+      "eventId": "nmmOutAtSea",
+      "location": "National Maritime Museum, Greenwich, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.rmg.co.uk/whats-on/national-maritime-museum/out-sea",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser and venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "20 February 2027, free; all festival activities free, optional advance entry booking or walk-up. Full next-edition programme not yet posted.",
+          "locator": "Essential information; Choose your tickets"
+        }
+      ],
+      "reason": "Greenwich markets 205 and 206 unrelated. Event hours and exact internal programme not yet established; no independent point obtained."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 8,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; verify reusable venue points, current distributed routes, Wanstead direct evidence and scoped admission separately."
+  }
+}
