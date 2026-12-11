@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Bounded closeout batch 4: nine catalogue-default admission gaps selected directly from merged catalogue; distinguish dated override coverage from actual unknowns. No production metadata changes. Latest priority artifact not independently inspected in this batch; no occurrence-count claim.",
+  "records": [],
+  "admissionRecords": [],
+  "deferred": [
+    {
+      "eventId": "hackneyFlea",
+      "location": "Abney Hall, 73a Stoke Newington Church Street, London N16 0AS",
+      "observations": [
+        {
+          "url": "https://carbootsalesnearme.com/greater-london/stoke-newington/hackney-flea-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary market directory",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "General buyer entry free; January and February 2027 dates free; March 13–14 specifically instructs visitors to check registration updates.",
+          "locator": "Upcoming Dates & Tickets; Times & Fees"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/hackney-flea-market-tickets-2005369332657",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser dated ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "August 28–29 2027 free entry, Abney Public Hall, 73A Stoke Newington Church Street.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://www.abneypublichall.com/markets",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary venue",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Historical 2021 programme, no relevant 2027 tariff.",
+          "locator": "Upcoming Market Dates 2021"
+        }
+      ],
+      "reason": "March 13–14 2027 remains explicitly unconfirmed by the directory. Other editions already have dated verified admission; no default promotion."
+    },
+    {
+      "eventId": "makersMarket",
+      "location": "Churchfield Road",
+      "observations": [
+        {
+          "url": "https://www.youractonbid.co.uk/your-acton-makers-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary organiser",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed snippet explicitly says free entry and Churchfield Road; full page returned challenge.",
+          "locator": "Search index and direct retrieval"
+        },
+        {
+          "url": "https://ealingculture.org/whatson/acton-makers-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "local cultural directory",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed listing says free; direct page has no readable text.",
+          "locator": "Search index and direct retrieval"
+        },
+        {
+          "url": "https://jauntout.com/e/ev-your-acton-makers-christmas-market-12-12/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed December 12 2026 Christmas event free entry; not a 2027 standing policy.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Promising free-entry search result but direct organiser page challenged and Ealing page unreadable; date scope not established."
+    },
+    {
+      "eventId": "antiques",
+      "location": "Old Market Place",
+      "observations": [
+        {
+          "url": "https://chiswickcalendar.co.uk/whats-on-in-chiswick/free/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local calendar",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Index included antiques market; direct retrieved November category page did not reproduce matching text.",
+          "locator": "Search index vs retrieved category"
+        },
+        {
+          "url": "https://chiswickcalendar.co.uk/this-is-chiswick/places/chiswick-antiques-vintage-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary venue profile",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed location at Old Market Place and trading times; free delivery is not free admission.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Recurring location verified previously; free-category search listing was not reproduced for this event in directly retrieved category page; no new price."
+    },
+    {
+      "eventId": "foodSt",
+      "location": "Old Market Place",
+      "observations": [
+        {
+          "url": "https://www.foodst.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "167–211 Chiswick High Road W4 2DR; no admission policy on home page.",
+          "locator": "Home"
+        },
+        {
+          "url": "https://chiswickcalendar.co.uk/whats-on-in-chiswick/free/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary local calendar",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "FoodSt listed under free category for November 22 2026, 11–4.",
+          "locator": "FoodSt – Old Market Place"
+        }
+      ],
+      "reason": "November 2026 free category and organiser location do not establish 2027 standing tariff."
+    },
+    {
+      "eventId": "foodMarket",
+      "location": "Pavilion, Market Drive",
+      "observations": [
+        {
+          "url": "https://thefoodmarketchiswick.com/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Weekly Sunday 10–2, Grove Park Farm House; no explicit visitor tariff.",
+          "locator": "Home"
+        },
+        {
+          "url": "https://askgreaterlondon.co.uk/events/744074",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "December 6 2026, free entry, Grove Park Farm House W4 2SH; operator's indexed Find Us gives W4 2RX.",
+          "locator": "At a glance"
+        },
+        {
+          "url": "https://thefoodmarketchiswick.com/find-us/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed Pavilion, Market Drive W4 2RX.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Dated prior-year free entry not a standing policy; retain postcode distinction."
+    },
+    {
+      "eventId": "giantLondonFlea",
+      "location": "Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ",
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?aff=ebdssbdestsearch",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "organiser dated ticket listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "January 3 2027 general door admission £2, under 16 free, cash or contactless, exact venue.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://hereeast.com/events/the-giant-london-flea-market-/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "adjacent venue event listing",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same January 3 edition, door £2, under 16 free; online ticket displayed £3.41.",
+          "locator": "Event details; Get a ticket"
+        }
+      ],
+      "reason": "January 3 2027 tariff already verified as dated override; avoid promoting to standing default. Retain online ticket price distinction."
+    },
+    {
+      "eventId": "duckPondChristmas",
+      "location": "Chiswick House & Gardens",
+      "observations": [
+        {
+          "url": "https://duckpondmarket.com/chiswick",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Regular market free; garden access free; separate Christmas dates December 19–24 2026 and separate trader pricing.",
+          "locator": "Regular market; Christmas bookings"
+        },
+        {
+          "url": "https://inlondontoday.com/event/FA58C7/duck-pond-festive-market-at-chiswick-house-chiswick-house-and-gardens",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary festive listing",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed festive free admission, not a 2027 standing policy.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Regular market and park are free; separately dated 2026 festive listings do not establish 2027 Christmas market admission."
+    },
+    {
+      "eventId": "spitalfieldsArtsMarket",
+      "location": "Market Street, Spitalfields, London E1",
+      "observations": [
+        {
+          "url": "https://www.spitalfields.co.uk/spitalfields-arts-market/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Market Street, monthly March–December 2027 dates, no explicit admission fee.",
+          "locator": "2027 dates"
+        },
+        {
+          "url": "https://www.spitalfields.co.uk/contact-us/faqs/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Free events and Arts Market listed separately; no explicit Arts Market admission statement.",
+          "locator": "What is there to do at Spitalfields Market?"
+        },
+        {
+          "url": "https://find.london/craft/spitalfields-arts-market-december/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated guide",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed December Arts Market free entry, not standing 2027 policy.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Operator confirms 2027 programme; FAQ lists free events separately from Arts Market and does not explicitly specify its admission."
+    },
+    {
+      "eventId": "oldSpitalfieldsVinylMarket",
+      "location": "16 Horner Square, London E1 6EW",
+      "observations": [
+        {
+          "url": "https://oldspitalfieldsmarket.com/events/vinyl-market",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "primary operator",
+          "field": "admission",
+          "outcome": "retrieved-page-text",
+          "observedValue": "First and third Fridays, 10–5, 16 Horner Square; no explicit visitor tariff.",
+          "locator": "Opening Hours; Getting here"
+        },
+        {
+          "url": "https://hoxtonradio.com/old-spitalfields-vinyl-market-25th-anniversary/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary anniversary listing",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed free entry for anniversary; special event scope.",
+          "locator": "Search index"
+        },
+        {
+          "url": "https://fairdigger.co.uk/",
+          "consultedOn": "2026-12-11",
+          "sourceRole": "secondary dated listing",
+          "field": "admission",
+          "outcome": "search-snippet-only",
+          "observedValue": "Indexed December 18 2026 free entry; not 2027 standing admission.",
+          "locator": "Search index"
+        }
+      ],
+      "reason": "Specific dated anniversary and December listing cannot establish standing 2027 policy."
+    }
+  ]
+}
