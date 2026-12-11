@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 24: six unrevisited admission targets; four scoped admission records and two deferred.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "lordMayorsShow",
+      "date": "2027-11-13",
+      "location": "City of London (2027 route to be confirmed)",
+      "url": "https://procession.lordmayorsshow.london/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Public street spectator admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://procession.lordmayorsshow.london/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Standing organiser free-to-all policy corroborated by City of London guidance; 2027 date separately confirmed. Route and any reserved seating arrangements not confirmed."
+      },
+      "observations": [
+        {
+          "url": "https://procession.lordmayorsshow.london/",
+          "sourceRole": "primary organiser",
+          "observedValue": "Standing public access policy: procession free to all; current programme is 2026.",
+          "locator": "Lines 4–10",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/",
+          "sourceRole": "local authority",
+          "observedValue": "2026 free public viewing; separately confirms return on 13 November 2027.",
+          "locator": "Lines 45–53, 122–127",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.lordmayorsshow.london/",
+          "sourceRole": "primary organiser",
+          "observedValue": "2026 show concluded; participation next year by invitation, separate from spectators.",
+          "locator": "Lines 25–32",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://news.cityoflondon.gov.uk/guide-for-participants-and-float-holders/",
+        "https://www.lordmayorsshow.london/"
+      ],
+      "decision": "Accept standing general spectator policy, not date-specific paid seating or route."
+    },
+    {
+      "eventId": "oldMaryleboneWeddingShowcase",
+      "date": "2027-01-16",
+      "location": "Old Marylebone Town Hall, 97–113 Marylebone Road, London NW1 5PT",
+      "url": "https://suppliermatch.co.uk/wedding-fayres/new-year-wedding-showcase-2027--466b",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advance public registration",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://suppliermatch.co.uk/wedding-fayres/new-year-wedding-showcase-2027--466b",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Free registration; request one ticket per attendee. Dated secondary sources corroborate zero price; organiser ticket listing confirms registration and edition but does not expose price."
+      },
+      "observations": [
+        {
+          "url": "https://suppliermatch.co.uk/wedding-fayres/new-year-wedding-showcase-2027--466b",
+          "sourceRole": "dated specialist directory",
+          "observedValue": "16 January 2027; explicitly free admission and named City of Westminster organiser; last checked 30 November 2026.",
+          "locator": "Lines 7–23",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-tickets-2003706745815?aff=ebdssbdestsearch",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "Same date and venue; one ticket per person; no price displayed in retrieved text.",
+          "locator": "Lines 103–126, 139–145",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://happeningnext.com/event/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-eid1ef0l8rxioer",
+          "sourceRole": "secondary syndicated listing",
+          "observedValue": "Same dated ticketed showcase; GBP 0.00.",
+          "locator": "Lines 4–24, 25–35",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://whatsgoingon.london/events/s/15c772fc",
+          "sourceRole": "secondary event directory",
+          "observedValue": "Same dated listing, free ticket link to Eventbrite.",
+          "locator": "Lines 52–60, 70–82",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.eventbrite.co.uk/e/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-tickets-2003706745815?aff=ebdssbdestsearch",
+        "https://happeningnext.com/event/new-year-wedding-showcase-2027-the-old-marylebone-town-hall-eid1ef0l8rxioer",
+        "https://whatsgoingon.london/events/s/15c772fc"
+      ],
+      "decision": "Accept explicit corroborated zero-price registration; no assumption of walk-in access."
+    },
+    {
+      "eventId": "parched",
+      "date": "2027-09-29",
+      "location": "Mare Street Market, King's Cross, London",
+      "url": "https://whatsgoingon.london/events/s/c7cc80d3",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Advertised consumer admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "from",
+              "minPence": 2000
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://whatsgoingon.london/events/s/c7cc80d3",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Advertised from £20 including booking fees in dated secondary directory. Primary booking listing corroborates event, 18+ restriction and consumer session but does not expose tariff. Venue postcode conflicts between sources; no location change."
+      },
+      "observations": [
+        {
+          "url": "https://whatsgoingon.london/events/s/c7cc80d3",
+          "sourceRole": "secondary ticket directory",
+          "observedValue": "29 September 2027; from £20, booking fees included; 2 Lewis Cubitt Walk, N1C 4UZ.",
+          "locator": "Lines 52–58, 68–70, 88–97",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/parched-2027-non-alc-drinks-tasting-tickets-2005048932331",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "Same date and consumer session, 18+, 2 Lewis Cubitt Walk N1C 4DY; no tariff shown.",
+          "locator": "Lines 120–145, 150–176",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.eventbrite.co.uk/e/parched-2027-non-alc-drinks-tasting-tickets-2005048932331"
+      ],
+      "decision": "Accept advertised lower bound inclusive of stated fees; no exact upper bound or postcode change."
+    },
+    {
+      "eventId": "samiNationalDay",
+      "date": "2027-02-06",
+      "location": "Somerset House, Strand, London",
+      "url": "https://www.somersethouse.org.uk/whats-on/s%C3%A1mi-national-day-film-screenings",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Public film screenings (drop-in)",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0,
+            "session": "12:00–16:30"
+          }
+        ],
+        "evidence": {
+          "url": "https://www.somersethouse.org.uk/whats-on/s%C3%A1mi-national-day-film-screenings",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Free public film screenings only; programme also includes separately ticketed curator tour (£8/£6) and workshop (£15/£12). Those activities are not general admission and not included in numeric admission matching. No claim that entire programme is free."
+      },
+      "observations": [
+        {
+          "url": "https://www.somersethouse.org.uk/whats-on/s%C3%A1mi-national-day-film-screenings",
+          "sourceRole": "primary organiser session",
+          "observedValue": "6 February 2027; free public screenings, drop-in, no booking; 12:00–16:30.",
+          "locator": "Lines 73–97",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.somersethouse.org.uk/whats-on/sami-national-day",
+          "sourceRole": "primary organiser programme",
+          "observedValue": "Same date, programme 12:00–18:30; lists films, tour and workshop; no overall price.",
+          "locator": "Lines 68–91",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.somersethouse.org.uk/whats-on/sami-national-day-duodje-reindeer-bag-charm-workshop",
+          "sourceRole": "primary organiser session",
+          "observedValue": "12–14 and 15–17 workshop £15/£12.",
+          "locator": "Lines 75–86",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.somersethouse.org.uk/whats-on/sami-national-day-curators-tour-with-matti-aikio",
+          "sourceRole": "primary organiser session",
+          "observedValue": "14:00–14:30 curator tour £8/£6.",
+          "locator": "Lines 74–86",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.somersethouse.org.uk/whats-on/sami-national-day",
+        "https://www.somersethouse.org.uk/whats-on/sami-national-day-duodje-reindeer-bag-charm-workshop",
+        "https://www.somersethouse.org.uk/whats-on/sami-national-day-curators-tour-with-matti-aikio"
+      ],
+      "decision": "Accept scoped free public attendance at screenings, retain paid activities in notes and evidence."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "londonAntiqueTextile",
+      "location": "Chelsea Old Town Hall, King's Road, London SW3 5EE",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Organiser's dated range includes restricted student/member prices without itemised general tariff. Booking link resolves to 2026; secondary listing gives incorrect date and hours. Do not assign restricted minimum as general-public price.",
+      "observations": [
+        {
+          "url": "https://www.textilesociety.org.uk/event/london-antique-vintage-textile-fair-2",
+          "sourceRole": "primary organiser",
+          "observedValue": "17 October 2027, aggregate £5–£15; priority and general/student entry times but no price by audience; linked booking.",
+          "locator": "Lines 46–82",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-textile-societys-london-antique-and-vintage-fair-2026-tickets-1980663016400",
+          "sourceRole": "organiser linked historical booking",
+          "observedValue": "Booking destination is 11 October 2026, not 2027.",
+          "locator": "Page title",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://antiques-atlas.com/dbevents/october2027fairs.php",
+          "sourceRole": "secondary directory",
+          "observedValue": "14 October 2027, £15 priority, £8 general, £5 students/members; conflicting date and hours.",
+          "locator": "Lines 589–603",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "nottingHillCarnival",
+      "location": "Emslie Horniman's Pleasance Park, London W10 3DH",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Saturday Panorama is ticketed, unlike Sunday/Monday street carnival; amount not published. Current schema requires a monetary option for paid status, so preserve unknown price rather than fabricate amount.",
+      "observations": [
+        {
+          "url": "https://nhcarnival.org/saturday",
+          "sourceRole": "primary organiser",
+          "observedValue": "28 August 2027 Panorama; tickets to be available from linked vendor; no tariff.",
+          "locator": "Lines 29–36, 49–59",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://nhcarnival.org/carnival-info",
+          "sourceRole": "primary organiser",
+          "observedValue": "Saturday tickets only; Sunday and Monday free to all.",
+          "locator": "Lines 25–57",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.ticketsource.co.uk/carnivalvillagetrust",
+          "sourceRole": "official linked ticket vendor",
+          "observedValue": "Retrieved vendor listing shows December 2026 events only, no 2027 Panorama tariff.",
+          "locator": "Lines 3–49",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48885642942,
+    "sourceArtifact": 16574753238,
+    "zipSha256": "c05415bb8490cd17b1ebfee6d86505963c38a2a4be975ea1a6065bf1fe9580c4",
+    "priorityJsonSha256": "c103f517afc46782beb30a77fef75b9e7d2033e3192d67ce1d60e92f253d7861",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20942,
+    "estimatedAdditionalAdmissionOccurrences": 4,
+    "estimatedAdmissionAfter": 20946
+  }
+}
