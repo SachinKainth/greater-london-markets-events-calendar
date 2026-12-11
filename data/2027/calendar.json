@@ -1377,7 +1377,127 @@
       "eventId": "judysHampstead",
       "overrides": {
         "time": "10:30–15:30 (advertised hours; check entry ticket times)",
-        "link": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037"
+        "link": "https://judysvintagefair.com/markets/judys-at-st-judes-2027-01-23-aac2c037",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null,
+              "session": "From 10:30"
+            },
+            {
+              "label": "Later early online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 550
+              },
+              "mandatoryFeePence": null,
+              "session": "From 11:00"
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "range",
+                "minPence": 350,
+                "maxPence": 500
+              },
+              "mandatoryFeePence": null,
+              "session": "From 11:30"
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": 0,
+              "session": "11:30–12:30"
+            },
+            {
+              "label": "Later general on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": 0,
+              "session": "12:30–13:30"
+            },
+            {
+              "label": "Afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": 0,
+              "session": "13:30–14:00"
+            },
+            {
+              "label": "Late afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 14:00"
+            },
+            {
+              "label": "Late entry on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 15:00 only"
+            },
+            {
+              "label": "Under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://happeningnext.com/event/judys-hampstead-market-eid1ar6folw1j",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser-attributed syndicated listing gives exact door tariff; official site and ticket page confirm edition but do not expose adult prices. Online fees unknown; late free entry is only the final 30 minutes."
+        }
       }
     },
     {
@@ -3575,7 +3695,127 @@
       "eventId": "judysWandsworth",
       "overrides": {
         "time": "11:00–16:00 (advertised hours; check entry ticket times)",
-        "link": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346"
+        "link": "https://judysvintagefair.com/markets/judys-at-le-gothique-2027-02-28-482fb346",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null,
+              "session": "From 11:00"
+            },
+            {
+              "label": "Later early online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 550
+              },
+              "mandatoryFeePence": null,
+              "session": "From 11:30"
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "range",
+                "minPence": 350,
+                "maxPence": 500
+              },
+              "mandatoryFeePence": null,
+              "session": "From 12:00"
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": 0,
+              "session": "12:00–13:00"
+            },
+            {
+              "label": "Later general on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": 0,
+              "session": "13:00–13:30"
+            },
+            {
+              "label": "Afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": 0,
+              "session": "13:30–14:00"
+            },
+            {
+              "label": "Late afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 14:00"
+            },
+            {
+              "label": "Late entry on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 15:30 only"
+            },
+            {
+              "label": "Under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://happeningnext.com/event/judys-wandsworth-market-eid1ef0la2np8cr",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Dated organiser-attributed syndicated tariff; official website links to booking and confirms children free. Separate syndicated online ticket range £5.68–£6.74 has unclear fee/tier scope; additional fees left unknown. Free general entry only final 30 minutes."
+        }
       }
     },
     {
@@ -4909,7 +5149,100 @@
       "eventId": "judysCrouchEnd",
       "overrides": {
         "time": "10:30–15:30",
-        "link": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a"
+        "link": "https://judysvintagefair.com/markets/judys-crouch-end-market-2027-04-11-b2b1bf1a",
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Early online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "General online",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 300
+              },
+              "mandatoryFeePence": null
+            },
+            {
+              "label": "Early on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 500
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 10:30"
+            },
+            {
+              "label": "General on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 400
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 11:30"
+            },
+            {
+              "label": "Afternoon on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 13:30"
+            },
+            {
+              "label": "Late entry on door",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0,
+              "session": "From 15:00 only"
+            },
+            {
+              "label": "Under 16",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/judys-crouch-end-market-tickets-2005294481776?aff=odcleoeventsincollection",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Free general entry only in final 30 minutes. Online fees unknown; door ticket availability not guaranteed. Independently dated April tariff, not inherited from January."
+        }
       }
     },
     {
@@ -7230,7 +7563,32 @@
     },
     {
       "date": "2027-06-12",
-      "eventId": "hamFair"
+      "eventId": "hamFair",
+      "overrides": {
+        "admission": {
+          "status": "free",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "free",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 0
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://hamandpetersham.com/ham-fair-homepage/ham-fair-2026-overview/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Organiser explicitly confirms free attendance on 12 June 2027; rides, refreshments and purchases excluded."
+        }
+      }
     },
     {
       "date": "2027-06-12",
