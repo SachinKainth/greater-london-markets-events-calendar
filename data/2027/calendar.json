@@ -3152,7 +3152,55 @@
       "eventId": "cardMarketLondon",
       "overrides": {
         "link": "https://cardmarketevents.com/event/london-3/",
-        "time": "10:00–16:00 (standard entry from 10:30)"
+        "time": "10:00–16:00 (standard entry from 10:30)",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "General adult",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1000
+              },
+              "mandatoryFeePence": null,
+              "session": "From 10:30"
+            },
+            {
+              "label": "Early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 1300
+              },
+              "mandatoryFeePence": null,
+              "session": "From 10:00"
+            },
+            {
+              "label": "Child",
+              "audience": "child",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 600
+              },
+              "mandatoryFeePence": null,
+              "session": "From 10:30"
+            }
+          ],
+          "evidence": {
+            "url": "https://cardmarketevents.com/event/london-3/",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Family ticket £27 separately advertised; group composition and checkout fees not established. Under 16s require parent or legal guardian per ticket platform."
+        }
       }
     },
     {
@@ -3323,7 +3371,31 @@
       "date": "2027-02-26",
       "eventId": "welcomeToWhisky",
       "overrides": {
-        "time": "17:30–21:30"
+        "time": "17:30–21:30",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Friday early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 4680
+              },
+              "mandatoryFeePence": null,
+              "session": "17:30–21:30"
+            }
+          ],
+          "evidence": {
+            "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Over 18 only. Advertised early-bird ticket total; additional checkout fees not established. Two-day £87.55 pass excluded from single-day pricing."
+        }
       }
     },
     {
@@ -3393,7 +3465,31 @@
       "date": "2027-02-27",
       "eventId": "welcomeToWhisky",
       "overrides": {
-        "time": "12:00–17:00"
+        "time": "12:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Saturday early bird",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 6240
+              },
+              "mandatoryFeePence": null,
+              "session": "12:00–17:00"
+            }
+          ],
+          "evidence": {
+            "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "Over 18 only. Advertised early-bird ticket total; additional checkout fees not established. Two-day £87.55 pass excluded from single-day pricing."
+        }
       }
     },
     {
@@ -4631,7 +4727,30 @@
       "date": "2027-04-10",
       "eventId": "bigSouthLondonFlea",
       "overrides": {
-        "time": "10:00–17:00"
+        "time": "10:00–17:00",
+        "admission": {
+          "status": "paid",
+          "currency": "GBP",
+          "options": [
+            {
+              "label": "Door admission",
+              "audience": "general",
+              "purpose": "admission",
+              "status": "paid",
+              "price": {
+                "kind": "fixed",
+                "amountPence": 200
+              },
+              "mandatoryFeePence": 0
+            }
+          ],
+          "evidence": {
+            "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-2005535676195",
+            "reviewedOn": "2026-12-11",
+            "verification": "verified"
+          },
+          "notes": "£2 entry with card payments. Online fees not established. Incorrect Londonderry listing header contradicted by body and organiser calendar."
+        }
       }
     },
     {

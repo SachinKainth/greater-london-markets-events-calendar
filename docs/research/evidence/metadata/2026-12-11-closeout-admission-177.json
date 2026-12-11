@@ -1,0 +1,385 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 21: six previously unrevisited targets; four dated admissions and three deferred targets.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "welcomeToWhisky",
+      "date": "2027-02-26",
+      "location": "Glaziers Hall, London Bridge, London",
+      "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Friday early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 4680
+            },
+            "mandatoryFeePence": null,
+            "session": "17:30–21:30"
+          }
+        ],
+        "evidence": {
+          "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Over 18 only. Advertised early-bird ticket total; additional checkout fees not established. Two-day £87.55 pass excluded from single-day pricing."
+      },
+      "observations": [
+        {
+          "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "26 February early bird £46.80; 27 February £62.40; two-day £87.55; over 18.",
+          "locator": "Lines 15–26, 58–69",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://whiskyshow.com/welcome-to-whisky/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "2027 dates and ticket inclusions; no price in retrieved text.",
+          "locator": "Lines 7–24",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.thewhiskyexchange.com/about/events?ver=4",
+          "sourceRole": "primary organiser",
+          "observedValue": "Both dated sessions at Glaziers Hall.",
+          "locator": "Line 152",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://whiskyshow.com/welcome-to-whisky/tickets/",
+        "https://www.thewhiskyexchange.com/about/events?ver=4"
+      ],
+      "decision": "Accept date-scoped public tariff only; preserve restrictions and unknown additional fees."
+    },
+    {
+      "eventId": "welcomeToWhisky",
+      "date": "2027-02-27",
+      "location": "Glaziers Hall, London Bridge, London",
+      "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Saturday early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 6240
+            },
+            "mandatoryFeePence": null,
+            "session": "12:00–17:00"
+          }
+        ],
+        "evidence": {
+          "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Over 18 only. Advertised early-bird ticket total; additional checkout fees not established. Two-day £87.55 pass excluded from single-day pricing."
+      },
+      "observations": [
+        {
+          "url": "https://www.designmynight.com/london/whats-on/drinks-tasting/welcome-to-whisky",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "26 February early bird £46.80; 27 February £62.40; two-day £87.55; over 18.",
+          "locator": "Lines 15–26, 58–69",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://whiskyshow.com/welcome-to-whisky/tickets/",
+          "sourceRole": "primary organiser",
+          "observedValue": "2027 dates and ticket inclusions; no price in retrieved text.",
+          "locator": "Lines 7–24",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.thewhiskyexchange.com/about/events?ver=4",
+          "sourceRole": "primary organiser",
+          "observedValue": "Both dated sessions at Glaziers Hall.",
+          "locator": "Line 152",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://whiskyshow.com/welcome-to-whisky/tickets/",
+        "https://www.thewhiskyexchange.com/about/events?ver=4"
+      ],
+      "decision": "Accept date-scoped public tariff only; preserve restrictions and unknown additional fees."
+    },
+    {
+      "eventId": "bigSouthLondonFlea",
+      "date": "2027-04-10",
+      "location": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-2005535676195",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Door admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 200
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-2005535676195",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "£2 entry with card payments. Online fees not established. Incorrect Londonderry listing header contradicted by body and organiser calendar."
+      },
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-2005535676195",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "10 April 2027, £2 entry, card payments accepted; Copeland Park in body and address.",
+          "locator": "Lines 123–154, 175–181",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://hackneyfleamarket.com/?page=2",
+          "sourceRole": "primary organiser",
+          "observedValue": "10 April 2027, Unit 8 Copeland Park, links to same ticket page.",
+          "locator": "Lines 201–212",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://hackneyfleamarket.com/?page=2"
+      ],
+      "decision": "Accept date-scoped public tariff only; preserve restrictions and unknown additional fees."
+    },
+    {
+      "eventId": "cardMarketLondon",
+      "date": "2027-02-21",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "url": "https://cardmarketevents.com/event/london-3/",
+      "admission": {
+        "status": "paid",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General adult",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1000
+            },
+            "mandatoryFeePence": null,
+            "session": "From 10:30"
+          },
+          {
+            "label": "Early bird",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 1300
+            },
+            "mandatoryFeePence": null,
+            "session": "From 10:00"
+          },
+          {
+            "label": "Child",
+            "audience": "child",
+            "purpose": "admission",
+            "status": "paid",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 600
+            },
+            "mandatoryFeePence": null,
+            "session": "From 10:30"
+          }
+        ],
+        "evidence": {
+          "url": "https://cardmarketevents.com/event/london-3/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Family ticket £27 separately advertised; group composition and checkout fees not established. Under 16s require parent or legal guardian per ticket platform."
+      },
+      "observations": [
+        {
+          "url": "https://cardmarketevents.com/event/london-3/",
+          "sourceRole": "primary organiser",
+          "observedValue": "21 February 2027: adult £10, early £13, child £6, family £27.",
+          "locator": "Lines 10–36",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/london-card-market-february-2027-tickets-2005147926425?aff=ebdssbdestsearch",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "Same date and venue; under 16s accompanied; no tariff in retrieved text.",
+          "locator": "Lines 103–132",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.eventbrite.co.uk/e/london-card-market-february-2027-tickets-2005147926425?aff=ebdssbdestsearch"
+      ],
+      "decision": "Accept date-scoped public tariff only; preserve restrictions and unknown additional fees."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "slcCatford",
+      "location": "St Dunstan's College, Catford, London SE6 4TY",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "2027 dates confirmed, no edition-specific price; 2026 price not carried forward.",
+      "observations": [
+        {
+          "url": "https://www.solastcenturyfair.co.uk/traders",
+          "sourceRole": "primary organiser",
+          "observedValue": "16–17 October 2027, bookings not open; no visitor price.",
+          "locator": "Lines 79–82",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/next-events/catford-october-2026",
+          "sourceRole": "primary organiser historical edition",
+          "observedValue": "2026 advance £3, door £4; under 16 accompanied free; not 2027.",
+          "locator": "Lines 10–13, 27–30",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "thamesSideWoolwich",
+      "location": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "Free workshops are not proof of free general admission; historical free admission does not establish 2027 tariff.",
+      "observations": [
+        {
+          "url": "https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+          "sourceRole": "primary organiser",
+          "observedValue": "5–6 June 2027, free workshops but general admission price not stated.",
+          "locator": "Lines 131–138",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.arthub.org.uk/events/-open-studios-2026",
+          "sourceRole": "neighbouring studio historical edition",
+          "observedValue": "2026 Thames-Side event described as free.",
+          "locator": "Lines 84–92",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "vipRecordRussellSquare",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "missingOccurrencesAtCheckpoint": 2,
+      "reason": "March organiser ticket page £4/£8 conflicts with directory £5/£10 door; price scope unresolved. October tickets coming soon; no verified dated tariff.",
+      "observations": [
+        {
+          "url": "https://vip-24.com/events-diary/",
+          "sourceRole": "primary organiser",
+          "observedValue": "14 March and 10 October; October tickets coming soon.",
+          "locator": "Lines 66–68, 91–93",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://vip-24.com/venues/londonrussellsquare/",
+          "sourceRole": "primary organiser",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766?aff=ebdssbdestsearch&dsrp_sid=023d1688-88cc-45c4-a12d-f6fa0146932a",
+          "sourceRole": "organiser ticketing platform",
+          "observedValue": "14 March £4 standard at 11:00, £8 early at 09:00; fast-track through Eventbrite.",
+          "locator": "Lines 115–136",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://fairdigger.co.uk/records/fair/vip-record-fair-london-russell-square-2027-03-14/",
+          "sourceRole": "secondary directory",
+          "observedValue": "14 March £5 standard and £10 early at door; source last checked 10 December.",
+          "locator": "Lines 10–20, 37",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://recordholicsanonymous.com/record-fairs/united-kingdom/london-greater-london-a0be63b6/vip-record-fair-london-russell-square-96118aee4f/",
+          "sourceRole": "secondary directory",
+          "observedValue": "10 October date; venue unconfirmed; no price.",
+          "locator": "Lines 8–38",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48862251285,
+    "sourceArtifact": 16563621450,
+    "zipSha256": "d0b51b653730a278e15b2c21eefcd5ce1c96ee84e61df6185b031b1b52498e5f",
+    "priorityJsonSha256": "6bf8912d46c6c8bf32028a47ca9ddee435f33f0688c4385bcf9b7364c326e0a7",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20924,
+    "estimatedAdditionalAdmissionOccurrences": 12,
+    "estimatedAdmissionAfter": 20936
+  }
+}
