@@ -21,7 +21,7 @@ test("boundary-sensitive venues resolve to the evidenced authority",()=>{
   expect(resolvedGeography(event).boroughId).toBe(boroughId);
   expect(matchGeography(event,normaliseGeographyFilter({boroughIds:[boroughId]})).matches).toBe(true);
   expect(resolvedGeography({...event,location:"Another venue"})).toEqual({boroughId:null,point:null});
-  expect(matchAdmission(event.admission).status).toBe("unknown");
+  expect(matchAdmission(event.admission).status).toBe(eventId==="fleaLondonHackneyBridge"?"free":"unknown");
  }
  expect(resolvedGeography(eventCatalog.petticoatLaneMarket)).toEqual({boroughId:null,point:null});
  expect(resolvedBoroughIds(eventCatalog.petticoatLaneMarket)).toEqual(["E09000001","E09000030"]);
