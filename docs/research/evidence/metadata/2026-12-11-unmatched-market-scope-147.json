@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 187–194 inclusive, extracted from downloaded report. Recomputed both original ZIP and relevant JSON SHA-256 digests. Case-insensitive GLA name and market_name scan for dockland|west india|drumshed|glover|woolwich|olympic|lesney|exhibition road|kensington|brick lane|truman|dray walk|hall place|bexley|king.s cross|granary yielded IDs 41,60,167,170,223,243, none established as a matching event. All eight have direct primary evidence; failed ticket-page retrieval and indexed excerpt recorded separately. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "docklandsLunarNewYear",
+      "location": "London Museum Docklands, No. 1 Warehouse, West India Quay, London E14 4AL",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.londonmuseum.org.uk/whats-on/lunar-new-year/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "6–7 February 2027, free family festival at London Museum Docklands, No. 1 Warehouse, West India Quay E14 4AL; multiple activities inside venue.",
+          "locator": "Festival heading; In this series; address"
+        }
+      ],
+      "reason": "GLA KERB West India Quay 170 unrelated. Museum-specific reusable point not established."
+    },
+    {
+      "eventId": "drumshedsFlea",
+      "location": "Drumsheds, 6 Glover Drive, London N18 3HF",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Spring and summer flea dates 6 June and 26 September 2027, 10:00–16:00 at 6 Glover Drive, N18 3HF.",
+          "locator": "Drumsheds Spring Flea and Summer Flea listings"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/drumsheds-summer-flea-tickets-2004837792807",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned internal error"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/drumsheds-summer-flea-tickets-2004837792807",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed excerpt corroborates 26 September, 10:00–16:00 and street address.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No distinct GLA name; precise indoor/outdoor trading footprint, admission and independently licensed point not established."
+    },
+    {
+      "eventId": "freeFromFestivalLondon",
+      "location": "Woolwich Works, Woolwich, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.freefromfestival.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "London edition 29–30 May 2027 at Woolwich Works; March 20–21 dates relate to Bristol. London listing currently offers signup rather than ticket purchase.",
+          "locator": "Upcoming Events, Bristol and London sections"
+        }
+      ],
+      "reason": "No distinct GLA match. Do not infer London dates from adjacent Bristol excerpt. Hall, entrance, admission and reusable point unresolved."
+    },
+    {
+      "eventId": "giantLondonFlea",
+      "location": "Queen Elizabeth Olympic Park Multi-Storey Car Park, 3 Lesney Avenue, London E15 2GZ",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule reconciliation",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3 January 2027 listing gives 10:00–05:00 (AM closing), 7 February 10:00–17:00. Separate March listing has reversed start/end dates (7 March to 7 February).",
+          "locator": "Giant London Flea dated entries"
+        },
+        {
+          "url": "https://hereeast.com/events/the-giant-london-flea-market-/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary neighbouring estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3 January 2027, 10:00–17:00, advertised £3.41; multi-storey car park adjacent to Here East.",
+          "locator": "Heading; venue description"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-giant-london-flea--tickets-2002795436063?aff=ebdssbdestsearch",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3 January 2027, 10:00–17:00, £2 entry with under-16s free; 3 Lesney Avenue E15 2GZ.",
+          "locator": "Overview; Location"
+        }
+      ],
+      "reason": "No distinct GLA match. January closing time supported by two sources, price discrepancy retained; March malformed date not promoted. Car park specific point unresolved."
+    },
+    {
+      "eventId": "greatExhibitionRoadFestival",
+      "location": "Exhibition Road and participating venues, South Kensington, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.greatexhibitionroadfestival.co.uk/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "19–20 June 2027, free science and arts festival.",
+          "locator": "Homepage announcement"
+        },
+        {
+          "url": "https://www.greatexhibitionroadfestival.co.uk/visit-us/faqs/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Activities 12:00–18:00, all free; some require free advance tickets. 2027 map due in summer, existing map refers to 2026. Multiple outdoor and institutional venues.",
+          "locator": "FAQs: free, map, times, information tents"
+        }
+      ],
+      "reason": "GLA South Kensington farmers markets 41 and 60 unrelated. Distributed event points need 2027 programme; no arbitrary centre."
+    },
+    {
+      "eventId": "groundworkFlowerMarket",
+      "location": "Dray Walk Gallery, Truman Brewery, Brick Lane, London E1 6QL",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.eventbrite.co.uk/e/groundwork-flower-market-tickets-2003593425872",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "13 February 2027 11:00–17:00 and 14 February 10:00–16:00; free entry, Dray Walk Gallery at Truman Brewery.",
+          "locator": "Overview; daily opening hours; Location"
+        }
+      ],
+      "reason": "GLA Brick Lane Market Area 167 does not identify this gallery event. Independently licensed gallery point unresolved."
+    },
+    {
+      "eventId": "hallPlaceFarmers",
+      "location": "Hall Place & Gardens, Bourne Road, Bexley DA5 1PQ",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-01-03/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary council venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "3 January 2027 10:00–14:00, free entry, outside visitor centre, dogs unsuitable.",
+          "locator": "Event details; Venue"
+        },
+        {
+          "url": "https://www.hallplace.org.uk/event/farmers-market-at-hall-place-13/2027-02-07/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary council venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "7 February 2027 10:00–14:00, free, outside visitor centre.",
+          "locator": "Event details"
+        }
+      ],
+      "reason": "Generic GLA Bexley 223 does not establish same event. Visitor centre exterior needs independently licensed point."
+    },
+    {
+      "eventId": "kingsCrossWinterMarket",
+      "location": "Granary Square, King's Cross, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.kingscross.co.uk/event/kings-cross-winter-market",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Granary Square N1C 4AA, free entry; season 26 November 2026–3 January 2027. Closed 1 January, 2–3 January open 11:00–22:00.",
+          "locator": "Entry; festive opening times; Where"
+        },
+        {
+          "url": "https://www.kingscross.co.uk/christmas/markets",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "primary estate",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Confirms season end, Granary Square and 1 January closure.",
+          "locator": "Christmas markets FAQ"
+        }
+      ],
+      "reason": "GLA KERB King's Cross 243 unrelated. Square trading area not independently licensed point."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 16,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates. Resolve independently licensed points and distributed programme locations; reconcile Giant Flea hours, price basis and malformed March dates, and date-specific admission evidence separately."
+  }
+}
