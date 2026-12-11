@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 163–170 inclusive. Both artifact ZIP and relevant JSON SHA-256 hashes recomputed from downloaded bytes. GLA feature-name scan for olympia|hammersmith|flyover|chiswick|shepherd|excel|ex cel|peckham|copeland|dulwich|syon|brentford|photo yielded objects 16,27,38,138,175,182,238; no accepted series match. Object 182 retained as related name/venue lead only. Direct primary organiser evidence retrieved for every target; failed Excel venue page and secondary Photo London search excerpt separately labelled. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "photoLondon",
+      "location": "National Hall, Olympia, Hammersmith Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://photolondon.org/contact/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "National Hall at Olympia explicitly confirmed for 2027; address Hammersmith Road W14 8UX.",
+          "locator": "Visiting Photo London"
+        },
+        {
+          "url": "https://onlinegallery.art/en/news/photo-london-2027-opens-applications-for-twelfth-edition-photo-london-9cne",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "secondary art news",
+          "outcome": "search-result-excerpt",
+          "observedValue": "Indexed excerpt reports 13–16 May 2027 with VIP preview on 12 May.",
+          "locator": "Search excerpt"
+        }
+      ],
+      "reason": "No distinct GLA match; exact hall point and reusable source not established. Dates in secondary excerpt not independently directly verified here."
+    },
+    {
+      "eventId": "underFlyoverFlea",
+      "location": "Hammersmith Flyover, London W6 9PJ",
+      "missingOccurrencesAtCheckpoint": 4,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Four dates in 2027: 1 May, 19 June, 7 August, 18 September, all 10:00–17:00, Hammersmith W6 9PJ.",
+          "locator": "Under The Flyover Flea listings"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/under-the-flyover-flea-tickets-2005387245234",
+          "consultedOn": "2026-12-11",
+          "field": "venue and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "7 August listing identifies Sussex Place and trading beneath the flyover; £2 entry at door and under-16s free.",
+          "locator": "Event heading; Overview"
+        }
+      ],
+      "reason": "No distinct GLA match; Hammersmith Food Market object 27 unrelated. Precise trading footprint along flyover requires separate reusable point."
+    },
+    {
+      "eventId": "artistsAtHome",
+      "location": "Multiple studios across Chiswick, Hammersmith and Shepherd's Bush, London (see organiser map)",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.artistsathome.co.uk/p/122/plan-your-visit",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "18 June 2027 18:00–21:00; 19–20 June 11:00–18:00. Studios span roughly three square miles; organiser links studio map.",
+          "locator": "Opening times 2027; studio map"
+        }
+      ],
+      "reason": "Distributed event; no distinct GLA match. Do not copy private addresses or embedded map coordinates; only appropriately published venue-specific evidence should be used."
+    },
+    {
+      "eventId": "babyShowLondon",
+      "location": "Excel London, Royal Victoria Dock, London E16 1XL",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.thebabyshow.co.uk/excel/visit/excel-faqs",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–7 March 2027, Friday/Sunday 09:30–17:00 and Saturday 09:30–17:30; children 0–14 free but ticket required.",
+          "locator": "General Questions"
+        },
+        {
+          "url": "https://www.excel.london/visitor/whats-on/the-baby-show",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Direct open returned internal error"
+        }
+      ],
+      "reason": "No distinct GLA match. Venue hall or entrance point not established by reviewed evidence; keep Excel and Olympia as separate targets."
+    },
+    {
+      "eventId": "babyShowLondon",
+      "location": "Olympia London, Hammersmith Road, London W14 8UX",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.thebabyshow.co.uk/olympia/visit",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "22–24 October 2027, Grand Hall, Hammersmith Road W14 8UX. Friday/Sunday 09:30–17:00; Saturday 09:30–17:30.",
+          "locator": "Dates; Venue"
+        }
+      ],
+      "reason": "No distinct GLA match; Grand Hall point needs independently licensed evidence. Do not transfer March ticket terms without verifying."
+    },
+    {
+      "eventId": "bigSouthLondonFlea",
+      "location": "Unit 8, Copeland Park, 133 Copeland Road, London SE15 3SN",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [
+        182
+      ],
+      "observations": [
+        {
+          "url": "https://hackneyfleamarket.com/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "16 January, 10 April and 23 October 2027, 10:00–17:00 in Unit 8; separate Peckham Salvage Yard listings at same venue.",
+          "locator": "Big South London Flea and Peckham Salvage Yard listings"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/the-big-south-london-flea-tickets-2005536025239",
+          "consultedOn": "2026-12-11",
+          "field": "venue and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "23 October event confirms full Unit 8 address and £2 admission; description also refers to Peckham Salvage Yard.",
+          "locator": "Event Details; Location"
+        }
+      ],
+      "reason": "GLA object 182 Peckham Salvage is related name/venue lead only, not accepted series match: operator publishes separate series at same venue. No independently verified point."
+    },
+    {
+      "eventId": "dulwichBeerCiderFestival",
+      "location": "Dulwich Hamlet FC, Champion Hill Stadium, East Dulwich, London",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://camra.org.uk/event/4th-dulwich-beer-cider-festival-84284",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "27–29 May 2027, 12:00–22:30 (Saturday may finish earlier); ground-level festival and matchday turnstile access, SE22 8BD. Nonmembers £5 including glass, members free entry but £2 compulsory glass charge.",
+          "locator": "About; Opening times; Location"
+        }
+      ],
+      "reason": "No distinct GLA match; Dulwich Village 138 unrelated. Stadium entrance and event footprint not equivalent to generic stadium centroid."
+    },
+    {
+      "eventId": "foodiesFestival",
+      "location": "Syon Park, Brentford, London TW8 8JF",
+      "missingOccurrencesAtCheckpoint": 3,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://foodiesfestival.com/events/syon-park-london-2/",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "29–30 May 2027 11:00–21:00; 31 May 11:00–20:00. Adult tickets from £27, young adult £8, family £59; dates subject to licence and landlord consent. Timetable still labelled May 2026.",
+          "locator": "Additional Information; Location; Timetables"
+        }
+      ],
+      "reason": "No distinct GLA match; Brentford Market 16 unrelated. Festival area inside park not precisely established; no park centroid. Do not promote stale timetable."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 26,
+    "aliasLeadTargets": 0,
+    "relatedVenueLeadTargets": 1,
+    "newVerifiedCoordinates": 0,
+    "decision": "Keep coordinates unknown. Independently verify reusable event-specific venue points, Photo London dates, scoped admission conditions and distributed studio locations."
+  }
+}
