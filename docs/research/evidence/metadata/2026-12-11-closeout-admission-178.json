@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Closeout batch 22: six previously unrevisited admission targets, two dated free admissions and four deferred targets.",
+  "records": [],
+  "admissionRecords": [
+    {
+      "eventId": "guildhallPancakeRaces",
+      "date": "2027-02-09",
+      "location": "Guildhall Yard, London EC2V 5AE",
+      "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "Public spectator admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated secondary guide explicitly confirms free spectator access; OneCity confirms spectators welcome and date/venue; Livery Committee confirms date and organiser. Race participant fees, donations and food purchases not included. Conflicting listed times retained as observations, no schedule change."
+      },
+      "observations": [
+        {
+          "url": "https://www.londontravelgeek.co.uk/articles/pancake-day-london/",
+          "sourceRole": "secondary dated travel guide",
+          "observedValue": "24 November 2026 guide: 9 February 2027 Guildhall Yard race free to watch; noon start.",
+          "locator": "Lines 190–212",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+          "sourceRole": "local destination event directory",
+          "observedValue": "9 February 2027; Guildhall Yard EC2V 5AE; spectators welcome; noon race start; food sold separately.",
+          "locator": "Lines 57–80",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/",
+          "sourceRole": "livery committee event listing",
+          "observedValue": "9 February 2027, 10:00–17:00 listing, organised by Worshipful Company of Poulters; no explicit price.",
+          "locator": "Lines 166–191",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://onecitylondon.com/event/inter-livery-pancake-day-race/",
+        "https://liverycommittee.org/event/23rd-shrove-tuesday-inter-livery-pancake-races/"
+      ],
+      "decision": "Accept explicit dated general-public free admission; preserve source roles and scope."
+    },
+    {
+      "eventId": "crownGreyhoundWeddingFair",
+      "date": "2027-03-21",
+      "location": "73 Dulwich Village, London SE21 7BJ",
+      "url": "https://www.weddingfairs.com/fairs/crown-greyhound-dulwich-boutique-wedding-fair-21st-march-2027",
+      "admission": {
+        "status": "free",
+        "currency": "GBP",
+        "options": [
+          {
+            "label": "General door admission",
+            "audience": "general",
+            "purpose": "admission",
+            "status": "free",
+            "price": {
+              "kind": "fixed",
+              "amountPence": 0
+            },
+            "mandatoryFeePence": 0
+          }
+        ],
+        "evidence": {
+          "url": "https://www.weddingfairs.com/fairs/crown-greyhound-dulwich-boutique-wedding-fair-21st-march-2027",
+          "reviewedOn": "2026-12-11",
+          "verification": "verified"
+        },
+        "notes": "Dated LK Wedding Fayres listing explicitly offers free registration and free door admission. Organiser-issued Eventbrite listing confirms date and venue but does not expose admission price; free parking and refreshments not used as proof of admission."
+      },
+      "observations": [
+        {
+          "url": "https://www.weddingfairs.com/fairs/crown-greyhound-dulwich-boutique-wedding-fair-21st-march-2027",
+          "sourceRole": "organiser-attributed registration directory",
+          "observedValue": "21 March 2027; free registration and free door entry; named organiser LK Wedding Fayres; 73 Dulwich Village.",
+          "locator": "Lines 5–15, 46–48, 78–88",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580",
+          "sourceRole": "organiser-issued dated ticket listing",
+          "observedValue": "Same organiser, date, venue and time; no ticket price exposed in retrieved text.",
+          "locator": "Lines 103–111, 127–147",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ],
+      "corroboratingUrls": [
+        "https://www.eventbrite.co.uk/e/crown-greyhound-dulwich-boutique-wedding-fair-tickets-2004356945580"
+      ],
+      "decision": "Accept explicit dated general-public free admission; preserve source roles and scope."
+    }
+  ],
+  "deferred": [
+    {
+      "eventId": "danishFair",
+      "location": "St Katharine's, Danish Church, 4 St Katharines Precinct, London NW1 4HH",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "2027 date announced; admission tariff absent. Raffle ticket sales are not admission.",
+      "observations": [
+        {
+          "url": "https://www.danskekirke.org/en/cultural-house/danish-fair",
+          "sourceRole": "primary organiser",
+          "observedValue": "22 May 2027 save-the-date; raffle tickets described separately; no general admission tariff.",
+          "locator": "Lines 9–29",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.danskekirke.org/danishfair",
+          "sourceRole": "primary historical fair page",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "frockMeKensington",
+      "location": "Kensington Town Hall, Hornton Street, London W8 7NX",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Dated booking link inaccessible; published general tariff expressly 2026.",
+      "observations": [
+        {
+          "url": "https://www.frockmevintagefashion.com/fair-dates/march2027",
+          "sourceRole": "primary organiser dated event",
+          "observedValue": "14 March 2027 Kensington Town Hall; linked ticket page; no admission amount.",
+          "locator": "Lines 11–27",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://fmmarch2027.eventbrite.co.uk/",
+          "sourceRole": "official linked booking partner",
+          "observedValue": null,
+          "locator": "Direct linked booking page",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://frockmevintagefair.squarespace.com/plan-your-visit",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "£8 adults, £5 students, under 16 free explicitly for 2026.",
+          "locator": "Lines 13–20",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "frockMeVictoria",
+      "location": "Lindley Hall, Elverton Street, London SW1P 2PB",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "2027 date confirmed but no admission price; 2026 tariff not rolled forward.",
+      "observations": [
+        {
+          "url": "https://frockmevintagefair.squarespace.com/fair-dates/june2027",
+          "sourceRole": "primary organiser dated event",
+          "observedValue": "6 June 2027 Lindley Hall, no ticket amount or booking link in retrieved page.",
+          "locator": "Lines 11–29",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://frockmevintagefair.squarespace.com/plan-your-visit",
+          "sourceRole": "primary organiser visitor information",
+          "observedValue": "2026-only price statement, includes Victoria venue.",
+          "locator": "Lines 13–27",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    },
+    {
+      "eventId": "gardenMuseumPlantFair",
+      "location": "Garden Museum, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "reason": "Plant Heritage explicitly marks 2027 tariff TBC; normal £5 not verified for this date. Primary museum event page inaccessible.",
+      "observations": [
+        {
+          "url": "https://www.plantheritage.org.uk/events/london/garden-museum-spring-plant-fair/",
+          "sourceRole": "participating organisation dated listing",
+          "observedValue": "11 April 2027, Garden Museum; cost TBC, normally £5; tickets via museum nearer event.",
+          "locator": "Lines 96–105",
+          "outcome": "retrieved-page-text",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        },
+        {
+          "url": "https://www.gardenmuseum.org.uk/whats-on/spring-plant-fair-2027/",
+          "sourceRole": "primary organiser event page",
+          "observedValue": null,
+          "locator": "Direct retrieval",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "consultedOn": "2026-12-11",
+          "field": "admission"
+        }
+      ]
+    }
+  ],
+  "checkpoint": {
+    "sourceRun": 48872450627,
+    "sourceArtifact": 16566424776,
+    "zipSha256": "e6d807cd0e47355a7c7b418de9f28212b3905cb9091070059ca0f9c515248bb2",
+    "priorityJsonSha256": "4d4fd41b204a868af271f4eebe7f9deb073620ec676f7b9c9d5fb243029120a6",
+    "year": 2027,
+    "occurrences": 25003,
+    "admissionBefore": 20936,
+    "estimatedAdditionalAdmissionOccurrences": 2,
+    "estimatedAdmissionAfter": 20938
+  }
+}
