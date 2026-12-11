@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-12-11",
+  "scope": "Review-only original 2027 coordinate priority indexes 203–210 inclusive, extracted from mounted priority artifact. Both original ZIP and relevant JSON SHA-256 digests independently recomputed. Targeted case-insensitive GLA feature name and market_name scan for notting|earls court|lillie|deptford|catford|thamesmead|woolwich|royal national|russell square|barnes|foreshore|book fair returned IDs 26,28,39,46,199,200,259; no distinct event match. Primary organiser/venue text retrieved for all eight; VIP venue-page find failure separately recorded. No geometry or production metadata promoted.",
+  "records": [],
+  "deferred": [
+    {
+      "eventId": "nottingHillCarnival",
+      "location": "Notting Hill, London (street celebrations)",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://nhcarnival.org/carnival-info",
+          "consultedOn": "2026-12-11",
+          "field": "schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "29–30 August 2027 public carnival days, free to all; separate ticketed steel band competition 28 August.",
+          "locator": "Carnival 2027 daily programme"
+        },
+        {
+          "url": "https://nhcarnival.org/maps",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Maps page still has Carnival 2026 navigation and no explicitly dated 2027 map in retrieved text.",
+          "locator": "Maps; Carnival 2026 navigation"
+        }
+      ],
+      "reason": "Notting Hill Farmers' Market object 46 unrelated. Distributed street event; await current map and verified reusable location representation."
+    },
+    {
+      "eventId": "pbfaLondonRareBook",
+      "location": "London Suite, Mercure London Earls Court, 47 Lillie Road, London SW6 1UD",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.pbfa.org/fairs/london-rare-and-antiquarian-book-fair-may-2027",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "22 May 2027 13:00–19:00, 23 May 10:00–16:00, £2 admission; London Suite at Mercure London Earls Court, previously ILEC Conference Centre and Ibis London Earls Court.",
+          "locator": "Key Details; Ticket Information"
+        }
+      ],
+      "reason": "Earls Court Farmers' Market object 39 unrelated. Suite identity verified but independently reusable venue point not obtained."
+    },
+    {
+      "eventId": "secondFloorDeptford",
+      "location": "Deptford Foundry and Deptford Foreshore, London",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.secondfloor.co.uk/open-studios",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "15–16 May 2027 at both Foundry and Foreshore.",
+          "locator": "Open Studios Diary"
+        },
+        {
+          "url": "https://www.secondfloor.co.uk/studios/deptford-foundry",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Foundry address Alloy House, Moulding Lane SE14 6BN.",
+          "locator": "Deptford Foundry address"
+        },
+        {
+          "url": "https://www.secondfloor.co.uk/studios/deptford-foreshore",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary venue",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Foreshore SE8 3BA, ground-floor eastern corner of riverside listed storehouse on Thames Path next to Pepys Park.",
+          "locator": "Description; address"
+        }
+      ],
+      "reason": "Deptford High Street Market 200 and Deptford Market Yard 259 unrelated. Two separate venue points needed rather than generic Deptford location."
+    },
+    {
+      "eventId": "slcCatford",
+      "location": "St Dunstan's College, Catford, London SE6 4TY",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.solastcenturyfair.co.uk/traders",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Vintage fair 16–17 October 2027 at St Dunstan's College SE6 4TY; trader booking not yet open.",
+          "locator": "Upcoming Events & Availability"
+        },
+        {
+          "url": "https://www.solastcenturyfair.co.uk/catford",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Typical fair uses two halls and has step-free access; no dogs except assistance dogs.",
+          "locator": "Venue description"
+        }
+      ],
+      "reason": "Catford Broadway Market 199 unrelated. Exact halls and event-specific 2027 visitor hours/admission not established."
+    },
+    {
+      "eventId": "thamesmeadModelRailway",
+      "location": "Harris Garrard Academy, Yarnton Way, Thamesmead, Erith DA18 4DW",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.erithmrs.co.uk/view_exhibition.php?id=23",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "30 January 2027 10:00–17:00 and 31 January 10:00–16:00; adults £10 (£9 early bird), ages 12–17 £5 (£4.50 early bird), accompanied under-12s free. Exhibition on one floor across multiple atria.",
+          "locator": "Show Details; Dates & Opening Times; Tickets; Layouts"
+        }
+      ],
+      "reason": "No distinct GLA feature in targeted scan. School premises point alone does not establish precise exhibition entrance."
+    },
+    {
+      "eventId": "thamesSideWoolwich",
+      "location": "Thames-Side Studios, Harrington Way, Warspite Road, London SE18 5NR",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://thames-sidestudios.co.uk/buildings/woolwich/annual-open-studios",
+          "consultedOn": "2026-12-11",
+          "field": "venue and schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "5–6 June 2027, 11:00–17:00; multiple studios on site, exhibitions and free workshops. Woolwich main office address matches Harrington Way, Warspite Road SE18 5NR.",
+          "locator": "Woolwich Open Studios; main office"
+        }
+      ],
+      "reason": "No distinct GLA match. Free workshops do not alone establish general entry fee. Multiple studios; verify representative visitor entrance or distributed points."
+    },
+    {
+      "eventId": "vipRecordRussellSquare",
+      "location": "Royal National Hotel, 38–51 Bedford Way, London WC1H 0DG",
+      "missingOccurrencesAtCheckpoint": 2,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://vip-24.com/events-diary/",
+          "consultedOn": "2026-12-11",
+          "field": "schedule review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Russell Square dates 14 March and 10 October 2027; October tickets coming soon.",
+          "locator": "March and October calendar"
+        },
+        {
+          "url": "https://www.eventbrite.co.uk/e/big-new-record-fair-for-london-fast-track-tickets-tickets-1994794405766?aff=ebdssbdestsearch&dsrp_item_id=1994794405766&dsrp_sid=ea1de5cc-fe44-41e2-b6ba-687bdebe7245",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "organiser ticket listing",
+          "outcome": "retrieved-page-text",
+          "observedValue": "14 March 2027 at Royal National Hotel, 38–51 Bedford Way WC1H 0DG; £8 early entry from 09:00, £4 standard 11:00–15:30.",
+          "locator": "Overview; Location"
+        },
+        {
+          "url": "https://vip-24.com/news/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "September 2026 news confirms Royal National Hotel and first fair on 14 March 2027.",
+          "locator": "Big Thumbs Up for New London Fair"
+        },
+        {
+          "url": "https://vip-24.com/venues/londonrussellsquare/",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "page-inaccessible-via-retrieval-tool",
+          "observedValue": null,
+          "locator": "Find request returned internal error after initial open gave no visible substantive text."
+        }
+      ],
+      "reason": "No distinct GLA match. March price not automatically October price. Specific hall/entrance and reusable point unresolved."
+    },
+    {
+      "eventId": "barnesFair",
+      "location": "Barnes Green, Barnes, London",
+      "missingOccurrencesAtCheckpoint": 1,
+      "sourceObjectIds": [],
+      "observations": [
+        {
+          "url": "https://www.barnes-ca.org/bca-events/barnesfair",
+          "consultedOn": "2026-12-11",
+          "field": "venue, schedule and admission review",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "10 July 2027, 09:30–17:30, free admission at Barnes Green SW13.",
+          "locator": "Event date; About the Fair; General Fair Info"
+        },
+        {
+          "url": "https://www.barnes-ca.org/barnes-fair-stallholder-applications",
+          "consultedOn": "2026-12-11",
+          "field": "venue identity and footprint",
+          "sourceRole": "primary organiser",
+          "outcome": "retrieved-page-text",
+          "observedValue": "Same date; fair includes Church Road food zone and bandstand; applicant map to be sent in July.",
+          "locator": "About the Fair; Information for successful applicants"
+        }
+      ],
+      "reason": "Barnes Country Market 26 and Barnes Farmers Market 28 distinct. Current fair spans more than a single stall area; licensed representative point unresolved."
+    }
+  ],
+  "checkpoint": {
+    "sourceComparison": "docs/research/evidence/metadata/2026-12-10-gla-name-match-121.json",
+    "sourceRun": 48676246955,
+    "sourceArtifact": 16467719985,
+    "sourceArtifactSha256": "5091f95cb114c75e667d02a202ad3f7bb53161d60acd14a4bfd00e9340d30a4e",
+    "sourceJsonSha256": "2eda0e676e906ff60ebef6a3ef18c67d19d5719f88435e3cfa934d8e6ba4e16c",
+    "priorityArtifact": 16470620255,
+    "priorityArtifactSha256": "67be75d7189b0cffd1b800f22318ab276c66cfda49a6b8e371748cf5b74cc4ee",
+    "priorityJsonSha256": "59b21aa2972218c9c7b18f78d2f0a09af03e42a1e70bcba6f4bdbb3523905fd8",
+    "reviewedTargets": 8,
+    "reviewedMissingOccurrences": 15,
+    "aliasLeadTargets": 0,
+    "newVerifiedCoordinates": 0,
+    "decision": "Retain unknown coordinates; verify independently reusable venue points and multi-site representation. Reconcile dated admission and current event-specific footprints separately."
+  }
+}
